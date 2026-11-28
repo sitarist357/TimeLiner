@@ -1,0 +1,67 @@
+[
+  {
+    "id": "st-main",
+    "universe": "stranger-things",
+    "name": "Stranger Things (series, animated series and stage play)",
+    "short_name": "Stranger Things",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Netflix series, the animated spin-off Tales from '85 (set between seasons 2 and 3), the canon stage play The First Shadow (1959) and the announced prequel series Other Worlds. Wikipedia: \"[The First Shadow] In an interview with Variety, the Duffer Brothers confirmed that the play is canon to the original series, with the series finale referencing events of the play. … [Tales from '85] The series takes place between the events of the second and third seasons of Stranger Things … [franchise] Other Worlds: A Stranger Things Adventure … acts as a prequel to the stage play Stranger Thin\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_The_First_Shadow&oldid=1387416456",
+      "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_Tales_from_'85&oldid=1388001016",
+      "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "st-books",
+    "universe": "stranger-things",
+    "name": "Stranger Things (novels and comics)",
+    "short_name": "Stranger Things",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Licensed tie-in novels and Dark Horse comics. Kept apart from the series: the Stranger Things Wiki ranks them below the show and says they often conflict with it. Wikipedia: \"[Stranger Things Wiki, Canon Policy] it has become increasingly clear that the expanded media does not usually factor into the Duffers' creative process. As a result, details from much of the expanded media are in conflict with what the main series presents. … Tier 3: Information originating from officially licensed works without direct involvement from the series' creators and/or creative team - \"",
+    "source_urls": [
+      "https://strangerthings.fandom.com/wiki/Stranger_Things_Wiki:Canon_Policy?oldid=185332",
+      "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "fd-films",
+    "universe": "final-destination",
+    "name": "Final Destination (films)",
+    "short_name": "Final Destination",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The seven-film series (six released, a seventh scheduled for 2028). Dated with the real-world calendar; Final Destination 5 is a prequel that ends at the Flight 180 explosion. Wikipedia: \"In the films, the premonition of the Sky View Tower collapse depicted in the opening scene of Final Destination Bloodlines is the earliest event, taking place in 1969. The North Bay Bridge collapse from Final Destination 5 occurs next, leading directly into the Flight 180 explosion from Final Destination, as both films take place in 1999. The Route 23 pileup from Final Destination 2 is the next ev\"",
+    "source_urls": [
+      "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+      "https://en.wikipedia.org/w/index.php?title=Final_Destination&oldid=1388508671"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "fd-books",
+    "universe": "final-destination",
+    "name": "Final Destination (novels and comics)",
+    "short_name": "Final Destination",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Black Flame tie-in novels (2005–2006) with original stories, and the Zenescope comics (2006). Kept apart from the films: no source calls them film canon, and the Final Destination Wiki dates them separately and loosely. Wikipedia: \"[Wikipedia] Throughout 2005, publishing company Black Flame released a series of Final Destination books which faithfully follow the premise of the films … Their first five novels all featured original stories … [Final Destination Wiki, Timeline] In the novels and comics, the dates of their respective events are often not accurately identified.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Final_Destination&oldid=1388508671",
+      "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012"
+    ],
+    "notes": ""
+  }
+]

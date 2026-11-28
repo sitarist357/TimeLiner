@@ -4,14 +4,14 @@ import { readFileSync, writeFileSync } from 'node:fs';
 
 const CATEGORIES: Record<string, string[]> = {
   'Superheroes': ['marvel', 'dc', 'the-boys', 'spider-verse', 'invincible', 'hellboy'],
-  'Science fiction': ['godzilla-kong', 'star-wars', 'star-trek', 'terminator', 'doctor-who', 'stargate', 'battlestar-galactica', 'the-expanse', 'dune', 'foundation', 'hunger-games', 'matrix', 'mad-max', 'alien-predator', 'jurassic-park', 'planet-of-the-apes', 'avatar-cameron', 'ghostbusters'],
+  'Science fiction': ['godzilla-kong', 'star-wars', 'star-trek', 'terminator', 'doctor-who', 'stargate', 'battlestar-galactica', 'the-expanse', 'dune', 'foundation', 'hunger-games', 'matrix', 'mad-max', 'alien-predator', 'jurassic-park', 'planet-of-the-apes', 'avatar-cameron', 'ghostbusters', 'divergent', 'stranger-things'],
   'Fantasy': ['asoiaf', 'wheel-of-time', 'riordan', 'middle-earth', 'wizarding-world', 'the-witcher', 'narnia', 'shadowhunters', 'outlander', 'the-dark-tower', 'discworld', 'cosmere'],
   'Action, spy & adventure': ['james-bond', 'fast-furious', 'sherlock-holmes', 'jack-ryan', 'bourne', 'mission-impossible', 'indiana-jones', 'rocky', 'john-wick'],
-  'Horror': ['halloween', 'the-walking-dead', 'conjuring', 'scream', 'saw', 'evil-dead', 'friday-the-13th', 'texas-chain-saw', 'universal-monsters'],
-  'Video games': ['grand-theft-auto', 'fallout', 'the-last-of-us', 'halo', 'assassins-creed'],
+  'Horror': ['halloween', 'the-walking-dead', 'conjuring', 'scream', 'saw', 'evil-dead', 'friday-the-13th', 'texas-chain-saw', 'universal-monsters', 'final-destination'],
+  'Video games': ['grand-theft-auto', 'fallout', 'the-last-of-us', 'halo', 'assassins-creed', 'metal-gear'],
   'TV drama & procedurals': ['law-and-order', 'ncis', 'csi', 'one-chicago', 'yellowstone', 'breaking-bad', 'twin-peaks'],
   'Anime & tokusatsu': ['gundam', 'ultraman', 'kamen-rider', 'super-sentai', 'naruto', 'one-piece', 'pokemon', 'dragon-ball'],
-  'Animation & toys': ['lego', 'transformers', 'tmnt', 'avatar-tla'],
+  'Animation & toys': ['lego', 'transformers', 'tmnt', 'avatar-tla', 'shrek'],
   'Indian cinema': ['golmaal', 'housefull', 'bhool-bhulaiyaa', 'drishyam', 'baahubali', 'kgf-salaar', 'krrish', 'dhoom', 'yrf-spy-universe', 'lcu', 'cop-universe', 'maddock-horror-comedy'],
 };
 const of = new Map(Object.entries(CATEGORIES).flatMap(([c, ids]) => ids.map((id) => [id, c] as const)));

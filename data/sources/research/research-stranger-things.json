@@ -1,0 +1,767 @@
+{
+ "stranger-things": {
+  "continuities": [
+   {
+    "id": "st-main",
+    "name": "Stranger Things (series, animated series and stage play)",
+    "description": "The Netflix series, the animated spin-off Tales from '85 (set between seasons 2 and 3), the canon stage play The First Shadow (1959) and the announced prequel series Other Worlds.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[The First Shadow] In an interview with Variety, the Duffer Brothers confirmed that the play is canon to the original series, with the series finale referencing events of the play. … [Tales from '85] The series takes place between the events of the second and third seasons of Stranger Things … [franchise] Other Worlds: A Stranger Things Adventure … acts as a prequel to the stage play Stranger Things: The First Shadow.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_The_First_Shadow&oldid=1387416456",
+     "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_Tales_from_'85&oldid=1388001016",
+     "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+    ]
+   },
+   {
+    "id": "st-books",
+    "name": "Stranger Things (novels and comics)",
+    "description": "Licensed tie-in novels and Dark Horse comics. Kept apart from the series: the Stranger Things Wiki ranks them below the show and says they often conflict with it.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[Stranger Things Wiki, Canon Policy] it has become increasingly clear that the expanded media does not usually factor into the Duffers' creative process. As a result, details from much of the expanded media are in conflict with what the main series presents. … Tier 3: Information originating from officially licensed works without direct involvement from the series' creators and/or creative team - e.g. comics, novels, video games, etc.",
+    "source": [
+     "https://strangerthings.fandom.com/wiki/Stranger_Things_Wiki:Canon_Policy?oldid=185332",
+     "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "stranger-things",
+    "title": "Stranger Things",
+    "type": "series",
+    "wiki_article": "Stranger Things",
+    "continuity": "st-main",
+    "studio_or_developer": "21 Laps Entertainment / Monkey Massacre Productions / Upside Down Pictures",
+    "publisher": null,
+    "platform": "netflix",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": "2016-07-15",
+      "release_quote": "{{Start date|2016|7|15}} (infobox released; all 8 episodes)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_1&oldid=1387866756",
+      "season": 1,
+      "episodes": 8,
+      "release_end": "2016-07-15",
+      "in_universe": {
+       "year": 1983,
+       "year_end": null,
+       "label": "November 1983",
+       "confidence": "stated",
+       "quote": "In November 1983, in the fictional town of Hawkins, Indiana, 12-year-old Will Byers goes missing. … The first season, set in 1983",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_1&oldid=1387866756",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "release_date": "2017-10-27",
+      "release_quote": "{{Start date|2017|10|27}} (infobox released; all 9 episodes)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_2&oldid=1387778842",
+      "season": 2,
+      "episodes": 9,
+      "release_end": "2017-10-27",
+      "in_universe": {
+       "year": 1984,
+       "year_end": null,
+       "label": "Fall 1984",
+       "confidence": "stated",
+       "quote": "In the fall of 1984, a year after Will Byers's disappearance and eventual discovery, the town of Hawkins, Indiana, once again find itself targeted by the Upside Down.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_2&oldid=1387778842",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "release_date": "2019-07-04",
+      "release_quote": "The third season … marketed as Stranger Things 3, was released on July 4th, 2019.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_3&oldid=1387778938",
+      "season": 3,
+      "episodes": 8,
+      "release_end": "2019-07-04",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "Summer 1985",
+       "confidence": "stated",
+       "quote": "In the summer of 1985, the popular new Starcourt Mall has caused many of Hawkins' other stores to close. … A year later, around late June 1985, in Hawkins",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_3&oldid=1387778938",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Season 4",
+      "release_date": "2022-05-27",
+      "release_quote": "The first set of seven episodes was released on May 27, 2022, and the second set of two episodes was released on July 1.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_4&oldid=1382900605",
+      "season": 4,
+      "episodes": 9,
+      "release_end": "2022-07-01",
+      "in_universe": {
+       "year": 1986,
+       "year_end": null,
+       "label": "March 1986",
+       "confidence": "stated",
+       "quote": "Set in March 1986, eight months after the events of the third season, the fourth season follows three different plot lines.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_4&oldid=1382900605",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s5",
+      "label": "Season 5",
+      "release_date": "2025-11-26",
+      "release_quote": "The first set of four episodes was released on November 26, 2025, the second set of three episodes was released on December 25, and the finale was released on December 31.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_5&oldid=1388341743",
+      "season": 5,
+      "episodes": 8,
+      "release_end": "2025-12-31",
+      "in_universe": {
+       "year": 1987,
+       "year_end": null,
+       "label": "November 1987 (epilogue c. 1989)",
+       "confidence": "stated",
+       "quote": "Set in November 1987, a year and eight months after the events of the fourth season … 18 months later, life returns to normal; the young adults reunite, Hopper proposes to Joyce, and the party graduates",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_season_5&oldid=1388341743",
+       "precision": "year",
+       "note": "Main action November 1987 (stated). The epilogue is \"18 months later\": 1987 + 18 months = about mid-1989 (inferred, not used for placement)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Infobox: 5 seasons, 42 episodes, first aired 2016-07-15, last aired 2025-12-31. Production companies per infobox: 21 Laps Entertainment, Monkey Massacre Productions (seasons 1–4), Upside Down Pictures (season 5). Season 3 is dated by the premise (summer 1985); the episode summary also says \"around late June 1985\". Season 4 continues past March 1986 (not checked how far).",
+    "revid": 1387422601,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things&oldid=1387422601"
+   },
+   {
+    "id": "stranger-things-tales-from-85",
+    "title": "Stranger Things: Tales from '85",
+    "type": "animated-series",
+    "wiki_article": "Stranger Things: Tales from '85",
+    "continuity": "st-main",
+    "studio_or_developer": "Netflix Animation Studios / Upside Down Pictures / 21 Laps Entertainment / Flying Bark Productions",
+    "publisher": null,
+    "platform": "netflix",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": "2026-04-23",
+      "release_quote": "''Stranger Things: Tales from '85'' premiered on Netflix on April 23, 2026, with the first two episodes premiering early via a limited release in select theaters on April 18. [Series overview: episodes1 = 10]",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_Tales_from_'85&oldid=1388001016",
+      "season": 1,
+      "episodes": 10,
+      "release_end": "2026-04-23",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "January 1985",
+       "confidence": "stated",
+       "quote": "[Stranger Things Wiki] January 10, 1985. Hawkins, Indiana... Snow blankets the town and the horrors of the Upside Down are finally fading. [Wikipedia] The series is set in Hawkins in the winter of 1985, between the events of the second and third seasons of Stranger Things",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Tales_From_%E2%80%9985?oldid=192055",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "release_date": "2026-09-17",
+      "release_quote": "The second season premiered on September 17, 2026. [Series overview: episodes2 = 8]",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_Tales_from_'85&oldid=1388001016",
+      "season": 2,
+      "episodes": 8,
+      "release_end": "2026-09-17",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "February 1985",
+       "confidence": "stated",
+       "quote": "[Stranger Things Wiki, season 2 plot summary] February 11, 1985. Hawkins Silver Mines... The Party resume their regular activities of arcade gaming, HIC missions, and preparing for the upcoming Valentine's Day festivities [Wikipedia, ep. 1] Following the events of the first season",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Tales_From_%E2%80%9985?oldid=192055",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "stranger-things",
+      "kind": "spinoff",
+      "note": "set between seasons 2 and 3"
+     }
+    ],
+    "notes": "Infobox: 2 seasons, 18 episodes. Season 1 episodes all dated 2026-04-23 in the episode table; season 2 episode 1 dated 2026-09-17 (other season 2 episode dates not checked).",
+    "revid": 1388001016,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_Tales_from_'85&oldid=1388001016"
+   },
+   {
+    "id": "stranger-things-the-first-shadow",
+    "title": "Stranger Things: The First Shadow",
+    "type": "stage-play",
+    "wiki_article": "Stranger Things: The First Shadow",
+    "continuity": "st-main",
+    "studio_or_developer": "Sonia Friedman (producer)",
+    "publisher": null,
+    "platform": "stage",
+    "platforms": [],
+    "units": [
+     {
+      "key": "show",
+      "label": "Stage play",
+      "release_date": "2023-12-14",
+      "release_quote": "premiere_date = {{start date|2023|12|14}} … The production … previewed on November 17, 2023, and officially opened on December 14 at the Phoenix Theatre in London's West End. The play began a run on Broadway at the Marquis Theatre, New York City, on April 22, 2025.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_The_First_Shadow&oldid=1387416456",
+      "in_universe": {
+       "year": 1959,
+       "year_end": null,
+       "label": "1959 (prologue 1943; coda 1963)",
+       "confidence": "stated",
+       "quote": "In 1959, the Creel family – consisting of Victor, his wife Virginia, and their children: older son, Henry, and younger daughter, Alice – move to a new home in Hawkins, Indiana. … [Prologue] In 1943, the United States holds secret experiments involving the USS Eldridge … In 1963, Joyce and Jim bid farewell to each other",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_The_First_Shadow&oldid=1387416456",
+       "precision": "year",
+       "note": "Main story 1959. The epilogue is \"Some years later\" at Hawkins Lab with Henry meeting Eleven (no year given)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "stranger-things",
+      "kind": "spinoff",
+      "note": "canon prequel to the series"
+     }
+    ],
+    "notes": "Written by Kate Trefry from a story by the Duffer Brothers, Jack Thorne and Trefry. Date is the West End official opening; previews began November 17, 2023. Both the West End and Broadway productions announced closing dates on June 9, 2026.",
+    "revid": 1387416456,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things:_The_First_Shadow&oldid=1387416456"
+   },
+   {
+    "id": "other-worlds-a-stranger-things-adventure",
+    "title": "Other Worlds: A Stranger Things Adventure",
+    "type": "series",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-main",
+    "studio_or_developer": null,
+    "publisher": null,
+    "platform": "netflix",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": null,
+      "release_quote": "The live-action spin-off, Other Worlds: A Stranger Things Adventure, was ordered by Netflix in November 2026. … Other Worlds is scheduled for release in 2028.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "season": 1,
+      "in_universe": {
+       "year": 1950,
+       "year_end": 1959,
+       "label": "1950s (before The First Shadow)",
+       "confidence": "inferred",
+       "quote": "it is set in the fictional town of Marion, Nevada, in the 1950s, and acts as a prequel to the stage play Stranger Things: The First Shadow.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "range",
+       "note": "Decade only; prequel to the 1959 play, so placed first."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "stranger-things-the-first-shadow",
+      "kind": "spinoff",
+      "note": "prequel to the play"
+     }
+    ],
+    "notes": "Announced; release 2028 (no exact date). Created by the Duffers and Kate Trefry (showrunner). No article of its own.",
+    "revid": 1387702195,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+   },
+   {
+    "id": "st-suspicious-minds",
+    "title": "Stranger Things: Suspicious Minds",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Gwenda Bond",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2019-02-05",
+      "release_quote": "The novel was released on February 5, 2019.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1969,
+       "year_end": null,
+       "label": "1969 (into early 1970)",
+       "confidence": "stated",
+       "quote": "[Wikipedia] A prequel novel set in 1969, focusing on Eleven's mother Terry Ives and her experiences with Dr. Brenner at the Hawkins National Laboratory. [Stranger Things Wiki] It's the summer of 1969 … Now, it was the beginning of 1970",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not checked (left null).",
+    "revid": 177300,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Suspicious_Minds?oldid=177300"
+   },
+   {
+    "id": "st-darkness-on-the-edge-of-town",
+    "title": "Stranger Things: Darkness on the Edge of Town",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Adam Christopher",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2019-05-28",
+      "release_quote": "Published on May 28, 2019, this novel follows Chief Hopper as he recounts his 1977 New York past to Eleven",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1977,
+       "year_end": null,
+       "label": "Summer 1977 (framed at Christmas 1984)",
+       "confidence": "stated",
+       "quote": "[Wikipedia] this novel follows Chief Hopper as he recounts his 1977 New York past to Eleven [Stranger Things Wiki] Christmas, Hawkins, 1984 … Summer, New York City, 1977",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Darkness_on_the_Edge_of_Town?oldid=190770",
+       "precision": "year",
+       "note": "Placed by the 1977 story; the frame is Christmas 1984 (after season 2)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not checked (left null).",
+    "revid": 190770,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Darkness_on_the_Edge_of_Town?oldid=190770"
+   },
+   {
+    "id": "st-comic-2018",
+    "title": "Stranger Things (Dark Horse miniseries)",
+    "type": "comic",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Jody Houser",
+    "publisher": "Dark Horse Comics",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Comic",
+      "release_date": "2018-09-26",
+      "release_quote": "The first issue was released on September 26, 2018.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1983,
+       "year_end": null,
+       "label": "November 1983 (during season 1)",
+       "confidence": "inferred",
+       "quote": "Set during the events of the first season, the story follows Will Byers' experiences while trapped in the Upside Down.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "year",
+       "note": "Season 1 is November 1983 (\"In November 1983, in the fictional town of Hawkins, Indiana, 12-year-old Will Byers goes missing\", season 1 article), so 1983."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Four issues; art by Stefano Martino.",
+    "revid": 1387702195,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+   },
+   {
+    "id": "st-the-game-master",
+    "title": "Stranger Things: The Game Master",
+    "type": "one-shot",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Jody Houser",
+    "publisher": "Dark Horse Comics",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Comic",
+      "release_date": "2019-05-04",
+      "release_quote": "On May 4, 2019, Dark Horse Comics released a special Stranger Things story titled The Game Master as part of Free Comic Book Day.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "a few days after season 1",
+       "confidence": "inferred",
+       "quote": "the story is set a few days after the events of the first season.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "relative",
+       "note": "Relative placement only; year not given."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "In the Dark Horse FCBD 2019 General issue.",
+    "revid": 1387702195,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+   },
+   {
+    "id": "st-zombie-boys",
+    "title": "Stranger Things: Zombie Boys",
+    "type": "graphic-novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Greg Pak",
+    "publisher": "Dark Horse Comics",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Comic",
+      "release_date": "2020-02-19",
+      "release_quote": "An original graphic novel titled Stranger Things: Zombie Boys was released on February 19, 2020.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "shortly after season 1",
+       "confidence": "inferred",
+       "quote": "the 72-page story is set shortly after the events of the first season.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "relative",
+       "note": "Relative placement only; year not given."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1387702195,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+   },
+   {
+    "id": "st-flight-of-icarus",
+    "title": "Stranger Things: Flight of Icarus",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Caitlin Schneiderhan",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2023-10-31",
+      "release_quote": "Published on October 31, 2023, this novel depicts Eddie Munson's backstory prior to his arrival in Hawkins.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1984,
+       "year_end": null,
+       "label": "1984",
+       "confidence": "stated",
+       "quote": "[Stranger Things Wiki] the novel is set two years prior to the events of season 4 … Eddie can feel it: 1984 is going to be his year",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Flight_of_Icarus?oldid=182881",
+       "precision": "year",
+       "note": "Season 4 is 1986, so \"two years prior\" agrees. Month not given; its order against Rebel Robin and Runaway Max (also 1984) is a default."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not checked (left null).",
+    "revid": 182881,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Flight_of_Icarus?oldid=182881"
+   },
+   {
+    "id": "st-rebel-robin",
+    "title": "Stranger Things: Rebel Robin",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "A. R. Capetta",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2021-06-29",
+      "release_quote": "Published on June 29, 2021, this novel details Robin Buckley's coming-of-age … prior to the events of the third season.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1984,
+       "year_end": 1985,
+       "label": "June 1984 – June 1985",
+       "confidence": "stated",
+       "quote": "[Stranger Things Wiki] it is a prequel novel to the third season … The year was 1984, on June 8th, Robin Buckley was heading for the Hawkins High senior prom … On June 7th, 1985, Robin was on her first day of training at Scoops Ahoy",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Rebel_Robin?oldid=177316",
+       "precision": "range"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not checked (left null).",
+    "revid": 177316,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Rebel_Robin?oldid=177316"
+   },
+   {
+    "id": "st-runaway-max",
+    "title": "Stranger Things: Runaway Max",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Brenna Yovanoff",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2019-06-04",
+      "release_quote": "Published on June 4, 2019, this young-adult novel details Max Mayfield's life in San Diego, California before her family's move to Hawkins in 1984.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1984,
+       "year_end": null,
+       "label": "Fall 1984 (during season 2, with flashbacks)",
+       "confidence": "inferred",
+       "quote": "[Stranger Things Wiki] the novel alternates between Max Mayfield's perspective during the events of season 2 and her flashbacks to her life before her arrival in Hawkins, Indiana [Wikipedia] before her family's move to Hawkins in 1984",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Runaway_Max?oldid=191223",
+       "precision": "year",
+       "note": "Present-day thread is season 2 (\"In the fall of 1984\", season 2 article), so 1984; flashbacks are earlier."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not checked (left null).",
+    "revid": 191223,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Runaway_Max?oldid=191223"
+   },
+   {
+    "id": "st-the-bully",
+    "title": "Stranger Things: The Bully",
+    "type": "graphic-novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Greg Pak",
+    "publisher": "Dark Horse Comics",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Comic",
+      "release_date": "2020-10-13",
+      "release_quote": "A second original graphic novel, Stranger Things: The Bully, was released on October 13, 2020.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1984,
+       "year_end": null,
+       "label": "Fall 1984 (during season 2)",
+       "confidence": "inferred",
+       "quote": "the story follows Troy and James during the events of the second season",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "year",
+       "note": "Season 2 is \"the fall of 1984\" (season 2 article), so 1984."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1387702195,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+   },
+   {
+    "id": "st-starcourt-mall-escape",
+    "title": "Stranger Things: Starcourt Mall Escape",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Jennifer Brody",
+    "publisher": "Penguin Random House",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2025-11-04",
+      "release_quote": "[Stranger Things Wiki] It was released on November 4, 2025.",
+      "release_source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Starcourt_Mall_Escape?oldid=191222",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "Summer 1985 (during season 3)",
+       "confidence": "stated",
+       "quote": "[Stranger Things Wiki] it focuses on Eleven, and is set during the events of season 3 … in Hawkins in the summer of 1985, there is only one place to go: the all-new Starcourt Mall",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Starcourt_Mall_Escape?oldid=191222",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia gives only the year (2025); the exact date is from the Stranger Things Wiki infobox.",
+    "revid": 191222,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Starcourt_Mall_Escape?oldid=191222"
+   },
+   {
+    "id": "st-lucas-on-the-line",
+    "title": "Stranger Things: Lucas on the Line",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Suyi Davies Okungbowa",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2022-07-26",
+      "release_quote": "Published on July 26, 2022, this novel is set after the third season and told from Lucas Sinclair's viewpoint",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1985,
+       "year_end": 1986,
+       "label": "August 1985 – March 1986",
+       "confidence": "stated",
+       "quote": "[Stranger Things Wiki] the novel focuses on Lucas Sinclair's perspective after the events of season 3 as well as parts of season 4 … The day was Monday, August 26th in 1985 … Three days into 1986",
+       "source": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Lucas_on_the_Line?oldid=180197",
+       "precision": "range"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not checked (left null).",
+    "revid": 180197,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_Lucas_on_the_Line?oldid=180197"
+   },
+   {
+    "id": "st-the-dustin-experiment",
+    "title": "Stranger Things: The Dustin Experiment",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "J. L. D'Amato",
+    "publisher": "Random House",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2024-10-29",
+      "release_quote": "Published on October 29, 2024, this novel follows Dustin Henderson in the fall of 1985",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "Fall 1985",
+       "confidence": "stated",
+       "quote": "this novel follows Dustin Henderson in the fall of 1985 (between the events of the third and fourth seasons). [Stranger Things Wiki] It was Friday, August 30 in 1985",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 185201,
+    "wiki_url": "https://strangerthings.fandom.com/wiki/Stranger_Things:_The_Dustin_Experiment?oldid=185201"
+   },
+   {
+    "id": "st-one-way-or-another",
+    "title": "Stranger Things: One Way or Another: A Nancy Wheeler Mystery",
+    "type": "novel",
+    "wiki_article": "Stranger Things (franchise)",
+    "continuity": "st-books",
+    "studio_or_developer": "Caitlin Schneiderhan",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2025-12-02",
+      "release_quote": "Published on December 2, 2025, this novel is set two months after the events of the fourth season",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+      "in_universe": {
+       "year": 1986,
+       "year_end": null,
+       "label": "c. May 1986",
+       "confidence": "inferred",
+       "quote": "this novel is set two months after the events of the fourth season, focusing on Nancy and Robin investigating corruption in Hawkins.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195",
+       "precision": "year",
+       "note": "Season 4 is \"Set in March 1986\" (season 4 article); two months after its events is 1986. The exact month depends on how long season 4 runs, so only the year is used."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "No Stranger Things Wiki page found under this title; publisher not checked.",
+    "revid": 1387702195,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_Things_(franchise)&oldid=1387702195"
+   }
+  ]
+ },
+ "_ranks": {
+  "stranger-things": [
+   "other-worlds-a-stranger-things-adventure:s1",
+   "stranger-things-the-first-shadow:show",
+   "stranger-things:s1",
+   "stranger-things:s2",
+   "stranger-things-tales-from-85:s1",
+   "stranger-things-tales-from-85:s2",
+   "stranger-things:s3",
+   "stranger-things:s4",
+   "stranger-things:s5",
+   "st-suspicious-minds:book",
+   "st-darkness-on-the-edge-of-town:book",
+   "st-comic-2018:comic",
+   "st-the-game-master:comic",
+   "st-zombie-boys:comic",
+   "st-flight-of-icarus:book",
+   "st-rebel-robin:book",
+   "st-runaway-max:book",
+   "st-the-bully:comic",
+   "st-starcourt-mall-escape:book",
+   "st-lucas-on-the-line:book",
+   "st-the-dustin-experiment:book",
+   "st-one-way-or-another:book"
+  ]
+ },
+ "_meta": {
+  "stranger-things": {
+   "name": "Stranger Things",
+   "short_name": "Stranger Things",
+   "description": "The Duffer Brothers' Netflix series set in 1980s Hawkins, Indiana, with the animated Tales from '85, the canon stage prequel The First Shadow (1959), an announced 1950s prequel series, and tie-in novels and comics.",
+   "category": "Science fiction",
+   "accent": [
+    "#E50914",
+    "#1B1F3B"
+   ],
+   "default_continuity": "st-main",
+   "why_continuities": "The series, Tales from '85 and The First Shadow share one continuity: Wikipedia says \"the Duffer Brothers confirmed that the play is canon to the original series, with the series finale referencing events of the play\" and that Tales from '85 \"takes place between the events of the second and third seasons\". Other Worlds \"acts as a prequel to the stage play\". Novels and comics are a separate continuity because the Stranger Things Wiki's canon policy says \"details from much of the expanded media are in conflict with what the main series presents\" and ranks \"comics, novels, video games\" in its lowest tier. Only tie-ins whose placement Wikipedia or the Stranger Things Wiki gives are included (Hawkins Horrors, Six, Into the Fire, Science Camp, Halloween in Hawkins, Erica the Great and others are left out)."
+  }
+ }
+}

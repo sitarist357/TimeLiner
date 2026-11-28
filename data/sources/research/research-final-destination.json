@@ -1,0 +1,613 @@
+{
+ "final-destination": {
+  "continuities": [
+   {
+    "id": "fd-films",
+    "name": "Final Destination (films)",
+    "description": "The seven-film series (six released, a seventh scheduled for 2028). Dated with the real-world calendar; Final Destination 5 is a prequel that ends at the Flight 180 explosion.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "In the films, the premonition of the Sky View Tower collapse depicted in the opening scene of Final Destination Bloodlines is the earliest event, taking place in 1969. The North Bay Bridge collapse from Final Destination 5 occurs next, leading directly into the Flight 180 explosion from Final Destination, as both films take place in 1999. The Route 23 pileup from Final Destination 2 is the next event, taking place in 2000. This is followed by the Devil's Flight roller coaster derailment and the Train 081 derailment from Final Destination 3 in 2005, and then the McKinley Speedway crash and the premonition of the Tagert Theatres 13 explosion from The Final Destination in 2009. The central narrative of Final Destination Bloodlines depicted the most recent events in 2024.",
+    "source": [
+     "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+     "https://en.wikipedia.org/w/index.php?title=Final_Destination&oldid=1388508671"
+    ]
+   },
+   {
+    "id": "fd-books",
+    "name": "Final Destination (novels and comics)",
+    "description": "Black Flame tie-in novels (2005–2006) with original stories, and the Zenescope comics (2006). Kept apart from the films: no source calls them film canon, and the Final Destination Wiki dates them separately and loosely.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[Wikipedia] Throughout 2005, publishing company Black Flame released a series of Final Destination books which faithfully follow the premise of the films … Their first five novels all featured original stories … [Final Destination Wiki, Timeline] In the novels and comics, the dates of their respective events are often not accurately identified.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Destination&oldid=1388508671",
+     "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "final-destination-5",
+    "title": "Final Destination 5",
+    "type": "film",
+    "wiki_article": "Final Destination 5",
+    "continuity": "fd-films",
+    "studio_or_developer": "New Line Cinema / Practical Pictures / Zide/Perry Productions",
+    "publisher": "Warner Bros. Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2011-08-12",
+      "release_quote": "{{Film date|2011|08|04|Fantasia|2011|08|12|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Destination_5&oldid=1388131547",
+      "in_universe": {
+       "year": 1999,
+       "year_end": null,
+       "label": "1999 (ends at the Flight 180 explosion)",
+       "confidence": "disputed",
+       "quote": "[Final Destination Wiki, Timeline] The North Bay Bridge collapse from Final Destination 5 occurs next, leading directly into the Flight 180 explosion from Final Destination, as both films take place in 1999. … [footnote] There is a notable discrepancy in the franchise, as the original Final Destination movie is shown to have taken place in 1999, while the fifth movie in the franchise moves the timeline forward to 2000. [Wikipedia] According to Heisserer, Final Destination 5 was always meant to be a prequel, set before the first film",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Prequel, stated by Wikipedia and the Final Destination Wiki. The wiki dates it 1999 but notes the film itself moves the Flight 180 date to 2000 (its Flight 180 page: \"the year is changed to 2000 in later sequels … a continuity error\"). 1999 is used so it stays before the first film. Wikipedia's article has the uncited category \"Films set in 1999\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-destination-2000",
+      "kind": "continues",
+      "note": "prequel ending at the Flight 180 explosion"
+     }
+    ],
+    "notes": "Premiered at Fantasia on August 4, 2011; US release August 12, 2011.",
+    "revid": 1388131547,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Destination_5&oldid=1388131547"
+   },
+   {
+    "id": "final-destination-2000",
+    "title": "Final Destination",
+    "type": "film",
+    "wiki_article": "Final Destination (film)",
+    "continuity": "fd-films",
+    "studio_or_developer": "Zide/Perry Productions / Hard Eight Pictures",
+    "publisher": "New Line Cinema",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2000-03-17",
+      "release_quote": "{{film date|2000|3|17}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Destination_(film)&oldid=1388131426",
+      "in_universe": {
+       "year": 1999,
+       "year_end": null,
+       "label": "May 1999",
+       "confidence": "stated",
+       "quote": "[Final Destination Wiki, Final Destination] In May 1999, high school student Alex Browning is going on a field trip to Paris … [Volée Airlines Flight 180] exploded shortly after takeoff from John F. Kennedy Airport on May 13, 1999",
+       "source": "https://finaldestination.fandom.com/wiki/Final_Destination?oldid=121607",
+       "precision": "year",
+       "note": "The Flight 180 page also says: \"In Final Destination, the Flight 180 crash was explicitly shown to have taken place in 1999. However, the year is changed to 2000 in later sequels.\" Wikipedia category: \"Films set in 1999\"."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1388131426,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Destination_(film)&oldid=1388131426"
+   },
+   {
+    "id": "final-destination-2",
+    "title": "Final Destination 2",
+    "type": "film",
+    "wiki_article": "Final Destination 2",
+    "continuity": "fd-films",
+    "studio_or_developer": "Zide/Perry Productions",
+    "publisher": "New Line Cinema",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2003-01-31",
+      "release_quote": "{{Film date|2003|1|31}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Destination_2&oldid=1388131642",
+      "in_universe": {
+       "year": 2000,
+       "year_end": null,
+       "label": "May 2000",
+       "confidence": "stated",
+       "quote": "[Final Destination Wiki] In May 2000, one year after the explosion of Flight 180, Kimberly Corman is going on a vacation to Daytona Beach for spring break … [Wikipedia] One year after the explosion of Flight 180, college student Kimberly Corman is heading to Daytona Beach, Florida, for spring break",
+       "source": "https://finaldestination.fandom.com/wiki/Final_Destination_2?oldid=121608",
+       "precision": "year",
+       "note": "Wikipedia category: \"Films set in 2000\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-destination-2000",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1388131642,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Destination_2&oldid=1388131642"
+   },
+   {
+    "id": "final-destination-3",
+    "title": "Final Destination 3",
+    "type": "film",
+    "wiki_article": "Final Destination 3",
+    "continuity": "fd-films",
+    "studio_or_developer": "Hard Eight Pictures / Practical Pictures / Matinee Pictures / Zide/Perry Productions",
+    "publisher": "New Line Cinema",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2006-02-10",
+      "release_quote": "{{Film date|2006|2|2|Grauman's Chinese Theatre|2006|2|10|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Destination_3&oldid=1386669565",
+      "in_universe": {
+       "year": 2005,
+       "year_end": null,
+       "label": "May 2005",
+       "confidence": "stated",
+       "quote": "[Final Destination Wiki] In May 2005, six years after the Flight 180 explosion and five years after the Route 23 pileup, teenager Wendy Christensen and her friends go to McKinley Park for Grad Night … [Wikipedia] takes place six years after the first film",
+       "source": "https://finaldestination.fandom.com/wiki/Final_Destination_3?oldid=130892",
+       "precision": "year",
+       "note": "Wikipedia category: \"Films set in 2005\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-destination-2",
+      "kind": "sequel",
+      "note": "standalone sequel"
+     }
+    ],
+    "notes": "Premiered at Grauman's Chinese Theatre February 2, 2006; US release February 10, 2006.",
+    "revid": 1386669565,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Destination_3&oldid=1386669565"
+   },
+   {
+    "id": "the-final-destination",
+    "title": "The Final Destination",
+    "type": "film",
+    "wiki_article": "The Final Destination",
+    "continuity": "fd-films",
+    "studio_or_developer": "New Line Cinema / Practical Pictures / Zide/Perry Productions",
+    "publisher": "Warner Bros. Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2009-08-28",
+      "release_quote": "''The Final Destination'' was theatrically released on August 28, 2009, by Warner Bros. Pictures and New Line Cinema.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Final_Destination&oldid=1388484799",
+      "in_universe": {
+       "year": 2009,
+       "year_end": null,
+       "label": "January 2009",
+       "confidence": "stated",
+       "quote": "[Final Destination Wiki] In January 2009, nine years after the explosion of Flight 180, eight years after the Route 23 pileup and four years after the Devil's Flight rollercoaster derailment, college student Nick O'Bannon has a premonition",
+       "source": "https://finaldestination.fandom.com/wiki/The_Final_Destination?oldid=126241",
+       "precision": "year",
+       "note": "Wikipedia category: \"Films set in 2009\". Fandom's \"nine years after\" Flight 180 matches the 2000 dating in the sequels, not 1999 (another trace of the same discrepancy)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-destination-3",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1388484799,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Final_Destination&oldid=1388484799"
+   },
+   {
+    "id": "final-destination-bloodlines",
+    "title": "Final Destination Bloodlines",
+    "type": "film",
+    "wiki_article": "Final Destination Bloodlines",
+    "continuity": "fd-films",
+    "studio_or_developer": "New Line Cinema / Practical Pictures / Freshman Year / Fireside Films",
+    "publisher": "Warner Bros. Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2025-05-16",
+      "release_quote": "''Final Destination Bloodlines'' was released in the United States on May 16, 2025, by Warner Bros. Pictures.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Destination_Bloodlines&oldid=1387992390",
+      "in_universe": {
+       "year": 2024,
+       "year_end": null,
+       "label": "2024 (prologue: May 1969)",
+       "confidence": "stated",
+       "quote": "[Wikipedia] In 1969, Iris Campbell and her boyfriend Paul attend the grand opening of the Sky View, an observation tower restaurant. … Fifty-five years later, Iris and Paul's granddaughter, college student Stefani Reyes, is plagued by recurring nightmares … [Final Destination Wiki] In early-mid 2024, fifty-five years after The Sky View grand opening, twenty-five years after the collapse of the North Bay Bridge and the explosion of Flight 180",
+       "source": "https://finaldestination.fandom.com/wiki/Final_Destination_Bloodlines?oldid=137711",
+       "precision": "year",
+       "note": "Main story 2024 (Fandom states it; Wikipedia gives 1969 + 55 = 2024). The prologue is 1969 (Wikipedia plot; Fandom \"In May 1969\"), not 1968. Wikipedia categories: \"Films set in 1969\", \"Films set in 2024\". Placed by its main story, so after The Final Destination."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-final-destination",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Also known as Final Destination 6.",
+    "revid": 1387992390,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Destination_Bloodlines&oldid=1387992390"
+   },
+   {
+    "id": "final-destination-7",
+    "title": "Final Destination 7",
+    "type": "film",
+    "wiki_article": "Final Destination Bloodlines",
+    "continuity": "fd-films",
+    "studio_or_developer": "New Line Cinema",
+    "publisher": "Warner Bros. Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2028-05-12",
+      "release_quote": "On April 14, 2026, Warner Bros. revealed that the seventh film was scheduled to be released on May 12, 2028.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Destination_Bloodlines&oldid=1387992390",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after Bloodlines (not stated)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Destination&oldid=1388508671",
+       "precision": "relative",
+       "note": "Upcoming; no setting announced. Directed by Michiel Blanchart, written by Lori Evans Taylor (franchise article). Placed last by default."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-destination-bloodlines",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Working title; no article of its own. Franchise article: \"In October 2025, it was announced that Michiel Blanchart would direct the seventh installment.\"",
+    "revid": 1387992390,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Destination_Bloodlines&oldid=1387992390"
+   },
+   {
+    "id": "fd-death-of-the-senses",
+    "title": "Final Destination: Death of the Senses",
+    "type": "novel",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Andy McDermott",
+    "publisher": "Black Flame",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2006-08-01",
+      "release_quote": "date = August 1, 2006 … released and then pulled by Black Flame in 2006",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Death_of_the_Senses?oldid=137264",
+      "in_universe": {
+       "year": 2003,
+       "year_end": null,
+       "label": "2003",
+       "confidence": "inferred",
+       "quote": "[Timeline] the premonition of John Doe's murder spree from Final Destination: Death of the Senses took place in 2003 … [novel page] The novel takes place over four years after the first film.",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book. Arithmetic: first film 1999 + 4 = 2003."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Recalled after a printing error. Set in New York.",
+    "revid": 137264,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Death_of_the_Senses?oldid=137264"
+   },
+   {
+    "id": "fd-dead-reckoning",
+    "title": "Final Destination: Dead Reckoning",
+    "type": "novel",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Natasha Rhodes",
+    "publisher": "Black Flame",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2005-03-15",
+      "release_quote": "date = March 15, 2005",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Dead_Reckoning?oldid=126358",
+      "in_universe": {
+       "year": 2004,
+       "year_end": null,
+       "label": "June 2004",
+       "confidence": "inferred",
+       "quote": "[Timeline] the Club Kitty collapse from Final Destination: Dead Reckoning took place in 2004 … June 11: Jessica Golden has a premonition of the Club Kitty collapse",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "First Black Flame novel; Los Angeles.",
+    "revid": 126358,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Dead_Reckoning?oldid=126358"
+   },
+   {
+    "id": "fd-destination-zero",
+    "title": "Final Destination: Destination Zero",
+    "type": "novel",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "David McIntee",
+    "publisher": "Black Flame",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2005-03-15",
+      "release_quote": "date = March 15, 2005",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Destination_Zero?oldid=135457",
+      "in_universe": {
+       "year": 2005,
+       "year_end": null,
+       "label": "2005 (prologue: 1888)",
+       "confidence": "inferred",
+       "quote": "[Timeline] the Mornington Crescent explosion from Final Destination: Destination Zero took place in 1888 … the South Hill Metroline bombing from Final Destination: Destination Zero … all took place in 2005",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book. Its 1888 storyline is a second thread, not the main setting."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Second Black Flame novel; two storylines (1888 London and 2005 Los Angeles).",
+    "revid": 135457,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Destination_Zero?oldid=135457"
+   },
+   {
+    "id": "fd-end-of-the-line",
+    "title": "Final Destination: End of the Line",
+    "type": "novel",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Rebecca Levene",
+    "publisher": "Black Flame",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2005-06-07",
+      "release_quote": "date = June 7, 2005",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_End_of_the_Line?oldid=131522",
+      "in_universe": {
+       "year": 2005,
+       "year_end": null,
+       "label": "2005",
+       "confidence": "inferred",
+       "quote": "[Timeline] … and the 34th Street train collision from Final Destination: End of the Line all took place in 2005",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "New York subway crash.",
+    "revid": 131522,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_End_of_the_Line?oldid=131522"
+   },
+   {
+    "id": "fd-dead-mans-hand",
+    "title": "Final Destination: Dead Man's Hand",
+    "type": "novel",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Steven A. Roman",
+    "publisher": "Black Flame",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2005-09-13",
+      "release_quote": "date = September 13, 2005",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Dead_Man's_Hand?oldid=130337",
+      "in_universe": {
+       "year": 2005,
+       "year_end": null,
+       "label": "2005",
+       "confidence": "inferred",
+       "quote": "[Timeline] … the Merlin's Tower elevator collapse from Final Destination: Dead Man's Hand … all took place in 2005",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Las Vegas.",
+    "revid": 130337,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Dead_Man's_Hand?oldid=130337"
+   },
+   {
+    "id": "fd-looks-could-kill",
+    "title": "Final Destination: Looks Could Kill",
+    "type": "novel",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Nancy A. Collins",
+    "publisher": "Black Flame",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2005-11-29",
+      "release_quote": "date = November 29, 2005",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Looks_Could_Kill?oldid=131111",
+      "in_universe": {
+       "year": 2005,
+       "year_end": null,
+       "label": "May 2005",
+       "confidence": "inferred",
+       "quote": "[Timeline] … the Coral Clipper sinking from Final Destination: Looks Could Kill … all took place in 2005 … May 13: Stephanie Pulaski has a premonition that the yacht on which she and her friends were would explode and sink.",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "New York. Order among the four 2005 novels follows publication, except where the Timeline gives a month.",
+    "revid": 131111,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Looks_Could_Kill?oldid=131111"
+   },
+   {
+    "id": "fd-spring-break",
+    "title": "Final Destination: Spring Break",
+    "type": "comic",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Mike Kalvoda",
+    "publisher": "Zenescope Entertainment",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Comic",
+      "release_date": null,
+      "release_quote": "[Final Destination Wiki] a five-issue comic book miniseries published by Zenescope Entertainment in 2006 … re-released in trade paperback format in 2007",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Spring_Break?oldid=117280",
+      "in_universe": {
+       "year": 2006,
+       "year_end": null,
+       "label": "2006",
+       "confidence": "inferred",
+       "quote": "[Timeline] the Hotel Grand Tzolk'in explosion from Final Destination: Spring Break took place in 2006",
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "year",
+       "note": "Final Destination Wiki (Timeline) dates it; the same page says book and comic dates \"are often not accurately identified\", so this is the wiki's own derivation, not a date printed in the book."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Release year 2006 only (no exact date found), so release_date is null. Five issues, Cancún.",
+    "revid": 117280,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Spring_Break?oldid=117280"
+   },
+   {
+    "id": "fd-sacrifice",
+    "title": "Final Destination: Sacrifice",
+    "type": "one-shot",
+    "wiki_article": "Final Destination",
+    "continuity": "fd-books",
+    "studio_or_developer": "Ralph Tedesco / Joe Brusha",
+    "publisher": "Zenescope Entertainment",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Comic",
+      "release_date": null,
+      "release_quote": "[Final Destination Wiki] a one-shot mini-comic released by Zenescope Entertainment in 2006, coming packaged with select DVDs of Final Destination 3 sold at Circuit City.",
+      "release_source": "https://finaldestination.fandom.com/wiki/Final_Destination:_Sacrifice?oldid=118391",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "undated",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://finaldestination.fandom.com/wiki/Timeline?oldid=138012",
+       "precision": "relative",
+       "note": "Final Destination Wiki (Timeline): \"The dates of the Bus Terminal pileup, the Factory explosion, and the Gas I-80 explosion from Final Destination: Sacrifice are currently unknown.\" Placed last by default."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Release year 2006 only; release_date null.",
+    "revid": 118391,
+    "wiki_url": "https://finaldestination.fandom.com/wiki/Final_Destination:_Sacrifice?oldid=118391"
+   }
+  ]
+ },
+ "_ranks": {
+  "final-destination": [
+   "final-destination-5:film",
+   "final-destination-2000:film",
+   "final-destination-2:film",
+   "final-destination-3:film",
+   "the-final-destination:film",
+   "final-destination-bloodlines:film",
+   "final-destination-7:film",
+   "fd-death-of-the-senses:book",
+   "fd-dead-reckoning:book",
+   "fd-destination-zero:book",
+   "fd-end-of-the-line:book",
+   "fd-looks-could-kill:book",
+   "fd-dead-mans-hand:book",
+   "fd-spring-break:comic",
+   "fd-sacrifice:comic"
+  ]
+ },
+ "_meta": {
+  "final-destination": {
+   "name": "Final Destination",
+   "short_name": "Final Destination",
+   "description": "New Line Cinema's supernatural horror series in which survivors of a foreseen disaster are hunted by Death: seven films (one upcoming), plus Black Flame tie-in novels and Zenescope comics.",
+   "category": "Horror",
+   "accent": [
+    "#C1121F",
+    "#2B2D42"
+   ],
+   "default_continuity": "fd-films",
+   "why_continuities": "Films form one continuity dated with real years from the Final Destination Wiki Timeline (\"both films take place in 1999 … Final Destination 2 … in 2000 … Final Destination 3 in 2005 … The Final Destination in 2009 … Bloodlines … in 2024\"), with Wikipedia plot text and categories agreeing. The Black Flame novels and Zenescope comics are a separate continuity: Wikipedia calls them books that \"faithfully follow the premise of the films\" with \"original stories\" (not canon), and the wiki's Timeline treats them apart (\"In the novels and comics, the dates of their respective events are often not accurately identified\"). The novelizations of the first three films (January 2006) are not included as units."
+  }
+ }
+}

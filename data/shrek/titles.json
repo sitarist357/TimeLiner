@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "donkey-film",
+    "title": "Donkey",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "upcoming",
+    "external_ids": {
+      "enwiki": "Shrek (franchise)",
+      "wikidata": "Q1203222",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_(franchise)",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_(franchise)&oldid=1388305330"
+    ],
+    "notes": "No standalone Wikipedia article yet; data from the franchise article. Upcoming (2028). Directed by Charlie Bean. Distributor not stated in the source (publisher left null).",
+    "units": [
+      {
+        "id": "donkey-film",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Shrek",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The story was revealed to be taking place before the first Shrek film. Upcoming spin-off with no article of its own. Sources say only \"before the first Shrek film\", so its position relative to the Puss in Boots prequels is not stated (placed first by default).",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2028-06-30",
+          "end_date": null,
+          "year": 2028,
+          "note": "Wikipedia: In June 2026, the film was officially titled Donkey and was announced to be releasing on June 30, 2028."
+        },
+        "status": "upcoming",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_(franchise)",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_(franchise)&oldid=1388305330"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2001",
+        "kind": "spinoff",
+        "note": "prequel spin-off about Donkey"
+      }
+    ],
+    "credits": [
+      {
+        "role": "producer",
+        "name": "DreamWorks Animation",
+        "qid": "Q500088",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "the-adventures-of-puss-in-boots",
+    "title": "The Adventures of Puss in Boots",
+    "sort_title": "Adventures of Puss in Boots",
+    "type": "animated-series",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation-television",
+    "label": null,
+    "platform_or_network": "netflix",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Adventures of Puss in Boots",
+      "wikidata": "Q18786436",
+      "tmdb": "61886",
+      "imdb": "tt3807034"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+      "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+    ],
+    "notes": "78 episodes over six seasons (infobox: first_aired 2015-01-16, last_aired 2018-01-26). Season 1 was released in three parts (Jan 16, May 8, Sep 28, 2015). The 2017 interactive special Puss in Book: Trapped in an Epic Tale (released 2017-06-20) belongs to this series and is not a separate unit. Puss is voiced by Eric Bauza here, not Antonio Banderas.",
+    "units": [
+      {
+        "id": "the-adventures-of-puss-in-boots-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 15,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Puss in Boots (2011)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series is set before the events of Puss in Boots (2011) Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-01-16",
+          "end_date": "2015-09-28",
+          "year": 2015,
+          "note": "Wikipedia: Series overview: season 1, 15 episodes, released 2015-01-16 (parts 1A/1B/1C: 2015-01-16, 2015-05-08, 2015-09-28)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+          "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-adventures-of-puss-in-boots-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 11,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Puss in Boots (2011)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series is set before the events of Puss in Boots (2011) Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-12-11",
+          "end_date": "2015-12-11",
+          "year": 2015,
+          "note": "Wikipedia: Series overview: season 2, 11 episodes, released 2015-12-11"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+          "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-adventures-of-puss-in-boots-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Puss in Boots (2011)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series is set before the events of Puss in Boots (2011) Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-07-15",
+          "end_date": "2016-07-15",
+          "year": 2016,
+          "note": "Wikipedia: Series overview: season 3, 13 episodes, released 2016-07-15"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+          "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-adventures-of-puss-in-boots-s4",
+        "label": "Season 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Puss in Boots (2011)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series is set before the events of Puss in Boots (2011) Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-12-16",
+          "end_date": "2016-12-16",
+          "year": 2016,
+          "note": "Wikipedia: Series overview: season 4, 13 episodes, released 2016-12-16"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+          "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-adventures-of-puss-in-boots-s5",
+        "label": "Season 5",
+        "season": 5,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Puss in Boots (2011)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series is set before the events of Puss in Boots (2011) Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-07-28",
+          "end_date": "2017-07-28",
+          "year": 2017,
+          "note": "Wikipedia: Series overview: season 5, 13 episodes, released 2017-07-28"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "5"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+          "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-adventures-of-puss-in-boots-s6",
+        "label": "Season 6",
+        "season": 6,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Puss in Boots (2011)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series is set before the events of Puss in Boots (2011) Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-01-26",
+          "end_date": "2018-01-26",
+          "year": 2018,
+          "note": "Wikipedia: Series overview: season 6, 12 episodes, released 2018-01-26"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "6"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Adventures_of_Puss_in_Boots",
+          "https://en.wikipedia.org/w/index.php?title=The_Adventures_of_Puss_in_Boots&oldid=1387187103"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "puss-in-boots-2011",
+        "kind": "spinoff",
+        "note": "set before the 2011 film"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "puss-in-boots-2011",
+    "title": "Puss in Boots",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Puss in Boots (2011 film)",
+      "wikidata": "Q324262",
+      "tmdb": "417859",
+      "imdb": "tt0448694"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_film)",
+      "https://en.wikipedia.org/w/index.php?title=Puss_in_Boots_(2011_film)&oldid=1388481235"
+    ],
+    "notes": "Premiered October 16, 2011 aboard Allure of the Seas; US release date used.",
+    "units": [
+      {
+        "id": "puss-in-boots-2011",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 90,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Shrek 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The film follows the origin story of Puss in Boots, before the events of Shrek 2. Prequel: before Shrek 2. Sources do not say whether it is before or after the first Shrek film; placed before it by default (Puss first appears in Shrek 2).",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-10-28",
+          "end_date": null,
+          "year": 2011,
+          "note": "Wikipedia: It was theatrically released in the United States on October 28, 2011."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Puss_in_Boots_(2011_film)",
+          "https://en.wikipedia.org/w/index.php?title=Puss_in_Boots_(2011_film)&oldid=1388481235"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2",
+        "kind": "spinoff",
+        "note": "prequel spin-off, before Shrek 2"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Chris Miller",
+        "qid": "Q283700",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Brian Lynch",
+        "qid": "Q4964545",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Tom Wheeler",
+        "qid": "Q7818026",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Andrew Adamson",
+        "qid": "Q432845",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Henry Jackman",
+        "qid": "Q1356888",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-2001",
+    "title": "Shrek",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek",
+      "wikidata": "Q483815",
+      "tmdb": "808",
+      "imdb": "tt0126029"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_2&oldid=1387435187"
+    ],
+    "notes": "Premiered April 22, 2001 (Mann Village Theatre); US release May 18, 2001. Studio string not re-checked against the infobox production_companies list.",
+    "units": [
+      {
+        "id": "shrek-2001",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 90,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "first film",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek 2 takes place following the events of the first film Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001-05-18",
+          "end_date": null,
+          "year": 2001,
+          "note": "Wikipedia: April 22, 2001 (Mann Village Theatre); May 18, 2001 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_2&oldid=1387435187"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Andrew Adamson",
+        "qid": "Q432845",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Vicky Jenson",
+        "qid": "Q4011210",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Ted Elliott",
+        "qid": "Q943506",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Terry Rossio",
+        "qid": "Q942914",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Joe Stillman",
+        "qid": "Q4442602",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Roger S. H. Schulman",
+        "qid": "Q3137925",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "William Steig",
+        "qid": "Q552255",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Chris Miller",
+        "qid": "Q283700",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Cody Cameron",
+        "qid": "Q320232",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Conrad Vernon",
+        "qid": "Q521501",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Jeffrey Katzenberg",
+        "qid": "Q550426",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Aron Warner",
+        "qid": "Q2863473",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "John H. Williams",
+        "qid": "Q6237144",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Steven Spielberg",
+        "qid": "Q8877",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "John Powell",
+        "qid": "Q313540",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Harry Gregson-Williams",
+        "qid": "Q314623",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-4-d",
+    "title": "Shrek 4-D",
+    "sort_title": null,
+    "type": "special",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theme-park",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek 4-D",
+      "wikidata": "Q1139947",
+      "tmdb": "25523",
+      "imdb": "tt0360985"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_4-D",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_4-D&oldid=1388262095"
+    ],
+    "notes": "4D theme-park film (also called The Ghost of Lord Farquaad); premiered at Universal parks in 2003 and on DVD in 2004. Infobox studio: DreamWorks Animation / PDI/DreamWorks; distributor: DreamWorks Pictures / Universal Pictures. Type 'special' because the schema has no short-film type.",
+    "units": [
+      {
+        "id": "shrek-4-d",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 12,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "between Shrek and Shrek 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The film, which is set between the events of the Shrek and Shrek 2 … [franchise] The short takes place right after the first Shrek film. Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2003-05-23",
+          "end_date": null,
+          "year": 2003,
+          "note": "Wikipedia: May 23, 2003"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_4-D",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_4-D&oldid=1388262095"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2001",
+        "kind": "sequel",
+        "note": "set right after the first film"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Simon J. Smith",
+        "qid": "Q7519046",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "William Steig",
+        "qid": "Q552255",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Jeffrey Katzenberg",
+        "qid": "Q550426",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Harry Gregson-Williams",
+        "qid": "Q314623",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-2",
+    "title": "Shrek 2",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek 2",
+      "wikidata": "Q485983",
+      "tmdb": "809",
+      "imdb": "tt0298148"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_2",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_2&oldid=1387435187"
+    ],
+    "notes": "Premiered at Cannes May 15, 2004; US release May 19, 2004.",
+    "units": [
+      {
+        "id": "shrek-2",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 93,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek 2 takes place following the events of the first film Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2004-05-19",
+          "end_date": null,
+          "year": 2004,
+          "note": "Wikipedia: May 15, 2004 (Cannes); May 19, 2004 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_2",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_2&oldid=1387435187"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2001",
+        "kind": "sequel",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Andrew Adamson",
+        "qid": "Q432845",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Kelly Asbury",
+        "qid": "Q269497",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Conrad Vernon",
+        "qid": "Q521501",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Joe Stillman",
+        "qid": "Q4442602",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "David N. Weiss",
+        "qid": "Q5237900",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Andrew Adamson",
+        "qid": "Q432845",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Aron Warner",
+        "qid": "Q2863473",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "John H. Williams",
+        "qid": "Q6237144",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Harry Gregson-Williams",
+        "qid": "Q314623",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-the-third",
+    "title": "Shrek the Third",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek the Third",
+      "wikidata": "Q486588",
+      "tmdb": "810",
+      "imdb": "tt0413267"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_the_Third",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_2&oldid=1387435187"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "shrek-the-third",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 89,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek 2 was followed by two sequels; Shrek the Third was released on May 18, 2007 Order follows the sequel numbering; Wikipedia gives no in-universe interval.",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-05-18",
+          "end_date": null,
+          "year": 2007,
+          "note": "Wikipedia: May 6, 2007 (Mann Village Theatre); May 18, 2007 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_the_Third",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_2&oldid=1387435187"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2",
+        "kind": "sequel",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Chris Miller",
+        "qid": "Q283700",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Raman Hui",
+        "qid": "Q7288869",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Peter S. Seaman",
+        "qid": "Q13586622",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Jeffrey Price",
+        "qid": "Q2396165",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Aron Warner",
+        "qid": "Q2863473",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Harry Gregson-Williams",
+        "qid": "Q314623",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-the-halls",
+    "title": "Shrek the Halls",
+    "sort_title": null,
+    "type": "special",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "abc",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek the Halls",
+      "wikidata": "Q388517",
+      "tmdb": "13394",
+      "imdb": "tt0897387"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_the_Halls",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_(franchise)&oldid=1388305330"
+    ],
+    "notes": "Own article (infobox released November 28, 2007): \"This Christmas special takes place after the events of Shrek the Third.\"",
+    "units": [
+      {
+        "id": "shrek-the-halls",
+        "label": "TV special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 27,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek the Third, before Shrek Forever After",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek the Halls is a 22-minute Christmas-themed television special, set after the events of Shrek the Third but before the events of Shrek Forever After. Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-11-28",
+          "end_date": null,
+          "year": 2007,
+          "note": "Wikipedia: It premiered on the American television network ABC on November 28, 2007."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_the_Halls",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_(franchise)&oldid=1388305330"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-the-third",
+        "kind": "sequel",
+        "note": "Christmas special set after Shrek the Third"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Gary Trousdale",
+        "qid": "Q1152051",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Gary Trousdale",
+        "qid": "Q1152051",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Gina Shay",
+        "qid": "Q27450219",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Teresa Cheng",
+        "qid": "Q7702112",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Aron Warner",
+        "qid": "Q2863473",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Harry Gregson-Williams",
+        "qid": "Q314623",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-forever-after",
+    "title": "Shrek Forever After",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek Forever After",
+      "wikidata": "Q208131",
+      "tmdb": "10192",
+      "imdb": "tt0892791"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_Forever_After",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_(franchise)&oldid=1388305330"
+    ],
+    "notes": "Premiered at Tribeca April 21, 2010. Also known as Shrek 4 / Shrek: The Final Chapter.",
+    "units": [
+      {
+        "id": "shrek-forever-after",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 93,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek the Third and Shrek the Halls",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek the Halls … set after the events of Shrek the Third but before the events of Shrek Forever After. Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 140,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-05-21",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: It was publicly released on May 20, 2010, in Russia, while the American release followed the next day on May 21."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_Forever_After",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_(franchise)&oldid=1388305330"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-the-third",
+        "kind": "sequel",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Mike Mitchell",
+        "qid": "Q2507259",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "William Steig",
+        "qid": "Q552255",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Teresa Cheng",
+        "qid": "Q7702112",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Gina Shay",
+        "qid": "Q27450219",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Harry Gregson-Williams",
+        "qid": "Q314623",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "scared-shrekless",
+    "title": "Scared Shrekless",
+    "sort_title": null,
+    "type": "special",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "nbc",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Scared Shrekless",
+      "wikidata": "Q2659351",
+      "tmdb": "48466",
+      "imdb": "tt1725156"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Scared_Shrekless",
+      "https://en.wikipedia.org/w/index.php?title=Scared_Shrekless&oldid=1388305356"
+    ],
+    "notes": "Its order relative to Puss in Boots: The Last Wish is not stated; placed before it by default.",
+    "units": [
+      {
+        "id": "scared-shrekless",
+        "label": "TV special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 21,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek Forever After",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Sometime after the events of Shrek Forever After, Fiona and their three children scare away some teenage trick-or-treaters Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 150,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-10-28",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: The special premiered on the American television network NBC on October 28, 2010."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Scared_Shrekless",
+          "https://en.wikipedia.org/w/index.php?title=Scared_Shrekless&oldid=1388305356"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-forever-after",
+        "kind": "sequel",
+        "note": "Halloween special set after Forever After"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Gary Trousdale",
+        "qid": "Q1152051",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Gary Trousdale",
+        "qid": "Q1152051",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Halli Cauthery",
+        "qid": "Q5642954",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "puss-in-boots-the-last-wish",
+    "title": "Puss in Boots: The Last Wish",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Puss in Boots: The Last Wish",
+      "wikidata": "Q31271384",
+      "tmdb": "315162",
+      "imdb": "tt3915174"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish",
+      "https://en.wikipedia.org/w/index.php?title=Puss_in_Boots:_The_Last_Wish&oldid=1387487782"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "puss-in-boots-the-last-wish",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 100,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek Forever After",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Set after the events of Shrek Forever After (2010) … Many years after his adventures with Shrek Fairy-tale setting with no calendar years in any source; placement is relative only.",
+          "order_index": 160,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-12-21",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia: Puss in Boots: The Last Wish premiered at Lincoln Center in New York City on November 25, 2022, and was theatrically released in the United States on December 21 by Universal Pictures."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Puss_in_Boots:_The_Last_Wish",
+          "https://en.wikipedia.org/w/index.php?title=Puss_in_Boots:_The_Last_Wish&oldid=1387487782"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "puss-in-boots-2011",
+        "kind": "sequel",
+        "note": ""
+      },
+      {
+        "to": "shrek-forever-after",
+        "kind": "sequel",
+        "note": "set after it"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Joel Crawford",
+        "qid": "Q47483950",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Paul Fisher",
+        "qid": "Q105971393",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Tommy Swerdlow",
+        "qid": "Q25355569",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Tom Wheeler",
+        "qid": "Q7818026",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Andrew Adamson",
+        "qid": "Q432845",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Mark Swift",
+        "qid": "Q26460510",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Andrew Adamson",
+        "qid": "Q432845",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Chris Meledandri",
+        "qid": "Q43371",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Heitor Pereira",
+        "qid": "Q462109",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-5",
+    "title": "Shrek 5",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "shrek",
+    "continuity": "shrek-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "upcoming",
+    "external_ids": {
+      "enwiki": "Shrek 5",
+      "wikidata": "Q30750216",
+      "tmdb": "421892",
+      "imdb": "tt6113186"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_5",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_5&oldid=1388527071"
+    ],
+    "notes": "Upcoming. Release date history: July 1, 2026, then December 23, 2026, then June 30, 2027 (current per rev 1388527071). Premise: Shrek, Donkey and Fiona adventure in a city called \"Further Further Away\" with their three children.",
+    "units": [
+      {
+        "id": "shrek-5",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Shrek Forever After (not stated)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "In late February 2025, it was revealed that Zendaya had joined the cast, as Shrek and Fiona's daughter Felicia. … Zendaya will voice Shrek's teenage daughter in 'Shrek 5' No source states its in-universe placement. Felicia is one of the triplets and is a teenager here, so it falls after Shrek Forever After; its order relative to The Last Wish is unknown (placed last by default).",
+          "order_index": 170,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2027-06-30",
+          "end_date": null,
+          "year": 2027,
+          "note": "Wikipedia: Shrek 5 is scheduled to be released in the United States on June 30, 2027. Originally set for release on July 1, 2026, it was pushed back to December 23, 2026 … before it was set to its current release date."
+        },
+        "status": "upcoming",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_5",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_5&oldid=1388527071"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-forever-after",
+        "kind": "sequel",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Walt Dohrn",
+        "qid": "Q2713565",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Conrad Vernon",
+        "qid": "Q521501",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Michael McCullers",
+        "qid": "Q3308374",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Lloyd Taylor",
+        "qid": "Q122998754",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Chris Meledandri",
+        "qid": "Q43371",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Gina Shay",
+        "qid": "Q27450219",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Jeffrey Katzenberg",
+        "qid": "Q550426",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "John Powell",
+        "qid": "Q313540",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-video-game-2001",
+    "title": "Shrek (2001 video game)",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "shrek",
+    "continuity": "shrek-games",
+    "studio_brand": "digital-illusions-canada",
+    "label": null,
+    "platform_or_network": "xbox",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek (video game)",
+      "wikidata": "Q3959795",
+      "tmdb": null,
+      "imdb": "tt2460164"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_(video_game)",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_(video_game)&oldid=1385057019"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "shrek-video-game-2001",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after the first film",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek is meant to be a \"continuation\" of the story of the film, taking place after the title character has set out to regain his swamp Original story set after the film. The GameCube rework Shrek: Extra Large (2002) has an altered story and is not a separate unit.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001-11-15",
+          "end_date": null,
+          "year": 2001,
+          "note": "Wikipedia: The game was released on November 15, 2001, as one of 22 North American launch titles for the Xbox"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_(video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_(video_game)&oldid=1385057019"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2001",
+        "kind": "adapts",
+        "note": ""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "shrek-2-video-game",
+    "title": "Shrek 2 (video game)",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "shrek",
+    "continuity": "shrek-games",
+    "studio_brand": "luxoflux",
+    "label": null,
+    "platform_or_network": "playstation-2",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek 2 (video game)",
+      "wikidata": "Q598150",
+      "tmdb": null,
+      "imdb": "tt0410595"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_2_(video_game)",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_2_(video_game)&oldid=1387534837"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "shrek-2-video-game",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "retells Shrek 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Shrek 2s storyline follows a similar plot to that of the film. Retelling of the film with extra material.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2004-05-04",
+          "end_date": null,
+          "year": 2004,
+          "note": "Wikipedia: vgrelease|NA|May 4, 2004"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_2_(video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_2_(video_game)&oldid=1387534837"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2",
+        "kind": "adapts",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Kevin Manthei",
+        "qid": "Q4280641",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-the-third-video-game",
+    "title": "Shrek the Third (video game)",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "shrek",
+    "continuity": "shrek-games",
+    "studio_brand": "amaze-entertainment",
+    "label": null,
+    "platform_or_network": "wii",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek the Third (video game)",
+      "wikidata": "Q2625613",
+      "tmdb": null,
+      "imdb": "tt1024946"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_the_Third_(video_game)",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_the_Third_(video_game)&oldid=1388294154"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "shrek-the-third-video-game",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "retells Shrek the Third",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The storyline of Shrek the Third is based on the film. Retelling of the film.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-05-15",
+          "end_date": null,
+          "year": 2007,
+          "note": "Wikipedia: NA: May 15, 2007; AUS: June 6, 2007; EU: June 22, 2007"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_the_Third_(video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_the_Third_(video_game)&oldid=1388294154"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-the-third",
+        "kind": "adapts",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Winifred Phillips",
+        "qid": "Q8025416",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-forever-after-video-game",
+    "title": "Shrek Forever After (video game)",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "shrek",
+    "continuity": "shrek-games",
+    "studio_brand": "xpec-entertainment",
+    "label": null,
+    "platform_or_network": "playstation-3",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek Forever After (video game)",
+      "wikidata": "Q1773870",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_Forever_After_(video_game)",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_Forever_After_(video_game)&oldid=1384923748"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "shrek-forever-after-video-game",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "retells Shrek Forever After",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "This video game is based on the fourth Shrek movie. Retelling of the film. The mobile version came out earlier (May 12, 2010).",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-05-18",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: It was released on May 18, 2010, in North America."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_Forever_After_(video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_Forever_After_(video_game)&oldid=1384923748"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-forever-after",
+        "kind": "adapts",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "David Buckley",
+        "qid": "Q1173861",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "shrek-the-musical",
+    "title": "Shrek the Musical",
+    "sort_title": null,
+    "type": "musical",
+    "universe": "shrek",
+    "continuity": "shrek-musical",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "theatre",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Shrek the Musical",
+      "wikidata": "Q251667",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Shrek_the_Musical",
+      "https://en.wikipedia.org/w/index.php?title=Shrek_the_Musical&oldid=1369868760"
+    ],
+    "notes": "Music by Jeanine Tesori, book and lyrics by David Lindsay-Abaire. Date is the Broadway opening (infobox premiere_date); the Seattle tryout came first (\"Previews began August 14, 2008, with an opening night of September 10\"). Producing company not checked (left null).",
+    "units": [
+      {
+        "id": "shrek-the-musical",
+        "label": "Stage musical",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "retells Shrek",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "It is based on the 2001 DreamWorks Animation film Shrek, along with elements of its sequels Adaptation of the first film; its own continuity.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2008-12-14",
+          "end_date": null,
+          "year": 2008,
+          "note": "Wikipedia: premiere_date = December 14, 2008 … the original Broadway production opened in December 2008 and closed after a run of over 12 months in January 2010."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Shrek_the_Musical",
+          "https://en.wikipedia.org/w/index.php?title=Shrek_the_Musical&oldid=1369868760"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "shrek-2001",
+        "kind": "adapts",
+        "note": ""
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Eddy Habbema",
+        "qid": "Q2195076",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Jeanine Tesori",
+        "qid": "Q16194364",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  }
+]

@@ -1411,7 +1411,81 @@
       "secondary": "#1F3A5F"
     },
     "default_continuity": "naruto-anime",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "kazekage-rescue-mission",
+            "label": "Kazekage Rescue Mission",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "tenchi-bridge-reconnaissance-mission",
+            "label": "Tenchi Bridge Reconnaissance Mission",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "twelve-guardian-ninja",
+            "label": "Twelve Guardian Ninja",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "akatsuki-suppression-mission",
+            "label": "Akatsuki Suppression Mission",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "three-tails-appearance",
+            "label": "Three-Tails' Appearance",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "six-tails-unleashed",
+            "label": "Six-Tails Unleashed",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "pains-assault",
+            "label": "Pain's Assault",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "past-arc-locus-of-konoha",
+            "label": "Past Arc: The Locus of Konoha",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "paradise-life-on-a-boat",
+            "label": "Paradise Life on a Boat",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "kakashis-anbu-arc",
+            "label": "Kakashi's Anbu Arc: The Shinobi That Lives in the Darkness",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "in-narutos-footsteps",
+            "label": "In Naruto's Footsteps: The Friends' Paths",
+            "order": 11,
+            "parent": null
+          }
+        ]
+      }
+    ],
     "data_dir": "naruto",
     "category": "Anime & tokusatsu",
     "description": "The Naruto and Boruto anime with the canon films, the manga as a separate continuity, and the non-canon films.",
@@ -1428,7 +1502,81 @@
       "secondary": "#F2C14E"
     },
     "default_continuity": "one-piece-anime",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Saga",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "east-blue-saga",
+            "label": "East Blue Saga",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "arabasta-saga",
+            "label": "Arabasta Saga",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "sky-island-saga",
+            "label": "Sky Island Saga",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "water-7-saga",
+            "label": "Water 7 Saga",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "thriller-bark-saga",
+            "label": "Thriller Bark Saga",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "summit-war-saga",
+            "label": "Summit War Saga",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "fish-man-island-saga",
+            "label": "Fish-Man Island Saga",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "dressrosa-saga",
+            "label": "Dressrosa Saga",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "whole-cake-island-saga",
+            "label": "Whole Cake Island Saga",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "wano-country-saga",
+            "label": "Wano Country Saga",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "final-saga",
+            "label": "Final Saga",
+            "order": 11,
+            "parent": null
+          }
+        ]
+      }
+    ],
     "data_dir": "one-piece",
     "category": "Anime & tokusatsu",
     "description": "The One Piece anime with the tie-in films placed by their arcs (canon disputed), the manga, the older films, and the Netflix live-action series.",
@@ -1564,7 +1712,69 @@
       "secondary": "#3D7DCA"
     },
     "default_continuity": "pokemon-anime",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "series",
+        "label": "Series",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "the-beginning",
+            "label": "Pokémon the Series: The Beginning",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "gold-and-silver",
+            "label": "Pokémon the Series: Gold and Silver",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "ruby-and-sapphire",
+            "label": "Pokémon the Series: Ruby and Sapphire",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "diamond-and-pearl",
+            "label": "Pokémon the Series: Diamond and Pearl",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "black-and-white",
+            "label": "Pokémon the Series: Black & White",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "xy",
+            "label": "Pokémon the Series: XY",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "sun-and-moon",
+            "label": "Pokémon the Series: Sun & Moon",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "journeys",
+            "label": "Pokémon Journeys: The Series",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "horizons",
+            "label": "Pokémon Horizons: The Series",
+            "order": 9,
+            "parent": null
+          }
+        ]
+      }
+    ],
     "data_dir": "pokemon",
     "category": "Anime & tokusatsu",
     "description": "The Pokémon anime series and films, the alternate-timeline films, Detective Pikachu and the core games by generation.",
@@ -2196,5 +2406,90 @@
     "category": "Horror",
     "description": "Universal's classic monster films (1931–1955) with their stated sequels and crossovers.",
     "last_verified": "2026-11-27"
+  },
+  {
+    "id": "metal-gear",
+    "name": "Metal Gear",
+    "short_name": "Metal Gear",
+    "order": 91,
+    "enabled": true,
+    "accent": {
+      "primary": "#9DB36B",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "metal-gear-main",
+    "grouping_schemes": [],
+    "data_dir": "metal-gear",
+    "category": "Video games",
+    "description": "Hideo Kojima's stealth-action saga for Konami, from the 1964 Snake Eater mission to Raiden in 2018, plus the remakes and non-canon spin-offs.",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "divergent",
+    "name": "Divergent",
+    "short_name": "Divergent",
+    "order": 92,
+    "enabled": true,
+    "accent": {
+      "primary": "#E07A3F",
+      "secondary": "#5DA9C9"
+    },
+    "default_continuity": "divergent-books",
+    "grouping_schemes": [],
+    "data_dir": "divergent",
+    "category": "Science fiction",
+    "description": "Veronica Roth's dystopian Chicago of five factions: the novels, the Four stories, the three films and the 2026 alternate-universe The Sixth Faction.",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "shrek",
+    "name": "Shrek",
+    "short_name": "Shrek",
+    "order": 93,
+    "enabled": true,
+    "accent": {
+      "primary": "#7BA428",
+      "secondary": "#5B3A1E"
+    },
+    "default_continuity": "shrek-main",
+    "grouping_schemes": [],
+    "data_dir": "shrek",
+    "category": "Animation & toys",
+    "description": "DreamWorks Animation's fairy-tale franchise: four Shrek films with a fifth due in 2027, the Puss in Boots spin-offs and Netflix series, TV specials, the Shrek 4-D short, film tie-in games and the stage musical.",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "final-destination",
+    "name": "Final Destination",
+    "short_name": "Final Destination",
+    "order": 94,
+    "enabled": true,
+    "accent": {
+      "primary": "#C1121F",
+      "secondary": "#2B2D42"
+    },
+    "default_continuity": "fd-films",
+    "grouping_schemes": [],
+    "data_dir": "final-destination",
+    "category": "Horror",
+    "description": "New Line Cinema's supernatural horror series in which survivors of a foreseen disaster are hunted by Death: seven films (one upcoming), plus Black Flame tie-in novels and Zenescope comics.",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "id": "stranger-things",
+    "name": "Stranger Things",
+    "short_name": "Stranger Things",
+    "order": 95,
+    "enabled": true,
+    "accent": {
+      "primary": "#E50914",
+      "secondary": "#1B1F3B"
+    },
+    "default_continuity": "st-main",
+    "grouping_schemes": [],
+    "data_dir": "stranger-things",
+    "category": "Science fiction",
+    "description": "The Duffer Brothers' Netflix series set in 1980s Hawkins, Indiana, with the animated Tales from '85, the canon stage prequel The First Shadow (1959), an announced 1950s prequel series, and tie-in novels and comics.",
+    "last_verified": "2026-11-28"
   }
 ]
