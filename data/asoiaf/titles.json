@@ -5543,7 +5543,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Game of Thrones (2014 video game)",
-      "wikidata": null,
+      "wikidata": "Q18150581",
       "tmdb": null,
       "imdb": null
     },
@@ -5656,7 +5656,26 @@
         "note": "S3 end to S5 start"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "writer",
+        "name": "John Dombrow",
+        "qid": "Q96278759",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Jared Emerson-Johnson",
+        "qid": "Q6159952",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -5675,7 +5694,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Game of Thrones (2012 video game)",
-      "wikidata": null,
+      "wikidata": "Q400488",
       "tmdb": null,
       "imdb": null
     },
@@ -5750,7 +5769,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Game of Thrones: Kingsroad",
-      "wikidata": null,
+      "wikidata": "Q131191801",
       "tmdb": null,
       "imdb": null
     },
@@ -5791,13 +5810,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1375665226",
-          "https://en.wikipedia.org/wiki/Game_of_Thrones:_Kingsroad",
-          "https://en.wikipedia.org/w/index.php?title=Game_of_Thrones%3A_Kingsroad&oldid=1375665226"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "android",
@@ -5817,7 +5829,14 @@
             "region": null,
             "source_url": "https://en.wikipedia.org/w/index.php?title=Game_of_Thrones%3A_Kingsroad&oldid=1375665226"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1375665226",
+          "https://en.wikipedia.org/wiki/Game_of_Thrones:_Kingsroad",
+          "https://en.wikipedia.org/w/index.php?title=Game_of_Thrones%3A_Kingsroad&oldid=1375665226"
+        ],
+        "notes": ""
       }
     ],
     "links": [],

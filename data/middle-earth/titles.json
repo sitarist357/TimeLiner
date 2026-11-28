@@ -6727,7 +6727,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Middle-earth: Shadow of Mordor",
-      "wikidata": null,
+      "wikidata": "Q15709637",
       "tmdb": null,
       "imdb": null
     },
@@ -6838,7 +6838,17 @@
         "note": "\"takes place between the events of The Hobbit and The Lord of the Rings film trilogies\""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Garry Schyman",
+        "qid": "Q1131729",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -6857,7 +6867,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Middle-earth: Shadow of War",
-      "wikidata": null,
+      "wikidata": "Q28859887",
       "tmdb": null,
       "imdb": null
     },
@@ -6945,7 +6955,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings: Gollum",
-      "wikidata": null,
+      "wikidata": "Q93235255",
       "tmdb": null,
       "imdb": null
     },
@@ -6986,13 +6996,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1386493718",
-          "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_Gollum",
-          "https://en.wikipedia.org/w/index.php?title=The_Lord_of_the_Rings%3A_Gollum&oldid=1386493718"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "playstation-4",
@@ -7024,7 +7027,14 @@
             "region": null,
             "source_url": "https://en.wikipedia.org/w/index.php?title=The_Lord_of_the_Rings%3A_Gollum&oldid=1386493718"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1386493718",
+          "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_Gollum",
+          "https://en.wikipedia.org/w/index.php?title=The_Lord_of_the_Rings%3A_Gollum&oldid=1386493718"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -7053,7 +7063,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings: Return to Moria",
-      "wikidata": null,
+      "wikidata": "Q118369580",
       "tmdb": null,
       "imdb": null
     },
@@ -7143,7 +7153,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings: The Battle for Middle-earth",
-      "wikidata": null,
+      "wikidata": "Q440060",
       "tmdb": null,
       "imdb": null
     },
@@ -7227,7 +7237,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings: The Battle for Middle-earth II",
-      "wikidata": null,
+      "wikidata": "Q1996197",
       "tmdb": null,
       "imdb": null
     },
@@ -7317,7 +7327,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings: The Third Age",
-      "wikidata": null,
+      "wikidata": "Q372385",
       "tmdb": null,
       "imdb": null
     },
@@ -7413,7 +7423,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings: War in the North",
-      "wikidata": null,
+      "wikidata": "Q1440462",
       "tmdb": null,
       "imdb": null
     },
@@ -7472,7 +7482,17 @@
       }
     ],
     "links": [],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Inon Zur",
+        "qid": "Q933777",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -7491,7 +7511,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Lord of the Rings Online",
-      "wikidata": null,
+      "wikidata": "Q623479",
       "tmdb": null,
       "imdb": null
     },
@@ -7560,7 +7580,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Lego The Lord of the Rings (video game)",
-      "wikidata": null,
+      "wikidata": "Q2082291",
       "tmdb": null,
       "imdb": null
     },
@@ -7673,7 +7693,17 @@
       }
     ],
     "links": [],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Howard Shore",
+        "qid": "Q207773",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -7692,7 +7722,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Lego The Hobbit",
-      "wikidata": null,
+      "wikidata": "Q393059",
       "tmdb": null,
       "imdb": null
     },
@@ -7757,7 +7787,17 @@
       }
     ],
     "links": [],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Howard Shore",
+        "qid": "Q207773",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   }
 ]

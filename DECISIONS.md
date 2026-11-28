@@ -8,8 +8,6 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | # | Question | Default being used |
 |---|---|---|
-| D-85 | Galaxy maps: Star Wars worlds are placed by the grid square Wookieepedia gives (canon only; Legends not mapped yet), and Foundation worlds only where a source names their region (6 of ~30). Positions inside a square or round a ring are arbitrary and the map says so. OK, or do you want a fan galaxy map image (credited, removed on request) behind the grid? | Drawn from data, no image |
-| D-86 | "All continuities" shows every continuity's timeline in its own scrolling card (2 per row on wide screens). Watch orders (official/recommended) only apply to a single continuity, so they are hidden there. OK? | As described |
 
 ## Resolved
 
@@ -86,3 +84,6 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-69 | data | D-83 | Approved: Scream TV season 3 is its own continuity. |
 | R-70 | maps | D-84 | Use the fan maps with full credit even without a licence, and remove any map whose maker asks (the user's call; permission requests not needed). Sources: Adam Whitehead's Atlas of Ice and Fire maps (his own maps only: the posts' character art, castle paintings and HBO stills are left out), and two uncredited ImgBB uploads the user supplied (one apparently based on HBO's map). Openly licensed extras (e.g. CC BY-SA coats of arms) may be added with their licences. |
 | R-71 | UI | Atlas | An Atlas button next to the TimeLiner logo opens the universe's maps (grouped, searchable, deep zoom), in the style of westerosatlas.com; to be extended to Dune, Foundation, Star Wars, Star Trek, Marvel, DC and the other worlds. |
+| R-72 | maps | D-85 | OK, and both: keep the galaxy maps drawn from data, and also add a credited fan galaxy map image (per R-70) as a second map. |
+| R-73 | UI | D-86 | Approved: "All continuities" cards, watch orders hidden there. |
+| R-74 | data | dates | Fan wikis (Fandom, Coppermind, TARDIS Data Core, Bulbapedia, Narutopedia) are allowed sources for in-universe years, quoted with revision links; years worked out from a wiki's own day counts are `inferred`, fan placements that conflict with other sources are `disputed`. |

@@ -124,6 +124,10 @@
 - [ ] Pins on the other ASOIAF maps (regional, history and journey maps) and map captions/periods verified at full resolution
 - [ ] More Atlas of Ice and Fire worlds: Wheel of Time (Westlands, nations, city and journey maps), The Witcher, Dune (Arrakis, Imperium star maps), Avatar: The Last Airbender, Fallout, Battlestar Galactica, Star Trek (Bajor)
 - [x] Galaxy maps drawn from data (`kind: "galaxy"`, `scripts/build/galaxy-map.ts`): Star Wars canon (78 worlds on the Standard Galactic Grid, Wookieepedia), Foundation (6 worlds on centre/Periphery rings, Asimov Wiki + Wikipedia)
+- [ ] R-72: add a credited fan galaxy map image (Star Wars) as a second map beside the drawn one
+- [x] Fan-wiki years (wave 7, R-74): TWD, One Piece (+ sagas), Dragon Ball, NCIS, Doctor Who, Matrix, Mad Max, M:I, TMNT, Kamen Rider, Stargate, Cosmere, Expanse, Discworld, Dark Tower; Naruto/Pokémon groupings
+- [x] New universes: Metal Gear, Divergent, Shrek, Final Destination, Stranger Things
+- [ ] Undated still (no source found): CSI, One Chicago, Lego, Hunger Games (Games numbers only), John Wick, Bourne, Super Sentai, most Kamen Rider; Kamen Rider/Super Sentai only sampled
 - [ ] Galaxy maps: Star Wars Legends; more Foundation worlds if a source names their region; Star Trek (quadrants are already an image map), Dune (Imperium), The Expanse (Sol system), Halo, Mass-Effect-style settings in the dataset
 - [ ] Atlas for Star Trek, Marvel, DC: find fan maps (credited, removed on request) per R-70
 - [x] Map places: hover previews the card, click pins it until a click outside or Esc

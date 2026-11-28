@@ -80770,7 +80770,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham Asylum",
-      "wikidata": null,
+      "wikidata": "Q746228",
       "tmdb": null,
       "imdb": null
     },
@@ -80871,7 +80871,17 @@
         "note": "Film \"takes place about two years before the events of Batman: Arkham Asylum\" (series article)"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Ron Fish",
+        "qid": "Q7363771",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -80890,7 +80900,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham City",
-      "wikidata": null,
+      "wikidata": "Q288811",
       "tmdb": null,
       "imdb": null
     },
@@ -80997,7 +81007,26 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Paul Dini",
+        "qid": "Q636303",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Ron Fish",
+        "qid": "Q7363771",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -81057,13 +81086,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1386370983",
-          "https://en.wikipedia.org/wiki/Batman:_Arkham",
-          "https://en.wikipedia.org/w/index.php?title=Batman:_Arkham_City&oldid=1388178067"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "playstation-3",
@@ -81077,7 +81099,14 @@
             "region": null,
             "source_url": "https://en.wikipedia.org/w/index.php?title=Batman:_Arkham_City&oldid=1388178067"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1386370983",
+          "https://en.wikipedia.org/wiki/Batman:_Arkham",
+          "https://en.wikipedia.org/w/index.php?title=Batman:_Arkham_City&oldid=1388178067"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -81106,7 +81135,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham Origins",
-      "wikidata": null,
+      "wikidata": "Q10826261",
       "tmdb": null,
       "imdb": null
     },
@@ -81147,13 +81176,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1387278938",
-          "https://en.wikipedia.org/wiki/Batman:_Arkham_Origins",
-          "https://en.wikipedia.org/w/index.php?title=Batman%3A_Arkham_Origins&oldid=1387278938"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "playstation-3",
@@ -81179,7 +81201,14 @@
             "region": "WW",
             "source_url": "https://en.wikipedia.org/w/index.php?title=Batman%3A_Arkham_Origins&oldid=1387278938"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1387278938",
+          "https://en.wikipedia.org/wiki/Batman:_Arkham_Origins",
+          "https://en.wikipedia.org/w/index.php?title=Batman%3A_Arkham_Origins&oldid=1387278938"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -81189,7 +81218,26 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Eric Holmes",
+        "qid": "Q5386747",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Christopher Drake",
+        "qid": "Q5112243",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -81283,7 +81331,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham Origins Blackgate",
-      "wikidata": null,
+      "wikidata": "Q10856847",
       "tmdb": null,
       "imdb": null
     },
@@ -81378,7 +81426,17 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Mark Pacini",
+        "qid": "Q15429475",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -81397,7 +81455,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham Shadow",
-      "wikidata": null,
+      "wikidata": "Q125731242",
       "tmdb": null,
       "imdb": null
     },
@@ -81481,7 +81539,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham VR",
-      "wikidata": null,
+      "wikidata": "Q27067490",
       "tmdb": null,
       "imdb": null
     },
@@ -81565,7 +81623,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: Arkham Knight",
-      "wikidata": null,
+      "wikidata": "Q15891648",
       "tmdb": null,
       "imdb": null
     },
@@ -81648,7 +81706,17 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "David Buckley",
+        "qid": "Q1173861",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -81667,7 +81735,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Suicide Squad: Kill the Justice League",
-      "wikidata": null,
+      "wikidata": "Q98142979",
       "tmdb": null,
       "imdb": null
     },
@@ -81708,13 +81776,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1385978909",
-          "https://en.wikipedia.org/wiki/Suicide_Squad:_Kill_the_Justice_League",
-          "https://en.wikipedia.org/w/index.php?title=Suicide_Squad%3A_Kill_the_Justice_League&oldid=1385978909"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "playstation-5",
@@ -81734,7 +81795,14 @@
             "region": "WW",
             "source_url": "https://en.wikipedia.org/w/index.php?title=Suicide_Squad%3A_Kill_the_Justice_League&oldid=1385978909"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1385978909",
+          "https://en.wikipedia.org/wiki/Suicide_Squad:_Kill_the_Justice_League",
+          "https://en.wikipedia.org/w/index.php?title=Suicide_Squad%3A_Kill_the_Justice_League&oldid=1385978909"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -81768,7 +81836,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Injustice: Gods Among Us",
-      "wikidata": null,
+      "wikidata": "Q619427",
       "tmdb": null,
       "imdb": null
     },
@@ -81881,7 +81949,17 @@
         "note": "animated film \"features an original narrative that borrows elements from both the first game and its prequel comic\" (franchise article); film is in dc-animated-standalone"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Ed Boon",
+        "qid": "Q1282289",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -81900,7 +81978,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Injustice 2",
-      "wikidata": null,
+      "wikidata": "Q24717189",
       "tmdb": null,
       "imdb": null
     },
@@ -81989,7 +82067,17 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Christopher Drake",
+        "qid": "Q5112243",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -82008,7 +82096,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: The Telltale Series",
-      "wikidata": null,
+      "wikidata": "Q23647030",
       "tmdb": null,
       "imdb": null
     },
@@ -82103,7 +82191,17 @@
       }
     ],
     "links": [],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Jared Emerson-Johnson",
+        "qid": "Q6159952",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -82122,7 +82220,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Batman: The Enemy Within",
-      "wikidata": null,
+      "wikidata": "Q35236980",
       "tmdb": null,
       "imdb": null
     },
@@ -82163,13 +82261,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1384316345",
-          "https://en.wikipedia.org/wiki/Batman:_The_Enemy_Within",
-          "https://en.wikipedia.org/w/index.php?title=Batman%3A_The_Enemy_Within&oldid=1384316345"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "macos",
@@ -82207,7 +82298,14 @@
             "region": null,
             "source_url": "https://en.wikipedia.org/w/index.php?title=Batman%3A_The_Enemy_Within&oldid=1384316345"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1384316345",
+          "https://en.wikipedia.org/wiki/Batman:_The_Enemy_Within",
+          "https://en.wikipedia.org/w/index.php?title=Batman%3A_The_Enemy_Within&oldid=1384316345"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -82217,7 +82315,17 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Jared Emerson-Johnson",
+        "qid": "Q6159952",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -82236,7 +82344,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Gotham Knights (video game)",
-      "wikidata": null,
+      "wikidata": "Q98558038",
       "tmdb": null,
       "imdb": null
     },
@@ -82277,13 +82385,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1385489063",
-          "https://en.wikipedia.org/wiki/Gotham_Knights_(video_game)",
-          "https://en.wikipedia.org/w/index.php?title=Gotham_Knights_(video_game)&oldid=1385489063"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "playstation-5",
@@ -82303,7 +82404,14 @@
             "region": null,
             "source_url": "https://en.wikipedia.org/w/index.php?title=Gotham_Knights_(video_game)&oldid=1385489063"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1385489063",
+          "https://en.wikipedia.org/wiki/Gotham_Knights_(video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Gotham_Knights_(video_game)&oldid=1385489063"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
@@ -82326,7 +82434,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Lego Batman: The Videogame",
-      "wikidata": null,
+      "wikidata": "Q74545",
       "tmdb": null,
       "imdb": null
     },
@@ -82542,7 +82650,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Lego Batman 3: Beyond Gotham",
-      "wikidata": null,
+      "wikidata": "Q17007953",
       "tmdb": null,
       "imdb": null
     },
@@ -82661,7 +82769,17 @@
       }
     ],
     "links": [],
-    "credits": [],
+    "credits": [
+      {
+        "role": "producer",
+        "name": "Traveller's Tales",
+        "qid": "Q2568920",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -82680,7 +82798,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Lego DC Super-Villains",
-      "wikidata": null,
+      "wikidata": "Q54554238",
       "tmdb": null,
       "imdb": null
     },
@@ -82758,7 +82876,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Lego Batman: Legacy of the Dark Knight",
-      "wikidata": null,
+      "wikidata": "Q135909032",
       "tmdb": null,
       "imdb": null
     },

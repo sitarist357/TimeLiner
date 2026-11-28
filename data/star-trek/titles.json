@@ -14684,7 +14684,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Star Trek Online",
-      "wikidata": null,
+      "wikidata": "Q1143426",
       "tmdb": null,
       "imdb": null
     },
@@ -14795,7 +14795,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Star Trek: Resurgence",
-      "wikidata": null,
+      "wikidata": "Q110028406",
       "tmdb": null,
       "imdb": null
     },
@@ -14836,13 +14836,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1379750377",
-          "https://en.wikipedia.org/wiki/Star_Trek:_Resurgence",
-          "https://en.wikipedia.org/w/index.php?title=Star_Trek%3A_Resurgence&oldid=1379750377"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "windows",
@@ -14880,7 +14873,14 @@
             "region": null,
             "source_url": "https://en.wikipedia.org/w/index.php?title=Star_Trek%3A_Resurgence&oldid=1379750377"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1379750377",
+          "https://en.wikipedia.org/wiki/Star_Trek:_Resurgence",
+          "https://en.wikipedia.org/w/index.php?title=Star_Trek%3A_Resurgence&oldid=1379750377"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -14909,7 +14909,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Star Trek: Voyager – Elite Force",
-      "wikidata": null,
+      "wikidata": "Q2517411",
       "tmdb": null,
       "imdb": null
     },
@@ -14990,7 +14990,35 @@
         "note": "season 6"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "creator",
+        "name": "Gene Roddenberry",
+        "qid": "Q191716",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "creator",
+        "name": "Kenn Hoekstra",
+        "qid": "Q6389487",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kevin Schilder",
+        "qid": "Q6397447",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -15009,7 +15037,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Star Trek: Bridge Crew",
-      "wikidata": null,
+      "wikidata": "Q28312015",
       "tmdb": null,
       "imdb": null
     },
@@ -15105,7 +15133,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Star Trek (2013 video game)",
-      "wikidata": null,
+      "wikidata": "Q7601031",
       "tmdb": null,
       "imdb": null
     },
@@ -15150,13 +15178,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1387415910",
-          "https://en.wikipedia.org/wiki/Star_Trek_(2013_video_game)",
-          "https://en.wikipedia.org/w/index.php?title=Star_Trek_(2013_video_game)&oldid=1387415910"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "playstation-3",
@@ -15176,7 +15197,14 @@
             "region": "NA",
             "source_url": "https://en.wikipedia.org/w/index.php?title=Star_Trek_(2013_video_game)&oldid=1387415910"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1387415910",
+          "https://en.wikipedia.org/wiki/Star_Trek_(2013_video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Star_Trek_(2013_video_game)&oldid=1387415910"
+        ],
+        "notes": ""
       }
     ],
     "links": [

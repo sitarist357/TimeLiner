@@ -13739,7 +13739,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "GoldenEye 007",
-      "wikidata": null,
+      "wikidata": "Q369086",
       "tmdb": null,
       "imdb": null
     },
@@ -13804,7 +13804,26 @@
         "note": "game dates main story 1991; the film unit is 1995"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Martin Hollis",
+        "qid": "Q3295463",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Graeme Norgate",
+        "qid": "Q5592358",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -13823,7 +13842,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "James Bond 007: Agent Under Fire",
-      "wikidata": null,
+      "wikidata": "Q392778",
       "tmdb": null,
       "imdb": null
     },
@@ -13913,7 +13932,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "James Bond 007: Nightfire",
-      "wikidata": null,
+      "wikidata": "Q161188",
       "tmdb": null,
       "imdb": null
     },
@@ -14021,7 +14040,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "James Bond 007: Everything or Nothing",
-      "wikidata": null,
+      "wikidata": "Q161202",
       "tmdb": null,
       "imdb": null
     },
@@ -14077,7 +14096,17 @@
         "note": "\"considered a continuation of Die Another Day\" - cross-continuity link only"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Sean Callery",
+        "qid": "Q1974128",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -14096,7 +14125,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "From Russia with Love (video game)",
-      "wikidata": null,
+      "wikidata": "Q1783005",
       "tmdb": null,
       "imdb": null
     },
@@ -14198,7 +14227,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "007: Quantum of Solace",
-      "wikidata": null,
+      "wikidata": "Q1070821",
       "tmdb": null,
       "imdb": null
     },
@@ -14259,7 +14288,17 @@
         "note": ""
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Christopher Lennertz",
+        "qid": "Q938849",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -14278,7 +14317,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "James Bond 007: Blood Stone",
-      "wikidata": null,
+      "wikidata": "Q2081625",
       "tmdb": null,
       "imdb": null
     },
@@ -14339,7 +14378,35 @@
         "note": "cross-continuity"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "author",
+        "name": "Bruce Feirstein",
+        "qid": "Q991620",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Richard Jacques",
+        "qid": "Q2121109",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Laurence Possa",
+        "qid": "Q24259578",
+        "character": "Stefan Pomerov",
+        "character_qid": "Q100374671",
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -14358,7 +14425,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "GoldenEye 007 (2010 video game)",
-      "wikidata": null,
+      "wikidata": "Q2708114",
       "tmdb": null,
       "imdb": null
     },
@@ -14399,13 +14466,6 @@
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?oldid=1387408930",
-          "https://en.wikipedia.org/wiki/GoldenEye_007_(2010_video_game)",
-          "https://en.wikipedia.org/w/index.php?title=GoldenEye_007_(2010_video_game)&oldid=1387408930"
-        ],
-        "notes": "",
         "platform_releases": [
           {
             "platform": "xbox-360",
@@ -14419,7 +14479,14 @@
             "region": "NA",
             "source_url": "https://en.wikipedia.org/w/index.php?title=GoldenEye_007_(2010_video_game)&oldid=1387408930"
           }
-        ]
+        ],
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?oldid=1387408930",
+          "https://en.wikipedia.org/wiki/GoldenEye_007_(2010_video_game)",
+          "https://en.wikipedia.org/w/index.php?title=GoldenEye_007_(2010_video_game)&oldid=1387408930"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -14429,7 +14496,26 @@
         "note": "reimagining with the Craig-era Bond"
       }
     ],
-    "credits": [],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "David Arnold",
+        "qid": "Q346285",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kevin Kiner",
+        "qid": "Q1740191",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   },
   {
@@ -14448,7 +14534,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "007 First Light",
-      "wikidata": null,
+      "wikidata": "Q102290641",
       "tmdb": null,
       "imdb": null
     },
