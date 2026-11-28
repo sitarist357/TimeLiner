@@ -45,7 +45,10 @@
           "confidence": "inferred",
           "note": "Series main-series table lists it as # \"0.5\"; its infobox has \"followed_by = The Gunslinger\".",
           "order_index": 10,
-          "relative_to": null
+          "relative_to": {
+            "after": null,
+            "before": "the-gunslinger"
+          }
         },
         "release": {
           "date": "1998",
@@ -124,7 +127,10 @@
           "confidence": "inferred",
           "note": "Series main-series table: \"1 || The Dark Tower: The Gunslinger\". Lead: \"It is the first volume in his Dark Tower series.\"",
           "order_index": 20,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-little-sisters-of-eluria",
+            "before": "the-drawing-of-the-three"
+          }
         },
         "release": {
           "date": "1982-06-10",
@@ -196,12 +202,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Volume 2",
-          "precision": "relative",
+          "start": {
+            "y": 1964
+          },
+          "end": {
+            "y": 1987
+          },
+          "label": "Earth doors: 1987, 1964 and 1977",
+          "precision": "range",
           "confidence": "inferred",
-          "note": "\"Less than seven hours after the end of the previous novel, Roland wakes up on a beach and is attacked by a lobster-like creature\"",
+          "note": "Dark Tower Wiki (The Dark Tower II: The Drawing of the Three): \"Roland encounters three magical doors standing in mid-air. Each opens onto New York City at a different point in time (1987, 1964, and 1977), corresponding to the tarot cards 'The Prisoner', 'The Lady of Shadows', and 'The Pusher'.\" The Mid-World frame (the beach) has no Earth year, so the range only covers the Earth scenes.",
           "order_index": 30,
           "relative_to": null
         },
@@ -217,7 +227,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Dark_Tower_II:_The_Drawing_of_the_Three",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_II:_The_Drawing_of_the_Three&oldid=1384221954"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_II:_The_Drawing_of_the_Three&oldid=1384221954",
+          "https://darktower.fandom.com/wiki/The_Drawing_of_the_Three?oldid=22113"
         ],
         "notes": ""
       }
@@ -281,12 +292,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Volume 3",
-          "precision": "relative",
+          "start": {
+            "y": 1977
+          },
+          "end": {
+            "y": 1977
+          },
+          "label": "Earth scenes: 1977 New York",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "Plot note: \"This story takes place five weeks after the events of the previous book.\"",
+          "note": "Dark Tower Wiki (The Dark Tower III: The Waste Lands): \"In 1977 New York, Jake is suffering from the same paradox.\" Only Jake's New York chapters carry a year; the rest is Mid-World.",
           "order_index": 40,
           "relative_to": null
         },
@@ -302,7 +317,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Dark_Tower_III:_The_Waste_Lands",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_III:_The_Waste_Lands&oldid=1384221989"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_III:_The_Waste_Lands&oldid=1384221989",
+          "https://darktower.fandom.com/wiki/The_Waste_Lands?oldid=22104"
         ],
         "notes": ""
       }
@@ -373,7 +389,10 @@
           "confidence": "inferred",
           "note": "\"Shortly after the end of the previous novel, Jake, Eddie, Susannah and Roland fruitlessly riddle Blaine the Mono for several hours.\"",
           "order_index": 50,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-waste-lands",
+            "before": "the-wind-through-the-keyhole"
+          }
         },
         "release": {
           "date": "1997-08-09",
@@ -458,7 +477,10 @@
           "confidence": "inferred",
           "note": "\"As part of the Dark Tower series, it is the eighth novel, but it is set chronologically between volumes four and five.\" Infobox: Wizard and Glass \"followed_by = Wolves of the Calla (publication) / The Wind Through the Keyhole (chronological)\".",
           "order_index": 60,
-          "relative_to": null
+          "relative_to": {
+            "after": "wizard-and-glass",
+            "before": "wolves-of-the-calla"
+          }
         },
         "release": {
           "date": "2012-02-21",
@@ -536,12 +558,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Volume 5",
-          "precision": "relative",
+          "start": {
+            "y": 1977
+          },
+          "end": {
+            "y": 1977
+          },
+          "label": "Earth scenes: 1977 New York",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "Infobox: \"preceded_by = The Wind Through the Keyhole\"; series table # 5. \"The book continues the story of Roland Deschain, Eddie Dean, Susannah Dean, Jake Chambers, and Oy\"",
+          "note": "Wikipedia (The Dark Tower V: Wolves of the Calla): \"Eddie Dean and Jake Chambers are sent to New York, 1977, via a dream-state called todash. There, they encounter Calvin Tower\" and \"The ka-tet decides to use it to travel back to New York in 1977\". Callahan's backstory runs up to his entering Mid-World \"in 1983\", but the main action is in Calla Bryn Sturgis (Mid-World).",
           "order_index": 70,
           "relative_to": null
         },
@@ -621,12 +647,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Volume 6",
-          "precision": "relative",
+          "start": {
+            "y": 1977
+          },
+          "end": {
+            "y": 1999
+          },
+          "label": "Earth scenes: Maine 1977, New York 1999",
+          "precision": "range",
           "confidence": "inferred",
-          "note": "Infobox: \"preceded_by = Wolves of the Calla\", \"followed_by = The Dark Tower\"; series table # 6.",
+          "note": "Wikipedia (The Dark Tower VI: Song of Susannah): \"Jake, Oy, and Father Callahan follow Susannah-Mia to New York City in 1999\" and \"Roland and Eddie Dean are sent by the magic doorway to Maine in 1977\". Dark Tower Wiki: \"Meanwhile in New York City in the year 1999, Mia is frantically searching for the place to have her baby\" and \"Back in 1977, Roland and Eddie are dropped in the middle of an ambush\". The two strands run in parallel in different Earth years.",
           "order_index": 80,
           "relative_to": null
         },
@@ -642,7 +672,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Dark_Tower_VI:_Song_of_Susannah",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_VI:_Song_of_Susannah&oldid=1384232142"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_VI:_Song_of_Susannah&oldid=1384232142",
+          "https://darktower.fandom.com/wiki/Song_of_Susannah?oldid=19299"
         ],
         "notes": ""
       }
@@ -706,12 +737,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Volume 7",
-          "precision": "relative",
+          "start": {
+            "y": 1999
+          },
+          "end": {
+            "y": 1999
+          },
+          "label": "Earth scenes: New York 1999",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "Plot note: \"This story begins where book six left off.\"",
+          "note": "Dark Tower Wiki (The Dark Tower VII: The Dark Tower): \"Susannah Dean is with Mia in Fedic delivering Mordred Deschain while Jake Chambers and Donald Callahan are in New York City in 1999 to rescue her.\" Most of the book is in Mid-World and End-World, which have no Earth year.",
           "order_index": 90,
           "relative_to": null
         },
@@ -727,7 +762,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Dark_Tower_VII:_The_Dark_Tower",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_VII:_The_Dark_Tower&oldid=1385874821"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_VII:_The_Dark_Tower&oldid=1385874821",
+          "https://darktower.fandom.com/wiki/The_Dark_Tower_VII:_The_Dark_Tower?oldid=21873"
         ],
         "notes": ""
       }
@@ -1878,12 +1914,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "own story (publication order only)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
+          "start": {
+            "y": 1975
+          },
+          "end": {
+            "y": 1976
+          },
+          "label": "1975–1976",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia ('Salem's Lot) categories: \"Novels set in 1975\", \"Novels set in 1976\".",
           "order_index": 10,
           "relative_to": null
         },
@@ -1899,7 +1939,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/'Salem's_Lot",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996",
+          "https://en.wikipedia.org/w/index.php?title=%27Salem%27s_Lot&oldid=1387129127"
         ],
         "notes": ""
       }
@@ -1963,12 +2004,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "own story (publication order only)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
+          "start": {
+            "y": 1974
+          },
+          "end": {
+            "y": 1974
+          },
+          "label": "1974",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia (The Shining (novel)) category: \"Novels set in 1974\". This is category-only; the article prose gives no year.",
           "order_index": 20,
           "relative_to": null
         },
@@ -1984,7 +2029,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Shining_(novel)",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996",
+          "https://en.wikipedia.org/w/index.php?title=The_Shining_(novel)&oldid=1384221021"
         ],
         "notes": ""
       }
@@ -2048,12 +2094,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "own story (publication order only)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
+          "start": {
+            "y": 1980
+          },
+          "end": {
+            "y": 1990
+          },
+          "label": "1980, 1985 or 1990, depending on edition",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Wikipedia (The Stand): \"The novel was originally published in 1978 in hardcover, with a setting date of 1980 ... The first paperback release in 1980 changed the setting date to 1985.\" The article is also in \"Novels set in the 1980s\" and \"Novels set in the 1990s\" (the 1990 Complete and Uncut Edition). The range spans the edition variants; it is not an in-story span.",
           "order_index": 30,
           "relative_to": null
         },
@@ -2069,7 +2119,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Stand",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996",
+          "https://en.wikipedia.org/w/index.php?title=The_Stand&oldid=1384881107"
         ],
         "notes": ""
       }
@@ -2140,7 +2191,10 @@
           "confidence": "inferred",
           "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
           "order_index": 40,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-stand",
+            "before": "it"
+          }
         },
         "release": {
           "date": "1984",
@@ -2218,12 +2272,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "own story (publication order only)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
+          "start": {
+            "y": 1958
+          },
+          "end": {
+            "y": 1985
+          },
+          "label": "1958 and 1985",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia (It (novel)) categories: \"Novels set in 1958\", \"Novels set in 1985\". The novel alternates between the two years.",
           "order_index": 50,
           "relative_to": null
         },
@@ -2239,7 +2297,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/It_(novel)",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996",
+          "https://en.wikipedia.org/w/index.php?title=It_(novel)&oldid=1387503634"
         ],
         "notes": ""
       }
@@ -2310,7 +2369,10 @@
           "confidence": "inferred",
           "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
           "order_index": 60,
-          "relative_to": null
+          "relative_to": {
+            "after": "it",
+            "before": "hearts-in-atlantis"
+          }
         },
         "release": {
           "date": "1994-10-10",
@@ -2388,12 +2450,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "own story (publication order only)",
-          "precision": "relative",
+          "start": {
+            "y": 1960
+          },
+          "end": {
+            "y": 1966
+          },
+          "label": "1960 and 1966 (first two parts)",
+          "precision": "range",
           "confidence": "inferred",
-          "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
+          "note": "Wikipedia (Hearts in Atlantis): \"In the first and longest work in the book, the year is 1960\" (Low Men in Yellow Coats, the Dark Tower-linked story) and \"The next part of the book, Hearts in Atlantis, takes place in 1966.\" The fetched text gives no years for the three later stories, so the end year covers only the first two parts.",
           "order_index": 70,
           "relative_to": null
         },
@@ -2409,7 +2475,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Hearts_in_Atlantis",
-          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996"
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Tower_(series)&oldid=1385871996",
+          "https://en.wikipedia.org/w/index.php?title=Hearts_in_Atlantis&oldid=1384221997"
         ],
         "notes": ""
       }
@@ -2480,7 +2547,10 @@
           "confidence": "inferred",
           "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
           "order_index": 80,
-          "relative_to": null
+          "relative_to": {
+            "after": "hearts-in-atlantis",
+            "before": "cell"
+          }
         },
         "release": {
           "date": "2001-09-15",
@@ -2574,7 +2644,10 @@
           "confidence": "inferred",
           "note": "Series article: \"Some of the principal books that are tied to this series, or that this series references, include ...\"",
           "order_index": 90,
-          "relative_to": null
+          "relative_to": {
+            "after": "black-house",
+            "before": null
+          }
         },
         "release": {
           "date": "2006-02-01",

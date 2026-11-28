@@ -1,0 +1,71 @@
+{
+ "universe": "mad-max",
+ "continuities": {
+  "mad-max-main": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Mad Max Wiki (Timeline of events, original trilogy): \"According to the dates provided by production documents and movies themselves, the original trilogy starts in mid 1980's and ends in 2005.\" Only the original trilogy gets years. Furiosa and Fury Road stay relative.",
+   "source_urls": [
+    "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195"
+   ]
+  }
+ },
+ "units": {
+  "mad-max": {
+   "start": {
+    "y": 1984
+   },
+   "end": {
+    "y": 1984
+   },
+   "label": "c. 1984 (\"a few years from now\")",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Mad Max Wiki (Timeline of events, original trilogy): \"December 6th, 1984 written on the Highway 9 Sector 26 sign\"; \"\\\"est. 1983\\\" seen on the MFP plate ... (not visible in the movie, info retrieved from a movie prop)\"; \"Set 'A few years from now (from 1979)' Few = 2-5 years.\" The year comes from a background prop, not dialogue. The rebooted-franchise page says the comics move Mad Max \"after 2010's\".",
+   "source_urls": [
+    "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195",
+    "https://madmax.fandom.com/wiki/Timeline_of_events_(rebooted_franchise)?oldid=31086"
+   ]
+  },
+  "mad-max-2": {
+   "start": {
+    "y": 1987
+   },
+   "end": {
+    "y": 1987
+   },
+   "label": "c. 1987 (three years after Mad Max)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Mad Max Wiki (Timeline of events, original trilogy): \"Set three years after Mad Max (according to the official production document called the Preamble)\". 1984 (sign in Mad Max) + 3 = c. 1987. Arithmetic on a prop-based base year.",
+   "source_urls": [
+    "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195"
+   ]
+  },
+  "mad-max-beyond-thunderdome": {
+   "start": {
+    "y": 2002
+   },
+   "end": {
+    "y": 2005
+   },
+   "label": "c. 2002–2005 (fifteen years after Mad Max 2)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Mad Max Wiki (Timeline of events, original trilogy): \"Set 15 years after Mad Max 2 (according to an interview with the scriptwriter Terry Hayes. Starlog, June 1985)\"; c. 1987 + 15 = c. 2002. The same page: \"the original trilogy starts in mid 1980's and ends in 2005\", and Captain Walker's departure date is \"September 10th 199? ... In the script, this date was originally November 8th, 2005.\" The two readings give 2002 or 2005.",
+   "source_urls": [
+    "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195"
+   ]
+  }
+ },
+ "order_conflicts": [
+  "Continuity note, not an order conflict: the Mad Max Wiki keeps Furiosa and Fury Road on a separate \"rebooted franchise\" timeline. It says \"The number of inconsistencies with the original timeline of events disqualify it as being a direct continuation of the original trilogy, but rather creates a new timeline of events\" (George Miller: \"45 years from next Wednesday\"). TimeLiner currently has all five films in mad-max-main. Splitting Furiosa and Fury Road into their own continuity is worth considering (see DECISIONS)."
+ ],
+ "groupings": [],
+ "not_found": {
+  "furiosa-a-mad-max-saga": "Mad Max Wiki (Timeline of events, rebooted franchise) gives no year: \"As the world fell, young Furiosa is snatched from the Green Place\". Miller's \"40/45 years from next Wednesday\" is a quip, not a date. https://madmax.fandom.com/wiki/Timeline_of_events_(rebooted_franchise)?oldid=31086",
+  "mad-max-fury-road": "Mad Max Wiki (rebooted franchise): \"An unspecified time after Max's encounter with Glory and her mother\". No year. https://madmax.fandom.com/wiki/Timeline_of_events_(rebooted_franchise)?oldid=31086"
+ },
+ "summary": "The original trilogy is dated from the Mad Max Wiki: Mad Max c. 1984 (prop sign \"December 6th, 1984\"), Mad Max 2 c. 1987 (Preamble: three years later) and Beyond Thunderdome c. 2002–2005 (Terry Hayes: fifteen years later; the wiki says the trilogy \"ends in 2005\"). All three are disputed because they rest on props and production documents, and the comics move the collapse past the 2010s. Furiosa and Fury Road have no year. The wiki treats them as a separate rebooted timeline, which is flagged as a possible continuity split."
+}

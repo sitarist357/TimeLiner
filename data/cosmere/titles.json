@@ -45,7 +45,10 @@
           "confidence": "inferred",
           "note": "Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy. Emperor's Soul article: \"set in the Rose Empire, a nation on the shardworld of Sel.\"",
           "order_index": 10,
-          "relative_to": null
+          "relative_to": {
+            "after": null,
+            "before": "the-hope-of-elantris"
+          }
         },
         "release": {
           "date": "2005-04-21",
@@ -116,7 +119,10 @@
           "confidence": "inferred",
           "note": "\"Sanderson describes on his website that the events that take place in the e-book happen concurrently with events in Elantris\"",
           "order_index": 20,
-          "relative_to": null
+          "relative_to": {
+            "after": "elantris",
+            "before": "the-emperors-soul"
+          }
         },
         "release": {
           "date": "2007",
@@ -193,7 +199,10 @@
           "confidence": "inferred",
           "note": "Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy.",
           "order_index": 30,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-hope-of-elantris",
+            "before": "the-eleventh-metal"
+          }
         },
         "release": {
           "date": "2012-10-10",
@@ -273,7 +282,10 @@
           "confidence": "disputed",
           "note": "Bibliography lists its setting only as \"Mistborn\".",
           "order_index": 40,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-emperors-soul",
+            "before": "mistborn-the-final-empire"
+          }
         },
         "release": {
           "date": "2011",
@@ -343,7 +355,10 @@
           "confidence": "inferred",
           "note": "Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy. Mistborn article: \"Mistborn is set on the planet Scadrial.\"",
           "order_index": 50,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-eleventh-metal",
+            "before": "mistborn-the-well-of-ascension"
+          }
         },
         "release": {
           "date": "2006-07-17",
@@ -424,7 +439,10 @@
           "confidence": "inferred",
           "note": "\"A year after the events of the first novel, the Final Empire is in turmoil\"",
           "order_index": 60,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-the-final-empire",
+            "before": "mistborn-the-hero-of-ages"
+          }
         },
         "release": {
           "date": "2007-08-21",
@@ -511,7 +529,10 @@
           "confidence": "inferred",
           "note": "Mistborn books table: Era One \"3 || The Hero of Ages\"",
           "order_index": 70,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-the-well-of-ascension",
+            "before": "mistborn-secret-history"
+          }
         },
         "release": {
           "date": "2008-10-14",
@@ -598,7 +619,10 @@
           "confidence": "inferred",
           "note": "\"The novella follows the story of Kelsier from Mistborn: The Final Empire and concludes with the events of the last book in the original trilogy, The Hero of Ages.\"",
           "order_index": 80,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-the-hero-of-ages",
+            "before": "warbreaker"
+          }
         },
         "release": {
           "date": "2016-01-26",
@@ -685,7 +709,10 @@
           "confidence": "inferred",
           "note": "Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy. \"Planet Nalthis provides a main setting for Warbreaker.\"",
           "order_index": 90,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-secret-history",
+            "before": "shadows-for-silence-in-the-forests-of-hell"
+          }
         },
         "release": {
           "date": "2009-06-09",
@@ -766,7 +793,10 @@
           "confidence": "inferred",
           "note": "Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy. Bibliography setting column: \"Threnody\".",
           "order_index": 100,
-          "relative_to": null
+          "relative_to": {
+            "after": "warbreaker",
+            "before": "the-way-of-kings"
+          }
         },
         "release": {
           "date": "2013-12-03",
@@ -840,12 +870,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Stormlight 1",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "\"The books take place 4,500 years after the final Desolation\"; Sanderson's list places The Stormlight Archive after Shadows for Silence.",
+          "start": {
+            "y": 1173
+          },
+          "end": {
+            "y": 1173
+          },
+          "label": "1173 (Vorin)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive), structure table: \"The Way of Kings | 1173 | Windrunners | Kaladin (1164-1172)\". Footnote: \"All years are from the Rosharan calendar. Years for the Series Chronology column do not include the prelude, prologues, or flashbacks\".",
           "order_index": 110,
           "relative_to": null
         },
@@ -863,7 +897,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Way_of_Kings",
-          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087"
+          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -921,12 +956,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Stormlight 2",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Stormlight Archive books table: \"2 | Words of Radiance\"",
+          "start": {
+            "y": 1173
+          },
+          "end": {
+            "y": 1174
+          },
+          "label": "1173–1174 (Vorin)",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive): \"Words of Radiance | 1173-1174 | Lightweavers | Shallan Davar (1167-1172)\" (Rosharan calendar, flashbacks excluded).",
           "order_index": 120,
           "relative_to": null
         },
@@ -944,7 +983,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Words_of_Radiance",
-          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087"
+          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -1007,12 +1047,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "between Words of Radiance and Oathbringer",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "\"The first novella, Edgedancer, features the character Lift and is set between Words of Radiance and Oathbringer.\"",
+          "start": {
+            "y": 1174
+          },
+          "end": {
+            "y": 1174
+          },
+          "label": "1174 (Vorin)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive), novellas table: \"Edgedancer | 2.5 (1174) | Lift\" (Series Chronology column, Rosharan calendar).",
           "order_index": 130,
           "relative_to": null
         },
@@ -1029,7 +1073,8 @@
         "platform_or_network": null,
         "source_keys": {},
         "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087"
+          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -1083,12 +1128,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Stormlight 3",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Stormlight Archive books table: \"3 | Oathbringer\"",
+          "start": {
+            "y": 1174
+          },
+          "end": {
+            "y": 1174
+          },
+          "label": "1174 (Vorin)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive): \"Oathbringer | 1174 | Bondsmiths | Dalinar Kholin (1140-1168)\" (flashbacks excluded).",
           "order_index": 140,
           "relative_to": null
         },
@@ -1106,7 +1155,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Oathbringer",
-          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087"
+          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -1169,12 +1219,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "one-year gap between Oathbringer and Rhythm of War",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "\"The second novella, Dawnshard, features the characters Rysn and Lopen and was published in November 2020. It takes place in the one-year gap between Oathbringer and Rhythm of War.\"",
+          "start": {
+            "y": 1174
+          },
+          "end": {
+            "y": 1174
+          },
+          "label": "1174 (Vorin)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive), novellas table: \"Dawnshard | 3.5 (1174) | Rysn\".",
           "order_index": 150,
           "relative_to": null
         },
@@ -1191,7 +1245,8 @@
         "platform_or_network": null,
         "source_keys": {},
         "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087"
+          "https://en.wikipedia.org/w/index.php?title=The_Stormlight_Archive&oldid=1385963087",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -1245,12 +1300,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "a year after Oathbringer",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Oathbringer article: \"The fourth book in The Stormlight Archive series is titled Rhythm of War ... It takes place a year after the events of Oathbringer.\"",
+          "start": {
+            "y": 1175
+          },
+          "end": {
+            "y": 1175
+          },
+          "label": "1175 (Vorin)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive): \"Rhythm of War | 1175 | Willshapers | Venli and Eshonai (1166-1173)\".",
           "order_index": 160,
           "relative_to": null
         },
@@ -1268,7 +1327,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Rhythm_of_War",
-          "https://en.wikipedia.org/w/index.php?title=Oathbringer&oldid=1384427793"
+          "https://en.wikipedia.org/w/index.php?title=Oathbringer&oldid=1384427793",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -1332,12 +1392,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Stormlight 5 (end of first arc)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Brandon Sanderson article: \"Wind and Truth, the final book in the first arc of The Stormlight Archive.\"",
+          "start": {
+            "y": 1175
+          },
+          "end": {
+            "y": 1175
+          },
+          "label": "1175 (Vorin)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Coppermind (The Stormlight Archive): \"Wind and Truth | 1175 | Skybreakers | Szeth (1149-1166)\".",
           "order_index": 170,
           "relative_to": null
         },
@@ -1355,7 +1419,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Wind_and_Truth",
-          "https://en.wikipedia.org/w/index.php?title=Brandon_Sanderson&oldid=1385401866"
+          "https://en.wikipedia.org/w/index.php?title=Brandon_Sanderson&oldid=1385401866",
+          "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
         ],
         "notes": ""
       }
@@ -1426,7 +1491,10 @@
           "confidence": "inferred",
           "note": "\"The Alloy of Law is set in an analog to the early 20th century, on Scadrial, approximately 300 years after the conclusion of the original trilogy.\" Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy.",
           "order_index": 180,
-          "relative_to": null
+          "relative_to": {
+            "after": "wind-and-truth",
+            "before": "allomancer-jak-and-the-pits-of-eltania"
+          }
         },
         "release": {
           "date": "2011-11-08",
@@ -1512,7 +1580,10 @@
           "confidence": "inferred",
           "note": "Bibliography: \"Part of the second \\\"Mistborn\\\" series.\"",
           "order_index": 190,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-alloy-of-law",
+            "before": "mistborn-shadows-of-self"
+          }
         },
         "release": {
           "date": "2014-08-03",
@@ -1582,7 +1653,10 @@
           "confidence": "inferred",
           "note": "Mistborn books table: Era Two (Wax and Wayne series) \"5 || Shadows of Self\"",
           "order_index": 200,
-          "relative_to": null
+          "relative_to": {
+            "after": "allomancer-jak-and-the-pits-of-eltania",
+            "before": "mistborn-the-bands-of-mourning"
+          }
         },
         "release": {
           "date": "2015-10-06",
@@ -1669,7 +1743,10 @@
           "confidence": "inferred",
           "note": "Mistborn books table: Era Two (Wax and Wayne series) \"6 || The Bands of Mourning\"",
           "order_index": 210,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-shadows-of-self",
+            "before": "mistborn-the-lost-metal"
+          }
         },
         "release": {
           "date": "2016-01-26",
@@ -1756,7 +1833,10 @@
           "confidence": "inferred",
           "note": "Mistborn books table: Era Two (Wax and Wayne series) \"7 || The Lost Metal\"",
           "order_index": 220,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-the-bands-of-mourning",
+            "before": "sixth-of-the-dusk"
+          }
         },
         "release": {
           "date": "2022-11-15",
@@ -1842,7 +1922,10 @@
           "confidence": "inferred",
           "note": "Sanderson FAQ: \"Here is the order that I have publicly confirmed. There are obviously other books and stories fitting in there.\" Order: Elantris; The Emperor's Soul; first Mistborn trilogy; Warbreaker; Shadows for Silence in the Forests of Hell; The Stormlight Archive; Wax and Wayne era Mistborn; Sixth of the Dusk; future Mistborn trilogy.",
           "order_index": 230,
-          "relative_to": null
+          "relative_to": {
+            "after": "mistborn-the-lost-metal",
+            "before": "white-sand-volume-1"
+          }
         },
         "release": {
           "date": "2014",
@@ -1912,7 +1995,10 @@
           "confidence": "disputed",
           "note": "\"The series is set on a desert world, Taldain\"",
           "order_index": 240,
-          "relative_to": null
+          "relative_to": {
+            "after": "sixth-of-the-dusk",
+            "before": "white-sand-volume-2"
+          }
         },
         "release": {
           "date": "2016-06-28",
@@ -1983,7 +2069,10 @@
           "confidence": "disputed",
           "note": "\"The series is set on a desert world, Taldain\"",
           "order_index": 250,
-          "relative_to": null
+          "relative_to": {
+            "after": "white-sand-volume-1",
+            "before": "white-sand-volume-3"
+          }
         },
         "release": {
           "date": "2018-02-20",
@@ -2060,7 +2149,10 @@
           "confidence": "disputed",
           "note": "\"The series is set on a desert world, Taldain\"",
           "order_index": 260,
-          "relative_to": null
+          "relative_to": {
+            "after": "white-sand-volume-2",
+            "before": "tress-of-the-emerald-sea"
+          }
         },
         "release": {
           "date": "2019-09-18",
@@ -2137,7 +2229,10 @@
           "confidence": "disputed",
           "note": "\"The story is set on the planet Lumar, which has twelve moons.\"",
           "order_index": 270,
-          "relative_to": null
+          "relative_to": {
+            "after": "white-sand-volume-3",
+            "before": "yumi-and-the-nightmare-painter"
+          }
         },
         "release": {
           "date": "2023-01-01",
@@ -2218,7 +2313,10 @@
           "confidence": "disputed",
           "note": "\"The story takes place on planet Komashi, a world enshrouded by a dark mist.\"",
           "order_index": 280,
-          "relative_to": null
+          "relative_to": {
+            "after": "tress-of-the-emerald-sea",
+            "before": "the-sunlit-man"
+          }
         },
         "release": {
           "date": "2023-07-01",
@@ -2299,7 +2397,10 @@
           "confidence": "disputed",
           "note": "Plot: \"... arrive on the planet Canticle.\"",
           "order_index": 290,
-          "relative_to": null
+          "relative_to": {
+            "after": "yumi-and-the-nightmare-painter",
+            "before": "isles-of-the-emberdark"
+          }
         },
         "release": {
           "date": "2023-10-01",
@@ -2379,7 +2480,10 @@
           "confidence": "disputed",
           "note": "Bibliography: Sixth of the Dusk \"Later reworked into a series of flashbacks within Isles of the Emberdark.\"",
           "order_index": 300,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-sunlit-man",
+            "before": "the-fires-of-december"
+          }
         },
         "release": {
           "date": "2025-07-01",
@@ -2454,7 +2558,10 @@
           "confidence": "disputed",
           "note": "No in-universe year in the sources.",
           "order_index": 310,
-          "relative_to": null
+          "relative_to": {
+            "after": "isles-of-the-emberdark",
+            "before": "arcanum-unbounded"
+          }
         },
         "release": {
           "date": "2026-09-15",
@@ -2524,7 +2631,10 @@
           "confidence": "inferred",
           "note": "\"The nine stories in the collection are set in the worlds of Roshar, Scadrial, Sel, Threnody, First of the Sun, and White Sand\"",
           "order_index": 320,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-fires-of-december",
+            "before": null
+          }
         },
         "release": {
           "date": "2016-11-22",

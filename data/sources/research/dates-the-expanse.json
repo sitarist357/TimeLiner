@@ -1,0 +1,251 @@
+{
+ "universe": "the-expanse",
+ "continuities": {
+  "expanse-books": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Expanse Wiki (Timeline and chronology) keeps a 'Timeline based on known dates ... standard year numbering' with a Books tab, anchored on 2350 for Leviathan Wakes. The same page warns that the 2350 anchor is not affirmed in the text, so every book year below is 'disputed'.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-tv": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Expanse Wiki (Timeline and chronology), 'Timeline (TV)' tab, gives a year for each block of episodes (S01E01 ... S06E06), but it rests on the same unconfirmed 2350 anchor, so every TV year below is 'disputed'.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  }
+ },
+ "units": {
+  "expanse-leviathan-wakes": {
+   "start": {
+    "y": 2350
+   },
+   "end": {
+    "y": 2350
+   },
+   "label": "2350 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology): \"Save for only one, no certain chronological parameter has ever been affirmed within the series ... it is of most likelihood that The Expanse commences in 2350, mostly evidenced by the previous name of the series, '2350'.\" The Books table has \"2350 || Events of book begin. || Orignal date of Roleplaying game which the books are based upon\" and \"2350 || Eros incident || Leviathan Wakes\". Wikipedia (The Expanse novel series, Leviathan Wakes) gives no year.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004",
+    "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191"
+   ]
+  },
+  "expanse-calibans-war": {
+   "start": {
+    "y": 2351
+   },
+   "end": {
+    "y": 2352
+   },
+   "label": "2351–2352 (fan-wiki estimate)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Books table: \"2351 +6 months || Ganymede Incident || CW 1\" and \"2352 || Io Campaign\". The years depend on the unconfirmed 2350 anchor for Leviathan Wakes (see that unit).",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-abaddons-gate": {
+   "start": {
+    "y": 2353
+   },
+   "end": {
+    "y": 2353
+   },
+   "label": "2353 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Books table: \"2353 || Ring gate activates after being crossed by Y Que || AG prologue, AG 1\". The year depends on the unconfirmed 2350 anchor. The table stops here; later books are given only as \"+30 years\" and \"+4 years\" offsets.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-the-butcher-of-anderson-station": {
+   "start": {
+    "y": 2336
+   },
+   "end": {
+    "y": 2336
+   },
+   "label": "c. 2336 (fan-wiki estimate)",
+   "precision": "approx",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (The Butcher of Anderson Station): \"The story is a prequel that takes place prior to Leviathan Wakes. It is about Colonel Fred Johnson and explains the events on Anderson Station\". Timeline and chronology, Books table: \"2336 || Anderson Station Massacre || LW 9\", with the footnote \"Stated as four years prior to the Pallas colony revolt which was stated as 10 years prior to current events in LW\" (2350 − 10 − 4 = 2336). This uses the unconfirmed 2350 anchor, and the novella's later scenes may run past 2336.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/The_Butcher_of_Anderson_Station?oldid=108477",
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-the-last-flight-of-the-cassandra": {
+   "start": {
+    "y": 2350
+   },
+   "end": {
+    "y": 2350
+   },
+   "label": "2350 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (The Last Flight of the Cassandra): \"It is set during the first half of Leviathan Wakes, after the destruction of the Canterbury.\" Leviathan Wakes = 2350 is the wiki's unconfirmed anchor (see that unit).",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/The_Last_Flight_of_the_Cassandra?oldid=109066",
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-drive": {
+   "start": {
+    "y": 2200
+   },
+   "end": {
+    "y": 2200
+   },
+   "label": "c. 2200 (about 150 years before Leviathan Wakes)",
+   "precision": "approx",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Drive): \"The story is a prequel taking place approximately 150 years prior to the main series, concerning Solomon Epstein and his invention of the Epstein drive.\" 2350 (unconfirmed anchor) − ~150 = c. 2200. The Timeline page's book-era section instead puts Epstein's breakthrough at \"129 BXT\", on a relative scale with no fixed year, so this is approximate at best.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Drive?oldid=108476",
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-telltale": {
+   "start": {
+    "y": 2347
+   },
+   "end": {
+    "y": 2347
+   },
+   "label": "2347 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), TV tab: \"2347 || Camina Drummer joins Artemis crew. || The Expanse: A Telltale Series\" and \"2347 || Ambush of the Urshanabi ... || Telltale, episode 1\". Its page on the game says: \"It is set before the television series and follows Camina Drummer\". Relies on the unconfirmed 2350 anchor.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004",
+    "https://expanse.fandom.com/wiki/The_Expanse:_A_Telltale_Series?oldid=109035"
+   ]
+  },
+  "expanse-tv-s1": {
+   "start": {
+    "y": 2350
+   },
+   "end": {
+    "y": 2350
+   },
+   "label": "2350 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2350 || Start of events that covered a seven week period of time\" ... \"2350 || End of events over seven week period of time || S01E09\". The page's intro warns that no year is affirmed on screen and 2350 is the most likely start.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-tv-s2": {
+   "start": {
+    "y": 2350
+   },
+   "end": {
+    "y": 2351
+   },
+   "label": "2350–2351 (fan-wiki estimate)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2350 || Black Sky attempts assasination of Chrisjen Avasarala || S02E01\" ... \"2350 || Eros crashes into Venus || S02E05\"; \"2351 || Ganymede incident || S02E06, S02E07\" ... \"2351 || Arboghast is completely disasembled over Venus || S02E13\". Relies on the unconfirmed 2350 anchor.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-tv-s3": {
+   "start": {
+    "y": 2351
+   },
+   "end": {
+    "y": 2353
+   },
+   "label": "2351–2353 (fan-wiki estimate)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2351 || Sadavir Errinwright's announces ... || S03E01\"; \"2352 || Nuclear strike on earth || S03E03\"; \"2353 || 187 days after ring structure formation ... || S03E07\"; \"2353 || Slow zone incident occurs ... || S03E08–S03E12\". Relies on the unconfirmed 2350 anchor.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-tv-s4": {
+   "start": {
+    "y": 2354
+   },
+   "end": {
+    "y": 2354
+   },
+   "label": "2354 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2354 || Ring blockade run ... || S04E01\" with the footnote \"Sound track released on Vinal was made of 2254 copies to signifiy the date. This is presumably a mistake and was meant to be 2354.\" Further rows dated 2354 cite S04E02–S04E10. This is a fan inference and not an on-screen date.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-tv-s5": {
+   "start": {
+    "y": 2355
+   },
+   "end": {
+    "y": 2355
+   },
+   "label": "2355 (fan-wiki estimate)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2355 || Rocinante drydocked in Tycho station for complete overhaul || S05E01\" through \"2355 || Battle for the Sol gate ... || S05E10\". Relies on the unconfirmed anchor.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  },
+  "expanse-tv-s6": {
+   "start": {
+    "y": 2355
+   },
+   "end": {
+    "y": 2356
+   },
+   "label": "2355–2356 (fan-wiki estimate)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2355-2356 || Numerous more asteroid strikes impact Earth. || S06E01\"; \"Mid 2356 || ... || S06E01\"; \"2356 || Free Navy Conflict Ends. || S06E06\"; \"late 2356 (presumed) || Treaty of Ceres ... || S06E06\". Relies on the unconfirmed anchor.",
+   "source_urls": [
+    "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
+   ]
+  }
+ },
+ "order_conflicts": [
+  "expanse-drive (order 50, after Gods of Risk) is a prequel. Expanse Wiki (Drive): \"a prequel taking place approximately 150 years prior to the main series\". In story order it belongs before expanse-the-butcher-of-anderson-station and expanse-leviathan-wakes.",
+  "expanse-the-butcher-of-anderson-station (order 20) comes after Leviathan Wakes (order 10), but Expanse Wiki (The Butcher of Anderson Station) says: \"The story is a prequel that takes place prior to Leviathan Wakes.\"",
+  "expanse-the-churn (order 70, after Abaddon's Gate) is Amos's Baltimore backstory. Expanse Wiki (The Churn): \"Before his trip to the stars, and before the Rocinante, Amos Burton was confined to Baltimore\". It belongs before Leviathan Wakes.",
+  "expanse-the-last-flight-of-the-cassandra (order 150, after Tiamat's Wrath): Expanse Wiki says \"It is set during the first half of Leviathan Wakes, after the destruction of the Canterbury.\" It belongs right after expanse-leviathan-wakes, or level with it.",
+  "expanse-the-vital-abyss (order 100, after Nemesis Games): Expanse Wiki: \"'Present-day' in this context is sometime between Abaddon's Gate and Cibola Burn.\" It belongs between order 60 and order 80."
+ ],
+ "groupings": [],
+ "not_found": {
+  "expanse-cibola-burn": "Expanse Wiki Timeline Books table ends at 2353 (Abaddon's Gate). The Cibola Burn page and Wikipedia give no year.",
+  "expanse-nemesis-games": "No year on the Expanse Wiki Timeline Books table, the Nemesis Games page or Wikipedia.",
+  "expanse-babylons-ashes": "No year on the Expanse Wiki Timeline, the book page or Wikipedia (Babylon's Ashes, oldid 1384416019).",
+  "expanse-persepolis-rising": "The Expanse Wiki Timeline gives only \"+30 years || Laconia-Sol Conflict begins\" with no base year. Wikipedia (Persepolis Rising) says only \"over thirty years ago\" about Clarissa. Anchoring this to the disputed Babylon's Ashes, which itself has no year, would stack guesses, so it is left undated.",
+  "expanse-tiamats-wrath": "Expanse Wiki gives only relative offsets (\"+4 years || Siege of Laconia\"), with no base year.",
+  "expanse-leviathan-falls": "No year. Wikipedia (Leviathan Falls) says only \"For the first time in more than three decades\".",
+  "expanse-the-churn": "Expanse Wiki (The Churn): set before the Rocinante, with no year.",
+  "expanse-gods-of-risk": "Expanse Wiki: \"an interquel between Caliban's War and Abaddon's Gate\". It gives no year of its own; it could be placed in 2352–2353, but no source states this.",
+  "expanse-the-vital-abyss": "Expanse Wiki: present-day frame \"sometime between Abaddon's Gate and Cibola Burn\", with no year.",
+  "expanse-strange-dogs": "Expanse Wiki: \"appears to take place between the events of the sixth and seventh novels\", with no year.",
+  "expanse-auberon": "No year on the Expanse Wiki (Auberon) page.",
+  "expanse-the-sins-of-our-fathers": "Expanse Wiki: \"takes place after the ninth novel\", with no year."
+ },
+ "summary": "No Expanse year is stated in the books or on screen. The Expanse Wiki itself says \"no certain chronological parameter has ever been affirmed\" and treats 2350 for Leviathan Wakes as the most likely start. Its 'Timeline based on known dates' tables give years for books 1–3 (2350, 2351–52, 2353) and all six TV seasons (2350 → 2356), plus the Telltale game (2347). So every dated unit is 'disputed', and both continuities would switch to gregorian. Books 4–9 and most novellas stay undated: the wiki gives only relative offsets such as '+30 years'. Four novellas are clearly out of story order (see order_conflicts).",
+ "reorder": [
+  "expanse-books"
+ ]
+}

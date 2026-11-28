@@ -7,7 +7,13 @@
     "order": 1,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "before UC",
+      "after_label": "UC",
+      "has_year_zero": false,
+      "label_position": "after",
+      "pad": 0,
+      "note": "University Calendar. L-Space Wiki (University Calendar): \"The years in this calendar are calculated from the foundation of Unseen University, which was in AM 1282. A full year in the UC is 400 days ... most dates in this wiki are according to the University Calendar (UC).\" Every novel's year on this scale is a fan reconstruction."
     },
     "branches": [
       {
@@ -28,7 +34,11 @@
     "alt_orders": [],
     "description": "Terry Pratchett's 41 Discworld novels. No calendar years; the novels run roughly in real time in publication order, with Small Gods earlier. Wikipedia: \"\"The books take place roughly in real time and the characters' ages change to reflect the passing of years.... The main exception is the stand-alone book Small Gods, which appears to take place at some point earlier than most of the other stories\" (Reading order section, tagged).\"",
     "source_urls": [
-      "https://en.wikipedia.org/w/index.php?title=Discworld&oldid=1387370459"
+      "https://en.wikipedia.org/w/index.php?title=Discworld&oldid=1387370459",
+      "https://wiki.lspace.org/index.php?title=University_Calendar&oldid=7212",
+      "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+      "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570",
+      "https://discworld.fandom.com/wiki/Discworld_calendar?oldid=17876"
     ],
     "notes": ""
   },

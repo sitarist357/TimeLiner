@@ -666,17 +666,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Contemporary (no year stated)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "In the first film of the series, Ethan Hunt is framed for the murder of his Impossible Mission Force (IMF) team during a botched mission in Prague and accused of selling government secrets to an arms dealer known only as \"Max\".",
+          "start": {
+            "y": 1996
+          },
+          "end": {
+            "y": 1996
+          },
+          "label": "1996",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"1996\": \"Ethan Hunt is an agent working for the Impossible Mission Force. He, Jim Phelps ... are tasked with getting the NOC list from a party in the Czech Republic.\" The fan timeline appears to follow release years (Wikipedia film articles state no in-story year), so it is disputed.",
           "order_index": 10,
-          "relative_to": {
-            "after": "mi-film-8",
-            "before": "mi-film-2"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "1996-05-22",
@@ -690,7 +691,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_(film)",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }
@@ -1150,17 +1152,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Contemporary (no year stated)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "In the second film, Ethan Hunt goes back in action and works with a professional thief Nyah Nordoff-Hall (Thandie Newton).",
+          "start": {
+            "y": 1999
+          },
+          "end": {
+            "y": 1999
+          },
+          "label": "1999",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"1999\": \"Ethan Hunt, while on holiday, is alerted by the IMF that someone has used his identity to assist Russian molecular biologist, Dr. Vladimir Nekhorvich\". (The film was released in 2000.) The fan timeline appears to follow release years (Wikipedia film articles state no in-story year), so it is disputed.",
           "order_index": 20,
-          "relative_to": {
-            "after": "mi-film-1",
-            "before": "mi-film-3"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2000-05-24",
@@ -1174,7 +1177,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_2",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }
@@ -1409,17 +1413,20 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Contemporary (no year stated)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "In the third film, Ethan is engaged to Julia Meade (Michelle Monaghan), who is unaware of his true job.",
+          "start": {
+            "y": 2006,
+            "m": 5
+          },
+          "end": {
+            "y": 2006,
+            "m": 5
+          },
+          "label": "May 2006",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"2006\", \"May 18\": \"Ethan Hunt has retired from field work for the Impossible Missions Force and instead trains recruits while settling down with his fiancée, Julia Meade\" through \"May 20-23\". The fan timeline appears to follow release years (Wikipedia film articles state no in-story year), so it is disputed.",
           "order_index": 30,
-          "relative_to": {
-            "after": "mi-film-2",
-            "before": "mi-film-4"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2006-05-05",
@@ -1433,7 +1440,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_III",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }
@@ -1983,17 +1991,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Contemporary (no year stated)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "In the fourth film, Ethan and the entire IMF are framed for the bombing of the Kremlin while investigating an individual known only as \"Cobalt\" (Michael Nyqvist).",
+          "start": {
+            "y": 2011
+          },
+          "end": {
+            "y": 2011
+          },
+          "label": "2011",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"2011\": \"On assignment in Budapest, Hungary, to intercept a courier working for a person of interest code-named \\\"Cobalt\\\", IMF agent Trevor Hanaway is killed\". The fan timeline appears to follow release years (Wikipedia film articles state no in-story year), so it is disputed.",
           "order_index": 40,
-          "relative_to": {
-            "after": "mi-film-3",
-            "before": "mi-film-5"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2011-12-21",
@@ -2007,7 +2016,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Ghost_Protocol",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }
@@ -2404,17 +2414,20 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Contemporary (no year stated)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "In the fifth film, Ethan Hunt comes under threat from the Syndicate.",
+          "start": {
+            "y": 2015,
+            "m": 3
+          },
+          "end": {
+            "y": 2015,
+            "m": 8
+          },
+          "label": "March–August 2015",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"2015\": \"In Belarus, Ethan Hunt and his team are trying to intercept a package of radioactive VX nerve gas\", with sub-headings \"March 12\" (Capture of Ethan Hunt) to \"August 24\" (Capture of Solomon Lane). The fan timeline appears to follow release years (Wikipedia film articles state no in-story year), so it is disputed.",
           "order_index": 50,
-          "relative_to": {
-            "after": "mi-film-4",
-            "before": "mi-film-6"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2015-07-31",
@@ -2428,7 +2441,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Rogue_Nation",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }
@@ -2825,17 +2839,20 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Two years after Rogue Nation",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Set two years after the events of Rogue Nation, Fallout follows Impossible Missions Force agent Ethan Hunt (Cruise) and his team in their efforts to prevent a nuclear attack by terrorist Solomon Lane (Harris) and the mysterious extremist John Lark.",
+          "start": {
+            "y": 2017,
+            "m": 4
+          },
+          "end": {
+            "y": 2017,
+            "m": 4
+          },
+          "label": "April 2017",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"2017 — April\"; the \"2016\" entry reads \"One to two years after the capture of Solomon Lane, the remains of his organization The Syndicate have reformed into a terrorist group\". The existing label is \"Two years after Rogue Nation\" (August 2015 + ~2 years = 2017). The fan timeline appears to follow release years (Wikipedia film articles state no in-story year), so it is disputed.",
           "order_index": 60,
-          "relative_to": {
-            "after": "mi-film-5",
-            "before": "mi-film-7"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2018-07-27",
@@ -2849,7 +2866,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%E2%80%93_Fallout&oldid=1388071765"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%E2%80%93_Fallout&oldid=1388071765",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }
@@ -3111,17 +3129,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Contemporary (no year stated)",
-          "precision": "relative",
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026 (two months before The Final Reckoning)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "In the seventh film, an AI called the Entity is responsible for the sinking of the next-generation Russian submarine Sevastopol.",
+          "note": "Mission Impossible Wiki (Timeline) files this film under the heading \"2026\" for Dead Reckoning, with a \"2 months later\" sub-heading for The Final Reckoning. TimeLiner already dates mi-film-8 to 2026 (\"two months after Dead Reckoning\"), so 2026 minus two months is still 2026 unless Final Reckoning is set in January or February. Inferred.",
           "order_index": 70,
-          "relative_to": {
-            "after": "mi-film-6",
-            "before": null
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2023-07-12",
@@ -3135,7 +3154,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Dead_Reckoning_Part_One",
-          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042"
+          "https://en.wikipedia.org/w/index.php?title=Mission%3A_Impossible_%28film_series%29&oldid=1387927042",
+          "https://missionimpossible.fandom.com/wiki/Timeline?oldid=16619"
         ],
         "notes": ""
       }

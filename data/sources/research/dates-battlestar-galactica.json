@@ -1,0 +1,94 @@
+{
+  "universe": "battlestar-galactica",
+  "continuities": {
+    "bsg-original": {
+      "calendar": {"kind": "gregorian"},
+      "why": "Wikipedia (Galactica 1980): \"Set during the year 1980, and a generation after the original series, the Galactica and its fleet ... have finally discovered Earth\", in Category:Television series set in 1980. The 1978 series has no Earth year of its own.",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Galactica_1980&oldid=1387213399"]
+    },
+    "bsg-reimagined": {
+      "calendar": {"kind": "era", "before_label": "BCH", "after_label": "ACH", "has_year_zero": false, "label_position": "after", "pad": 0,
+        "note": "Years before / after the Fall of the Twelve Colonies (the 'Cylon holocaust' of the Miniseries). This is the Battlestar Wiki's own convention, not an on-screen term. Battlestar Wiki (Timeline (RDM)): \"By convention, all dates are relative to the Fall of the Twelve Colonies. Events before the Fall are marked as 'BCH,' or 'Before Cylon holocaust'\" and \"1 ACH (After Colonial Holocaust) denotes a period of 365 days, the epoch of which is the Fall of the Twelve Colonies.\" The Fall year is shown as 1 ACH."},
+      "why": "The show gives no absolute calendar, but it states intervals from the Fall (Caprica: 58 years before; the First Cylon War ended 40 years before). The Battlestar Wiki builds a BCH/ACH timeline from them. The finale's \"150,000 years ago\" epilogue only places the whole story relative to modern Earth and is not usable as a calendar.",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    }
+  },
+  "units": {
+    "galactica-1980": {
+      "start": {"y": 1980}, "end": {"y": 1980}, "label": "1980",
+      "precision": "year", "confidence": "stated",
+      "note": "Wikipedia (Galactica 1980): \"Set during the year 1980, and a generation after the original series\"; Category:Television series set in 1980.",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Galactica_1980&oldid=1387213399"]
+    },
+    "bsg-1978": {
+      "start": {"y": 1950}, "end": {"y": 1950}, "label": "c. 1950 (30 years before Galactica 1980)",
+      "precision": "approx", "confidence": "disputed",
+      "note": "Wikipedia (Galactica 1980): \"Set 30 years after the original series\" and \"Set during the year 1980\" (1980 − 30 = c. 1950). The same article calls this a plot hole: \"The premise of setting the series thirty years after the original series created a plot hole ... the Colonial Fleet could not have possibly reached Earth until the turn of the 21st Century rather than in 1980.\" So the date is disputed.",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Galactica_1980&oldid=1387213399"]
+    },
+    "bsg-1978-film": {
+      "start": {"y": 1950}, "end": {"y": 1950}, "label": "c. 1950 (30 years before Galactica 1980)",
+      "precision": "approx", "confidence": "disputed",
+      "note": "Same basis as bsg-1978 (the film is the series' pilot): Wikipedia (Galactica 1980): \"Set 30 years after the original series\" + \"Set during the year 1980\". The article flags this as a plot hole.",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Galactica_1980&oldid=1387213399"]
+    },
+    "caprica": {
+      "start": {"y": -58}, "end": {"y": -58}, "label": "58 BCH",
+      "precision": "year", "confidence": "stated",
+      "note": "Wikipedia (Caprica): \"Caprica is set 58 years before the main series\"; pilot summary: \"It is 58 years before the Fall\". Battlestar Wiki (Timeline (RDM)): \"58—52 years BCH: ... Daniel Graystone creates the first Cylons\". The series covers part of 58–52 BCH; 58 BCH is its start.",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Caprica_(TV_series)&oldid=1387197104", "https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    },
+    "bsg-blood-and-chrome": {
+      "start": {"y": -42}, "end": {"y": -42}, "label": "42 BCH (tenth year of the First Cylon War)",
+      "precision": "year", "confidence": "inferred",
+      "note": "Wikipedia (Blood & Chrome): \"Set in the tenth year of the First Cylon War\". Battlestar Wiki (Timeline (RDM)): \"52 years BCH: Cylon revolt starts the first Cylon War\" and \"42 years BCH: William Adama begins his service in the Colonial Fleet as a Raptor pilot aboard Galactica ... 10 years into the Cylon War ('Hero,' Blood and Chrome)\". 52 − 10 = 42 BCH.",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_Blood_%26_Chrome&oldid=1383053090", "https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    },
+    "bsg-miniseries": {
+      "start": {"y": 1}, "end": {"y": 1}, "label": "1 ACH (the Fall)",
+      "precision": "year", "confidence": "stated",
+      "note": "Battlestar Wiki (Timeline (RDM)): \"1 ACH (After Colonial Holocaust) denotes a period of 365 days, the epoch of which is the Fall of the Twelve Colonies.\" Its 'Return of the Cylons' section (Zero Hour) is sourced to \"Miniseries, Night 1/2\". This is the epoch by definition.",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    },
+    "bsg-2004-s1": {
+      "start": {"y": 1}, "end": {"y": 1}, "label": "1 ACH",
+      "precision": "year", "confidence": "inferred",
+      "note": "Battlestar Wiki (Timeline (RDM)): \"The events of this time period [1 ACH] correspond to the majority of Season 1 and Season 2\".",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    },
+    "bsg-2004-s2": {
+      "start": {"y": 1}, "end": {"y": 2}, "label": "1–2 ACH (ends with the one-year jump)",
+      "precision": "range", "confidence": "inferred",
+      "note": "Battlestar Wiki (Timeline (RDM)): 1 ACH covers \"the majority of Season 1 and Season 2\"; \"The 'one year time jump' depicted at the end of Lay Down Your Burdens, Part II occurs during 2 ACH, beginning with the Cylon invasion of New Caprica\".",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660", "https://en.battlestarwiki.org/w/index.php?title=Timeline_-_Season_2_(RDM)&oldid=249244"]
+    },
+    "bsg-2004-s3": {
+      "start": {"y": 2}, "end": {"y": 3}, "label": "2–3 ACH",
+      "precision": "range", "confidence": "inferred",
+      "note": "Battlestar Wiki (Timeline (RDM)): section \"== 2 ACH to 3 ACH ==\" contains \"=== Season 3 ===\" (\"The 'one year time jump' ... occurs during 2 ACH, beginning with the Cylon invasion of New Caprica\").",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    },
+    "bsg-2004-s4": {
+      "start": {"y": 3}, "end": {"y": 4}, "label": "3–4 ACH (epilogue c. 150,000 years before the present day)",
+      "precision": "range", "confidence": "inferred",
+      "note": "Battlestar Wiki (Timeline (RDM)): section \"== 3 ACH to 4 ACH ==\" contains \"=== Season 4 ===\". The same page says \"The Cylon holocaust occurs more than 150,000 years ago\" (finale epilogue), which is relative to modern Earth and is not used here.",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660", "https://en.battlestarwiki.org/w/index.php?title=Timeline_-_Season_4_(RDM)&oldid=263691"]
+    },
+    "bsg-razor": {
+      "start": {"y": 1}, "end": {"y": 1}, "label": "1 ACH (flashbacks to 1 ACH and the First Cylon War)",
+      "precision": "year", "confidence": "inferred",
+      "note": "Wikipedia (Battlestar Galactica: Razor): \"Razor takes place during the first thirty days of Lee Adama's Pegasus command during the period originally covered in the second half of season 2\". Battlestar Wiki puts that period, and Pegasus at Zero Hour (\"Pegasus undergoes refit while Kendra Shaw is assigned ... (Razor)\"), in 1 ACH. Flashbacks also show \"the end of the first Cylon War over 40 years earlier\".",
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_Razor&oldid=1385395591", "https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    },
+    "bsg-the-plan": {
+      "start": {"y": 1}, "end": {"y": 1}, "label": "1 ACH",
+      "precision": "year", "confidence": "inferred",
+      "note": "Battlestar Wiki (Timeline (RDM)), 1 ACH / Zero Hour: \"The Cylon fleet gathers at a staging area close to The Colony (The Plan)\", \"The Cylon occupation of the Colonies begins (33, Downloaded, The Plan)\". The Plan retells the Fall and the first-season period, all within 1 ACH.",
+      "source_urls": ["https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"]
+    }
+  },
+  "order_conflicts": [],
+  "groupings": [],
+  "not_found": {},
+  "summary": "Every unit is dated. Reimagined: on an era calendar relative to the Fall, using the Battlestar Wiki's BCH/ACH convention. Caprica is 58 BCH (stated on Wikipedia), Blood & Chrome 42 BCH (10th year of a war that began 52 BCH), and the Miniseries is 1 ACH. Seasons 1–4 run 1 ACH → 4 ACH, and Razor and The Plan fall in 1 ACH. Note that BCH/ACH are wiki labels, not on-screen terms. Original continuity: Galactica 1980 is stated as 1980. The 1978 film and series are c. 1950 ('30 years' earlier), marked disputed because Wikipedia itself calls it a plot hole. The '150,000 years ago' finale gives no usable calendar."
+}

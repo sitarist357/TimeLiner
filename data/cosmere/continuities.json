@@ -7,7 +7,13 @@
     "order": 1,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "Roshar",
+      "after_label": "Roshar",
+      "has_year_zero": false,
+      "label_position": "before",
+      "pad": 0,
+      "note": "Rosharan calendar years, used only for the Stormlight Archive books on Roshar. Coppermind (The Stormlight Archive): \"All years are from the Rosharan calendar.\" Coppermind (Roshar, Calendar): \"a year on Roshar is 500 days long ... a Rosharan year is only 10% longer than the cosmere standard\". The Rosharan era has no official abbreviation; 'Rosharan' is a descriptive label. Coppermind does not say whether the calendar has a year 0 (has_year_zero false is a default). Books on other worlds stay undated in this continuity (see summary)."
     },
     "branches": [
       {
@@ -28,7 +34,9 @@
     "alt_orders": [],
     "description": "One shared universe across Sanderson's Cosmere books. In-universe years are never given; order is relative and built from Sanderson's own confirmed chronology plus within-series statements on Wikipedia. Wikipedia: \"\"The Cosmere is the name of the universe in which Elantris, Mistborn, Warbreaker, The Stormlight Archive, White Sand, Tress of the Emerald Sea, Yumi and the Nightmare Painter, The Sunlit Man, Isles of the Emberdark, The Fires of December, and stories contained in Arcanum Unbounded: The Cosmere Collection are all set.\"\"",
     "source_urls": [
-      "https://en.wikipedia.org/w/index.php?title=Brandon_Sanderson&oldid=1385401866"
+      "https://en.wikipedia.org/w/index.php?title=Brandon_Sanderson&oldid=1385401866",
+      "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676",
+      "https://coppermind.net/w/index.php?title=Roshar&oldid=227254"
     ],
     "notes": ""
   }

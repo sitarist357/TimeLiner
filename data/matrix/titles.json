@@ -38,17 +38,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "anthology: 2148 machine-war history up to the eve of Reloaded",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "In 2148, following the rest of humanity's refusal to share the planet with the machines, the United Nations unleashes an all-out nuclear bombardment against Zero One … Kid's Story takes place during the six-month gap between The Matrix and The Matrix Reloaded … [franchise:] the Animatrix short film The Second Renaissance act as prequels to the films Nine shorts spanning the 22nd-century war (2148 stated in The Second Renaissance) to the six-month gap after The Matrix. One unit (direct-to-video anthology film); placed first because its prequel shorts are the earliest material, although some shorts fall after The Matrix.",
+          "start": {
+            "y": 2090
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "2090 to the eve of Reloaded (c. 2199)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Wikipedia (The Animatrix): \"The relationship between humans and machines begins to sour in the year 2090, when a domestic android is threatened by its owner\" (The Second Renaissance). Matrix Wiki (History): \"2090 — Start of the Second Renaissance\"; \"2139–2199\" for the Machine War. The later shorts (Final Flight of the Osiris, Kid's Story) sit around The Matrix and Reloaded (Matrix Wiki Timeline), i.e. c. 2199 on Zion's reckoning. Matrix Wiki (2199): \"As Morpheus explained to the newly freed Neo, the figure \\\"2199\\\" was just an approximation and that no one from the Resistance was certain what year it actually was ... it could have actually been as late as 2699\". Matrix Wiki (History) instead files the trilogy under \"c.2699\" / \"c.2699-2700\".",
           "order_index": 10,
-          "relative_to": {
-            "after": "the-matrix",
-            "before": "enter-the-matrix"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2003-06-03",
@@ -62,7 +63,10 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Animatrix",
-          "https://en.wikipedia.org/w/index.php?title=The_Animatrix&oldid=1387507275"
+          "https://en.wikipedia.org/w/index.php?title=The_Animatrix&oldid=1387507275",
+          "https://matrix.fandom.com/wiki/History?oldid=57026",
+          "https://matrix.fandom.com/wiki/Timeline?oldid=56935",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815"
         ],
         "notes": ""
       }
@@ -569,17 +573,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "just before and alongside Reloaded",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "The game takes place at roughly the same time as the events in Reloaded. … The story begins with Niobe, captain of the Logos, and Ghost, her first mate, retrieving a package left in the Matrix by the crew of the recently destroyed rebel ship Osiris. Placed before Reloaded because it opens with the Osiris package that leads into the film; it overlaps Reloaded.",
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "c. 2199 (alongside Reloaded)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Matrix Wiki (Timeline): \"Enter the Matrix (follows on from Final Flight of the Osiris and continues parallel to Reloaded)\"; trilogy \"Believed by the Resistance to be around 2199 but is in fact perhaps 500 years later.\" Same year as the-matrix's c. 2199 (Reloaded is about six months later). Matrix Wiki (2199): \"As Morpheus explained to the newly freed Neo, the figure \\\"2199\\\" was just an approximation and that no one from the Resistance was certain what year it actually was ... it could have actually been as late as 2699\". Matrix Wiki (History) instead files the trilogy under \"c.2699\" / \"c.2699-2700\".",
           "order_index": 30,
-          "relative_to": {
-            "after": "the-animatrix",
-            "before": "the-matrix-reloaded"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2003-05-15",
@@ -593,7 +598,10 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Enter_the_Matrix",
-          "https://en.wikipedia.org/w/index.php?title=Enter_the_Matrix&oldid=1373480062"
+          "https://en.wikipedia.org/w/index.php?title=Enter_the_Matrix&oldid=1373480062",
+          "https://matrix.fandom.com/wiki/Timeline?oldid=56935",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815",
+          "https://matrix.fandom.com/wiki/History?oldid=57026"
         ],
         "notes": ""
       }
@@ -666,17 +674,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "six months after The Matrix",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "Six months after escaping the Matrix, Neo and Trinity are now romantically involved.",
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "c. 2199 (six months after The Matrix)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Matrix Wiki (Timeline) note: \"with The Matrix set in 1999 [inside the simulation] and Reloaded and Revolutions around six months after\"; trilogy \"Believed by the Resistance to be around 2199 but is in fact perhaps 500 years later.\" c. 2199 + six months, so the year label stays c. 2199 (it may roll into 2200). Matrix Wiki (History): \"c.2699-2700 — The following events happen in a span of six months\". Matrix Wiki (2199): \"As Morpheus explained to the newly freed Neo, the figure \\\"2199\\\" was just an approximation and that no one from the Resistance was certain what year it actually was ... it could have actually been as late as 2699\". Matrix Wiki (History) instead files the trilogy under \"c.2699\" / \"c.2699-2700\".",
           "order_index": 40,
-          "relative_to": {
-            "after": "enter-the-matrix",
-            "before": "the-matrix-revolutions"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2003-05-15",
@@ -690,7 +699,10 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Matrix_Reloaded",
-          "https://en.wikipedia.org/w/index.php?title=The_Matrix_Reloaded&oldid=1383249718"
+          "https://en.wikipedia.org/w/index.php?title=The_Matrix_Reloaded&oldid=1383249718",
+          "https://matrix.fandom.com/wiki/Timeline?oldid=56935",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815",
+          "https://matrix.fandom.com/wiki/History?oldid=57026"
         ],
         "notes": ""
       }
@@ -1150,17 +1162,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "directly after Reloaded",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "A direct sequel titled The Matrix Revolutions was released six months later on November 5, 2003.",
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "c. 2199 (directly after Reloaded)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Matrix Wiki (Timeline): trilogy \"Believed by the Resistance to be around 2199 but is in fact perhaps 500 years later\"; Revolutions follows Reloaded directly. Matrix Wiki (History) files it under \"c. 2700 — Event: The Matrix Revolutions\". Matrix Wiki (2199): \"As Morpheus explained to the newly freed Neo, the figure \\\"2199\\\" was just an approximation and that no one from the Resistance was certain what year it actually was ... it could have actually been as late as 2699\". Matrix Wiki (History) instead files the trilogy under \"c.2699\" / \"c.2699-2700\".",
           "order_index": 50,
-          "relative_to": {
-            "after": "the-matrix-reloaded",
-            "before": "the-matrix-online"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2003-11-05",
@@ -1174,7 +1187,10 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Matrix_Revolutions",
-          "https://en.wikipedia.org/w/index.php?title=The_Matrix_Reloaded&oldid=1383249718"
+          "https://en.wikipedia.org/w/index.php?title=The_Matrix_Reloaded&oldid=1383249718",
+          "https://matrix.fandom.com/wiki/Timeline?oldid=56935",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815",
+          "https://matrix.fandom.com/wiki/History?oldid=57026"
         ],
         "notes": ""
       }
@@ -1580,17 +1596,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after Revolutions",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "the online video game The Matrix Online was a direct sequel to Revolutions. Placed before Resurrections (set sixty years after Revolutions) by inference; no source compares the two.",
+          "start": {
+            "y": 2200
+          },
+          "end": {
+            "y": 2204
+          },
+          "label": "c. 2200–2204 (four years after Revolutions)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Matrix Wiki (History), \"C. 2701 - C. 2705 — Event: The Matrix Online — It is as-yet unclear how \\\"canon\\\" the following events should be considered. The story of the MMORPG occurred in real time from 2005 to 2009, across four years. Thus within the narrative it began around 2701 with storylines lasting through 2705.\" That is about one to five years after Revolutions (c. 2700 on that page). Rebased onto this continuity's Zion reckoning (Revolutions c. 2199) it is c. 2200–2204. Arithmetic on a disputed base, and the canon status is unclear.",
           "order_index": 60,
-          "relative_to": {
-            "after": "the-matrix-revolutions",
-            "before": "the-matrix-resurrections"
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2005-03-22",
@@ -1604,7 +1621,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Matrix_Online",
-          "https://en.wikipedia.org/w/index.php?title=The_Matrix_(franchise)&oldid=1387960713"
+          "https://en.wikipedia.org/w/index.php?title=The_Matrix_(franchise)&oldid=1387960713",
+          "https://matrix.fandom.com/wiki/History?oldid=57026",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815"
         ],
         "notes": ""
       }
@@ -1677,17 +1696,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "sixty years after Revolutions",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "Set sixty years after Revolutions, the film follows Neo, who lives a seemingly ordinary life as a video game developer having trouble with distinguishing fantasy from reality. If The Matrix is c. 2199 this would be roughly the 2260s, but the anchor is itself approximate, so no year is set.",
+          "start": {
+            "y": 2259
+          },
+          "end": {
+            "y": 2259
+          },
+          "label": "c. 2259 (sixty years after Revolutions)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Wikipedia (The Matrix Resurrections): \"Set sixty years after Revolutions\". Matrix Wiki (Timeline): \"Roughly 60 years pass between the events of The Matrix Revolutions and The Matrix Resurrections.\" c. 2199 + 60 = c. 2259 on Zion's reckoning. Matrix Wiki (History) files it under \"c. 2760\". Matrix Wiki (2199): \"As Morpheus explained to the newly freed Neo, the figure \\\"2199\\\" was just an approximation and that no one from the Resistance was certain what year it actually was ... it could have actually been as late as 2699\". Matrix Wiki (History) instead files the trilogy under \"c.2699\" / \"c.2699-2700\".",
           "order_index": 70,
-          "relative_to": {
-            "after": "the-matrix-online",
-            "before": null
-          }
+          "relative_to": null
         },
         "release": {
           "date": "2021-12-22",
@@ -1701,7 +1721,10 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Matrix_Resurrections",
-          "https://en.wikipedia.org/w/index.php?title=The_Matrix_Resurrections&oldid=1386380600"
+          "https://en.wikipedia.org/w/index.php?title=The_Matrix_Resurrections&oldid=1386380600",
+          "https://matrix.fandom.com/wiki/Timeline?oldid=56935",
+          "https://matrix.fandom.com/wiki/History?oldid=57026",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815"
         ],
         "notes": ""
       }
@@ -2008,12 +2031,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "retells the trilogy",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Players assume the role of Neo, with the objective of guiding the character through the events of The Matrix trilogy Single-entry continuity (retelling with an alternate ending).",
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "c. 2199 (retells the trilogy)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Matrix Wiki (Timeline): \"The Matrix: Path of Neo runs parallel to the events of the films (beginning with Morpheus offering Neo the choice), filling in some details between them, and features an alternative ending.\" The films are \"Believed by the Resistance to be around 2199 but is in fact perhaps 500 years later.\" Matrix Wiki (2199): \"As Morpheus explained to the newly freed Neo, the figure \\\"2199\\\" was just an approximation and that no one from the Resistance was certain what year it actually was ... it could have actually been as late as 2699\". Matrix Wiki (History) instead files the trilogy under \"c.2699\" / \"c.2699-2700\".",
           "order_index": 10,
           "relative_to": null
         },
@@ -2029,7 +2056,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Matrix:_Path_of_Neo",
-          "https://en.wikipedia.org/w/index.php?title=The_Matrix%3A_Path_of_Neo&oldid=1383333540"
+          "https://en.wikipedia.org/w/index.php?title=The_Matrix%3A_Path_of_Neo&oldid=1383333540",
+          "https://matrix.fandom.com/wiki/Timeline?oldid=56935",
+          "https://matrix.fandom.com/wiki/2199?oldid=52815"
         ],
         "notes": ""
       }

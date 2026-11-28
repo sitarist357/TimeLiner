@@ -1211,12 +1211,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "before Agito",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "The series served as an indirect sequel to Kamen Rider Kuuga, which this show is meant to be set in the same universe as the previous show, and the first Kamen Rider series to not have an ending sequence.",
+          "start": {
+            "y": 2000
+          },
+          "end": {
+            "y": 2000
+          },
+          "label": "2000",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Kamen Rider Wiki (Revival, Kuuga episode 1): \"The year is 2000. A mysterious ancient tomb is discovered in the Japanese Alps.\" Stated for the opening; the year of later episodes was not checked.",
           "order_index": 10,
           "relative_to": null
         },
@@ -1232,7 +1236,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Kamen_Rider_Kuuga",
-          "https://en.wikipedia.org/w/index.php?title=Kamen_Rider_Agito&oldid=1386634823"
+          "https://en.wikipedia.org/w/index.php?title=Kamen_Rider_Agito&oldid=1386634823",
+          "https://kamenrider.fandom.com/wiki/Revival?oldid=1102894"
         ],
         "notes": ""
       }
@@ -1308,12 +1313,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after Kuuga",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "The series served as an indirect sequel to Kamen Rider Kuuga, which this show is meant to be set in the same universe as the previous show, and the first Kamen Rider series to not have an ending sequence.",
+          "start": {
+            "y": 2001
+          },
+          "end": {
+            "y": 2001
+          },
+          "label": "2001",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Kamen Rider Wiki (Kamen Rider Agito): \"In-universe, Agito explicitly states that the show takes place two years after the eradication of Unidentified Lifeforms ... However Agito is set in 2001, meaning only a year at most would have passed since Kuuga, creating a continuity error.\" Disputed because the wiki itself flags the conflict (2000 + 2 = 2002 vs stated 2001).",
           "order_index": 20,
           "relative_to": null
         },
@@ -1329,7 +1338,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Kamen_Rider_Agito",
-          "https://en.wikipedia.org/w/index.php?title=Kamen_Rider_Agito&oldid=1386634823"
+          "https://en.wikipedia.org/w/index.php?title=Kamen_Rider_Agito&oldid=1386634823",
+          "https://kamenrider.fandom.com/wiki/Kamen_Rider_Agito?oldid=1131568"
         ],
         "notes": ""
       }
@@ -1993,12 +2003,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "standalone",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Each Kamen Rider series takes place in a standalone continuity within the same universe, the exceptions to this rule being Kamen Rider Decade, Kamen Rider Build, Kamen Rider Zi-O and Kamen Rider Gotchard, with each often crossing over to fight against a common foe in their summer-billed movies taken place somewhere before/after the events of their respective series primarily through the yearly Kamen Rider Movie War film series and/or with the Super Sentai franchise through the Super Hero Taisen film series.",
+          "start": {
+            "y": 1986
+          },
+          "end": {
+            "y": 2009
+          },
+          "label": "1986–87 and 2008–09",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Kamen Rider Wiki (Kamen Rider Kiva): \"The story is split between the actions of Wataru in the present (2008-09) and his father Otoya in the past (1986-87)\".",
           "order_index": 10,
           "relative_to": null
         },
@@ -2014,7 +2028,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Kamen_Rider_Kiva",
-          "https://en.wikipedia.org/w/index.php?title=Kamen_Rider&oldid=1382172846"
+          "https://en.wikipedia.org/w/index.php?title=Kamen_Rider&oldid=1382172846",
+          "https://kamenrider.fandom.com/wiki/Kamen_Rider_Kiva?oldid=1110220"
         ],
         "notes": ""
       }

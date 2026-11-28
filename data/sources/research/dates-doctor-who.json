@@ -1,0 +1,334 @@
+{
+ "universe": "doctor-who",
+ "continuities": {
+  "whoniverse": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Several single-story units (TV movie, Christmas/New Year specials, Torchwood: Children of Earth, K9 and Company, Class) have setting dates stated in TARDIS Data Core infoboxes. Season units stay relative. The order_index stays the Doctor's personal timeline, so dates will not be monotonic with order (time travel).",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/The_Christmas_Invasion_(TV_story)?oldid=3864335",
+    "https://tardis.fandom.com/wiki/Children_of_Earth:_Day_One_(TV_story)?oldid=3820337"
+   ]
+  }
+ },
+ "units": {
+  "doctor-who-1996": {
+   "start": {
+    "y": 1999,
+    "m": 12
+   },
+   "end": {
+    "y": 2000,
+    "m": 1
+   },
+   "label": "30 December 1999 – 1 January 2000",
+   "precision": "range",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Doctor Who (TV story)\": \"setting = San Francisco, 30 December 1999 - 1 January 2000\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/Doctor_Who_(TV_story)?oldid=3861750"
+   ]
+  },
+  "doctor-who-2005-special-2005-christmas": {
+   "start": {
+    "y": 2006,
+    "m": 12
+   },
+   "end": {
+    "y": 2006,
+    "m": 12
+   },
+   "label": "Christmas 2006",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Christmas Invasion (TV story)\": \"setting = London, 24-25 December 2006\". (Set a year after \"Rose\", not in its 2005 broadcast year.)",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/The_Christmas_Invasion_(TV_story)?oldid=3864335"
+   ]
+  },
+  "doctor-who-2005-special-2006-christmas": {
+   "start": {
+    "y": 2007,
+    "m": 12
+   },
+   "end": {
+    "y": 2007,
+    "m": 12
+   },
+   "label": "Christmas Eve 2007",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Runaway Bride (TV story)\": \"setting = London, Christmas Eve 2007\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/The_Runaway_Bride_(TV_story)?oldid=3837883"
+   ]
+  },
+  "doctor-who-2005-special-2007-christmas": {
+   "start": {
+    "y": 2008,
+    "m": 12
+   },
+   "end": {
+    "y": 2008,
+    "m": 12
+   },
+   "label": "Christmas, late 2000s (2008?)",
+   "precision": "approx",
+   "confidence": "disputed",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Voyage of the Damned (TV story)\": \"setting = Titanic, 24-25 December, the 2000s\", with the note \"Although Voyage of the Damned is supposedly set the Christmas after the 2007 setting of The Runaway Bride, the Doctor Who series which aired immediately before and after Voyage give contradicting dates for when their present day is set.\" 2008 = the Christmas after 2007 (inference). The wiki itself only commits to \"the 2000s\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/Voyage_of_the_Damned_(TV_story)?oldid=3845558",
+    "https://tardis.fandom.com/wiki/The_Runaway_Bride_(TV_story)?oldid=3837883"
+   ]
+  },
+  "doctor-who-2005-special-2016-christmas": {
+   "start": {
+    "y": 2010
+   },
+   "end": {
+    "y": 2019
+   },
+   "label": "2010s",
+   "precision": "range",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Return of Doctor Mysterio (TV story)\": \"setting = New York City, 2010s\". Decade only.",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/The_Return_of_Doctor_Mysterio_(TV_story)?oldid=3850920"
+   ]
+  },
+  "doctor-who-2005-special-2019-new-year": {
+   "start": {
+    "y": 2019,
+    "m": 1
+   },
+   "end": {
+    "y": 2019,
+    "m": 1
+   },
+   "label": "1 January 2019",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Resolution (TV story)\": \"setting = Great Britain, Tuesday 1 January 2019\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/Resolution_(TV_story)?oldid=3843919"
+   ]
+  },
+  "doctor-who-2005-special-2021-new-year": {
+   "start": {
+    "y": 2021,
+    "m": 1
+   },
+   "end": {
+    "y": 2021,
+    "m": 1
+   },
+   "label": "1–3 January 2021",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Revolution of the Daleks (TV story)\": \"setting = Earth, 1 - 3 January 2021\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/Revolution_of_the_Daleks_(TV_story)?oldid=3849829"
+   ]
+  },
+  "doctor-who-2005-special-2023-christmas": {
+   "start": {
+    "y": 2023,
+    "m": 12
+   },
+   "end": {
+    "y": 2023,
+    "m": 12
+   },
+   "label": "Christmas 2023 (with 2004 flashback)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Church on Ruby Road (TV story)\": \"setting = Notting Hill, London, 22-24 December 2023 | Ruby Road, Manchester, 24 December 2004\". Dated to the main 2023 setting; the 2004 scenes are a flashback/time-travel segment.",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/The_Church_on_Ruby_Road_(TV_story)?oldid=3853026"
+   ]
+  },
+  "torchwood-s1": {
+   "start": {
+    "y": 2006
+   },
+   "end": {
+    "y": 2009
+   },
+   "label": "Between 2006 and 2009 (disputed)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Everything Changes (TV story)\": \"setting = Cardiff, 2000s\", with the note \"Episodes 1-10 of the first series of Torchwood are set anywhere from 2006-2009 as a result of conflicting evidence shown in the episodes ...\". The same page also notes that a CIA file in \"The New World\" says Gwen \"joined Torchwood in October 2006\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/Everything_Changes_(TV_story)?oldid=3795956"
+   ]
+  },
+  "torchwood-s3": {
+   "start": {
+    "y": 2009,
+    "m": 9
+   },
+   "end": {
+    "y": 2009,
+    "m": 9
+   },
+   "label": "September 2009",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Children of Earth: Day One (TV story)\": \"setting = Cardiff, East Grinstead and London, September 2009\". Plot: \"Forty-four years later, in Cardiff, September 2009, at 8:40 am GMT ...\". Children of Earth runs over five consecutive days.",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/Children_of_Earth:_Day_One_(TV_story)?oldid=3820337"
+   ]
+  },
+  "torchwood-s4": {
+   "start": {
+    "y": 2011,
+    "m": 3
+   },
+   "end": {
+    "y": 2011
+   },
+   "label": "2011 (from 18 March)",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The New World (TV story)\" (Miracle Day episode 1): \"setting = Jacksonville, rural Wales and Langley, 18-21 March 2011\". Only the opening episode was checked. The rest of Miracle Day is assumed to follow within 2011.",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/The_New_World_(TV_story)?oldid=3850408"
+   ]
+  },
+  "the-sarah-jane-adventures-comic-relief-2009": {
+   "start": {
+    "y": 2009
+   },
+   "end": {
+    "y": 2009
+   },
+   "label": "2009",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"From Raxacoricofallapatorius with Love (TV story)\": \"setting = Ealing, 2009\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/From_Raxacoricofallapatorius_with_Love_(TV_story)?oldid=3824065"
+   ]
+  },
+  "k9-and-company": {
+   "start": {
+    "y": 1981,
+    "m": 12
+   },
+   "end": {
+    "y": 1981,
+    "m": 12
+   },
+   "label": "December 1981",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"A Girl's Best Friend (TV story)\": \"setting = Moreton Harwood, December 1981\".",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/A_Girl's_Best_Friend_(TV_story)?oldid=3837647"
+   ]
+  },
+  "class": {
+   "start": {
+    "y": 2016,
+    "m": 10
+   },
+   "end": {
+    "y": 2016
+   },
+   "label": "From October 2016",
+   "precision": "approx",
+   "confidence": "inferred",
+   "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"For Tonight We Might Die (TV story)\" (Class episode 1): \"setting = Coal Hill Academy, Wednesday 12 October - Friday 14 October 2016\" (the wiki cites an on-screen prom poster). Only the opening episode was checked; the series is assumed to stay in the 2016 school term.",
+   "source_urls": [
+    "https://tardis.fandom.com/wiki/For_Tonight_We_Might_Die_(TV_story)?oldid=3812733"
+   ]
+  }
+ },
+ "order_conflicts": [
+  "Whoniverse order follows the Doctor's personal timeline and broadcast, not the Earth calendar, so dated units are deliberately non-monotonic. For example doctor-who-1996 (1999-2000) is ordered after k9-and-company (1981) but before the 2005 specials (2006+), which happens to be consistent, while torchwood-s1 (2006-2009, disputed) at 350 sits before doctor-who-2005-special-2006-christmas (2007) at 370. No reordering is proposed."
+ ],
+ "groupings": [],
+ "not_found": {
+  "doctor-who-1963-s1": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s2": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s3": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s4a": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s4b": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s5": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s6": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s7": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s8": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s9": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s10": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s11": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s12": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s13": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s14": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s15": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s16": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s17": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s18": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s19": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s20": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-the-five-doctors": "TARDIS Data Core, \"The Five Doctors (TV story)\": \"setting = Death Zone, Gallifrey, Rassilon Era\". No Earth year. https://tardis.fandom.com/wiki/The_Five_Doctors_(TV_story)?oldid=3864775",
+  "doctor-who-1963-s21a": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s21b": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s22": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s23": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s24": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s25": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-1963-s26": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-s1": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-s2": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-s3": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-s4": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-specials-2008-2010": "Multi-story specials block with mixed settings (time travel and alien worlds). No single year applies.",
+  "doctor-who-2005-s5": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2010-christmas": "Not dated by design (not present-day Earth): TARDIS Data Core, \"A Christmas Carol (TV story)\": \"setting = Sardicktown, 4398\". https://tardis.fandom.com/wiki/A_Christmas_Carol_(TV_story)?oldid=3819120",
+  "doctor-who-2005-s6": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2011-christmas": "Not dated by design (historical plus alien setting): TARDIS Data Core gives \"United Kingdom, 24-25 December 1941\" and \"Unnamed planet, 5345\". https://tardis.fandom.com/wiki/The_Doctor,_the_Widow_and_the_Wardrobe_(TV_story)?oldid=3859918",
+  "doctor-who-2005-s7": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2012-christmas": "Not dated by design (historical, not present-day): TARDIS Data Core, \"The Snowmen (TV story)\": \"setting = London, 23-25 December 1892\". Could be dated 1892 (stated) if historical settings are wanted. https://tardis.fandom.com/wiki/The_Snowmen_(TV_story)?oldid=3803757",
+  "doctor-who-2005-specials-2013": "Multi-story specials block with mixed settings (time travel and alien worlds). No single year applies.",
+  "doctor-who-2005-s8": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2014-christmas": "TARDIS Data Core, \"Last Christmas (TV story)\": \"setting = North Pole\". No year. https://tardis.fandom.com/wiki/Last_Christmas_(TV_story)?oldid=3851509",
+  "doctor-who-2005-s9": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2015-christmas": "Not dated by design (alien/far future): TARDIS Data Core gives \"Mendorax Dellora, Christmas 5343\". https://tardis.fandom.com/wiki/The_Husbands_of_River_Song_(TV_story)?oldid=3850912",
+  "doctor-who-2005-s10": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2017-christmas": "Mixed settings: TARDIS Data Core gives \"Antarctica, December 1986\", \"Villengard, far future\" and \"Ypres, Christmas 1914\". No single year. https://tardis.fandom.com/wiki/Twice_Upon_a_Time_(TV_story)?oldid=3864299",
+  "doctor-who-2005-s11": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-s12": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-s13": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-specials-2022": "Multi-story specials block with mixed settings (time travel and alien worlds). No single year applies.",
+  "doctor-who-2005-specials-2023": "Multi-story specials block with mixed settings (time travel and alien worlds). No single year applies.",
+  "doctor-who-2005-s14": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-special-2024-christmas": "Mixed settings: TARDIS Data Core gives \"The Time Hotel, London, 4202\" and \"Sandringham Hotel, 25 December 2024 - 24 December 2025\". No single year. https://tardis.fandom.com/wiki/Joy_to_the_World_(TV_story)?oldid=3834504",
+  "doctor-who-2005-s15": "A Doctor Who season is a run of time-travel stories across past, future and alien settings (for example \"Rose\" is \"London, 4 - 5 March 2005\" per the TARDIS Data Core, but the same series visits the year 5 billion and 1869). A single Earth year would misrepresent the unit, and the whoniverse order already follows the Doctor's personal timeline. Left undated by design.",
+  "doctor-who-2005-next-series": "Unproduced or unscheduled. No setting.",
+  "torchwood-s2": "TARDIS Data Core, \"Kiss Kiss, Bang Bang (TV story)\": \"setting = Cardiff, 2000s\". Decade only, and the series sits inside the same dating controversy as series 1. https://tardis.fandom.com/wiki/Kiss_Kiss,_Bang_Bang_(TV_story)?oldid=3796290",
+  "the-sarah-jane-adventures-invasion-of-the-bane": "TARDIS Data Core, \"Invasion of the Bane (TV story)\": \"setting = Ealing, 2000s\", noting \"No on screen date is given for the first two series of The Sarah Jane Adventures\" and that other sources variously give 2008 or April-June 2009. https://tardis.fandom.com/wiki/Invasion_of_the_Bane_(TV_story)?oldid=3805418. Too contested to date.",
+  "the-sarah-jane-adventures-s1": "TARDIS Data Core, \"Invasion of the Bane (TV story)\": \"setting = Ealing, 2000s\", noting \"No on screen date is given for the first two series of The Sarah Jane Adventures\" and that other sources variously give 2008 or April-June 2009. https://tardis.fandom.com/wiki/Invasion_of_the_Bane_(TV_story)?oldid=3805418. Too contested to date.",
+  "the-sarah-jane-adventures-s2": "TARDIS Data Core, \"Invasion of the Bane (TV story)\": \"setting = Ealing, 2000s\", noting \"No on screen date is given for the first two series of The Sarah Jane Adventures\" and that other sources variously give 2008 or April-June 2009. https://tardis.fandom.com/wiki/Invasion_of_the_Bane_(TV_story)?oldid=3805418. Too contested to date.",
+  "the-sarah-jane-adventures-s3": "Not checked story by story. Contemporary Ealing, but the TARDIS Data Core flags the SJA present day as caught up in the \"Aliens of London dating controversy\". Left undated.",
+  "the-sarah-jane-adventures-s4": "Not checked story by story. Contemporary Ealing, but the TARDIS Data Core flags the SJA present day as caught up in the \"Aliens of London dating controversy\". Left undated.",
+  "the-sarah-jane-adventures-s5": "Not checked story by story. Contemporary Ealing, but the TARDIS Data Core flags the SJA present day as caught up in the \"Aliens of London dating controversy\". Left undated.",
+  "the-war-between-the-land-and-the-sea": "Not checked (setting page not fetched). Left undated.",
+  "tales-of-the-tardis": "Anthology framing classic stories from many eras. No single year.",
+  "dr-who-and-the-daleks": "Set mainly on Skaro. The film gives no Earth year.",
+  "bf-monthly-adventures": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-eighth-doctor-adventures": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-fourth-doctor-adventures": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-companion-chronicles": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-gallifrey": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-dalek-empire": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-unit": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-jago-litefoot": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-torchwood": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-class": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-river-song": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-war-master": "A Big Finish range covering many stories across eras. No single year applies.",
+  "bf-bernice-summerfield": "A Big Finish range covering many stories across eras. No single year applies."
+ },
+ "summary": "Doctor Who seasons are left undated by design: each season is a run of time-travel stories, and an Earth year would mislead. Dated instead: the single-story units with a present-day (at broadcast) Earth setting stated in the TARDIS Data Core infobox (TV movie 1999-2000; The Christmas Invasion 2006; The Runaway Bride 2007; Resolution 2019; Revolution of the Daleks 2021; The Church on Ruby Road 2023; Doctor Mysterio 2010s; K9 and Company 1981; SJA Comic Relief 2009), plus Torchwood series 3 (September 2009, stated), series 4 (2011) and Class (2016, inferred from episode 1). Voyage of the Damned and Torchwood series 1 are marked disputed because of the wiki's \"Aliens of London dating controversy\". Historical or far-future specials (The Snowmen 1892, A Christmas Carol 4398 and others) have stated years but are left undated per the present-day-only instruction; their years are listed in not_found if wanted. Splitting seasons into stories would allow per-story dating."
+}

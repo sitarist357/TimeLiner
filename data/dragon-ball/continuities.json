@@ -46,7 +46,13 @@
     "order": 2,
     "kind": "shared",
     "calendar": {
-      "kind": "gregorian"
+      "kind": "era",
+      "before_label": "Age",
+      "after_label": "Age",
+      "has_year_zero": true,
+      "label_position": "before",
+      "pad": 0,
+      "note": "\"Age\" years from the Dragon Ball guidebooks (via the Dragon Ball Wiki), as for the main continuity. GT is set in Age 789–790."
     },
     "branches": [
       {
@@ -66,7 +72,8 @@
     "description": "Anime-only sequel to Z. Treated as its own continuity because Super/Daima continue from Z instead. Age calendar (\"Age 749\"); years from the Dragon Ball Wiki timeline (fan wiki, compiled from guidebooks and games), so inferred. Stored as plain numbers (Age 749 = 749). Wikipedia: \"… while Dragon Ball GT (1996–97) and Super Dragon Ball Heroes (2018–24) explore several alternate continuities.[citation needed] … [GT article] Chronologically, it is the last Dragon Ball series (taking place after Dragon Ball Z) and until the release of Dragon Ball Super (2015–2018), GT was the final televised series of the original Dragon Ball anime trilogy.\"",
     "source_urls": [
       "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884",
-      "https://en.wikipedia.org/w/index.php?title=Dragon_Ball_GT&oldid=1384719369"
+      "https://en.wikipedia.org/w/index.php?title=Dragon_Ball_GT&oldid=1384719369",
+      "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
     ],
     "notes": "Wikipedia does not say in so many words that Super \"supersedes\" GT; the Dragon Ball article calls GT an alternate continuity (citation needed), while the GT article only says it takes place after Z. Separate continuity is the default used; GT branches from the end of Z."
   },
@@ -78,7 +85,13 @@
     "order": 3,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "Age",
+      "after_label": "Age",
+      "has_year_zero": true,
+      "label_position": "before",
+      "pad": 0,
+      "note": "\"Age\" years from the Dragon Ball guidebooks (via the Dragon Ball Wiki timeline, which places most 1986–1996 films). These placements are nominal: the films do not fit the series' continuity, so all are marked disputed."
     },
     "branches": [
       {
@@ -98,7 +111,8 @@
     "description": "The 17 older animated films (Curse of the Blood Rubies to The Path to Power), mostly alternate retellings or side stories. Ordered by Japanese release. Wikipedia: \"These films are also mostly alternate re-tellings of certain story arcs (like The Path to Power), or extra side-stories that do not correlate with the continuity of the series.\"",
     "source_urls": [
       "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884",
-      "https://en.wikipedia.org/w/index.php?title=List_of_Dragon_Ball_films&oldid=1379441084"
+      "https://en.wikipedia.org/w/index.php?title=List_of_Dragon_Ball_films&oldid=1379441084",
+      "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
     ],
     "notes": ""
   },
@@ -142,7 +156,13 @@
     "order": 5,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "Age",
+      "after_label": "Age",
+      "has_year_zero": true,
+      "label_position": "before",
+      "pad": 0,
+      "note": "\"Age\" years from the Dragon Ball guidebooks (via the Dragon Ball Wiki). The re-edits take the years of the stories they retell."
     },
     "branches": [
       {
@@ -161,7 +181,8 @@
     "alt_orders": [],
     "description": "Re-edited versions of earlier series. They retell Dragon Ball Z and Dragon Ball Super, so they are kept apart from the main story order to avoid listing the same events twice. Wikipedia: \"Toei Animation announcing that it would broadcast a re-edited and remastered version of the Dragon Ball Z anime under the name Dragon Ball Kai\"",
     "source_urls": [
-      "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+      "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884",
+      "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
     ],
     "notes": ""
   }

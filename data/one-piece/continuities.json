@@ -7,7 +7,13 @@
     "order": 1,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "ASC",
+      "after_label": "ASC",
+      "has_year_zero": true,
+      "label_position": "after",
+      "pad": 0,
+      "note": "Age of the Sea Circle (Kaienreki), the One Piece world's calendar. Eiichiro Oda, SBS Volume 113: \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The One Piece Wiki timeline counts back from 1541 (\"2 years ago\" = 1539 ASC). Stored as plain numbers (1541 ASC = 1541); no years before 1 are used."
     },
     "branches": [
       {
@@ -22,12 +28,18 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "saga"
+    ],
     "alt_orders": [],
     "description": "Toei's 1999 TV anime, ordered by story/airing (seasons = Wikipedia story arcs, anime-original arcs where they air), plus the five films the brief treats as canon/semi-canon (Strong World, Z, Gold, Stampede, Red), each placed next to its TV tie-in arc. Wikipedia does NOT call these films canon (see film notes), so their placement is \"disputed\". No numbered years exist in the story. Wikipedia: \"| auxA5 = TV Original … With the release of films ten, twelve, thirteen, and fourteen, tie-in story arcs of the TV series were aired concurrently.\"",
     "source_urls": [
       "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
-      "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_films&oldid=1379420201"
+      "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_films&oldid=1379420201",
+      "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+      "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+      "https://onepiece.fandom.com/wiki/Template:Timeline?oldid=2133514",
+      "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
     ],
     "notes": ""
   },
@@ -39,7 +51,13 @@
     "order": 2,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "ASC",
+      "after_label": "ASC",
+      "has_year_zero": true,
+      "label_position": "after",
+      "pad": 0,
+      "note": "Age of the Sea Circle, as for the anime: Oda, SBS Volume 113 gives the present as 1541 ASC (via the One Piece Wiki). Stored as plain numbers."
     },
     "branches": [
       {
@@ -59,7 +77,10 @@
     "description": "Eiichiro Oda's manga, the source text. Separate from the anime (which has anime-original arcs) and from the films (Oda \"does not connect the films to his manga\"). Wikipedia: \"He stated that he does not connect the films to his manga, as doing so would make outside material effectively obligatory\"",
     "source_urls": [
       "https://en.wikipedia.org/w/index.php?title=One_Piece_Film%3A_Strong_World&oldid=1380815820",
-      "https://en.wikipedia.org/w/index.php?title=One_Piece&oldid=1386443140"
+      "https://en.wikipedia.org/w/index.php?title=One_Piece&oldid=1386443140",
+      "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+      "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+      "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
     ],
     "notes": ""
   },
@@ -117,7 +138,9 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "saga"
+    ],
     "alt_orders": [],
     "description": "Netflix's live-action adaptation; its own continuity, retelling the manga from East Blue. Wikipedia: \"The series is a live-action adaptation of the 1997 Japanese manga series One Piece by Eiichiro Oda, who also serves as a creative consultant.\"",
     "source_urls": [

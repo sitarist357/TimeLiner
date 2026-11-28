@@ -38,13 +38,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "first novel (c. 2350 per fan wiki; unconfirmed)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Leviathan Wakes is set in a future where humanity has colonized much of the Solar System, facilitated by the invention of the Epstein Drive",
-          "order_index": 10,
+          "start": {
+            "y": 2350
+          },
+          "end": {
+            "y": 2350
+          },
+          "label": "2350 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology): \"Save for only one, no certain chronological parameter has ever been affirmed within the series ... it is of most likelihood that The Expanse commences in 2350, mostly evidenced by the previous name of the series, '2350'.\" The Books table has \"2350 || Events of book begin. || Orignal date of Roleplaying game which the books are based upon\" and \"2350 || Eros incident || Leviathan Wakes\". Wikipedia (The Expanse novel series, Leviathan Wakes) gives no year.",
+          "order_index": 30,
           "relative_to": null
         },
         "release": {
@@ -59,7 +63,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Leviathan_Wakes",
-          "https://en.wikipedia.org/w/index.php?title=Leviathan_Wakes&oldid=1384379634"
+          "https://en.wikipedia.org/w/index.php?title=Leviathan_Wakes&oldid=1384379634",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004",
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191"
         ],
         "notes": ""
       }
@@ -135,13 +141,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after Leviathan Wakes",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Since the events of Leviathan Wakes, the Protomolecule has been assembling a vast structure",
-          "order_index": 30,
+          "start": {
+            "y": 2351
+          },
+          "end": {
+            "y": 2352
+          },
+          "label": "2351–2352 (fan-wiki estimate)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Books table: \"2351 +6 months || Ganymede Incident || CW 1\" and \"2352 || Io Campaign\". The years depend on the unconfirmed 2350 anchor for Leviathan Wakes (see that unit).",
+          "order_index": 80,
           "relative_to": null
         },
         "release": {
@@ -156,7 +166,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Caliban's_War",
-          "https://en.wikipedia.org/w/index.php?title=Caliban's_War&oldid=1384382050"
+          "https://en.wikipedia.org/w/index.php?title=Caliban's_War&oldid=1384382050",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       }
@@ -238,13 +249,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after Caliban's War",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
-          "order_index": 60,
+          "start": {
+            "y": 2353
+          },
+          "end": {
+            "y": 2353
+          },
+          "label": "2353 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Books table: \"2353 || Ring gate activates after being crossed by Y Que || AG prologue, AG 1\". The year depends on the unconfirmed 2350 anchor. The table stops here; later books are given only as \"+30 years\" and \"+4 years\" offsets.",
+          "order_index": 100,
           "relative_to": null
         },
         "release": {
@@ -259,7 +274,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Abaddon's_Gate",
-          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191"
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       }
@@ -347,8 +363,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "After the events of Abaddon",
-          "order_index": 80,
-          "relative_to": null
+          "order_index": 120,
+          "relative_to": {
+            "after": "expanse-the-churn",
+            "before": "expanse-nemesis-games"
+          }
         },
         "release": {
           "date": "2014-06-17",
@@ -450,8 +469,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "No in-universe year in the sources.",
-          "order_index": 90,
-          "relative_to": null
+          "order_index": 130,
+          "relative_to": {
+            "after": "expanse-cibola-burn",
+            "before": "expanse-the-vital-abyss"
+          }
         },
         "release": {
           "date": "2015-06-02",
@@ -553,8 +575,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "Three months have passed since the Free Navy attacked the Solar System.",
-          "order_index": 110,
-          "relative_to": null
+          "order_index": 150,
+          "relative_to": {
+            "after": "expanse-the-vital-abyss",
+            "before": "expanse-strange-dogs"
+          }
         },
         "release": {
           "date": "2016-12-06",
@@ -656,8 +681,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "This is the last book in the series to be set in the period that began with Leviathan Wakes, as the remaining sequels take place decades later.",
-          "order_index": 130,
-          "relative_to": null
+          "order_index": 170,
+          "relative_to": {
+            "after": "expanse-strange-dogs",
+            "before": "expanse-tiamats-wrath"
+          }
         },
         "release": {
           "date": "2017-12-05",
@@ -759,8 +787,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "No in-universe year in the sources.",
-          "order_index": 140,
-          "relative_to": null
+          "order_index": 180,
+          "relative_to": {
+            "after": "expanse-persepolis-rising",
+            "before": null
+          }
         },
         "release": {
           "date": "2019-03-26",
@@ -862,8 +893,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "In an epilogue set 1,000 years later, humans have developed their own form of faster-than-light travel.",
-          "order_index": 170,
-          "relative_to": null
+          "order_index": 60,
+          "relative_to": {
+            "after": "expanse-auberon",
+            "before": "expanse-the-sins-of-our-fathers"
+          }
         },
         "release": {
           "date": "2021-11-30",
@@ -959,13 +993,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "before Leviathan Wakes",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Before Leviathan Wakes",
-          "order_index": 50,
+          "start": {
+            "y": 2200
+          },
+          "end": {
+            "y": 2200
+          },
+          "label": "c. 2200 (about 150 years before Leviathan Wakes)",
+          "precision": "approx",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Drive): \"The story is a prequel taking place approximately 150 years prior to the main series, concerning Solomon Epstein and his invention of the Epstein drive.\" 2350 (unconfirmed anchor) − ~150 = c. 2200. The Timeline page's book-era section instead puts Epstein's breakthrough at \"129 BXT\", on a relative scale with no fixed year, so this is approximate at best.",
+          "order_index": 10,
           "relative_to": null
         },
         "release": {
@@ -980,7 +1018,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(novel_series)",
-          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191"
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191",
+          "https://expanse.fandom.com/wiki/Drive?oldid=108476",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       }
@@ -1034,8 +1074,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "Before Leviathan Wakes",
-          "order_index": 70,
-          "relative_to": null
+          "order_index": 110,
+          "relative_to": {
+            "after": "expanse-abaddons-gate",
+            "before": "expanse-cibola-burn"
+          }
         },
         "release": {
           "date": "2014-04-29",
@@ -1097,12 +1140,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "before Leviathan Wakes",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Before Leviathan Wakes",
+          "start": {
+            "y": 2336
+          },
+          "end": {
+            "y": 2336
+          },
+          "label": "c. 2336 (fan-wiki estimate)",
+          "precision": "approx",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (The Butcher of Anderson Station): \"The story is a prequel that takes place prior to Leviathan Wakes. It is about Colonel Fred Johnson and explains the events on Anderson Station\". Timeline and chronology, Books table: \"2336 || Anderson Station Massacre || LW 9\", with the footnote \"Stated as four years prior to the Pallas colony revolt which was stated as 10 years prior to current events in LW\" (2350 − 10 − 4 = 2336). This uses the unconfirmed 2350 anchor, and the novella's later scenes may run past 2336.",
           "order_index": 20,
           "relative_to": null
         },
@@ -1118,7 +1165,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(novel_series)",
-          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191"
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191",
+          "https://expanse.fandom.com/wiki/The_Butcher_of_Anderson_Station?oldid=108477",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       }
@@ -1166,13 +1215,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "during Leviathan Wakes",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "During Leviathan Wakes",
-          "order_index": 150,
+          "start": {
+            "y": 2350
+          },
+          "end": {
+            "y": 2350
+          },
+          "label": "2350 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (The Last Flight of the Cassandra): \"It is set during the first half of Leviathan Wakes, after the destruction of the Canterbury.\" Leviathan Wakes = 2350 is the wiki's unconfirmed anchor (see that unit).",
+          "order_index": 40,
           "relative_to": null
         },
         "release": {
@@ -1187,7 +1240,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(novel_series)",
-          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191"
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(novel_series)&oldid=1384305191",
+          "https://expanse.fandom.com/wiki/The_Last_Flight_of_the_Cassandra?oldid=109066",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       }
@@ -1241,8 +1296,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "Between Caliban's War and Abaddon's Gate",
-          "order_index": 40,
-          "relative_to": null
+          "order_index": 90,
+          "relative_to": {
+            "after": "expanse-calibans-war",
+            "before": "expanse-abaddons-gate"
+          }
         },
         "release": {
           "date": "2012-09-15",
@@ -1310,8 +1368,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "From before Leviathan Wakes to Cibola Burn",
-          "order_index": 100,
-          "relative_to": null
+          "order_index": 140,
+          "relative_to": {
+            "after": "expanse-nemesis-games",
+            "before": "expanse-babylons-ashes"
+          }
         },
         "release": {
           "date": "2015-10-15",
@@ -1379,8 +1440,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "Between Babylon's Ashes and Persepolis Rising",
-          "order_index": 120,
-          "relative_to": null
+          "order_index": 160,
+          "relative_to": {
+            "after": "expanse-babylons-ashes",
+            "before": "expanse-persepolis-rising"
+          }
         },
         "release": {
           "date": "2017-07-18",
@@ -1448,8 +1512,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "Between Persepolis Rising and Tiamat’s Wrath",
-          "order_index": 160,
-          "relative_to": null
+          "order_index": 50,
+          "relative_to": {
+            "after": "expanse-the-last-flight-of-the-cassandra",
+            "before": "expanse-leviathan-falls"
+          }
         },
         "release": {
           "date": "2019-11-12",
@@ -1517,8 +1584,11 @@
           "precision": "relative",
           "confidence": "inferred",
           "note": "After Leviathan Falls",
-          "order_index": 180,
-          "relative_to": null
+          "order_index": 70,
+          "relative_to": {
+            "after": "expanse-leviathan-falls",
+            "before": "expanse-calibans-war"
+          }
         },
         "release": {
           "date": "2022-03-15",
@@ -1581,12 +1651,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Leviathan Wakes era",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "start": {
+            "y": 2350
+          },
+          "end": {
+            "y": 2350
+          },
+          "label": "2350 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2350 || Start of events that covered a seven week period of time\" ... \"2350 || End of events over seven week period of time || S01E09\". The page's intro warns that no year is affirmed on screen and 2350 is the most likely start.",
           "order_index": 10,
           "relative_to": null
         },
@@ -1604,7 +1678,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(TV_series)&oldid=1387740288"
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse_(TV_series)&oldid=1387740288",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       },
@@ -1621,12 +1696,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after season 1",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "start": {
+            "y": 2350
+          },
+          "end": {
+            "y": 2351
+          },
+          "label": "2350–2351 (fan-wiki estimate)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2350 || Black Sky attempts assasination of Chrisjen Avasarala || S02E01\" ... \"2350 || Eros crashes into Venus || S02E05\"; \"2351 || Ganymede incident || S02E06, S02E07\" ... \"2351 || Arboghast is completely disasembled over Venus || S02E13\". Relies on the unconfirmed 2350 anchor.",
           "order_index": 20,
           "relative_to": null
         },
@@ -1644,7 +1723,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650"
+          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       },
@@ -1661,12 +1741,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after season 2",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "start": {
+            "y": 2351
+          },
+          "end": {
+            "y": 2353
+          },
+          "label": "2351–2353 (fan-wiki estimate)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2351 || Sadavir Errinwright's announces ... || S03E01\"; \"2352 || Nuclear strike on earth || S03E03\"; \"2353 || 187 days after ring structure formation ... || S03E07\"; \"2353 || Slow zone incident occurs ... || S03E08–S03E12\". Relies on the unconfirmed 2350 anchor.",
           "order_index": 30,
           "relative_to": null
         },
@@ -1684,7 +1768,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650"
+          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       },
@@ -1701,12 +1786,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after season 3",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "start": {
+            "y": 2354
+          },
+          "end": {
+            "y": 2354
+          },
+          "label": "2354 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2354 || Ring blockade run ... || S04E01\" with the footnote \"Sound track released on Vinal was made of 2254 copies to signifiy the date. This is presumably a mistake and was meant to be 2354.\" Further rows dated 2354 cite S04E02–S04E10. This is a fan inference and not an on-screen date.",
           "order_index": 40,
           "relative_to": null
         },
@@ -1724,7 +1813,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650"
+          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       },
@@ -1741,12 +1831,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after season 4",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "start": {
+            "y": 2355
+          },
+          "end": {
+            "y": 2355
+          },
+          "label": "2355 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2355 || Rocinante drydocked in Tycho station for complete overhaul || S05E01\" through \"2355 || Battle for the Sol gate ... || S05E10\". Relies on the unconfirmed anchor.",
           "order_index": 50,
           "relative_to": null
         },
@@ -1764,7 +1858,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650"
+          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       },
@@ -1781,12 +1876,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after season 5",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "start": {
+            "y": 2355
+          },
+          "end": {
+            "y": 2356
+          },
+          "label": "2355–2356 (fan-wiki estimate)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), Timeline (TV): \"2355-2356 || Numerous more asteroid strikes impact Earth. || S06E01\"; \"Mid 2356 || ... || S06E01\"; \"2356 || Free Navy Conflict Ends. || S06E06\"; \"late 2356 (presumed) || Treaty of Ceres ... || S06E06\". Relies on the unconfirmed anchor.",
           "order_index": 60,
           "relative_to": null
         },
@@ -1804,7 +1903,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650"
+          "https://en.wikipedia.org/w/index.php?title=List_of_The_Expanse_episodes&oldid=1381821650",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004"
         ],
         "notes": ""
       }
@@ -2280,12 +2380,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "before season 1",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "The player controls Camina Drummer, the XO of Artemis, an independent salvage vessel traveling across the Solar System before the events of the original series.",
+          "start": {
+            "y": 2347
+          },
+          "end": {
+            "y": 2347
+          },
+          "label": "2347 (fan-wiki estimate)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Expanse Wiki (Timeline and chronology), TV tab: \"2347 || Camina Drummer joins Artemis crew. || The Expanse: A Telltale Series\" and \"2347 || Ambush of the Urshanabi ... || Telltale, episode 1\". Its page on the game says: \"It is set before the television series and follows Camina Drummer\". Relies on the unconfirmed 2350 anchor.",
           "order_index": 70,
           "relative_to": null
         },
@@ -2301,7 +2405,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Expanse:_A_Telltale_Series",
-          "https://en.wikipedia.org/w/index.php?title=The_Expanse%3A_A_Telltale_Series&oldid=1368121074"
+          "https://en.wikipedia.org/w/index.php?title=The_Expanse%3A_A_Telltale_Series&oldid=1368121074",
+          "https://expanse.fandom.com/wiki/Timeline_and_chronology?oldid=109004",
+          "https://expanse.fandom.com/wiki/The_Expanse:_A_Telltale_Series?oldid=109035"
         ],
         "notes": ""
       }

@@ -2734,7 +2734,10 @@
           "confidence": "inferred",
           "note": "it is a re-imagined series that has the Turtles go on new adventures as they seek to unlock the mystical secrets of New York City and their own powers to save the world from evil.",
           "order_index": 10,
-          "relative_to": null
+          "relative_to": {
+            "after": null,
+            "before": "tmnt-rise-s2"
+          }
         },
         "release": {
           "date": "2018-07-20",
@@ -2774,7 +2777,10 @@
           "confidence": "inferred",
           "note": "No in-universe year in the sources.",
           "order_index": 20,
-          "relative_to": null
+          "relative_to": {
+            "after": "tmnt-rise-s1",
+            "before": "tmnt-rise-movie"
+          }
         },
         "release": {
           "date": "2019-10-12",
@@ -2839,12 +2845,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "After the series (opens in a future 2044)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "A feature film sequel was released on Netflix on August 5, 2022, following the series finale. … In the year 2044, the evil alien Krang and his army has invaded Earth, and the resistance has fallen.",
+          "start": {
+            "y": 2020
+          },
+          "end": {
+            "y": 2020
+          },
+          "label": "2020 (opens in a future 2044)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TMNT Wiki (Rise of the Teenage Mutant Ninja Turtles: The Movie): \"In the year 2044, Leonardo runs through an active battlefield in a demolished New York\" (the prologue, a future the film averts) and \"In the year 2020, a few months after the defeat of the Shredder, Leonardo has become the leader of the Mad Dogs.\" The main story is 2020.",
           "order_index": 30,
           "relative_to": null
         },
@@ -2861,7 +2871,8 @@
         "source_urls": [
           "https://en.wikipedia.org/wiki/Rise_of_the_Teenage_Mutant_Ninja_Turtles:_The_Movie",
           "https://en.wikipedia.org/w/index.php?title=Rise_of_the_Teenage_Mutant_Ninja_Turtles&oldid=1387247110",
-          "https://en.wikipedia.org/w/index.php?title=Rise_of_the_Teenage_Mutant_Ninja_Turtles%3A_The_Movie&oldid=1385167024"
+          "https://en.wikipedia.org/w/index.php?title=Rise_of_the_Teenage_Mutant_Ninja_Turtles%3A_The_Movie&oldid=1385167024",
+          "https://tmnt.fandom.com/wiki/Rise_of_the_Teenage_Mutant_Ninja_Turtles:_The_Movie?oldid=976249"
         ],
         "notes": ""
       }

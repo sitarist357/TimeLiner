@@ -38,12 +38,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "near future, before the collapse",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "A dystopian near-future Australia is facing a breakdown of civil order primarily owing to widespread oil shortages and ecocide. … The first Mad Max film takes place in the original timeline and is a mostly traditional origin story.",
+          "start": {
+            "y": 1984
+          },
+          "end": {
+            "y": 1984
+          },
+          "label": "c. 1984 (\"a few years from now\")",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mad Max Wiki (Timeline of events, original trilogy): \"December 6th, 1984 written on the Highway 9 Sector 26 sign\"; \"\\\"est. 1983\\\" seen on the MFP plate ... (not visible in the movie, info retrieved from a movie prop)\"; \"Set 'A few years from now (from 1979)' Few = 2-5 years.\" The year comes from a background prop, not dialogue. The rebooted-franchise page says the comics move Mad Max \"after 2010's\".",
           "order_index": 10,
           "relative_to": null
         },
@@ -59,7 +63,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mad_Max_(film)",
-          "https://en.wikipedia.org/w/index.php?title=Mad_Max_(film)&oldid=1387866352"
+          "https://en.wikipedia.org/w/index.php?title=Mad_Max_(film)&oldid=1387866352",
+          "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195",
+          "https://madmax.fandom.com/wiki/Timeline_of_events_(rebooted_franchise)?oldid=31086"
         ],
         "notes": ""
       }
@@ -261,12 +267,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after Mad Max, post-collapse",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "It is the sequel to Mad Max (1979) … After a global war results in widespread oil shortages and ecocide, civilisation collapses and the world descends into barbarism. Former policeman Max Rockatansky, haunted by the death of his family, drives around the desert Outback",
+          "start": {
+            "y": 1987
+          },
+          "end": {
+            "y": 1987
+          },
+          "label": "c. 1987 (three years after Mad Max)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Mad Max Wiki (Timeline of events, original trilogy): \"Set three years after Mad Max (according to the official production document called the Preamble)\". 1984 (sign in Mad Max) + 3 = c. 1987. Arithmetic on a prop-based base year.",
           "order_index": 20,
           "relative_to": null
         },
@@ -282,7 +292,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mad_Max_2",
-          "https://en.wikipedia.org/w/index.php?title=Mad_Max_2&oldid=1387105758"
+          "https://en.wikipedia.org/w/index.php?title=Mad_Max_2&oldid=1387105758",
+          "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195"
         ],
         "notes": ""
       }
@@ -517,12 +528,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "after Mad Max 2",
-          "precision": "relative",
-          "confidence": "stated",
-          "note": "The third installment in the Mad Max franchise and the sequel to Mad Max 2 (1981)",
+          "start": {
+            "y": 2002
+          },
+          "end": {
+            "y": 2005
+          },
+          "label": "c. 2002–2005 (fifteen years after Mad Max 2)",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "Mad Max Wiki (Timeline of events, original trilogy): \"Set 15 years after Mad Max 2 (according to an interview with the scriptwriter Terry Hayes. Starlog, June 1985)\"; c. 1987 + 15 = c. 2002. The same page: \"the original trilogy starts in mid 1980's and ends in 2005\", and Captain Walker's departure date is \"September 10th 199? ... In the script, this date was originally November 8th, 2005.\" The two readings give 2002 or 2005.",
           "order_index": 30,
           "relative_to": null
         },
@@ -538,7 +553,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
-          "https://en.wikipedia.org/w/index.php?title=Mad_Max_Beyond_Thunderdome&oldid=1388066113"
+          "https://en.wikipedia.org/w/index.php?title=Mad_Max_Beyond_Thunderdome&oldid=1388066113",
+          "https://madmax.fandom.com/wiki/Timeline_of_events_(original_trilogy)?oldid=30195"
         ],
         "notes": ""
       }
@@ -753,7 +769,10 @@
           "confidence": "disputed",
           "note": "set years before Fury Road, the film follows her life for over a decade … According to Miller, Furiosa \"probably\" takes place after Mad Max Beyond Thunderdome (1985), but the Mad Max franchise has \"no strict chronology\". The first trailer of the film, released on 30 November 2023, stated that Furiosa takes place \"45 years after the collapse\". Prequel to Fury Road is stated; placement after Beyond Thunderdome is only Miller's \"probably\", and the franchise article puts the later films' collapse \"around the 2010s\", a different collapse from the first three films. No year set: \"45 years after the collapse\" plus \"around the 2010s\" is too loose to derive one.",
           "order_index": 40,
-          "relative_to": null
+          "relative_to": {
+            "after": "mad-max-beyond-thunderdome",
+            "before": "mad-max-fury-road"
+          }
         },
         "release": {
           "date": "2024-05-23",
@@ -991,7 +1010,10 @@
           "confidence": "disputed",
           "note": "A prequel film, Furiosa: A Mad Max Saga, was released on 24 May 2024 … [franchise:] It is a prequel to Fury Road; Miller said that while the franchise has \"no strict chronology,\" it \"probably\" takes place after Beyond Thunderdome. Order after Furiosa is stated; order after the first three films is Miller's \"probably\" only.",
           "order_index": 50,
-          "relative_to": null
+          "relative_to": {
+            "after": "furiosa-a-mad-max-saga",
+            "before": null
+          }
         },
         "release": {
           "date": "2015-05-14",

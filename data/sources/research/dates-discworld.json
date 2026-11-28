@@ -1,0 +1,529 @@
+{
+ "universe": "discworld",
+ "continuities": {
+  "discworld-novels": {
+   "calendar": {
+    "kind": "era",
+    "before_label": "before UC",
+    "after_label": "UC",
+    "has_year_zero": false,
+    "label_position": "after",
+    "pad": 0,
+    "note": "University Calendar. L-Space Wiki (University Calendar): \"The years in this calendar are calculated from the foundation of Unseen University, which was in AM 1282. A full year in the UC is 400 days ... most dates in this wiki are according to the University Calendar (UC).\" Every novel's year on this scale is a fan reconstruction."
+   },
+   "why": "The novels never number their years; they name them (Year of the Prawn) and their centuries (Century of the Fruitbat / Anchovy). The L-Space Wiki Discworld Timeline assigns UC years to most novels. It is fan-built, and a rival \"Timeline 2.0\" on the same wiki often differs by 5–10 years, so every date is \"disputed\".",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=University_Calendar&oldid=7212",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570",
+    "https://discworld.fandom.com/wiki/Discworld_calendar?oldid=17876"
+   ]
+  }
+ },
+ "units": {
+  "small-gods": {
+   "start": {
+    "y": 1885
+   },
+   "end": {
+    "y": 1885
+   },
+   "label": "c. 1885 UC (fan timeline)",
+   "precision": "approx",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1885 UC | (approximate date) Small Gods: Brutha begins reform of Omnianism\" (footnote: \"And perhaps simultaneously a century later as well. Or not.\"). This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1882 UC, and Small Gods is listed again at 1982 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "the-colour-of-magic": {
+   "start": {
+    "y": 1964
+   },
+   "end": {
+    "y": 1964
+   },
+   "label": "1964 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1964 UC | The Colour of Magic, The Light Fantastic. Destruction of the Broken Drum.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1961~1971 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "the-light-fantastic": {
+   "start": {
+    "y": 1964
+   },
+   "end": {
+    "y": 1964
+   },
+   "label": "1964 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1964 UC | The Colour of Magic, The Light Fantastic\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1961~1971 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "equal-rites": {
+   "start": {
+    "y": 1966
+   },
+   "end": {
+    "y": 1966
+   },
+   "label": "1966 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1966 UC | Equal Rites. Cutangle is Archchancellor.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "mort": {
+   "start": {
+    "y": 1967
+   },
+   "end": {
+    "y": 1967
+   },
+   "label": "1967 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1967 UC | Mort. Mort becomes Duke of Sto Helit\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1971 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "wyrd-sisters": {
+   "start": {
+    "y": 1968
+   },
+   "end": {
+    "y": 1984
+   },
+   "label": "1968–1984 UC across a 15-year timeslip (fan timeline)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1968 UC | Wyrd Sisters (prologue). Verence I of Lancre murdered\"; \"1969 UC | Wyrd Sisters (first part) ... Lancre enters 15-year timeslip\"; \"1984 UC | Wyrd Sisters (last part). Lancre emerges from timeslip\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "sourcery": {
+   "start": {
+    "y": 1974
+   },
+   "end": {
+    "y": 1974
+   },
+   "label": "1974 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1974 UC | Sourcery. Death of Archchancellor-elect Virrid Wayzygoose.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "guards-guards": {
+   "start": {
+    "y": 1985
+   },
+   "end": {
+    "y": 1985
+   },
+   "label": "1985 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1985 UC | Guards! Guards!, Moving Pictures, Reaper Man, Witches Abroad\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1985 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "moving-pictures": {
+   "start": {
+    "y": 1985
+   },
+   "end": {
+    "y": 1985
+   },
+   "label": "1985 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1985 UC | Guards! Guards!, Moving Pictures, Reaper Man, Witches Abroad\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1982 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "reaper-man": {
+   "start": {
+    "y": 1985
+   },
+   "end": {
+    "y": 1985
+   },
+   "label": "1985 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1985 UC | Guards! Guards!, Moving Pictures, Reaper Man, Witches Abroad\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1982 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "witches-abroad": {
+   "start": {
+    "y": 1985
+   },
+   "end": {
+    "y": 1985
+   },
+   "label": "1985 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1985 UC | Guards! Guards!, Moving Pictures, Reaper Man, Witches Abroad\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "lords-and-ladies": {
+   "start": {
+    "y": 1986
+   },
+   "end": {
+    "y": 1986
+   },
+   "label": "1986 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1986 UC | Lords and Ladies, Men at Arms, Soul Music, Interesting Times\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "men-at-arms": {
+   "start": {
+    "y": 1986
+   },
+   "end": {
+    "y": 1986
+   },
+   "label": "1986 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1986 UC | Lords and Ladies, Men at Arms, Soul Music, Interesting Times\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1986 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "soul-music": {
+   "start": {
+    "y": 1986
+   },
+   "end": {
+    "y": 1986
+   },
+   "label": "1986 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1986 UC | Lords and Ladies, Men at Arms, Soul Music, Interesting Times\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1987 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "interesting-times": {
+   "start": {
+    "y": 1986
+   },
+   "end": {
+    "y": 1986
+   },
+   "label": "1986 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1986 UC | Lords and Ladies, Men at Arms, Soul Music, Interesting Times\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "maskerade": {
+   "start": {
+    "y": 1987
+   },
+   "end": {
+    "y": 1987
+   },
+   "label": "1987 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1987 UC | Maskerade, Feet of Clay, Hogfather.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "feet-of-clay": {
+   "start": {
+    "y": 1987
+   },
+   "end": {
+    "y": 1987
+   },
+   "label": "1987 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1987 UC | Maskerade, Feet of Clay, Hogfather.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1987 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "hogfather": {
+   "start": {
+    "y": 1987
+   },
+   "end": {
+    "y": 1987
+   },
+   "label": "1987 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1987 UC | Maskerade, Feet of Clay, Hogfather.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "jingo": {
+   "start": {
+    "y": 1988
+   },
+   "end": {
+    "y": 1988
+   },
+   "label": "1988 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1988 UC | Jingo, The Last Continent. Leshp War. ... The end of the Century of the Fruitbat.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1997 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "the-last-continent": {
+   "start": {
+    "y": 1988
+   },
+   "end": {
+    "y": 1988
+   },
+   "label": "1988 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1988 UC | Jingo, The Last Continent\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "carpe-jugulum": {
+   "start": {
+    "y": 1989
+   },
+   "end": {
+    "y": 1989
+   },
+   "label": "1989 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1989 UC | Beginning of the Century of the Anchovy. Carpe Jugulum, The Fifth Elephant.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "the-fifth-elephant": {
+   "start": {
+    "y": 1989
+   },
+   "end": {
+    "y": 1989
+   },
+   "label": "1989 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1989 UC | Beginning of the Century of the Anchovy. Carpe Jugulum, The Fifth Elephant. The Clacks commence operation.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1998 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "the-truth": {
+   "start": {
+    "y": 1990
+   },
+   "end": {
+    "y": 1990
+   },
+   "label": "1990 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1990 UC | The Truth, Thief of Time, Night Watch (beginning and end). Ankh-Morpork Times founded.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1997 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "thief-of-time": {
+   "start": {
+    "y": 1990
+   },
+   "end": {
+    "y": 1990
+   },
+   "label": "1990 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1990 UC | The Truth, Thief of Time, Night Watch (beginning and end)\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1999 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "night-watch": {
+   "start": {
+    "y": 1957
+   },
+   "end": {
+    "y": 1990
+   },
+   "label": "1957 UC (main part); frame 1990 UC (fan timeline)",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1957 UC | Night Watch (main part). Glorious Revolution, Mad Lord Snapcase becomes Patrician, both 25 May.\" and \"1990 UC | ... Night Watch (beginning and end)\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 1999 UC (with the Glorious Revolution at 1961 UC).",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "monstrous-regiment": {
+   "start": {
+    "y": 1991
+   },
+   "end": {
+    "y": 1991
+   },
+   "label": "1991 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1991 UC | Monstrous Regiment, Going Postal, Thud!. Post Office re-opens.\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: not listed.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "going-postal": {
+   "start": {
+    "y": 1991
+   },
+   "end": {
+    "y": 1991
+   },
+   "label": "1991 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1991 UC | Monstrous Regiment, Going Postal, Thud!\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 2000 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "thud": {
+   "start": {
+    "y": 1991
+   },
+   "end": {
+    "y": 1991
+   },
+   "label": "1991 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1991 UC | Monstrous Regiment, Going Postal, Thud!\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 2000 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "making-money": {
+   "start": {
+    "y": 1992
+   },
+   "end": {
+    "y": 1992
+   },
+   "label": "1992 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1992 UC | Making Money. Paper currency introduced\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 2001 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  },
+  "snuff": {
+   "start": {
+    "y": 1996
+   },
+   "end": {
+    "y": 1996
+   },
+   "label": "1996 UC (fan timeline)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "L-Space Wiki (Discworld Timeline: \"Based on the LSpace Timeline. The University Calendar years should be used.\"): \"1996 UC | Snuff\". This is a fan reconstruction, because the novels name years (e.g. Year of the Prawn) rather than number them. The rival L-Space \"Discworld Timeline 2.0\" gives: 2005 UC.",
+   "source_urls": [
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline&oldid=33621",
+    "https://wiki.lspace.org/index.php?title=Discworld_Timeline_2.0&oldid=33570"
+   ]
+  }
+ },
+ "order_conflicts": [],
+ "groupings": [],
+ "not_found": {
+  "pyramids": "L-Space Timeline 1.0 mentions Pyramids only in a footnote, with no year; Timeline 2.0 does not list it.",
+  "eric": "Not on L-Space Discworld Timeline 1.0. Timeline 2.0 lists Eric only at \"Creation of the Universe\" (time travel), which is not a usable year.",
+  "the-last-hero": "Not on either L-Space timeline.",
+  "the-amazing-maurice-and-his-educated-rodents": "Not on either L-Space timeline.",
+  "the-wee-free-men": "Not on L-Space Timeline 1.0. Timeline 2.0 has \"1999 UC | Thief of Time, Night Watch, The Wee Free Men\", but 2.0 runs about 9 years later than 1.0 (e.g. Thief of Time 1990 vs 1999), so mixing it in would break the sequence.",
+  "a-hat-full-of-sky": "Only on Timeline 2.0 (\"2000 UC | Going Postal, Thud!, A Hat Full of Sky\"). Not used, for the reason given under the-wee-free-men.",
+  "wintersmith": "Only on Timeline 2.0 (\"2001 UC | Making Money, Wintersmith\"). Not used.",
+  "unseen-academicals": "Not on either L-Space timeline. The Discworld Wiki (fandom, Discworld calendar) says: \"The Year of the Pensive Hare - the events of Unseen Academicals take place shortly after the New Year celebrations which usher in this year. Also Common Year 2009\". That is a Roundworld (Earth) year-name mapping from the Diaries, not a UC year.",
+  "i-shall-wear-midnight": "Only on Timeline 2.0 (\"2004 UC\"). Not used.",
+  "raising-steam": "Only on Timeline 2.0 (\"2006 UC\"). Not used.",
+  "the-shepherds-crown": "Only on Timeline 2.0 (\"2007 UC\"). Not used.",
+  "soul-music-1997": "Separate adaptation continuity. Novel years are not carried across continuities.",
+  "wyrd-sisters-1997": "Separate adaptation continuity.",
+  "hogfather-2006": "Separate adaptation continuity.",
+  "the-colour-of-magic-2008": "Separate adaptation continuity.",
+  "going-postal-2010": "Separate adaptation continuity.",
+  "the-amazing-maurice-2022": "Separate adaptation continuity.",
+  "the-watch": "Separate continuity (loose reimagining); no year.",
+  "troll-bridge-2019": "Separate continuity. L-Space Timeline 1.0 puts the Troll Bridge short story at 1969 UC, but that is the story, not this film."
+ },
+ "summary": "Discworld has no Earth calendar, and the books name years instead of numbering them. The only numbered chronology is the fan-built L-Space Wiki \"Discworld Timeline\" in University Calendar (UC) years: 30 of 41 novels are dated from it, all \"disputed\", running from Small Gods c. 1885 UC to Snuff 1996 UC. Each note gives the rival \"Timeline 2.0\" value, which often runs about 9 years later. The UC era calendar itself is well defined in-world (it counts from Unseen University's founding in AM 1282), but the per-book years are not canon. If the user prefers, the safer alternative is to keep discworld-novels ordered-only and add a 'century' grouping instead (Century of the Fruitbat → Century of the Anchovy; Discworld Wiki pages list the books for each); that grouping was not built here. The UC years fit the existing order_index without conflicts (Night Watch is given as the range 1957–1990 UC: its time-travel main part in 1957 and its frame in 1990. If integrity checks require start dates to rise with order_index, use 1990 for it). The Tiffany Aching books, Raising Steam and The Shepherd's Crown appear only on Timeline 2.0 and stay undated, as do all adaptation continuities."
+}

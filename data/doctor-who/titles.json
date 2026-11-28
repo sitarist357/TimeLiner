@@ -47,7 +47,10 @@
           "confidence": "inferred",
           "note": "First Doctor (William Hartnell): Succumbed to old age after being weakened by the Cybermen's draining of Earth's energy before being \"renewed\" by the TARDIS in The Tenth Planet (1966).",
           "order_index": 10,
-          "relative_to": null
+          "relative_to": {
+            "after": null,
+            "before": "doctor-who-1963-s2"
+          }
         },
         "release": {
           "date": "1963-11-23",
@@ -353,7 +356,10 @@
           "confidence": "inferred",
           "note": "First Doctor (William Hartnell): Succumbed to old age after being weakened by the Cybermen's draining of Earth's energy before being \"renewed\" by the TARDIS in The Tenth Planet (1966).",
           "order_index": 20,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s1",
+            "before": "doctor-who-1963-s3"
+          }
         },
         "release": {
           "date": "1964-10-31",
@@ -641,7 +647,10 @@
           "confidence": "inferred",
           "note": "First Doctor (William Hartnell): Succumbed to old age after being weakened by the Cybermen's draining of Earth's energy before being \"renewed\" by the TARDIS in The Tenth Planet (1966).",
           "order_index": 30,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s2",
+            "before": "doctor-who-1963-s4a"
+          }
         },
         "release": {
           "date": "1965-09-11",
@@ -965,7 +974,10 @@
           "confidence": "inferred",
           "note": "First Doctor (William Hartnell): Succumbed to old age after being weakened by the Cybermen's draining of Earth's energy before being \"renewed\" by the TARDIS in The Tenth Planet (1966).",
           "order_index": 40,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s3",
+            "before": "doctor-who-1963-s4b"
+          }
         },
         "release": {
           "date": "1966-09-10",
@@ -1067,7 +1079,10 @@
           "confidence": "inferred",
           "note": "Second Doctor (Patrick Troughton): A forced \"change in appearance\" (and exile to Earth) by the Time Lords as punishment for breaching their law of non-intervention in The War Games (1969).",
           "order_index": 50,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s4a",
+            "before": "doctor-who-1963-s5"
+          }
         },
         "release": {
           "date": "1966-11-05",
@@ -1331,7 +1346,10 @@
           "confidence": "inferred",
           "note": "Second Doctor (Patrick Troughton): A forced \"change in appearance\" (and exile to Earth) by the Time Lords as punishment for breaching their law of non-intervention in The War Games (1969).",
           "order_index": 60,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s4b",
+            "before": "doctor-who-1963-s6"
+          }
         },
         "release": {
           "date": "1967-09-02",
@@ -1625,7 +1643,10 @@
           "confidence": "inferred",
           "note": "Second Doctor (Patrick Troughton): A forced \"change in appearance\" (and exile to Earth) by the Time Lords as punishment for breaching their law of non-intervention in The War Games (1969).",
           "order_index": 70,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s5",
+            "before": "doctor-who-1963-s7"
+          }
         },
         "release": {
           "date": "1968-08-10",
@@ -1943,7 +1964,10 @@
           "confidence": "inferred",
           "note": "Third Doctor (Jon Pertwee): Succumbed to radiation poisoning from the planet Metebelis III in Planet of the Spiders (1974).",
           "order_index": 80,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s6",
+            "before": "doctor-who-1963-s8"
+          }
         },
         "release": {
           "date": "1970-01-03",
@@ -2147,7 +2171,10 @@
           "confidence": "inferred",
           "note": "Third Doctor (Jon Pertwee): Succumbed to radiation poisoning from the planet Metebelis III in Planet of the Spiders (1974).",
           "order_index": 90,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s7",
+            "before": "doctor-who-1963-s9"
+          }
         },
         "release": {
           "date": "1971-01-02",
@@ -2351,7 +2378,10 @@
           "confidence": "inferred",
           "note": "Third Doctor (Jon Pertwee): Succumbed to radiation poisoning from the planet Metebelis III in Planet of the Spiders (1974).",
           "order_index": 100,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s8",
+            "before": "doctor-who-1963-s10"
+          }
         },
         "release": {
           "date": "1972-01-01",
@@ -2561,7 +2591,10 @@
           "confidence": "inferred",
           "note": "Third Doctor (Jon Pertwee): Succumbed to radiation poisoning from the planet Metebelis III in Planet of the Spiders (1974).",
           "order_index": 110,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s9",
+            "before": "doctor-who-1963-s11"
+          }
         },
         "release": {
           "date": "1972-12-30",
@@ -2771,7 +2804,10 @@
           "confidence": "inferred",
           "note": "Third Doctor (Jon Pertwee): Succumbed to radiation poisoning from the planet Metebelis III in Planet of the Spiders (1974).",
           "order_index": 120,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s10",
+            "before": "doctor-who-1963-s12"
+          }
         },
         "release": {
           "date": "1973-12-15",
@@ -2981,7 +3017,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 130,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s11",
+            "before": "doctor-who-1963-s13"
+          }
         },
         "release": {
           "date": "1974-12-28",
@@ -3155,7 +3194,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 140,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s12",
+            "before": "doctor-who-1963-s14"
+          }
         },
         "release": {
           "date": "1975-08-30",
@@ -3365,7 +3407,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 150,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s13",
+            "before": "doctor-who-1963-s15"
+          }
         },
         "release": {
           "date": "1976-09-04",
@@ -3575,7 +3620,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 160,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s14",
+            "before": "doctor-who-1963-s16"
+          }
         },
         "release": {
           "date": "1977-09-03",
@@ -3785,7 +3833,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 170,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s15",
+            "before": "doctor-who-1963-s17"
+          }
         },
         "release": {
           "date": "1978-09-02",
@@ -3995,7 +4046,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 180,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s16",
+            "before": "doctor-who-1963-s18"
+          }
         },
         "release": {
           "date": "1979-09-01",
@@ -4169,7 +4223,10 @@
           "confidence": "inferred",
           "note": "Fourth Doctor (Tom Baker): Mortally injured after falling from the Pharos Project telescope and merged with a mysterious \"in-between\" incarnation named \"The Watcher\" in Logopolis (1981).",
           "order_index": 190,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s17",
+            "before": "k9-and-company"
+          }
         },
         "release": {
           "date": "1980-08-30",
@@ -4391,7 +4448,10 @@
           "confidence": "inferred",
           "note": "Fifth Doctor (Peter Davison): Succumbed to spectrox poisoning, contracted near the start of The Caves of Androzani (1984).",
           "order_index": 210,
-          "relative_to": null
+          "relative_to": {
+            "after": "k9-and-company",
+            "before": "doctor-who-1963-s20"
+          }
         },
         "release": {
           "date": "1982-01-04",
@@ -4601,7 +4661,10 @@
           "confidence": "inferred",
           "note": "Fifth Doctor (Peter Davison): Succumbed to spectrox poisoning, contracted near the start of The Caves of Androzani (1984).",
           "order_index": 220,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s19",
+            "before": "doctor-who-1963-the-five-doctors"
+          }
         },
         "release": {
           "date": "1983-01-03",
@@ -4787,7 +4850,10 @@
           "confidence": "inferred",
           "note": "Fifth Doctor (Peter Davison): Succumbed to spectrox poisoning, contracted near the start of The Caves of Androzani (1984).",
           "order_index": 230,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s20",
+            "before": "doctor-who-1963-s21a"
+          }
         },
         "release": {
           "date": "1983-11-25",
@@ -4827,7 +4893,10 @@
           "confidence": "inferred",
           "note": "Fifth Doctor (Peter Davison): Succumbed to spectrox poisoning, contracted near the start of The Caves of Androzani (1984).",
           "order_index": 240,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-the-five-doctors",
+            "before": "doctor-who-1963-s21b"
+          }
         },
         "release": {
           "date": "1984-01-05",
@@ -5001,7 +5070,10 @@
           "confidence": "inferred",
           "note": "Sixth Doctor (Colin Baker): Mortally injured when the Rani attacked and crash-landed the TARDIS on the planet Lakertya at the start of Time and the Rani (1987).",
           "order_index": 250,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s21a",
+            "before": "doctor-who-1963-s22"
+          }
         },
         "release": {
           "date": "1984-03-22",
@@ -5079,7 +5151,10 @@
           "confidence": "inferred",
           "note": "Sixth Doctor (Colin Baker): Mortally injured when the Rani attacked and crash-landed the TARDIS on the planet Lakertya at the start of Time and the Rani (1987).",
           "order_index": 260,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s21b",
+            "before": "doctor-who-1963-s23"
+          }
         },
         "release": {
           "date": "1985-01-05",
@@ -5211,7 +5286,10 @@
           "confidence": "inferred",
           "note": "Sixth Doctor (Colin Baker): Mortally injured when the Rani attacked and crash-landed the TARDIS on the planet Lakertya at the start of Time and the Rani (1987).",
           "order_index": 270,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s22",
+            "before": "doctor-who-1963-s24"
+          }
         },
         "release": {
           "date": "1986-09-06",
@@ -5349,7 +5427,10 @@
           "confidence": "inferred",
           "note": "Seventh Doctor (Sylvester McCoy): Shot by a San Francisco street gang and killed during exploratory heart surgery by a doctor unfamiliar with Time Lord physiology; surgical anaesthetic stalled his regeneration in the 1996 television film.",
           "order_index": 280,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s23",
+            "before": "doctor-who-1963-s25"
+          }
         },
         "release": {
           "date": "1987-09-07",
@@ -5487,7 +5568,10 @@
           "confidence": "inferred",
           "note": "Seventh Doctor (Sylvester McCoy): Shot by a San Francisco street gang and killed during exploratory heart surgery by a doctor unfamiliar with Time Lord physiology; surgical anaesthetic stalled his regeneration in the 1996 television film.",
           "order_index": 290,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s24",
+            "before": "doctor-who-1963-s26"
+          }
         },
         "release": {
           "date": "1988-10-05",
@@ -5625,7 +5709,10 @@
           "confidence": "inferred",
           "note": "Seventh Doctor (Sylvester McCoy): Shot by a San Francisco street gang and killed during exploratory heart surgery by a doctor unfamiliar with Time Lord physiology; surgical anaesthetic stalled his regeneration in the 1996 television film.",
           "order_index": 300,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1963-s25",
+            "before": "doctor-who-1996"
+          }
         },
         "release": {
           "date": "1989-09-06",
@@ -5800,12 +5887,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Eighth Doctor era (Doctor's personal timeline, position 8)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Eighth Doctor (Paul McGann): Killed after crash-landing a gunship on the planet Karn in \"The Night of the Doctor\" (2013).",
+          "start": {
+            "y": 1999,
+            "m": 12
+          },
+          "end": {
+            "y": 2000,
+            "m": 1
+          },
+          "label": "30 December 1999 – 1 January 2000",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Doctor Who (TV story)\": \"setting = San Francisco, 30 December 1999 - 1 January 2000\".",
           "order_index": 310,
           "relative_to": null
         },
@@ -5824,7 +5917,8 @@
         "source_urls": [
           "https://en.wikipedia.org/wiki/Doctor_Who_(film)",
           "https://en.wikipedia.org/wiki/The_Doctor",
-          "https://en.wikipedia.org/w/index.php?title=Doctor_Who_(film)&oldid=1387414004"
+          "https://en.wikipedia.org/w/index.php?title=Doctor_Who_(film)&oldid=1387414004",
+          "https://tardis.fandom.com/wiki/Doctor_Who_(TV_story)?oldid=3861750"
         ],
         "notes": "",
         "viewership": {
@@ -5840,8 +5934,8 @@
           ],
           "season_average": 9.08,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=Doctor_Who_(film)&oldid=1387414004",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       }
@@ -5987,7 +6081,10 @@
           "confidence": "inferred",
           "note": "Ninth Doctor (Christopher Eccleston): Absorbed Time Vortex energy from Rose Tyler, who had absorbed it from the TARDIS, resulting in cellular degeneration in \"The Parting of the Ways\" (2005).",
           "order_index": 320,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-1996",
+            "before": "doctor-who-2005-special-2005-christmas"
+          }
         },
         "release": {
           "date": "2005-03-26",
@@ -6112,12 +6209,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Tenth Doctor era (Doctor's personal timeline, position 10)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
+          "start": {
+            "y": 2006,
+            "m": 12
+          },
+          "end": {
+            "y": 2006,
+            "m": 12
+          },
+          "label": "Christmas 2006",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Christmas Invasion (TV story)\": \"setting = London, 24-25 December 2006\". (Set a year after \"Rose\", not in its 2005 broadcast year.)",
           "order_index": 330,
           "relative_to": null
         },
@@ -6136,7 +6239,8 @@
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
           "https://en.wikipedia.org/wiki/The_Doctor",
-          "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_2&oldid=1387284724"
+          "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_2&oldid=1387284724",
+          "https://tardis.fandom.com/wiki/The_Christmas_Invasion_(TV_story)?oldid=3864335"
         ],
         "notes": "",
         "viewership": {
@@ -6152,8 +6256,8 @@
           ],
           "season_average": null,
           "season_average_kind": null,
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_2&oldid=1387284724",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -6177,7 +6281,10 @@
           "confidence": "inferred",
           "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
           "order_index": 340,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2005-christmas",
+            "before": "torchwood-s1"
+          }
         },
         "release": {
           "date": "2006-04-15",
@@ -6302,12 +6409,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Tenth Doctor era (Doctor's personal timeline, position 10)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
+          "start": {
+            "y": 2007,
+            "m": 12
+          },
+          "end": {
+            "y": 2007,
+            "m": 12
+          },
+          "label": "Christmas Eve 2007",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Runaway Bride (TV story)\": \"setting = London, Christmas Eve 2007\".",
           "order_index": 370,
           "relative_to": null
         },
@@ -6325,7 +6438,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
-          "https://en.wikipedia.org/wiki/The_Doctor"
+          "https://en.wikipedia.org/wiki/The_Doctor",
+          "https://tardis.fandom.com/wiki/The_Runaway_Bride_(TV_story)?oldid=3837883"
         ],
         "notes": ""
       },
@@ -6349,7 +6463,10 @@
           "confidence": "inferred",
           "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
           "order_index": 380,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2006-christmas",
+            "before": "torchwood-s2"
+          }
         },
         "release": {
           "date": "2007-03-31",
@@ -6474,12 +6591,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Tenth Doctor era (Doctor's personal timeline, position 10)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
+          "start": {
+            "y": 2008,
+            "m": 12
+          },
+          "end": {
+            "y": 2008,
+            "m": 12
+          },
+          "label": "Christmas, late 2000s (2008?)",
+          "precision": "approx",
+          "confidence": "disputed",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Voyage of the Damned (TV story)\": \"setting = Titanic, 24-25 December, the 2000s\", with the note \"Although Voyage of the Damned is supposedly set the Christmas after the 2007 setting of The Runaway Bride, the Doctor Who series which aired immediately before and after Voyage give contradicting dates for when their present day is set.\" 2008 = the Christmas after 2007 (inference). The wiki itself only commits to \"the 2000s\".",
           "order_index": 400,
           "relative_to": null
         },
@@ -6497,7 +6620,9 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
-          "https://en.wikipedia.org/wiki/The_Doctor"
+          "https://en.wikipedia.org/wiki/The_Doctor",
+          "https://tardis.fandom.com/wiki/Voyage_of_the_Damned_(TV_story)?oldid=3845558",
+          "https://tardis.fandom.com/wiki/The_Runaway_Bride_(TV_story)?oldid=3837883"
         ],
         "notes": ""
       },
@@ -6521,7 +6646,10 @@
           "confidence": "inferred",
           "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
           "order_index": 410,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2007-christmas",
+            "before": "the-sarah-jane-adventures-s1"
+          }
         },
         "release": {
           "date": "2008-04-05",
@@ -6653,7 +6781,10 @@
           "confidence": "inferred",
           "note": "Tenth Doctor (David Tennant): ... he later succumbs to radiation poisoning incurred while saving Wilfred Mott in \"The End of Time\" (2009–10).",
           "order_index": 470,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-sarah-jane-adventures-s3",
+            "before": "doctor-who-2005-s5"
+          }
         },
         "release": {
           "date": "2008-12-25",
@@ -6710,8 +6841,8 @@
           ],
           "season_average": 11.19,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=Doctor_Who_specials_(2008%E2%80%932010)&oldid=1387284810",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -6735,7 +6866,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 480,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-specials-2008-2010",
+            "before": "the-sarah-jane-adventures-s4"
+          }
         },
         "release": {
           "date": "2010-04-03",
@@ -6867,7 +7001,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 500,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-sarah-jane-adventures-s4",
+            "before": "doctor-who-2005-s6"
+          }
         },
         "release": {
           "date": "2010-12-25",
@@ -6907,7 +7044,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 510,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2010-christmas",
+            "before": "torchwood-s4"
+          }
         },
         "release": {
           "date": "2011-04-23",
@@ -7039,7 +7179,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 540,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-sarah-jane-adventures-s5",
+            "before": "doctor-who-2005-s7"
+          }
         },
         "release": {
           "date": "2011-12-25",
@@ -7079,7 +7222,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 550,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2011-christmas",
+            "before": "doctor-who-2005-special-2012-christmas"
+          }
         },
         "release": {
           "date": "2012-09-01",
@@ -7211,7 +7357,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 560,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s7",
+            "before": "doctor-who-2005-specials-2013"
+          }
         },
         "release": {
           "date": "2012-12-25",
@@ -7251,7 +7400,10 @@
           "confidence": "inferred",
           "note": "Eleventh Doctor (Matt Smith): After centuries defending the planet Trenzalore in his final body, the Time Lords grant the Doctor a new regeneration cycle in \"The Time of the Doctor\" (2013) just before he dies of old age.",
           "order_index": 570,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2012-christmas",
+            "before": "doctor-who-2005-s8"
+          }
         },
         "release": {
           "date": "2013-11-23",
@@ -7290,8 +7442,8 @@
           ],
           "season_average": 11.97,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=Doctor_Who_specials_(2013)&oldid=1387214237",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -7315,7 +7467,10 @@
           "confidence": "inferred",
           "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
           "order_index": 580,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-specials-2013",
+            "before": "doctor-who-2005-special-2014-christmas"
+          }
         },
         "release": {
           "date": "2014-08-23",
@@ -7441,7 +7596,10 @@
           "confidence": "inferred",
           "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
           "order_index": 590,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s8",
+            "before": "doctor-who-2005-s9"
+          }
         },
         "release": {
           "date": "2014-12-25",
@@ -7481,7 +7639,10 @@
           "confidence": "inferred",
           "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
           "order_index": 600,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2014-christmas",
+            "before": "class"
+          }
         },
         "release": {
           "date": "2015-09-19",
@@ -7607,7 +7768,10 @@
           "confidence": "inferred",
           "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
           "order_index": 620,
-          "relative_to": null
+          "relative_to": {
+            "after": "class",
+            "before": "doctor-who-2005-special-2016-christmas"
+          }
         },
         "release": {
           "date": "2015-12-25",
@@ -7640,12 +7804,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Twelfth Doctor era (Doctor's personal timeline, position 12)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
+          "start": {
+            "y": 2010
+          },
+          "end": {
+            "y": 2019
+          },
+          "label": "2010s",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Return of Doctor Mysterio (TV story)\": \"setting = New York City, 2010s\". Decade only.",
           "order_index": 630,
           "relative_to": null
         },
@@ -7663,7 +7831,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
-          "https://en.wikipedia.org/wiki/The_Doctor"
+          "https://en.wikipedia.org/wiki/The_Doctor",
+          "https://tardis.fandom.com/wiki/The_Return_of_Doctor_Mysterio_(TV_story)?oldid=3850920"
         ],
         "notes": ""
       },
@@ -7687,7 +7856,10 @@
           "confidence": "inferred",
           "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
           "order_index": 640,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2016-christmas",
+            "before": "doctor-who-2005-special-2017-christmas"
+          }
         },
         "release": {
           "date": "2017-04-15",
@@ -7813,7 +7985,10 @@
           "confidence": "inferred",
           "note": "Twelfth Doctor (Peter Capaldi): ... Initially refusing to change again, the Doctor finally embraces regeneration at the end of \"Twice Upon a Time\" (2017).",
           "order_index": 650,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s10",
+            "before": "doctor-who-2005-s11"
+          }
         },
         "release": {
           "date": "2017-12-25",
@@ -7853,7 +8028,10 @@
           "confidence": "inferred",
           "note": "Thirteenth Doctor (Jodie Whittaker): Attacked by the Master with Qurunx energy in \"The Power of the Doctor\" (2022).",
           "order_index": 660,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2017-christmas",
+            "before": "doctor-who-2005-special-2019-new-year"
+          }
         },
         "release": {
           "date": "2018-10-07",
@@ -7960,12 +8138,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Thirteenth Doctor era (Doctor's personal timeline, position 13)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Thirteenth Doctor (Jodie Whittaker): Attacked by the Master with Qurunx energy in \"The Power of the Doctor\" (2022).",
+          "start": {
+            "y": 2019,
+            "m": 1
+          },
+          "end": {
+            "y": 2019,
+            "m": 1
+          },
+          "label": "1 January 2019",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Resolution (TV story)\": \"setting = Great Britain, Tuesday 1 January 2019\".",
           "order_index": 670,
           "relative_to": null
         },
@@ -7983,7 +8167,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
-          "https://en.wikipedia.org/wiki/The_Doctor"
+          "https://en.wikipedia.org/wiki/The_Doctor",
+          "https://tardis.fandom.com/wiki/Resolution_(TV_story)?oldid=3843919"
         ],
         "notes": ""
       },
@@ -8007,7 +8192,10 @@
           "confidence": "inferred",
           "note": "Thirteenth Doctor (Jodie Whittaker): Attacked by the Master with Qurunx energy in \"The Power of the Doctor\" (2022).",
           "order_index": 680,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2019-new-year",
+            "before": "doctor-who-2005-special-2021-new-year"
+          }
         },
         "release": {
           "date": "2020-01-01",
@@ -8114,12 +8302,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Thirteenth Doctor era (Doctor's personal timeline, position 13)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Thirteenth Doctor (Jodie Whittaker): Attacked by the Master with Qurunx energy in \"The Power of the Doctor\" (2022).",
+          "start": {
+            "y": 2021,
+            "m": 1
+          },
+          "end": {
+            "y": 2021,
+            "m": 1
+          },
+          "label": "1–3 January 2021",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Revolution of the Daleks (TV story)\": \"setting = Earth, 1 - 3 January 2021\".",
           "order_index": 690,
           "relative_to": null
         },
@@ -8137,7 +8331,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
-          "https://en.wikipedia.org/wiki/The_Doctor"
+          "https://en.wikipedia.org/wiki/The_Doctor",
+          "https://tardis.fandom.com/wiki/Revolution_of_the_Daleks_(TV_story)?oldid=3849829"
         ],
         "notes": ""
       },
@@ -8161,7 +8356,10 @@
           "confidence": "inferred",
           "note": "Thirteenth Doctor (Jodie Whittaker): Attacked by the Master with Qurunx energy in \"The Power of the Doctor\" (2022).",
           "order_index": 700,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2021-new-year",
+            "before": "doctor-who-2005-specials-2022"
+          }
         },
         "release": {
           "date": "2021-10-31",
@@ -8251,7 +8449,10 @@
           "confidence": "inferred",
           "note": "Thirteenth Doctor (Jodie Whittaker): Attacked by the Master with Qurunx energy in \"The Power of the Doctor\" (2022).",
           "order_index": 710,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s13",
+            "before": "doctor-who-2005-specials-2023"
+          }
         },
         "release": {
           "date": "2022-01-01",
@@ -8296,8 +8497,8 @@
           ],
           "season_average": 4.39,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=Doctor_Who_specials_(2022)&oldid=1365326533",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -8321,7 +8522,10 @@
           "confidence": "inferred",
           "note": "Fourteenth Doctor (David Tennant): Attacked by the Toymaker with UNIT's galvanic beam weapon in \"The Giggle\" (2023). This incarnation still lives and exists independently of the Fifteenth Doctor following a \"bi-generation\".",
           "order_index": 720,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-specials-2022",
+            "before": "doctor-who-2005-special-2023-christmas"
+          }
         },
         "release": {
           "date": "2023-11-25",
@@ -8366,8 +8570,8 @@
           ],
           "season_average": 7.2,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=Doctor_Who_specials_(2023)&oldid=1384677465",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -8384,12 +8588,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Fifteenth Doctor era (Doctor's personal timeline, position 15)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Fifteenth Doctor (Ncuti Gatwa): Triggered his own regeneration to provide enough energy to shift reality and preserve the life of Belinda Chandra's daughter, Poppy, in \"The Reality War\" (2025).",
+          "start": {
+            "y": 2023,
+            "m": 12
+          },
+          "end": {
+            "y": 2023,
+            "m": 12
+          },
+          "label": "Christmas 2023 (with 2004 flashback)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The Church on Ruby Road (TV story)\": \"setting = Notting Hill, London, 22-24 December 2023 | Ruby Road, Manchester, 24 December 2004\". Dated to the main 2023 setting; the 2004 scenes are a flashback/time-travel segment.",
           "order_index": 730,
           "relative_to": null
         },
@@ -8407,7 +8617,8 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%932025)",
-          "https://en.wikipedia.org/wiki/The_Doctor"
+          "https://en.wikipedia.org/wiki/The_Doctor",
+          "https://tardis.fandom.com/wiki/The_Church_on_Ruby_Road_(TV_story)?oldid=3853026"
         ],
         "notes": ""
       },
@@ -8431,7 +8642,10 @@
           "confidence": "inferred",
           "note": "Fifteenth Doctor (Ncuti Gatwa): Triggered his own regeneration to provide enough energy to shift reality and preserve the life of Belinda Chandra's daughter, Poppy, in \"The Reality War\" (2025).",
           "order_index": 740,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2023-christmas",
+            "before": "doctor-who-2005-special-2024-christmas"
+          }
         },
         "release": {
           "date": "2024-05-11",
@@ -8533,7 +8747,10 @@
           "confidence": "inferred",
           "note": "Fifteenth Doctor (Ncuti Gatwa): Triggered his own regeneration to provide enough energy to shift reality and preserve the life of Belinda Chandra's daughter, Poppy, in \"The Reality War\" (2025).",
           "order_index": 750,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s14",
+            "before": "doctor-who-2005-s15"
+          }
         },
         "release": {
           "date": "2024-12-25",
@@ -8573,7 +8790,10 @@
           "confidence": "inferred",
           "note": "Fifteenth Doctor (Ncuti Gatwa): Triggered his own regeneration to provide enough energy to shift reality and preserve the life of Belinda Chandra's daughter, Poppy, in \"The Reality War\" (2025).",
           "order_index": 760,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-special-2024-christmas",
+            "before": "the-war-between-the-land-and-the-sea"
+          }
         },
         "release": {
           "date": "2025-04-12",
@@ -8675,7 +8895,10 @@
           "confidence": "disputed",
           "note": "Davies left again after series 15, after he, the BBC, and Bad Wolf collectively decided that the previously-announced plans for a 2026 Christmas special to bridge his era with a successor would not go ahead.",
           "order_index": 780,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-war-between-the-land-and-the-sea",
+            "before": "tales-of-the-tardis"
+          }
         },
         "release": {
           "date": null,
@@ -8749,12 +8972,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "After Doctor Who series 2, before \"Utopia\" (series 3)",
-          "precision": "relative",
+          "start": {
+            "y": 2006
+          },
+          "end": {
+            "y": 2009
+          },
+          "label": "Between 2006 and 2009 (disputed)",
+          "precision": "range",
           "confidence": "disputed",
-          "note": "The episode also sets up Jack's return in the Doctor Who episode \"Utopia\".",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Everything Changes (TV story)\": \"setting = Cardiff, 2000s\", with the note \"Episodes 1-10 of the first series of Torchwood are set anywhere from 2006-2009 as a result of conflicting evidence shown in the episodes ...\". The same page also notes that a CIA file in \"The New World\" says Gwen \"joined Torchwood in October 2006\".",
           "order_index": 350,
           "relative_to": null
         },
@@ -8774,7 +9001,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/Torchwood",
-          "https://en.wikipedia.org/wiki/List_of_Torchwood_episodes"
+          "https://en.wikipedia.org/wiki/List_of_Torchwood_episodes",
+          "https://tardis.fandom.com/wiki/Everything_Changes_(TV_story)?oldid=3795956"
         ],
         "notes": "",
         "viewership": {
@@ -8887,7 +9115,10 @@
           "confidence": "inferred",
           "note": "2008's second 13-episode series of Torchwood begins with Jack's return from the previous Doctor Who episode \"Last of the Time Lords\" with the series premiere \"Kiss Kiss, Bang Bang\".",
           "order_index": 390,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s3",
+            "before": "doctor-who-2005-special-2007-christmas"
+          }
         },
         "release": {
           "date": "2008-01-16",
@@ -9011,12 +9242,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "After Torchwood series 2 (broadcast order)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "Children of Earth is the banner title of the third series of the British science fiction television series Torchwood",
+          "start": {
+            "y": 2009,
+            "m": 9
+          },
+          "end": {
+            "y": 2009,
+            "m": 9
+          },
+          "label": "September 2009",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"Children of Earth: Day One (TV story)\": \"setting = Cardiff, East Grinstead and London, September 2009\". Plot: \"Forty-four years later, in Cardiff, September 2009, at 8:40 am GMT ...\". Children of Earth runs over five consecutive days.",
           "order_index": 450,
           "relative_to": null
         },
@@ -9036,7 +9273,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/Torchwood",
-          "https://en.wikipedia.org/wiki/Torchwood:_Children_of_Earth"
+          "https://en.wikipedia.org/wiki/Torchwood:_Children_of_Earth",
+          "https://tardis.fandom.com/wiki/Children_of_Earth:_Day_One_(TV_story)?oldid=3820337"
         ],
         "notes": ""
       },
@@ -9053,12 +9291,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "2011",
-          "precision": "relative",
+          "start": {
+            "y": 2011,
+            "m": 3
+          },
+          "end": {
+            "y": 2011
+          },
+          "label": "2011 (from 18 March)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "setting = Jacksonville, rural Wales and Langley, 18-21 March 2011",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"The New World (TV story)\" (Miracle Day episode 1): \"setting = Jacksonville, rural Wales and Langley, 18-21 March 2011\". Only the opening episode was checked. The rest of Miracle Day is assumed to follow within 2011.",
           "order_index": 520,
           "relative_to": null
         },
@@ -9078,7 +9321,8 @@
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/Torchwood",
-          "https://en.wikipedia.org/wiki/undefined"
+          "https://en.wikipedia.org/wiki/undefined",
+          "https://tardis.fandom.com/wiki/The_New_World_(TV_story)?oldid=3850408"
         ],
         "notes": ""
       }
@@ -9328,7 +9572,10 @@
           "confidence": "inferred",
           "note": "Sarah Jane and K9 returned to Doctor Who in various media many times over the years, most notably in the 20th anniversary special \"The Five Doctors\" (1983), and in episodes \"School Reunion\" (2006), \"The Stolen Earth\" / \"Journey's End\" (2008) and \"The End of Time\" (2010).",
           "order_index": 360,
-          "relative_to": null
+          "relative_to": {
+            "after": "torchwood-s1",
+            "before": "doctor-who-2005-special-2006-christmas"
+          }
         },
         "release": {
           "date": "2007-01-01",
@@ -9360,8 +9607,8 @@
           ],
           "season_average": 2.9,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_The_Sarah_Jane_Adventures_serials&oldid=1388139248",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -9385,7 +9632,10 @@
           "confidence": "inferred",
           "note": "episodes1 = 10; start1 = September 24, 2007",
           "order_index": 420,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s4",
+            "before": "the-sarah-jane-adventures-s2"
+          }
         },
         "release": {
           "date": "2007-09-24",
@@ -9427,7 +9677,10 @@
           "confidence": "inferred",
           "note": "episodes2 = 12; start2 = September 29, 2008",
           "order_index": 430,
-          "relative_to": null
+          "relative_to": {
+            "after": "the-sarah-jane-adventures-s1",
+            "before": "the-sarah-jane-adventures-comic-relief-2009"
+          }
         },
         "release": {
           "date": "2008-09-29",
@@ -9462,12 +9715,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Between series 2 and 3 (broadcast order)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "linkT2S = Comic Relief special",
+          "start": {
+            "y": 2009
+          },
+          "end": {
+            "y": 2009
+          },
+          "label": "2009",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"From Raxacoricofallapatorius with Love (TV story)\": \"setting = Ealing, 2009\".",
           "order_index": 440,
           "relative_to": null
         },
@@ -9486,7 +9743,8 @@
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Sarah_Jane_Adventures",
           "https://en.wikipedia.org/wiki/List_of_The_Sarah_Jane_Adventures_serials",
-          "https://en.wikipedia.org/w/index.php?title=List_of_The_Sarah_Jane_Adventures_serials&oldid=1388139248"
+          "https://en.wikipedia.org/w/index.php?title=List_of_The_Sarah_Jane_Adventures_serials&oldid=1388139248",
+          "https://tardis.fandom.com/wiki/From_Raxacoricofallapatorius_with_Love_(TV_story)?oldid=3824065"
         ],
         "notes": "",
         "viewership": {
@@ -9502,8 +9760,8 @@
           ],
           "season_average": 8.3,
           "season_average_kind": "computed",
-          "average_source_url": null,
           "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_The_Sarah_Jane_Adventures_serials&oldid=1388139248",
+          "average_source_url": null,
           "note": "Special without a season number: figures matched to its air dates in the episode table (D-68)."
         }
       },
@@ -9527,7 +9785,10 @@
           "confidence": "inferred",
           "note": "episodes3 = 12; start3 = October 15, 2009",
           "order_index": 460,
-          "relative_to": null
+          "relative_to": {
+            "after": "torchwood-s3",
+            "before": "doctor-who-2005-specials-2008-2010"
+          }
         },
         "release": {
           "date": "2009-10-15",
@@ -9569,7 +9830,10 @@
           "confidence": "inferred",
           "note": "episodes4 = 12; start4 = October 11, 2010",
           "order_index": 490,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s5",
+            "before": "doctor-who-2005-special-2010-christmas"
+          }
         },
         "release": {
           "date": "2010-10-11",
@@ -9611,7 +9875,10 @@
           "confidence": "inferred",
           "note": "episodes5 = 6; start5 = October 3, 2011",
           "order_index": 530,
-          "relative_to": null
+          "relative_to": {
+            "after": "torchwood-s4",
+            "before": "doctor-who-2005-special-2011-christmas"
+          }
         },
         "release": {
           "date": "2011-10-03",
@@ -9763,12 +10030,18 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "1981",
-          "precision": "relative",
+          "start": {
+            "y": 1981,
+            "m": 12
+          },
+          "end": {
+            "y": 1981,
+            "m": 12
+          },
+          "label": "December 1981",
+          "precision": "year",
           "confidence": "stated",
-          "note": "\"A Girl's Best Friend\" is set in the fictional English village of Moreton Harwood in 1981.",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"A Girl's Best Friend (TV story)\": \"setting = Moreton Harwood, December 1981\".",
           "order_index": 200,
           "relative_to": null
         },
@@ -9785,7 +10058,8 @@
         "platform_or_network": null,
         "source_keys": {},
         "source_urls": [
-          "https://en.wikipedia.org/wiki/K-9_and_Company"
+          "https://en.wikipedia.org/wiki/K-9_and_Company",
+          "https://tardis.fandom.com/wiki/A_Girl's_Best_Friend_(TV_story)?oldid=3837647"
         ],
         "notes": ""
       }
@@ -10022,12 +10296,17 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "2016, between Doctor Who series 9 and 10",
-          "precision": "relative",
+          "start": {
+            "y": 2016,
+            "m": 10
+          },
+          "end": {
+            "y": 2016
+          },
+          "label": "From October 2016",
+          "precision": "approx",
           "confidence": "inferred",
-          "note": "Peter Capaldi, who plays the twelfth incarnation of the Doctor, appears in the opening episode of the programme.",
+          "note": "TARDIS Data Core (tardis.fandom.com), infobox of \"For Tonight We Might Die (TV story)\" (Class episode 1): \"setting = Coal Hill Academy, Wednesday 12 October - Friday 14 October 2016\" (the wiki cites an on-screen prom poster). Only the opening episode was checked; the series is assumed to stay in the 2016 school term.",
           "order_index": 610,
           "relative_to": null
         },
@@ -10044,7 +10323,8 @@
         "platform_or_network": null,
         "source_keys": {},
         "source_urls": [
-          "https://en.wikipedia.org/wiki/Class_(2016_TV_series)"
+          "https://en.wikipedia.org/wiki/Class_(2016_TV_series)",
+          "https://tardis.fandom.com/wiki/For_Tonight_We_Might_Die_(TV_story)?oldid=3812733"
         ],
         "notes": ""
       }
@@ -10203,7 +10483,10 @@
           "confidence": "inferred",
           "note": "the series features UNIT in their attempt to prevent a global war caused by the return of the Sea Devils, now known as \"Homo Aqua\". Jemma Redgrave, Colin McFarlane, Alexander Devrient and Ruth Madeley reprise their respective roles from Doctor Who and its franchised series.",
           "order_index": 770,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-s15",
+            "before": "doctor-who-2005-next-series"
+          }
         },
         "release": {
           "date": "2025-12-07",
@@ -10377,7 +10660,10 @@
           "confidence": "disputed",
           "note": "The series is set within a location known as the Memory TARDIS, which brings people from throughout time and space into itself in order for them to tell stories.",
           "order_index": 790,
-          "relative_to": null
+          "relative_to": {
+            "after": "doctor-who-2005-next-series",
+            "before": null
+          }
         },
         "release": {
           "date": "2023-11-01",

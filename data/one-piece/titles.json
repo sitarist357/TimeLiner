@@ -38,12 +38,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "East Blue",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 10,
           "relative_to": null
         },
@@ -54,14 +58,19 @@
           "note": "Wikipedia: | episodes1 = 61 | start1 = October 20, 1999 | end1 = March 7, 2001 | auxA1 = East Blue"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "east-blue-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "1"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -78,12 +87,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Entering into the Grand Line",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 20,
           "relative_to": null
         },
@@ -94,14 +107,19 @@
           "note": "Wikipedia: | episodes2 = 16 | start2 = March 21, 2001 | end2 = August 19, 2001 | auxA2 = Entering into the Grand Line"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "arabasta-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "2"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -118,12 +136,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Introducing Chopper at Drum Kingdom",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 30,
           "relative_to": null
         },
@@ -134,14 +156,19 @@
           "note": "Wikipedia: | episodes3 = 15 | start3 = August 26, 2001 | end3 = December 9, 2001 | auxA3 = Introducing Chopper at Drum Kingdom"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "arabasta-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "3"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -158,12 +185,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Alabasta",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 40,
           "relative_to": null
         },
@@ -174,14 +205,19 @@
           "note": "Wikipedia: | episodes4 = 38 | start4 = December 16, 2001 | end4 = October 27, 2002 | auxA4 = Alabasta"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "arabasta-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "4"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -198,12 +234,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "TV Original (anime original)",
-          "precision": "relative",
-          "confidence": "inferred",
-          "note": "| episodes5 = 13 | start5 = November 3, 2002 | end5 = February 2, 2003 | auxA5 = TV Original",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle), anime-original",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "Anime-only arcs (Post-Arabasta, Goat Island, Ruluka Island; One Piece Wiki Story Arcs: Post-Arabasta Arc is \"taking place immediately after the Arabasta Arc\"). The World Timeline does not list these filler events; the year is only implied by their position between Arabasta and Jaya, both in the 1539 block. One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 50,
           "relative_to": null
         },
@@ -214,14 +254,20 @@
           "note": "Wikipedia: | episodes5 = 13 | start5 = November 3, 2002 | end5 = February 2, 2003 | auxA5 = TV Original"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "sky-island-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "5"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515",
+          "https://onepiece.fandom.com/wiki/Story_Arcs?oldid=2138633"
         ],
         "notes": ""
       },
@@ -238,12 +284,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Skypiea",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 60,
           "relative_to": null
         },
@@ -254,14 +304,19 @@
           "note": "Wikipedia: | episodes6 = 52 | start6 = February 9, 2003 | end6 = June 13, 2004 | auxA6 = Skypiea"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "sky-island-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "6"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -278,12 +333,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Escape! The Naval Fortress & The Foxy Pirate Crew",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "Season mixes the anime-only G-8, Ocean's Dream and Foxy's Return arcs with the manga Long Ring Long Land Arc (Story Arcs: \"Long Ring Long Land Arc... Episodes: 15 (207-219)\"); the canon part is in the 1539 block. One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 70,
           "relative_to": null
         },
@@ -294,14 +353,20 @@
           "note": "Wikipedia: | episodes7 = 33 | start7 = June 20, 2004 | end7 = March 27, 2005 | auxA7 = Escape! The Naval Fortress & The Foxy Pirate Crew"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "water-7-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "7"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515",
+          "https://onepiece.fandom.com/wiki/Story_Arcs?oldid=2138633"
         ],
         "notes": ""
       },
@@ -318,12 +383,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Water Seven",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 80,
           "relative_to": null
         },
@@ -334,14 +403,19 @@
           "note": "Wikipedia: | episodes8 = 35 | start8 = April 17, 2005 | end8 = April 30, 2006 | auxA8 = Water Seven"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "water-7-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "8"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -358,12 +432,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Enies Lobby",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 90,
           "relative_to": null
         },
@@ -374,14 +452,19 @@
           "note": "Wikipedia: | episodes9 = 73 | start9 = May 21, 2006 | end9 = December 23, 2007 | auxA9 = Enies Lobby"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "water-7-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "9"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -398,12 +481,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Thriller Bark",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 100,
           "relative_to": null
         },
@@ -414,14 +501,19 @@
           "note": "Wikipedia: | episodes10 = 45 | start10 = January 6, 2008 | end10 = December 14, 2008 | auxA10 = Thriller Bark"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "thriller-bark-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "10"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -438,12 +530,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Sabaody Archipelago",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 120,
           "relative_to": null
         },
@@ -454,14 +550,19 @@
           "note": "Wikipedia: | episodes11 = 26 | start11 = December 21, 2008 | end11 = June 28, 2009 | auxA11 = Sabaody Archipelago"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "summit-war-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "11"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -478,12 +579,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Amazon Lily",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 130,
           "relative_to": null
         },
@@ -494,14 +599,19 @@
           "note": "Wikipedia: | episodes12 = 14 | start12 = July 5, 2009 | end12 = October 11, 2009 | auxA12 = Amazon Lily"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "summit-war-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "12"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -518,12 +628,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Impel Down",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 140,
           "relative_to": null
         },
@@ -534,14 +648,19 @@
           "note": "Wikipedia: | episodes13 = 35 | start13 = October 18, 2009 | end13 = June 20, 2010 | auxA13 = Impel Down"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "summit-war-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "13"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -558,12 +677,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Marineford",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1539
+          },
+          "label": "1539 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): pre-timeskip events from \"Luffy leaves Foosha Village on his quest to become the Pirate King\" through \"the Summit War of Marineford takes place\" are listed in the section \"Start of Luffy's Journey-Summit War of Marineford\" under, which Template:Timeline/date renders as \"2 years ago\" counted from 1541. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Arithmetic: 1541 − 2 = 1539.",
           "order_index": 150,
           "relative_to": null
         },
@@ -574,14 +697,19 @@
           "note": "Wikipedia: | episodes14 = 60 | start14 = June 27, 2010 | end14 = September 25, 2011 | auxA14 = Marineford"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "summit-war-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "14"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -598,12 +726,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Fish-Man Island",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 160,
           "relative_to": null
         },
@@ -614,14 +746,19 @@
           "note": "Wikipedia: | episodes15 = 62 | start15 = October 2, 2011 | end15 = December 23, 2012 | auxA15 = Fish-Man Island"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "fish-man-island-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "15"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -638,12 +775,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Punk Hazard",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 180,
           "relative_to": null
         },
@@ -654,14 +795,19 @@
           "note": "Wikipedia: | episodes16 = 50 | start16 = January 6, 2013 | end16 = January 12, 2014 | auxA16 = Punk Hazard"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "dressrosa-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "16"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -678,12 +824,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Dressrosa",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 190,
           "relative_to": null
         },
@@ -694,14 +844,19 @@
           "note": "Wikipedia: | episodes17 = 118 | start17 = January 19, 2014 | end17 = June 19, 2016 | auxA17 = Dressrosa"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "dressrosa-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "17"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -718,12 +873,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Zou",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 210,
           "relative_to": null
         },
@@ -734,14 +893,19 @@
           "note": "Wikipedia: | episodes18 = 36 | start18 = June 26, 2016 | end18 = April 2, 2017 | auxA18 = Zou"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "whole-cake-island-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "18"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -758,12 +922,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Whole Cake Island",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 220,
           "relative_to": null
         },
@@ -774,14 +942,19 @@
           "note": "Wikipedia: | episodes19 = 109 | start19 = April 9, 2017 | end19 = June 30, 2019 | auxA19 = Whole Cake Island"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "whole-cake-island-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "19"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -798,12 +971,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Wano Country",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 240,
           "relative_to": null
         },
@@ -814,14 +991,19 @@
           "note": "Wikipedia: | episodes20 = 197 | start20 = July 7, 2019 | end20 = December 17, 2023 | auxA20 = Wano Country"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "wano-country-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "20"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -838,12 +1020,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Egghead",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 260,
           "relative_to": null
         },
@@ -854,14 +1040,19 @@
           "note": "Wikipedia: | episodes21 = 67 | start21 = January 7, 2024 | end21 = December 28, 2025 | auxA21 = Egghead"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "final-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "21"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       },
@@ -878,12 +1069,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Elbaph",
-          "precision": "relative",
+          "start": {
+            "y": 1541
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1541 (Sea Circle)",
+          "precision": "year",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "One Piece Wiki (World Timeline): the \"Current Storyline\" section (, rendered as 1541 ASC) begins after the two-year timeskip (\"The real Straw Hat Pirates reunite at Sabaody Archipelago\") and runs through Egghead and Elbaph. Anchor: SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" The wiki places all post-timeskip story events in that one year; the SBS names the current year (asked during the Elbaph arc), not this arc specifically.",
           "order_index": 270,
           "relative_to": null
         },
@@ -894,14 +1089,19 @@
           "note": "Wikipedia: | episodes22 = <!-- Episode count updates automatically due to this template; do not remove. --> | start22 = April 5, 2026 | end22 = | auxA22 = Elbaph … | num_episodes = 25<!-- As of September 27, 2026. -->"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "final-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "22"
         },
         "source_urls": [
           "https://en.wikipedia.org/wiki/List_of_One_Piece_episodes",
-          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690"
+          "https://en.wikipedia.org/w/index.php?title=List_of_One_Piece_episodes&oldid=1384009690",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       }
@@ -962,7 +1162,10 @@
           "confidence": "disputed",
           "note": "This movie would be chronologically set after the Thriller Bark Arc and before the Sabaody Archipelago Arc, as Brook is part of the Straw Hats and the whole crew remains together.",
           "order_index": 110,
-          "relative_to": null
+          "relative_to": {
+            "after": "one-piece-anime-s10",
+            "before": "one-piece-anime-s11"
+          }
         },
         "release": {
           "date": "2009-12-12",
@@ -1101,7 +1304,10 @@
           "confidence": "disputed",
           "note": "The events of the film takes place near the end of the fifteenth season of the One Piece anime series during the \"Z's Ambition\" story arc, which serves as a prologue. Library of Ohara (One Piece Timeline V5.0): \"Though Zephyr isn't canon, the timeline of Sakazuki and Borsalino is, as confirmed in the Vivre Cards.\" Wikipedia: \"the first One Piece film to take place in the New World, after the two-year time-skip.\"",
           "order_index": 170,
-          "relative_to": null
+          "relative_to": {
+            "after": "one-piece-anime-s15",
+            "before": "one-piece-anime-s16"
+          }
         },
         "release": {
           "date": "2012-12-15",
@@ -1214,7 +1420,10 @@
           "confidence": "disputed",
           "note": "It takes place after the Dressrosa Arc (Gild Tesoro stated that Luffy had beaten Donquixote Doflamingo and Sabo has the powers of the Mera Mera no Mi), and before the Zou Arc",
           "order_index": 200,
-          "relative_to": null
+          "relative_to": {
+            "after": "one-piece-anime-s17",
+            "before": "one-piece-anime-s18"
+          }
         },
         "release": {
           "date": "2016-07-23",
@@ -1326,7 +1535,10 @@
           "confidence": "disputed",
           "note": "Episodes 895 and 896 contain an original story arc, \"Cidre Guild\" which ties into the film One Piece: Stampede. … Other Supernovas make their way as, elsewhere, Buena Festa looks forward to a clash between Luffy and Douglas Bullet, leading to the events in One Piece: Stampede. Library of Ohara (NewWorld - Artur, Stampede review, 2019-08-11): \"While the movie isn't canon, it reveals certain canon things relative to the main series.\"",
           "order_index": 230,
-          "relative_to": null
+          "relative_to": {
+            "after": "one-piece-anime-s19",
+            "before": "one-piece-anime-s20"
+          }
         },
         "release": {
           "date": "2019-08-09",
@@ -1439,7 +1651,10 @@
           "confidence": "disputed",
           "note": "The events of the film, while not canon, would likely take place after the Wano Country Arc, given that Jinbe is part of and sailing with the Straw Hat Pirates Library of Ohara (NewWorld - Artur, Film RED review, 2022-08-09): \"Though the film's actual events in the timeline obviously aren't, Uta's character and backstory are all canon.\" Its timeline adds: \"Film RED: confirms Shanks as a member of the Fegarland Family, an element Oda confirms as canon.\"",
           "order_index": 250,
-          "relative_to": null
+          "relative_to": {
+            "after": "one-piece-anime-s20",
+            "before": "one-piece-anime-s21"
+          }
         },
         "release": {
           "date": "2022-08-06",
@@ -1545,12 +1760,16 @@
         "timeline_branch": "main",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Great Pirate Era (no numbered years)",
-          "precision": "relative",
+          "start": {
+            "y": 1539
+          },
+          "end": {
+            "y": 1541
+          },
+          "label": "1539–1541 (Sea Circle; story present, ongoing)",
+          "precision": "range",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "Manga present-day story spans the pre-timeskip journey (World Timeline = 1539), the two-year timeskip ( = 1540) and the current storyline ( = 1541). SBS Volume 113 (One Piece Wiki transcription of Oda's Q&A): \"the world is currently in the year 4131 in the Age of Heaven and 1541 in the Age of the Sea Circle.\" Flashbacks reach far earlier and are not represented.",
           "order_index": 10,
           "relative_to": null
         },
@@ -1566,7 +1785,10 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/One_Piece",
-          "https://en.wikipedia.org/w/index.php?title=One_Piece&oldid=1386443140"
+          "https://en.wikipedia.org/w/index.php?title=One_Piece&oldid=1386443140",
+          "https://onepiece.fandom.com/wiki/World_Timeline?oldid=2138039",
+          "https://onepiece.fandom.com/wiki/SBS_Volume_113?oldid=2137073",
+          "https://onepiece.fandom.com/wiki/Template:Timeline/date?oldid=2133515"
         ],
         "notes": ""
       }
@@ -2400,7 +2622,9 @@
           "note": "Wikipedia: The first season was released in its entirety on Netflix on August 31, 2023."
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "east-blue-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "1"
@@ -2440,7 +2664,9 @@
           "note": "Wikipedia: The season, titled Into the Grand Line, was later filmed between June and December 2024, and it was released on March 10, 2026. | episodes2 = 8 | released2 = March 10, 2026"
         },
         "status": "released",
-        "groupings": {},
+        "groupings": {
+          "saga": "arabasta-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "2"
@@ -2480,7 +2706,9 @@
           "note": "Wikipedia: The season, titled The Battle of Alabasta, is expected to premiere in 2027."
         },
         "status": "upcoming",
-        "groupings": {},
+        "groupings": {
+          "saga": "arabasta-saga"
+        },
         "platform_or_network": null,
         "source_keys": {
           "release-season": "3"

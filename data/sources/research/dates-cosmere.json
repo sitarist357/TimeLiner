@@ -1,0 +1,158 @@
+{
+ "universe": "cosmere",
+ "continuities": {
+  "cosmere": {
+   "calendar": {
+    "kind": "era",
+    "before_label": "Roshar",
+    "after_label": "Roshar",
+    "has_year_zero": false,
+    "label_position": "before",
+    "pad": 0,
+    "note": "Rosharan calendar years, used only for the Stormlight Archive books on Roshar. Coppermind (The Stormlight Archive): \"All years are from the Rosharan calendar.\" Coppermind (Roshar, Calendar): \"a year on Roshar is 500 days long ... a Rosharan year is only 10% longer than the cosmere standard\". The Rosharan era has no official abbreviation; 'Rosharan' is a descriptive label. Coppermind does not say whether the calendar has a year 0 (has_year_zero false is a default). Books on other worlds stay undated in this continuity (see summary)."
+   },
+   "why": "The single 'cosmere' continuity mixes worlds with incompatible calendars: Roshar (Vorin years such as 1173–1175) and Scadrial (two eras, FE then PC). Only the Rosharan set is dated, so one calendar is never mixed with another.",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676",
+    "https://coppermind.net/w/index.php?title=Roshar&oldid=227254"
+   ]
+  }
+ },
+ "units": {
+  "the-way-of-kings": {
+   "start": {
+    "y": 1173
+   },
+   "end": {
+    "y": 1173
+   },
+   "label": "1173 (Vorin)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive), structure table: \"The Way of Kings | 1173 | Windrunners | Kaladin (1164-1172)\". Footnote: \"All years are from the Rosharan calendar. Years for the Series Chronology column do not include the prelude, prologues, or flashbacks\".",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  },
+  "words-of-radiance": {
+   "start": {
+    "y": 1173
+   },
+   "end": {
+    "y": 1174
+   },
+   "label": "1173–1174 (Vorin)",
+   "precision": "range",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive): \"Words of Radiance | 1173-1174 | Lightweavers | Shallan Davar (1167-1172)\" (Rosharan calendar, flashbacks excluded).",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  },
+  "edgedancer": {
+   "start": {
+    "y": 1174
+   },
+   "end": {
+    "y": 1174
+   },
+   "label": "1174 (Vorin)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive), novellas table: \"Edgedancer | 2.5 (1174) | Lift\" (Series Chronology column, Rosharan calendar).",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  },
+  "oathbringer": {
+   "start": {
+    "y": 1174
+   },
+   "end": {
+    "y": 1174
+   },
+   "label": "1174 (Vorin)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive): \"Oathbringer | 1174 | Bondsmiths | Dalinar Kholin (1140-1168)\" (flashbacks excluded).",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  },
+  "dawnshard": {
+   "start": {
+    "y": 1174
+   },
+   "end": {
+    "y": 1174
+   },
+   "label": "1174 (Vorin)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive), novellas table: \"Dawnshard | 3.5 (1174) | Rysn\".",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  },
+  "rhythm-of-war": {
+   "start": {
+    "y": 1175
+   },
+   "end": {
+    "y": 1175
+   },
+   "label": "1175 (Vorin)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive): \"Rhythm of War | 1175 | Willshapers | Venli and Eshonai (1166-1173)\".",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  },
+  "wind-and-truth": {
+   "start": {
+    "y": 1175
+   },
+   "end": {
+    "y": 1175
+   },
+   "label": "1175 (Vorin)",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Coppermind (The Stormlight Archive): \"Wind and Truth | 1175 | Skybreakers | Szeth (1149-1166)\".",
+   "source_urls": [
+    "https://coppermind.net/w/index.php?title=The_Stormlight_Archive&oldid=226676"
+   ]
+  }
+ },
+ "order_conflicts": [],
+ "groupings": [],
+ "not_found": {
+  "the-eleventh-metal": "NOT a missing source: Coppermind (Mistborn (series)) gives \"The Eleventh Metal | 1019 FE\". Left undated only because FE (Scadrial, Final Empire era) cannot share the Rosharan calendar in one continuity.",
+  "mistborn-the-final-empire": "Coppermind (Mistborn (series)): \"Mistborn: The Final Empire | {{date|1022|fe}}\". Not applied: Scadrial FE calendar (see summary).",
+  "mistborn-the-well-of-ascension": "Coppermind (Mistborn (series)): \"The Well of Ascension | {{date|1024|fe}}\". Not applied: FE calendar.",
+  "mistborn-the-hero-of-ages": "Coppermind (Mistborn (series)): \"The Hero of Ages | {{date|1025|fe}}\". Not applied: FE calendar.",
+  "mistborn-secret-history": "Coppermind (Mistborn (series)): \"Mistborn: Secret History | {{date|1022-1025|fe}}\". Not applied: FE calendar.",
+  "the-alloy-of-law": "Coppermind (Mistborn (series)): \"The Alloy of Law | {{date|341|PC}}\". Not applied: Scadrial PC calendar (see summary).",
+  "allomancer-jak-and-the-pits-of-eltania": "Coppermind (Mistborn (series)): \"Allomancer Jak and the Pits of Eltania | {{date|341|PC}}\". Not applied: PC calendar.",
+  "mistborn-shadows-of-self": "Coppermind (Mistborn (series)): \"Shadows of Self | {{date|342|PC}}\". Not applied: PC calendar.",
+  "mistborn-the-bands-of-mourning": "Coppermind (Mistborn (series)): \"The Bands of Mourning | {{date|342|PC}}\". Not applied: PC calendar.",
+  "mistborn-the-lost-metal": "Coppermind (Mistborn (series)): \"The Lost Metal | {{date|348|PC}}\". Not applied: PC calendar.",
+  "elantris": "Sel (Elantris, The Emperor's Soul, The Hope of Elantris), Nalthis (Warbreaker), Threnody (Shadows for Silence), First of the Sun (Sixth of the Dusk), Taldain (White Sand), Lumar (Tress), Komashi (Yumi), Canticle (Sunlit Man) and the rest: not checked in depth. Each would use its own local calendar, if the Coppermind gives one at all, and none can share the Rosharan scale.",
+  "the-hope-of-elantris": "Sel calendar, not the Rosharan one. See elantris.",
+  "the-emperors-soul": "Sel calendar, not the Rosharan one. See elantris.",
+  "warbreaker": "Nalthis calendar, not the Rosharan one. See elantris.",
+  "shadows-for-silence-in-the-forests-of-hell": "Threnody, not Roshar. See elantris.",
+  "sixth-of-the-dusk": "First of the Sun, not Roshar. See elantris.",
+  "white-sand-volume-1": "Taldain, not Roshar.",
+  "white-sand-volume-2": "Taldain, not Roshar.",
+  "white-sand-volume-3": "Taldain, not Roshar.",
+  "tress-of-the-emerald-sea": "Lumar, not Roshar.",
+  "yumi-and-the-nightmare-painter": "Komashi, not Roshar.",
+  "the-sunlit-man": "Canticle, not Roshar.",
+  "isles-of-the-emberdark": "Not Roshar. Not checked.",
+  "the-fires-of-december": "Not checked.",
+  "arcanum-unbounded": "Collection; no single setting year."
+ },
+ "summary": "The Coppermind gives in-world years for the Stormlight Archive in the Rosharan/Vorin calendar (The Way of Kings 1173 → Wind and Truth 1175, plus Edgedancer and Dawnshard in 1174). Those 7 units are dated 'stated' under an era calendar for the one 'cosmere' continuity. It also gives every Scadrial book a year, but in two other eras: 1019–1025 FE for Era 1 and 341–348 PC for Era 2. Putting those in the same continuity would mix calendars, so they are listed in not_found with their exact values. Dating them needs a structure change: either split the cosmere into per-world continuities joined by links (e.g. cosmere-roshar, cosmere-scadrial, with Scadrial using an 'ages' calendar FE → PC, once the FE era's length is sourced), or let a calendar be chosen per branch or world. The existing order_index already holds the cross-world sequence."
+}

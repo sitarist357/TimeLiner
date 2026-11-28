@@ -1,0 +1,113 @@
+{
+ "universe": "kamen-rider",
+ "continuities": {
+  "kr-kuuga-agito": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Kuuga opens \"The year is 2000\" and Agito \"is set in 2001\" (Kamen Rider Wiki); real-world Japan setting.",
+   "source_urls": [
+    "https://kamenrider.fandom.com/wiki/Revival?oldid=1102894",
+    "https://kamenrider.fandom.com/wiki/Kamen_Rider_Agito?oldid=1131568"
+   ]
+  },
+  "kr-kiva": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Kiva is split between 1986–87 and 2008–09 (Kamen Rider Wiki).",
+   "source_urls": [
+    "https://kamenrider.fandom.com/wiki/Kamen_Rider_Kiva?oldid=1110220"
+   ]
+  }
+ },
+ "units": {
+  "kamen-rider-kuuga": {
+   "start": {
+    "y": 2000
+   },
+   "end": {
+    "y": 2000
+   },
+   "label": "2000",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Kamen Rider Wiki (Revival, Kuuga episode 1): \"The year is 2000. A mysterious ancient tomb is discovered in the Japanese Alps.\" Stated for the opening; the year of later episodes was not checked.",
+   "source_urls": [
+    "https://kamenrider.fandom.com/wiki/Revival?oldid=1102894"
+   ]
+  },
+  "kamen-rider-agito": {
+   "start": {
+    "y": 2001
+   },
+   "end": {
+    "y": 2001
+   },
+   "label": "2001",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Kamen Rider Wiki (Kamen Rider Agito): \"In-universe, Agito explicitly states that the show takes place two years after the eradication of Unidentified Lifeforms ... However Agito is set in 2001, meaning only a year at most would have passed since Kuuga, creating a continuity error.\" Disputed because the wiki itself flags the conflict (2000 + 2 = 2002 vs stated 2001).",
+   "source_urls": [
+    "https://kamenrider.fandom.com/wiki/Kamen_Rider_Agito?oldid=1131568"
+   ]
+  },
+  "kamen-rider-kiva": {
+   "start": {
+    "y": 1986
+   },
+   "end": {
+    "y": 2009
+   },
+   "label": "1986–87 and 2008–09",
+   "precision": "range",
+   "confidence": "stated",
+   "note": "Kamen Rider Wiki (Kamen Rider Kiva): \"The story is split between the actions of Wataru in the present (2008-09) and his father Otoya in the past (1986-87)\".",
+   "source_urls": [
+    "https://kamenrider.fandom.com/wiki/Kamen_Rider_Kiva?oldid=1110220"
+   ]
+  }
+ },
+ "order_conflicts": [],
+ "groupings": [],
+ "not_found": {
+  "kamen-rider-1971": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-v3": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-x": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-amazon": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-stronger": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-skyrider": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-super-1": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-black": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-black-rx": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-ryuki": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-555": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-blade": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-hibiki": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-kabuto": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-deno": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-decade": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-w": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-ooo": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-fourze": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-wizard": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-gaim": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-drive": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-ghost": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-exaid": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-build": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-zio": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Zi-O's page says only that Sougo is \"born in the year 2000\" and names the episode 'Kingdom 2068'; no present-day year is stated. Other series were not checked individually.",
+  "kamen-rider-zeroone": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-saber": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-revice": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-geats": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-gotchard": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-gavv": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-zeztz": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-my-th": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "shin-kamen-rider": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "kamen-rider-dragon-knight": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually.",
+  "masked-rider": "Not dated. Checked (briefly) Kamen Rider Wiki series pages for Kuuga, Agito, Ryuki, 555, Blade, Kabuto, Den-O, Kiva, Build and Zi-O for 'set in'/'takes place' years: only Kuuga (episode 1), Agito and Kiva state one. Other series were not checked individually."
+ },
+ "summary": "Brief pass only. Dated Kuuga (2000, stated in the episode-1 synopsis), Agito (2001, disputed: the wiki notes it conflicts with 'two years after' Kuuga) and Kiva (1986–87 and 2008–09, stated), with gregorian calendars for those two continuities. Ten series pages were checked; the rest of the Kamen Rider units remain undated and were not researched individually."
+}

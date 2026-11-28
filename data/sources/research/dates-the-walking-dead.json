@@ -1,0 +1,650 @@
+{
+ "universe": "the-walking-dead",
+ "continuities": {
+  "twd-tv": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Walking Dead Wiki (Television Universe Timeline): \"the Wildfire virus became a global pandemic on August 25, 2010\" and gives every TV series a year span (\"The Walking Dead began in autumn 2010 and ended in spring 2023 ... Dead City began in summer 2027\"). World Beyond shows an on-screen date of October 26, 2020.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852",
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597",
+    "https://walkingdead.fandom.com/wiki/World_Beyond_Timeline?oldid=1964033"
+   ]
+  },
+  "twd-comic": {
+   "calendar": {
+    "kind": "gregorian"
+   },
+   "why": "Walking Dead Wiki (Comic Series / Comic Universe / Telltale timelines) date the comic universe from a 2003 outbreak (\"the start of the outbreak is confirmed to be July 19th, 2003\") to Issue 193 in 2033. All comic-universe years are marked disputed because Kirkman declined to fix the year. Comic years are never mixed with TV years.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Comic_Series_Timeline?oldid=2004676",
+    "https://walkingdead.fandom.com/wiki/Comic_Universe_Timeline?oldid=2007778",
+    "https://walkingdead.fandom.com/wiki/Telltale_Series_Timeline?oldid=1958107"
+   ]
+  }
+ },
+ "units": {
+  "twd-tv-series-s1": {
+   "start": {
+    "y": 2010,
+    "m": 10
+   },
+   "end": {
+    "y": 2010,
+    "m": 10
+   },
+   "label": "October 2010",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 1 - 2 (October 2010 to November 2010).\" Derived by the wiki from day counts (\"Dr. Edwin Jenner notes in \\\"Wildfire\\\" that the Wildfire virus initially arose 194 days prior ... and went global 63 days prior\") from the 25 August 2010 outbreak. Walking Dead Wiki (Television Universe Timeline): \"the Wildfire virus became a global pandemic on August 25, 2010\"; TV Series Timeline: \"According to Fear the Walking Dead, the year of the outbreak began is confirmed to be 2010\" (AMC's August 27 Monument Day post; FTWD 2x13 gravestones read 2010).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-tv-series-s2": {
+   "start": {
+    "y": 2010,
+    "m": 10
+   },
+   "end": {
+    "y": 2010,
+    "m": 11
+   },
+   "label": "October–November 2010",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 1 - 2 (October 2010 to November 2010)\"; \"There is a time skip of one day between season 1 and season 2\". Walking Dead Wiki (Television Universe Timeline): \"the Wildfire virus became a global pandemic on August 25, 2010\"; TV Series Timeline: \"According to Fear the Walking Dead, the year of the outbreak began is confirmed to be 2010\" (AMC's August 27 Monument Day post; FTWD 2x13 gravestones read 2010).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s3": {
+   "start": {
+    "y": 2011,
+    "m": 6
+   },
+   "end": {
+    "y": 2011,
+    "m": 7
+   },
+   "label": "June–July 2011",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 3 (June 2011 to July 2011)\"; \"There is a time skip of seven to eight months, an entire winter, between season 2 and season 3\". Wiki day count from the 2010 outbreak, not an on-screen date.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s4": {
+   "start": {
+    "y": 2011,
+    "m": 12
+   },
+   "end": {
+    "y": 2012,
+    "m": 1
+   },
+   "label": "about New Year 2012",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 4 - 8 (January 2012 to June 2012)\" and \"There is a time skip of six months between season 3 and season 4\" (per Andrew Lincoln / Scott Gimple). But the same page notes that in the season 4 finale \"A\", Joe says he \"was thinking of turning in for the night on New Year's Eve\" — \"If that day really is December 31, 2011, math would confirm that the outbreak began around August 7, 2010.\" The two readings put the finale either in December 2011 or January 2012.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s5": {
+   "start": {
+    "y": 2012
+   },
+   "end": {
+    "y": 2012
+   },
+   "label": "2012",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 4 - 8 (January 2012 to June 2012)\"; \"There is no time skip between season 4 and season 5\". Wiki day count; Talking Dead puts Gabriel's 17–18 months alone at the start of season 5 (\"an approximation of 18 months since the onset of the Trials by the beginning of season 5 is reasonable\").",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s6": {
+   "start": {
+    "y": 2012
+   },
+   "end": {
+    "y": 2012
+   },
+   "label": "2012",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 4 - 8 (January 2012 to June 2012)\"; \"There is a small time skip of some number of days between season 5 and season 6\". Wiki day count from the 2010 outbreak.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s7": {
+   "start": {
+    "y": 2012
+   },
+   "end": {
+    "y": 2012
+   },
+   "label": "2012",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes, \"Starting from the outbreak in August 2010\"): \"Season 4 - 8 (January 2012 to June 2012)\"; \"Season 7 picks up some minutes after season 6\". Wiki day count from the 2010 outbreak.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s8": {
+   "start": {
+    "y": 2012,
+    "m": 5
+   },
+   "end": {
+    "y": 2012,
+    "m": 6
+   },
+   "label": "May–June 2012",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes): \"The eight season of The Walking Dead begins two weeks after the end of Season 7. The entire season overall is one week - making Season 8 take place from May to June 2012.\" Wiki day count.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s9": {
+   "start": {
+    "y": 2014,
+    "m": 1
+   },
+   "end": {
+    "y": 2021,
+    "m": 1
+   },
+   "label": "2014, then 2020–2021 after a six-year jump",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes): \"The first episode of Season 9 ... begins a year and a half after Season 8 ends, making it begin in January 2014 ... Who Are You Now? jumps forward six years with an additional three month time jump ... making the remainder of Season 9 take place from October 2020 to January 2021.\" Wiki arithmetic on the on-screen 18-month and six-year jumps.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s10": {
+   "start": {
+    "y": 2021,
+    "m": 8
+   },
+   "end": {
+    "y": 2021,
+    "m": 9
+   },
+   "label": "August–September 2021",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes): \"The tenth season ... begins several months after The Calm Before. The entire season overall it's a little over a month - making Season 10 take place from August 2021 to September 2021.\"",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "twd-tv-series-s11": {
+   "start": {
+    "y": 2021,
+    "m": 9
+   },
+   "end": {
+    "y": 2023,
+    "m": 6
+   },
+   "label": "September 2021 – April 2022; epilogue mid-2023",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (TV Series Timeline, Notes): \"The eleventh season ... begins almost immediately after Season 10 in September 2021, and ends in April 2022\"; summary list \"Season 11 (September 2021 to June 2023)\"; 2023 section: \"One year has passed, considering the weather, it's May/June 2023\" (finale epilogue, \"Rest in Peace\"). Television Universe Timeline: \"The Walking Dead began in autumn 2010 and ended in spring 2023.\"",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "fear-the-walking-dead-s1": {
+   "start": {
+    "y": 2010,
+    "m": 8
+   },
+   "end": {
+    "y": 2010,
+    "m": 9
+   },
+   "label": "August 2010 (the outbreak)",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"The Trials and collapse of society began on August 25, 2010. The first three seasons takes place during two full months after the Trials began, making Season 1 - 3 of Fear the Walking Dead take place from August 25, 2010 to October 27, 2010.\" TV Series Timeline: \"A sign seen in the background of a scene from episode 2 of Fear the Walking Dead bares the date \\\"08.07.10\\\"\". Season split within Aug–Oct 2010 is the wiki's day count.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032",
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "fear-the-walking-dead-s2": {
+   "start": {
+    "y": 2010,
+    "m": 9
+   },
+   "end": {
+    "y": 2010,
+    "m": 10
+   },
+   "label": "September–October 2010",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"Season 1 - 3 of Fear the Walking Dead take place from August 25, 2010 to October 27, 2010.\" TV Series Timeline: \"In season 2, episode 13 of Fear the Walking Dead there are some gravestones ... These gravestones ... show the death year as 2010.\"",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032",
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597"
+   ]
+  },
+  "fear-the-walking-dead-s3": {
+   "start": {
+    "y": 2010,
+    "m": 10
+   },
+   "end": {
+    "y": 2010,
+    "m": 10
+   },
+   "label": "October 2010",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"making Season 1 - 3 of Fear the Walking Dead take place from August 25, 2010 to October 27, 2010.\"",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032"
+   ]
+  },
+  "fear-the-walking-dead-s4": {
+   "start": {
+    "y": 2012,
+    "m": 10
+   },
+   "end": {
+    "y": 2012,
+    "m": 11
+   },
+   "label": "October–November 2012",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"The fourth season begins approximately 2 years after the end of Season 3. The entire season overall is five weeks - making Season 4 take place from October 2012 to November 2012\". (Season 4's flashback half is earlier; Morgan crosses over after TWD season 8, itself May–June 2012 on the same wiki.)",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032"
+   ]
+  },
+  "fear-the-walking-dead-s5": {
+   "start": {
+    "y": 2013,
+    "m": 10
+   },
+   "end": {
+    "y": 2013,
+    "m": 12
+   },
+   "label": "October–December 2013",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"The fifth season begins almost eleven months after the end of Season 4. The entire season overall is two months - making Season 5 take place from October 2013 to December 2013.\"",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032"
+   ]
+  },
+  "fear-the-walking-dead-s6": {
+   "start": {
+    "y": 2014,
+    "m": 1
+   },
+   "end": {
+    "y": 2014,
+    "m": 4
+   },
+   "label": "January–April 2014",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"The sixth season begins approximately six weeks after the end of Season 5 ... The Finale of Season 6 occur on April 2014- making Season 6 take place from January 2014 to April 2014.\"",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032"
+   ]
+  },
+  "fear-the-walking-dead-s7": {
+   "start": {
+    "y": 2014,
+    "m": 6
+   },
+   "end": {
+    "y": 2014,
+    "m": 8
+   },
+   "label": "June–August 2014",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"The seventh season begins approximately 2 months after the end of Season 6 ... The Finale of Season 7 occur on August 2014 - making Season 7 take place from June 2014 to August 2014.\" (The page's summary list says \"May 2014 - August 2014\".)",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032"
+   ]
+  },
+  "fear-the-walking-dead-s8": {
+   "start": {
+    "y": 2022,
+    "m": 1
+   },
+   "end": {
+    "y": 2022,
+    "m": 3
+   },
+   "label": "January–March 2022 (after a seven-year jump)",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Fear the Walking Dead Timeline, \"Overall Timeline\"): \"The eight season begins 7 years after the end of Season 7, with Mo's age being 8, Season 8 begins January 2022 and the series ends on March 2022.\" Wikipedia (Fear the Walking Dead season 8): \"The season takes place seven years after the previous season\". The premiere's opening scenes precede the jump.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Fear_the_Walking_Dead_Timeline?oldid=1964032",
+    "https://en.wikipedia.org/w/index.php?title=Fear_the_Walking_Dead_season_8&oldid=1365329633"
+   ]
+  },
+  "twd-world-beyond-s1": {
+   "start": {
+    "y": 2020,
+    "m": 8
+   },
+   "end": {
+    "y": 2020,
+    "m": 9
+   },
+   "label": "August–September 2020 (tenth anniversary of the outbreak)",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Wikipedia (The Walking Dead: World Beyond): \"The series, set in Nebraska ten years after the zombie apocalypse\"; 10 years after the 2010 outbreak = 2020. Walking Dead Wiki (World Beyond Timeline) 2020 section: \"August 27th — Monument Day commences\" (the tenth anniversary) at the start of season 1. Television Universe Timeline: \"World Beyond began in summer 2020 and ended in autumn 2020.\"",
+   "source_urls": [
+    "https://en.wikipedia.org/w/index.php?title=The_Walking_Dead:_World_Beyond&oldid=1377081080",
+    "https://walkingdead.fandom.com/wiki/World_Beyond_Timeline?oldid=1964033",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-world-beyond-s2": {
+   "start": {
+    "y": 2020,
+    "m": 9
+   },
+   "end": {
+    "y": 2020,
+    "m": 10
+   },
+   "label": "September–October 2020",
+   "precision": "year",
+   "confidence": "stated",
+   "note": "Walking Dead Wiki (World Beyond Timeline), Season 2 Episode 10 note: \"During the events of The Last Light, it was revealed on Jennifer Mallick's watch that the current date was October 26, 2020.\" Season 2 Episode 1: \"it's been six weeks since The Endlings left the Campus Colony\" (September 28, 2020 on the wiki).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/World_Beyond_Timeline?oldid=1964033"
+   ]
+  },
+  "tales-of-the-walking-dead": {
+   "start": {
+    "y": 2010
+   },
+   "end": {
+    "y": 2025
+   },
+   "label": "2010–2025 (anthology)",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Television Universe Timeline): \"Tales, being an anthology series, took place at different times, ranging from 2010 to 2025.\" Tales of the Walking Dead Timeline has entries under 2010, 2011, 2012, 2013, 2020 and 2025. Episode years are the wiki's day counts from the 2010 outbreak.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852",
+    "https://walkingdead.fandom.com/wiki/Tales_of_the_Walking_Dead_Timeline?oldid=1964026"
+   ]
+  },
+  "twd-dead-city-s1": {
+   "start": {
+    "y": 2027,
+    "m": 6
+   },
+   "end": {
+    "y": 2027,
+    "m": 6
+   },
+   "label": "June 2027",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Dead City Timeline) 2027 section: \"June 20th — Day 6,875 ... Maggie tracks The Croat to Manhattan\" through \"June 29th\" (Doma Smo, season 1 finale). Television Universe Timeline: \"Dead City began in summer 2027\". Year is the wiki's day count from 25 August 2010.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Dead_City_Timeline?oldid=1996608",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-dead-city-s2": {
+   "start": {
+    "y": 2027,
+    "m": 12
+   },
+   "end": {
+    "y": 2028,
+    "m": 1
+   },
+   "label": "December 2027 – January 2028",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Dead City Timeline): \"December 29th — Day 7,067 — Maggie is forced to join New Babylon's expedition to Manhattan for the methane power source. (Power Equals Power)\" continuing into the 2028 section (\"January 1st ... Another Shitty Lesson\", \"January 5th ... Novi Dan, Novi Početak\"). Wiki day count.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Dead_City_Timeline?oldid=1996608"
+   ]
+  },
+  "twd-dead-city-s3": {
+   "start": {
+    "y": 2028,
+    "m": 1
+   },
+   "end": {
+    "y": 2028,
+    "m": 2
+   },
+   "label": "January–February 2028",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Dead City Timeline) 2028 section: \"Bellville and Newark arrive with tension and bloodshed ... (Emigrants)\", then \"January 30th — Day 7,099 ... (Found/Lost)\" to \"February 1st — Day 7,101\". The Emigrants page: \"the third episode of the third season\". Television Universe Timeline: Dead City \"is currently in early 2028\". Partial (page covers episodes aired so far).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Dead_City_Timeline?oldid=1996608",
+    "https://walkingdead.fandom.com/wiki/Emigrants?oldid=2007473",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-daryl-dixon-s1": {
+   "start": {
+    "y": 2023
+   },
+   "end": {
+    "y": 2023
+   },
+   "label": "summer 2023",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Television Universe Timeline): \"Daryl Dixon began in summer 2023 and is currently in autumn 2023.\" Daryl Series Timeline lists Season 1 under \"2023\" (\"Summer ... Daryl arrives in Maine where he is captured\"). Follows the TWD finale epilogue (May/June 2023 on the TV Series Timeline).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852",
+    "https://walkingdead.fandom.com/wiki/Daryl_Series_Timeline?oldid=1978058"
+   ]
+  },
+  "twd-daryl-dixon-s2": {
+   "start": {
+    "y": 2023
+   },
+   "end": {
+    "y": 2023
+   },
+   "label": "2023",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Daryl Series Timeline), 2023 section, Season 2: \"Day 36+ — Two weeks have past and as Daryl and his group adjust to life at The Nest.\" Television Universe Timeline: Daryl Dixon \"is currently in autumn 2023\".",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Daryl_Series_Timeline?oldid=1978058",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-daryl-dixon-s3": {
+   "start": {
+    "y": 2023
+   },
+   "end": {
+    "y": 2023
+   },
+   "label": "autumn 2023",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Daryl Series Timeline), 2023 section, Season 3: \"Day +51 — A few days have passed since the Season 2 finale ... (Costa Da Morte)\" (Costa Da Morte = \"the first episode of the third season\"). Television Universe Timeline: Daryl Dixon \"is currently in autumn 2023\".",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Daryl_Series_Timeline?oldid=1978058",
+    "https://walkingdead.fandom.com/wiki/Costa_Da_Morte?oldid=1961142",
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-the-ones-who-live": {
+   "start": {
+    "y": 2019
+   },
+   "end": {
+    "y": 2023
+   },
+   "label": "2019–2023 (Rick's years with the CRM)",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Television Universe Timeline): \"The Ones Who Live began in spring 2019 and ended in spring 2023.\" The Ones Who Live Timeline has season 1 entries under 2019–2023, e.g. episode 2 note: \"When Michonne's group was attacked by the CRM, it was autumn 2021 ... arriving in autumn 2022\". Wiki day counts.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852",
+    "https://walkingdead.fandom.com/wiki/The_Ones_Who_Live_Timeline?oldid=1987147"
+   ]
+  },
+  "twd-survival-instinct": {
+   "start": {
+    "y": 2010,
+    "m": 9
+   },
+   "end": {
+    "y": 2010,
+    "m": 9
+   },
+   "label": "early September 2010",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Walking Dead Wiki (Television Universe Timeline), 2010: \"September 2nd — Day 9 — Will Dixon and Buck go out hunting ... Daryl and Jess fill up on gas and travel to Sedalia\" and \"September 3rd — Day 10 — Daryl arrives in town to look for his brother, Merle\" (The Walking Dead: Survival Instinct).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Television_Universe_Timeline?oldid=2007852"
+   ]
+  },
+  "twd-comic-series": {
+   "start": {
+    "y": 2003
+   },
+   "end": {
+    "y": 2033
+   },
+   "label": "2003 onward; final issue c. 2033",
+   "precision": "range",
+   "confidence": "disputed",
+   "note": "Walking Dead Wiki (Comic Series Timeline): \"According to Robert Kirkman and other sources the year of the outbreak began is confirmed to be 2003, the same year the comics started\" and \"there is a 25 year time-skip between issues 192 and 193, thus the current year would be 2033\" — but the same page: \"Robert Kirkman has said he didn't want to be specific as far as when the outbreak started so it is unconfirmed\" (TV Series Timeline quotes Kirkman, Letter Hacks #58: \"the book started in 2003 ... But that doesn't mean it's 2004 in the book...maybe it's 2009...who knows\"). Comic Universe Timeline: 2003–2008 for the main run, 2033 for Issue 193.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Comic_Series_Timeline?oldid=2004676",
+    "https://walkingdead.fandom.com/wiki/Comic_Universe_Timeline?oldid=2007778",
+    "https://walkingdead.fandom.com/wiki/TV_Series_Timeline?oldid=2003597",
+    "https://en.wikipedia.org/w/index.php?title=The_Walking_Dead_(comic_book)&oldid=1384825670"
+   ]
+  },
+  "twd-telltale-s1": {
+   "start": {
+    "y": 2003
+   },
+   "end": {
+    "y": 2003
+   },
+   "label": "2003 (start of the outbreak)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Walking Dead Wiki (Telltale Series Timeline): \"According to information given in the games, the start of the outbreak is confirmed to be July 19th, 2003.\" Comic Universe Timeline lists A New Day, Starved for Help, Long Road Ahead, Around Every Corner and No Time Left under 2003. Disputed because the comic-universe year itself is disputed (Kirkman: \"I don't want to be specific\"; the wiki notes an October vs July 2003 retcon).",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Telltale_Series_Timeline?oldid=1958107",
+    "https://walkingdead.fandom.com/wiki/Comic_Universe_Timeline?oldid=2007778"
+   ]
+  },
+  "twd-telltale-s2": {
+   "start": {
+    "y": 2005
+   },
+   "end": {
+    "y": 2005
+   },
+   "label": "2005 (about 16 months after Season One)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Walking Dead Wiki (Comic Universe Timeline), 2005: \"November — Day 835-865 — The Walking Dead: Season Two takes place.\" Telltale Series Timeline has a \"16 Months\" section before Season 2. Year rests on the disputed July 2003 outbreak date.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Comic_Universe_Timeline?oldid=2007778",
+    "https://walkingdead.fandom.com/wiki/Telltale_Series_Timeline?oldid=1958107"
+   ]
+  },
+  "twd-telltale-new-frontier": {
+   "start": {
+    "y": 2007,
+    "m": 2
+   },
+   "end": {
+    "y": 2007,
+    "m": 3
+   },
+   "label": "early 2007",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Walking Dead Wiki (Telltale Series Timeline), Season 3: \"Day 1321 March 3rd, 2007\" ... \"Day 1324 March 6th, 2007 — Clementine bids Javier and the surviving group members goodbye\". Comic Universe Timeline, 2007: \"The Walking Dead: A New Frontier takes place\". Wikipedia (A New Frontier): \"The game is primarily set four years after the apocalypse began\". Rests on the disputed 2003 outbreak year.",
+   "source_urls": [
+    "https://walkingdead.fandom.com/wiki/Telltale_Series_Timeline?oldid=1958107",
+    "https://walkingdead.fandom.com/wiki/Comic_Universe_Timeline?oldid=2007778",
+    "https://en.wikipedia.org/w/index.php?title=The_Walking_Dead:_A_New_Frontier&oldid=1386321973"
+   ]
+  },
+  "twd-telltale-final-season": {
+   "start": {
+    "y": 2010
+   },
+   "end": {
+    "y": 2010
+   },
+   "label": "c. 2010 (about seven years after Season One)",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Wikipedia (The Walking Dead: The Final Season): \"The Final Season takes place roughly seven years after the events of the first one\"; Season One = 2003 on the Walking Dead Wiki (Telltale Series Timeline: \"the start of the outbreak is confirmed to be July 19th, 2003\"), so 2003 + ~7 = c. 2010. The Telltale Series Timeline's last section, \"2009-2010\", has \"Clementine finally reunites with AJ after a long search\". Arithmetic on a disputed anchor.",
+   "source_urls": [
+    "https://en.wikipedia.org/w/index.php?title=The_Walking_Dead:_The_Final_Season&oldid=1384387795",
+    "https://walkingdead.fandom.com/wiki/Telltale_Series_Timeline?oldid=1958107"
+   ]
+  }
+ },
+ "order_conflicts": [
+  "fear-the-walking-dead-s1 (Aug 2010) has order_index 80, after twd-tv-series-s1 (20, Oct 2010), s2 (30, Oct–Nov 2010) and s3 (40, 2011). Walking Dead Wiki: FTWD seasons 1–3 run \"from August 25, 2010 to October 27, 2010\", so FTWD S1 starts before TWD S1.",
+  "fear-the-walking-dead-s2 (Sep–Oct 2010, order 100) is after twd-tv-series-s6 (90, 2012); fear-the-walking-dead-s3 (Oct 2010, order 120) is after twd-tv-series-s7 (110, 2012).",
+  "twd-survival-instinct (Sep 2010, order 50) is after twd-tv-series-s3 (40, 2011); it is set on outbreak Days 9–10.",
+  "fear-the-walking-dead-s5 (Oct–Dec 2013, order 160) is after twd-tv-series-s9 (150, from Jan 2014); fear-the-walking-dead-s6 (Jan–Apr 2014, 190) and s7 (Jun–Aug 2014, 220) are after twd-tv-series-s10 (170, 2021), twd-world-beyond-s1 (180, 2020) and twd-tv-series-s11 (200, 2021–23).",
+  "twd-world-beyond-s1 (Aug–Sep 2020, order 180) is after twd-tv-series-s10 (170, Aug–Sep 2021); twd-world-beyond-s2 (Sep–Oct 2020, 210) is after twd-tv-series-s11 (200, 2021–2023).",
+  "twd-dead-city-s1 (June 2027, order 250) is before twd-daryl-dixon-s1 (260), twd-the-ones-who-live (270) and twd-daryl-dixon-s2 (280), all 2019–2023 on the wiki. Interleaving Dead City with Daryl Dixon is wrong: Dead City season 1 is about four years after Daryl Dixon season 3.",
+  "twd-daryl-dixon-s4 has order_index 10 (the first unit of twd-tv) but its label says \"after Daryl Dixon season 3\" (2023). This looks like a data error. The wiki has no date for season 4 yet."
+ ],
+ "groupings": [],
+ "not_found": {
+  "twd-daryl-dixon-s4": "Daryl Series Timeline (oldid=1978058) covers only Seasons 1–3; the Television Universe Timeline gives no year for season 4. Likely 2023 or later, but no source says so.",
+  "twd-telltale-michonne": "Neither the Comic Universe Timeline nor the Telltale Series Timeline has a dated entry for The Walking Dead: Michonne. It is set between comic issues #126 and #139, which the Comic Series Timeline puts after its \"March 2005 - May 2008\" time skip, but no page dates the game itself.",
+  "overkills-the-walking-dead": "No dated entry on the Comic Universe Timeline or any other Walking Dead Wiki timeline page checked.",
+  "twd-saints-sinners": "Separate continuity in TimeLiner (twd-saints-sinners). The Comic Universe Timeline lists Saints & Sinners as part of the comic universe, but no dated entry was found, so it was not dated.",
+  "twd-saints-sinners-ch2": "As above: no dated entry was found.",
+  "twd-destinies": "Separate continuity (an alternate retelling of TV seasons 1–4). No source dates it. The TV years do not carry over because continuities are never merged."
+ },
+ "summary": "The Walking Dead Wiki dates the whole TV universe from a 25 August 2010 outbreak. Its per-series timelines give years for every TWD, Fear, World Beyond, Dead City, Daryl Dixon, Ones Who Live and Tales season, from 2010 (TWD S1, FTWD S1–3) to 2028 (Dead City S3). These years are mostly the wiki's own day counts, so they are marked inferred. World Beyond S2 is stated (an on-screen watch reads October 26, 2020), and TWD S4 is disputed (New Year's Eve line). The comic universe (comic and Telltale) is dated 2003–2033 by the same wiki, but every comic-universe year is disputed because Kirkman refuses to fix the year. The current twd-tv order_index sequence interleaves Fear and the spin-offs by air date rather than story date, so many order conflicts are listed (and Daryl Dixon S4 sits at index 10). Daryl Dixon S4, Michonne, Overkill, Saints & Sinners and Destinies remain undated.",
+ "order_after": {
+  "twd-daryl-dixon-s4": "twd-daryl-dixon-s3"
+ },
+ "reorder": [
+  "twd-tv"
+ ]
+}

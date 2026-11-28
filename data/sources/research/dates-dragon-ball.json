@@ -1,0 +1,334 @@
+{
+ "universe": "dragon-ball",
+ "continuities": {
+  "dragon-ball-gt": {
+   "calendar": {
+    "kind": "era",
+    "before_label": "Age",
+    "after_label": "Age",
+    "has_year_zero": true,
+    "label_position": "before",
+    "pad": 0,
+    "note": "\"Age\" years from the Dragon Ball guidebooks (via the Dragon Ball Wiki), as for the main continuity. GT is set in Age 789–790."
+   },
+   "why": "Bug fix: this continuity's calendar is currently {kind:\"gregorian\"} although its only unit is already dated in Age years (Age 789–790, from the Dragon Ball Wiki timeline), so it would render as AD 789. Use the same Age era calendar as dragon-ball-main.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
+   ]
+  },
+  "dragon-ball-reedits": {
+   "calendar": {
+    "kind": "era",
+    "before_label": "Age",
+    "after_label": "Age",
+    "has_year_zero": true,
+    "label_position": "before",
+    "pad": 0,
+    "note": "\"Age\" years from the Dragon Ball guidebooks (via the Dragon Ball Wiki). The re-edits take the years of the stories they retell."
+   },
+   "why": "Kai, Kai: The Final Chapters and Super: Beerus retell Z/Super stories that the Dragon Ball Wiki timeline dates in Age years; their labels already say so.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
+   ]
+  },
+  "dragon-ball-noncanon-films": {
+   "calendar": {
+    "kind": "era",
+    "before_label": "Age",
+    "after_label": "Age",
+    "has_year_zero": true,
+    "label_position": "before",
+    "pad": 0,
+    "note": "\"Age\" years from the Dragon Ball guidebooks (via the Dragon Ball Wiki timeline, which places most 1986–1996 films). These placements are nominal: the films do not fit the series' continuity, so all are marked disputed."
+   },
+   "why": "The Dragon Ball Wiki timeline gives an Age year for 14 of the 17 films (Daizenshuu 6/7 placements). The repo note currently says \"no in-universe placement is used\"; this is a proposal to show those placements as disputed. If the user prefers to keep this continuity release-ordered only, drop this calendar and the film dates.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  }
+ },
+ "units": {
+  "dragon-ball-z-kai-kai": {
+   "start": {
+    "y": 761
+   },
+   "end": {
+    "y": 767
+   },
+   "label": "Age 761–767",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 761, October 12: Raditz arrives on Earth.\" … \"*Age 767, May 26: The Cell Games begin.\" Kai episodes 1–97/98 re-edit Z's Saiyan–Cell arcs, so the unit takes Z's Age 761–767 span (same years as the existing label).",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
+   ]
+  },
+  "dragon-ball-z-kai-final-chapters": {
+   "start": {
+    "y": 774
+   },
+   "end": {
+    "y": 774
+   },
+   "label": "Age 774",
+   "precision": "year",
+   "confidence": "inferred",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 774, April 7: Gohan begins enrollment at Orange Star High School\" … \"*Age 774, Circa November: Shenron erases everyone's memories of Majin Buu.\" The Final Chapters re-edit the Buu arc. (\"*Age 773: Supreme Kai and Kibito travel to Earth\" is backstory, so the existing label's 773 is not used; whether Kai's last episode includes the Age 784 epilogue was not checked.)",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
+   ]
+  },
+  "dbs-beerus": {
+   "start": {
+    "y": 778
+   },
+   "end": {
+    "y": 779
+   },
+   "label": "Age 778–779",
+   "precision": "range",
+   "confidence": "inferred",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 778, August 18: The events of Dragon Ball Z: Battle of Gods take place.\" … \"*Age 779: The events of Dragon Ball Z: Resurrection ‘F’ take place.\" followed in the same Age 779 entry by \"Champa challenges Beerus to a tournament between combatants from both universes.\" Beerus re-edits Super's first three arcs (God of Destruction Beerus, Golden Frieza, Universe 6).",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711"
+   ]
+  },
+  "db-film-dragon-ball-sleeping-princess-in-devil-s-castle": {
+   "start": {
+    "y": 749
+   },
+   "end": {
+    "y": 749
+   },
+   "label": "Age 749",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 749, September 10: The events of Dragon Ball: Sleeping Princess in Devil's Castle take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-dead-zone": {
+   "start": {
+    "y": 761
+   },
+   "end": {
+    "y": 761
+   },
+   "label": "Age 761",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 761: The events of Dragon Ball Z: Dead Zone take place.\" (cited there to Daizenshuu 7). Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-the-world-s-strongest": {
+   "start": {
+    "y": 762
+   },
+   "end": {
+    "y": 762
+   },
+   "label": "Age 762",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 762, Between November 4 and December 23: The events of Dragon Ball Z: The World's Strongest take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-the-tree-of-might": {
+   "start": {
+    "y": 762
+   },
+   "end": {
+    "y": 762
+   },
+   "label": "Age 762",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 762, Between November 4 and December 23: The events of Dragon Ball Z: The Tree of Might take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-lord-slug": {
+   "start": {
+    "y": 762
+   },
+   "end": {
+    "y": 762
+   },
+   "label": "Age 762",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 762, Between November 4 and December 23: The events of Dragon Ball Z: Lord Slug take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-cooler-s-revenge": {
+   "start": {
+    "y": 767
+   },
+   "end": {
+    "y": 767
+   },
+   "label": "Age 767",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 767: The events of Dragon Ball Z: Cooler's Revenge take place.\" (cited there to Daizenshuu 6). Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-super-android-13": {
+   "start": {
+    "y": 767
+   },
+   "end": {
+    "y": 767
+   },
+   "label": "Age 767",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 767, May 12: The events of Dragon Ball Z: Super Android 13! take place.\" (cited there to Daizenshuu 6). Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-the-return-of-cooler": {
+   "start": {
+    "y": 767
+   },
+   "end": {
+    "y": 767
+   },
+   "label": "Age 767",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 767, Between May 21–25: The events of Dragon Ball Z: The Return of Cooler take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-broly-the-legendary-super-saiyan": {
+   "start": {
+    "y": 767
+   },
+   "end": {
+    "y": 767
+   },
+   "label": "Age 767",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 767, Between May 21–25: The events of Dragon Ball Z: Broly - The Legendary Super Saiyan take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-bojack-unbound": {
+   "start": {
+    "y": 767
+   },
+   "end": {
+    "y": 767
+   },
+   "label": "Age 767",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 767, Between June and December: The events of Dragon Ball Z: Bojack Unbound take place.\" (cited there to Daizenshuu 6). Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-broly-second-coming": {
+   "start": {
+    "y": 774
+   },
+   "end": {
+    "y": 774
+   },
+   "label": "Age 774",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 774, Between April 21 - May 6.: The events of Dragon Ball Z: Broly - Second Coming take place.\" (cited there to Daizenshuu 6). Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-bio-broly": {
+   "start": {
+    "y": 774
+   },
+   "end": {
+    "y": 774
+   },
+   "label": "Age 774",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 774: The events of Dragon Ball Z: Bio-Broly take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-fusion-reborn": {
+   "start": {
+    "y": 774
+   },
+   "end": {
+    "y": 774
+   },
+   "label": "Age 774",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 774: The events of Dragon Ball Z: Fusion Reborn take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  },
+  "db-film-wrath-of-the-dragon": {
+   "start": {
+    "y": 774
+   },
+   "end": {
+    "y": 774
+   },
+   "label": "Age 774",
+   "precision": "year",
+   "confidence": "disputed",
+   "note": "Dragon Ball Wiki (Dragon_Ball_Timeline; the page says \"The timeline is provided by Toei Doga in Daizenshuu 7 and in the Dragon Ball GT: Perfect File books\"): \"*Age 774: The events of Dragon Ball Z: Wrath of the Dragon take place.\". Disputed: Wikipedia (Dragon Ball) says the 1986–1996 films do not correlate with the series' continuity; the guidebook placement is kept only as a nominal year inside this separate non-canon continuity.",
+   "source_urls": [
+    "https://dragonball.fandom.com/wiki/Dragon_Ball_Timeline?oldid=2276711",
+    "https://en.wikipedia.org/w/index.php?title=Dragon_Ball&oldid=1386322884"
+   ]
+  }
+ },
+ "order_conflicts": [
+  "db-film-the-return-of-cooler (order 90) is dated Age 767 'Between May 21–25' but is ordered before db-film-super-android-13 (order 100, Age 767 May 12): the non-canon films are ordered by release, the timeline by in-universe date. Same-year, so only a within-year swap.",
+  "db-film-cooler-s-revenge (order 80) is under the bare '*Age 767' heading, which on the timeline page sits before '*Age 767, May 7'; consistent with the current order."
+ ],
+ "groupings": [],
+ "not_found": {
+  "db-film-dragon-ball-curse-of-the-blood-rubies": "Retelling of the first Dragon Ball story; Dragon Ball Wiki timeline (oldid 2276711) has no 'events of ... take place' entry for it.",
+  "db-film-dragon-ball-mystical-adventure": "Retelling; no entry on the Dragon Ball Wiki timeline.",
+  "db-film-dragon-ball-the-path-to-power": "Retelling of the first story (1996); no entry on the Dragon Ball Wiki timeline.",
+  "dragonball-evolution": "Live-action film, separate continuity; no Age year in the timeline or Wikipedia."
+ },
+ "summary": "Filled the three re-edit units (Kai Age 761–767, Kai Final Chapters Age 774, Super: Beerus Age 778–779; inferred from the Dragon Ball Wiki timeline the repo already cites) and proposed Age years for 14 of the 17 non-canon films from the same timeline (Daizenshuu 6/7 placements), all 'disputed' since Wikipedia says these films do not correlate with the series. Also flags a bug: dragon-ball-gt has a gregorian calendar but Age-year data. The three retelling films and Dragonball Evolution stay undated. No saga grouping proposed: units are whole series (Dragon Ball Z is one unit), so sagas would not map to units; splitting Z/Super by saga would be needed first."
+}

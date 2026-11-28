@@ -7,7 +7,7 @@
     "order": 1,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "gregorian"
     },
     "branches": [
       {
@@ -26,7 +26,8 @@
     "alt_orders": [],
     "description": "Glen A. Larson's 1978–79 ABC series, its theatrical cut of the pilot (Saga of a Star World) and the sequel series Galactica 1980. Calendar: the series names only \"the seventh millennium of time\"; Galactica 1980 is set in Earth year 1980. Years are Earth (AD) years where given. Wikipedia: \"This was followed by a short-run sequel series, Galactica 1980 … Media table section … subtitle=Original continuity\"",
     "source_urls": [
-      "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica&oldid=1388019564"
+      "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica&oldid=1388019564",
+      "https://en.wikipedia.org/w/index.php?title=Galactica_1980&oldid=1387213399"
     ],
     "notes": ""
   },
@@ -38,7 +39,13 @@
     "order": 2,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "era",
+      "before_label": "BCH",
+      "after_label": "ACH",
+      "has_year_zero": false,
+      "label_position": "after",
+      "pad": 0,
+      "note": "Years before / after the Fall of the Twelve Colonies (the 'Cylon holocaust' of the Miniseries). This is the Battlestar Wiki's own convention, not an on-screen term. Battlestar Wiki (Timeline (RDM)): \"By convention, all dates are relative to the Fall of the Twelve Colonies. Events before the Fall are marked as 'BCH,' or 'Before Cylon holocaust'\" and \"1 ACH (After Colonial Holocaust) denotes a period of 365 days, the epoch of which is the Fall of the Twelve Colonies.\" The Fall year is shown as 1 ACH."
     },
     "branches": [
       {
@@ -57,7 +64,8 @@
     "alt_orders": [],
     "description": "Ronald D. Moore and David Eick's reboot: the 2003 miniseries, the 2004–09 series, the TV films Razor and The Plan, the prequel Caprica and Blood & Chrome. Calendar: no numbered year is ever given. Sources place events relative to the Cylon attack on the Twelve Colonies (the Fall) in the miniseries, the First Cylon War, and an epilogue 150,000 years before present-day Earth. Every unit is ordered relatively. Wikipedia: \"A \"re-imagined\" reboot aired as a two-part, three-hour miniseries developed by Ronald D. Moore and David Eick in 2003, followed by a 2004 television series, which aired until 2009. A prequel series, Caprica, aired in 2010. … Media table section … subtitle=New continuity\"",
     "source_urls": [
-      "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica&oldid=1388019564"
+      "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica&oldid=1388019564",
+      "https://en.battlestarwiki.org/w/index.php?title=Timeline_(RDM)&oldid=247660"
     ],
     "notes": ""
   }
