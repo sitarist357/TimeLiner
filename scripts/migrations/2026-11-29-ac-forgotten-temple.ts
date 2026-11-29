@@ -47,6 +47,7 @@ const title = {
   })),
   links: (r.links ?? []).map((l: any) => ({ to: l.to, kind: l.kind, note: plainWikitext(l.note ?? '') })),
   credits: [],
+  constituents: [],
 };
 const i = titles.findIndex((t) => t.id === r.id);
 if (i < 0) titles.push(title); else titles[i] = title;
