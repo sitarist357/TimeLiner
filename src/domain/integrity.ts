@@ -1,5 +1,5 @@
 // Pure integrity checks over a loaded dataset. Used by scripts/verify-data.ts and tests.
-import type { Continuity, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from './schema.ts';
+import type { Continuity, Place, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from './schema.ts';
 
 export interface Dataset {
   universes: Universe[];
@@ -11,6 +11,7 @@ export interface Dataset {
   aliases: Record<string, Record<string, string[]>>; // per universe
   maps?: WorldMap[]; // optional data/<universe>/maps.json, all universes
   events?: StoryEvent[]; // optional data/<universe>/events.json, all universes
+  places?: Record<string, Place[]>; // optional data/<universe>/places.json, per universe
 }
 
 export interface Issue {
@@ -219,6 +220,21 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
     if (e.precision === 'year' && e.start.y !== e.end.y) err('iu-precision', w, 'precision "year" but start/end differ');
     if (e.confidence !== 'stated' && !e.note.trim()) err('iu-note', w, `confidence "${e.confidence}" requires an explanatory note`);
   }
+  // gazetteer: unique ids, parents that exist (no cycles), known grouping values; maps pointing at places
+  for (const [uid, places] of Object.entries(ds.places ?? {})) {
+    const byId = new Map(places.map((p) => [p.id, p]));
+    if (byId.size !== places.length) err('place-id', `places:${uid}`, 'duplicate place id');
+    const vals = new Set(universes.get(uid)?.grouping_schemes.flatMap((g) => g.values.map((v) => v.id)) ?? []);
+    for (const p of places) {
+      const w = `place:${uid}/${p.id}`;
+      if (p.parent && !byId.has(p.parent)) err('place-parent', w, `parent "${p.parent}" missing`);
+      const seen = new Set<string>();
+      for (let q: Place | undefined = p; q?.parent; q = byId.get(q.parent)) { if (seen.has(q.id)) { err('place-cycle', w, 'parent chain loops'); break; } seen.add(q.id); }
+      for (const g of p.groupings) if (!vals.has(g)) err('ref-grouping-value', w, `"${g}" is not a grouping value of ${uid}`);
+    }
+    for (const m of (ds.maps ?? []).filter((x) => x.universe === uid)) if (m.place && !byId.has(m.place)) err('map-place', `map:${uid}/${m.id}`, `place "${m.place}" not in places.json`);
+  }
+  for (const m of ds.maps ?? []) if (m.place && !ds.places?.[m.universe]) err('map-place', `map:${m.universe}/${m.id}`, 'map names a place but the universe has no places.json');
   checkMaps(ds, titles, conts, universes, err, warn);
   return issues;
 }

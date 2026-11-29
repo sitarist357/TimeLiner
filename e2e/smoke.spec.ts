@@ -470,6 +470,22 @@ test.describe('maps', () => {
     expect(await overflowX(page)).toBeLessThanOrEqual(1);
   });
 
+  test('atlas: place explorer opens a place card, its own map and back again; other atlases are linked', async ({ page }) => {
+    await page.goto('/?u=one-piece&view=maps');
+    await expect(page.getByTestId('atlas-links')).toContainText('Library of Ohara', { timeout: 30_000 });
+    await page.getByRole('searchbox', { name: 'Find a place' }).fill('Arabasta');
+    await page.locator('[data-gazetteer-place="arabasta-kingdom"]').click();
+    const card = page.getByTestId('place-detail');
+    await expect(card).toContainText('Arabasta Arc');
+    await expect(card).toContainText('Chapter 113');
+    await card.getByRole('button', { name: /Map of Arabasta/ }).click();
+    await expect(page.locator('#map-heading')).toHaveText('Arabasta');
+    await page.getByRole('button', { name: /^Back to / }).click();
+    await expect(page.locator('#map-heading')).toHaveText('The four Blues and the Grand Line');
+    expect(await nativeTitles(page)).toEqual([]);
+    expect(await overflowX(page)).toBeLessThanOrEqual(1);
+  });
+
   test('atlas: button is disabled where a universe has no maps', async ({ page }) => {
     await page.goto('/?u=dune');
     await expect(page.getByTestId('atlas-button')).toBeDisabled();

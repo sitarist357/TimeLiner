@@ -4,7 +4,7 @@
 // Validation (D-4): the data is validated against the Zod schema in CI (`npm run verify` and the
 // unit tests), so production builds skip runtime validation and Zod stays out of the bundle.
 // In `npm run dev` every file is still parsed, so a bad edit fails loudly while developing.
-import type { Continuity, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
+import type { Continuity, Place, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
 import type { Dataset } from '@/domain/model';
 import universesRaw from '../../data/universes.json';
 import studiosRaw from '../../data/registry/studios.json';
@@ -74,4 +74,15 @@ export async function loadMaps(id: string): Promise<WorldMap[]> {
   const raw = (await loader()).default;
   if (!import.meta.env.DEV) return raw as WorldMap[];
   return (await import('@/domain/schema')).MapsFile.parse(raw);
+}
+
+// Gazetteer (optional data/<universe>/places.json) loads with the Maps view.
+const placeChunks = import.meta.glob<{ default: unknown }>('../../data/*/places.json');
+export async function loadPlaces(id: string): Promise<Place[]> {
+  const u = universes.find((x) => x.id === id);
+  const loader = u ? placeChunks[`../../data/${u.data_dir}/places.json`] : undefined;
+  if (!loader) return [];
+  const raw = (await loader()).default;
+  if (!import.meta.env.DEV) return raw as Place[];
+  return (await import('@/domain/schema')).PlacesFile.parse(raw);
 }

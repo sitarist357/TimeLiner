@@ -90,6 +90,8 @@ export const Universe = z.object({
   category: z.string().optional(),
   description: z.string().default(''),
   last_verified: isoDate.nullable(),
+  /** Other atlases worth opening (shown in the Atlas with their credit), e.g. a fan-made interactive map. */
+  atlas_links: z.array(z.object({ label: z.string().min(1), url, by: z.string().min(1), note: z.string().default('') })).optional(),
 });
 
 // ---------- Continuity ----------
@@ -352,9 +354,29 @@ export const WorldMap = z.object({
   galaxy: GalaxyLayout.optional(),
   credit: MapCredit,
   places: z.array(MapPlace).default([]),
+  /** The gazetteer place this map shows (places.json), e.g. an island map: the place's card offers it. */
+  place: slug.optional(),
 }).refine((m) => (m.kind === 'image') === !!m.image, 'image maps need image; other maps must not have one')
   .refine((m) => (m.kind === 'galaxy') === !!m.galaxy, 'galaxy maps need galaxy; other maps must not have one');
 export const MapsFile = z.array(WorldMap);
+
+/** Gazetteer (optional data/<universe>/places.json): the universe's places as a tree (sea > island > town …), each
+ *  with a cited one-line description, its debut, and the grouping values (e.g. story arcs) set there. Map pins
+ *  (MapPlace) with the same id link to it. */
+export const Place = z.object({
+  id: slug,
+  name: nonEmpty,
+  kind: z.enum(['world', 'sea', 'region', 'island', 'town', 'landmark']),
+  parent: slug.nullable().default(null),
+  description: z.string().default(''),
+  first_chapter: z.number().int().nullable().default(null),
+  first_episode: z.number().int().nullable().default(null),
+  groupings: z.array(slug).default([]),
+  /** Order the main story reaches it, when the source gives the route. */
+  route_order: z.number().int().nullable().default(null),
+  source_url: url,
+});
+export const PlacesFile = z.array(Place);
 
 // ---------- Story events (optional data/<universe>/events.json) ----------
 /** A dated in-universe event (e.g. "Roger is executed"), shown on the timeline of each continuity it belongs to.
@@ -401,3 +423,4 @@ export type CreditRole = z.infer<typeof CreditRole>;
 export type WorldMap = z.infer<typeof WorldMap>;
 export type MapPlace = z.infer<typeof MapPlace>;
 export type MapCredit = z.infer<typeof MapCredit>;
+export type Place = z.infer<typeof Place>;

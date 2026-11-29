@@ -110,19 +110,20 @@ export function withEvents(sections: SpineSection[], events: StoryEvent[], cont:
  *  episode (overall numbering, from the episode counts of the title's earlier units). Spoiler-safe mode hides the
  *  event until that unit is done. */
 export function eventRevealUnit(e: StoryEvent, rows: Row[]): Row | undefined {
-  const ch = e.chapters.length ? Math.min(...e.chapters) : null;
-  if (ch !== null) {
-    const hit = rows.find((r) => r.unit.chapters?.some((c) => c.n === ch));
-    if (hit) return hit;
-  }
-  const ep = e.episodes.length ? Math.min(...e.episodes) : null;
-  if (ep !== null) {
-    for (const r of rows) {
-      const units = r.title.units, i = units.indexOf(r.unit);
-      if (!r.unit.episode_count || !units.slice(0, i).every((u) => u.episode_count)) continue;
-      const from = units.slice(0, i).reduce((n, u) => n + u.episode_count!, 0) + 1;
-      if (ep >= from && ep < from + r.unit.episode_count) return r;
-    }
+  const ch = e.chapters.length ? unitForChapter(rows, Math.min(...e.chapters)) : undefined;
+  return ch ?? (e.episodes.length ? unitForEpisode(rows, Math.min(...e.episodes)) : undefined);
+}
+/** The unit (volume) that collects chapter n. */
+export function unitForChapter(rows: Row[], n: number): Row | undefined {
+  return rows.find((r) => r.unit.chapters?.some((c) => c.n === n));
+}
+/** The season holding overall episode n (from the episode counts of the title's earlier units). */
+export function unitForEpisode(rows: Row[], n: number): Row | undefined {
+  for (const r of rows) {
+    const units = r.title.units, i = units.indexOf(r.unit);
+    if (!r.unit.episode_count || !units.slice(0, i).every((u) => u.episode_count)) continue;
+    const from = units.slice(0, i).reduce((k, u) => k + u.episode_count!, 0) + 1;
+    if (n >= from && n < from + r.unit.episode_count) return r;
   }
   return undefined;
 }

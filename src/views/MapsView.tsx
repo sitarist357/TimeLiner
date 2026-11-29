@@ -7,12 +7,13 @@ import './maps.css';
 import L from 'leaflet';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { CircleCheck, CircleHelp, ExternalLink, Maximize, MapPin, Minimize, MoveHorizontal, MoveVertical, Scan, TriangleAlert } from 'lucide-react';
+import { ArrowLeft, CircleCheck, CircleHelp, ExternalLink, Maximize, MapPin, Minimize, MoveHorizontal, MoveVertical, Scan, TriangleAlert } from 'lucide-react';
 import { useApp } from '@/app/context';
-import { loadMaps } from '@/state/data';
+import { loadMaps, loadPlaces } from '@/state/data';
+import { PlacesExplorer } from './PlacesExplorer';
 import { titleLabel } from '@/domain/model';
 import { galaxyGeometry, galaxyPositions, galaxySvg, galaxyWhere } from '@/domain/galaxy';
-import type { MapPlace, WorldMap } from '@/domain/schema';
+import type { MapPlace, Place, WorldMap } from '@/domain/schema';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
@@ -79,15 +80,19 @@ function stripTitles(el: HTMLElement) {
 }
 
 export function MapsView({ universe }: { universe: string }) {
+  const { ds } = useApp();
   const [maps, setMaps] = useState<WorldMap[] | null>(null);
+  const [places, setPlaces] = useState<Place[]>([]);
   const [error, setError] = useState<string | null>(null);
   const [mapId, setMapId] = useState<string | null>(null);
   const [placeId, setPlaceId] = useState<string | null>(null);
+  const [gazId, setGazId] = useState<string | null>(null);
+  const [history, setHistory] = useState<string[]>([]);
 
   useEffect(() => {
     let live = true;
-    setMaps(null); setMapId(null); setPlaceId(null);
-    loadMaps(universe).then((m) => { if (live) setMaps(m); }, (e) => { if (live) setError(String(e)); });
+    setMaps(null); setMapId(null); setPlaceId(null); setGazId(null); setHistory([]);
+    Promise.all([loadMaps(universe), loadPlaces(universe)]).then(([m, p]) => { if (live) { setMaps(m); setPlaces(p); } }, (e) => { if (live) setError(String(e)); });
     return () => { live = false; };
   }, [universe]);
 
@@ -95,17 +100,44 @@ export function MapsView({ universe }: { universe: string }) {
   if (!maps) return <p className="p-6 text-sm text-muted-foreground" role="status">Loading maps…</p>;
   if (!maps.length) return <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">There are no maps for this universe yet.</p>;
   const map = maps.find((m) => m.id === mapId) ?? maps[0]!;
+  const links = ds.universes.find((u) => u.id === universe)?.atlas_links ?? [];
+  const gazIds = new Set(places.map((p) => p.id));
+  const pinned = new Set(map.places.map((p) => p.id));
+  const openMap = (id: string, pin?: string) => {
+    if (id !== map.id) setHistory((h) => [...h, map.id]);
+    setMapId(id); setPlaceId(pin ?? null);
+    document.querySelector('[data-testid="maps-view"]')?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  };
+  const back = () => { const prev = history.at(-1); if (!prev) return; setHistory((h) => h.slice(0, -1)); setMapId(prev); setPlaceId(null); };
+  const prevMap = history.length ? maps.find((m) => m.id === history.at(-1)) : undefined;
 
   return (
     <section aria-labelledby="map-heading" className="space-y-4" data-testid="maps-view">
-      {maps.length > 1 && <MapPicker maps={maps} value={map.id} onChange={(id) => { setMapId(id); setPlaceId(null); }} />}
-      <div>
-        <h2 id="map-heading" className="text-lg font-semibold">{map.title}</h2>
-        {(map.group || map.description) && <p className="text-sm text-muted-foreground">{[map.group, map.description].filter(Boolean).join(' · ')}</p>}
+      {links.length > 0 && (
+        <ul className="space-y-1 border-l-2 border-[var(--u-primary)] pl-3 text-sm" aria-label="Other atlases" data-testid="atlas-links">
+          {links.map((l) => (
+            <li key={l.url}>
+              <a href={l.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 font-medium underline">{l.label} <ExternalLink aria-hidden className="size-3.5" /></a>
+              <span className="text-muted-foreground"> by {l.by}.{l.note ? ` ${l.note}` : ''}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {maps.length > 1 && <MapPicker maps={maps} value={map.id} onChange={(id) => openMap(id)} />}
+      <div className="flex flex-wrap items-start justify-between gap-2">
+        <div>
+          <h2 id="map-heading" className="text-lg font-semibold">{map.title}</h2>
+          {(map.group || map.description) && <p className="text-sm text-muted-foreground">{[map.group, map.description].filter(Boolean).join(' · ')}</p>}
+        </div>
+        {prevMap && <Button size="sm" variant="outline" onClick={back}><ArrowLeft aria-hidden className="size-4" />Back to {prevMap.title}</Button>}
       </div>
-      <LeafletMap key={`${universe}/${map.id}`} map={map} placeId={placeId} onSelect={setPlaceId} />
+      <LeafletMap key={`${universe}/${map.id}`} map={map} placeId={placeId} onSelect={(id) => { setPlaceId(id); if (id && gazIds.has(id)) setGazId(id); }} />
+      {places.length > 0 && (
+        <PlacesExplorer universe={universe} places={places} maps={maps} placeId={gazId} pinned={pinned}
+          onSelect={(id) => { setGazId(id); if (pinned.has(id)) setPlaceId(id); }} onOpenMap={openMap} />
+      )}
       <div className="grid gap-4 md:grid-cols-2">
-        <PlaceList map={map} placeId={placeId} onSelect={setPlaceId} />
+        <PlaceList map={map} placeId={placeId} onSelect={(id) => { setPlaceId(id); if (gazIds.has(id)) setGazId(id); }} />
         <AboutMap map={map} />
       </div>
     </section>
