@@ -11,7 +11,7 @@ export type WatchedFilter = 'all' | 'unwatched' | 'watched';
 
 export interface FilterState {
   u: string; // universe id ('all' allowed for cross-universe views)
-  c: string | null; // continuity id (in-universe views)
+  c: string | null; // continuity id: every view except the universe-wide ones (Continuities, Maps)
   view: ViewId;
   sort: SortId;
   alt: string | null; // alternate order id when sort === 'alt'

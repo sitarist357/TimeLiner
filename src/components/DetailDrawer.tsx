@@ -203,6 +203,15 @@ export function DetailDrawer() {
               <PlatformReleases releases={row.unit.platform_releases ?? []} cite={cite} />
               <Viewership unit={row.unit} unitKey={row.key} cite={cite} />
               <Segments row={row} cite={cite} />
+              {row.unit.chapters?.length ? (
+                <Section title={`Chapters (${row.unit.chapters.length})`}>
+                  <ol className="space-y-0.5 text-sm">
+                    {row.unit.chapters.map((c) => (
+                      <li key={c.n} className="flex gap-2"><span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{c.n}</span><span>{c.title}</span></li>
+                    ))}
+                  </ol>
+                </Section>
+              ) : null}
 
               {row.title.constituents.length > 0 && (
                 <Section title={`Episodes in this crossover (${row.title.constituents.length})`}>

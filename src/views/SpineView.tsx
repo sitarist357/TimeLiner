@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { useApp } from '@/app/context';
-import { altPosition, spine } from '@/domain/views';
+import { altPosition, eventRevealUnit, spine, withEvents } from '@/domain/views';
+import { ReadingMapCard } from './ReadingMap';
+import { Checkbox } from '@/components/ui/checkbox';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { Badge } from '@/components/ui/badge';
@@ -15,7 +17,7 @@ import { Switch } from '@/components/ui/switch';
 import { Tip } from '@/components/Tip';
 import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
-import type { Continuity } from '@/domain/schema';
+import type { Continuity, StoryEvent } from '@/domain/schema';
 
 /** In-universe chronology of one continuity, drawn as a vertical spine (as in the reference image). With
  *  `cont` it draws that continuity inside the "All continuities" overview (no watch-order card of its own). */
@@ -29,7 +31,12 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
     const names = (alt.unit_sources[key] ?? []).map((i) => alt.sources[i]).filter((x) => x !== undefined).map((x) => host(x.url));
     return names.length ? `Recommended by: ${names.join(', ')}` : 'No guide covers this entry; kept at its release position.';
   };
-  const res = spine(rows, state.sort, { altOrder, watched: watched.set, alt: { headings: alt?.kind === 'recommended' ? 'release' : 'in-universe', optional, essentialsOnly: state.ess } });
+  const res0 = spine(rows, state.sort, { altOrder, watched: watched.set, alt: { headings: alt?.kind === 'recommended' ? 'release' : 'in-universe', optional, essentialsOnly: state.ess } });
+  // Story events sit at their year on the in-universe timeline (never on release or alternate orders).
+  const contEvents = cont ? (ds.events ?? []).filter((e) => e.continuities.includes(cont.id)) : [];
+  const [showEvents, setShowEvents] = useState(true);
+  const res = cont && state.sort === 'in-universe' && showEvents && contEvents.length ? { ...res0, sections: withEvents(res0.sections, contEvents, cont) } : res0;
+  const hasChapters = rows.some((r) => r.unit.chapters?.length);
   const calendarless = cont?.calendar.kind === 'ordered-only';
   // Ages calendars (e.g. Tolkien): explain an "T.A. 2941"-style heading on hover (R-47).
   const ageHint = (label: string) => {
@@ -41,6 +48,13 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
   return (
     <div className="space-y-8">
       {!only && <WatchOrderCard />}
+      {cont && hasChapters && <ReadingMapCard rows={rows} cont={cont} />}
+      {cont && state.sort === 'in-universe' && contEvents.length > 0 && (
+        <label className="flex w-fit items-center gap-2 text-sm">
+          <Checkbox checked={showEvents} onCheckedChange={(v) => setShowEvents(v === true)} />
+          Show story events ({contEvents.length}) at their in-universe year
+        </label>
+      )}
       {calendarless && (
         <p className="border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
           {cont!.name} has no in-universe calendar in the sources, so entries are shown in story order only.
@@ -53,6 +67,11 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
             {s.label && (ageHint(s.label)
               ? <Tip content={ageHint(s.label)!}><h3 className="font-heading w-fit cursor-help text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{s.label}</h3></Tip>
               : <h3 className="font-heading text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{s.label}</h3>)}
+            {s.events?.length ? (
+              <ul className="mt-1 space-y-0.5" aria-label="Story events">
+                {s.events.map((e) => <EventItem key={e.id} e={e} rows={rows} />)}
+              </ul>
+            ) : null}
             <ul className="mt-1 space-y-0.5">
               {s.rows.map((r) => <SpineEntry key={r.key} row={r} position={altPosition(state.sort === 'alt' ? altOrder : undefined, r.key)} optional={optional.has(r.key)} support={support(r.key)} />)}
             </ul>
@@ -67,6 +86,27 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
         </section>
       ))}
     </div>
+  );
+}
+
+/** A story event on the timeline: not a unit (no done checkbox); the label is hidden in spoiler-safe mode until the
+ *  volume or season that shows it is done. */
+function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
+  const { update } = useApp();
+  const reveal = eventRevealUnit(e, rows);
+  const where = [e.chapters.length ? `ch. ${e.chapters.slice(0, 3).join(', ')}${e.chapters.length > 3 ? '…' : ''}` : '', e.episodes.length ? `ep. ${e.episodes.slice(0, 3).join(', ')}${e.episodes.length > 3 ? '…' : ''}` : ''].filter(Boolean).join(' · ');
+  return (
+    <li className="flex flex-wrap items-baseline gap-x-2 px-1 py-0.5 text-sm" data-event={e.id}>
+      <span aria-hidden className="inline-block size-2.5 rotate-45 self-center" style={{ background: 'var(--u-primary)' }} />
+      <span className="sr-only">Story event:</span>
+      <span className="italic">{reveal ? <SpoilerText unitKey={reveal.key}>{e.label}</SpoilerText> : e.label}</span>
+      {e.place && <span className="text-xs text-muted-foreground">{e.place}</span>}
+      {where && (reveal
+        ? <button type="button" className="text-xs text-muted-foreground underline" onClick={() => update({ unit: reveal.key })}>{where}</button>
+        : <span className="text-xs text-muted-foreground">{where}</span>)}
+      {e.confidence !== 'stated' && <ConfidenceBadge c={e.confidence} small note={e.note} unitKey={reveal?.key} />}
+      <a href={e.source_url} target="_blank" rel="noreferrer" className="text-xs text-muted-foreground underline">source</a>
+    </li>
   );
 }
 

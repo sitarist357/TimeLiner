@@ -4,26 +4,26 @@
 // Validation (D-4): the data is validated against the Zod schema in CI (`npm run verify` and the
 // unit tests), so production builds skip runtime validation and Zod stays out of the bundle.
 // In `npm run dev` every file is still parsed, so a bad edit fails loudly while developing.
-import type { Continuity, Platform, Studio, Tag, Title, Universe, WorldMap } from '@/domain/schema';
+import type { Continuity, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
 import type { Dataset } from '@/domain/model';
 import universesRaw from '../../data/universes.json';
 import studiosRaw from '../../data/registry/studios.json';
 import platformsRaw from '../../data/registry/platforms.json';
 
-const chunks = import.meta.glob<{ default: unknown }>('../../data/*/{continuities,titles,tags,aliases}.json');
+const chunks = import.meta.glob<{ default: unknown }>('../../data/*/{continuities,titles,tags,aliases,events}.json');
 
 export const universes = universesRaw as unknown as Universe[];
 export const studios = studiosRaw as unknown as Studio[];
 export const platforms = platformsRaw as unknown as Platform[];
 
-type Parsed = { continuities: Continuity[]; titles: Title[]; tags: Tag[]; aliases: Record<string, string[]> };
+type Parsed = { continuities: Continuity[]; titles: Title[]; tags: Tag[]; aliases: Record<string, string[]>; events: StoryEvent[] };
 
 /** Dev only: parse with the schema. `import.meta.env.DEV` is false in builds, so this import is dropped. */
 async function validate(p: Parsed): Promise<Parsed> {
   if (!import.meta.env.DEV) return p;
   const s = await import('@/domain/schema');
   s.UniversesFile.parse(universesRaw); s.StudiosFile.parse(studiosRaw); s.PlatformsFile.parse(platformsRaw);
-  return { continuities: s.ContinuitiesFile.parse(p.continuities), titles: s.TitlesFile.parse(p.titles), tags: s.TagsFile.parse(p.tags), aliases: s.AliasesFile.parse(p.aliases) };
+  return { continuities: s.ContinuitiesFile.parse(p.continuities), titles: s.TitlesFile.parse(p.titles), tags: s.TagsFile.parse(p.tags), aliases: s.AliasesFile.parse(p.aliases), events: s.EventsFile.parse(p.events) };
 }
 
 async function loadPart(dir: string, name: string): Promise<unknown> {
@@ -36,11 +36,11 @@ async function loadPart(dir: string, name: string): Promise<unknown> {
 const cache = new Map<string, Promise<Parsed>>();
 function loadUniverse(id: string): Promise<Parsed> {
   const u = universes.find((x) => x.id === id);
-  if (!u) return Promise.resolve({ continuities: [], titles: [], tags: [], aliases: {} });
+  if (!u) return Promise.resolve({ continuities: [], titles: [], tags: [], aliases: {}, events: [] });
   if (!cache.has(id)) {
     cache.set(id, (async () => {
-      const [c, t, g, a] = await Promise.all(['continuities', 'titles', 'tags', 'aliases'].map((n) => loadPart(u.data_dir, n)));
-      return validate({ continuities: c as Continuity[], titles: t as Title[], tags: g as Tag[], aliases: a as Record<string, string[]> });
+      const [c, t, g, a, e] = await Promise.all(['continuities', 'titles', 'tags', 'aliases', 'events'].map((n) => loadPart(u.data_dir, n)));
+      return validate({ continuities: c as Continuity[], titles: t as Title[], tags: g as Tag[], aliases: a as Record<string, string[]>, events: e as StoryEvent[] });
     })());
   }
   return cache.get(id)!;
@@ -56,6 +56,7 @@ export async function loadDataset(ids: string[] = universes.filter((u) => u.enab
     titles: parts.flatMap((p) => p.titles),
     tags: parts.flatMap((p) => p.tags),
     aliases: Object.assign({}, ...parts.map((p) => p.aliases)),
+    events: parts.flatMap((p) => p.events),
   };
 }
 

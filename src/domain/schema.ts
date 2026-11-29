@@ -216,6 +216,8 @@ export const Unit = z.object({
   groupings: z.record(z.string(), slug.nullable()).default({}),
   /** Arcs (or other sub-ranges) inside this unit, in order. Optional: absent = none. */
   segments: z.array(Segment).optional(),
+  /** Print: the chapters this volume collects, in order, as the cited chapter list gives them. */
+  chapters: z.array(z.object({ n: z.number().int().min(0), title: z.string() })).optional(),
   platform_or_network: slug.nullable().default(null), // null = inherit
   /** Games (R-52): earliest release on each platform (registry: platforms), from the cited Wikipedia infobox revision. */
   platform_releases: z.array(z.object({ platform: slug, date: isoDate, region: z.string().nullable().default(null), source_url: url })).optional(), // absent = none
@@ -354,6 +356,26 @@ export const WorldMap = z.object({
   .refine((m) => (m.kind === 'galaxy') === !!m.galaxy, 'galaxy maps need galaxy; other maps must not have one');
 export const MapsFile = z.array(WorldMap);
 
+// ---------- Story events (optional data/<universe>/events.json) ----------
+/** A dated in-universe event (e.g. "Roger is executed"), shown on the timeline of each continuity it belongs to.
+ *  Events never order units; they only sit at their year. `chapters`/`episodes` say where the story shows it. */
+export const StoryEvent = z.object({
+  id: slug,
+  continuities: z.array(slug).min(1),
+  label: z.string().min(1),
+  start: PartialDate,
+  end: PartialDate,
+  precision: Precision,
+  confidence: Confidence,
+  note: z.string().default(''),
+  chapters: z.array(z.number().int().min(0)).default([]),
+  episodes: z.array(z.number().int().min(0)).default([]),
+  groupings: z.record(z.string(), slug).default({}),
+  place: z.string().nullable().default(null),
+  source_url: url,
+});
+export const EventsFile = z.array(StoryEvent);
+
 /** old unit id -> replacement unit ids (watched-state migration). */
 export const AliasesFile = z.record(z.string(), z.array(z.string()));
 
@@ -364,6 +386,7 @@ export type Branch = z.infer<typeof Branch>;
 export type Title = z.infer<typeof Title>;
 export type Unit = z.infer<typeof Unit>;
 export type Segment = z.infer<typeof Segment>;
+export type StoryEvent = z.infer<typeof StoryEvent>;
 export type PartialDate = z.infer<typeof PartialDate>;
 export type InUniverse = z.infer<typeof InUniverse>;
 export type Studio = z.infer<typeof Studio>;

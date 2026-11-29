@@ -8,6 +8,7 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | # | Question | Default being used |
 |---|---|---|
+| D-87 | The One Piece map you pointed to (onepieceworldmap.com) is the Library of Ohara's own artwork and lore. Copying its tiles or text isn't ours to do. Should the One Piece Atlas (a) link to it, (b) embed it in a frame with credit (their site allows framing; asking them first is polite), or (c) should you ask them for permission to reuse their maps? | (a) A credited "Open the Library of Ohara map" link, plus our own drill-down atlas (world → seas → islands) built from cited fan-wiki facts and freely licensed images only. |
 
 ## Resolved
 
@@ -88,3 +89,5 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-73 | UI | D-86 | Approved: "All continuities" cards, watch orders hidden there. |
 | R-74 | data | dates | Fan wikis (Fandom, Coppermind, TARDIS Data Core, Bulbapedia, Narutopedia) are allowed sources for in-universe years, quoted with revision links; years worked out from a wiki's own day counts are `inferred`, fan placements that conflict with other sources are `disputed`. |
 | R-75 | model | arcs | Story arcs are cited `segments` inside a unit (episode or chapter ranges), not new units: anime seasons stay as they are and keep their ids, and an arc crossing a season boundary is one segment in each season. Arc → saga (or part) is a grouping-scheme parent link, any depth. Filler (anime-original) is flagged per segment as the fan wiki states. Eras for whole series (Kamen Rider, Super Sentai, Ultraman) are plain groupings. Gundam needs none: its timelines are already continuities. Pokémon needs none: its seasons are its arcs. |
+| R-76 | UI | continuity | The continuity picker applies to every view except the universe-wide ones (Continuities overview, Maps). Connections for one continuity also show the titles it links to elsewhere (e.g. the anime's link to the manga). It used to apply only to the Timeline and Dual-axis views. |
+| R-77 | model | print | A whole-run manga unit is split into one unit per collected volume (plus one for chapters not yet collected), each with its cited chapter list and its arcs; the old id is an alias of all volumes, so read progress carries over. Story events (`events.json`, generic) are dated in-universe events shown at their year on each continuity's timeline, with the chapter/episode that shows them; spoiler-safe mode hides an event until that volume or season is done. Print continuities get a chapter-axis reading map (sagas, arcs, volumes, events). |

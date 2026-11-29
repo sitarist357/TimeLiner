@@ -9,7 +9,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { z } from 'zod';
 import {
-  AliasesFile, ContinuitiesFile, MapsFile, PlatformsFile, StudiosFile, TagsFile, TitlesFile, UniversesFile,
+  AliasesFile, ContinuitiesFile, EventsFile, MapsFile, PlatformsFile, StudiosFile, TagsFile, TitlesFile, UniversesFile,
   type Title, type Unit,
 } from '../src/domain/schema.ts';
 import { checkIntegrity, type Dataset, type Issue } from '../src/domain/integrity.ts';
@@ -49,6 +49,8 @@ export async function loadDataset(issues: Issue[]): Promise<Dataset | null> {
     if (t) ds.titles.push(...t);
     ds.tags[u.id] = g ?? [];
     ds.aliases[u.id] = a ?? {};
+    const eventsFile = path.join(dir, 'events.json');
+    if (existsSync(eventsFile)) (ds.events ??= []).push(...((await readJson(eventsFile, EventsFile, issues)) ?? []));
     const mapsFile = path.join(dir, 'maps.json');
     if (existsSync(mapsFile)) {
       const m = await readJson(mapsFile, MapsFile, issues);

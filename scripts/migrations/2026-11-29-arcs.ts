@@ -3,7 +3,7 @@
 // saga), which continuities use them, whole-unit values, and `segments`: cited episode/chapter ranges inside a unit (an
 // arc inside an anime season or a manga run). Unit ids and story order are never changed. Idempotent.
 // Usage: tsx scripts/migrations/2026-11-29-arcs.ts data/sources/research/arcs-*.json
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { plainWikitext } from '../../src/domain/wikitext.ts';
 
 const read = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
@@ -45,7 +45,10 @@ for (const file of process.argv.slice(2)) {
     if (!x) throw new Error(`${file}: unknown unit ${uid}`);
     for (const [k, v] of Object.entries(g)) if (x.groupings[k] !== v) { x.groupings[k] = v; changes++; }
   }
+  // Units split later (e.g. a manga run into volumes) are aliases now; their segments were carried over by the split.
+  const aliased = new Set(Object.keys(existsSync(`data/${u.data_dir}/aliases.json`) ? read(`data/${u.data_dir}/aliases.json`) : {}));
   for (const [uid, segs] of Object.entries<any[]>(R.segments ?? {})) {
+    if (aliased.has(uid)) continue;
     const x = units.get(uid);
     if (!x) throw new Error(`${file}: unknown unit ${uid}`);
     set(x, 'segments', segs.map((s) => ({

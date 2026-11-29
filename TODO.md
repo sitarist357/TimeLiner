@@ -149,3 +149,7 @@
 - [x] Windows: run vitest from `C:\` (documented in README/CLAUDE.md)
 - [x] Story arcs as segments (R-75): One Piece anime + manga, Naruto/Boruto, Dragon Ball; eras for Kamen Rider, Super Sentai, Ultraman; Doctor Who story arcs
 - [ ] Maybe later: per-arc watched state; a "hide filler" toggle (filler is per segment, units are seasons)
+- [x] Continuity picker applies to every list view (R-76)
+- [x] One Piece manga by volume with chapters; story events; reading map (R-77)
+- [ ] One Piece Atlas: places explorer (102 cited places), Commons island maps, link to the Library of Ohara map (D-87)
+- [ ] Volumes + events for other manga (Naruto, Dragon Ball has no manga units yet)

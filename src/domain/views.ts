@@ -2,8 +2,9 @@
 import { isoToNumber } from './dates.ts';
 import { byInUniverse, byRelease, titleLabel, type Dataset, type Row } from './model.ts';
 import type { FilterState, SortId } from './filters.ts';
-import type { Branch } from './schema.ts';
-import { rangeText, segmentsIn, unitGroupValues } from './groupings.ts';
+import type { Branch, Continuity, StoryEvent } from './schema.ts';
+import { formatPartial, formatYear } from './dates.ts';
+import { rangeText, segmentsIn, unitGroupValues, withAncestors } from './groupings.ts';
 
 // ---------------------------------------------------------------- ordering
 export function sortRows(rows: Row[], sort: SortId, opts: { altOrder?: string[]; watched?: Set<string> } = {}): Row[] {
@@ -38,7 +39,7 @@ export function effectiveLength(r: Row): number {
 }
 
 // ---------------------------------------------------------------- 1. spine (in-universe, one continuity)
-export interface SpineSection { id: string; label: string; startY: number | null; rows: Row[] }
+export interface SpineSection { id: string; label: string; startY: number | null; rows: Row[]; events?: StoryEvent[] }
 export interface SpineResult { sections: SpineSection[]; unplaced: { lane: string; label: string; rows: Row[] }[] }
 
 /** A unit sits on the spine if it has a calendar date, OR it is undated but its story position is known:
@@ -85,6 +86,89 @@ export function spine(rows: Row[], sort: SortId, opts: { altOrder?: string[]; wa
     lanes.get(key)!.rows.push(r);
   }
   return { sections, unplaced: [...lanes.values()] };
+}
+
+/** Story events of one continuity placed on its in-universe spine: an event joins the first section starting in its
+ *  year, or gets its own section before the first later one. Events never move units. */
+export function withEvents(sections: SpineSection[], events: StoryEvent[], cont: Continuity): SpineSection[] {
+  const mine = events.filter((e) => e.continuities.includes(cont.id))
+    .sort((a, b) => a.start.y - b.start.y || a.end.y - b.end.y || a.label.localeCompare(b.label));
+  if (!mine.length) return sections;
+  const out: SpineSection[] = sections.map((s) => ({ ...s, events: [...(s.events ?? [])] }));
+  for (const e of mine) {
+    const hit = out.find((s) => s.startY === e.start.y);
+    if (hit) { hit.events!.push(e); continue; }
+    const label = e.end.y !== e.start.y ? `${formatYear(e.start.y, cont.calendar)} – ${formatYear(e.end.y, cont.calendar)}` : formatPartial(e.start, cont.calendar);
+    const at = out.findIndex((s) => s.startY !== null && s.startY > e.start.y);
+    const section: SpineSection = { id: `ev-${e.id}`, label, startY: e.start.y, rows: [], events: [e] };
+    if (at < 0) out.push(section); else out.splice(at, 0, section);
+  }
+  return out;
+}
+
+/** The unit where the story shows an event: the volume holding its first chapter, or the season holding its first
+ *  episode (overall numbering, from the episode counts of the title's earlier units). Spoiler-safe mode hides the
+ *  event until that unit is done. */
+export function eventRevealUnit(e: StoryEvent, rows: Row[]): Row | undefined {
+  const ch = e.chapters.length ? Math.min(...e.chapters) : null;
+  if (ch !== null) {
+    const hit = rows.find((r) => r.unit.chapters?.some((c) => c.n === ch));
+    if (hit) return hit;
+  }
+  const ep = e.episodes.length ? Math.min(...e.episodes) : null;
+  if (ep !== null) {
+    for (const r of rows) {
+      const units = r.title.units, i = units.indexOf(r.unit);
+      if (!r.unit.episode_count || !units.slice(0, i).every((u) => u.episode_count)) continue;
+      const from = units.slice(0, i).reduce((n, u) => n + u.episode_count!, 0) + 1;
+      if (ep >= from && ep < from + r.unit.episode_count) return r;
+    }
+  }
+  return undefined;
+}
+
+/** Chapter axis for a print continuity: volumes, arc and parent (saga) bands from segments, and events at the
+ *  chapter that shows them. */
+export interface ReadingBand { id: string; label: string; from: number; to: number; filler: boolean }
+export interface ReadingMap { max: number; volumes: { key: string; label: string; from: number; to: number }[]; levels: { label: string; bands: ReadingBand[] }[]; events: { id: string; label: string; chapter: number; revealKey: string | null }[] }
+export function readingMap(rows: Row[], schemes: Dataset['universes'][number]['grouping_schemes'], events: StoryEvent[], contId: string): ReadingMap | null {
+  const vols = rows.filter((r) => r.unit.chapters?.length).sort((a, b) => a.unit.chapters![0]!.n - b.unit.chapters![0]!.n);
+  if (!vols.length) return null;
+  const max = Math.max(...vols.map((r) => r.unit.chapters!.at(-1)!.n));
+  const leafBands: (ReadingBand & { value: string })[] = [];
+  for (const r of vols) for (const sg of r.unit.segments ?? []) {
+    if (sg.range.kind !== 'chapter') continue;
+    const value = Object.values(sg.groupings)[0];
+    if (!value) continue;
+    const to = sg.range.to ?? r.unit.chapters!.at(-1)!.n;
+    const last = leafBands.at(-1);
+    if (last && last.value === value && last.filler === sg.filler && sg.range.from <= last.to + 1) last.to = Math.max(last.to, to);
+    else leafBands.push({ id: `${value}-${sg.range.from}`, value, label: sg.label, from: sg.range.from, to, filler: sg.filler });
+  }
+  const levels: ReadingMap['levels'] = [];
+  const leafScheme = schemes.find((g) => g.values.some((v) => v.id === leafBands[0]?.value));
+  // Parent levels (e.g. saga) merge consecutive leaf bands with the same ancestor.
+  const chain: typeof schemes = [];
+  for (let g = leafScheme; g; g = schemes.find((x) => x.id === g!.parent_scheme)) { if (chain.includes(g)) break; chain.unshift(g); }
+  chain.forEach((g, depth) => {
+    const bands: ReadingBand[] = [];
+    for (const b of leafBands) {
+      const anc = withAncestors(b.value, schemes);
+      const v = anc[chain.length - 1 - depth];
+      if (!v) continue;
+      const label = g.values.find((x) => x.id === v)?.label ?? b.label;
+      const last = bands.at(-1);
+      if (depth < chain.length - 1 && last && last.id.startsWith(`${v}@`)) last.to = Math.max(last.to, b.to);
+      else if (depth === chain.length - 1) bands.push({ id: b.id, label: b.label, from: b.from, to: b.to, filler: b.filler });
+      else bands.push({ id: `${v}@${b.from}`, label, from: b.from, to: b.to, filler: false });
+    }
+    levels.push({ label: g.label, bands });
+  });
+  const evs = events.filter((e) => e.continuities.includes(contId) && e.chapters.length).map((e) => {
+    const chapter = Math.min(...e.chapters);
+    return { id: e.id, label: e.label, chapter, revealKey: eventRevealUnit(e, vols)?.key ?? null };
+  }).sort((a, b) => a.chapter - b.chapter);
+  return { max, volumes: vols.map((r) => ({ key: r.key, label: r.unit.label, from: r.unit.chapters![0]!.n, to: r.unit.chapters!.at(-1)!.n })), levels, events: evs };
 }
 
 /** Alternate (e.g. Disney+) order: strictly that list's sequence, with a heading whenever the in-universe
@@ -247,6 +331,20 @@ export function dualAxis(rows: Row[]): { points: DualPoint[]; excluded: Row[]; x
 
 // ---------------------------------------------------------------- 9. connections
 export interface Edge { from: string; to: string; kind: string; note: string }
+/** Connections for one continuity: its rows plus the rows of titles in other continuities it links to or from (one
+ *  hop), since links between continuities (e.g. an anime adapting its manga) are what this view is for. */
+export function withLinkedTitles(inContinuity: Row[], universeRows: Row[], ds: Dataset): Row[] {
+  const ids = new Set(inContinuity.map((r) => r.title.id));
+  const linked = new Set<string>();
+  for (const t of ds.titles) {
+    for (const l of t.links) {
+      if (ids.has(t.id) && !ids.has(l.to)) linked.add(l.to);
+      if (ids.has(l.to) && !ids.has(t.id)) linked.add(t.id);
+    }
+  }
+  return [...inContinuity, ...universeRows.filter((r) => linked.has(r.title.id))];
+}
+
 export function connections(rows: Row[], ds: Dataset): { nodes: { id: string; label: string; year: number | null; continuity: string }[]; edges: Edge[] } {
   const titleIds = new Set(rows.map((r) => r.title.id));
   const titles = ds.titles.filter((t) => titleIds.has(t.id));

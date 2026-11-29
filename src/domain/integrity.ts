@@ -1,5 +1,5 @@
 // Pure integrity checks over a loaded dataset. Used by scripts/verify-data.ts and tests.
-import type { Continuity, Platform, Studio, Tag, Title, Universe, WorldMap } from './schema.ts';
+import type { Continuity, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from './schema.ts';
 
 export interface Dataset {
   universes: Universe[];
@@ -10,6 +10,7 @@ export interface Dataset {
   platforms: Platform[];
   aliases: Record<string, Record<string, string[]>>; // per universe
   maps?: WorldMap[]; // optional data/<universe>/maps.json, all universes
+  events?: StoryEvent[]; // optional data/<universe>/events.json, all universes
 }
 
 export interface Issue {
@@ -200,6 +201,23 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
       if (units.has(oldId)) err('alias-live', `${uid}/${oldId}`, 'alias source id is still a live unit');
       for (const t of targets) if (!units.has(t)) err('ref-alias', `${uid}/${oldId}`, `alias target "${t}" missing`);
     }
+  }
+  // story events: real continuities with a calendar, ordered dates, explained uncertainty, known grouping values
+  const eventIds = new Set<string>();
+  for (const e of ds.events ?? []) {
+    const w = `event:${e.id}`;
+    if (eventIds.has(e.id)) err('event-id', w, 'duplicate event id');
+    eventIds.add(e.id);
+    for (const cid of e.continuities) {
+      const c = conts.get(cid);
+      if (!c) { err('ref-continuity', w, `continuity "${cid}" missing`); continue; }
+      if (c.calendar.kind === 'ordered-only') err('calendar', w, `continuity ${cid} is ordered-only; events need a calendar`);
+      const u = universes.get(c.universe);
+      for (const [k, v] of Object.entries(e.groupings)) if (!u?.grouping_schemes.find((g) => g.id === k)?.values.some((x) => x.id === v)) err('ref-grouping-value', w, `"${v}" not a value of ${k}`);
+    }
+    if (e.end.y < e.start.y) err('iu-order', w, 'end before start');
+    if (e.precision === 'year' && e.start.y !== e.end.y) err('iu-precision', w, 'precision "year" but start/end differ');
+    if (e.confidence !== 'stated' && !e.note.trim()) err('iu-note', w, `confidence "${e.confidence}" requires an explanatory note`);
   }
   checkMaps(ds, titles, conts, universes, err, warn);
   return issues;

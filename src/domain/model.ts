@@ -1,6 +1,6 @@
 // Flattened, view-ready model built from the canonical dataset.
 // Every view transform works on Row[]; nothing here knows about any specific franchise.
-import type { Branch, CanonTier, Continuity, Platform, Studio, Tag, Title, TitleType, Unit, Universe } from './schema.ts';
+import type { Branch, CanonTier, Continuity, Platform, Studio, StoryEvent, Tag, Title, TitleType, Unit, Universe } from './schema.ts';
 
 export interface Dataset {
   universes: Universe[];
@@ -10,6 +10,8 @@ export interface Dataset {
   studios: Studio[];
   platforms: Platform[];
   aliases: Record<string, string[]>;
+  /** In-universe story events (optional per universe). */
+  events?: StoryEvent[];
 }
 
 export interface Row {

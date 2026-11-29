@@ -6,7 +6,7 @@ import { usePrefs } from '@/state/prefs';
 import { hasMaps, loadDataset, universes as allUniverses } from '@/state/data';
 import { buildRows, type Dataset } from '@/domain/model';
 import { applyFilters, CONTINUITY_VIEWS, VIEWS, type ViewId, type SortId } from '@/domain/filters';
-import { nextUp, orderedForView, progress } from '@/domain/views';
+import { nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
 import { HeaderBar } from './Header';
 import { HeaderSelect } from './HeaderSelect';
 import { Toolbar } from './Toolbar';
@@ -40,6 +40,8 @@ export const VIEW_LABELS: Record<ViewId, string> = {
   tags: 'Characters', continuities: 'Continuities', dual: 'Dual axis', connections: 'Connections', maps: 'Atlas',
 };
 const CONTINUITY_SCOPED: ViewId[] = CONTINUITY_VIEWS;
+// Views about the universe as a whole ignore the continuity picker; every other view lists the picked continuity only.
+const UNIVERSE_WIDE: ViewId[] = ['continuities', 'maps'];
 /** Universe's default continuity ("all" uses the first enabled universe's). Module-level so it is a stable reference. */
 const defaultContinuityFor = (u: string) => (allUniverses.find((x) => x.id === u) ?? allUniverses.find((x) => x.enabled))?.default_continuity ?? null;
 
@@ -111,11 +113,17 @@ export function App() {
   // continuity, so the timeline tab then lists appearances across continuities and universes instead.
   const crossScope = state.u === 'all' || state.people.length > 0 || state.chars.length > 0;
   const scoped = useMemo(() => {
-    const continuityScoped = CONTINUITY_SCOPED.includes(state.view) && !crossScope;
+    const continuityScoped = !UNIVERSE_WIDE.includes(state.view) && !crossScope;
     // scope only (universe/continuity), for filter option counts
     return rows.filter((r) => (state.u === 'all' || r.universe.id === state.u) && (!continuityScoped || !state.c || state.c === 'all' || r.continuity.id === state.c));
   }, [rows, state.u, state.c, state.view, crossScope]);
   const filtered = useMemo(() => applyFilters(scoped, state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
+  // Connections inside one continuity also show the titles it links to elsewhere in the universe.
+  const connRows = useMemo(() => {
+    if (state.view !== 'connections' || crossScope || !state.c || state.c === 'all' || !ds) return filtered;
+    const universeRows = applyFilters(rows.filter((r) => r.universe.id === state.u), state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set });
+    return withLinkedTitles(filtered, universeRows, ds);
+  }, [state, crossScope, filtered, rows, ds, watched.set]);
   const tagScoped = useMemo(() => applyFilters(scoped, { ...state, tags: [] }, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
   const ordered = useMemo(() => orderedForView(filtered, state, altOrder, watched.set), [filtered, state, altOrder, watched.set]);
   const prog = progress(filtered, watched.set);
@@ -175,7 +183,7 @@ export function App() {
                 </div>
               </aside>
               <main id="main" tabIndex={-1} className="min-w-0 pb-16" aria-busy={false}>
-                <h1 className="sr-only">{VIEW_LABELS[state.view]}{CONTINUITY_SCOPED.includes(state.view) && (continuity || allConts) ? ` — ${continuity?.name ?? 'All continuities'}` : ''}</h1>
+                <h1 className="sr-only">{VIEW_LABELS[state.view]}{!UNIVERSE_WIDE.includes(state.view) && (continuity || allConts) ? ` — ${continuity?.name ?? 'All continuities'}` : ''}</h1>
                 <UniverseChips />
                 {!atlas && <ActiveFilters />}
                 <p className="sr-only" aria-live="polite" data-testid="result-count">{filtered.length} of {scoped.length} entries</p>
@@ -193,7 +201,7 @@ export function App() {
                         {v === 'dual' && (allConts ? <AllDualAxisView rows={filtered} /> : crossScope || new Set(filtered.map((r) => r.continuity.id)).size > 1
                           ? <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">The dual-axis chart compares release dates with in-universe dates inside one continuity (calendars differ between continuities and are never merged). Pick a single universe and continuity{state.people.length || state.chars.length ? ', or clear the person / character filter,' : ''} to see it.</p>
                           : <DualAxisView rows={filtered} />)}
-                        {v === 'connections' && <ConnectionsView rows={filtered} />}
+                        {v === 'connections' && <ConnectionsView rows={connRows} />}
                         {v === 'maps' && (hasMaps(state.u)
                           ? <MapsView universe={state.u} />
                           : <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">There are no maps for {state.u === 'all' ? 'all universes at once. Pick a single universe' : 'this universe yet. Pick another view'} to continue.</p>)}

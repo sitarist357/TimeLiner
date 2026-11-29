@@ -152,7 +152,7 @@ test.describe('URL defaults and pickers (regressions)', () => {
   });
   test('a universe link without a continuity opens its default continuity', async ({ page }) => {
     await page.goto('/?u=star-wars&view=dual');
-    await expect(page.getByRole('combobox', { name: 'Continuity (in-universe views)' })).toContainText('Star Wars canon');
+    await expect(page.getByRole('combobox', { name: 'Continuity' })).toContainText('Star Wars canon');
     await expect(page.getByText('Nothing matches the current filters.')).toHaveCount(0);
   });
   test('non-timeline views never show a blank sort', async ({ page }) => {
@@ -199,7 +199,7 @@ test('a person across universes shows an Appearances list, not a timeline', asyn
 
 test('continuity picker: grouped and searchable (DC has ~40 continuities)', async ({ page }) => {
   await page.goto('/?u=dc&c=dcu');
-  await page.getByRole('combobox', { name: 'Continuity (in-universe views)' }).click();
+  await page.getByRole('combobox', { name: 'Continuity' }).click();
   await expect(page.getByText(/^Shared universes \(\d+\)$/)).toBeVisible();
   await page.getByPlaceholder(/Search \d+ continuities/).fill('smallv');
   await page.getByRole('option', { name: /Smallville/ }).click();
@@ -324,7 +324,7 @@ test('Universe picker: grouped by category, descriptions are searchable', async 
 });
 
 test('filters: long checkbox lists get a search box', async ({ page, isMobile }) => {
-  await page.goto('/?u=marvel&view=release');
+  await page.goto('/?u=marvel&c=all&view=release');
   if (isMobile) await page.getByRole('button', { name: 'Filters' }).click();
   const scope = isMobile ? page.getByRole('dialog') : page.getByRole('complementary', { name: 'Filters sidebar' });
   const box = scope.getByRole('searchbox', { name: 'Search studio / label' });
@@ -498,7 +498,7 @@ test('branch graph: marks show a summary on hover and a pinned card on click', a
 
 test('all continuities: every continuity in its own card, for the timeline and dual-axis views', async ({ page }) => {
   await page.goto('/?u=marvel&c=mcu');
-  await page.getByRole('combobox', { name: 'Continuity (in-universe views)' }).click();
+  await page.getByRole('combobox', { name: 'Continuity' }).click();
   await page.getByRole('option', { name: /^All continuities/ }).click();
   await expect(page).toHaveURL(/c=all/);
   const cards = page.getByTestId('continuity-card');
