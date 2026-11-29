@@ -26,6 +26,20 @@ async function readJson<T>(file: string, schema: z.ZodType<T>, issues: Issue[]):
       for (const e of r.error.issues.slice(0, 50)) issues.push({ level: 'error', code: 'schema', where: `${file}:${e.path.join('.')}`, message: e.message });
       return null;
     }
+    // Production builds read the JSON as is (no schema, so no defaults): every field the schema would default must
+    // already be in the file, or the app sees undefined (e.g. a title without `constituents` crashed the app).
+    const missing: string[] = [];
+    const walk = (a: unknown, b: unknown, at: string) => {
+      if (missing.length >= 20 || !b || typeof b !== 'object') return;
+      if (Array.isArray(b)) { (b as unknown[]).forEach((x, i) => walk((a as unknown[] | undefined)?.[i], x, `${at}[${i}]`)); return; }
+      for (const [k, v] of Object.entries(b as Record<string, unknown>)) {
+        if (v === undefined) continue;
+        if (!a || typeof a !== 'object' || !(k in (a as object))) missing.push(`${at}.${k}`);
+        else walk((a as Record<string, unknown>)[k], v, `${at}.${k}`);
+      }
+    };
+    walk(raw, r.data, '');
+    for (const m of missing) issues.push({ level: 'error', code: 'raw-missing-field', where: `${file}${m}`, message: 'field missing from the file (the schema default is not applied in production)' });
     return r.data;
   } catch (e) {
     issues.push({ level: 'error', code: 'read', where: file, message: (e as Error).message });

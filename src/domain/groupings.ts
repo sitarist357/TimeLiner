@@ -41,9 +41,9 @@ export function segmentsIn(unit: Unit, value: string, schemes: Schemes): Segment
   return (unit.segments ?? []).filter((x) => Object.values(x.groupings).some((v) => withAncestors(v, schemes).includes(value)));
 }
 
-/** "ep. 1–3", "ch. 1–7", "ch. 1100–" */
+/** "ep. 1–3", "ch. 1–7", "ch. 1100–", "vol. 4–9" */
 export function rangeText(r: Segment['range']): string {
-  const unit = r.kind === 'episode' ? 'ep.' : r.kind === 'chapter' ? 'ch.' : '#';
+  const unit = r.kind === 'episode' ? 'ep.' : r.kind === 'chapter' ? 'ch.' : r.kind === 'volume' ? 'vol.' : '#';
   if (r.to === r.from) return `${unit} ${r.from}`;
   return `${unit} ${r.from}–${r.to ?? ''}`;
 }

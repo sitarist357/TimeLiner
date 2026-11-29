@@ -183,7 +183,7 @@ export const EpisodeRef = z.object({ season: z.number().int().min(0), episode: z
 export const Segment = z.object({
   label: z.string().min(1),
   range: z.object({
-    kind: z.enum(['episode', 'chapter', 'issue']),
+    kind: z.enum(['episode', 'chapter', 'issue', 'volume']),
     // As the source numbers them: side chapters can be decimal (88.5) or negative (Bleach's -108 … -97).
     from: z.number(),
     to: z.number().nullable(), // null = still running

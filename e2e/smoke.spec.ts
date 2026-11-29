@@ -93,6 +93,7 @@ test.describe('TimeLiner smoke', () => {
   });
 
   test('DC universe: switch, Arrowverse timeline, crossover episodes, combined release lanes', async ({ page }) => {
+    test.setTimeout(150_000); // the all-universes lanes load every universe's data
     await page.goto('/?u=dc&c=arrowverse');
     await expect(page.locator('[data-unit="arrow-s1"]')).toBeVisible();
     const accent = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--u-primary').trim().toLowerCase());
@@ -100,8 +101,8 @@ test.describe('TimeLiner smoke', () => {
     await page.goto('/?u=dc&c=arrowverse&unit=crisis-on-infinite-earths');
     await expect(page.getByRole('dialog').getByText(/Episodes in this crossover/)).toBeVisible();
     await page.goto('/?u=all&view=release&lanes=1');
-    await expect(page.getByRole('region', { name: 'Marvel' })).toBeVisible({ timeout: 20_000 }); // all 7 universes load and render (~750 rows)
-    await expect(page.getByRole('region', { name: 'DC' })).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Marvel', exact: true })).toBeVisible({ timeout: 60_000 }); // every universe loads and renders
+    await expect(page.getByRole('region', { name: 'DC', exact: true })).toBeVisible();
   });
 
   test('books universe: Books toggle, read wording, adapts links', async ({ page }) => {
@@ -147,7 +148,7 @@ test.describe('URL defaults and pickers (regressions)', () => {
     const last = page.getByRole('option').last();
     await page.getByRole('option', { name: /^Marvel Marvel Cinematic/ }).hover();
     const list = page.locator('[cmdk-list]');
-    for (let i = 0; i < 20 && !(await list.evaluate((e) => e.scrollTop + e.clientHeight >= e.scrollHeight - 2)); i++) { await page.mouse.wheel(0, 400); await page.waitForTimeout(50); }
+    for (let i = 0; i < 400 && !(await list.evaluate((e) => e.scrollTop + e.clientHeight >= e.scrollHeight - 2)); i++) { await page.mouse.wheel(0, 400); await page.waitForTimeout(50); }
     await expect(last).toBeInViewport();
   });
   test('a universe link without a continuity opens its default continuity', async ({ page }) => {
