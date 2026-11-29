@@ -33,47 +33,60 @@ const runSegments: any[] = t.units.find((x: any) => x.id === titleId)?.segments
 const lastChapter = Math.max(...t.units.flatMap((x: any) => (x.chapters ?? []).map((c: any) => c.n)), 0);
 if (!t.units.some((x: any) => x.id === titleId)) for (const s of runSegments) if (s.range.to === lastChapter) s.range.to = null;
 
-// In-universe: the story present per the continuity (One Piece: SBS vol. 113, 1541; pre-timeskip 1539). The timeskip
-// boundary is the first chapter of the first post-timeskip arc, from the cited arc list.
-const boundaryArc = 'return-to-sabaody-arc';
-const boundary = runSegments.find((s) => s.groupings.arc === boundaryArc);
-if (!boundary) throw new Error(`no ${boundaryArc} segment to place the timeskip`);
-const skip = boundary.range.from as number;
-const baseNote = template.in_universe.note.replace(/\s*Volumes are dated.*$/, '');
+// In-universe, from the volumes file:
+// - `boundary`: {arc, before, after, era, source}, e.g. One Piece. Volumes before the first chapter of `arc` get the
+//   year `before`, volumes after it get `after`, and a volume that straddles it gets the range.
+// - no boundary: each volume keeps the whole run's in-universe data (dated runs note that the range is the run's).
+const B = V.boundary ?? null;
+const baseNote = template.in_universe.note.replace(/\s*Volumes are dated.*$/, '').replace(/\s*\(The whole run's dates; volumes are not dated one by one\.\)$/, '');
+const boundary = B ? runSegments.find((s) => s.groupings.arc === B.arc) : null;
+if (B && !boundary) throw new Error(`no ${B.arc} segment to place the boundary`);
+const skip = boundary ? (boundary.range.from as number) : Infinity;
 const iu = (from: number, to: number, order: number) => {
+  if (!B) {
+    const t = template.in_universe;
+    return { ...structuredClone(t), note: t.start ? `${baseNote} (The whole run's dates; volumes are not dated one by one.)` : t.note, order_index: order, relative_to: null };
+  }
   const pre = to < skip, post = from >= skip;
-  const [a, b] = pre ? [1539, 1539] : post ? [1541, 1541] : [1539, 1541];
-  const label = a === b ? `${a} (Sea Circle)` : `${a}–${b} (Sea Circle)`;
+  const [a, b] = pre ? [B.before, B.before] : post ? [B.after, B.after] : [B.before, B.after];
+  const label = a === b ? `${a} (${B.era})` : `${a}–${b} (${B.era})`;
   return {
     start: { y: a }, end: { y: b }, label, precision: a === b ? 'year' : 'range', confidence: 'inferred',
-    note: `${baseNote} Volumes are dated by which side of the timeskip their chapters fall: the post-timeskip story starts with the ${boundary.label} at chapter ${skip} (One Piece Wiki, Story Arcs).`,
+    note: `${baseNote} Volumes are dated by which side of the boundary their chapters fall: ${boundary!.label} starts at chapter ${skip} (${B.source}).`,
     order_index: order, relative_to: null,
   };
 };
-const clip = (from: number, to: number, last = false) => runSegments
-  .filter((s) => s.range.from <= to && (s.range.to ?? Infinity) >= from)
-  .map((s) => ({ ...structuredClone(s), range: { kind: 'chapter', from: Math.max(s.range.from, from), to: last && s.range.to === null ? null : Math.min(s.range.to ?? to, to) } }));
-
+// A run segment belongs to a volume when one of the volume's chapters falls inside it; its range is clipped to the
+// volume's chapters in it (by membership, so side chapters numbered 88.5 or -108 never drag in unrelated arcs).
+const clip = (nums: number[], last = false) => runSegments.flatMap((s) => {
+  const inside = nums.filter((n) => n >= s.range.from && n <= (s.range.to ?? Infinity));
+  if (!inside.length) return [];
+  return [{ ...structuredClone(s), range: { kind: 'chapter', from: Math.min(...inside), to: last && s.range.to === null ? null : Math.max(...inside) } }];
+});
 const pad = (n: number) => String(n).padStart(3, '0');
 const units: any[] = V.volumes.map((v: any, i: number) => {
-  const from = v.chapters[0].n, to = v.chapters.at(-1).n;
+  const nums: number[] = v.chapters.map((c: any) => c.n);
+  const main = nums.filter((n) => Number.isInteger(n) && n > 0);
+  const from = main.length ? Math.min(...main) : null, to = main.length ? Math.max(...main) : null;
   return {
     ...structuredClone(template),
     id: `${titleId}-v${pad(v.n)}`,
-    label: `Volume ${v.n}: ${v.title}`,
+    label: v.title ? `Volume ${v.n}: ${v.title}` : `Volume ${v.n}`,
     episode_count: null, pages: null,
-    in_universe: iu(from, to, (i + 1) * 10),
-    release: { date: v.release_date, end_date: null, year: Number(v.release_date.slice(0, 4)), note: `Japanese release (Shueisha). Chapters ${from}–${to}.` },
+    in_universe: iu(from ?? 0, to ?? 0, (i + 1) * 10),
+    release: { date: v.release_date, end_date: null, year: Number(v.release_date.slice(0, 4)), note: `Japanese release${V.publisher ? ` (${V.publisher})` : ''}.${from !== null ? ` Chapters ${from}–${to}.` : ''}` },
     status: v.release_date <= today ? 'released' : 'upcoming',
     source_urls: [v.source_url],
     notes: '',
-    segments: clip(from, to),
+    segments: clip(nums),
     chapters: v.chapters.map((c: any) => ({ n: c.n, title: c.title })),
   };
 });
 const un = V.uncollected_chapters ?? [];
-if (un.length) {
-  const from = un[0].n, to = un.at(-1).n;
+if (un.length && !V.uncollected_first_month) console.log(`  ${un.length} uncollected chapter(s) left out: the source gives them no publication date`);
+if (un.length && V.uncollected_first_month) {
+  const nums: number[] = un.map((c: any) => c.n);
+  const from = Math.min(...nums), to = Math.max(...nums);
   units.push({
     ...structuredClone(template),
     id: `${titleId}-uncollected`,
@@ -84,12 +97,25 @@ if (un.length) {
     status: 'released',
     source_urls: [un[0].source_url],
     notes: '',
-    segments: clip(from, to, true),
+    segments: clip(nums, true),
     chapters: un.map((c: any) => ({ n: c.n, title: c.title })),
   });
 }
 for (const x of units) { delete x.segments_note; if (!x.segments.length) delete x.segments; }
 
+// Story order: the volumes take the run's place among the continuity's other units (on ties the other titles keep
+// precedence), then the continuity is renumbered; references to the old run id move to the first/last volume.
+const pos = Math.min(...t.units.map((u: any) => u.in_universe.order_index));
+const others = titles.filter((x) => x.continuity === t.continuity && x.id !== t.id).flatMap((x) => x.units)
+  .sort((a: any, b: any) => a.in_universe.order_index - b.in_universe.order_index);
+const at = others.findIndex((u: any) => u.in_universe.order_index > pos);
+const seq = at < 0 ? [...others, ...units] : [...others.slice(0, at), ...units, ...others.slice(at)];
+seq.forEach((u: any, i: number) => { u.in_universe.order_index = (i + 1) * 10; });
+for (const x of titles.flatMap((tt) => tt.units)) {
+  const r = x.in_universe.relative_to;
+  if (r?.after === titleId) r.after = units.at(-1).id;
+  if (r?.before === titleId) r.before = units[0].id;
+}
 const before = JSON.stringify(t.units);
 t.units = units;
 const ids = units.map((x) => x.id);

@@ -77,7 +77,16 @@ for (const vp of VIEWPORTS) {
         for (const v of existsSync(`data/${u}/maps.json`) ? [...VIEWS, 'maps'] : VIEWS) {
           await page.goto(`./?u=${u}${v === 'spine' ? '' : `&view=${v}`}`);
           await page.locator('main').waitFor();
-          if (v === 'maps') await page.getByTestId('map-credit').waitFor();
+          if (v === 'maps') {
+            // A universe can open on an embedded external atlas: check that state, then switch to its own maps.
+            await page.getByTestId('map-credit').or(page.getByTestId('embedded-atlas')).first().waitFor();
+            if (await page.getByTestId('embedded-atlas').count()) {
+              const e = await audit(page);
+              if (e.overflowX > 1) problems.push(`maps (embedded): page scrolls horizontally by ${e.overflowX}px`);
+              await page.getByRole('button', { name: 'Maps here' }).click();
+              await page.getByTestId('map-credit').waitFor();
+            }
+          }
           await page.waitForTimeout(150);
           const r = await audit(page);
           if (r.overflowX > 1) problems.push(`${v}: page scrolls horizontally by ${r.overflowX}px`);

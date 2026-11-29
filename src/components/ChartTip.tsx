@@ -1,7 +1,8 @@
 // Shared pieces for the SVG charts (dual-axis, connections, branch graph): the floating card, the row summary
 // inside it, point shapes, and the hover/pin behaviour (hover or focus shows the card; a click pins it until a
 // click outside it, a click on the same mark, or Esc).
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import type { Row } from '@/domain/model';
 import { Marker, markerColor, markerMeaning, markerShape } from '@/components/Marker';
 import { ConfidenceBadge } from '@/components/Badges';
@@ -50,19 +51,51 @@ export function usePinnedTip<T = ReactNode>() {
   };
 }
 
-/** Floating card positioned in % of the chart's viewBox, so it tracks the SVG at any width. Pinned cards take
- *  pointer events (their buttons work); previews don't (they never block the marks under them). */
+/** Floating card for a chart mark. An invisible anchor sits at the mark (in % of the chart's viewBox, so it tracks
+ *  the SVG at any width); the card itself renders on the page (portal, fixed position) next to the anchor and is
+ *  kept inside the window, so a chart's scroll container or small height can never clip or hide it. Pinned cards
+ *  take pointer events (their buttons work); previews don't (they never block the marks under them). */
 export function ChartTip({ x, y, w, h, children, pinned = false, cardRef }: {
   x: number; y: number; w: number; h: number; children: ReactNode; pinned?: boolean; cardRef?: React.Ref<HTMLDivElement>;
 }) {
-  const left = (x / w) * 100, top = (y / h) * 100;
-  const flipX = left > 60, flipY = top < 30;
+  const anchor = useRef<HTMLSpanElement>(null);
+  const card = useRef<HTMLDivElement | null>(null);
+  const [pos, setPos] = useState<{ left: number; top: number } | null>(null);
+  const place = useCallback(() => {
+    const a = anchor.current?.getBoundingClientRect(), c = card.current;
+    if (!a || !c) return;
+    const cw = c.offsetWidth, ch = c.offsetHeight, vw = window.innerWidth, vh = window.innerHeight, gap = 12, m = 8;
+    let left = a.left + gap;
+    if (left + cw > vw - m) left = a.left - gap - cw;
+    left = Math.max(m, Math.min(left, vw - cw - m));
+    let top = a.top - gap - ch;
+    if (top < m) top = a.top + gap;
+    top = Math.max(m, Math.min(top, vh - ch - m));
+    setPos((p) => (p && p.left === left && p.top === top ? p : { left, top }));
+  }, []);
+  useLayoutEffect(() => { place(); });
+  useEffect(() => {
+    window.addEventListener('scroll', place, true);
+    window.addEventListener('resize', place);
+    return () => { window.removeEventListener('scroll', place, true); window.removeEventListener('resize', place); };
+  }, [place]);
+  const setCard = (el: HTMLDivElement | null) => {
+    card.current = el;
+    if (typeof cardRef === 'function') cardRef(el);
+    else if (cardRef) (cardRef as React.MutableRefObject<HTMLDivElement | null>).current = el;
+  };
   return (
-    <div ref={cardRef} role={pinned ? 'dialog' : 'tooltip'} aria-label={pinned ? 'Details' : undefined}
-      className={`absolute z-20 w-72 max-w-[calc(100vw-2rem)] border border-border bg-popover p-3 text-popover-foreground shadow-lg ring-1 ring-foreground/10 ${pinned ? '' : 'pointer-events-none'}`}
-      style={{ left: `${left}%`, top: `${top}%`, transform: `translate(${flipX ? 'calc(-100% - 12px)' : '12px'}, ${flipY ? '12px' : 'calc(-100% - 12px)'})` }}>
-      {children}
-    </div>
+    <>
+      <span ref={anchor} aria-hidden className="pointer-events-none absolute size-0" style={{ left: `${(x / w) * 100}%`, top: `${(y / h) * 100}%` }} />
+      {createPortal(
+        <div ref={setCard} role={pinned ? 'dialog' : 'tooltip'} aria-label={pinned ? 'Details' : undefined} data-chart-tip
+          className={`fixed z-50 w-72 max-w-[calc(100vw-1rem)] border border-border bg-popover p-3 text-popover-foreground shadow-lg ring-1 ring-foreground/10 ${pinned ? '' : 'pointer-events-none'}`}
+          style={{ left: pos?.left ?? 0, top: pos?.top ?? 0, visibility: pos ? 'visible' : 'hidden' }}>
+          {children}
+        </div>,
+        document.body,
+      )}
+    </>
   );
 }
 

@@ -91,8 +91,9 @@ export const Universe = z.object({
   description: z.string().default(''),
   last_verified: isoDate.nullable(),
   /** Other atlases worth opening (shown in the Atlas with their credit), e.g. a fan-made interactive map. `embed`:
-   *  the site may be shown inside the Atlas in a frame (by the user's decision), loaded only when picked. */
-  atlas_links: z.array(z.object({ label: z.string().min(1), url, by: z.string().min(1), note: z.string().default(''), embed: z.boolean().optional() })).optional(),
+   *  the site may be shown inside the Atlas in a frame (by the user's decision), loaded only when picked, or, with
+   *  `open_first`, shown first when the Atlas opens. */
+  atlas_links: z.array(z.object({ label: z.string().min(1), url, by: z.string().min(1), note: z.string().default(''), embed: z.boolean().optional(), open_first: z.boolean().optional() })).optional(),
 });
 
 // ---------- Continuity ----------
@@ -183,8 +184,9 @@ export const Segment = z.object({
   label: z.string().min(1),
   range: z.object({
     kind: z.enum(['episode', 'chapter', 'issue']),
-    from: z.number().int().min(0),
-    to: z.number().int().min(0).nullable(), // null = still running
+    // As the source numbers them: side chapters can be decimal (88.5) or negative (Bleach's -108 … -97).
+    from: z.number(),
+    to: z.number().nullable(), // null = still running
   }),
   groupings: z.record(z.string(), slug),
   /** Anime-original material (not adapted from the source manga), as the cited source says. */
@@ -220,7 +222,7 @@ export const Unit = z.object({
   /** Arcs (or other sub-ranges) inside this unit, in order. Optional: absent = none. */
   segments: z.array(Segment).optional(),
   /** Print: the chapters this volume collects, in order, as the cited chapter list gives them. */
-  chapters: z.array(z.object({ n: z.number().int().min(0), title: z.string() })).optional(),
+  chapters: z.array(z.object({ n: z.number(), title: z.string() })).optional(), // n as the source numbers it (88.5, -17 …)
   platform_or_network: slug.nullable().default(null), // null = inherit
   /** Games (R-52): earliest release on each platform (registry: platforms), from the cited Wikipedia infobox revision. */
   platform_releases: z.array(z.object({ platform: slug, date: isoDate, region: z.string().nullable().default(null), source_url: url })).optional(), // absent = none

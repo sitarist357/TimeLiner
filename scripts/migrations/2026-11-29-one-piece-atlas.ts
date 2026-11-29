@@ -54,6 +54,7 @@ op.atlas_links = [{
   label: 'One Piece interactive world map', url: 'https://onepieceworldmap.com/index.html', by: 'Library of Ohara',
   note: 'A detailed fan-made map with island maps and lore, made by the Library of Ohara. Shown here from their site with credit; nothing from it is copied into TimeLiner.',
   embed: true,
+  open_first: true,
 }];
 write('data/universes.json', unis);
 console.log(`one-piece atlas: ${R.places.length} places, ${placeMaps.length} place maps, ${world.places.length} world pins`);

@@ -473,6 +473,9 @@ test.describe('maps', () => {
   test('atlas: place explorer opens a place card, its own map and back again; other atlases are linked', async ({ page }) => {
     await page.goto('/?u=one-piece&view=maps');
     await expect(page.getByTestId('atlas-links')).toContainText('Library of Ohara', { timeout: 90_000 });
+    // One Piece opens on the embedded Library of Ohara map, credited; "Maps here" switches to our own maps
+    await expect(page.getByTestId('embedded-atlas').locator('iframe')).toHaveAttribute('aria-label', /Library of Ohara/);
+    await page.getByRole('button', { name: 'Maps here' }).click();
     await page.getByRole('searchbox', { name: 'Find a place' }).fill('Arabasta');
     await page.locator('[data-gazetteer-place="arabasta-kingdom"]').click();
     const card = page.getByTestId('place-detail');
@@ -482,7 +485,7 @@ test.describe('maps', () => {
     await expect(page.locator('#map-heading')).toHaveText('Arabasta');
     await page.getByRole('button', { name: /^Back to / }).click();
     await expect(page.locator('#map-heading')).toHaveText('The four Blues and the Grand Line');
-    // their map is embedded only on request, with credit, and our maps come back
+    // and back to their map, then to ours again
     await expect(page.getByTestId('embedded-atlas')).toHaveCount(0);
     await page.getByRole('button', { name: /interactive world map \(by Library of Ohara\)/ }).click();
     const embed = page.getByTestId('embedded-atlas');
@@ -502,6 +505,28 @@ test.describe('maps', () => {
 
 const titlesIn = (page: import('@playwright/test').Page) => page.evaluate(() => [...document.querySelectorAll('[title], svg title')].filter((e) => !(e instanceof HTMLTitleElement)).map((e) => e.outerHTML.slice(0, 120)));
 const overflowOf = (page: import('@playwright/test').Page) => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+
+test('reading map: hover and click cards are fully visible inside the window (never clipped)', async ({ page }) => {
+  test.setTimeout(120_000);
+  await page.goto('/?u=one-piece&c=one-piece-manga');
+  const map = page.getByRole('group', { name: /Reading map of/ });
+  await map.waitFor({ timeout: 90_000 });
+  const marks = map.locator('[role="button"]');
+  for (const i of [0, 5]) {
+    await marks.nth(i).click();
+    const tip = page.locator('[data-chart-tip]');
+    await expect(tip).toBeVisible();
+    const box = (await tip.boundingBox())!;
+    const vp = page.viewportSize()!;
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.y).toBeGreaterThanOrEqual(0);
+    expect(box.x + box.width).toBeLessThanOrEqual(vp.width);
+    expect(box.y + box.height).toBeLessThanOrEqual(vp.height);
+    // nothing above the card at its centre: it is on top, not hidden behind the chart's scroll box
+    const top = await page.evaluate(([x, y]) => document.elementFromPoint(x!, y!)?.closest('[data-chart-tip]') !== null, [box.x + box.width / 2, box.y + box.height / 2]);
+    expect(top).toBe(true);
+  }
+});
 
 test('branch graph: marks show a summary on hover and a pinned card on click', async ({ page, isMobile }) => {
   await page.goto('/?u=marvel&view=continuities');

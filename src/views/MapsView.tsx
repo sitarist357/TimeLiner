@@ -92,7 +92,8 @@ export function MapsView({ universe }: { universe: string }) {
 
   useEffect(() => {
     let live = true;
-    setMaps(null); setMapId(null); setPlaceId(null); setGazId(null); setHistory([]); setExternal(null);
+    setMaps(null); setMapId(null); setPlaceId(null); setGazId(null); setHistory([]);
+    setExternal(ds.universes.find((u) => u.id === universe)?.atlas_links?.find((l) => l.embed && l.open_first)?.url ?? null);
     Promise.all([loadMaps(universe), loadPlaces(universe)]).then(([m, p]) => { if (live) { setMaps(m); setPlaces(p); } }, (e) => { if (live) setError(String(e)); });
     return () => { live = false; };
   }, [universe]);

@@ -44,12 +44,16 @@ for (const file of process.argv.slice(2)) {
     const x = units.get(uid);
     if (!x) throw new Error(`${file}: unknown unit ${uid}`);
     for (const [k, v] of Object.entries(g)) if (x.groupings[k] !== v) { x.groupings[k] = v; changes++; }
+    // a whole-unit value needs its scheme enabled on the unit's continuity
+    const cont = conts.find((c) => c.id === titles.find((tt) => tt.units.includes(x)).continuity);
+    for (const k of Object.keys(g)) if (cont && !cont.grouping_schemes.includes(k)) { cont.grouping_schemes.push(k); changes++; }
   }
   // Units split later (e.g. a manga run into volumes) are aliases now; their segments were carried over by the split.
   const aliased = new Set(Object.keys(existsSync(`data/${u.data_dir}/aliases.json`) ? read(`data/${u.data_dir}/aliases.json`) : {}));
   for (const [uid, segs] of Object.entries<any[]>(R.segments ?? {})) {
     if (aliased.has(uid)) continue;
-    const x = units.get(uid);
+    // a single-unit title's unit id is the title id: tolerate research that named it "<title>-s1"
+    const x = units.get(uid) ?? (uid.endsWith('-s1') ? units.get(uid.slice(0, -3)) : undefined);
     if (!x) throw new Error(`${file}: unknown unit ${uid}`);
     set(x, 'segments', segs.map((s) => ({
       label: plainWikitext(s.label),
