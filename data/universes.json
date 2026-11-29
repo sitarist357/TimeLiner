@@ -866,6 +866,109 @@
             "parent": null
           }
         ]
+      },
+      {
+        "id": "story-arc",
+        "label": "Story arc",
+        "parent_scheme": "doctor",
+        "values": [
+          {
+            "id": "key-to-time",
+            "label": "The Key to Time",
+            "order": 1,
+            "parent": "fourth-doctor"
+          },
+          {
+            "id": "trial-of-a-time-lord",
+            "label": "The Trial of a Time Lord",
+            "order": 2,
+            "parent": "sixth-doctor"
+          },
+          {
+            "id": "bad-wolf",
+            "label": "Bad Wolf",
+            "order": 3,
+            "parent": "ninth-doctor"
+          },
+          {
+            "id": "torchwood",
+            "label": "Torchwood",
+            "order": 4,
+            "parent": "tenth-doctor"
+          },
+          {
+            "id": "mr-saxon",
+            "label": "Mr Saxon",
+            "order": 5,
+            "parent": "tenth-doctor"
+          },
+          {
+            "id": "stolen-planets-medusa-cascade",
+            "label": "The stolen planets and the Medusa Cascade",
+            "order": 6,
+            "parent": "tenth-doctor"
+          },
+          {
+            "id": "cracks-in-time",
+            "label": "The cracks in time",
+            "order": 7,
+            "parent": "eleventh-doctor"
+          },
+          {
+            "id": "death-at-lake-silencio",
+            "label": "The Doctor's death at Lake Silencio",
+            "order": 8,
+            "parent": "eleventh-doctor"
+          },
+          {
+            "id": "impossible-girl",
+            "label": "The Impossible Girl",
+            "order": 9,
+            "parent": "eleventh-doctor"
+          },
+          {
+            "id": "missy-and-the-afterlife",
+            "label": "Missy and the Afterlife",
+            "order": 10,
+            "parent": "twelfth-doctor"
+          },
+          {
+            "id": "the-hybrid",
+            "label": "The Hybrid",
+            "order": 11,
+            "parent": "twelfth-doctor"
+          },
+          {
+            "id": "the-vault",
+            "label": "The Vault",
+            "order": 12,
+            "parent": "twelfth-doctor"
+          },
+          {
+            "id": "the-timeless-child",
+            "label": "The Timeless Child",
+            "order": 13,
+            "parent": "thirteenth-doctor"
+          },
+          {
+            "id": "the-flux",
+            "label": "The Flux",
+            "order": 14,
+            "parent": "thirteenth-doctor"
+          },
+          {
+            "id": "ruby-sundays-mystery",
+            "label": "Ruby Sunday's mystery",
+            "order": 15,
+            "parent": "fifteenth-doctor"
+          },
+          {
+            "id": "may-24th-2025",
+            "label": "May 24th 2025",
+            "order": 16,
+            "parent": "fifteenth-doctor"
+          }
+        ]
       }
     ],
     "data_dir": "doctor-who",
@@ -1360,7 +1463,33 @@
       "secondary": "#C0C7CF"
     },
     "default_continuity": "ultra-showa",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "era",
+        "label": "Era",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "showa",
+            "label": "Shōwa era",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "heisei",
+            "label": "Heisei era",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "reiwa",
+            "label": "Reiwa era",
+            "order": 3,
+            "parent": null
+          }
+        ]
+      }
+    ],
     "data_dir": "ultraman",
     "category": "Anime & tokusatsu",
     "description": "Tsuburaya's Ultraman TV series from Ultra Q (1966) on, with Shin Ultraman and Ultraman: Rising. Showa is one shared continuity; most later series stand alone.",
@@ -1377,7 +1506,33 @@
       "secondary": "#C62828"
     },
     "default_continuity": "kr-showa",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "era",
+        "label": "Era",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "showa",
+            "label": "Shōwa era",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "heisei",
+            "label": "Heisei era",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "reiwa",
+            "label": "Reiwa era",
+            "order": 3,
+            "parent": null
+          }
+        ]
+      }
+    ],
     "data_dir": "kamen-rider",
     "category": "Anime & tokusatsu",
     "description": "Every Kamen Rider TV series (Showa as one continuity; Heisei and Reiwa series mostly standalone), Shin Kamen Rider, Dragon Knight and Masked Rider.",
@@ -1394,7 +1549,57 @@
       "secondary": "#1E88E5"
     },
     "default_continuity": "pr-main",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "era",
+        "label": "Era",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "showa",
+            "label": "Shōwa era",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "heisei",
+            "label": "Heisei era",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "reiwa",
+            "label": "Reiwa era",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "saban",
+            "label": "Saban era (Power Rangers)",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "disney",
+            "label": "Disney era (Power Rangers)",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "new-saban",
+            "label": "New Saban era (Power Rangers)",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "hasbro",
+            "label": "Hasbro era (Power Rangers)",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      }
+    ],
     "data_dir": "super-sentai",
     "category": "Anime & tokusatsu",
     "description": "Every Super Sentai series (each its own universe) and Power Rangers from Mighty Morphin to Cosmic Fury as one continuity, plus the 1995 and 2017 films.",
@@ -1415,72 +1620,529 @@
       {
         "id": "arc",
         "label": "Arc",
-        "parent_scheme": null,
+        "parent_scheme": "part",
         "values": [
+          {
+            "id": "prologue-land-of-waves",
+            "label": "Prologue — Land of Waves",
+            "order": 1,
+            "parent": "part-i"
+          },
+          {
+            "id": "chunin-exams",
+            "label": "Chūnin Exams",
+            "order": 2,
+            "parent": "part-i"
+          },
+          {
+            "id": "konoha-crush",
+            "label": "Konoha Crush",
+            "order": 3,
+            "parent": "part-i"
+          },
+          {
+            "id": "search-for-tsunade",
+            "label": "Search for Tsunade",
+            "order": 4,
+            "parent": "part-i"
+          },
+          {
+            "id": "land-of-tea-escort-mission",
+            "label": "Land of Tea Escort Mission",
+            "order": 5,
+            "parent": "part-i"
+          },
+          {
+            "id": "sasuke-recovery-mission",
+            "label": "Sasuke Recovery Mission",
+            "order": 6,
+            "parent": "part-i"
+          },
+          {
+            "id": "land-of-rice-fields-investigation-mission",
+            "label": "Land of Rice Fields Investigation Mission",
+            "order": 7,
+            "parent": "part-i"
+          },
+          {
+            "id": "mizuki-tracking-mission",
+            "label": "Mizuki Tracking Mission",
+            "order": 8,
+            "parent": "part-i"
+          },
+          {
+            "id": "bikochu-search-mission",
+            "label": "Bikōchū Search Mission",
+            "order": 9,
+            "parent": "part-i"
+          },
+          {
+            "id": "kurosuki-family-removal-mission",
+            "label": "Kurosuki Family Removal Mission",
+            "order": 10,
+            "parent": "part-i"
+          },
+          {
+            "id": "gosunkugi-capture-mission",
+            "label": "Gosunkugi Capture Mission",
+            "order": 11,
+            "parent": "part-i"
+          },
+          {
+            "id": "cursed-warrior-extermination-mission",
+            "label": "Cursed Warrior Extermination Mission",
+            "order": 12,
+            "parent": "part-i"
+          },
+          {
+            "id": "kaima-capture-mission",
+            "label": "Kaima Capture Mission",
+            "order": 13,
+            "parent": "part-i"
+          },
+          {
+            "id": "buried-gold-excavation-mission",
+            "label": "Buried Gold Excavation Mission",
+            "order": 14,
+            "parent": "part-i"
+          },
+          {
+            "id": "star-guard-mission",
+            "label": "Star Guard Mission",
+            "order": 15,
+            "parent": "part-i"
+          },
+          {
+            "id": "peddlers-escort-mission",
+            "label": "Peddlers Escort Mission",
+            "order": 16,
+            "parent": "part-i"
+          },
+          {
+            "id": "third-great-beast-arc",
+            "label": "Third Great Beast Arc",
+            "order": 17,
+            "parent": "part-i"
+          },
+          {
+            "id": "konoha-plans-recapture-mission",
+            "label": "Konoha Plans Recapture Mission",
+            "order": 18,
+            "parent": "part-i"
+          },
+          {
+            "id": "yakumo-kurama-rescue-mission",
+            "label": "Yakumo Kurama Rescue Mission",
+            "order": 19,
+            "parent": "part-i"
+          },
+          {
+            "id": "gantetsu-escort-mission",
+            "label": "Gantetsu Escort Mission",
+            "order": 20,
+            "parent": "part-i"
+          },
+          {
+            "id": "menma-memory-search-mission",
+            "label": "Menma Memory Search Mission",
+            "order": 21,
+            "parent": "part-i"
+          },
+          {
+            "id": "sunagakure-support-mission",
+            "label": "Sunagakure Support Mission",
+            "order": 22,
+            "parent": "part-i"
+          },
+          {
+            "id": "kakashi-gaiden",
+            "label": "Kakashi Gaiden",
+            "order": 23,
+            "parent": "kakashi-gaiden"
+          },
           {
             "id": "kazekage-rescue-mission",
             "label": "Kazekage Rescue Mission",
-            "order": 1,
-            "parent": null
+            "order": 24,
+            "parent": "part-ii"
           },
           {
             "id": "tenchi-bridge-reconnaissance-mission",
             "label": "Tenchi Bridge Reconnaissance Mission",
-            "order": 2,
-            "parent": null
+            "order": 25,
+            "parent": "part-ii"
           },
           {
             "id": "twelve-guardian-ninja",
             "label": "Twelve Guardian Ninja",
-            "order": 3,
-            "parent": null
+            "order": 26,
+            "parent": "part-ii"
           },
           {
             "id": "akatsuki-suppression-mission",
             "label": "Akatsuki Suppression Mission",
-            "order": 4,
-            "parent": null
+            "order": 27,
+            "parent": "part-ii"
           },
           {
             "id": "three-tails-appearance",
             "label": "Three-Tails' Appearance",
-            "order": 5,
-            "parent": null
+            "order": 28,
+            "parent": "part-ii"
+          },
+          {
+            "id": "itachi-pursuit-mission",
+            "label": "Itachi Pursuit Mission",
+            "order": 29,
+            "parent": "part-ii"
+          },
+          {
+            "id": "tale-of-jiraiya-the-gallant",
+            "label": "Tale of Jiraiya the Gallant",
+            "order": 30,
+            "parent": "part-ii"
+          },
+          {
+            "id": "fated-battle-between-brothers",
+            "label": "Fated Battle Between Brothers",
+            "order": 31,
+            "parent": "part-ii"
           },
           {
             "id": "six-tails-unleashed",
             "label": "Six-Tails Unleashed",
-            "order": 6,
-            "parent": null
+            "order": 32,
+            "parent": "part-ii"
           },
           {
             "id": "pains-assault",
             "label": "Pain's Assault",
-            "order": 7,
-            "parent": null
+            "order": 33,
+            "parent": "part-ii"
           },
           {
             "id": "past-arc-locus-of-konoha",
             "label": "Past Arc: The Locus of Konoha",
-            "order": 8,
-            "parent": null
+            "order": 34,
+            "parent": "part-ii"
+          },
+          {
+            "id": "five-kage-summit",
+            "label": "Five Kage Summit",
+            "order": 35,
+            "parent": "part-ii"
+          },
+          {
+            "id": "fourth-shinobi-world-war-countdown",
+            "label": "Fourth Shinobi World War: Countdown",
+            "order": 36,
+            "parent": "part-ii"
           },
           {
             "id": "paradise-life-on-a-boat",
             "label": "Paradise Life on a Boat",
-            "order": 9,
-            "parent": null
+            "order": 37,
+            "parent": "part-ii"
+          },
+          {
+            "id": "fourth-shinobi-world-war-confrontation",
+            "label": "Fourth Shinobi World War: Confrontation",
+            "order": 38,
+            "parent": "part-ii"
+          },
+          {
+            "id": "power",
+            "label": "Power",
+            "order": 39,
+            "parent": "part-ii"
+          },
+          {
+            "id": "fourth-shinobi-world-war-climax",
+            "label": "Fourth Shinobi World War: Climax",
+            "order": 40,
+            "parent": "part-ii"
           },
           {
             "id": "kakashis-anbu-arc",
             "label": "Kakashi's Anbu Arc: The Shinobi That Lives in the Darkness",
-            "order": 10,
-            "parent": null
+            "order": 41,
+            "parent": "part-ii"
+          },
+          {
+            "id": "birth-of-the-ten-tails-jinchuriki",
+            "label": "Birth of the Ten-Tails' Jinchūriki",
+            "order": 42,
+            "parent": "part-ii"
           },
           {
             "id": "in-narutos-footsteps",
             "label": "In Naruto's Footsteps: The Friends' Paths",
-            "order": 11,
+            "order": 43,
+            "parent": "part-ii"
+          },
+          {
+            "id": "jiraiya-shinobi-handbook-the-tale-of-naruto-the-hero",
+            "label": "Jiraiya Shinobi Handbook: The Tale of Naruto the Hero",
+            "order": 44,
+            "parent": "part-ii"
+          },
+          {
+            "id": "itachi-shinden-book-light-and-darkness",
+            "label": "Itachi Shinden Book: Light and Darkness",
+            "order": 45,
+            "parent": "part-ii"
+          },
+          {
+            "id": "kaguya-otsutsuki-strikes",
+            "label": "Kaguya Ōtsutsuki Strikes",
+            "order": 46,
+            "parent": "part-ii"
+          },
+          {
+            "id": "childhood",
+            "label": "Childhood",
+            "order": 47,
+            "parent": "part-ii"
+          },
+          {
+            "id": "sasuke-shinden-book-of-sunrise",
+            "label": "Sasuke Shinden: Book of Sunrise",
+            "order": 48,
+            "parent": "blank-period"
+          },
+          {
+            "id": "shikamaru-hiden-a-cloud-drifting-in-silent-darkness",
+            "label": "Shikamaru Hiden: A Cloud Drifting in Silent Darkness",
+            "order": 49,
+            "parent": "blank-period"
+          },
+          {
+            "id": "konoha-hiden-the-perfect-day-for-a-wedding",
+            "label": "Konoha Hiden: The Perfect Day for a Wedding",
+            "order": 50,
+            "parent": "blank-period"
+          },
+          {
+            "id": "academy-entrance-arc",
+            "label": "Academy Entrance Arc",
+            "order": 51,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "sarada-uchiha-arc",
+            "label": "Sarada Uchiha Arc",
+            "order": 52,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "steam-ninja-scrolls-arc",
+            "label": "Steam Ninja Scrolls Arc",
+            "order": 53,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "school-trip-arc",
+            "label": "School Trip Arc",
+            "order": 54,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "graduation-exams-arc",
+            "label": "Graduation Exams Arc",
+            "order": 55,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "genin-mission-arc",
+            "label": "Genin Mission Arc",
+            "order": 56,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "byakuya-gang-arc",
+            "label": "Byakuya Gang Arc",
+            "order": 57,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "parent-and-child-day-arc",
+            "label": "Parent and Child Day Arc",
+            "order": 58,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "versus-momoshiki-arc",
+            "label": "Versus Momoshiki Arc",
+            "order": 59,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "chocho-arc",
+            "label": "Chōchō Arc",
+            "order": 60,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "mitsukis-disappearance-arc",
+            "label": "Mitsuki's Disappearance Arc",
+            "order": 61,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "jugo-arc",
+            "label": "Jūgo Arc",
+            "order": 62,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "konohamarus-love-arc",
+            "label": "Konohamaru's Love Arc",
+            "order": 63,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "one-tail-escort-arc",
+            "label": "One-Tail Escort Arc",
+            "order": 64,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "time-slip-arc",
+            "label": "Time Slip Arc",
+            "order": 65,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "mujina-bandits-arc",
+            "label": "Mujina Bandits Arc",
+            "order": 66,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "kara-actuation-arc",
+            "label": "Kara Actuation Arc",
+            "order": 67,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "sasuke-retsuden-arc",
+            "label": "Sasuke Retsuden Arc",
+            "order": 68,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "ao-arc",
+            "label": "Ao Arc",
+            "order": 69,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "kawaki-arc",
+            "label": "Kawaki Arc",
+            "order": 70,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "chunin-re-examination-arc",
+            "label": "Chūnin Re-Examination Arc",
+            "order": 71,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "great-sea-battle-of-kirigakure-arc",
+            "label": "Great Sea Battle of Kirigakure Arc",
+            "order": 72,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "kawaki-and-himawari-academy-arc",
+            "label": "Kawaki & Himawari Academy Arc",
+            "order": 73,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "labyrinth-game-arc",
+            "label": "Labyrinth Game Arc",
+            "order": 74,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "codes-assault-arc",
+            "label": "Code's Assault Arc",
+            "order": 75,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "omnipotence-arc",
+            "label": "Omnipotence Arc",
+            "order": 76,
+            "parent": "new-era-part-i"
+          },
+          {
+            "id": "borutos-return-arc",
+            "label": "Boruto's Return Arc",
+            "order": 77,
+            "parent": "new-era-part-ii"
+          },
+          {
+            "id": "matsuri-and-ryu-arc",
+            "label": "Matsuri and Ryū Arc",
+            "order": 78,
+            "parent": "new-era-part-ii"
+          },
+          {
+            "id": "mamushi-arc",
+            "label": "Mamushi Arc",
+            "order": 79,
+            "parent": "new-era-part-ii"
+          },
+          {
+            "id": "post-mamushi-arc",
+            "label": "Post Mamushi Arc",
+            "order": 80,
+            "parent": "new-era-part-ii"
+          }
+        ]
+      },
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-i",
+            "label": "Part I",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "kakashi-gaiden",
+            "label": "Kakashi Gaiden",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "part-ii",
+            "label": "Part II",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "blank-period",
+            "label": "Blank Period",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "new-era-part-i",
+            "label": "New Era: Part I",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "new-era-part-ii",
+            "label": "New Era: Part II",
+            "order": 6,
             "parent": null
           }
         ]
@@ -1573,6 +2235,307 @@
             "label": "Final Saga",
             "order": 11,
             "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "romance-dawn-arc",
+            "label": "Romance Dawn Arc",
+            "order": 1,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "orange-town-arc",
+            "label": "Orange Town Arc",
+            "order": 2,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "syrup-village-arc",
+            "label": "Syrup Village Arc",
+            "order": 3,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "baratie-arc",
+            "label": "Baratie Arc",
+            "order": 4,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "arlong-park-arc",
+            "label": "Arlong Park Arc",
+            "order": 5,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "loguetown-arc",
+            "label": "Loguetown Arc",
+            "order": 6,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "warship-island-arc",
+            "label": "Warship Island Arc",
+            "order": 7,
+            "parent": "east-blue-saga"
+          },
+          {
+            "id": "reverse-mountain-arc",
+            "label": "Reverse Mountain Arc",
+            "order": 8,
+            "parent": "arabasta-saga"
+          },
+          {
+            "id": "whisky-peak-arc",
+            "label": "Whisky Peak Arc",
+            "order": 9,
+            "parent": "arabasta-saga"
+          },
+          {
+            "id": "little-garden-arc",
+            "label": "Little Garden Arc",
+            "order": 10,
+            "parent": "arabasta-saga"
+          },
+          {
+            "id": "drum-island-arc",
+            "label": "Drum Island Arc",
+            "order": 11,
+            "parent": "arabasta-saga"
+          },
+          {
+            "id": "arabasta-arc",
+            "label": "Arabasta Arc",
+            "order": 12,
+            "parent": "arabasta-saga"
+          },
+          {
+            "id": "post-arabasta-arc",
+            "label": "Post-Arabasta Arc",
+            "order": 13,
+            "parent": "arabasta-saga"
+          },
+          {
+            "id": "goat-island-arc",
+            "label": "Goat Island Arc",
+            "order": 14,
+            "parent": "sky-island-saga"
+          },
+          {
+            "id": "ruluka-island-arc",
+            "label": "Ruluka Island Arc",
+            "order": 15,
+            "parent": "sky-island-saga"
+          },
+          {
+            "id": "jaya-arc",
+            "label": "Jaya Arc",
+            "order": 16,
+            "parent": "sky-island-saga"
+          },
+          {
+            "id": "skypiea-arc",
+            "label": "Skypiea Arc",
+            "order": 17,
+            "parent": "sky-island-saga"
+          },
+          {
+            "id": "g-8-arc",
+            "label": "G-8 Arc",
+            "order": 18,
+            "parent": "sky-island-saga"
+          },
+          {
+            "id": "long-ring-long-land-arc",
+            "label": "Long Ring Long Land Arc",
+            "order": 19,
+            "parent": "water-7-saga"
+          },
+          {
+            "id": "oceans-dream-arc",
+            "label": "Ocean's Dream Arc",
+            "order": 20,
+            "parent": "water-7-saga"
+          },
+          {
+            "id": "foxys-return-arc",
+            "label": "Foxy's Return Arc",
+            "order": 21,
+            "parent": "water-7-saga"
+          },
+          {
+            "id": "water-7-arc",
+            "label": "Water 7 Arc",
+            "order": 22,
+            "parent": "water-7-saga"
+          },
+          {
+            "id": "enies-lobby-arc",
+            "label": "Enies Lobby Arc",
+            "order": 23,
+            "parent": "water-7-saga"
+          },
+          {
+            "id": "post-enies-lobby-arc",
+            "label": "Post-Enies Lobby Arc",
+            "order": 24,
+            "parent": "water-7-saga"
+          },
+          {
+            "id": "ice-hunter-arc",
+            "label": "Ice Hunter Arc",
+            "order": 25,
+            "parent": "thriller-bark-saga"
+          },
+          {
+            "id": "thriller-bark-arc",
+            "label": "Thriller Bark Arc",
+            "order": 26,
+            "parent": "thriller-bark-saga"
+          },
+          {
+            "id": "spa-island-arc",
+            "label": "Spa Island Arc",
+            "order": 27,
+            "parent": "thriller-bark-saga"
+          },
+          {
+            "id": "sabaody-archipelago-arc",
+            "label": "Sabaody Archipelago Arc",
+            "order": 28,
+            "parent": "summit-war-saga"
+          },
+          {
+            "id": "amazon-lily-arc",
+            "label": "Amazon Lily Arc",
+            "order": 29,
+            "parent": "summit-war-saga"
+          },
+          {
+            "id": "impel-down-arc",
+            "label": "Impel Down Arc",
+            "order": 30,
+            "parent": "summit-war-saga"
+          },
+          {
+            "id": "little-east-blue-arc",
+            "label": "Little East Blue Arc",
+            "order": 31,
+            "parent": "summit-war-saga"
+          },
+          {
+            "id": "marineford-arc",
+            "label": "Marineford Arc",
+            "order": 32,
+            "parent": "summit-war-saga"
+          },
+          {
+            "id": "post-war-arc",
+            "label": "Post-War Arc",
+            "order": 33,
+            "parent": "summit-war-saga"
+          },
+          {
+            "id": "return-to-sabaody-arc",
+            "label": "Return to Sabaody Arc",
+            "order": 34,
+            "parent": "fish-man-island-saga"
+          },
+          {
+            "id": "fish-man-island-arc",
+            "label": "Fish-Man Island Arc",
+            "order": 35,
+            "parent": "fish-man-island-saga"
+          },
+          {
+            "id": "zs-ambition-arc",
+            "label": "Z's Ambition Arc",
+            "order": 36,
+            "parent": "dressrosa-saga"
+          },
+          {
+            "id": "punk-hazard-arc",
+            "label": "Punk Hazard Arc",
+            "order": 37,
+            "parent": "dressrosa-saga"
+          },
+          {
+            "id": "caesar-retrieval-arc",
+            "label": "Caesar Retrieval Arc",
+            "order": 38,
+            "parent": "dressrosa-saga"
+          },
+          {
+            "id": "dressrosa-arc",
+            "label": "Dressrosa Arc",
+            "order": 39,
+            "parent": "dressrosa-saga"
+          },
+          {
+            "id": "silver-mine-arc",
+            "label": "Silver Mine Arc",
+            "order": 40,
+            "parent": "whole-cake-island-saga"
+          },
+          {
+            "id": "zou-arc",
+            "label": "Zou Arc",
+            "order": 41,
+            "parent": "whole-cake-island-saga"
+          },
+          {
+            "id": "marine-rookie-arc",
+            "label": "Marine Rookie Arc",
+            "order": 42,
+            "parent": "whole-cake-island-saga"
+          },
+          {
+            "id": "whole-cake-island-arc",
+            "label": "Whole Cake Island Arc",
+            "order": 43,
+            "parent": "whole-cake-island-saga"
+          },
+          {
+            "id": "levely-arc",
+            "label": "Levely Arc",
+            "order": 44,
+            "parent": "whole-cake-island-saga"
+          },
+          {
+            "id": "wano-country-arc",
+            "label": "Wano Country Arc",
+            "order": 45,
+            "parent": "wano-country-saga"
+          },
+          {
+            "id": "cidre-guild-arc",
+            "label": "Cidre Guild Arc",
+            "order": 46,
+            "parent": "wano-country-saga"
+          },
+          {
+            "id": "utas-past-arc",
+            "label": "Uta's Past Arc",
+            "order": 47,
+            "parent": "wano-country-saga"
+          },
+          {
+            "id": "egghead-arc",
+            "label": "Egghead Arc",
+            "order": 48,
+            "parent": "final-saga"
+          },
+          {
+            "id": "elbaph-arc",
+            "label": "Elbaph Arc",
+            "order": 49,
+            "parent": "final-saga"
           }
         ]
       }
@@ -1791,7 +2754,352 @@
       "secondary": "#1565C0"
     },
     "default_continuity": "dragon-ball-main",
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Saga",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "goku-saga",
+            "label": "Goku Saga",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "red-ribbon-army-saga",
+            "label": "Red Ribbon Army Saga",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "piccolo-saga",
+            "label": "Piccolo Saga",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "saiyan-saga",
+            "label": "Saiyan Saga",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "frieza-saga",
+            "label": "Frieza Saga",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "cell-saga",
+            "label": "Cell Saga",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "buu-saga",
+            "label": "Buu Saga",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "daima-saga",
+            "label": "Daima Saga",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "gods-of-the-universe-saga",
+            "label": "Gods of the Universe Saga",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "zeno-saga",
+            "label": "Zeno Saga",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "universe-7-saga",
+            "label": "Universe 7 Saga",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "super-hero-saga",
+            "label": "Super Hero Saga",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "grand-tour-saga",
+            "label": "Grand Tour Saga",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "cracked-dragon-ball-saga",
+            "label": "Cracked Dragon Ball Saga",
+            "order": 14,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "emperor-pilaf-saga",
+            "label": "Emperor Pilaf Saga",
+            "order": 1,
+            "parent": "goku-saga"
+          },
+          {
+            "id": "tournament-saga",
+            "label": "Tournament Saga",
+            "order": 2,
+            "parent": "goku-saga"
+          },
+          {
+            "id": "red-ribbon-army-saga",
+            "label": "Red Ribbon Army Saga",
+            "order": 3,
+            "parent": "red-ribbon-army-saga"
+          },
+          {
+            "id": "general-blue-saga",
+            "label": "General Blue Saga",
+            "order": 4,
+            "parent": "red-ribbon-army-saga"
+          },
+          {
+            "id": "commander-red-saga",
+            "label": "Commander Red Saga",
+            "order": 5,
+            "parent": "red-ribbon-army-saga"
+          },
+          {
+            "id": "fortuneteller-baba-saga",
+            "label": "Fortuneteller Baba Saga",
+            "order": 6,
+            "parent": "red-ribbon-army-saga"
+          },
+          {
+            "id": "tien-shinhan-saga",
+            "label": "Tien Shinhan Saga",
+            "order": 7,
+            "parent": "piccolo-saga"
+          },
+          {
+            "id": "king-piccolo-saga",
+            "label": "King Piccolo Saga",
+            "order": 8,
+            "parent": "piccolo-saga"
+          },
+          {
+            "id": "piccolo-jr-saga",
+            "label": "Piccolo Jr. Saga",
+            "order": 9,
+            "parent": "piccolo-saga"
+          },
+          {
+            "id": "raditz-saga",
+            "label": "Raditz Saga",
+            "order": 10,
+            "parent": "saiyan-saga"
+          },
+          {
+            "id": "vegeta-saga",
+            "label": "Vegeta Saga",
+            "order": 11,
+            "parent": "saiyan-saga"
+          },
+          {
+            "id": "namek-saga",
+            "label": "Namek Saga",
+            "order": 12,
+            "parent": "frieza-saga"
+          },
+          {
+            "id": "captain-ginyu-saga",
+            "label": "Captain Ginyu Saga",
+            "order": 13,
+            "parent": "frieza-saga"
+          },
+          {
+            "id": "frieza-saga",
+            "label": "Frieza Saga",
+            "order": 14,
+            "parent": "frieza-saga"
+          },
+          {
+            "id": "garlic-jr-saga",
+            "label": "Garlic Jr. Saga",
+            "order": 15,
+            "parent": "frieza-saga"
+          },
+          {
+            "id": "trunks-saga",
+            "label": "Trunks Saga",
+            "order": 16,
+            "parent": "cell-saga"
+          },
+          {
+            "id": "androids-saga",
+            "label": "Androids Saga",
+            "order": 17,
+            "parent": "cell-saga"
+          },
+          {
+            "id": "imperfect-cell-saga",
+            "label": "Imperfect Cell Saga",
+            "order": 18,
+            "parent": "cell-saga"
+          },
+          {
+            "id": "perfect-cell-saga",
+            "label": "Perfect Cell Saga",
+            "order": 19,
+            "parent": "cell-saga"
+          },
+          {
+            "id": "cell-games-saga",
+            "label": "Cell Games Saga",
+            "order": 20,
+            "parent": "cell-saga"
+          },
+          {
+            "id": "other-world-saga",
+            "label": "Other World Saga",
+            "order": 21,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "great-saiyaman-saga",
+            "label": "Great Saiyaman Saga",
+            "order": 22,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "world-tournament-saga",
+            "label": "World Tournament Saga",
+            "order": 23,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "babidi-saga",
+            "label": "Babidi Saga",
+            "order": 24,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "majin-buu-saga",
+            "label": "Majin Buu Saga",
+            "order": 25,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "fusion-saga",
+            "label": "Fusion Saga",
+            "order": 26,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "kid-buu-saga",
+            "label": "Kid Buu Saga",
+            "order": 27,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "peaceful-world-saga",
+            "label": "Peaceful World Saga",
+            "order": 28,
+            "parent": "buu-saga"
+          },
+          {
+            "id": "god-of-destruction-beerus-saga",
+            "label": "God of Destruction Beerus Saga",
+            "order": 29,
+            "parent": "gods-of-the-universe-saga"
+          },
+          {
+            "id": "golden-frieza-saga",
+            "label": "Golden Frieza Saga",
+            "order": 30,
+            "parent": "gods-of-the-universe-saga"
+          },
+          {
+            "id": "universe-6-saga",
+            "label": "Universe 6 Saga",
+            "order": 31,
+            "parent": "zeno-saga"
+          },
+          {
+            "id": "copy-vegeta-saga",
+            "label": "Copy-Vegeta Saga",
+            "order": 32,
+            "parent": "zeno-saga"
+          },
+          {
+            "id": "future-trunks-saga",
+            "label": "\"Future\" Trunks Saga",
+            "order": 33,
+            "parent": "zeno-saga"
+          },
+          {
+            "id": "paradise-plant-saga",
+            "label": "Paradise Plant Saga",
+            "order": 34,
+            "parent": "zeno-saga"
+          },
+          {
+            "id": "universe-survival-saga",
+            "label": "Universe Survival Saga",
+            "order": 35,
+            "parent": "zeno-saga"
+          },
+          {
+            "id": "broly-saga",
+            "label": "Broly Saga",
+            "order": 36,
+            "parent": "universe-7-saga"
+          },
+          {
+            "id": "super-hero-saga",
+            "label": "Super Hero Saga",
+            "order": 37,
+            "parent": "super-hero-saga"
+          },
+          {
+            "id": "black-star-dragon-ball-saga",
+            "label": "Black Star Dragon Ball Saga",
+            "order": 38,
+            "parent": "grand-tour-saga"
+          },
+          {
+            "id": "baby-saga",
+            "label": "Baby Saga",
+            "order": 39,
+            "parent": "grand-tour-saga"
+          },
+          {
+            "id": "super-17-saga",
+            "label": "Super 17 Saga",
+            "order": 40,
+            "parent": "cracked-dragon-ball-saga"
+          },
+          {
+            "id": "shadow-dragon-saga",
+            "label": "Shadow Dragon Saga",
+            "order": 41,
+            "parent": "cracked-dragon-ball-saga"
+          }
+        ]
+      }
+    ],
     "data_dir": "dragon-ball",
     "category": "Anime & tokusatsu",
     "description": "Dragon Ball, Z, Super and Daima with the canon films on the Age calendar; GT, the re-edits, the non-canon films and Dragonball Evolution separately.",

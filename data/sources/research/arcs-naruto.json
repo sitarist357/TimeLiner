@@ -1,0 +1,2399 @@
+{
+ "universe": "naruto",
+ "schemes": [
+  {
+   "id": "part",
+   "label": "Part",
+   "parent_scheme": null,
+   "values": [
+    {
+     "id": "part-i",
+     "label": "Part I",
+     "order": 1,
+     "parent": null
+    },
+    {
+     "id": "kakashi-gaiden",
+     "label": "Kakashi Gaiden",
+     "order": 2,
+     "parent": null
+    },
+    {
+     "id": "part-ii",
+     "label": "Part II",
+     "order": 3,
+     "parent": null
+    },
+    {
+     "id": "blank-period",
+     "label": "Blank Period",
+     "order": 4,
+     "parent": null
+    },
+    {
+     "id": "new-era-part-i",
+     "label": "New Era: Part I",
+     "order": 5,
+     "parent": null
+    },
+    {
+     "id": "new-era-part-ii",
+     "label": "New Era: Part II",
+     "order": 6,
+     "parent": null
+    }
+   ]
+  },
+  {
+   "id": "arc",
+   "label": "Arc",
+   "parent_scheme": "part",
+   "values": [
+    {
+     "id": "prologue-land-of-waves",
+     "label": "Prologue — Land of Waves",
+     "order": 1,
+     "parent": "part-i"
+    },
+    {
+     "id": "chunin-exams",
+     "label": "Chūnin Exams",
+     "order": 2,
+     "parent": "part-i"
+    },
+    {
+     "id": "konoha-crush",
+     "label": "Konoha Crush",
+     "order": 3,
+     "parent": "part-i"
+    },
+    {
+     "id": "search-for-tsunade",
+     "label": "Search for Tsunade",
+     "order": 4,
+     "parent": "part-i"
+    },
+    {
+     "id": "land-of-tea-escort-mission",
+     "label": "Land of Tea Escort Mission",
+     "order": 5,
+     "parent": "part-i"
+    },
+    {
+     "id": "sasuke-recovery-mission",
+     "label": "Sasuke Recovery Mission",
+     "order": 6,
+     "parent": "part-i"
+    },
+    {
+     "id": "land-of-rice-fields-investigation-mission",
+     "label": "Land of Rice Fields Investigation Mission",
+     "order": 7,
+     "parent": "part-i"
+    },
+    {
+     "id": "mizuki-tracking-mission",
+     "label": "Mizuki Tracking Mission",
+     "order": 8,
+     "parent": "part-i"
+    },
+    {
+     "id": "bikochu-search-mission",
+     "label": "Bikōchū Search Mission",
+     "order": 9,
+     "parent": "part-i"
+    },
+    {
+     "id": "kurosuki-family-removal-mission",
+     "label": "Kurosuki Family Removal Mission",
+     "order": 10,
+     "parent": "part-i"
+    },
+    {
+     "id": "gosunkugi-capture-mission",
+     "label": "Gosunkugi Capture Mission",
+     "order": 11,
+     "parent": "part-i"
+    },
+    {
+     "id": "cursed-warrior-extermination-mission",
+     "label": "Cursed Warrior Extermination Mission",
+     "order": 12,
+     "parent": "part-i"
+    },
+    {
+     "id": "kaima-capture-mission",
+     "label": "Kaima Capture Mission",
+     "order": 13,
+     "parent": "part-i"
+    },
+    {
+     "id": "buried-gold-excavation-mission",
+     "label": "Buried Gold Excavation Mission",
+     "order": 14,
+     "parent": "part-i"
+    },
+    {
+     "id": "star-guard-mission",
+     "label": "Star Guard Mission",
+     "order": 15,
+     "parent": "part-i"
+    },
+    {
+     "id": "peddlers-escort-mission",
+     "label": "Peddlers Escort Mission",
+     "order": 16,
+     "parent": "part-i"
+    },
+    {
+     "id": "third-great-beast-arc",
+     "label": "Third Great Beast Arc",
+     "order": 17,
+     "parent": "part-i"
+    },
+    {
+     "id": "konoha-plans-recapture-mission",
+     "label": "Konoha Plans Recapture Mission",
+     "order": 18,
+     "parent": "part-i"
+    },
+    {
+     "id": "yakumo-kurama-rescue-mission",
+     "label": "Yakumo Kurama Rescue Mission",
+     "order": 19,
+     "parent": "part-i"
+    },
+    {
+     "id": "gantetsu-escort-mission",
+     "label": "Gantetsu Escort Mission",
+     "order": 20,
+     "parent": "part-i"
+    },
+    {
+     "id": "menma-memory-search-mission",
+     "label": "Menma Memory Search Mission",
+     "order": 21,
+     "parent": "part-i"
+    },
+    {
+     "id": "sunagakure-support-mission",
+     "label": "Sunagakure Support Mission",
+     "order": 22,
+     "parent": "part-i"
+    },
+    {
+     "id": "kakashi-gaiden",
+     "label": "Kakashi Gaiden",
+     "order": 23,
+     "parent": "kakashi-gaiden"
+    },
+    {
+     "id": "kazekage-rescue-mission",
+     "label": "Kazekage Rescue Mission",
+     "order": 24,
+     "parent": "part-ii"
+    },
+    {
+     "id": "tenchi-bridge-reconnaissance-mission",
+     "label": "Tenchi Bridge Reconnaissance Mission",
+     "order": 25,
+     "parent": "part-ii"
+    },
+    {
+     "id": "twelve-guardian-ninja",
+     "label": "Twelve Guardian Ninja",
+     "order": 26,
+     "parent": "part-ii"
+    },
+    {
+     "id": "akatsuki-suppression-mission",
+     "label": "Akatsuki Suppression Mission",
+     "order": 27,
+     "parent": "part-ii"
+    },
+    {
+     "id": "three-tails-appearance",
+     "label": "Three-Tails' Appearance",
+     "order": 28,
+     "parent": "part-ii"
+    },
+    {
+     "id": "itachi-pursuit-mission",
+     "label": "Itachi Pursuit Mission",
+     "order": 29,
+     "parent": "part-ii"
+    },
+    {
+     "id": "tale-of-jiraiya-the-gallant",
+     "label": "Tale of Jiraiya the Gallant",
+     "order": 30,
+     "parent": "part-ii"
+    },
+    {
+     "id": "fated-battle-between-brothers",
+     "label": "Fated Battle Between Brothers",
+     "order": 31,
+     "parent": "part-ii"
+    },
+    {
+     "id": "six-tails-unleashed",
+     "label": "Six-Tails Unleashed",
+     "order": 32,
+     "parent": "part-ii"
+    },
+    {
+     "id": "pains-assault",
+     "label": "Pain's Assault",
+     "order": 33,
+     "parent": "part-ii"
+    },
+    {
+     "id": "past-arc-locus-of-konoha",
+     "label": "Past Arc: The Locus of Konoha",
+     "order": 34,
+     "parent": "part-ii"
+    },
+    {
+     "id": "five-kage-summit",
+     "label": "Five Kage Summit",
+     "order": 35,
+     "parent": "part-ii"
+    },
+    {
+     "id": "fourth-shinobi-world-war-countdown",
+     "label": "Fourth Shinobi World War: Countdown",
+     "order": 36,
+     "parent": "part-ii"
+    },
+    {
+     "id": "paradise-life-on-a-boat",
+     "label": "Paradise Life on a Boat",
+     "order": 37,
+     "parent": "part-ii"
+    },
+    {
+     "id": "fourth-shinobi-world-war-confrontation",
+     "label": "Fourth Shinobi World War: Confrontation",
+     "order": 38,
+     "parent": "part-ii"
+    },
+    {
+     "id": "power",
+     "label": "Power",
+     "order": 39,
+     "parent": "part-ii"
+    },
+    {
+     "id": "fourth-shinobi-world-war-climax",
+     "label": "Fourth Shinobi World War: Climax",
+     "order": 40,
+     "parent": "part-ii"
+    },
+    {
+     "id": "kakashis-anbu-arc",
+     "label": "Kakashi's Anbu Arc: The Shinobi That Lives in the Darkness",
+     "order": 41,
+     "parent": "part-ii"
+    },
+    {
+     "id": "birth-of-the-ten-tails-jinchuriki",
+     "label": "Birth of the Ten-Tails' Jinchūriki",
+     "order": 42,
+     "parent": "part-ii"
+    },
+    {
+     "id": "in-narutos-footsteps",
+     "label": "In Naruto's Footsteps: The Friends' Paths",
+     "order": 43,
+     "parent": "part-ii"
+    },
+    {
+     "id": "jiraiya-shinobi-handbook-the-tale-of-naruto-the-hero",
+     "label": "Jiraiya Shinobi Handbook: The Tale of Naruto the Hero",
+     "order": 44,
+     "parent": "part-ii"
+    },
+    {
+     "id": "itachi-shinden-book-light-and-darkness",
+     "label": "Itachi Shinden Book: Light and Darkness",
+     "order": 45,
+     "parent": "part-ii"
+    },
+    {
+     "id": "kaguya-otsutsuki-strikes",
+     "label": "Kaguya Ōtsutsuki Strikes",
+     "order": 46,
+     "parent": "part-ii"
+    },
+    {
+     "id": "childhood",
+     "label": "Childhood",
+     "order": 47,
+     "parent": "part-ii"
+    },
+    {
+     "id": "sasuke-shinden-book-of-sunrise",
+     "label": "Sasuke Shinden: Book of Sunrise",
+     "order": 48,
+     "parent": "blank-period"
+    },
+    {
+     "id": "shikamaru-hiden-a-cloud-drifting-in-silent-darkness",
+     "label": "Shikamaru Hiden: A Cloud Drifting in Silent Darkness",
+     "order": 49,
+     "parent": "blank-period"
+    },
+    {
+     "id": "konoha-hiden-the-perfect-day-for-a-wedding",
+     "label": "Konoha Hiden: The Perfect Day for a Wedding",
+     "order": 50,
+     "parent": "blank-period"
+    },
+    {
+     "id": "academy-entrance-arc",
+     "label": "Academy Entrance Arc",
+     "order": 51,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "sarada-uchiha-arc",
+     "label": "Sarada Uchiha Arc",
+     "order": 52,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "steam-ninja-scrolls-arc",
+     "label": "Steam Ninja Scrolls Arc",
+     "order": 53,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "school-trip-arc",
+     "label": "School Trip Arc",
+     "order": 54,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "graduation-exams-arc",
+     "label": "Graduation Exams Arc",
+     "order": 55,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "genin-mission-arc",
+     "label": "Genin Mission Arc",
+     "order": 56,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "byakuya-gang-arc",
+     "label": "Byakuya Gang Arc",
+     "order": 57,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "parent-and-child-day-arc",
+     "label": "Parent and Child Day Arc",
+     "order": 58,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "versus-momoshiki-arc",
+     "label": "Versus Momoshiki Arc",
+     "order": 59,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "chocho-arc",
+     "label": "Chōchō Arc",
+     "order": 60,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "mitsukis-disappearance-arc",
+     "label": "Mitsuki's Disappearance Arc",
+     "order": 61,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "jugo-arc",
+     "label": "Jūgo Arc",
+     "order": 62,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "konohamarus-love-arc",
+     "label": "Konohamaru's Love Arc",
+     "order": 63,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "one-tail-escort-arc",
+     "label": "One-Tail Escort Arc",
+     "order": 64,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "time-slip-arc",
+     "label": "Time Slip Arc",
+     "order": 65,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "mujina-bandits-arc",
+     "label": "Mujina Bandits Arc",
+     "order": 66,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "kara-actuation-arc",
+     "label": "Kara Actuation Arc",
+     "order": 67,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "sasuke-retsuden-arc",
+     "label": "Sasuke Retsuden Arc",
+     "order": 68,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "ao-arc",
+     "label": "Ao Arc",
+     "order": 69,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "kawaki-arc",
+     "label": "Kawaki Arc",
+     "order": 70,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "chunin-re-examination-arc",
+     "label": "Chūnin Re-Examination Arc",
+     "order": 71,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "great-sea-battle-of-kirigakure-arc",
+     "label": "Great Sea Battle of Kirigakure Arc",
+     "order": 72,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "kawaki-and-himawari-academy-arc",
+     "label": "Kawaki & Himawari Academy Arc",
+     "order": 73,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "labyrinth-game-arc",
+     "label": "Labyrinth Game Arc",
+     "order": 74,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "codes-assault-arc",
+     "label": "Code's Assault Arc",
+     "order": 75,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "omnipotence-arc",
+     "label": "Omnipotence Arc",
+     "order": 76,
+     "parent": "new-era-part-i"
+    },
+    {
+     "id": "borutos-return-arc",
+     "label": "Boruto's Return Arc",
+     "order": 77,
+     "parent": "new-era-part-ii"
+    },
+    {
+     "id": "matsuri-and-ryu-arc",
+     "label": "Matsuri and Ryū Arc",
+     "order": 78,
+     "parent": "new-era-part-ii"
+    },
+    {
+     "id": "mamushi-arc",
+     "label": "Mamushi Arc",
+     "order": 79,
+     "parent": "new-era-part-ii"
+    },
+    {
+     "id": "post-mamushi-arc",
+     "label": "Post Mamushi Arc",
+     "order": 80,
+     "parent": "new-era-part-ii"
+    }
+   ]
+  }
+ ],
+ "continuity_schemes": {
+  "naruto-anime": [
+   "part",
+   "arc"
+  ],
+  "naruto-manga": [
+   "part",
+   "arc"
+  ]
+ },
+ "segments": {
+  "naruto-tv-s1": [
+   {
+    "label": "Prologue — Land of Waves",
+    "range": {
+     "kind": "episode",
+     "from": 1,
+     "to": 19
+    },
+    "groupings": {
+     "arc": "prologue-land-of-waves"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Prologue_%E2%80%94_Land_of_Waves?oldid=1450894",
+    "note": ""
+   },
+   {
+    "label": "Chūnin Exams",
+    "range": {
+     "kind": "episode",
+     "from": 20,
+     "to": 35
+    },
+    "groupings": {
+     "arc": "chunin-exams"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Ch%C5%ABnin_Exams_(Arc)?oldid=1454149",
+    "note": ""
+   }
+  ],
+  "naruto-tv-s2": [
+   {
+    "label": "Chūnin Exams",
+    "range": {
+     "kind": "episode",
+     "from": 36,
+     "to": 67
+    },
+    "groupings": {
+     "arc": "chunin-exams"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Ch%C5%ABnin_Exams_(Arc)?oldid=1454149",
+    "note": ""
+   },
+   {
+    "label": "Konoha Crush",
+    "range": {
+     "kind": "episode",
+     "from": 68,
+     "to": 80
+    },
+    "groupings": {
+     "arc": "konoha-crush"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Konoha_Crush_(Arc)?oldid=1463464",
+    "note": ""
+   },
+   {
+    "label": "Search for Tsunade",
+    "range": {
+     "kind": "episode",
+     "from": 81,
+     "to": 83
+    },
+    "groupings": {
+     "arc": "search-for-tsunade"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Search_for_Tsunade?oldid=1465610",
+    "note": ""
+   }
+  ],
+  "naruto-tv-s3": [
+   {
+    "label": "Search for Tsunade",
+    "range": {
+     "kind": "episode",
+     "from": 84,
+     "to": 100
+    },
+    "groupings": {
+     "arc": "search-for-tsunade"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Search_for_Tsunade?oldid=1465610",
+    "note": ""
+   },
+   {
+    "label": "Land of Tea Escort Mission",
+    "range": {
+     "kind": "episode",
+     "from": 102,
+     "to": 106
+    },
+    "groupings": {
+     "arc": "land-of-tea-escort-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Land_of_Tea_Escort_Mission?oldid=1322534",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Sasuke Recovery Mission",
+    "range": {
+     "kind": "episode",
+     "from": 107,
+     "to": 131
+    },
+    "groupings": {
+     "arc": "sasuke-recovery-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Sasuke_Recovery_Mission?oldid=1458704",
+    "note": ""
+   }
+  ],
+  "naruto-tv-s4": [
+   {
+    "label": "Sasuke Recovery Mission",
+    "range": {
+     "kind": "episode",
+     "from": 132,
+     "to": 135
+    },
+    "groupings": {
+     "arc": "sasuke-recovery-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Sasuke_Recovery_Mission?oldid=1458704",
+    "note": ""
+   },
+   {
+    "label": "Land of Rice Fields Investigation Mission",
+    "range": {
+     "kind": "episode",
+     "from": 136,
+     "to": 141
+    },
+    "groupings": {
+     "arc": "land-of-rice-fields-investigation-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Land_of_Rice_Fields_Investigation_Mission?oldid=1022379",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Mizuki Tracking Mission",
+    "range": {
+     "kind": "episode",
+     "from": 142,
+     "to": 147
+    },
+    "groupings": {
+     "arc": "mizuki-tracking-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Mizuki_Tracking_Mission?oldid=1295646",
+    "note": "Arc page: \"an anime-only arc\"."
+   },
+   {
+    "label": "Bikōchū Search Mission",
+    "range": {
+     "kind": "episode",
+     "from": 148,
+     "to": 151
+    },
+    "groupings": {
+     "arc": "bikochu-search-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Bik%C5%8Dch%C5%AB_Search_Mission?oldid=1441313",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Kurosuki Family Removal Mission",
+    "range": {
+     "kind": "episode",
+     "from": 152,
+     "to": 157
+    },
+    "groupings": {
+     "arc": "kurosuki-family-removal-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Kurosuki_Family_Removal_Mission?oldid=1415761",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Gosunkugi Capture Mission",
+    "range": {
+     "kind": "episode",
+     "from": 159,
+     "to": 160
+    },
+    "groupings": {
+     "arc": "gosunkugi-capture-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Gosunkugi_Capture_Mission?oldid=1038321",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Cursed Warrior Extermination Mission",
+    "range": {
+     "kind": "episode",
+     "from": 162,
+     "to": 167
+    },
+    "groupings": {
+     "arc": "cursed-warrior-extermination-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Cursed_Warrior_Extermination_Mission?oldid=1381538",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Kaima Capture Mission",
+    "range": {
+     "kind": "episode",
+     "from": 169,
+     "to": 173
+    },
+    "groupings": {
+     "arc": "kaima-capture-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Kaima_Capture_Mission?oldid=1389706",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Buried Gold Excavation Mission",
+    "range": {
+     "kind": "episode",
+     "from": 175,
+     "to": 176
+    },
+    "groupings": {
+     "arc": "buried-gold-excavation-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Buried_Gold_Excavation_Mission?oldid=1440314",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Star Guard Mission",
+    "range": {
+     "kind": "episode",
+     "from": 178,
+     "to": 179
+    },
+    "groupings": {
+     "arc": "star-guard-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Star_Guard_Mission?oldid=1453887",
+    "note": "Arc page: \"an anime-exclusive arc\"."
+   }
+  ],
+  "naruto-tv-s5": [
+   {
+    "label": "Star Guard Mission",
+    "range": {
+     "kind": "episode",
+     "from": 180,
+     "to": 183
+    },
+    "groupings": {
+     "arc": "star-guard-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Star_Guard_Mission?oldid=1453887",
+    "note": "Arc page: \"an anime-exclusive arc\"."
+   },
+   {
+    "label": "Peddlers Escort Mission",
+    "range": {
+     "kind": "episode",
+     "from": 187,
+     "to": 191
+    },
+    "groupings": {
+     "arc": "peddlers-escort-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Peddlers_Escort_Mission?oldid=1453870",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Third Great Beast Arc",
+    "range": {
+     "kind": "episode",
+     "from": 195,
+     "to": 196
+    },
+    "groupings": {
+     "arc": "third-great-beast-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Third_Great_Beast_Arc?oldid=1239888",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Konoha Plans Recapture Mission",
+    "range": {
+     "kind": "episode",
+     "from": 197,
+     "to": 201
+    },
+    "groupings": {
+     "arc": "konoha-plans-recapture-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Konoha_Plans_Recapture_Mission?oldid=1356385",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Yakumo Kurama Rescue Mission",
+    "range": {
+     "kind": "episode",
+     "from": 203,
+     "to": 207
+    },
+    "groupings": {
+     "arc": "yakumo-kurama-rescue-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Yakumo_Kurama_Rescue_Mission?oldid=1453885",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Gantetsu Escort Mission",
+    "range": {
+     "kind": "episode",
+     "from": 209,
+     "to": 212
+    },
+    "groupings": {
+     "arc": "gantetsu-escort-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Gantetsu_Escort_Mission?oldid=1365497",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Menma Memory Search Mission",
+    "range": {
+     "kind": "episode",
+     "from": 213,
+     "to": 215
+    },
+    "groupings": {
+     "arc": "menma-memory-search-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Menma_Memory_Search_Mission?oldid=1022362",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Sunagakure Support Mission",
+    "range": {
+     "kind": "episode",
+     "from": 216,
+     "to": 220
+    },
+    "groupings": {
+     "arc": "sunagakure-support-mission"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Sunagakure_Support_Mission?oldid=1368072",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "naruto-shippuden-s1": [
+   {
+    "label": "Kazekage Rescue Mission",
+    "range": {
+     "kind": "episode",
+     "from": 1,
+     "to": 32
+    },
+    "groupings": {
+     "arc": "kazekage-rescue-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kazekage_Rescue_Mission?oldid=1421639",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s2": [
+   {
+    "label": "Tenchi Bridge Reconnaissance Mission",
+    "range": {
+     "kind": "episode",
+     "from": 33,
+     "to": 53
+    },
+    "groupings": {
+     "arc": "tenchi-bridge-reconnaissance-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Tenchi_Bridge_Reconnaissance_Mission?oldid=1448539",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s3": [
+   {
+    "label": "Twelve Guardian Ninja",
+    "range": {
+     "kind": "episode",
+     "from": 54,
+     "to": 71
+    },
+    "groupings": {
+     "arc": "twelve-guardian-ninja"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Twelve_Guardian_Ninja_(Arc)?oldid=1368068",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "naruto-shippuden-s4": [
+   {
+    "label": "Akatsuki Suppression Mission",
+    "range": {
+     "kind": "episode",
+     "from": 72,
+     "to": 88
+    },
+    "groupings": {
+     "arc": "akatsuki-suppression-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Akatsuki_Suppression_Mission?oldid=1458749",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s5": [
+   {
+    "label": "Three-Tails' Appearance",
+    "range": {
+     "kind": "episode",
+     "from": 89,
+     "to": 112
+    },
+    "groupings": {
+     "arc": "three-tails-appearance"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Three-Tails'_Appearance?oldid=1431210",
+    "note": "Arc page trivia: \"the longest anime-only arc in the series\"."
+   }
+  ],
+  "naruto-shippuden-s6": [
+   {
+    "label": "Itachi Pursuit Mission",
+    "range": {
+     "kind": "episode",
+     "from": 113,
+     "to": 118
+    },
+    "groupings": {
+     "arc": "itachi-pursuit-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Itachi_Pursuit_Mission?oldid=1455468",
+    "note": ""
+   },
+   {
+    "label": "Kakashi Gaiden",
+    "range": {
+     "kind": "episode",
+     "from": 119,
+     "to": 120
+    },
+    "groupings": {
+     "arc": "kakashi-gaiden"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kakashi_Gaiden?oldid=1457483",
+    "note": "Chapters 239-244 from the chapter citations on the arc page (between Sasuke Recovery Mission, ch. 238, and Kazekage Rescue Mission, ch. 245); adapted as Shippuden episodes 119-120."
+   },
+   {
+    "label": "Itachi Pursuit Mission",
+    "range": {
+     "kind": "episode",
+     "from": 121,
+     "to": 126
+    },
+    "groupings": {
+     "arc": "itachi-pursuit-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Itachi_Pursuit_Mission?oldid=1455468",
+    "note": ""
+   },
+   {
+    "label": "Tale of Jiraiya the Gallant",
+    "range": {
+     "kind": "episode",
+     "from": 127,
+     "to": 133
+    },
+    "groupings": {
+     "arc": "tale-of-jiraiya-the-gallant"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Tale_of_Jiraiya_the_Gallant?oldid=1426635",
+    "note": ""
+   },
+   {
+    "label": "Fated Battle Between Brothers",
+    "range": {
+     "kind": "episode",
+     "from": 134,
+     "to": 143
+    },
+    "groupings": {
+     "arc": "fated-battle-between-brothers"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fated_Battle_Between_Brothers?oldid=1450899",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s7": [
+   {
+    "label": "Six-Tails Unleashed",
+    "range": {
+     "kind": "episode",
+     "from": 144,
+     "to": 151
+    },
+    "groupings": {
+     "arc": "six-tails-unleashed"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Six-Tails_Unleashed?oldid=1426142",
+    "note": "Arc page calls it \"a past filler arc\"."
+   }
+  ],
+  "naruto-shippuden-s8": [
+   {
+    "label": "Pain's Assault",
+    "range": {
+     "kind": "episode",
+     "from": 152,
+     "to": 169
+    },
+    "groupings": {
+     "arc": "pains-assault"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Pain's_Assault_(Arc)?oldid=1464479",
+    "note": "Arc page: episodes 152-169 and 172-175, with two stand-alone episodes in between."
+   },
+   {
+    "label": "Pain's Assault",
+    "range": {
+     "kind": "episode",
+     "from": 172,
+     "to": 175
+    },
+    "groupings": {
+     "arc": "pains-assault"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Pain's_Assault_(Arc)?oldid=1464479",
+    "note": "Arc page: episodes 152-169 and 172-175, with two stand-alone episodes in between."
+   }
+  ],
+  "naruto-shippuden-s9": [
+   {
+    "label": "Past Arc: The Locus of Konoha",
+    "range": {
+     "kind": "episode",
+     "from": 176,
+     "to": 196
+    },
+    "groupings": {
+     "arc": "past-arc-locus-of-konoha"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Past_Arc:_The_Locus_of_Konoha?oldid=1389267",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "naruto-shippuden-s10": [
+   {
+    "label": "Five Kage Summit",
+    "range": {
+     "kind": "episode",
+     "from": 197,
+     "to": 214
+    },
+    "groupings": {
+     "arc": "five-kage-summit"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Five_Kage_Summit_(Arc)?oldid=1392925",
+    "note": ""
+   },
+   {
+    "label": "Fourth Shinobi World War: Countdown",
+    "range": {
+     "kind": "episode",
+     "from": 215,
+     "to": 221
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-countdown"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Countdown?oldid=1440301",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s11": [
+   {
+    "label": "Fourth Shinobi World War: Countdown",
+    "range": {
+     "kind": "episode",
+     "from": 222,
+     "to": 222
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-countdown"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Countdown?oldid=1440301",
+    "note": ""
+   },
+   {
+    "label": "Paradise Life on a Boat",
+    "range": {
+     "kind": "episode",
+     "from": 223,
+     "to": 242
+    },
+    "groupings": {
+     "arc": "paradise-life-on-a-boat"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Paradise_Life_on_a_Boat?oldid=1421235",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "naruto-shippuden-s12": [
+   {
+    "label": "Fourth Shinobi World War: Countdown",
+    "range": {
+     "kind": "episode",
+     "from": 243,
+     "to": 256
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-countdown"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Countdown?oldid=1440301",
+    "note": ""
+   },
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "episode",
+     "from": 261,
+     "to": 270
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   },
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "episode",
+     "from": 272,
+     "to": 275
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   }
+  ],
+  "naruto-shippuden-s13": [
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "episode",
+     "from": 276,
+     "to": 289
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   },
+   {
+    "label": "Power",
+    "range": {
+     "kind": "episode",
+     "from": 290,
+     "to": 295
+    },
+    "groupings": {
+     "arc": "power"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Power_(Arc)?oldid=1466146",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "naruto-shippuden-s14": [
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "episode",
+     "from": 296,
+     "to": 310
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   },
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "episode",
+     "from": 312,
+     "to": 320
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   }
+  ],
+  "naruto-shippuden-s15": [
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "episode",
+     "from": 321,
+     "to": 321
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   },
+   {
+    "label": "Fourth Shinobi World War: Climax",
+    "range": {
+     "kind": "episode",
+     "from": 322,
+     "to": 348
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-climax"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Climax?oldid=1463641",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s16": [
+   {
+    "label": "Kakashi's Anbu Arc: The Shinobi That Lives in the Darkness",
+    "range": {
+     "kind": "episode",
+     "from": 349,
+     "to": 361
+    },
+    "groupings": {
+     "arc": "kakashis-anbu-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Kakashi's_Anbu_Arc:_The_Shinobi_That_Lives_in_the_Darkness?oldid=1440347",
+    "note": "Arc page calls it \"this filler arc\"."
+   }
+  ],
+  "naruto-shippuden-s17": [
+   {
+    "label": "Fourth Shinobi World War: Climax",
+    "range": {
+     "kind": "episode",
+     "from": 362,
+     "to": 372
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-climax"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Climax?oldid=1463641",
+    "note": ""
+   }
+  ],
+  "naruto-shippuden-s18": [
+   {
+    "label": "Fourth Shinobi World War: Climax",
+    "range": {
+     "kind": "episode",
+     "from": 373,
+     "to": 375
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-climax"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Climax?oldid=1463641",
+    "note": ""
+   },
+   {
+    "label": "Birth of the Ten-Tails' Jinchūriki",
+    "range": {
+     "kind": "episode",
+     "from": 378,
+     "to": 388
+    },
+    "groupings": {
+     "arc": "birth-of-the-ten-tails-jinchuriki"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Birth_of_the_Ten-Tails'_Jinch%C5%ABriki?oldid=1454810",
+    "note": "Arc page is more specific than the Plot of Naruto table (378-393, 414-431): 389-390 and 422-423 are stand-alone episodes."
+   },
+   {
+    "label": "Birth of the Ten-Tails' Jinchūriki",
+    "range": {
+     "kind": "episode",
+     "from": 391,
+     "to": 393
+    },
+    "groupings": {
+     "arc": "birth-of-the-ten-tails-jinchuriki"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Birth_of_the_Ten-Tails'_Jinch%C5%ABriki?oldid=1454810",
+    "note": "Arc page is more specific than the Plot of Naruto table (378-393, 414-431): 389-390 and 422-423 are stand-alone episodes."
+   }
+  ],
+  "naruto-shippuden-s19": [
+   {
+    "label": "In Naruto's Footsteps: The Friends' Paths",
+    "range": {
+     "kind": "episode",
+     "from": 394,
+     "to": 413
+    },
+    "groupings": {
+     "arc": "in-narutos-footsteps"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/In_Naruto's_Footsteps:_The_Friends'_Paths?oldid=1443910",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "naruto-shippuden-s20": [
+   {
+    "label": "Birth of the Ten-Tails' Jinchūriki",
+    "range": {
+     "kind": "episode",
+     "from": 414,
+     "to": 421
+    },
+    "groupings": {
+     "arc": "birth-of-the-ten-tails-jinchuriki"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Birth_of_the_Ten-Tails'_Jinch%C5%ABriki?oldid=1454810",
+    "note": "Arc page is more specific than the Plot of Naruto table (378-393, 414-431): 389-390 and 422-423 are stand-alone episodes."
+   },
+   {
+    "label": "Birth of the Ten-Tails' Jinchūriki",
+    "range": {
+     "kind": "episode",
+     "from": 424,
+     "to": 431
+    },
+    "groupings": {
+     "arc": "birth-of-the-ten-tails-jinchuriki"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Birth_of_the_Ten-Tails'_Jinch%C5%ABriki?oldid=1454810",
+    "note": "Arc page is more specific than the Plot of Naruto table (378-393, 414-431): 389-390 and 422-423 are stand-alone episodes."
+   },
+   {
+    "label": "Jiraiya Shinobi Handbook: The Tale of Naruto the Hero",
+    "range": {
+     "kind": "episode",
+     "from": 432,
+     "to": 450
+    },
+    "groupings": {
+     "arc": "jiraiya-shinobi-handbook-the-tale-of-naruto-the-hero"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Jiraiya_Shinobi_Handbook:_The_Tale_of_Naruto_the_Hero?oldid=1415931",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Itachi Shinden Book: Light and Darkness",
+    "range": {
+     "kind": "episode",
+     "from": 451,
+     "to": 457
+    },
+    "groupings": {
+     "arc": "itachi-shinden-book-light-and-darkness"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Itachi_Shinden_Book:_Light_and_Darkness?oldid=1466058",
+    "note": "Arc page: episodes 451 to the first part of 458, and \"Other than the name, the arc has little in common with the novels.\" Episode 458 is given to Kaguya Otsutsuki Strikes here to avoid overlap. Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Kaguya Ōtsutsuki Strikes",
+    "range": {
+     "kind": "episode",
+     "from": 458,
+     "to": 458
+    },
+    "groupings": {
+     "arc": "kaguya-otsutsuki-strikes"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kaguya_%C5%8Ctsutsuki_Strikes?oldid=1455473",
+    "note": "Arc page: episodes 451, 455, 458-468 and 470-479. 451 and 455 are mostly Itachi Shinden episodes, so this segment starts at 458 (shared with Itachi Shinden). Episode 469 is stand-alone."
+   }
+  ],
+  "naruto-shippuden-s21": [
+   {
+    "label": "Kaguya Ōtsutsuki Strikes",
+    "range": {
+     "kind": "episode",
+     "from": 459,
+     "to": 468
+    },
+    "groupings": {
+     "arc": "kaguya-otsutsuki-strikes"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kaguya_%C5%8Ctsutsuki_Strikes?oldid=1455473",
+    "note": "Arc page: episodes 451, 455, 458-468 and 470-479. 451 and 455 are mostly Itachi Shinden episodes, so this segment starts at 458 (shared with Itachi Shinden). Episode 469 is stand-alone."
+   },
+   {
+    "label": "Kaguya Ōtsutsuki Strikes",
+    "range": {
+     "kind": "episode",
+     "from": 470,
+     "to": 479
+    },
+    "groupings": {
+     "arc": "kaguya-otsutsuki-strikes"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kaguya_%C5%8Ctsutsuki_Strikes?oldid=1455473",
+    "note": "Arc page: episodes 451, 455, 458-468 and 470-479. 451 and 455 are mostly Itachi Shinden episodes, so this segment starts at 458 (shared with Itachi Shinden). Episode 469 is stand-alone."
+   }
+  ],
+  "naruto-shippuden-s22": [
+   {
+    "label": "Childhood",
+    "range": {
+     "kind": "episode",
+     "from": 480,
+     "to": 483
+    },
+    "groupings": {
+     "arc": "childhood"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Childhood?oldid=1438524",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Sasuke Shinden: Book of Sunrise",
+    "range": {
+     "kind": "episode",
+     "from": 484,
+     "to": 488
+    },
+    "groupings": {
+     "arc": "sasuke-shinden-book-of-sunrise"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Sasuke_Shinden:_Book_of_Sunrise_(Arc)?oldid=1458000",
+    "note": "Anime adaptation of the Sasuke Shinden: Book of Sunrise novel (no manga chapters); not flagged as filler."
+   },
+   {
+    "label": "Shikamaru Hiden: A Cloud Drifting in Silent Darkness",
+    "range": {
+     "kind": "episode",
+     "from": 489,
+     "to": 493
+    },
+    "groupings": {
+     "arc": "shikamaru-hiden-a-cloud-drifting-in-silent-darkness"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Shikamaru_Hiden:_A_Cloud_Drifting_in_Silent_Darkness_(Arc)?oldid=1451517",
+    "note": "Anime adaptation of the Shikamaru Hiden novel (no manga chapters); not flagged as filler."
+   },
+   {
+    "label": "Konoha Hiden: The Perfect Day for a Wedding",
+    "range": {
+     "kind": "episode",
+     "from": 494,
+     "to": 500
+    },
+    "groupings": {
+     "arc": "konoha-hiden-the-perfect-day-for-a-wedding"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Konoha_Hiden:_The_Perfect_Day_for_a_Wedding_(Arc)?oldid=1434730",
+    "note": "Anime adaptation of the Konoha Hiden novel (no manga chapters); not flagged as filler."
+   }
+  ],
+  "boruto-tv-s1": [
+   {
+    "label": "Academy Entrance Arc",
+    "range": {
+     "kind": "episode",
+     "from": 1,
+     "to": 15
+    },
+    "groupings": {
+     "arc": "academy-entrance-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Academy_Entrance_Arc?oldid=1436513",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Sarada Uchiha Arc",
+    "range": {
+     "kind": "episode",
+     "from": 19,
+     "to": 24
+    },
+    "groupings": {
+     "arc": "sarada-uchiha-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Naruto_Gaiden:_The_Seventh_Hokage_and_the_Scarlet_Spring?oldid=1437803",
+    "note": "Anime adaptation of the Naruto Gaiden mini-series (chapters 701-710 per Plot of Naruto, outside the 700-chapter manga unit); not flagged as filler."
+   },
+   {
+    "label": "School Trip Arc",
+    "range": {
+     "kind": "episode",
+     "from": 25,
+     "to": 32
+    },
+    "groupings": {
+     "arc": "school-trip-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/School_Trip_Arc?oldid=1456263",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Graduation Exams Arc",
+    "range": {
+     "kind": "episode",
+     "from": 34,
+     "to": 37
+    },
+    "groupings": {
+     "arc": "graduation-exams-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Graduation_Exams_Arc?oldid=1436232",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Genin Mission Arc",
+    "range": {
+     "kind": "episode",
+     "from": 40,
+     "to": 42
+    },
+    "groupings": {
+     "arc": "genin-mission-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Genin_Mission_Arc?oldid=1429596",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Byakuya Gang Arc",
+    "range": {
+     "kind": "episode",
+     "from": 43,
+     "to": 47
+    },
+    "groupings": {
+     "arc": "byakuya-gang-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Byakuya_Gang_Arc?oldid=1305030",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Versus Momoshiki Arc",
+    "range": {
+     "kind": "episode",
+     "from": 51,
+     "to": 52
+    },
+    "groupings": {
+     "arc": "versus-momoshiki-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Versus_Momoshiki_Arc?oldid=1420245",
+    "note": ""
+   }
+  ],
+  "boruto-tv-s2": [
+   {
+    "label": "Versus Momoshiki Arc",
+    "range": {
+     "kind": "episode",
+     "from": 53,
+     "to": 66
+    },
+    "groupings": {
+     "arc": "versus-momoshiki-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Versus_Momoshiki_Arc?oldid=1420245",
+    "note": ""
+   },
+   {
+    "label": "Chōchō Arc",
+    "range": {
+     "kind": "episode",
+     "from": 67,
+     "to": 69
+    },
+    "groupings": {
+     "arc": "chocho-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Ch%C5%8Dch%C5%8D_Arc?oldid=1385158",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Mitsuki's Disappearance Arc",
+    "range": {
+     "kind": "episode",
+     "from": 71,
+     "to": 92
+    },
+    "groupings": {
+     "arc": "mitsukis-disappearance-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Mitsuki's_Disappearance_Arc?oldid=1447031",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Parent and Child Day Arc",
+    "range": {
+     "kind": "episode",
+     "from": 93,
+     "to": 95
+    },
+    "groupings": {
+     "arc": "parent-and-child-day-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Parent_and_Child_Day_Arc?oldid=1397433",
+    "note": "Anime adaptation of the Naruto Shinden: Parent and Child Day novel (no manga chapters); not flagged as filler. Story order per Plot of Naruto, though it airs later."
+   },
+   {
+    "label": "Jūgo Arc",
+    "range": {
+     "kind": "episode",
+     "from": 98,
+     "to": 103
+    },
+    "groupings": {
+     "arc": "jugo-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/J%C5%ABgo_Arc?oldid=1463918",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "boruto-tv-s3": [
+   {
+    "label": "Steam Ninja Scrolls Arc",
+    "range": {
+     "kind": "episode",
+     "from": 106,
+     "to": 111
+    },
+    "groupings": {
+     "arc": "steam-ninja-scrolls-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Steam_Ninja_Scrolls_Arc?oldid=1417847",
+    "note": "Anime adaptation of the Konoha Shinden: Steam Ninja Scrolls novel (no manga chapters); not flagged as filler. Story order per Plot of Naruto, though it airs later."
+   },
+   {
+    "label": "Konohamaru's Love Arc",
+    "range": {
+     "kind": "episode",
+     "from": 116,
+     "to": 119
+    },
+    "groupings": {
+     "arc": "konohamarus-love-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Konohamaru's_Love_Arc?oldid=1385166",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "One-Tail Escort Arc",
+    "range": {
+     "kind": "episode",
+     "from": 120,
+     "to": 126
+    },
+    "groupings": {
+     "arc": "one-tail-escort-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/One-Tail_Escort_Arc?oldid=1436231",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Time Slip Arc",
+    "range": {
+     "kind": "episode",
+     "from": 128,
+     "to": 136
+    },
+    "groupings": {
+     "arc": "time-slip-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Time_Slip_Arc?oldid=1414858",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Mujina Bandits Arc",
+    "range": {
+     "kind": "episode",
+     "from": 141,
+     "to": 151
+    },
+    "groupings": {
+     "arc": "mujina-bandits-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Mujina_Bandits_Arc?oldid=1420466",
+    "note": ""
+   }
+  ],
+  "boruto-tv-s4": [
+   {
+    "label": "Kara Actuation Arc",
+    "range": {
+     "kind": "episode",
+     "from": 157,
+     "to": 175
+    },
+    "groupings": {
+     "arc": "kara-actuation-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Kara_Actuation_Arc?oldid=1437167",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Ao Arc",
+    "range": {
+     "kind": "episode",
+     "from": 178,
+     "to": 187
+    },
+    "groupings": {
+     "arc": "ao-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Ao_Arc?oldid=1407603",
+    "note": ""
+   },
+   {
+    "label": "Kawaki Arc",
+    "range": {
+     "kind": "episode",
+     "from": 188,
+     "to": 208
+    },
+    "groupings": {
+     "arc": "kawaki-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kawaki_Arc?oldid=1437924",
+    "note": "The anime splits it into Kawaki Arc: Kara Clash (188-205) and Kawaki Arc: Otsutsuki Awakening (206-220)."
+   }
+  ],
+  "boruto-tv-s5": [
+   {
+    "label": "Kawaki Arc",
+    "range": {
+     "kind": "episode",
+     "from": 209,
+     "to": 220
+    },
+    "groupings": {
+     "arc": "kawaki-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kawaki_Arc?oldid=1437924",
+    "note": "The anime splits it into Kawaki Arc: Kara Clash (188-205) and Kawaki Arc: Otsutsuki Awakening (206-220)."
+   },
+   {
+    "label": "Chūnin Re-Examination Arc",
+    "range": {
+     "kind": "episode",
+     "from": 221,
+     "to": 230
+    },
+    "groupings": {
+     "arc": "chunin-re-examination-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Ch%C5%ABnin_Re-Examination_Arc?oldid=1440798",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Great Sea Battle of Kirigakure Arc",
+    "range": {
+     "kind": "episode",
+     "from": 233,
+     "to": 255
+    },
+    "groupings": {
+     "arc": "great-sea-battle-of-kirigakure-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Great_Sea_Battle_of_Kirigakure_Arc?oldid=1456892",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   }
+  ],
+  "boruto-tv-s6": [
+   {
+    "label": "Kawaki & Himawari Academy Arc",
+    "range": {
+     "kind": "episode",
+     "from": 261,
+     "to": 273
+    },
+    "groupings": {
+     "arc": "kawaki-and-himawari-academy-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Kawaki_%26_Himawari_Academy_Arc?oldid=1455060",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Labyrinth Game Arc",
+    "range": {
+     "kind": "episode",
+     "from": 274,
+     "to": 281
+    },
+    "groupings": {
+     "arc": "labyrinth-game-arc"
+    },
+    "filler": true,
+    "source_url": "https://naruto.fandom.com/wiki/Labyrinth_Game_Arc?oldid=1467951",
+    "note": "Plot of Naruto lists no manga chapters for this arc (anime-only)."
+   },
+   {
+    "label": "Sasuke Retsuden Arc",
+    "range": {
+     "kind": "episode",
+     "from": 282,
+     "to": 286
+    },
+    "groupings": {
+     "arc": "sasuke-retsuden-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Sasuke_Retsuden_Arc?oldid=1445051",
+    "note": "Anime adaptation of the Sasuke Retsuden novel (no manga chapters); not flagged as filler. Story order per Plot of Naruto, though it airs later."
+   },
+   {
+    "label": "Code's Assault Arc",
+    "range": {
+     "kind": "episode",
+     "from": 287,
+     "to": 293
+    },
+    "groupings": {
+     "arc": "codes-assault-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Code's_Assault_Arc?oldid=1437021",
+    "note": ""
+   }
+  ],
+  "naruto-manga": [
+   {
+    "label": "Prologue — Land of Waves",
+    "range": {
+     "kind": "chapter",
+     "from": 1,
+     "to": 33
+    },
+    "groupings": {
+     "arc": "prologue-land-of-waves"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Prologue_%E2%80%94_Land_of_Waves?oldid=1450894",
+    "note": ""
+   },
+   {
+    "label": "Chūnin Exams",
+    "range": {
+     "kind": "chapter",
+     "from": 34,
+     "to": 115
+    },
+    "groupings": {
+     "arc": "chunin-exams"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Ch%C5%ABnin_Exams_(Arc)?oldid=1454149",
+    "note": ""
+   },
+   {
+    "label": "Konoha Crush",
+    "range": {
+     "kind": "chapter",
+     "from": 116,
+     "to": 138
+    },
+    "groupings": {
+     "arc": "konoha-crush"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Konoha_Crush_(Arc)?oldid=1463464",
+    "note": ""
+   },
+   {
+    "label": "Search for Tsunade",
+    "range": {
+     "kind": "chapter",
+     "from": 139,
+     "to": 171
+    },
+    "groupings": {
+     "arc": "search-for-tsunade"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Search_for_Tsunade?oldid=1465610",
+    "note": ""
+   },
+   {
+    "label": "Sasuke Recovery Mission",
+    "range": {
+     "kind": "chapter",
+     "from": 172,
+     "to": 238
+    },
+    "groupings": {
+     "arc": "sasuke-recovery-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Sasuke_Recovery_Mission?oldid=1458704",
+    "note": ""
+   },
+   {
+    "label": "Kakashi Gaiden",
+    "range": {
+     "kind": "chapter",
+     "from": 239,
+     "to": 244
+    },
+    "groupings": {
+     "arc": "kakashi-gaiden"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kakashi_Gaiden?oldid=1457483",
+    "note": "Chapters 239-244 from the chapter citations on the arc page (between Sasuke Recovery Mission, ch. 238, and Kazekage Rescue Mission, ch. 245); adapted as Shippuden episodes 119-120."
+   },
+   {
+    "label": "Kazekage Rescue Mission",
+    "range": {
+     "kind": "chapter",
+     "from": 245,
+     "to": 281
+    },
+    "groupings": {
+     "arc": "kazekage-rescue-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kazekage_Rescue_Mission?oldid=1421639",
+    "note": ""
+   },
+   {
+    "label": "Tenchi Bridge Reconnaissance Mission",
+    "range": {
+     "kind": "chapter",
+     "from": 282,
+     "to": 310
+    },
+    "groupings": {
+     "arc": "tenchi-bridge-reconnaissance-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Tenchi_Bridge_Reconnaissance_Mission?oldid=1448539",
+    "note": ""
+   },
+   {
+    "label": "Akatsuki Suppression Mission",
+    "range": {
+     "kind": "chapter",
+     "from": 311,
+     "to": 342
+    },
+    "groupings": {
+     "arc": "akatsuki-suppression-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Akatsuki_Suppression_Mission?oldid=1458749",
+    "note": ""
+   },
+   {
+    "label": "Itachi Pursuit Mission",
+    "range": {
+     "kind": "chapter",
+     "from": 343,
+     "to": 367
+    },
+    "groupings": {
+     "arc": "itachi-pursuit-mission"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Itachi_Pursuit_Mission?oldid=1455468",
+    "note": ""
+   },
+   {
+    "label": "Tale of Jiraiya the Gallant",
+    "range": {
+     "kind": "chapter",
+     "from": 368,
+     "to": 383
+    },
+    "groupings": {
+     "arc": "tale-of-jiraiya-the-gallant"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Tale_of_Jiraiya_the_Gallant?oldid=1426635",
+    "note": ""
+   },
+   {
+    "label": "Fated Battle Between Brothers",
+    "range": {
+     "kind": "chapter",
+     "from": 384,
+     "to": 412
+    },
+    "groupings": {
+     "arc": "fated-battle-between-brothers"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fated_Battle_Between_Brothers?oldid=1450899",
+    "note": ""
+   },
+   {
+    "label": "Pain's Assault",
+    "range": {
+     "kind": "chapter",
+     "from": 413,
+     "to": 453
+    },
+    "groupings": {
+     "arc": "pains-assault"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Pain's_Assault_(Arc)?oldid=1464479",
+    "note": "Arc page: episodes 152-169 and 172-175, with two stand-alone episodes in between."
+   },
+   {
+    "label": "Five Kage Summit",
+    "range": {
+     "kind": "chapter",
+     "from": 454,
+     "to": 483
+    },
+    "groupings": {
+     "arc": "five-kage-summit"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Five_Kage_Summit_(Arc)?oldid=1392925",
+    "note": ""
+   },
+   {
+    "label": "Fourth Shinobi World War: Countdown",
+    "range": {
+     "kind": "chapter",
+     "from": 484,
+     "to": 515
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-countdown"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Countdown?oldid=1440301",
+    "note": ""
+   },
+   {
+    "label": "Fourth Shinobi World War: Confrontation",
+    "range": {
+     "kind": "chapter",
+     "from": 516,
+     "to": 559
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-confrontation"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Confrontation?oldid=1467778",
+    "note": "Arc page is more specific than the Plot of Naruto table (261-289, 296-321): episodes 271 and 311 are stand-alone."
+   },
+   {
+    "label": "Fourth Shinobi World War: Climax",
+    "range": {
+     "kind": "chapter",
+     "from": 560,
+     "to": 639
+    },
+    "groupings": {
+     "arc": "fourth-shinobi-world-war-climax"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Fourth_Shinobi_World_War:_Climax?oldid=1463641",
+    "note": ""
+   },
+   {
+    "label": "Birth of the Ten-Tails' Jinchūriki",
+    "range": {
+     "kind": "chapter",
+     "from": 640,
+     "to": 677
+    },
+    "groupings": {
+     "arc": "birth-of-the-ten-tails-jinchuriki"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Birth_of_the_Ten-Tails'_Jinch%C5%ABriki?oldid=1454810",
+    "note": "Arc page is more specific than the Plot of Naruto table (378-393, 414-431): 389-390 and 422-423 are stand-alone episodes."
+   },
+   {
+    "label": "Kaguya Ōtsutsuki Strikes",
+    "range": {
+     "kind": "chapter",
+     "from": 678,
+     "to": 699
+    },
+    "groupings": {
+     "arc": "kaguya-otsutsuki-strikes"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kaguya_%C5%8Ctsutsuki_Strikes?oldid=1455473",
+    "note": "Arc page: episodes 451, 455, 458-468 and 470-479. 451 and 455 are mostly Itachi Shinden episodes, so this segment starts at 458 (shared with Itachi Shinden). Episode 469 is stand-alone."
+   }
+  ],
+  "boruto-manga-part1": [
+   {
+    "label": "Versus Momoshiki Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 1,
+     "to": 10
+    },
+    "groupings": {
+     "arc": "versus-momoshiki-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Versus_Momoshiki_Arc?oldid=1420245",
+    "note": ""
+   },
+   {
+    "label": "Mujina Bandits Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 11,
+     "to": 15
+    },
+    "groupings": {
+     "arc": "mujina-bandits-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Mujina_Bandits_Arc?oldid=1420466",
+    "note": ""
+   },
+   {
+    "label": "Ao Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 16,
+     "to": 23
+    },
+    "groupings": {
+     "arc": "ao-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Ao_Arc?oldid=1407603",
+    "note": ""
+   },
+   {
+    "label": "Kawaki Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 24,
+     "to": 55
+    },
+    "groupings": {
+     "arc": "kawaki-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Kawaki_Arc?oldid=1437924",
+    "note": "The anime splits it into Kawaki Arc: Kara Clash (188-205) and Kawaki Arc: Otsutsuki Awakening (206-220)."
+   },
+   {
+    "label": "Code's Assault Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 56,
+     "to": 67
+    },
+    "groupings": {
+     "arc": "codes-assault-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Code's_Assault_Arc?oldid=1437021",
+    "note": ""
+   },
+   {
+    "label": "Omnipotence Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 68,
+     "to": 80
+    },
+    "groupings": {
+     "arc": "omnipotence-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Omnipotence_Arc?oldid=1439969",
+    "note": ""
+   }
+  ],
+  "boruto-manga-part2": [
+   {
+    "label": "Boruto's Return Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 1,
+     "to": 15
+    },
+    "groupings": {
+     "arc": "borutos-return-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Boruto's_Return_Arc?oldid=1464144",
+    "note": ""
+   },
+   {
+    "label": "Matsuri and Ryū Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 16,
+     "to": 25
+    },
+    "groupings": {
+     "arc": "matsuri-and-ryu-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Matsuri_and_Ry%C5%AB_Arc?oldid=1460378",
+    "note": ""
+   },
+   {
+    "label": "Mamushi Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 26,
+     "to": 34
+    },
+    "groupings": {
+     "arc": "mamushi-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Mamushi_Arc?oldid=1465122",
+    "note": ""
+   },
+   {
+    "label": "Post Mamushi Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 35,
+     "to": null
+    },
+    "groupings": {
+     "arc": "post-mamushi-arc"
+    },
+    "filler": false,
+    "source_url": "https://naruto.fandom.com/wiki/Post_Mamushi_Arc?oldid=1465121",
+    "note": "Arc page: \"covers from chapter 35 to the current\"."
+   }
+  ]
+ },
+ "unit_groupings": {
+  "the-last-naruto-the-movie": {
+   "part": "blank-period"
+  }
+ },
+ "replace_unit_groupings": [
+  "arc"
+ ],
+ "not_found": {
+  "stand-alone episodes": "Episodes outside any arc on Narutopedia are left without a segment. Naruto: 101, 158, 161, 168, 174, 177, 184-186, 192-194, 202, 208. Shippuden: 170-171, 257-260, 271, 311, 376-377, 389-390, 422-423, 469. Boruto: 16-18, 33, 38-39, 48-50, 70, 96-97, 104-105, 112-115, 127, 137-140, 152-156, 176-177, 231-232, 256-260. Some arc pages name one- or two-episode \"missions\" in these gaps (e.g. Academy Student Lead Mission, Daimyo Heir Escort Mission, Akamaru Monitoring Mission), but they are not in Category:Arcs or the Plot of Naruto tables, so they were not added.",
+  "naruto-manga chapter 700": "Chapter 700 is the epilogue (Kaguya Otsutsuki Strikes page) and belongs to no arc, so it has no segment.",
+  "films": "Boruto: Naruto the Movie is not in the Plot of Naruto tables (its story is the Versus Momoshiki Arc), so it has no part value. The Last is listed under Blank Period and gets unit_groupings part = blank-period.",
+  "blank-period novels without episodes": "Kakashi Hiden, Sakura Hiden, Gaara Hiden and Akatsuki Hiden (Blank Period), and the Boruto-era Shinden/Retsuden novels with no episodes, are novels, not units, so they were not added as arcs.",
+  "naruto-gaiden chapters": "Sarada Uchiha Arc chapters 701-710 are Naruto Gaiden, which is outside both manga units, so there is no chapter segment."
+ },
+ "summary": "Adds a top \"part\" scheme (6 values from Plot of Naruto: Part I, Kakashi Gaiden, Part II, Blank Period, New Era: Part I and New Era: Part II) and an \"arc\" scheme with 80 arcs. The arc list is Category:Arcs plus the Sarada Uchiha Arc, with the 6 existing arc ids kept wherever they appear. There are 126 segments: 107 episode segments on 33 season units, 19 chapter segments on naruto-manga (1-699), 6 on boruto-manga-part1 (1-80) and 4 on boruto-manga-part2 (35 onwards is still running). 45 segments are filler. Every season episode_count adds up to the wiki totals (220, 500 and 293), so there are no mismatches. Arcs that span a season are split at the boundary, for example Countdown at 221/222. Judgement calls: (1) An arc is filler when Plot of Naruto gives it no manga chapters, unless the arc page calls it an adaptation of a novel or Gaiden (Hiden/Shinden arcs, Steam Ninja Scrolls, Parent and Child Day, Sasuke Retsuden, Sarada Uchiha). Itachi Shinden stays filler because its page says it has little in common with the novels. (2) Kakashi Gaiden is its own part, matching its top-level section on the Plot page. (3) Where an arc page is more specific than the Plot table (Confrontation, Birth of the Ten-Tails Jinchuriki, Pain's Assault, Kaguya), the arc page is used. Episode 458 goes to Kaguya, not Itachi Shinden, to avoid overlap. (4) Arc order follows the Plot of Naruto tables, so a few Boruto novel adaptations sort before their airing position."
+}

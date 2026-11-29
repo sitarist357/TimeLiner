@@ -29,7 +29,8 @@
       }
     ],
     "grouping_schemes": [
-      "saga"
+      "saga",
+      "arc"
     ],
     "alt_orders": [],
     "description": "Toei's 1999 TV anime, ordered by story/airing (seasons = Wikipedia story arcs, anime-original arcs where they air), plus the five films the brief treats as canon/semi-canon (Strong World, Z, Gold, Stampede, Red), each placed next to its TV tie-in arc. Wikipedia does NOT call these films canon (see film notes), so their placement is \"disputed\". No numbered years exist in the story. Wikipedia: \"| auxA5 = TV Original … With the release of films ten, twelve, thirteen, and fourteen, tie-in story arcs of the TV series were aired concurrently.\"",
@@ -72,7 +73,10 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
     "alt_orders": [],
     "description": "Eiichiro Oda's manga, the source text. Separate from the anime (which has anime-original arcs) and from the films (Oda \"does not connect the films to his manga\"). Wikipedia: \"He stated that he does not connect the films to his manga, as doing so would make outside material effectively obligatory\"",
     "source_urls": [

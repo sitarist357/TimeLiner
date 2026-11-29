@@ -147,3 +147,5 @@
 ## Open follow-ups
 - [ ] Re-check Avengers: Doomsday + Born Again S3 placement after release (Doomsday: 2026-12-18)
 - [x] Windows: run vitest from `C:\` (documented in README/CLAUDE.md)
+- [x] Story arcs as segments (R-75): One Piece anime + manga, Naruto/Boruto, Dragon Ball; eras for Kamen Rider, Super Sentai, Ultraman; Doctor Who story arcs
+- [ ] Maybe later: per-arc watched state; a "hide filler" toggle (filler is per segment, units are seasons)

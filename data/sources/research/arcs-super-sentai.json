@@ -1,0 +1,505 @@
+{
+ "universe": "super-sentai",
+ "schemes": [
+  {
+   "id": "era",
+   "label": "Era",
+   "parent_scheme": null,
+   "values": [
+    {
+     "id": "showa",
+     "label": "Shōwa era",
+     "order": 1,
+     "parent": null
+    },
+    {
+     "id": "heisei",
+     "label": "Heisei era",
+     "order": 2,
+     "parent": null
+    },
+    {
+     "id": "reiwa",
+     "label": "Reiwa era",
+     "order": 3,
+     "parent": null
+    },
+    {
+     "id": "saban",
+     "label": "Saban era (Power Rangers)",
+     "order": 4,
+     "parent": null
+    },
+    {
+     "id": "disney",
+     "label": "Disney era (Power Rangers)",
+     "order": 5,
+     "parent": null
+    },
+    {
+     "id": "new-saban",
+     "label": "New Saban era (Power Rangers)",
+     "order": 6,
+     "parent": null
+    },
+    {
+     "id": "hasbro",
+     "label": "Hasbro era (Power Rangers)",
+     "order": 7,
+     "parent": null
+    }
+   ]
+  }
+ ],
+ "continuity_schemes": {
+  "sc-himitsu-sentai-gorenger": [
+   "era"
+  ],
+  "sc-j-a-k-q-dengekitai": [
+   "era"
+  ],
+  "sc-battle-fever-j": [
+   "era"
+  ],
+  "ss-denjiman-sun-vulcan": [
+   "era"
+  ],
+  "sc-dai-sentai-goggle-v": [
+   "era"
+  ],
+  "sc-kagaku-sentai-dynaman": [
+   "era"
+  ],
+  "sc-choudenshi-bioman": [
+   "era"
+  ],
+  "sc-dengeki-sentai-changeman": [
+   "era"
+  ],
+  "sc-choushinsei-flashman": [
+   "era"
+  ],
+  "sc-hikari-sentai-maskman": [
+   "era"
+  ],
+  "sc-choujyu-sentai-liveman": [
+   "era"
+  ],
+  "sc-kousoku-sentai-turboranger": [
+   "era"
+  ],
+  "sc-chikyu-sentai-fiveman": [
+   "era"
+  ],
+  "sc-chojin-sentai-jetman": [
+   "era"
+  ],
+  "sc-kyoryu-sentai-zyuranger": [
+   "era"
+  ],
+  "sc-gosei-sentai-dairanger": [
+   "era"
+  ],
+  "sc-ninja-sentai-kakuranger": [
+   "era"
+  ],
+  "sc-chouriki-sentai-ohranger": [
+   "era"
+  ],
+  "sc-gekisou-sentai-carranger": [
+   "era"
+  ],
+  "sc-denji-sentai-megaranger": [
+   "era"
+  ],
+  "sc-seijuu-sentai-gingaman": [
+   "era"
+  ],
+  "sc-kyuukyuu-sentai-gogofive": [
+   "era"
+  ],
+  "sc-mirai-sentai-timeranger": [
+   "era"
+  ],
+  "sc-hyakujuu-sentai-gaoranger": [
+   "era"
+  ],
+  "sc-ninpuu-sentai-hurricaneger": [
+   "era"
+  ],
+  "sc-bakuryu-sentai-abaranger": [
+   "era"
+  ],
+  "sc-tokusou-sentai-dekaranger": [
+   "era"
+  ],
+  "sc-maho-sentai-magiranger": [
+   "era"
+  ],
+  "sc-gogo-sentai-boukenger": [
+   "era"
+  ],
+  "sc-juken-sentai-gekiranger": [
+   "era"
+  ],
+  "sc-engine-sentai-go-onger": [
+   "era"
+  ],
+  "sc-samurai-sentai-shinkenger": [
+   "era"
+  ],
+  "sc-tensou-sentai-goseiger": [
+   "era"
+  ],
+  "sc-kaizoku-sentai-gokaiger": [
+   "era"
+  ],
+  "sc-tokumei-sentai-go-busters": [
+   "era"
+  ],
+  "sc-zyuden-sentai-kyoryuger": [
+   "era"
+  ],
+  "sc-ressha-sentai-toqger": [
+   "era"
+  ],
+  "sc-shuriken-sentai-ninninger": [
+   "era"
+  ],
+  "sc-doubutsu-sentai-zyuohger": [
+   "era"
+  ],
+  "sc-uchu-sentai-kyuranger": [
+   "era"
+  ],
+  "sc-kaitou-sentai-lupinranger-vs-keisatsu-sentai-patranger": [
+   "era"
+  ],
+  "sc-kishiryu-sentai-ryusoulger": [
+   "era"
+  ],
+  "sc-mashin-sentai-kiramager": [
+   "era"
+  ],
+  "sc-kikai-sentai-zenkaiger": [
+   "era"
+  ],
+  "sc-avataro-sentai-donbrothers": [
+   "era"
+  ],
+  "sc-ohsama-sentai-king-ohger": [
+   "era"
+  ],
+  "sc-bakuage-sentai-boonboomger": [
+   "era"
+  ],
+  "sc-no-1-sentai-gozyuger": [
+   "era"
+  ],
+  "pr-main": [
+   "era"
+  ],
+  "pr-movie-1995": [
+   "era"
+  ],
+  "pr-2017": [
+   "era"
+  ]
+ },
+ "segments": {},
+ "unit_groupings": {
+  "ss-himitsu-sentai-gorenger": {
+   "era": "showa"
+  },
+  "ss-j-a-k-q-dengekitai": {
+   "era": "showa"
+  },
+  "ss-battle-fever-j": {
+   "era": "showa"
+  },
+  "ss-denshi-sentai-denjiman": {
+   "era": "showa"
+  },
+  "ss-taiyo-sentai-sun-vulcan": {
+   "era": "showa"
+  },
+  "ss-dai-sentai-goggle-v": {
+   "era": "showa"
+  },
+  "ss-kagaku-sentai-dynaman": {
+   "era": "showa"
+  },
+  "ss-choudenshi-bioman": {
+   "era": "showa"
+  },
+  "ss-dengeki-sentai-changeman": {
+   "era": "showa"
+  },
+  "ss-choushinsei-flashman": {
+   "era": "showa"
+  },
+  "ss-hikari-sentai-maskman": {
+   "era": "showa"
+  },
+  "ss-choujyu-sentai-liveman": {
+   "era": "showa"
+  },
+  "ss-kousoku-sentai-turboranger": {
+   "era": "heisei"
+  },
+  "ss-chikyu-sentai-fiveman": {
+   "era": "heisei"
+  },
+  "ss-chojin-sentai-jetman": {
+   "era": "heisei"
+  },
+  "ss-kyoryu-sentai-zyuranger": {
+   "era": "heisei"
+  },
+  "ss-gosei-sentai-dairanger": {
+   "era": "heisei"
+  },
+  "ss-ninja-sentai-kakuranger": {
+   "era": "heisei"
+  },
+  "ss-chouriki-sentai-ohranger": {
+   "era": "heisei"
+  },
+  "ss-gekisou-sentai-carranger": {
+   "era": "heisei"
+  },
+  "ss-denji-sentai-megaranger": {
+   "era": "heisei"
+  },
+  "ss-seijuu-sentai-gingaman": {
+   "era": "heisei"
+  },
+  "ss-kyuukyuu-sentai-gogofive": {
+   "era": "heisei"
+  },
+  "ss-mirai-sentai-timeranger": {
+   "era": "heisei"
+  },
+  "ss-hyakujuu-sentai-gaoranger": {
+   "era": "heisei"
+  },
+  "ss-ninpuu-sentai-hurricaneger": {
+   "era": "heisei"
+  },
+  "ss-bakuryu-sentai-abaranger": {
+   "era": "heisei"
+  },
+  "ss-tokusou-sentai-dekaranger": {
+   "era": "heisei"
+  },
+  "ss-maho-sentai-magiranger": {
+   "era": "heisei"
+  },
+  "ss-gogo-sentai-boukenger": {
+   "era": "heisei"
+  },
+  "ss-juken-sentai-gekiranger": {
+   "era": "heisei"
+  },
+  "ss-engine-sentai-go-onger": {
+   "era": "heisei"
+  },
+  "ss-samurai-sentai-shinkenger": {
+   "era": "heisei"
+  },
+  "ss-tensou-sentai-goseiger": {
+   "era": "heisei"
+  },
+  "ss-kaizoku-sentai-gokaiger": {
+   "era": "heisei"
+  },
+  "ss-tokumei-sentai-go-busters": {
+   "era": "heisei"
+  },
+  "ss-zyuden-sentai-kyoryuger": {
+   "era": "heisei"
+  },
+  "ss-ressha-sentai-toqger": {
+   "era": "heisei"
+  },
+  "ss-shuriken-sentai-ninninger": {
+   "era": "heisei"
+  },
+  "ss-doubutsu-sentai-zyuohger": {
+   "era": "heisei"
+  },
+  "ss-uchu-sentai-kyuranger": {
+   "era": "heisei"
+  },
+  "ss-kaitou-sentai-lupinranger-vs-keisatsu-sentai-patranger": {
+   "era": "heisei"
+  },
+  "ss-kishiryu-sentai-ryusoulger": {
+   "era": "heisei"
+  },
+  "ss-mashin-sentai-kiramager": {
+   "era": "reiwa"
+  },
+  "ss-kikai-sentai-zenkaiger": {
+   "era": "reiwa"
+  },
+  "ss-avataro-sentai-donbrothers": {
+   "era": "reiwa"
+  },
+  "ss-ohsama-sentai-king-ohger": {
+   "era": "reiwa"
+  },
+  "ss-bakuage-sentai-boonboomger": {
+   "era": "reiwa"
+  },
+  "ss-no-1-sentai-gozyuger": {
+   "era": "reiwa"
+  },
+  "mighty-morphin-pr-s1": {
+   "era": "saban"
+  },
+  "mighty-morphin-pr-s2": {
+   "era": "saban"
+  },
+  "mighty-morphin-pr-s3": {
+   "era": "saban"
+  },
+  "mighty-morphin-alien-rangers": {
+   "era": "saban"
+  },
+  "pr-zeo": {
+   "era": "saban"
+  },
+  "turbo-a-power-rangers-movie": {
+   "era": "saban"
+  },
+  "pr-turbo": {
+   "era": "saban"
+  },
+  "pr-in-space": {
+   "era": "saban"
+  },
+  "pr-lost-galaxy": {
+   "era": "saban"
+  },
+  "pr-lightspeed-rescue": {
+   "era": "saban"
+  },
+  "pr-time-force": {
+   "era": "saban"
+  },
+  "pr-wild-force": {
+   "era": "saban"
+  },
+  "pr-ninja-storm": {
+   "era": "disney"
+  },
+  "pr-dino-thunder": {
+   "era": "disney"
+  },
+  "pr-spd": {
+   "era": "disney"
+  },
+  "pr-mystic-force": {
+   "era": "disney"
+  },
+  "pr-operation-overdrive": {
+   "era": "disney"
+  },
+  "pr-jungle-fury": {
+   "era": "disney"
+  },
+  "pr-rpm": {
+   "era": "disney"
+  },
+  "pr-samurai-s1": {
+   "era": "new-saban"
+  },
+  "pr-samurai-s2": {
+   "era": "new-saban"
+  },
+  "pr-megaforce-s1": {
+   "era": "new-saban"
+  },
+  "pr-megaforce-s2": {
+   "era": "new-saban"
+  },
+  "pr-dino-charge-s1": {
+   "era": "new-saban"
+  },
+  "pr-dino-charge-s2": {
+   "era": "new-saban"
+  },
+  "pr-ninja-steel-s1": {
+   "era": "new-saban"
+  },
+  "pr-ninja-steel-s2": {
+   "era": "new-saban"
+  },
+  "pr-beast-morphers-s1": {
+   "era": "hasbro"
+  },
+  "pr-beast-morphers-s2": {
+   "era": "hasbro"
+  },
+  "pr-dino-fury-s1": {
+   "era": "hasbro"
+  },
+  "pr-dino-fury-s2": {
+   "era": "hasbro"
+  },
+  "pr-cosmic-fury": {
+   "era": "hasbro"
+  },
+  "mmpr-once-and-always": {
+   "era": "hasbro"
+  },
+  "mmpr-the-movie-1995": {
+   "era": "saban"
+  },
+  "power-rangers-2017": {
+   "era": "new-saban"
+  }
+ },
+ "era_sources": {
+  "showa": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Super_Sentai&oldid=1388427214",
+   "quote": "Series table, section \"Showa era\": #1 Himitsu Sentai Gorenger (1975) to #12 Chōjū Sentai Liveman (ended 18 February 1989). https://powerrangers.fandom.com/wiki/Super_Sentai/Showa_period?oldid=1705314: \"Livemen, the last Showa Sentai team\"; \"Kousoku Sentai Turboranger being the first Super Sentai title of the Heisei period\"."
+  },
+  "heisei": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Super_Sentai&oldid=1388427214",
+   "quote": "Series table, section \"Heisei era\": #13 Kōsoku Sentai Turboranger (from 4 March 1989) through #43 Kishiryū Sentai Ryusoulger. https://powerrangers.fandom.com/wiki/Super_Sentai/Heisei_period?oldid=1705313: \"Turborangers, the first Heisei Sentai team\"; \"Ryusoulgers, the last Heisei Sentai team\"."
+  },
+  "reiwa": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Super_Sentai&oldid=1388427214",
+   "quote": "Series table, section \"Reiwa era\": from #44 Mashin Sentai Kiramager (8 March 2020). https://powerrangers.fandom.com/wiki/Super_Sentai/Reiwa_period?oldid=1736190: \"Mashin Sentai Kiramager being the first Super Sentai title of the Reiwa period\"; \"All Super Sentai seasons ... after Kishiryu Sentai Ryusoulger will be officially designated ... as products of the Reiwa period\"."
+  },
+  "saban": {
+   "url": "https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390",
+   "quote": "\"Saban-era\": \"Each show was produced and distributed by Saban Entertainment from 1993 until the end of 2001 and was broadcast on the Fox Kids Network. During the run of Power Rangers Wild Force, Fox was purchased by Disney in 2001\"."
+  },
+  "disney": {
+   "url": "https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390",
+   "quote": "\"Disney era\": \"Ninja Storm and up until the end of Power Rangers RPM aired on Disney stations\"."
+  },
+  "new-saban": {
+   "url": "https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390",
+   "quote": "\"New Saban era\": \"On May 12, 2010, Saban Brands bought the Power Rangers franchise ... to air Power Rangers Samurai in 2011\", through Power Rangers Ninja Steel and Super Ninja Steel (2017-2018)."
+  },
+  "hasbro": {
+   "url": "https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390",
+   "quote": "\"Hasbro era\": sold to Hasbro in 2018; \"After Super Ninja Steel's end, Hasbro adapted Tokumei Sentai Go-Busters into two seasons of Power Rangers Beast Morphers\", then Dino Fury, Once & Always (2023) and Cosmic Fury (2023)."
+  }
+ },
+ "unit_notes": {
+  "pr-wild-force": "Judgement call: the fan wiki's \"Saban-era\" section names Wild Force as the series airing when Disney bought Fox/Saban in 2001 and says the shows were produced by Saban Entertainment \"from 1993 until the end of 2001\". Its \"Disney era\" section starts production with Ninja Storm (\"The remainder of Wild Force aired on a Disney-owned station\"). Placed in the Saban era, which could be disputed.",
+  "mmpr-the-movie-1995": "Film made during the Saban era (1993-2001 per https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390), placed with the series it belongs to (Mighty Morphin).",
+  "turbo-a-power-rangers-movie": "Film that launches Power Rangers Turbo (Saban era), per the Motion Pictures section of https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390.",
+  "power-rangers-2017": "https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390 (Motion Pictures): \"Following their re-acquisition of the Power Rangers franchise, Saban announced plans to make a new theatrical Power Rangers movie\" (Lionsgate, 2017). That is the New Saban era (Saban Brands, 2010-2018).",
+  "mmpr-once-and-always": "https://powerrangers.fandom.com/wiki/Power_Rangers_(series)?oldid=1725390 (Hasbro era section): Once & Always was announced at Hasbro PulseCon 2022 and premiered on Netflix in April 2023.",
+  "ss-kishiryu-sentai-ryusoulger": "Aired from 2019-03-17 into 2020. It is Heisei per the Wikipedia table (the Reiwa section starts at #44 Kiramager) and per https://powerrangers.fandom.com/wiki/Super_Sentai/Heisei_period?oldid=1705313 (\"the last Heisei Sentai team\"; the era \"is generally considered to have concluded ... with the finale of Kishiryu Sentai Ryusoulger in 2020\"). The wiki's main Super Sentai page (https://powerrangers.fandom.com/wiki/Super_Sentai?oldid=1747964) instead calls Ryusoulger \"the first Super Sentai entry in the Reiwa period\". The more specific era sub-pages and Wikipedia were preferred.",
+  "ss-choujyu-sentai-liveman": "Liveman ended on 1989-02-18, after the Shōwa period ended (1989-01-07), but both sources keep Liveman as the last Shōwa series and Turboranger as the first Heisei one."
+ },
+ "not_found": {},
+ "summary": "Adds a one-level era scheme to all 51 continuities. Super Sentai uses three eras: Shōwa (Gorenger to Liveman), Heisei (Turboranger to Ryusoulger) and Reiwa (Kiramager onward). The boundaries come from the Wikipedia series table and the Power Rangers Wiki's Super Sentai era sub-pages, and the two agree. Both series that straddle an era change follow the franchise, not the calendar: Liveman ended in Feb 1989 but is Shōwa, and Ryusoulger aired mostly in Reiwa but is Heisei. The wiki's main Super Sentai page contradicts the Ryusoulger placement (see unit_notes). Power Rangers has no Japanese eras, so it gets the four ownership eras the Power Rangers Wiki uses: Saban, Disney, New Saban and Hasbro. The three PR films are placed by producer. Wild Force, which was sold to Disney mid-run, is a judgement call placed in the Saban era. Every unit is placed, so not_found is empty."
+}

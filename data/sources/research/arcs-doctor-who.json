@@ -1,0 +1,405 @@
+{
+  "universe": "doctor-who",
+  "schemes": [
+    {
+      "id": "doctor",
+      "label": "Doctor",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "fugitive-doctor",
+          "label": "Fugitive Doctor (Jo Martin)",
+          "order": 0,
+          "parent": null
+        },
+        {
+          "id": "first-doctor",
+          "label": "First Doctor (William Hartnell)",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "second-doctor",
+          "label": "Second Doctor (Patrick Troughton)",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "third-doctor",
+          "label": "Third Doctor (Jon Pertwee)",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "fourth-doctor",
+          "label": "Fourth Doctor (Tom Baker)",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "fifth-doctor",
+          "label": "Fifth Doctor (Peter Davison)",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "sixth-doctor",
+          "label": "Sixth Doctor (Colin Baker)",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "seventh-doctor",
+          "label": "Seventh Doctor (Sylvester McCoy)",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "eighth-doctor",
+          "label": "Eighth Doctor (Paul McGann)",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "war-doctor",
+          "label": "War Doctor (John Hurt)",
+          "order": 8.5,
+          "parent": null
+        },
+        {
+          "id": "ninth-doctor",
+          "label": "Ninth Doctor (Christopher Eccleston)",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "tenth-doctor",
+          "label": "Tenth Doctor (David Tennant)",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "eleventh-doctor",
+          "label": "Eleventh Doctor (Matt Smith)",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "twelfth-doctor",
+          "label": "Twelfth Doctor (Peter Capaldi)",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "thirteenth-doctor",
+          "label": "Thirteenth Doctor (Jodie Whittaker)",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "fourteenth-doctor",
+          "label": "Fourteenth Doctor (David Tennant)",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "fifteenth-doctor",
+          "label": "Fifteenth Doctor (Ncuti Gatwa)",
+          "order": 15,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "story-arc",
+      "label": "Story arc",
+      "parent_scheme": "doctor",
+      "values": [
+        {
+          "id": "key-to-time",
+          "label": "The Key to Time",
+          "order": 1,
+          "parent": "fourth-doctor"
+        },
+        {
+          "id": "trial-of-a-time-lord",
+          "label": "The Trial of a Time Lord",
+          "order": 2,
+          "parent": "sixth-doctor"
+        },
+        {
+          "id": "bad-wolf",
+          "label": "Bad Wolf",
+          "order": 3,
+          "parent": "ninth-doctor"
+        },
+        {
+          "id": "torchwood",
+          "label": "Torchwood",
+          "order": 4,
+          "parent": "tenth-doctor"
+        },
+        {
+          "id": "mr-saxon",
+          "label": "Mr Saxon",
+          "order": 5,
+          "parent": "tenth-doctor"
+        },
+        {
+          "id": "stolen-planets-medusa-cascade",
+          "label": "The stolen planets and the Medusa Cascade",
+          "order": 6,
+          "parent": "tenth-doctor"
+        },
+        {
+          "id": "cracks-in-time",
+          "label": "The cracks in time",
+          "order": 7,
+          "parent": "eleventh-doctor"
+        },
+        {
+          "id": "death-at-lake-silencio",
+          "label": "The Doctor's death at Lake Silencio",
+          "order": 8,
+          "parent": "eleventh-doctor"
+        },
+        {
+          "id": "impossible-girl",
+          "label": "The Impossible Girl",
+          "order": 9,
+          "parent": "eleventh-doctor"
+        },
+        {
+          "id": "missy-and-the-afterlife",
+          "label": "Missy and the Afterlife",
+          "order": 10,
+          "parent": "twelfth-doctor"
+        },
+        {
+          "id": "the-hybrid",
+          "label": "The Hybrid",
+          "order": 11,
+          "parent": "twelfth-doctor"
+        },
+        {
+          "id": "the-vault",
+          "label": "The Vault",
+          "order": 12,
+          "parent": "twelfth-doctor"
+        },
+        {
+          "id": "the-timeless-child",
+          "label": "The Timeless Child",
+          "order": 13,
+          "parent": "thirteenth-doctor"
+        },
+        {
+          "id": "the-flux",
+          "label": "The Flux",
+          "order": 14,
+          "parent": "thirteenth-doctor"
+        },
+        {
+          "id": "ruby-sundays-mystery",
+          "label": "Ruby Sunday's mystery",
+          "order": 15,
+          "parent": "fifteenth-doctor"
+        },
+        {
+          "id": "may-24th-2025",
+          "label": "May 24th 2025",
+          "order": 16,
+          "parent": "fifteenth-doctor"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "whoniverse": [
+      "doctor",
+      "story-arc"
+    ]
+  },
+  "unit_groupings": {
+    "doctor-who-1963-s16": {
+      "doctor": "fourth-doctor",
+      "story-arc": "key-to-time"
+    },
+    "doctor-who-1963-s23": {
+      "doctor": "sixth-doctor",
+      "story-arc": "trial-of-a-time-lord"
+    },
+    "doctor-who-2005-s1": {
+      "doctor": "ninth-doctor",
+      "story-arc": "bad-wolf"
+    },
+    "doctor-who-2005-s2": {
+      "doctor": "tenth-doctor",
+      "story-arc": "torchwood"
+    },
+    "doctor-who-2005-s3": {
+      "doctor": "tenth-doctor",
+      "story-arc": "mr-saxon"
+    },
+    "doctor-who-2005-s4": {
+      "doctor": "tenth-doctor",
+      "story-arc": "stolen-planets-medusa-cascade"
+    },
+    "doctor-who-2005-s5": {
+      "doctor": "eleventh-doctor",
+      "story-arc": "cracks-in-time"
+    },
+    "doctor-who-2005-s6": {
+      "doctor": "eleventh-doctor",
+      "story-arc": "death-at-lake-silencio"
+    },
+    "doctor-who-2005-s8": {
+      "doctor": "twelfth-doctor",
+      "story-arc": "missy-and-the-afterlife"
+    },
+    "doctor-who-2005-s9": {
+      "doctor": "twelfth-doctor",
+      "story-arc": "the-hybrid"
+    },
+    "doctor-who-2005-s10": {
+      "doctor": "twelfth-doctor",
+      "story-arc": "the-vault"
+    },
+    "doctor-who-2005-s12": {
+      "doctor": "thirteenth-doctor",
+      "story-arc": "the-timeless-child"
+    },
+    "doctor-who-2005-s13": {
+      "doctor": "thirteenth-doctor",
+      "story-arc": "the-flux"
+    },
+    "doctor-who-2005-s14": {
+      "doctor": "fifteenth-doctor",
+      "story-arc": "ruby-sundays-mystery"
+    },
+    "doctor-who-2005-s15": {
+      "doctor": "fifteenth-doctor",
+      "story-arc": "may-24th-2025"
+    }
+  },
+  "arc_sources": {
+    "key-to-time": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_season_16&oldid=1377677723"
+      ],
+      "quote": "TARDIS: \"Season 16 of Doctor Who, which featured the central theme throughout the season of the hunt for the Key to Time\". Wikipedia: \"Season 16 consists of one long story arc encompassing six separate, linked stories.\""
+    },
+    "trial-of-a-time-lord": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_season_23&oldid=1385181170"
+      ],
+      "quote": "TARDIS: \"Trial of a Time Lord in Season 23\". Wikipedia: the serials were \"linked with an overarching narrative\"."
+    },
+    "bad-wolf": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_1&oldid=1387872506"
+      ],
+      "quote": "TARDIS: \"Series 1 - The Bad Wolf meme\". Wikipedia: \"a loose story arc, based upon the recurring phrase 'Bad Wolf'\"."
+    },
+    "torchwood": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_2&oldid=1387284724"
+      ],
+      "quote": "TARDIS: \"Series 2 - Torchwood Institute\". Wikipedia: \"a loose story arc consisting of the recurring word 'Torchwood'\"."
+    },
+    "mr-saxon": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_3&oldid=1387284731"
+      ],
+      "quote": "TARDIS: \"culminating in Harold Saxon\". Wikipedia: \"a loose story arc: 'Mr Saxon', an alias for the Master\"."
+    },
+    "stolen-planets-medusa-cascade": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_4&oldid=1387284749"
+      ],
+      "quote": "TARDIS: \"disappearing bees and lost worlds with references to (and the return of) Rose Tyler and the Medusa Cascade\". Wikipedia: \"recurring mentions of the disappearance of various planets and moons\"."
+    },
+    "cracks-in-time": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_5&oldid=1387284776"
+      ],
+      "quote": "TARDIS: \"Cracks in Time and the opening of the Pandorica\". Wikipedia: \"The main story arc ... concerns a pattern of cracks in the universe\"."
+    },
+    "death-at-lake-silencio": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_6&oldid=1387284788"
+      ],
+      "quote": "TARDIS: \"The Eleventh Doctor's apparent death at Lake Silencio\". Wikipedia: \"The series continues to build the mystery of the Silence\"."
+    },
+    "impossible-girl": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_7&oldid=1388340889"
+      ],
+      "quote": "TARDIS: \"Series 7 - The Impossible Girl\". Wikipedia mentions \"The Impossible Girl story arc\" but also says the series had \"no ... series-long story arcs\"."
+    },
+    "missy-and-the-afterlife": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_8&oldid=1387280542"
+      ],
+      "quote": "TARDIS: \"Gomez and the Afterlife\". Wikipedia: \"The main story arc revolves around a mysterious woman called Missy\"."
+    },
+    "the-hybrid": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_9&oldid=1387284796"
+      ],
+      "quote": "TARDIS: \"The Hybrid legend and the immortal Ashildr\". Wikipedia: \"The series' main story arc revolves around the mystery of a being called the Hybrid\"."
+    },
+    "the-vault": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_10&oldid=1380748004"
+      ],
+      "quote": "TARDIS: \"Series 10 - The Vault and Gomez's rehabilitation\". Wikipedia says this arc covers \"the first half of the series\"."
+    },
+    "the-timeless-child": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725"
+      ],
+      "quote": "TARDIS: \"Series 12 - The Timeless Child and the Lone Cyberman\"."
+    },
+    "the-flux": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725"
+      ],
+      "quote": "TARDIS: \"Series 13 - The Flux, the Ravagers and the Division\"."
+    },
+    "ruby-sundays-mystery": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725",
+        "https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_14&oldid=1382980603"
+      ],
+      "quote": "TARDIS: \"Ruby Sunday's connection with snow and Susan Twist's recurring roles\". Wikipedia refers to \"its story arc\" and to Ruby's story arc."
+    },
+    "may-24th-2025": {
+      "urls": [
+        "https://tardis.fandom.com/wiki/Story_arc?oldid=3819725"
+      ],
+      "quote": "TARDIS: \"Series 15 - May 24th 2025, the Earth being destroyed, The Rani's Return\"."
+    }
+  },
+  "not_found": {
+    "doctor-who-2005-s11": "No arc used. The TARDIS Data Core page contradicts itself: its intro calls Series 11 \"the only series not to include a story arc within the revived era\", but its list gives \"The Stenza\". Wikipedia (https://en.wikipedia.org/w/index.php?title=Doctor_Who_series_11&oldid=1373999588): \"Rather than an overall story arc similar to those in previous series, each episode of the series served mostly as a standalone story.\"",
+    "doctor-who-2005-specials-2008-2010": "TARDIS: the 2009 Specials are \"mostly stand alone\" with no defined arc, \"except a broad thematic sense ... and 'He will knock four times'\". No value assigned.",
+    "christmas, new-year and anniversary specials": "Not assigned. No source names an arc for an individual special, although some specials set one up (e.g. Ruby Sunday in \"The Church on Ruby Road\", Clara in \"The Snowmen\").",
+    "doctor-who-1963-s18 (E-Space Trilogy)": "TARDIS says the E-Space Trilogy (Full Circle, State of Decay, Warriors' Gate) \"only covered a few stories in the season\". It is not a season arc, so it was left out. It could be added as a segment if wanted.",
+    "other classic seasons": "TARDIS lists only thematic groupings (e.g. Seasons 7-10 \"Exile on Earth\", the Black Guardian trilogy in Season 20) and says they lack an \"interconnected arc\", so they were not used.",
+    "doctor-who-2005-s7": "The Impossible Girl arc covers only the second half of Series 7; no source numbers its episodes in a way the app can show, so it is left out (no segment)."
+  },
+  "summary": "Adds a story-arc scheme (parent_scheme doctor) with 16 arcs, each parented to its Doctor, and copies the doctor scheme unchanged. Arc names come from the TARDIS Data Core \"Story arc\" page: its post-2005 list plus Seasons 16 and 23. Each was cross-checked against the series' Wikipedia article where that article names the arc. 15 units get whole-unit {doctor, story-arc}. Series 7 instead gets one segment for The Impossible Girl: episodes 6-13, numbered 94-101 in the app's cumulative count. That is because Wikipedia says Series 7 had no series-long arc and this arc covers only the Clara half. Series 11 is left out because TARDIS contradicts itself and Wikipedia says it has no arc. The specials, including the 2008-2010 specials, are also left out. Series 10's Vault arc covers only the first half per Wikipedia but is assigned to the whole series, as TARDIS does."
+}

@@ -1,0 +1,230 @@
+{
+ "universe": "ultraman",
+ "schemes": [
+  {
+   "id": "era",
+   "label": "Era",
+   "parent_scheme": null,
+   "values": [
+    {
+     "id": "showa",
+     "label": "Shōwa era",
+     "order": 1,
+     "parent": null
+    },
+    {
+     "id": "heisei",
+     "label": "Heisei era",
+     "order": 2,
+     "parent": null
+    },
+    {
+     "id": "reiwa",
+     "label": "Reiwa era",
+     "order": 3,
+     "parent": null
+    }
+   ]
+  }
+ ],
+ "continuity_schemes": {
+  "ultra-showa": [
+   "era"
+  ],
+  "ultra-tiga-dyna": [
+   "era"
+  ],
+  "ultra-gaia": [
+   "era"
+  ],
+  "ultra-neos": [
+   "era"
+  ],
+  "ultra-cosmos": [
+   "era"
+  ],
+  "ultra-nexus": [
+   "era"
+  ],
+  "ultra-max": [
+   "era"
+  ],
+  "ultra-seven-x": [
+   "era"
+  ],
+  "ultra-ginga": [
+   "era"
+  ],
+  "ultra-x": [
+   "era"
+  ],
+  "ultra-orb": [
+   "era"
+  ],
+  "ultra-geed": [
+   "era"
+  ],
+  "ultra-rb": [
+   "era"
+  ],
+  "ultra-taiga": [
+   "era"
+  ],
+  "ultra-z": [
+   "era"
+  ],
+  "ultra-blazar": [
+   "era"
+  ],
+  "ultra-arc": [
+   "era"
+  ],
+  "ultra-omega": [
+   "era"
+  ],
+  "ultra-trigger-decker": [
+   "era"
+  ],
+  "ultra-teo": [
+   "era"
+  ],
+  "ultra-shin": [
+   "era"
+  ],
+  "ultra-rising": [
+   "era"
+  ]
+ },
+ "segments": {},
+ "unit_groupings": {
+  "ultra-q": {
+   "era": "showa"
+  },
+  "ultraman-1966": {
+   "era": "showa"
+  },
+  "ultraseven": {
+   "era": "showa"
+  },
+  "return-of-ultraman": {
+   "era": "showa"
+  },
+  "ultraman-ace": {
+   "era": "showa"
+  },
+  "ultraman-taro": {
+   "era": "showa"
+  },
+  "ultraman-leo": {
+   "era": "showa"
+  },
+  "ultraman-80": {
+   "era": "showa"
+  },
+  "ultraman-mebius": {
+   "era": "heisei"
+  },
+  "ultraman-tiga": {
+   "era": "heisei"
+  },
+  "ultraman-dyna": {
+   "era": "heisei"
+  },
+  "ultraman-gaia": {
+   "era": "heisei"
+  },
+  "ultraman-neos": {
+   "era": "heisei"
+  },
+  "ultraman-cosmos": {
+   "era": "heisei"
+  },
+  "ultraman-nexus": {
+   "era": "heisei"
+  },
+  "ultraman-max": {
+   "era": "heisei"
+  },
+  "ultraseven-x": {
+   "era": "heisei"
+  },
+  "ultraman-ginga": {
+   "era": "heisei"
+  },
+  "ultraman-ginga-s": {
+   "era": "heisei"
+  },
+  "ultraman-x": {
+   "era": "heisei"
+  },
+  "ultraman-orb-origin-saga": {
+   "era": "heisei"
+  },
+  "ultraman-orb": {
+   "era": "heisei"
+  },
+  "ultraman-geed": {
+   "era": "heisei"
+  },
+  "ultraman-rb": {
+   "era": "heisei"
+  },
+  "ultraman-taiga": {
+   "era": "reiwa"
+  },
+  "ultraman-z": {
+   "era": "reiwa"
+  },
+  "ultraman-blazar": {
+   "era": "reiwa"
+  },
+  "ultraman-arc": {
+   "era": "reiwa"
+  },
+  "ultraman-omega": {
+   "era": "reiwa"
+  },
+  "ultraman-trigger": {
+   "era": "reiwa"
+  },
+  "ultraman-decker": {
+   "era": "reiwa"
+  },
+  "ultraman-teo": {
+   "era": "reiwa"
+  },
+  "shin-ultraman": {
+   "era": "reiwa"
+  },
+  "ultraman-rising": {
+   "era": "reiwa"
+  }
+ },
+ "era_sources": {
+  "showa": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Ultraman&oldid=1388268594",
+   "quote": "Main series table, Period column \"Shōwa\": #1 Ultraman (1966) to #7 Ultraman 80 (1980). https://ultra.fandom.com/wiki/Ultraman_Series?oldid=780510: \"series that aired during the Showa era (1966-1980, from Ultra Q to Ultraman 80)\"."
+  },
+  "heisei": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Ultraman&oldid=1388268594",
+   "quote": "Main series table, Period column \"Heisei\" (rowspan 16): #8 Ultraman Tiga (1996) to #23 Ultraman R/B (2018), including Orb: The Origin Saga (#21)."
+  },
+  "reiwa": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Ultraman&oldid=1388268594",
+   "quote": "Main series table, Period column \"Reiwa\" (rowspan 8): #24 Ultraman Taiga (2019) to #31 Ultraman Teo (2026)."
+  }
+ },
+ "alternative_generation_grouping": {
+  "source": "https://ultra.fandom.com/wiki/Ultraman_Series?oldid=780510",
+  "note": "Not modelled. Tsuburaya and the Ultra wiki also group the series by generation: First (\"Classic\", Ultra Q to Ultraman 80), Second (\"High Concept\", Tiga to Mebius) and Third (\"New Generation Heroes\", from Ultraman Ginga in 2013). Wikipedia's matching \"Revival\" generation also includes Ultraseven X. New Generation runs from late Heisei (Ginga to R/B) into Reiwa (Taiga onward), so it is not a sub-era of either and was not made a child scheme. It could be added as a separate, parallel scheme if wanted."
+ },
+ "unit_notes": {
+  "ultra-q": "Not in the Wikipedia main-series table (it is listed under Other series). https://ultra.fandom.com/wiki/Ultraman_Series?oldid=780510, First Generation: \"series that aired during the Showa era (1966-1980, from Ultra Q to Ultraman 80)\".",
+  "ultraman-mebius": "This dataset puts it in the Shōwa continuity, but its era is Heisei: Wikipedia table #15 (2006, Heisei) and https://ultra.fandom.com/wiki/Ultraman_Mebius_(series)?oldid=769340 (Category:Heisei_Series).",
+  "shin-ultraman": "Film. https://ultra.fandom.com/wiki/Shin_Ultraman?oldid=782251 is in Category:Reiwa_Movies.",
+  "ultraman-rising": "Film. https://ultra.fandom.com/wiki/Ultraman:_Rising?oldid=785039 is in Category:Reiwa_Movies.",
+  "ultraman-taiga": "Aired from 2019-07-06. It is #24 in the Wikipedia table, the first row of the Reiwa period. https://ultra.fandom.com/wiki/Ultraman_Series?oldid=780510: New Generation \"spans into the Reiwa era following 2019's Ultraman Taiga\"."
+ },
+ "not_found": {},
+ "summary": "Adds a one-level era scheme (Shōwa, Heisei, Reiwa) to all 22 Ultraman continuities, following the Period column of the Wikipedia main-series table. The Ultra wiki agrees on the Shōwa range and also places Ultra Q there, which Wikipedia lists outside the main table. The \"New Generation\" grouping spans Heisei and Reiwa (Ginga in 2013 onward), so it is not a sub-era. It is described in alternative_generation_grouping instead of being a child scheme. Ultraman Mebius sits in the Shōwa continuity, but both sources give its era as Heisei. Taiga (July 2019) is the first Reiwa series. Shin Ultraman and Ultraman: Rising are Reiwa per their Ultra wiki categories (Reiwa_Movies). Every unit is placed."
+}

@@ -1,0 +1,264 @@
+{
+ "universe": "kamen-rider",
+ "schemes": [
+  {
+   "id": "era",
+   "label": "Era",
+   "parent_scheme": null,
+   "values": [
+    {
+     "id": "showa",
+     "label": "Shōwa era",
+     "order": 1,
+     "parent": null
+    },
+    {
+     "id": "heisei",
+     "label": "Heisei era",
+     "order": 2,
+     "parent": null
+    },
+    {
+     "id": "reiwa",
+     "label": "Reiwa era",
+     "order": 3,
+     "parent": null
+    }
+   ]
+  }
+ ],
+ "continuity_schemes": {
+  "kr-showa": [
+   "era"
+  ],
+  "kr-kuuga-agito": [
+   "era"
+  ],
+  "kr-ryuki": [
+   "era"
+  ],
+  "kr-555": [
+   "era"
+  ],
+  "kr-blade": [
+   "era"
+  ],
+  "kr-hibiki": [
+   "era"
+  ],
+  "kr-kabuto": [
+   "era"
+  ],
+  "kr-deno": [
+   "era"
+  ],
+  "kr-kiva": [
+   "era"
+  ],
+  "kr-decade": [
+   "era"
+  ],
+  "kr-w": [
+   "era"
+  ],
+  "kr-ooo": [
+   "era"
+  ],
+  "kr-fourze": [
+   "era"
+  ],
+  "kr-wizard": [
+   "era"
+  ],
+  "kr-gaim": [
+   "era"
+  ],
+  "kr-drive": [
+   "era"
+  ],
+  "kr-ghost": [
+   "era"
+  ],
+  "kr-exaid": [
+   "era"
+  ],
+  "kr-build": [
+   "era"
+  ],
+  "kr-zio": [
+   "era"
+  ],
+  "kr-zeroone": [
+   "era"
+  ],
+  "kr-saber": [
+   "era"
+  ],
+  "kr-revice": [
+   "era"
+  ],
+  "kr-geats": [
+   "era"
+  ],
+  "kr-gotchard": [
+   "era"
+  ],
+  "kr-gavv": [
+   "era"
+  ],
+  "kr-zeztz": [
+   "era"
+  ],
+  "kr-my-th": [
+   "era"
+  ],
+  "kr-shin": [
+   "era"
+  ],
+  "kr-dragon-knight": [
+   "era"
+  ],
+  "kr-masked-rider": [
+   "era"
+  ]
+ },
+ "segments": {},
+ "unit_groupings": {
+  "kamen-rider-1971": {
+   "era": "showa"
+  },
+  "kamen-rider-v3": {
+   "era": "showa"
+  },
+  "kamen-rider-x": {
+   "era": "showa"
+  },
+  "kamen-rider-amazon": {
+   "era": "showa"
+  },
+  "kamen-rider-stronger": {
+   "era": "showa"
+  },
+  "kamen-rider-skyrider": {
+   "era": "showa"
+  },
+  "kamen-rider-super-1": {
+   "era": "showa"
+  },
+  "kamen-rider-black": {
+   "era": "showa"
+  },
+  "kamen-rider-black-rx": {
+   "era": "showa"
+  },
+  "kamen-rider-kuuga": {
+   "era": "heisei"
+  },
+  "kamen-rider-agito": {
+   "era": "heisei"
+  },
+  "kamen-rider-ryuki": {
+   "era": "heisei"
+  },
+  "kamen-rider-555": {
+   "era": "heisei"
+  },
+  "kamen-rider-blade": {
+   "era": "heisei"
+  },
+  "kamen-rider-hibiki": {
+   "era": "heisei"
+  },
+  "kamen-rider-kabuto": {
+   "era": "heisei"
+  },
+  "kamen-rider-deno": {
+   "era": "heisei"
+  },
+  "kamen-rider-kiva": {
+   "era": "heisei"
+  },
+  "kamen-rider-decade": {
+   "era": "heisei"
+  },
+  "kamen-rider-w": {
+   "era": "heisei"
+  },
+  "kamen-rider-ooo": {
+   "era": "heisei"
+  },
+  "kamen-rider-fourze": {
+   "era": "heisei"
+  },
+  "kamen-rider-wizard": {
+   "era": "heisei"
+  },
+  "kamen-rider-gaim": {
+   "era": "heisei"
+  },
+  "kamen-rider-drive": {
+   "era": "heisei"
+  },
+  "kamen-rider-ghost": {
+   "era": "heisei"
+  },
+  "kamen-rider-exaid": {
+   "era": "heisei"
+  },
+  "kamen-rider-build": {
+   "era": "heisei"
+  },
+  "kamen-rider-zio": {
+   "era": "heisei"
+  },
+  "kamen-rider-zeroone": {
+   "era": "reiwa"
+  },
+  "kamen-rider-saber": {
+   "era": "reiwa"
+  },
+  "kamen-rider-revice": {
+   "era": "reiwa"
+  },
+  "kamen-rider-geats": {
+   "era": "reiwa"
+  },
+  "kamen-rider-gotchard": {
+   "era": "reiwa"
+  },
+  "kamen-rider-gavv": {
+   "era": "reiwa"
+  },
+  "kamen-rider-zeztz": {
+   "era": "reiwa"
+  },
+  "kamen-rider-my-th": {
+   "era": "reiwa"
+  },
+  "shin-kamen-rider": {
+   "era": "reiwa"
+  }
+ },
+ "era_sources": {
+  "showa": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Kamen_Rider&oldid=1382172846",
+   "quote": "Production > Main series table, section \"Showa Era\": #1 Kamen Rider (1971) through #9 Kamen Rider Black RX (1988-1989). Also https://kamenrider.fandom.com/wiki/Kamen_Rider_Series/Showa_Series?oldid=1109389: \"Kamen Rider Black RX was the final show to be produced during the Shōwa era\"."
+  },
+  "heisei": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Kamen_Rider&oldid=1382172846",
+   "quote": "Main series table, sections \"Heisei Era Phase 1\" (#10 Kamen Rider Kuuga to #19 Kamen Rider Decade) and \"Heisei Era Phase 2\" (#20 Kamen Rider W to #29 Kamen Rider Zi-O, aired 2018-09-02 to 2019-08-25). Also https://kamenrider.fandom.com/wiki/Kamen_Rider_Series/Heisei_Series?oldid=1104620: \"The Kamen Rider series was properly revived in the Heisei Era, starting with Kamen Rider Kuuga in 2000\" and \"post-Decade installments starting with Kamen Rider W (2009-2010) and ending with Kamen Rider Zi-O (2018-2019)\"."
+  },
+  "reiwa": {
+   "url": "https://en.wikipedia.org/w/index.php?title=Kamen_Rider&oldid=1382172846",
+   "quote": "Main series table, section \"Reiwa Era\": #30 Kamen Rider Zero-One (from 2019-09-01) through #37 Kamen Rider MY-TH. Also https://kamenrider.fandom.com/wiki/Kamen_Rider_Series/Reiwa_Series?oldid=1131484: Zero-One was \"the first to helm the Reiwa Era of Kamen Rider\"."
+  }
+ },
+ "unit_notes": {
+  "shin-kamen-rider": "Kamen Rider Wiki files the film in Category:Reiwa_era and lists it under the 2023 releases of the Reiwa Series page: https://kamenrider.fandom.com/wiki/Shin_Kamen_Rider?oldid=1131557 ; https://kamenrider.fandom.com/wiki/Kamen_Rider_Series/Reiwa_Series?oldid=1131484"
+ },
+ "not_found": {
+  "kamen-rider-dragon-knight": "Not placed in an era by Wikipedia (main-series table lists only the 37 Japanese TV series) or Kamen Rider Wiki (page categories: Series, International_Adaptation_Series; no era category). Left without an era rather than guessing from the adapted Japanese series or the air date.",
+  "masked-rider": "Not placed in an era by Wikipedia (main-series table lists only the 37 Japanese TV series) or Kamen Rider Wiki (page categories: Series, International_Adaptation_Series; no era category). Left without an era rather than guessing from the adapted Japanese series or the air date."
+ },
+ "summary": "Adds a one-level era scheme (Shōwa, Heisei, Reiwa) to all 31 Kamen Rider continuities. Eras are defined by the franchise's first and last series in the Wikipedia main-series table and on the Kamen Rider Wiki era pages, and the two sources agree. Series that straddle an imperial-era change follow the franchise, not the calendar: Black RX (aired until Sept 1989) is Shōwa, Zi-O (aired until Aug 2019) is Heisei, and Zero-One is the first Reiwa series. Both sources split Heisei into Phase 1 (Kuuga to Decade) and Phase 2 (W to Zi-O), and the Wiki splits Shōwa into three production phases. These phases were not modelled because one level was asked for, but they could become a child \"phase\" scheme. Shin Kamen Rider is Reiwa per its Wiki category. Masked Rider (1995) and Kamen Rider: Dragon Knight (2008) are US adaptations that no source places in an era, so they have no era value (see not_found)."
+}
