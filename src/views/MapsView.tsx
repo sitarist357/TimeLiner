@@ -118,7 +118,8 @@ export function MapsView({ universe }: { universe: string }) {
         <div role="group" aria-label="Map source" className="flex flex-wrap gap-2">
           <Button size="sm" variant={external ? 'outline' : 'default'} aria-pressed={!external} onClick={() => setExternal(null)}>Maps here</Button>
           {links.filter((l) => l.embed).map((l) => (
-            <Button key={l.url} size="sm" variant={external === l.url ? 'default' : 'outline'} aria-pressed={external === l.url} onClick={() => setExternal(l.url)}>
+            <Button key={l.url} size="sm" variant={external === l.url ? 'default' : 'outline'} aria-pressed={external === l.url} onClick={() => setExternal(l.url)}
+              className="h-auto min-h-8 max-w-full whitespace-normal text-left">
               {l.label} (by {l.by})
             </Button>
           ))}
