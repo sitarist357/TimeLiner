@@ -17,6 +17,8 @@ import { FilmStats, filmStatSources, formatRuntime } from './FilmStats';
 import { Viewership } from './Viewership';
 import { doneVerb, releaseWord } from '@/domain/model';
 import { tierText, typeText } from '@/domain/labels';
+import { rangeText, withAncestors } from '@/domain/groupings';
+import type { Row } from '@/domain/model';
 
 function Field({ k, children }: { k: string; children: React.ReactNode }) {
   return (
@@ -24,6 +26,64 @@ function Field({ k, children }: { k: string; children: React.ReactNode }) {
       <dt className="text-muted-foreground">{k}</dt>
       <dd className="min-w-0">{children}</dd>
     </div>
+  );
+}
+
+/** A unit's arcs (or other cited sub-ranges), under their parent value (e.g. saga) when the scheme has one. */
+function Segments({ row, cite }: { row: Row; cite: (url: string | null) => React.ReactNode }) {
+  const segs = row.unit.segments ?? [];
+  if (!segs.length) return null;
+  const schemes = row.universe.grouping_schemes;
+  const leafScheme = schemes.find((g) => g.id === Object.keys(segs[0]!.groupings)[0]);
+  const valueLabel = (id: string) => schemes.flatMap((g) => g.values).find((v) => v.id === id)?.label ?? null;
+  // One line per arc (consecutive segments with the same value: an arc with gaps or filler stretches), and lines
+  // sharing a parent value (e.g. saga) form one block.
+  type Line = { value: string | null; label: string; parts: typeof segs };
+  const lines: Line[] = [];
+  for (const x of segs) {
+    const v = Object.values(x.groupings)[0] ?? null;
+    const last = lines.at(-1);
+    if (last && v && last.value === v) last.parts.push(x); else lines.push({ value: v, label: x.label, parts: [x] });
+  }
+  const blocks: { parent: string | null; lines: Line[] }[] = [];
+  for (const l of lines) {
+    const parent = l.value ? withAncestors(l.value, schemes)[1] ?? null : null;
+    const last = blocks.at(-1);
+    if (last && last.parent === parent) last.lines.push(l); else blocks.push({ parent, lines: [l] });
+  }
+  const noun = leafScheme ? `${leafScheme.label}s` : 'Parts';
+  const arcCount = new Set(lines.map((l) => l.value ?? l.label)).size;
+  return (
+    <Section title={`${noun} (${arcCount})`}>
+      <div className="space-y-2 text-sm">
+        {blocks.map((b, i) => (
+          <div key={i}>
+            {b.parent && <p className="text-xs font-semibold text-muted-foreground">{valueLabel(b.parent)}</p>}
+            <ul className="space-y-1">
+              {b.lines.map((l, j) => {
+                const allFiller = l.parts.every((x) => x.filler);
+                const notes = [...new Set(l.parts.map((x) => x.note).filter(Boolean))];
+                return (
+                  <li key={j}>
+                    <div className="flex flex-wrap items-baseline gap-x-2">
+                      <span>{l.label}</span>
+                      {allFiller && <Badge variant="outline" className="text-[0.7rem]">Filler</Badge>}
+                      <span className="text-xs text-muted-foreground">
+                        {l.parts.map((x, k) => (
+                          <span key={k}>{k > 0 && ', '}{k > 0 ? rangeText(x.range).replace(/^\S+ /, '') : rangeText(x.range)}{x.filler && !allFiller ? ' (filler)' : ''}</span>
+                        ))}
+                        {[...new Set(l.parts.map((x) => x.source_url))].map((u) => <span key={u}>{cite(u)}</span>)}
+                      </span>
+                    </div>
+                    {notes.map((n, k) => <p key={k} className="text-xs text-muted-foreground"><SpoilerText unitKey={row.key}>{n}</SpoilerText></p>)}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </Section>
   );
 }
 
@@ -68,7 +128,7 @@ export function DetailDrawer() {
   const Verb = verb[0]!.toUpperCase() + verb.slice(1);
   const isPrint = row?.medium === 'print';
   // Numbered source list; facts with their own source (e.g. word counts) cite it Wikipedia-style: [n].
-  const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...row.title.source_urls])] : [];
+  const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...(row.unit.segments ?? []).map((x) => x.source_url), ...row.title.source_urls])] : [];
   const cite = (url: string | null) => {
     const n = url ? sources.indexOf(url) + 1 : 0;
     if (!row || !n) return null;
@@ -142,6 +202,7 @@ export function DetailDrawer() {
               </dl>
               <PlatformReleases releases={row.unit.platform_releases ?? []} cite={cite} />
               <Viewership unit={row.unit} unitKey={row.key} cite={cite} />
+              <Segments row={row} cite={cite} />
 
               {row.title.constituents.length > 0 && (
                 <Section title={`Episodes in this crossover (${row.title.constituents.length})`}>

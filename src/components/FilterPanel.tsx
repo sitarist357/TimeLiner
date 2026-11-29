@@ -13,6 +13,7 @@ import { Slider } from '@/components/ui/slider';
 import { TIER_TEXT, TYPE_TEXT } from '@/domain/labels';
 import { Separator } from '@/components/ui/separator';
 import { Input } from '@/components/ui/input';
+import { isDescendant, unitGroupValues } from '@/domain/groupings';
 
 /** Lists longer than this get a search box and scroll inside a fixed height (studios across all universes run to hundreds). */
 const SEARCH_FROM = 10;
@@ -24,7 +25,7 @@ function toggleIn<T>(list: T[], v: T, on: boolean): T[] {
 }
 
 function CheckGroup({ legend, options, value, onChange, hint }: {
-  legend: string; options: { id: string; label: string; count: number; help?: string; indent?: boolean }[]; value: string[]; onChange: (v: string[]) => void; hint?: string;
+  legend: string; options: { id: string; label: string; count: number; help?: string; indent?: boolean | number }[]; value: string[]; onChange: (v: string[]) => void; hint?: string;
 }) {
   const uid = useId();
   const [query, setQuery] = useState('');
@@ -46,7 +47,7 @@ function CheckGroup({ legend, options, value, onChange, hint }: {
       {shown.map((o) => {
         const id = `${uid}-${o.id}`.replace(/[^\w-]+/g, '-');
         return (
-          <div key={o.id} className={o.indent ? 'flex items-start gap-2 pl-5' : 'flex items-start gap-2'}>
+          <div key={o.id} className="flex items-start gap-2" style={o.indent ? { paddingLeft: `${1.25 * Number(o.indent)}rem` } : undefined}>
             <Checkbox id={id} aria-describedby={o.help ? id + "-help" : undefined} className="mt-0.5" checked={value.includes(o.id)} onCheckedChange={(c) => onChange(toggleIn(value, o.id, c === true))} />
             <div className="min-w-0">
               <Label htmlFor={id} className="inline text-sm font-normal leading-tight">
@@ -80,7 +81,7 @@ export function FilterPanel({ scoped, sortOptions }: { scoped: Row[]; sortOption
     const types = count(scoped, (r) => r.type);
     const platforms = count(scoped, (r) => r.platform);
     const studios = count(scoped, (r) => [r.studio, r.label]);
-    const groupVals = count(scoped, (r) => Object.values(r.unit.groupings));
+    const groupVals = count(scoped, (r) => [...unitGroupValues(r.unit, r.universe.grouping_schemes)]);
     const status = count(scoped, (r) => r.unit.status);
     const conf = count(scoped, (r) => r.unit.in_universe.confidence);
     const branches = count(scoped, (r) => r.branch.id);
@@ -108,12 +109,21 @@ export function FilterPanel({ scoped, sortOptions }: { scoped: Row[]; sortOption
     // labelled from the data, so universes can add schemes such as "Origin" without code changes.
     const schemes = u?.grouping_schemes ?? [];
     const groupingBoxes = schemes.filter((g) => !g.parent_scheme).map((root) => {
-      const members = [root, ...schemes.filter((g) => g.parent_scheme === root.id)];
-      return {
-        id: root.id, legend: members.map((g) => g.label).join(' / '),
-        options: members.flatMap((g) => [...g.values].sort((a, b) => a.order - b.order)
-          .filter((v) => groupVals.has(v.id)).map((v) => ({ id: v.id, label: v.label, count: groupVals.get(v.id)!, help: undefined, indent: Boolean(g.parent_scheme) }))),
-      };
+      // Values nested under their parent value (Saga › Arc › …), any depth.
+      const members = schemes.filter((g) => g.id === root.id || isDescendant(g, root.id, schemes));
+      const depthOf = (g: (typeof schemes)[number]) => { let d = 0; for (let p = g.parent_scheme; p; p = schemes.find((x) => x.id === p)?.parent_scheme ?? null) d++; return d; };
+      const byOrder = (g: (typeof schemes)[number]) => [...g.values].sort((a, b) => a.order - b.order).filter((v) => groupVals.has(v.id));
+      const emit = (g: (typeof schemes)[number], parent: string | null): { id: string; label: string; count: number; help?: string; indent?: number }[] =>
+        byOrder(g).filter((v) => parent === null || v.parent === parent).flatMap((v) => [
+          { id: v.id, label: v.label, count: groupVals.get(v.id)!, indent: depthOf(g) },
+          ...members.filter((c) => c.parent_scheme === g.id).flatMap((c) => emit(c, v.id)),
+        ]);
+      // Child values without a parent value are listed after the tree.
+      const placed = new Set<string>();
+      const options = emit(root, null);
+      options.forEach((o) => placed.add(o.id));
+      for (const g of members) for (const v of byOrder(g)) if (!placed.has(v.id)) { options.push({ id: v.id, label: v.label, count: groupVals.get(v.id)!, indent: depthOf(g) }); placed.add(v.id); }
+      return { id: root.id, legend: members.map((g) => g.label).join(' / '), options };
     }).filter((b) => b.options.length);
     const cont = ds.continuities.find((c) => c.id === state.c);
     return {

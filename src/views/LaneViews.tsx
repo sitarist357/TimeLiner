@@ -12,12 +12,12 @@ import { formatYear } from '@/domain/dates';
 import { markerColor, markerShape } from '@/components/Marker';
 import { ChartTip, PointShape, RowTip, usePinnedTip } from '@/components/ChartTip';
 
-function Lane({ title, subtitle, rows, meta = 'release' }: { title: string; subtitle?: string; rows: Row[]; meta?: 'release' | 'in-universe' | 'both' }) {
+function Lane({ title, subtitle, rows, meta = 'release', parts }: { title: string; subtitle?: string; rows: Row[]; meta?: 'release' | 'in-universe' | 'both'; parts?: Map<string, string> }) {
   return (
     <section className="border border-border bg-card p-3" aria-label={title}>
       <h3 className="font-heading text-base font-bold" style={{ color: 'var(--u-primary)' }}>{title} <span className="text-sm font-normal text-muted-foreground">({rows.length})</span></h3>
       {subtitle && <p className="mb-1 text-xs text-muted-foreground">{subtitle}</p>}
-      <ul className="mt-1 space-y-0.5">{rows.map((r) => <UnitItem key={r.key} row={r} meta={meta} />)}</ul>
+      <ul className="mt-1 space-y-0.5">{rows.map((r) => <UnitItem key={r.key} row={r} meta={meta} part={parts?.get(r.key)} />)}</ul>
     </section>
   );
 }
@@ -50,15 +50,25 @@ export function GroupingsView({ rows }: { rows: Row[] }) {
   const tree = groupings(rows, ds, state.u === 'all' ? ds.universes[0]!.id : state.u);
   if (!rows.length) return <Empty />;
   if (!tree.length) return <p className="text-muted-foreground">This universe defines no Phase/Saga/Chapter groupings.</p>;
-  const render = (n: GroupNode, depth: number) => (
-    <section key={n.id} className={depth ? 'mt-3' : 'mb-8'} aria-label={n.label}>
-      {depth === 0
-        ? <h2 className="font-heading mb-2 border-b border-border pb-1 text-xl font-bold" style={{ color: 'var(--u-primary)' }}>{n.label}</h2>
-        : null}
-      {n.children.length ? <div className="grid gap-4 md:grid-cols-2">{n.children.map((c) => <Lane key={c.id} title={c.label} rows={c.rows} />)}</div>
-        : depth === 0 ? <Lane title={n.label} rows={n.rows} /> : null}
-    </section>
-  );
+  // Leaf values are lanes; values with children are headed sections holding their children (any depth), plus a lane
+  // for units directly under them (e.g. a Doctor's seasons outside any story arc).
+  const render = (n: GroupNode, depth: number): ReactNode => {
+    if (!n.children.length) {
+      const lane = <Lane key={n.id} title={n.label} rows={n.rows} parts={n.parts} />;
+      return depth === 0 ? <section key={n.id} className="mb-8" aria-label={n.label}><h2 className="font-heading mb-2 border-b border-border pb-1 text-xl font-bold" style={{ color: 'var(--u-primary)' }}>{n.label}</h2>{lane}</section> : lane;
+    }
+    return (
+      <section key={n.id} className={depth ? 'md:col-span-2' : 'mb-8'} aria-label={n.label}>
+        {depth === 0
+          ? <h2 className="font-heading mb-2 border-b border-border pb-1 text-xl font-bold" style={{ color: 'var(--u-primary)' }}>{n.label}</h2>
+          : <h3 className="font-heading mb-2 text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{n.label}</h3>}
+        <div className="grid gap-4 md:grid-cols-2">
+          {n.rows.length > 0 && <Lane title={`No ${(n.childLabel ?? 'group').toLowerCase()}`} rows={n.rows} parts={n.parts} />}
+          {n.children.map((c) => render(c, depth + 1))}
+        </div>
+      </section>
+    );
+  };
   return <div>{tree.map((n) => render(n, 0))}</div>;
 }
 

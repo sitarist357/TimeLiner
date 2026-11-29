@@ -1,4 +1,5 @@
 // Filter state, URL (de)serialisation and the filter predicate. Pure and unit-tested.
+import { unitGroupValues } from './groupings.ts';
 import type { CanonTier, Status, TitleType } from './schema.ts';
 import type { Row } from './model.ts';
 
@@ -147,7 +148,7 @@ export function applyFilters(rows: Row[], s: FilterState, o: FilterOptions): Row
     if (s.tiers.length && !s.tiers.includes(r.tier)) return false;
     if (s.platforms.length && !s.platforms.includes(r.platform)) return false;
     if (s.studios.length && !s.studios.includes(r.studio) && !(r.label && s.studios.includes(r.label))) return false;
-    if (s.groupings.length && !Object.values(r.unit.groupings).some((v) => v && s.groupings.includes(v))) return false;
+    if (s.groupings.length) { const g = unitGroupValues(r.unit, r.universe.grouping_schemes); if (!s.groupings.some((v) => g.has(v))) return false; }
     if (s.status.length && !s.status.includes(r.unit.status)) return false;
     if (s.tags.length && !s.tags.some((t) => r.title.characters.includes(t) || r.title.franchises.includes(t))) return false;
     if (s.people.length && !r.title.credits.some((c) => c.qid && s.people.includes(c.qid))) return false;

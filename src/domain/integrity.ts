@@ -49,6 +49,9 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
   const studios = new Map(ds.studios.map((s) => [s.id, s]));
   const platforms = new Set(ds.platforms.map((p) => p.id));
 
+  // Registry labels reach the UI: a label equal to its id is an unfinished entry (e.g. "fuji-tv").
+  for (const x of [...ds.platforms, ...ds.studios]) if (x.label === x.id) err('registry-label', x.id, 'label is the raw id; give it a display name');
+
   for (const u of ds.universes) {
     const c = conts.get(u.default_continuity);
     if (!c || c.universe !== u.id) err('ref-default-continuity', u.id, `default_continuity "${u.default_continuity}" missing or not in universe`);
@@ -153,6 +156,29 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
       for (const [k, v] of Object.entries(unit.groupings)) {
         if (!c.grouping_schemes.includes(k)) err('ref-grouping', w, `grouping "${k}" not used by continuity ${c.id}`);
         else if (v && !u?.grouping_schemes.find((g) => g.id === k)?.values.some((x) => x.id === v)) err('ref-grouping-value', w, `"${v}" not a value of ${k}`);
+      }
+      // segments (arcs inside a unit): known schemes and values, ordered ranges, inside the unit's episode span
+      if (unit.segments?.length) {
+        // Overall episode numbers: this unit covers (sum of earlier units' episode counts) + 1 ... + its own count.
+        const idx = t.units.indexOf(unit);
+        const earlier = t.units.slice(0, idx);
+        const span = earlier.every((x) => x.episode_count) && unit.episode_count
+          ? { from: earlier.reduce((n, x) => n + x.episode_count!, 0) + 1, to: earlier.reduce((n, x) => n + x.episode_count!, 0) + unit.episode_count }
+          : null;
+        let prev: { kind: string; to: number } | null = null;
+        unit.segments.forEach((sg, i) => {
+          const sw = `${w} segment ${i + 1} (${sg.label})`;
+          for (const [k, v] of Object.entries(sg.groupings)) {
+            if (!c.grouping_schemes.includes(k)) err('ref-grouping', sw, `grouping "${k}" not used by continuity ${c.id}`);
+            else if (!u?.grouping_schemes.find((g) => g.id === k)?.values.some((x) => x.id === v)) err('ref-grouping-value', sw, `"${v}" not a value of ${k}`);
+          }
+          const r = sg.range;
+          if (r.to !== null && r.to < r.from) err('segment-range', sw, `range ${r.from}-${r.to} is reversed`);
+          if (r.to === null && i !== unit.segments!.length - 1) err('segment-range', sw, 'only the last segment can be open-ended');
+          if (prev && prev.kind === r.kind && r.from <= prev.to) warn('segment-overlap', sw, `starts at ${r.from}, before the previous segment ends (${prev.to})`);
+          if (r.kind === 'episode' && span && (r.from < span.from || (r.to ?? r.from) > span.to)) err('segment-span', sw, `episodes ${r.from}-${r.to ?? ''} outside this unit's episodes ${span.from}-${span.to}`);
+          prev = { kind: r.kind, to: r.to ?? Number.POSITIVE_INFINITY };
+        });
       }
       // release / status
       const d = unit.release.date;

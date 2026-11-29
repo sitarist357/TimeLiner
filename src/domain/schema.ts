@@ -173,6 +173,23 @@ export const Money = z.object({
 
 export const EpisodeRef = z.object({ season: z.number().int().min(0), episode: z.number().int().min(1) });
 
+/** A cited sub-range of a unit (e.g. a story arc inside an anime season, or inside a whole manga run), carrying its own
+ *  grouping values (usually the leaf scheme, e.g. arc; parents such as saga follow from the value's `parent`). Episode
+ *  numbers are the overall numbers the source uses; an arc crossing a season boundary is one segment in each season. */
+export const Segment = z.object({
+  label: z.string().min(1),
+  range: z.object({
+    kind: z.enum(['episode', 'chapter', 'issue']),
+    from: z.number().int().min(0),
+    to: z.number().int().min(0).nullable(), // null = still running
+  }),
+  groupings: z.record(z.string(), slug),
+  /** Anime-original material (not adapted from the source manga), as the cited source says. */
+  filler: z.boolean().default(false),
+  source_url: url,
+  note: z.string().default(''),
+});
+
 export const Unit = z.object({
   id: slug,
   label: z.string(), // e.g. "Film", "Season 1", "Season 1, ep. 1"
@@ -197,6 +214,8 @@ export const Unit = z.object({
   }),
   status: Status,
   groupings: z.record(z.string(), slug.nullable()).default({}),
+  /** Arcs (or other sub-ranges) inside this unit, in order. Optional: absent = none. */
+  segments: z.array(Segment).optional(),
   platform_or_network: slug.nullable().default(null), // null = inherit
   /** Games (R-52): earliest release on each platform (registry: platforms), from the cited Wikipedia infobox revision. */
   platform_releases: z.array(z.object({ platform: slug, date: isoDate, region: z.string().nullable().default(null), source_url: url })).optional(), // absent = none
@@ -344,6 +363,7 @@ export type AltOrder = z.infer<typeof AltOrder>;
 export type Branch = z.infer<typeof Branch>;
 export type Title = z.infer<typeof Title>;
 export type Unit = z.infer<typeof Unit>;
+export type Segment = z.infer<typeof Segment>;
 export type PartialDate = z.infer<typeof PartialDate>;
 export type InUniverse = z.infer<typeof InUniverse>;
 export type Studio = z.infer<typeof Studio>;

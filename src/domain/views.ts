@@ -3,6 +3,7 @@ import { isoToNumber } from './dates.ts';
 import { byInUniverse, byRelease, titleLabel, type Dataset, type Row } from './model.ts';
 import type { FilterState, SortId } from './filters.ts';
 import type { Branch } from './schema.ts';
+import { rangeText, segmentsIn, unitGroupValues } from './groupings.ts';
 
 // ---------------------------------------------------------------- ordering
 export function sortRows(rows: Row[], sort: SortId, opts: { altOrder?: string[]; watched?: Set<string> } = {}): Row[] {
@@ -160,30 +161,43 @@ export function swimlanes(rows: Row[], key: (r: Row) => string, labelOf: (id: st
 /** Studio view key: label when present (e.g. Marvel Spotlight) else studio, so both Marvel Televisions separate. */
 export const studioKey = (r: Row) => r.label ?? r.studio;
 
-// ---------------------------------------------------------------- 5. groupings (Phase / Saga / Chapter)
-export interface GroupNode { id: string; label: string; rows: Row[]; children: GroupNode[] }
+// ---------------------------------------------------------------- 5. groupings (Phase / Saga / Chapter / Arc)
+/** rows: units under this value but under none of its child values. parts: per row, the segments (e.g. episode
+ *  ranges of an arc inside a season) that put it here. childLabel: the child scheme's label, when there are children. */
+export interface GroupNode { id: string; label: string; rows: Row[]; children: GroupNode[]; parts?: Map<string, string>; childLabel?: string }
 export function groupings(rows: Row[], ds: Dataset, universeId: string): GroupNode[] {
   const u = ds.universes.find((x) => x.id === universeId);
   if (!u || !u.grouping_schemes.length) return [];
-  const leaf = u.grouping_schemes.find((g) => !u.grouping_schemes.some((o) => o.parent_scheme === g.id))!;
-  const parent = leaf.parent_scheme ? u.grouping_schemes.find((g) => g.id === leaf.parent_scheme) : undefined;
+  const schemes = u.grouping_schemes;
+  // The first scheme without children is the leaf; its ancestors form the chain shown (e.g. Saga > Phase, Saga > Arc).
+  const leaf = schemes.find((g) => !schemes.some((o) => o.parent_scheme === g.id))!;
+  const chain = [leaf];
+  for (let p = schemes.find((x) => x.id === chain[0]!.parent_scheme); p && !chain.includes(p); p = schemes.find((x) => x.id === chain[0]!.parent_scheme)) chain.unshift(p);
   const sorted = sortRows(rows, 'release');
-  const leafNodes = [...leaf.values].sort((a, b) => a.order - b.order).map((v) => ({
-    id: v.id, label: v.label, parent: v.parent, rows: sorted.filter((r) => r.unit.groupings[leaf.id] === v.id), children: [] as GroupNode[],
-  }));
-  const none: GroupNode = { id: 'none', label: `No ${leaf.label.toLowerCase()}`, rows: sorted.filter((r) => !r.unit.groupings[leaf.id]), children: [] };
-  let out: GroupNode[];
-  if (parent) {
-    out = [...parent.values].sort((a, b) => a.order - b.order).map((p) => ({
-      id: p.id, label: p.label, rows: [], children: leafNodes.filter((l) => l.parent === p.id).filter((l) => l.rows.length).map(({ parent: _p, ...n }) => n),
-    }));
-    const orphans = leafNodes.filter((l) => !l.parent && l.rows.length).map(({ parent: _p, ...n }) => n);
-    if (orphans.length) out.push({ id: 'unassigned-saga', label: `No ${parent.label.toLowerCase()} yet`, rows: [], children: orphans });
-    out = out.filter((n) => n.children.length);
-  } else {
-    out = leafNodes.filter((l) => l.rows.length).map(({ parent: _p, ...n }) => n);
+  const has = (r: Row, v: string) => unitGroupValues(r.unit, schemes).has(v);
+  const byOrder = <T extends { order: number }>(vs: T[]) => [...vs].sort((a, b) => a.order - b.order);
+  const build = (level: number, parent: string | null | undefined): GroupNode[] => {
+    const g = chain[level]!;
+    return byOrder(g.values).filter((v) => parent === undefined || (v.parent ?? null) === parent).map((v) => {
+      const children = level + 1 < chain.length ? build(level + 1, v.id) : [];
+      const childIds = new Set(chain[level + 1]?.values.filter((c) => c.parent === v.id).map((c) => c.id) ?? []);
+      const mine = sorted.filter((r) => has(r, v.id) && ![...childIds].some((c) => has(r, c)));
+      const parts = new Map<string, string>();
+      for (const r of mine) {
+        const segs = segmentsIn(r.unit, v.id, schemes);
+        if (segs.length) parts.set(r.key, segs.map((x) => rangeText(x.range)).join(', '));
+      }
+      return { id: v.id, label: v.label, rows: mine, children, ...(parts.size ? { parts } : {}), ...(children.length ? { childLabel: chain[level + 1]!.label } : {}) };
+    }).filter((n) => n.rows.length || n.children.length);
+  };
+  const out = build(0, undefined);
+  if (chain.length > 1) {
+    const orphans = build(1, null);
+    if (orphans.length) out.push({ id: 'unassigned-saga', label: `No ${chain[0]!.label.toLowerCase()} yet`, rows: [], children: orphans, childLabel: chain[1]!.label });
   }
-  if (none.rows.length) out.push(none);
+  const chainVals = chain.flatMap((g) => g.values.map((v) => v.id));
+  const none = sorted.filter((r) => !chainVals.some((v) => has(r, v)));
+  if (none.length) out.push({ id: 'none', label: `No ${leaf.label.toLowerCase()}`, rows: none, children: [] });
   return out;
 }
 
