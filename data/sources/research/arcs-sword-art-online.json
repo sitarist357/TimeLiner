@@ -1,0 +1,815 @@
+{
+  "universe": "sword-art-online",
+  "schemes": [
+    {
+      "id": "part",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "alicization-part",
+          "label": "Alicization (Project Alicization)",
+          "order": 1,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "part",
+      "values": [
+        {
+          "id": "aincrad-arc",
+          "label": "Aincrad",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "fairy-dance-arc",
+          "label": "Fairy Dance",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "phantom-bullet-arc",
+          "label": "Phantom Bullet",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "calibur-arc",
+          "label": "Calibur",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "mothers-rosario-arc",
+          "label": "Mother's Rosario",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "alicization-beginning-arc",
+          "label": "Alicization Beginning",
+          "order": 6,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-running-arc",
+          "label": "Alicization Running",
+          "order": 7,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-turning-arc",
+          "label": "Alicization Turning",
+          "order": 8,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-rising-arc",
+          "label": "Alicization Rising",
+          "order": 9,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-dividing-arc",
+          "label": "Alicization Dividing",
+          "order": 10,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-uniting-arc",
+          "label": "Alicization Uniting",
+          "order": 11,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-invading-arc",
+          "label": "Alicization Invading",
+          "order": 12,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-exploding-arc",
+          "label": "Alicization Exploding",
+          "order": 13,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-awakening-arc",
+          "label": "Alicization Awakening",
+          "order": 14,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "alicization-lasting-arc",
+          "label": "Alicization Lasting",
+          "order": 15,
+          "parent": "alicization-part"
+        },
+        {
+          "id": "unital-ring-arc",
+          "label": "Unital Ring",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "squad-jam-arc",
+          "label": "Squad Jam",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "2nd-squad-jam-arc",
+          "label": "2nd Squad Jam",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "3rd-squad-jam-arc",
+          "label": "3rd Squad Jam: Betrayers' Choice",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "one-summer-day-arc",
+          "label": "One Summer Day",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "4th-squad-jam-arc",
+          "label": "4th Squad Jam",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "five-ordeals-arc",
+          "label": "Five Ordeals",
+          "order": 22,
+          "parent": null
+        },
+        {
+          "id": "5th-squad-jam-arc",
+          "label": "5th Squad Jam",
+          "order": 23,
+          "parent": null
+        },
+        {
+          "id": "invitation-from-vivi-arc",
+          "label": "Invitation from Vivi",
+          "order": 24,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "sao-ln": [
+      "part",
+      "arc"
+    ],
+    "sao-anime": [
+      "part",
+      "arc"
+    ],
+    "sao-ggo-ln": [
+      "arc"
+    ],
+    "sao-ggo-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "sword-art-online-anime-s1": [
+      {
+        "label": "Aincrad",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "aincrad-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Anime main page: \"Aincrad arc\" table, episodes 1-14."
+      },
+      {
+        "label": "Fairy Dance",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "fairy-dance-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Anime main page: \"Fairy Dance arc\" table, episodes 15-25."
+      }
+    ],
+    "sword-art-online-anime-s2": [
+      {
+        "label": "Phantom Bullet",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "phantom-bullet-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+        "note": "Wikipedia (TV series): \"The first 14 episodes of the second season ... Phantom Bullet arc.\" Season episodes 1-14 = overall 26-39."
+      },
+      {
+        "label": "Calibur",
+        "range": {
+          "kind": "episode",
+          "from": 40,
+          "to": 42
+        },
+        "groupings": {
+          "arc": "calibur-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+        "note": "Wikipedia: \"Episodes 15 to 17 cover the Calibur arc\" (season numbers; overall 40-42). The wiki anime page agrees (Calibur arc 15-17)."
+      },
+      {
+        "label": "Mother's Rosario",
+        "range": {
+          "kind": "episode",
+          "from": 43,
+          "to": 49
+        },
+        "groupings": {
+          "arc": "mothers-rosario-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+        "note": "Wikipedia: \"episodes 18 to 24 covering volume 7 of the novels, the Mother's Rosario arc\" (season numbers; overall 43-49). The wiki anime page agrees (18-24)."
+      }
+    ],
+    "sword-art-online-anime-s3": [
+      {
+        "label": "Alicization Beginning",
+        "range": {
+          "kind": "episode",
+          "from": 50,
+          "to": 53
+        },
+        "groupings": {
+          "arc": "alicization-beginning-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Running",
+        "range": {
+          "kind": "episode",
+          "from": 54,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "alicization-running-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Turning",
+        "range": {
+          "kind": "episode",
+          "from": 58,
+          "to": 61
+        },
+        "groupings": {
+          "arc": "alicization-turning-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Rising",
+        "range": {
+          "kind": "episode",
+          "from": 62,
+          "to": 65
+        },
+        "groupings": {
+          "arc": "alicization-rising-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Dividing",
+        "range": {
+          "kind": "episode",
+          "from": 66,
+          "to": 69
+        },
+        "groupings": {
+          "arc": "alicization-dividing-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Uniting",
+        "range": {
+          "kind": "episode",
+          "from": 70,
+          "to": 73
+        },
+        "groupings": {
+          "arc": "alicization-uniting-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here. Wikipedia: season 3 \"ended with episode 24 - completing the fourteenth volume of the novel, Alicization Uniting\"."
+      }
+    ],
+    "sword-art-online-anime-s4": [
+      {
+        "label": "Alicization Invading",
+        "range": {
+          "kind": "episode",
+          "from": 74,
+          "to": 78
+        },
+        "groupings": {
+          "arc": "alicization-invading-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Exploding",
+        "range": {
+          "kind": "episode",
+          "from": 79,
+          "to": 83
+        },
+        "groupings": {
+          "arc": "alicization-exploding-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Awakening",
+        "range": {
+          "kind": "episode",
+          "from": 84,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "alicization-awakening-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      },
+      {
+        "label": "Alicization Lasting",
+        "range": {
+          "kind": "episode",
+          "from": 91,
+          "to": 96
+        },
+        "groupings": {
+          "arc": "alicization-lasting-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+      }
+    ],
+    "sword-art-online-light-novel": [
+      {
+        "label": "Aincrad",
+        "range": {
+          "kind": "volume",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "aincrad-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Range numbers are light novel volume numbers; Wikipedia volume titles: 1 and 2 are \"Aincrad\"."
+      },
+      {
+        "label": "Fairy Dance",
+        "range": {
+          "kind": "volume",
+          "from": 3,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "fairy-dance-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume numbers; volumes 3 and 4 are titled \"Fairy Dance\"."
+      },
+      {
+        "label": "Phantom Bullet",
+        "range": {
+          "kind": "volume",
+          "from": 5,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "phantom-bullet-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume numbers; volumes 5 and 6 are titled \"Phantom Bullet\"."
+      },
+      {
+        "label": "Mother's Rosario",
+        "range": {
+          "kind": "volume",
+          "from": 7,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "mothers-rosario-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number; volume 7 is titled \"Mother's Rosary\" on Wikipedia (\"Rosario\" elsewhere)."
+      },
+      {
+        "label": "Alicization Beginning",
+        "range": {
+          "kind": "volume",
+          "from": 9,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "alicization-beginning-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 9."
+      },
+      {
+        "label": "Alicization Running",
+        "range": {
+          "kind": "volume",
+          "from": 10,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "alicization-running-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 10."
+      },
+      {
+        "label": "Alicization Turning",
+        "range": {
+          "kind": "volume",
+          "from": 11,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "alicization-turning-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 11."
+      },
+      {
+        "label": "Alicization Rising",
+        "range": {
+          "kind": "volume",
+          "from": 12,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "alicization-rising-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 12."
+      },
+      {
+        "label": "Alicization Dividing",
+        "range": {
+          "kind": "volume",
+          "from": 13,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "alicization-dividing-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 13."
+      },
+      {
+        "label": "Alicization Uniting",
+        "range": {
+          "kind": "volume",
+          "from": 14,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "alicization-uniting-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 14."
+      },
+      {
+        "label": "Alicization Invading",
+        "range": {
+          "kind": "volume",
+          "from": 15,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "alicization-invading-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 15."
+      },
+      {
+        "label": "Alicization Exploding",
+        "range": {
+          "kind": "volume",
+          "from": 16,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "alicization-exploding-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 16."
+      },
+      {
+        "label": "Alicization Awakening",
+        "range": {
+          "kind": "volume",
+          "from": 17,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "alicization-awakening-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 17."
+      },
+      {
+        "label": "Alicization Lasting",
+        "range": {
+          "kind": "volume",
+          "from": 18,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "alicization-lasting-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 18."
+      },
+      {
+        "label": "Unital Ring",
+        "range": {
+          "kind": "volume",
+          "from": 21,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "unital-ring-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number 21 (\"Unital Ring I\")."
+      },
+      {
+        "label": "Unital Ring",
+        "range": {
+          "kind": "volume",
+          "from": 23,
+          "to": null
+        },
+        "groupings": {
+          "arc": "unital-ring-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume numbers from 23 (\"Unital Ring II\"; volume 29 = \"Unital Ring VIII\", April 10, 2026). The arc is still running, so the end is open."
+      }
+    ],
+    "sword-art-online-alternative-ggo-anime-s1": [
+      {
+        "label": "Squad Jam",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Anime main page, Gun Gale Online section: \"Squad Jam arc\" (episodes 1-5, plus recap 5.5)."
+      },
+      {
+        "label": "2nd Squad Jam",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "2nd-squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "\"2nd Squad Jam arc\" (episodes 6-12, plus recap 12.5)."
+      }
+    ],
+    "sword-art-online-alternative-ggo-anime-s2": [
+      {
+        "label": "3rd Squad Jam: Betrayers' Choice",
+        "range": {
+          "kind": "episode",
+          "from": 13,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "3rd-squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "Anime main page, Gun Gale Online II section: \"3rd Squad Jam: Betrayers' Choice arc\", season episodes 1-8 (overall 13-20)."
+      },
+      {
+        "label": "One Summer Day",
+        "range": {
+          "kind": "episode",
+          "from": 21,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "one-summer-day-arc"
+        },
+        "filler": false,
+        "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+        "note": "\"One Summer Day arc\", season episodes 9-12 (overall 21-24)."
+      }
+    ],
+    "sword-art-online-alternative-ggo-light-novel": [
+      {
+        "label": "Squad Jam",
+        "range": {
+          "kind": "volume",
+          "from": 1,
+          "to": 1
+        },
+        "groupings": {
+          "arc": "squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume number; volume 1 \"Squad Jam\"."
+      },
+      {
+        "label": "2nd Squad Jam",
+        "range": {
+          "kind": "volume",
+          "from": 2,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "2nd-squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volumes 2-3 \"2nd Squad Jam: Start / Finish\"."
+      },
+      {
+        "label": "3rd Squad Jam: Betrayers' Choice",
+        "range": {
+          "kind": "volume",
+          "from": 4,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "3rd-squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volumes 4-5 \"3rd Squad Jam: Betrayers' Choice\"."
+      },
+      {
+        "label": "One Summer Day",
+        "range": {
+          "kind": "volume",
+          "from": 6,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "one-summer-day-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume 6 \"One Summer Day\"."
+      },
+      {
+        "label": "4th Squad Jam",
+        "range": {
+          "kind": "volume",
+          "from": 7,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "4th-squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volumes 7-9 \"4th Squad Jam: Start / Continue / Finish\"."
+      },
+      {
+        "label": "Five Ordeals",
+        "range": {
+          "kind": "volume",
+          "from": 10,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "five-ordeals-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume 10 \"Five Ordeals\"."
+      },
+      {
+        "label": "5th Squad Jam",
+        "range": {
+          "kind": "volume",
+          "from": 11,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "5th-squad-jam-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volumes 11-13 \"5th Squad Jam: Start / Continue / Finish\"."
+      },
+      {
+        "label": "Invitation from Vivi",
+        "range": {
+          "kind": "volume",
+          "from": 14,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "invitation-from-vivi-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+        "note": "Volume 14 \"Invitation from Vivi\" (a volume title, not a named arc)."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "light novel volume 8 (Early and Late), 19-20 (Moon Cradle), 22 (Kiss and Fly)": "Short-story / epilogue volumes; the Wikipedia list names them but they are not arcs (the wiki treats Calibur and Moon Cradle as side stories), so they have no segment.",
+    "Calibur (light novel)": "Calibur is in volume 8 with other stories, so it has no volume-level segment; it only appears in the anime (episodes 40-42).",
+    "Progressive films, Ordinal Scale, Extra Edition, Integral Domain": "Single-unit films/specials, no segments.",
+    "parent scheme": "The wiki gives no saga level except that the Alicization arc is split into volume-titled parts (Part 1 / Part 2: War of Underworld); only those carry the parent \"Alicization\".",
+    "filler": "The wiki flags no anime-original arcs, so no segment is filler."
+  },
+  "summary": "Arcs for the SAO anime (overall episodes 1-96 against Wikipedia's 25/24/24/23 per season unit), the main light novel (by volume number from Wikipedia's volume list), the Gun Gale Online anime (24 episodes) and the GGO light novel (volumes 1-14). Episode ranges come from the Sword Art Online Wiki anime page tables, checked against Wikipedia's Season 2 arc sentences. Alicization is split by light-novel volume titles (Beginning through Lasting) under a parent value \"Alicization\"; season 3 ends exactly at Uniting and season 4 covers Invading through Lasting. The light novel's Unital Ring arc is open-ended (to: null). Volume 8, Moon Cradle and Kiss and Fly volumes are not arcs and are skipped."
+}

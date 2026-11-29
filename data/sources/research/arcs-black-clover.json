@@ -1,0 +1,458 @@
+{
+  "universe": "black-clover",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "magic-knights-entrance-arc",
+          "label": "Magic Knights Entrance Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "dungeon-exploration-arc",
+          "label": "Dungeon Exploration Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "royal-capital-assault-arc",
+          "label": "Royal Capital Assault Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "eye-of-the-midnight-sun-encounter-arc",
+          "label": "Eye of the Midnight Sun Encounter Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "seabed-temple-arc",
+          "label": "Seabed Temple Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "witches-forest-arc",
+          "label": "Witches' Forest Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "royal-knights-arc",
+          "label": "Royal Knights Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "elf-reincarnation-arc",
+          "label": "Elf Reincarnation Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "heart-kingdom-joint-struggle-arc",
+          "label": "Heart Kingdom Joint Struggle Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "spade-kingdom-raid-arc",
+          "label": "Spade Kingdom Raid Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "arc-11",
+          "label": "Arc 11",
+          "order": 11,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "black-clover-anime": [
+      "arc"
+    ],
+    "black-clover-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "black-clover-anime-s1": [
+      {
+        "label": "Magic Knights Entrance Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "magic-knights-entrance-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Dungeon Exploration Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "dungeon-exploration-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Royal Capital Assault Arc",
+        "range": {
+          "kind": "episode",
+          "from": 20,
+          "to": 27
+        },
+        "groupings": {
+          "arc": "royal-capital-assault-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Eye of the Midnight Sun Encounter Arc",
+        "range": {
+          "kind": "episode",
+          "from": 28,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "eye-of-the-midnight-sun-encounter-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Seabed Temple Arc",
+        "range": {
+          "kind": "episode",
+          "from": 40,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "seabed-temple-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": "The Black Clover Wiki lists episode 51 under both this arc and the next (arc dates \"September 25, 2018\"); it is counted in the Witches' Forest Arc, where Wikipedia's episode list starts that arc."
+      },
+      {
+        "label": "Witches' Forest Arc",
+        "range": {
+          "kind": "episode",
+          "from": 51,
+          "to": 51
+        },
+        "groupings": {
+          "arc": "witches-forest-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      }
+    ],
+    "black-clover-anime-s2": [
+      {
+        "label": "Witches' Forest Arc",
+        "range": {
+          "kind": "episode",
+          "from": 52,
+          "to": 65
+        },
+        "groupings": {
+          "arc": "witches-forest-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Royal Knights Arc",
+        "range": {
+          "kind": "episode",
+          "from": 66,
+          "to": 95
+        },
+        "groupings": {
+          "arc": "royal-knights-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": "The Black Clover Wiki lists episode 96 under both this arc and the next (both \"August 13, 2019\"); it is counted in the Elf Reincarnation Arc."
+      },
+      {
+        "label": "Elf Reincarnation Arc",
+        "range": {
+          "kind": "episode",
+          "from": 96,
+          "to": 102
+        },
+        "groupings": {
+          "arc": "elf-reincarnation-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      }
+    ],
+    "black-clover-anime-s3": [
+      {
+        "label": "Elf Reincarnation Arc",
+        "range": {
+          "kind": "episode",
+          "from": 103,
+          "to": 154
+        },
+        "groupings": {
+          "arc": "elf-reincarnation-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      }
+    ],
+    "black-clover-anime-s4": [
+      {
+        "label": "Elf Reincarnation Arc",
+        "range": {
+          "kind": "episode",
+          "from": 155,
+          "to": 157
+        },
+        "groupings": {
+          "arc": "elf-reincarnation-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Heart Kingdom Joint Struggle Arc",
+        "range": {
+          "kind": "episode",
+          "from": 158,
+          "to": 167
+        },
+        "groupings": {
+          "arc": "heart-kingdom-joint-struggle-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Spade Kingdom Raid Arc",
+        "range": {
+          "kind": "episode",
+          "from": 168,
+          "to": 170
+        },
+        "groupings": {
+          "arc": "spade-kingdom-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": "Anime episodes 168-170 aired March 2021 (end of the first run), 171-179 from October 2026 (season 2)."
+      }
+    ],
+    "black-clover-anime-s5": [
+      {
+        "label": "Spade Kingdom Raid Arc",
+        "range": {
+          "kind": "episode",
+          "from": 171,
+          "to": 179
+        },
+        "groupings": {
+          "arc": "spade-kingdom-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": "Anime episodes 168-170 aired March 2021 (end of the first run), 171-179 from October 2026 (season 2)."
+      }
+    ],
+    "black-clover-manga": [
+      {
+        "label": "Magic Knights Entrance Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "magic-knights-entrance-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Dungeon Exploration Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 11,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "dungeon-exploration-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Royal Capital Assault Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 22,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "royal-capital-assault-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Eye of the Midnight Sun Encounter Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 56
+        },
+        "groupings": {
+          "arc": "eye-of-the-midnight-sun-encounter-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Seabed Temple Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 57,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "seabed-temple-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Witches' Forest Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 75,
+          "to": 101
+        },
+        "groupings": {
+          "arc": "witches-forest-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Royal Knights Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 102,
+          "to": 149
+        },
+        "groupings": {
+          "arc": "royal-knights-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Elf Reincarnation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 150,
+          "to": 228
+        },
+        "groupings": {
+          "arc": "elf-reincarnation-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Heart Kingdom Joint Struggle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 229,
+          "to": 260
+        },
+        "groupings": {
+          "arc": "heart-kingdom-joint-struggle-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Spade Kingdom Raid Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 261,
+          "to": 331
+        },
+        "groupings": {
+          "arc": "spade-kingdom-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": ""
+      },
+      {
+        "label": "Arc 11",
+        "range": {
+          "kind": "chapter",
+          "from": 332,
+          "to": 392
+        },
+        "groupings": {
+          "arc": "arc-11"
+        },
+        "filler": false,
+        "source_url": "https://blackclover.fandom.com/wiki/List_of_Story_Arcs?oldid=104414",
+        "note": "The Black Clover Wiki gives this arc no name (\"Arc 11\"). Chapters 332-392; the manga ended with chapter 392 on May 1, 2026. Not yet adapted."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "filler": "No filler or anime-original arcs are marked on the Black Clover Wiki story arcs, episodes or series pages (searched for \"filler\"), so none are flagged.",
+    "saga": "The Black Clover Wiki has no saga level above the arcs.",
+    "arc 11 name": "The Black Clover Wiki lists it only as \"Arc 11\"."
+  },
+  "summary": "Arcs are the Black Clover Wiki \"List of Story Arcs\" (11 arcs with chapter and episode lists, no sagas). Anime segments are cut at the home-media season edges 51/52, 102/103, 154/155 and 170/171 (Black Clover Wiki list of episodes, Year 1-4, then season 2). The wiki lists episodes 51 and 96 under two arcs each; they are counted in the later arc (Wikipedia's episode list also starts the Witches' Forest and Elf Reincarnation arcs there). Spade Kingdom Raid Arc runs to episode 179, the last aired by Nov 28, 2026. Manga arcs cover chapters 1-392 (ended); arc 11 is unnamed."
+}

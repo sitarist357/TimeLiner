@@ -1,0 +1,35 @@
+[
+  {
+    "id": "me-main",
+    "universe": "mass-effect",
+    "name": "Mass Effect (games, novels, comics and film)",
+    "short_name": "Mass Effect",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The BioWare trilogy and Andromeda, the tie-in novels and comics, and the anime film Paragon Lost, all dated in Common Era years. Wikipedia: \"Wikipedia (Mass Effect): \"The fourth game takes place in the Heleus Cluster of the Andromeda galaxy, 634 years after the events of its predecessor. In the midst of events of the first three games, the combined races of the Milky Way sent a number of ships to Andromeda\". Mass Effect Wiki, Timeline: \"Numerous events are backdated ... 2183 to 2186 CE for the Shepard trilogy, 2819 CE for Mass Effect: \"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Mass_Effect&oldid=1386788298",
+      "https://masseffect.fandom.com/wiki/Timeline?oldid=562065",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Mass_Effect_media&oldid=1386229806"
+    ],
+    "notes": ""
+  }
+]

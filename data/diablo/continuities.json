@@ -1,0 +1,39 @@
+[
+  {
+    "id": "diablo-main",
+    "universe": "diablo",
+    "name": "Diablo (Sanctuary)",
+    "short_name": "Diablo",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "era",
+      "before_label": "BAK",
+      "after_label": "AK",
+      "has_year_zero": true,
+      "label_position": "after",
+      "pad": 0,
+      "note": "Diablo Wiki, Timeline: \"Absolute dates are based on the numbering system of the Anno Kehjistani.\" Its year 0 heading is \"First-year of the Anno Kehjistani. Dates move upwards from this point.\" The wiki writes earlier years as negative numbers (e.g. \"c. -2100\"); BAK and AK are labels chosen here for the two directions."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Diablo I-IV with expansions and Diablo Immortal, on the Diablo Wiki's Anno Kehjistani numbering. Wikipedia: \"[Diablo Wiki, Timeline] The following is a timeline of the Diablo series. Absolute dates are based on the numbering system of the Anno Kehjistani.\"",
+    "source_urls": [
+      "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+    ],
+    "notes": ""
+  }
+]

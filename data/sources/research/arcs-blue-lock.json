@@ -1,0 +1,326 @@
+{
+  "universe": "blue-lock",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "introduction-arc",
+          "label": "Introduction Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "first-selection-arc",
+          "label": "First Selection Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "second-selection-arc",
+          "label": "Second Selection Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "third-selection-arc",
+          "label": "Third Selection Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "u-20-arc",
+          "label": "U-20 Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "neo-egoist-league-arc",
+          "label": "Neo Egoist League Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "u-20-world-cup-arc",
+          "label": "U-20 World Cup Arc",
+          "order": 7,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "bl-manga": [
+      "arc"
+    ],
+    "bl-anime": [
+      "arc"
+    ],
+    "bl-nagi": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "blue-lock-manga": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Story Arcs: Introduction Arc, chapters 1-4."
+      },
+      {
+        "label": "First Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "first-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Chapters 5-38."
+      },
+      {
+        "label": "Second Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 39,
+          "to": 86
+        },
+        "groupings": {
+          "arc": "second-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Chapters 39-86."
+      },
+      {
+        "label": "Third Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 87,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "third-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Chapters 87-108."
+      },
+      {
+        "label": "U-20 Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 109,
+          "to": 151
+        },
+        "groupings": {
+          "arc": "u-20-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Chapters 109-151."
+      },
+      {
+        "label": "Neo Egoist League Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 152,
+          "to": 302
+        },
+        "groupings": {
+          "arc": "neo-egoist-league-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Neo_Egoist_League_Arc?oldid=54374",
+        "note": "Arc infobox: \"manga = Chapter 152 - Chapter 302\"."
+      },
+      {
+        "label": "U-20 World Cup Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 303,
+          "to": null
+        },
+        "groupings": {
+          "arc": "u-20-world-cup-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/U-20_World_Cup_Arc?oldid=55398",
+        "note": "Arc infobox: \"manga = Chapter 303 - TBA\"; the arc is still running, so the end is open. The wiki's chapter list for it stops at 368; chapters 369-370 exist (Wikipedia list) and are taken to belong to it, since no later arc is named."
+      }
+    ],
+    "blue-lock-anime-s1": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Story Arcs: Introduction Arc, episodes 1-2."
+      },
+      {
+        "label": "First Selection Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "first-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Episodes 3-11. The wiki's Story Arcs page lists episode 11 under both First Selection and Second Selection; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Second Selection Arc",
+        "range": {
+          "kind": "episode",
+          "from": 12,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "second-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Episodes 11-23 on the wiki, from 12 here. The wiki's Story Arcs page lists episode 23 under both Second Selection and Third Selection; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Third Selection Arc",
+        "range": {
+          "kind": "episode",
+          "from": 24,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "third-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Third Selection is episodes 23-29 on the wiki; season 1 ends at episode 24 (Wikipedia list: 24 episodes), so this arc crosses into season 2."
+      }
+    ],
+    "blue-lock-anime-s2": [
+      {
+        "label": "Third Selection Arc",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "third-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "Third Selection continues to episode 29. The wiki's Story Arcs page lists episode 29 under both Third Selection and U-20 Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "U-20 Arc",
+        "range": {
+          "kind": "episode",
+          "from": 30,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "u-20-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs?oldid=55286",
+        "note": "U-20 Arc is episodes 29-38 on the wiki; from 30 here. Season 2 ends at episode 38 (Wikipedia list: 14 episodes, 25-38)."
+      }
+    ],
+    "blue-lock-episode-nagi-manga": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs_(Episode_Nagi)?oldid=47725",
+        "note": "Episode Nagi Story Arcs: Introduction Arc, chapters 1-4."
+      },
+      {
+        "label": "First Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "first-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs_(Episode_Nagi)?oldid=47725",
+        "note": "Chapters 5-11 (the wiki splits chapter 11 into 11.1 and 11.2; Wikipedia numbers 1-36 straight)."
+      },
+      {
+        "label": "Second Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 12,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "second-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs_(Episode_Nagi)?oldid=47725",
+        "note": "Chapters 12-32."
+      },
+      {
+        "label": "Third Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 33,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "third-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://bluelock.fandom.com/wiki/Story_Arcs_(Episode_Nagi)?oldid=47725",
+        "note": "Chapters 33-36; the manga ended after 36 chapters (Blue Lock Wiki, Blue Lock (Manga))."
+      }
+    ]
+  },
+  "unit_groupings": {
+    "blue-lock-episode-nagi-film": {
+      "arc": "first-selection-arc"
+    }
+  },
+  "replace_unit_groupings": [],
+  "not_found": {
+    "sagas": "The Blue Lock Wiki lists arcs without larger groups, so there is no parent scheme.",
+    "Episode Nagi film": "The Nagi Story Arcs page lists the film as the episode for the Introduction and First Selection arcs; it is a single unit, so it gets the later arc, First Selection, as a whole-unit grouping and no segments.",
+    "season 3": "Neo Egoist League is announced without a date, so there is no unit for it.",
+    "filler": "The wiki flags no anime-original arcs."
+  },
+  "summary": "Seven arcs from the Blue Lock Wiki Story Arcs page (oldid 55286) and its Neo Egoist League and U-20 World Cup arc pages. Manga chapters 1-302 are covered contiguously and the U-20 World Cup Arc is open-ended from chapter 303. Anime segments use overall episode numbers (24 + 14 = 38, as in Wikipedia); the wiki lists episodes 11, 23 and 29 under two arcs each and they are kept with the earlier arc, so the Third Selection crosses the season boundary (episode 24 in season 1, 25-29 in season 2). The Episode Nagi manga gets the same four arc names over chapters 1-36 from its own wiki page (oldid 47725)."
+}

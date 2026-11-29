@@ -1,0 +1,33 @@
+[
+  {
+    "id": "lore-olympus-main",
+    "universe": "lore-olympus",
+    "name": "Lore Olympus (webcomic)",
+    "short_name": "Lore Olympus",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The WEBTOON series by Rachel Smythe. Wikipedia: \"Wikipedia: \"a modern retelling of the relationship between the Greek goddess and god Persephone and Hades\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Lore_Olympus&oldid=1385698854"
+    ],
+    "notes": ""
+  }
+]

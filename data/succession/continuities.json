@@ -1,0 +1,33 @@
+[
+  {
+    "id": "succession-main",
+    "universe": "succession",
+    "name": "Succession",
+    "short_name": "Succession",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The four HBO seasons about the Roy family and Waystar RoyCo. Wikipedia: \"Succession … aired for four seasons on HBO from June 3, 2018, to May 28, 2023. The series centers on the Roy family, the owners of global media and entertainment conglomerate Waystar RoyCo\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Succession_(TV_series)&oldid=1387690174"
+    ],
+    "notes": ""
+  }
+]

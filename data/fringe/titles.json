@@ -1,0 +1,254 @@
+[
+  {
+    "id": "fringe",
+    "title": "Fringe",
+    "sort_title": null,
+    "type": "series",
+    "universe": "fringe",
+    "continuity": "fringe-main",
+    "studio_brand": "bad-robot",
+    "label": null,
+    "platform_or_network": "fox",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Fringe (TV series)",
+      "wikidata": "Q3815",
+      "tmdb": "1705",
+      "imdb": "tt1119644"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Fringe_(TV_series)",
+      "https://fringe.fandom.com/wiki/Original_Timeline?oldid=45555",
+      "https://en.wikipedia.org/w/index.php?title=Fringe_season_5&oldid=1364478616"
+    ],
+    "notes": "Wikipedia: \"It premiered on Fox on September 9, 2008, and concluded on January 18, 2013, after five seasons comprising 100 episodes.\" Season 1 has 20 broadcast episodes (21 produced; \"Unearthed\" aired in season 2 per the season 1 article, and the season 2 count of 23 includes it). The parallel universe and the rewritten timeline are inside the show's own continuity.",
+    "units": [
+      {
+        "id": "fringe-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 20,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2008
+          },
+          "end": {
+            "y": 2009
+          },
+          "label": "2008 – 2009",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "Fringe Wiki (Original Timeline): \"2008: Astrid Farnsworth joins Walter, Peter and Olivia Dunham … ZFT begins plot to release David Robert Jones from prison.\" \"2009: David Robert Jones is killed when Peter shuts off the portal … Olivia meets William Bell in the Twin Towers.\" The page captions the Original Timeline as \"the events of Fringe season 1-3\". The wiki dates events by year, not by season; matching them to season 1 (Astrid joins, Jones and ZFT, the Twin Towers meeting in the finale) is my reading of the events listed.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2008-09-09",
+          "end_date": "2009-05-12",
+          "year": 2008,
+          "note": "Wikipedia: The first season of the American science fiction television series Fringe commenced airing on the Fox network on September 9, 2008, and concluded on May 12, 2009. [infobox num_episodes = 20; \"21 episodes were produced, although only 20 aired as part of the first season\"]"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fringe_(TV_series)",
+          "https://fringe.fandom.com/wiki/Original_Timeline?oldid=45555"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fringe-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 23,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2009
+          },
+          "end": {
+            "y": 2010
+          },
+          "label": "2009 – 2010",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "Fringe Wiki (Original Timeline): \"2009: … A war, lead by human shapeshifters, is launched between the two universes.\" \"2010: Both Olivia Dunhams are exchanged after a mission across universes.\" Captioned \"the events of Fringe season 1-3\". Events by year, not by season: the war (2009) and the Olivia exchange (2010) are the season 2 storyline; the mapping is my reading, not a wiki statement.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-09-17",
+          "end_date": "2010-05-20",
+          "year": 2009,
+          "note": "Wikipedia: The second season of the American science fiction television series Fringe commenced airing on the Fox network on September 17, 2009, and concluded on May 20, 2010. [infobox num_episodes = 23]"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fringe_(TV_series)",
+          "https://fringe.fandom.com/wiki/Original_Timeline?oldid=45555"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fringe-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 22,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2010
+          },
+          "end": {
+            "y": 2011
+          },
+          "label": "2010 – 2011",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "Fringe Wiki (Original Timeline): \"2010: … William Bell sacrifices himself to get the Prime agents back to their own universe … Fauxlivia becomes pregnant with a child from Peter Bishop.\" \"2011: Agent Lincoln Lee begins cooperation with the Prime Universe's Fringe team. Peter Bishop uses the Machine. He destroys the Alternate Universe.\" Events by year, not by season; matched to season 3 (the finale is Peter using the Machine) by my reading.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-09-23",
+          "end_date": "2011-05-06",
+          "year": 2010,
+          "note": "Wikipedia: The third season of the American science fiction television series Fringe began airing on the Fox network on September 23, 2010, and concluded on May 6, 2011. Twenty-two episodes long"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fringe_(TV_series)",
+          "https://fringe.fandom.com/wiki/Original_Timeline?oldid=45555"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fringe-s4",
+        "label": "Season 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 22,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2012
+          },
+          "end": {
+            "y": 2012
+          },
+          "label": "2012 (end of the season)",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Wikipedia (Fringe season 5): \"The fifth season takes place in 2036, 24 years after the conclusion of the fourth season; in 2012\". Arithmetic: 2036 - 24 = 2012. Only the season's conclusion is dated (2012); its start year is not stated. Season 4 follows Peter erasing himself from the timeline, so most of it plays in the rewritten (Alternate) timeline of the same show. The Fringe Wiki says the rewrite \"overwrites the Original Timeline\".",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-09-23",
+          "end_date": "2012-05-11",
+          "year": 2011,
+          "note": "Wikipedia: The fourth season of the American science fiction television series Fringe premiered on Fox on September 23, 2011, and concluded on May 11, 2012, consisting of 22 episodes."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fringe_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fringe_season_5&oldid=1364478616"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fringe-s5",
+        "label": "Season 5",
+        "season": 5,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2036
+          },
+          "end": {
+            "y": 2036
+          },
+          "label": "2036",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "This season takes place in 2036, the Observer-ruled dystopian future previously seen in Season 4's \"Letters of Transit\". (Wikipedia, Fringe season 5)",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-09-28",
+          "end_date": "2013-01-18",
+          "year": 2012,
+          "note": "Wikipedia: The fifth and final season of the American Fox science fiction television series Fringe premiered on September 28, 2012, and concluded on January 18, 2013. [infobox num_episodes = 13]"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "5"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fringe_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fringe_season_5&oldid=1364478616"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  }
+]

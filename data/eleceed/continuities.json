@@ -1,0 +1,68 @@
+[
+  {
+    "id": "eleceed-webtoon",
+    "universe": "eleceed",
+    "name": "Eleceed (webtoon)",
+    "short_name": "Eleceed",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Jeho Son and Zhena's webtoon on Naver Webtoon. Wikipedia: \"[Wikipedia] Eleceed is a South Korean manhwa released as a webtoon written by Jeho Son and illustrated by Zhena. It has been serialized on Naver Corporation's webtoon platform Naver Webtoon since October 2018.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Eleceed&oldid=1384914158",
+      "https://comic.naver.com/webtoon/list?titleId=717481"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "eleceed-anime",
+    "universe": "eleceed",
+    "name": "Eleceed (anime)",
+    "short_name": "Eleceed",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The announced Dandelion Animation Studio TV anime. Wikipedia: \"[Wikipedia] An anime television series adaptation produced by Dandelion Animation Studio is set to premiere in April 2027.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Eleceed&oldid=1384914158"
+    ],
+    "notes": ""
+  }
+]

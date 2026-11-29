@@ -1,0 +1,65 @@
+[
+  {
+    "id": "spn-main",
+    "universe": "supernatural",
+    "name": "Supernatural (15 seasons)",
+    "short_name": "Supernatural",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 327 episodes of the main series in the Winchesters' own universe. Wikipedia: \"[Wikipedia, Supernatural] 15 seasons, 327 episodes, 2005 to 2020. [SuperWiki] Year-to-Season Chart lists seasons 1 to 15 against 2005/06 to 2019/20.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Supernatural_(American_TV_series)&oldid=1388039052",
+      "https://supernaturalwiki.com/w/index.php?title=Significant_Dates&oldid=198413"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "winchesters-alt",
+    "universe": "supernatural",
+    "name": "The Winchesters (alternate universe)",
+    "short_name": "The Winchesters",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1972-set spin-off, in an alternate universe. Wikipedia: \"[Wikipedia, The Winchesters] \"set in an alternate universe within the same multiverse as the parent show\". [Wikipedia, episode 12/13 summary] \"Dean rescues Mary from Joan's portal and reveals that the Monster Club is in an alternate universe to the one he was born in.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Winchesters&oldid=1381146920"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cars-main",
+    "universe": "cars",
+    "name": "Cars (films, Planes, Cars Toons and Cars on the Road)",
+    "short_name": "Cars",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Cars films, the Planes spin-off films (same world, per the franchise article) and the Cars Toons and Cars on the Road series, all in one Cars world timeline. Wikipedia: \"Cars Toons \"is an American animated short series based on the Cars franchise. It features Lightning McQueen, Mater, and their friends in comedic antics and adventures canonical to the films.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Cars_Toons&oldid=1386391645",
+      "https://en.wikipedia.org/w/index.php?title=Cars_%28franchise%29&oldid=1388574514"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,681 @@
+[
+  {
+    "id": "diablo",
+    "title": "Diablo",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "diablo",
+    "continuity": "diablo-main",
+    "studio_brand": "blizzard-north",
+    "label": null,
+    "platform_or_network": "windows",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Diablo (video game)",
+      "wikidata": "Q220960",
+      "tmdb": null,
+      "imdb": "tt0258522"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+      "https://diablo.fandom.com/wiki/Timeline?oldid=273091",
+      "https://en.wikipedia.org/w/index.php?title=Diablo:_Hellfire&oldid=1375160926"
+    ],
+    "notes": "Includes the expansion Hellfire as its own unit (Wikipedia article: Diablo: Hellfire, revision 1375160926). The Diablo Wiki timeline cites the Hellfire manual only for a detail about the Seekers of the Light and gives the expansion no year, so it stays relative.",
+    "units": [
+      {
+        "id": "diablo-game",
+        "label": "Diablo",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1258
+          },
+          "end": {
+            "y": 1258
+          },
+          "label": "1258 AK",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "[Diablo Wiki, Timeline] ==The Darkening of Tristram== Main article: Diablo I ===1258=== One of the Bleaked Years. … Archbishop Lazarus kidnaps Leoric's youngest son, Prince Albrecht, to be used as a vessel for Diablo himself. The Diablo Wiki says it follows the latest official timeline and notes contradictions: \"A timeline for the series was posted on Blizzard's Diablo III page, its dates ranging from 964 to 1265. This was later taken down. With the release of Book of Tyrael, the timeline was finally solidified.\" The Darkening of Tristram section carries a single year heading, 1258, so the game is dated to that year; the section after it starts at 1264.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1997-01",
+          "end_date": null,
+          "year": 1997,
+          "note": "Wikipedia: It was scheduled for release in January 1997 by Blizzard and was widely available by January 6, 1997, but had started shipping to retailers in December 1996"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+          "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "diablo-hellfire",
+        "label": "Hellfire",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Diablo (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] Hellfire, often called Diablo: Hellfire, is an expansion pack for the video game Diablo, developed by Synergistic Software, a Sierra division, and published by Sierra On-Line in 1997. The Diablo Wiki timeline gives the expansion no year, so none is given here.",
+          "order_index": 100,
+          "relative_to": {
+            "after": "diablo-iv-voh",
+            "before": "diablo-iv-loh"
+          }
+        },
+        "release": {
+          "date": "1997-11",
+          "end_date": null,
+          "year": 1997,
+          "note": "Wikipedia: An expansion pack, Diablo: Hellfire, was released in November 1997 by Synergistic Software."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+          "https://en.wikipedia.org/w/index.php?title=Diablo:_Hellfire&oldid=1375160926"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "diablo-ii",
+    "title": "Diablo II",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "diablo",
+    "continuity": "diablo-main",
+    "studio_brand": "blizzard-north",
+    "label": null,
+    "platform_or_network": "windows",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Diablo II",
+      "wikidata": "Q244033",
+      "tmdb": null,
+      "imdb": "tt0258523"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Diablo_II",
+      "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+    ],
+    "notes": "Includes the expansion Lord of Destruction as its own unit (Wikipedia article: Diablo II: Lord of Destruction, revision 1376616397).",
+    "units": [
+      {
+        "id": "diablo-ii-base",
+        "label": "Diablo II",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1264
+          },
+          "end": {
+            "y": 1264
+          },
+          "label": "1264 AK",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "[Diablo Wiki, Timeline] ==The Reunion of the Three== ===1264=== Main article: Diablo II … A group of heroes begins a quest to defeat Diablo and his brothers. The Diablo Wiki says it follows the latest official timeline and notes contradictions: \"A timeline for the series was posted on Blizzard's Diablo III page, its dates ranging from 964 to 1265. This was later taken down. With the release of Book of Tyrael, the timeline was finally solidified.\" ",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2000",
+          "end_date": null,
+          "year": 2000,
+          "note": "Wikipedia: Diablo II is a 2000 action role-playing game developed by Blizzard North"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_II",
+          "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "diablo-ii-lod",
+        "label": "Lord of Destruction",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1265
+          },
+          "end": {
+            "y": 1265
+          },
+          "label": "1265 AK",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "[Diablo Wiki, Timeline] ===1265=== Main article: Diablo II: Lord of Destruction The Diablo Wiki says it follows the latest official timeline and notes contradictions: \"A timeline for the series was posted on Blizzard's Diablo III page, its dates ranging from 964 to 1265. This was later taken down. With the release of Book of Tyrael, the timeline was finally solidified.\" ",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001",
+          "end_date": null,
+          "year": 2001,
+          "note": "Wikipedia: An expansion to the game, Diablo II: Lord of Destruction, was released in 2001."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_II",
+          "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "diablo",
+        "kind": "sequel",
+        "note": "Wikipedia: \"Diablo II takes place after the end of the previous game, Diablo, in the world of Sanctuary.\""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "diablo-ii-resurrected",
+    "title": "Diablo II: Resurrected",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "diablo",
+    "continuity": "diablo-main",
+    "studio_brand": "blizzard-entertainment",
+    "label": null,
+    "platform_or_network": "windows",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Diablo II: Resurrected",
+      "wikidata": "Q105592900",
+      "tmdb": null,
+      "imdb": "tt16154878"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Diablo_II:_Resurrected",
+      "https://en.wikipedia.org/w/index.php?title=Diablo_II&oldid=1384321834"
+    ],
+    "notes": "Remaster of Diablo II and Lord of Destruction; the 2026 Reign of the Warlock DLC is not listed as a unit.",
+    "units": [
+      {
+        "id": "diablo-ii-resurrected",
+        "label": "Diablo II: Resurrected",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1264
+          },
+          "end": {
+            "y": 1265
+          },
+          "label": "1264-1265 AK",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Wikipedia] Diablo II: Resurrected, a remastered version of Diablo II which also includes the Lord of Destruction expansion, was released on September 23, 2021. Same story as Diablo II (1264) and Lord of Destruction (1265), so it takes the same years; not a new story.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-09-23",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: Diablo II: Resurrected was released on September 23, 2021"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_II:_Resurrected",
+          "https://en.wikipedia.org/w/index.php?title=Diablo_II&oldid=1384321834"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "diablo-ii",
+        "kind": "remake",
+        "note": "Wikipedia: \"a remastered version of Diablo II which also includes the Lord of Destruction expansion\"."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "diablo-iii",
+    "title": "Diablo III",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "diablo",
+    "continuity": "diablo-main",
+    "studio_brand": "blizzard-entertainment",
+    "label": null,
+    "platform_or_network": "windows",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Diablo III",
+      "wikidata": "Q244030",
+      "tmdb": null,
+      "imdb": "tt2186735"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Diablo_III",
+      "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+    ],
+    "notes": "Includes the expansion Reaper of Souls as its own unit (Wikipedia article: Diablo III: Reaper of Souls, revision 1349700277). The Rise of the Necromancer pack (2017) only adds a class and is not listed.",
+    "units": [
+      {
+        "id": "diablo-iii-base",
+        "label": "Diablo III",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1285
+          },
+          "end": {
+            "y": 1285
+          },
+          "label": "1285 AK",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "[Diablo Wiki, Timeline] ==The End of Days== ===1285=== Main article: Diablo III … After twenty years, Tyrael succeeds in regaining his physical form. [Wikipedia] Set 20 years after the events of Diablo II The Diablo Wiki says it follows the latest official timeline and notes contradictions: \"A timeline for the series was posted on Blizzard's Diablo III page, its dates ranging from 964 to 1265. This was later taken down. With the release of Book of Tyrael, the timeline was finally solidified.\" Consistent with Wikipedia: 1265 (Lord of Destruction) + 20 = 1285.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-05-15",
+          "end_date": null,
+          "year": 2012,
+          "note": "Wikipedia: Diablo III, the sequel to Diablo II, was released on May 15, 2012."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_III",
+          "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "diablo-iii-ros",
+        "label": "Reaper of Souls",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1286
+          },
+          "end": {
+            "y": 1286
+          },
+          "label": "1286 AK",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "[Diablo Wiki, Timeline] ===1286=== … Malthael's Reapers assault Westmarch. Tyrael and his allies do what they can to defend the populace. [Wikipedia, Diablo IV] Diablo IV takes place 50 years after the events of Diablo III: Reaper of Souls. Derived: the timeline puts Malthael's assault (the expansion's plot) under 1286, and Diablo IV (1336, Diablo Wiki) minus the 50 years Wikipedia gives = 1286. Both agree.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-03-25",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia: It was released for the PC and Mac versions of Diablo III on March 25, 2014."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_III",
+          "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "diablo-ii",
+        "kind": "sequel",
+        "note": "Wikipedia: \"Set 20 years after the events of Diablo II\"."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "diablo-iv",
+    "title": "Diablo IV",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "diablo",
+    "continuity": "diablo-main",
+    "studio_brand": "blizzard-entertainment",
+    "label": null,
+    "platform_or_network": "windows",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Diablo IV",
+      "wikidata": "Q73154387",
+      "tmdb": null,
+      "imdb": "tt11261148"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Diablo_IV",
+      "https://diablo.fandom.com/wiki/Timeline?oldid=273091",
+      "https://diablo.fandom.com/wiki/Diablo_IV:_Vessel_of_Hatred?oldid=267499",
+      "https://en.wikipedia.org/w/index.php?title=Diablo_IV:_Lord_of_Hatred&oldid=1377454155"
+    ],
+    "notes": "Expansions as units: Vessel of Hatred (Wikipedia revision 1385094987) and Lord of Hatred (revision 1377454155). Seasons are not units.",
+    "units": [
+      {
+        "id": "diablo-iv-base",
+        "label": "Diablo IV",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1336
+          },
+          "end": {
+            "y": 1336
+          },
+          "label": "1336 AK",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "[Diablo Wiki, Timeline] ==The Age of Hatred== ===1336=== The Knights Penitent garrison at Yelesna stockpiles supplies in preparation for the winter. [Wikipedia] Diablo IV takes place 50 years after the events of Diablo III: Reaper of Souls. Derived: 1286 (Reaper of Souls) + 50 = 1336, which is also the timeline's heading for the Age of Hatred.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-06-05",
+          "end_date": null,
+          "year": 2023,
+          "note": "Wikipedia: the game was released on June 5, 2023"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_IV",
+          "https://diablo.fandom.com/wiki/Timeline?oldid=273091"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "diablo-iv-voh",
+        "label": "Vessel of Hatred",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1336
+          },
+          "end": {
+            "y": 1336
+          },
+          "label": "1336 AK",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "[Diablo Wiki, Vessel of Hatred] Vessel of Hatred is set in Nahantu, and takes place in 1336. Wikipedia gives both October 7 and October 8, 2024 for the release; the later date is used.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-10-08",
+          "end_date": null,
+          "year": 2024,
+          "note": "Wikipedia: It was released on October 7, 2024 … Vessel of Hatred was released on October 8, 2024"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_IV",
+          "https://diablo.fandom.com/wiki/Diablo_IV:_Vessel_of_Hatred?oldid=267499"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "diablo-iv-loh",
+        "label": "Lord of Hatred",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Vessel of Hatred (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] Diablo IV: Lord of Hatred is a major expansion pack for the action role-playing dungeon crawling game Diablo IV … It is the second major expansion for the game, following Vessel of Hatred. No source checked gives a year for this expansion, so it is relative.",
+          "order_index": 110,
+          "relative_to": {
+            "after": "diablo-hellfire",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2026-04-28",
+          "end_date": null,
+          "year": 2026,
+          "note": "Wikipedia: It was released on April 28, 2026"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_IV",
+          "https://en.wikipedia.org/w/index.php?title=Diablo_IV:_Lord_of_Hatred&oldid=1377454155"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "diablo-iii",
+        "kind": "sequel",
+        "note": "Wikipedia: \"Diablo IV takes place 50 years after the events of Diablo III: Reaper of Souls.\""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "diablo-immortal",
+    "title": "Diablo Immortal",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "diablo",
+    "continuity": "diablo-main",
+    "studio_brand": "blizzard-entertainment",
+    "label": null,
+    "platform_or_network": "android",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Diablo Immortal",
+      "wikidata": "Q58217063",
+      "tmdb": null,
+      "imdb": "tt9297010"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Diablo_Immortal",
+      "https://diablo.fandom.com/wiki/Diablo_Immortal?oldid=264652"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "diablo-immortal",
+        "label": "Diablo Immortal",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1269
+          },
+          "end": {
+            "y": 1275
+          },
+          "label": "c. 1269-1275 AK",
+          "precision": "range",
+          "confidence": "disputed",
+          "note": "[Wikipedia] Immortal takes place in the series' world of Sanctuary and is set five years after the events of Diablo II, but prior to Diablo III. [Diablo Wiki, Diablo Immortal] as of the Nation in Agony roadmap, the timeframe has extended to approx. 1275. Wikipedia: five years after Diablo II (1264 + 5 = 1269, or 1270 counting from Lord of Destruction). The Diablo Wiki says the game's timeframe has since extended to about 1275, and its timeline carries a note that the 1273 events \"may take place in 1272\". Start and end are therefore estimates and flagged disputed.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-06-02",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia: It was released on Android and iOS on June 2, 2022"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Diablo_Immortal",
+          "https://diablo.fandom.com/wiki/Diablo_Immortal?oldid=264652"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "diablo-ii",
+        "kind": "sequel",
+        "note": "Wikipedia: \"set five years after the events of Diablo II, but prior to Diablo III\"."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

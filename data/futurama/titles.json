@@ -1,0 +1,776 @@
+[
+  {
+    "id": "futurama",
+    "title": "Futurama",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "futurama",
+    "continuity": "fut-main",
+    "studio_brand": "the-curiosity-company",
+    "label": null,
+    "platform_or_network": "fox",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Futurama",
+      "wikidata": "Q73622",
+      "tmdb": "615",
+      "imdb": "tt0149460"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Futurama",
+      "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+    ],
+    "notes": "Infobox: 11 seasons, 180 episodes; Fox (1999-2003), Comedy Central (2008-13), Hulu (2023-). Seasons are Wikipedia's production-order numbers. Wikipedia's 'season 5' (16 episodes, 2008-03-23 to 2009-08-30 on Comedy Central) is the four films re-cut into four episodes each, so it is not a unit here; the four films are their own titles. Seasons 8 on are the Hulu revival; season 11 premiered 2026-08-03. A twelfth production season of three extended specials is in production, expected to premiere in 2027 (no date, so not included).",
+    "units": [
+      {
+        "id": "futurama-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2999
+          },
+          "end": {
+            "y": 2999
+          },
+          "label": "From 31 December 2999",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. Stated: the series premise has Fry revived on December 31, 2999, which is the start of season 1. Only the starting year is stated; the season runs on from there, so year_end is null.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1999-03-28",
+          "end_date": "1999-11-14",
+          "year": 1999,
+          "note": "Wikipedia: Series overview: episodes=13; start=1999-03-28; end=1999-11-14"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 19,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "futurama-s1",
+            "before": "futurama-s3"
+          }
+        },
+        "release": {
+          "date": "1999-11-21",
+          "end_date": "2000-12-03",
+          "year": 1999,
+          "note": "Wikipedia: Series overview: episodes=19; start=1999-11-21; end=2000-12-03"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 22,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 30,
+          "relative_to": {
+            "after": "futurama-s2",
+            "before": "futurama-s4"
+          }
+        },
+        "release": {
+          "date": "2001-01-21",
+          "end_date": "2002-12-08",
+          "year": 2001,
+          "note": "Wikipedia: Series overview: episodes=22; start=2001-01-21; end=2002-12-08"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s4",
+        "label": "Season 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 18,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 40,
+          "relative_to": {
+            "after": "futurama-s3",
+            "before": "futurama-benders-big-score"
+          }
+        },
+        "release": {
+          "date": "2002-02-10",
+          "end_date": "2003-08-10",
+          "year": 2002,
+          "note": "Wikipedia: Series overview: episodes=18; start=2002-02-10; end=2003-08-10"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s6",
+        "label": "Season 6",
+        "season": 6,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 90,
+          "relative_to": {
+            "after": "futurama-into-the-wild-green-yonder",
+            "before": "futurama-s7"
+          }
+        },
+        "release": {
+          "date": "2010-06-24",
+          "end_date": "2011-09-08",
+          "year": 2010,
+          "note": "Wikipedia: Series overview season 6: episodes 26; 6A 2010-06-24 to 2010-11-21 (13 eps), 6B 2011-06-23 to 2011-09-08 (13 eps). Wikipedia numbers seasons in production order."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "6"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s7",
+        "label": "Season 7",
+        "season": 7,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 100,
+          "relative_to": {
+            "after": "futurama-s6",
+            "before": "futurama-s8"
+          }
+        },
+        "release": {
+          "date": "2012-06-20",
+          "end_date": "2013-09-04",
+          "year": 2012,
+          "note": "Wikipedia: Series overview season 7: episodes 26; 7A 2012-06-20 to 2012-08-29, 7B 2013-06-19 to 2013-09-04."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "7"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s8",
+        "label": "Season 8 (Hulu)",
+        "season": 8,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 110,
+          "relative_to": {
+            "after": "futurama-s7",
+            "before": "futurama-s9"
+          }
+        },
+        "release": {
+          "date": "2023-07-24",
+          "end_date": "2023-09-25",
+          "year": 2023,
+          "note": "Wikipedia: Series overview: episodes=10; start=2023-07-24; end=2023-09-25"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "8"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s9",
+        "label": "Season 9 (Hulu)",
+        "season": 9,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 120,
+          "relative_to": {
+            "after": "futurama-s8",
+            "before": "futurama-s10"
+          }
+        },
+        "release": {
+          "date": "2024-07-29",
+          "end_date": "2024-09-30",
+          "year": 2024,
+          "note": "Wikipedia: Series overview: episodes=10; start=2024-07-29; end=2024-09-30"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "9"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s10",
+        "label": "Season 10 (Hulu)",
+        "season": 10,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 130,
+          "relative_to": {
+            "after": "futurama-s9",
+            "before": "futurama-s11"
+          }
+        },
+        "release": {
+          "date": "2025-09-15",
+          "end_date": null,
+          "year": 2025,
+          "note": "Wikipedia: Series overview season 10: episodes 10; released10 = 2025-09-15 (no end date in the overview, so release_end is null)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "10"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "futurama-s11",
+        "label": "Season 11 (Hulu)",
+        "season": 11,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. The story is set from December 31, 2999 onwards (stated for the premise). No source fetched gives a year for this season; year null, ordered by release date after season 1.",
+          "order_index": 140,
+          "relative_to": {
+            "after": "futurama-s10",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2026-08-03",
+          "end_date": "2026-09-28",
+          "year": 2026,
+          "note": "Wikipedia: Series overview: episodes=10; start=2026-08-03; end=2026-09-28"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "11"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "futurama-benders-big-score",
+    "title": "Futurama: Bender's Big Score",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "futurama",
+    "continuity": "fut-main",
+    "studio_brand": "the-curiosity-company",
+    "label": null,
+    "platform_or_network": "direct-to-video",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Futurama: Bender's Big Score",
+      "wikidata": "Q792734",
+      "tmdb": "7249",
+      "imdb": "tt0471711"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Futurama:_Bender's_Big_Score",
+      "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+    ],
+    "notes": "Straight-to-DVD (20th Century Fox Home Entertainment); credited as '30th Century Fox Television'. Re-cut into four episodes each and aired on Comedy Central in 2008-09 as the fifth season.",
+    "units": [
+      {
+        "id": "futurama-benders-big-score",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 89,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. Set in the series' 'from December 31, 2999 onwards' future; no source fetched gives a year for this film. year null, ordered by release date. In the plot, Fry escapes via a time code to 'January 1, 2000, just after he was frozen'; no year is given for the film itself.",
+          "order_index": 50,
+          "relative_to": {
+            "after": "futurama-s4",
+            "before": "futurama-the-beast-with-a-billion-backs"
+          }
+        },
+        "release": {
+          "date": "2007-11-27",
+          "end_date": null,
+          "year": 2007,
+          "note": "Wikipedia: released = November 27, 2007 (United States); March 5, 2008 (Australia); April 7, 2008 (United Kingdom)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama:_Bender's_Big_Score",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "futurama",
+        "kind": "continues",
+        "note": "direct-to-DVD film, later re-cut as four episodes of Wikipedia's 'season 5'"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "futurama-the-beast-with-a-billion-backs",
+    "title": "Futurama: The Beast with a Billion Backs",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "futurama",
+    "continuity": "fut-main",
+    "studio_brand": "the-curiosity-company",
+    "label": null,
+    "platform_or_network": "direct-to-video",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Futurama: The Beast with a Billion Backs",
+      "wikidata": "Q1419091",
+      "tmdb": "12889",
+      "imdb": "tt1054485"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Futurama:_The_Beast_with_a_Billion_Backs",
+      "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+    ],
+    "notes": "Straight-to-DVD (20th Century Fox Home Entertainment); credited as '30th Century Fox Television'. Re-cut into four episodes each and aired on Comedy Central in 2008-09 as the fifth season.",
+    "units": [
+      {
+        "id": "futurama-the-beast-with-a-billion-backs",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 89,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. Set in the series' 'from December 31, 2999 onwards' future; no source fetched gives a year for this film. year null, ordered by release date. ",
+          "order_index": 60,
+          "relative_to": {
+            "after": "futurama-benders-big-score",
+            "before": "futurama-benders-game"
+          }
+        },
+        "release": {
+          "date": "2008-06-24",
+          "end_date": null,
+          "year": 2008,
+          "note": "Wikipedia: released = June 24, 2008"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama:_The_Beast_with_a_Billion_Backs",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "futurama",
+        "kind": "continues",
+        "note": "direct-to-DVD film, later re-cut as four episodes of Wikipedia's 'season 5'"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "futurama-benders-game",
+    "title": "Futurama: Bender's Game",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "futurama",
+    "continuity": "fut-main",
+    "studio_brand": "the-curiosity-company",
+    "label": null,
+    "platform_or_network": "direct-to-video",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Futurama: Bender's Game",
+      "wikidata": "Q1377330",
+      "tmdb": "13253",
+      "imdb": "tt1054486"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Futurama:_Bender's_Game",
+      "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+    ],
+    "notes": "Straight-to-DVD (20th Century Fox Home Entertainment); credited as '30th Century Fox Television'. Re-cut into four episodes each and aired on Comedy Central in 2008-09 as the fifth season.",
+    "units": [
+      {
+        "id": "futurama-benders-game",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 87,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. Set in the series' 'from December 31, 2999 onwards' future; no source fetched gives a year for this film. year null, ordered by release date. ",
+          "order_index": 70,
+          "relative_to": {
+            "after": "futurama-the-beast-with-a-billion-backs",
+            "before": "futurama-into-the-wild-green-yonder"
+          }
+        },
+        "release": {
+          "date": "2008-11-04",
+          "end_date": null,
+          "year": 2008,
+          "note": "Wikipedia: released = November 4, 2008"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama:_Bender's_Game",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "futurama",
+        "kind": "continues",
+        "note": "direct-to-DVD film, later re-cut as four episodes of Wikipedia's 'season 5'"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "futurama-into-the-wild-green-yonder",
+    "title": "Futurama: Into the Wild Green Yonder",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "futurama",
+    "continuity": "fut-main",
+    "studio_brand": "the-curiosity-company",
+    "label": null,
+    "platform_or_network": "direct-to-video",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Futurama: Into the Wild Green Yonder",
+      "wikidata": "Q1259032",
+      "tmdb": "15060",
+      "imdb": "tt1054487"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Futurama:_Into_the_Wild_Green_Yonder",
+      "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+    ],
+    "notes": "Straight-to-DVD (20th Century Fox Home Entertainment); credited as '30th Century Fox Television'. Re-cut into four episodes each and aired on Comedy Central in 2008-09 as the fifth season.",
+    "units": [
+      {
+        "id": "futurama-into-the-wild-green-yonder",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 86,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2999",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. Set in the series' 'from December 31, 2999 onwards' future; no source fetched gives a year for this film. year null, ordered by release date. ",
+          "order_index": 80,
+          "relative_to": {
+            "after": "futurama-benders-game",
+            "before": "futurama-s6"
+          }
+        },
+        "release": {
+          "date": "2009-02-24",
+          "end_date": null,
+          "year": 2009,
+          "note": "Wikipedia: released = February 23, 2009 (United Kingdom); February 24, 2009 (United States) (UK 2009-02-23; US 2009-02-24)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Futurama:_Into_the_Wild_Green_Yonder",
+          "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "futurama",
+        "kind": "continues",
+        "note": "direct-to-DVD film, later re-cut as four episodes of Wikipedia's 'season 5'"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

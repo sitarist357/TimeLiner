@@ -1,0 +1,146 @@
+[
+  {
+    "id": "aoad-webtoon",
+    "title": "All of Us Are Dead (Now at Our School)",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "all-of-us-are-dead",
+    "continuity": "aoad-webtoon",
+    "studio_brand": "joo-dong-geun",
+    "label": null,
+    "platform_or_network": "naver-webtoon",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "All of Us Are Dead (webtoon)",
+      "wikidata": "Q16189892",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/All_of_Us_Are_Dead_(webtoon)",
+      "https://en.wikipedia.org/w/index.php?title=All_of_Us_Are_Dead_(webtoon)&oldid=1388180192"
+    ],
+    "notes": "Also known as School Attack in an early English translation. English edition on Line Webtoon. Five Korean print volumes released 2017-07-31 (not modelled).",
+    "units": [
+      {
+        "id": "aoad-webtoon",
+        "label": "Webtoon",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 130,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "not dated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "the story is about a group of high-schoolers surviving the zombie apocalypse in their school No source consulted gives an in-universe year; left null.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-05-13",
+          "end_date": "2011-11-02",
+          "year": 2009,
+          "note": "Wikipedia: This webtoon was released on internet portal Naver WEBTOON from May 13, 2009, to November 2, 2011, with a total 130 chapters."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/All_of_Us_Are_Dead_(webtoon)",
+          "https://en.wikipedia.org/w/index.php?title=All_of_Us_Are_Dead_(webtoon)&oldid=1388180192"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "aoad-series",
+    "title": "All of Us Are Dead",
+    "sort_title": null,
+    "type": "series",
+    "universe": "all-of-us-are-dead",
+    "continuity": "aoad-netflix",
+    "studio_brand": "film-monster",
+    "label": null,
+    "platform_or_network": "netflix",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "All of Us Are Dead",
+      "wikidata": "Q96414952",
+      "tmdb": "99966",
+      "imdb": "tt14169960"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/All_of_Us_Are_Dead",
+      "https://en.wikipedia.org/w/index.php?title=All_of_Us_Are_Dead&oldid=1386789068"
+    ],
+    "notes": "Season 2 is announced (Wikipedia: cast additions in June 2025) but no release date is given there, so it is not added. All episodes are dated 2022-01-28 by the infobox start date (release_end set to the same day; not verified per episode).",
+    "units": [
+      {
+        "id": "aoad-series",
+        "label": "Season 1",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "not dated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The series mainly follows a class of South Korean students and their struggles while surviving against a highly-contagious zombie virus. No source consulted gives an in-universe year; left null.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-01-28",
+          "end_date": "2022-01-28",
+          "year": 2022,
+          "note": "Wikipedia: The show was released on January 28, 2022, on Netflix. [infobox: first_aired January 28, 2022, num_seasons = 1, num_episodes = 12]"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/All_of_Us_Are_Dead",
+          "https://en.wikipedia.org/w/index.php?title=All_of_Us_Are_Dead&oldid=1386789068"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "aoad-webtoon",
+        "kind": "adapts",
+        "note": "based on the webtoon; separate continuity"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

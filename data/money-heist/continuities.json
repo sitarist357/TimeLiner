@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mh-main",
+    "universe": "money-heist",
+    "name": "Money Heist (Spanish series and Berlin)",
+    "short_name": "Money Heist",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Spanish heist series (5 parts) and its prequel Berlin. No calendar years are given in the sources checked: all placement is relative. Wikipedia: \"[Berlin] A prequel to Money Heist ... before the events of the first two seasons of the original series. [Money Heist] a direct spin-off, Berlin ... forming a shared universe.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767",
+      "https://en.wikipedia.org/w/index.php?title=Berlin_(Spanish_TV_series)&oldid=1385920380"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "mh-korea",
+    "universe": "money-heist",
+    "name": "Money Heist: Korea (remake)",
+    "short_name": "Money Heist: Korea",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The South Korean remake, an alternate universe on a reunified Korean peninsula. Wikipedia: \"A South Korean remake set in an alternate universe, Money Heist: Korea - Joint Economic Area, was released in two parts on 24 June and 9 December 2022\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767",
+      "https://en.wikipedia.org/w/index.php?title=Money_Heist:_Korea_%E2%80%93_Joint_Economic_Area&oldid=1388143863"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "sopranos",
+    "universe": "the-sopranos",
+    "name": "The Sopranos (series and prequel film)",
+    "short_name": "The Sopranos",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The six seasons of the HBO series and the prequel film The Many Saints of Newark, which shares its characters and its calendar. Wikipedia: \"[Wikipedia] \"The Many Saints of Newark (marketed with the subtitle A Sopranos Story) is a 2021 American crime drama film serving as prequel to David Chase's HBO series The Sopranos (1999–2007).\" [Sopranos Wiki, Timeline] \"This article is about the complete chronology of the universe of The Sopranos and The Many Saints of Newark.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Many_Saints_of_Newark&oldid=1382307472",
+      "https://sopranos.fandom.com/wiki/Timeline?oldid=44597"
+    ],
+    "notes": ""
+  }
+]

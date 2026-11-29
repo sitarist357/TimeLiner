@@ -1,0 +1,182 @@
+{
+  "universe": "death-note",
+  "schemes": [
+    {
+      "id": "part",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "part-i",
+          "label": "Part I (L arc)",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "part-ii",
+          "label": "Part II (Near and Mello arc)",
+          "order": 2,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "part",
+      "values": [
+        {
+          "id": "kira-vs-l-arc",
+          "label": "Kira vs L Arc",
+          "order": 1,
+          "parent": "part-i"
+        },
+        {
+          "id": "second-kira-arc",
+          "label": "Second Kira Arc",
+          "order": 2,
+          "parent": "part-i"
+        },
+        {
+          "id": "yotsuba-arc",
+          "label": "Yotsuba Arc",
+          "order": 3,
+          "parent": "part-i"
+        },
+        {
+          "id": "america-arc",
+          "label": "America Arc",
+          "order": 4,
+          "parent": "part-ii"
+        },
+        {
+          "id": "new-world-arc",
+          "label": "New World Arc",
+          "order": 5,
+          "parent": "part-ii"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "dn-manga": [
+      "part",
+      "arc"
+    ],
+    "dn-anime": [
+      "part"
+    ]
+  },
+  "segments": {
+    "death-note-manga": [
+      {
+        "label": "Kira vs L Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "kira-vs-l-arc"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_I?oldid=73748",
+        "note": ""
+      },
+      {
+        "label": "Second Kira Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "second-kira-arc"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_I?oldid=73748",
+        "note": ""
+      },
+      {
+        "label": "Yotsuba Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 34,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "yotsuba-arc"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_I?oldid=73748",
+        "note": ""
+      },
+      {
+        "label": "America Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "america-arc"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_II?oldid=73733",
+        "note": ""
+      },
+      {
+        "label": "New World Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 75,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "new-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_II?oldid=73733",
+        "note": ""
+      }
+    ],
+    "death-note-anime": [
+      {
+        "label": "Part I",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 26
+        },
+        "groupings": {
+          "part": "part-i"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_I?oldid=73748",
+        "note": "Death Note Wiki: episodes 1-26, ending with 'Renewal' per the Official Analysis Guide of the Animation."
+      },
+      {
+        "label": "Part II",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 37
+        },
+        "groupings": {
+          "part": "part-ii"
+        },
+        "filler": false,
+        "source_url": "https://deathnote.fandom.com/wiki/Part_II?oldid=73733",
+        "note": "Death Note Wiki: episodes 27-37, beginning with 'Abduction'."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "anime arcs": "The Death Note Wiki gives arc names only by manga chapter; it gives Part I (episodes 1-26) and Part II (episodes 27-37) for the anime but no per-arc episode ranges, so anime segments are parts only.",
+    "death-note-c-kira / death-note-a-kira": "One-shots: single unit, no arcs.",
+    "films, drama, Netflix film": "No arcs; they are separate retellings."
+  },
+  "summary": "Parts and arcs come from the Death Note Wiki's Part I and Part II pages: Part I is chapters 1-59 (anime episodes 1-26) and Part II chapters 60-108 (episodes 27-37). The wiki's chapter headings name three arcs in Part I (Kira vs L 1-22, Second Kira 23-33, Yotsuba 34-59) and two in Part II (America 60-74, New World 75-108). The 'Part' scheme is the parent of 'Arc' for the manga; the anime has Part-level segments only because no source gives arc episode ranges. Checks: manga 1-108, anime 1-26 + 27-37 = 37 episodes. No filler is flagged on the wiki pages."
+}

@@ -1,0 +1,353 @@
+{
+  "universe": "re-zero",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "the-tumultuous-first-day-arc",
+          "label": "Arc 1: The Tumultuous First Day",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "the-turbulent-week-arc",
+          "label": "Arc 2: The Turbulent Week",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "return-to-the-royal-capital-arc",
+          "label": "Arc 3: Return to the Royal Capital",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "the-everlasting-contract-arc",
+          "label": "Arc 4: The Everlasting Contract",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "the-stars-that-engrave-history-arc",
+          "label": "Arc 5: The Stars That Engrave History",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "the-corridor-of-memories-arc",
+          "label": "Arc 6: The Corridor of Memories",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "the-land-of-wolves-arc",
+          "label": "Arc 7: The Land of Wolves",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "vincent-vollachia-arc",
+          "label": "Arc 8: Vincent Vollachia",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "light-of-the-nameless-star-arc",
+          "label": "Arc 9: Light of the Nameless Star",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "the-land-of-the-lion-kings-arc",
+          "label": "Arc 10: The Land of the Lion Kings",
+          "order": 10,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "rez-ln": [
+      "arc"
+    ],
+    "rez-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "re-zero-anime-s1": [
+      {
+        "label": "Arc 1: The Tumultuous First Day",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "the-tumultuous-first-day-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_1?oldid=182989",
+        "note": "Boundary taken from the Re:Zero Wiki episode pages' Volume field (episode 3 = Volume 1 Ch 5, episode 4 = Volume 2 Ch 1-2; episode 11 = Volume 3 Ch 5, episode 12 = Volume 4 Ch 1-3), and the arc pages' volume lists (Arc 1 = volume 1, Arc 2 = volumes 2-3, Arc 3 = volumes 4-9)."
+      },
+      {
+        "label": "Arc 2: The Turbulent Week",
+        "range": {
+          "kind": "episode",
+          "from": 4,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "the-turbulent-week-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_2?oldid=182994",
+        "note": "Boundary taken from the Re:Zero Wiki episode pages' Volume field (episode 3 = Volume 1 Ch 5, episode 4 = Volume 2 Ch 1-2; episode 11 = Volume 3 Ch 5, episode 12 = Volume 4 Ch 1-3), and the arc pages' volume lists (Arc 1 = volume 1, Arc 2 = volumes 2-3, Arc 3 = volumes 4-9)."
+      },
+      {
+        "label": "Arc 3: Return to the Royal Capital",
+        "range": {
+          "kind": "episode",
+          "from": 12,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "return-to-the-royal-capital-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
+        "note": "Episode 25 is Volume 9 Ch 4-5 (Re:Zero Wiki, Episode 25)."
+      }
+    ],
+    "re-zero-anime-s2": [
+      {
+        "label": "Arc 3: Return to the Royal Capital",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "return-to-the-royal-capital-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
+        "note": "Episode 26 is Volume 9 (Interlude-Ch 6), the last volume of Arc 3 (Re:Zero Wiki, Episode 26); the season page says season 2 adapts \"the remainder of Arc 3\"."
+      },
+      {
+        "label": "Arc 4: The Everlasting Contract",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "the-everlasting-contract-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_4?oldid=183792",
+        "note": "Episode 27 is Volume 10 Ch 1-2 and episode 50 is Volume 15 Ch 8-Final Chapter (Re:Zero Wiki episode pages); Arc 4 = volumes 10-15. The Arc 4 page says \"twenty-five episodes\"; the episode pages give 24 plus the shared episode 26."
+      }
+    ],
+    "re-zero-anime-s3": [
+      {
+        "label": "Arc 5: The Stars That Engrave History",
+        "range": {
+          "kind": "episode",
+          "from": 51,
+          "to": 66
+        },
+        "groupings": {
+          "arc": "the-stars-that-engrave-history-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
+        "note": "Episode 51 is Volume 16 Ch 1-5 and episode 66 is Volume 20 (Ch 1, Ch 6-7) (Re:Zero Wiki episode pages); Arc 5 = volumes 16-20."
+      }
+    ],
+    "re-zero-anime-s4": [
+      {
+        "label": "Arc 5: The Stars That Engrave History",
+        "range": {
+          "kind": "episode",
+          "from": 67,
+          "to": 67
+        },
+        "groupings": {
+          "arc": "the-stars-that-engrave-history-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
+        "note": "Episode 67 spans Volume 20 Ch 7 and Volume 21 (Prologue-Ch 1, Interlude) (Re:Zero Wiki, Episode 67). It is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Arc 6: The Corridor of Memories",
+        "range": {
+          "kind": "episode",
+          "from": 68,
+          "to": 85
+        },
+        "groupings": {
+          "arc": "the-corridor-of-memories-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_6?oldid=184409",
+        "note": "Episode 68 is Volume 21 Ch 1-3; Arc 6 = volumes 21-25. Season 4 ends at episode 85 (Wikipedia list: 19 episodes)."
+      }
+    ],
+    "re-zero-light-novel": [
+      {
+        "label": "Arc 1: The Tumultuous First Day",
+        "range": {
+          "kind": "volume",
+          "from": 1,
+          "to": 1
+        },
+        "groupings": {
+          "arc": "the-tumultuous-first-day-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_1?oldid=182989",
+        "note": "Range numbers are light novel volume numbers (Re:Zero Wiki arc page synopsis headings: Volume 1)."
+      },
+      {
+        "label": "Arc 2: The Turbulent Week",
+        "range": {
+          "kind": "volume",
+          "from": 2,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "the-turbulent-week-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_2?oldid=182994",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 2-3)."
+      },
+      {
+        "label": "Arc 3: Return to the Royal Capital",
+        "range": {
+          "kind": "volume",
+          "from": 4,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "return-to-the-royal-capital-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 4-9)."
+      },
+      {
+        "label": "Arc 4: The Everlasting Contract",
+        "range": {
+          "kind": "volume",
+          "from": 10,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "the-everlasting-contract-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_4?oldid=183792",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 10-15)."
+      },
+      {
+        "label": "Arc 5: The Stars That Engrave History",
+        "range": {
+          "kind": "volume",
+          "from": 16,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "the-stars-that-engrave-history-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 16-20)."
+      },
+      {
+        "label": "Arc 6: The Corridor of Memories",
+        "range": {
+          "kind": "volume",
+          "from": 21,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "the-corridor-of-memories-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_6?oldid=184409",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 21-25)."
+      },
+      {
+        "label": "Arc 7: The Land of Wolves",
+        "range": {
+          "kind": "volume",
+          "from": 26,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "the-land-of-wolves-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_7?oldid=183915",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 26-33)."
+      },
+      {
+        "label": "Arc 8: Vincent Vollachia",
+        "range": {
+          "kind": "volume",
+          "from": 34,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "vincent-vollachia-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_8?oldid=184096",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 34-38)."
+      },
+      {
+        "label": "Arc 9: Light of the Nameless Star",
+        "range": {
+          "kind": "volume",
+          "from": 39,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "light-of-the-nameless-star-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_9?oldid=184231",
+        "note": "Range numbers are light novel volume numbers (arc page: Volumes 39-43)."
+      },
+      {
+        "label": "Arc 10: The Land of the Lion Kings",
+        "range": {
+          "kind": "volume",
+          "from": 44,
+          "to": null
+        },
+        "groupings": {
+          "arc": "the-land-of-the-lion-kings-arc"
+        },
+        "filler": false,
+        "source_url": "https://rezero.fandom.com/wiki/Arc_10?oldid=184959",
+        "note": "Range numbers are light novel volume numbers. The arc page lists Volumes 44-46 so far and says the web novel arc began January 29, 2026 and is still running, so the end is open."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "Memory Snow / The Frozen Bond": "Single OVA units; the wiki gives no arc ranges for them (Memory Snow sits inside Arc 2/3 per the chronological link on Episode 11, but no arc is stated), so they have no segment.",
+    "sagas": "The Re:Zero Wiki numbers arcs 1-12 and groups none of them into larger sagas, so there is no parent scheme.",
+    "filler": "The wiki flags no anime-original arcs, so no segment is filler.",
+    "Arcs 11-12": "Listed on the wiki as unreleased and unnamed (Arc 11) or planned (Arc 12); not included."
+  },
+  "summary": "Ten light novel arcs from the Re:Zero Wiki (arc pages, oldid per segment). Anime segments use overall episode numbers 1-85 and match the Wikipedia season counts 25/25/16/19. Boundaries come from the Volume field of the wiki's episode pages: Arc 1 = eps 1-3, Arc 2 = 4-11, Arc 3 = 12-26 (crossing into season 2 at episode 26), Arc 4 = 27-50, Arc 5 = 51-67 (crossing into season 4 at episode 67, which spans volumes 20 and 21), Arc 6 = 68-85. These differ slightly from the arc pages' own episode counts (3/8/14/25/16/19), which are loose. Light novel segments are by volume number (the arc pages list their volumes); Arc 10 is open-ended."
+}

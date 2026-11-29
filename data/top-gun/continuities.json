@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tg-main",
+    "universe": "top-gun",
+    "name": "Top Gun (1986 film and Top Gun: Maverick)",
+    "short_name": "Top Gun",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The two films, one history: Maverick is the sequel to the 1986 film and follows the same character. Wikipedia: \"Top Gun: Maverick is \"the sequel to the 1986 film Top Gun, with Tom Cruise reprising his starring role as the naval aviator Pete 'Maverick' Mitchell.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Top_Gun:_Maverick&oldid=1388561425",
+      "https://en.wikipedia.org/w/index.php?title=Top_Gun&oldid=1388668900"
+    ],
+    "notes": ""
+  }
+]

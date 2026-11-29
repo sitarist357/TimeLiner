@@ -1,0 +1,482 @@
+[
+  {
+    "id": "jumanji",
+    "title": "Jumanji",
+    "sort_title": null,
+    "type": "film",
+    "universe": "jumanji",
+    "continuity": "jumanji-main",
+    "studio_brand": "tristar-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Jumanji (film)",
+      "wikidata": "Q222939",
+      "tmdb": "8844",
+      "imdb": "tt0113497"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Jumanji_(film)",
+      "https://en.wikipedia.org/w/index.php?title=Jumanji_(film)&oldid=1388398518"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "jumanji",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 101,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1969
+          },
+          "end": {
+            "y": 1995
+          },
+          "label": "1969-1995",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "In 1969, Alan Parrish lives in Brantford, New Hampshire ... Peter Shepherd, a 1995 boy and younger brother of Judy 1969 is the opening year; 1995 is stated in the cast list ('a 1995 boy'). Also 'Twenty-six years later' = 1995 (1969 + 26).",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1995-12-15",
+          "end_date": null,
+          "year": 1995,
+          "note": "Wikipedia: December 10, 1995 (Culver City); December 15, 1995 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jumanji_(film)",
+          "https://en.wikipedia.org/w/index.php?title=Jumanji_(film)&oldid=1388398518"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "jumanji-the-animated-series",
+        "kind": "adapts",
+        "note": "Animated series 'inspired by the 1995 film'."
+      },
+      {
+        "to": "jumanji-zathura",
+        "kind": "references",
+        "note": "Zathura is marketed in the same fictional universe."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "jumanji-the-animated-series",
+    "title": "Jumanji (animated series)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "jumanji",
+    "continuity": "jumanji-main",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "upn",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Jumanji (TV series)",
+      "wikidata": "Q2734251",
+      "tmdb": "2118",
+      "imdb": "tt0115228"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Jumanji_(TV_series)"
+    ],
+    "notes": "Series ran 1996-1999 ('from September 8, 1996, to March 11, 1999'). Episode counts from the episode list (13/13/14 = 40).",
+    "units": [
+      {
+        "id": "jumanji-the-animated-series-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated.",
+          "order_index": 40,
+          "relative_to": {
+            "after": "jumanji-the-next-level",
+            "before": "jumanji-the-animated-series-s2"
+          }
+        },
+        "release": {
+          "date": "1996-09-08",
+          "end_date": "1997-02-23",
+          "year": 1996,
+          "note": "Wikipedia: September 8, 1996"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jumanji_(TV_series)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "jumanji-the-animated-series-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated.",
+          "order_index": 50,
+          "relative_to": {
+            "after": "jumanji-the-animated-series-s1",
+            "before": "jumanji-the-animated-series-s3"
+          }
+        },
+        "release": {
+          "date": "1997-09-20",
+          "end_date": "1998-02-23",
+          "year": 1997,
+          "note": "Wikipedia: September 20, 1997"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jumanji_(TV_series)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "jumanji-the-animated-series-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 14,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated.",
+          "order_index": 60,
+          "relative_to": {
+            "after": "jumanji-the-animated-series-s2",
+            "before": "jumanji-zathura"
+          }
+        },
+        "release": {
+          "date": "1998-09-08",
+          "end_date": "1999-03-11",
+          "year": 1998,
+          "note": "Wikipedia: September 8, 1998"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jumanji_(TV_series)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "jumanji",
+        "kind": "adapts",
+        "note": "Based on the 1995 film."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "jumanji-zathura",
+    "title": "Zathura: A Space Adventure",
+    "sort_title": null,
+    "type": "film",
+    "universe": "jumanji",
+    "continuity": "jumanji-main",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Zathura: A Space Adventure",
+      "wikidata": "Q148326",
+      "tmdb": "6795",
+      "imdb": "tt0406375"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+    ],
+    "notes": "Continuity judgement: the film article calls it a standalone spin-off with no direct references; the franchise article and The Next Level article say it shares the franchise's continuity. Kept in jumanji-main; disputed in the film's own text.",
+    "units": [
+      {
+        "id": "jumanji-zathura",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 96,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated. The film is 'self-contained' per the franchise article.",
+          "order_index": 70,
+          "relative_to": {
+            "after": "jumanji-the-animated-series-s3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2005-11-11",
+          "end_date": null,
+          "year": 2005,
+          "note": "Wikipedia: November 11, 2005 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Zathura:_A_Space_Adventure"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "jumanji",
+        "kind": "spinoff",
+        "note": "'a standalone spin-off of the 1995 film Jumanji'; same fictional universe per the franchise article."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "jumanji-welcome-to-the-jungle",
+    "title": "Jumanji: Welcome to the Jungle",
+    "sort_title": null,
+    "type": "film",
+    "universe": "jumanji",
+    "continuity": "jumanji-main",
+    "studio_brand": "columbia-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Jumanji: Welcome to the Jungle",
+      "wikidata": "Q20762680",
+      "tmdb": "353486",
+      "imdb": "tt2283362"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+      "https://en.wikipedia.org/w/index.php?title=Jumanji:_Welcome_to_the_Jungle&oldid=1388225046"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "jumanji-welcome-to-the-jungle",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 119,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2017
+          },
+          "end": {
+            "y": 2017
+          },
+          "label": "2017",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "In 2017, four Brantford High School students, awkward Spencer Gilpin, athletic Anthony \"Fridge\" Johnson Franchise article also says 'Twenty-two years after the events of the original film' (1995 + 22 = 2017), consistent.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-12-20",
+          "end_date": null,
+          "year": 2017,
+          "note": "Wikipedia: December 5, 2017 (Grand Rex); December 20, 2017 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jumanji:_Welcome_to_the_Jungle",
+          "https://en.wikipedia.org/w/index.php?title=Jumanji:_Welcome_to_the_Jungle&oldid=1388225046"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "jumanji",
+        "kind": "sequel",
+        "note": "'The film served as a direct sequel to the 1995 film'."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "jumanji-the-next-level",
+    "title": "Jumanji: The Next Level",
+    "sort_title": null,
+    "type": "film",
+    "universe": "jumanji",
+    "continuity": "jumanji-main",
+    "studio_brand": "columbia-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Jumanji: The Next Level",
+      "wikidata": "Q60501923",
+      "tmdb": "512200",
+      "imdb": "tt7975244"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+      "https://en.wikipedia.org/w/index.php?title=Jumanji:_The_Next_Level&oldid=1388363234"
+    ],
+    "notes": "US date used; the France date (2019-12-04) is the earlier premiere.",
+    "units": [
+      {
+        "id": "jumanji-the-next-level",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 122,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2019
+          },
+          "end": {
+            "y": 2019
+          },
+          "label": "2019",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "The film's plot takes place two years after Welcome to the Jungle Arithmetic: 2017 (Welcome to the Jungle, stated) + 2 = 2019. Inferred.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-12-13",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia: December 4, 2019 (France); December 13, 2019 (United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jumanji:_The_Next_Level",
+          "https://en.wikipedia.org/w/index.php?title=Jumanji:_The_Next_Level&oldid=1388363234"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "jumanji-welcome-to-the-jungle",
+        "kind": "sequel",
+        "note": "Fourth film; follows Welcome to the Jungle."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

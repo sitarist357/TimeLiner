@@ -1,0 +1,251 @@
+{
+  "universe": "haikyu",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "karasuno-high-team-formation-arc",
+          "label": "Karasuno High Team Formation Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "interhigh-arc",
+          "label": "Interhigh Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "tokyo-expedition-arc",
+          "label": "Tokyo Expedition Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "spring-high-preliminary-arc",
+          "label": "Spring High Preliminary Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "tokyo-nationals-arc",
+          "label": "Tokyo Nationals Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "final-arc",
+          "label": "Final Arc",
+          "order": 6,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "haikyu-manga": [
+      "arc"
+    ],
+    "haikyu-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "haikyu-manga": [
+      {
+        "label": "Karasuno High Team Formation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "karasuno-high-team-formation-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "Arcs page: \"Chapters 1-35\"."
+      },
+      {
+        "label": "Interhigh Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 71
+        },
+        "groupings": {
+          "arc": "interhigh-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Chapters: 36-71\"."
+      },
+      {
+        "label": "Tokyo Expedition Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 72,
+          "to": 96
+        },
+        "groupings": {
+          "arc": "tokyo-expedition-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Chapters: 72-96\"."
+      },
+      {
+        "label": "Spring High Preliminary Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 97,
+          "to": 206
+        },
+        "groupings": {
+          "arc": "spring-high-preliminary-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Chapters: 97-206\"."
+      },
+      {
+        "label": "Tokyo Nationals Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 207,
+          "to": 369
+        },
+        "groupings": {
+          "arc": "tokyo-nationals-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Chapters: 207-369\"."
+      },
+      {
+        "label": "Final Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 370,
+          "to": 402
+        },
+        "groupings": {
+          "arc": "final-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Chapters: 370-402\"; the manga ends at chapter 402 (Wikipedia list)."
+      }
+    ],
+    "haikyu-anime-s1": [
+      {
+        "label": "Karasuno High Team Formation Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "karasuno-high-team-formation-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Episodes: Season 1, 1-14\"."
+      },
+      {
+        "label": "Interhigh Arc",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "interhigh-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Episodes: Season 1, 15-25\"."
+      }
+    ],
+    "haikyu-anime-s2": [
+      {
+        "label": "Tokyo Expedition Arc",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "tokyo-expedition-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Episodes: Season 2, 1-11\" (overall 26-36; season 1 has 25 episodes). The wiki lists episode 11 of season 2 under both Tokyo Expedition (\"Season 2, 1-11\") and Spring High Preliminary (\"Season 2, 11-25\"); it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Spring High Preliminary Arc",
+        "range": {
+          "kind": "episode",
+          "from": 37,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "spring-high-preliminary-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Season 2, 11-25\" (overall 36-50); starts at 37 because episode 36 is kept with Tokyo Expedition. The wiki lists episode 11 of season 2 under both Tokyo Expedition (\"Season 2, 1-11\") and Spring High Preliminary (\"Season 2, 11-25\"); it is kept with the earlier arc so segments do not overlap."
+      }
+    ],
+    "haikyu-anime-s3": [
+      {
+        "label": "Spring High Preliminary Arc",
+        "range": {
+          "kind": "episode",
+          "from": 51,
+          "to": 60
+        },
+        "groupings": {
+          "arc": "spring-high-preliminary-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"and Season 3, 1-10 (with two OVAs)\" (overall 51-60); the OVAs are not units here."
+      }
+    ],
+    "haikyu-anime-s4": [
+      {
+        "label": "Tokyo Nationals Arc",
+        "range": {
+          "kind": "episode",
+          "from": 61,
+          "to": 85
+        },
+        "groupings": {
+          "arc": "tokyo-nationals-arc"
+        },
+        "filler": false,
+        "source_url": "https://haikyuu.fandom.com/wiki/Arcs?oldid=160278",
+        "note": "\"Episodes: Season 4, 1-25\" (overall 61-85)."
+      }
+    ]
+  },
+  "unit_groupings": {
+    "haikyu-dumpster-battle": {
+      "arc": "tokyo-nationals-arc"
+    },
+    "haikyu-vs-the-little-giant": {
+      "arc": "tokyo-nationals-arc"
+    }
+  },
+  "replace_unit_groupings": [],
+  "not_found": {
+    "sagas": "The Haikyuu Wiki Arcs page lists six arcs and no larger groups, so there is no parent scheme.",
+    "Final Arc anime": "The wiki's Final Arc lists no episodes (\"Episodes:\" is blank); no anime season covers chapters 370-402, so the arc has only a manga segment.",
+    "filler": "The wiki flags no anime-original arcs; the OVAs are not units here."
+  },
+  "summary": "Six arcs from the Haikyuu Wiki Arcs page (oldid 160278), with chapter ranges covering 1-402 contiguously on the manga and episode ranges covering 1-85 on the anime (25/25/10/25 per season, matching Wikipedia). Season 2 episode 11 is listed under two arcs by the wiki and is kept with the earlier one. The two Final films get the Tokyo Nationals Arc as a whole-unit grouping because the wiki's arc page lists both movies under it."
+}

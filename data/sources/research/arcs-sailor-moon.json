@@ -1,0 +1,323 @@
+{
+  "universe": "sailor-moon",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "dark-kingdom-arc",
+          "label": "Dark Kingdom",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "makai-tree-arc",
+          "label": "Makai Tree",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "black-moon-arc",
+          "label": "Black Moon",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "infinity-arc",
+          "label": "Infinity (Death Busters)",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "dream-arc",
+          "label": "Dream",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "nehelenia-arc",
+          "label": "Resurrection of Nehelenia",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "stars-arc",
+          "label": "Stars",
+          "order": 7,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "sm-manga": [
+      "arc"
+    ],
+    "sm-anime-1992": [
+      "arc"
+    ],
+    "sm-crystal": [
+      "arc"
+    ],
+    "sm-pgsm": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "sailor-moon-manga": [
+      {
+        "label": "Dark Kingdom Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "dark-kingdom-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_chapters&oldid=1382649751",
+        "note": "Wikipedia chapter list: Start of the arc \"Dark Kingdom\". (volumes 1-4/chapters 1-14)"
+      },
+      {
+        "label": "Black Moon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 15,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "black-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_chapters&oldid=1382649751",
+        "note": "(volumes 4-7/chapters 15-26)"
+      },
+      {
+        "label": "Infinity Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 27,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "infinity-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_chapters&oldid=1382649751",
+        "note": "(volumes 7-10/chapters 27-38)"
+      },
+      {
+        "label": "Dream Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 39,
+          "to": 49
+        },
+        "groupings": {
+          "arc": "dream-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_chapters&oldid=1382649751",
+        "note": "(volumes 12-16/chapters 39-49)"
+      },
+      {
+        "label": "Stars Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 50,
+          "to": 60
+        },
+        "groupings": {
+          "arc": "stars-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_chapters&oldid=1382649751",
+        "note": "(volumes 16-18/chapters 50-60)"
+      }
+    ],
+    "sailor-moon-1992-s1": [
+      {
+        "label": "Dark Kingdom Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 46
+        },
+        "groupings": {
+          "arc": "dark-kingdom-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_season_1&oldid=1383761834",
+        "note": "Season 1 article: The season adapts the \"Dark Kingdom\" story arc of the manga."
+      }
+    ],
+    "sailor-moon-1992-s2": [
+      {
+        "label": "Makai Tree Arc",
+        "range": {
+          "kind": "episode",
+          "from": 47,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "makai-tree-arc"
+        },
+        "filler": true,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_R&oldid=1385388252",
+        "note": "Sailor Moon R article: the self-contained \"Makai Tree\" arc spans the first 13 episodes; the TV series article calls it a filler arc made while Takeuchi wrote Black Moon."
+      },
+      {
+        "label": "Black Moon Arc",
+        "range": {
+          "kind": "episode",
+          "from": 60,
+          "to": 89
+        },
+        "groupings": {
+          "arc": "black-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_R&oldid=1385388252",
+        "note": "Remaining episodes adapt the \"Black Moon Clan\" arc. The article says \"the following 29 episodes\" but the season has 43 episodes (47 to 89), so 60-89 is 30; the end is taken from the episode table."
+      }
+    ],
+    "sailor-moon-1992-s3": [
+      {
+        "label": "Infinity Arc",
+        "range": {
+          "kind": "episode",
+          "from": 90,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "infinity-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_S&oldid=1385386862",
+        "note": "Sailor Moon S article: The season adapts the \"Infinity\" arc of the manga."
+      }
+    ],
+    "sailor-moon-1992-s4": [
+      {
+        "label": "Dream Arc",
+        "range": {
+          "kind": "episode",
+          "from": 128,
+          "to": 166
+        },
+        "groupings": {
+          "arc": "dream-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_SuperS&oldid=1385388697",
+        "note": "SuperS article: adapts the \"Dream\" arc of the manga."
+      }
+    ],
+    "sailor-moon-1992-s5": [
+      {
+        "label": "Resurrection of Nehelenia Arc",
+        "range": {
+          "kind": "episode",
+          "from": 167,
+          "to": 172
+        },
+        "groupings": {
+          "arc": "nehelenia-arc"
+        },
+        "filler": true,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_Sailor_Stars&oldid=1385388935",
+        "note": "Sailor Stars article: The first six episodes are an original arc."
+      },
+      {
+        "label": "Sailor Galaxia Arc",
+        "range": {
+          "kind": "episode",
+          "from": 173,
+          "to": 200
+        },
+        "groupings": {
+          "arc": "stars-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=Sailor_Moon_Sailor_Stars&oldid=1385388935",
+        "note": "The remaining episodes adapt the \"Stars\" arc of the manga; the episode table names this part the Sailor Galaxia Arc."
+      }
+    ],
+    "sailor-moon-crystal-s1": [
+      {
+        "label": "Dark Kingdom",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "dark-kingdom-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_Crystal_episodes&oldid=1386507162",
+        "note": "List of Sailor Moon Crystal episodes: Season 1: Dark Kingdom (episodes 1-14)."
+      }
+    ],
+    "sailor-moon-crystal-s2": [
+      {
+        "label": "Black Moon",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "black-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_Crystal_episodes&oldid=1386507162",
+        "note": "Season 2: Black Moon (episodes 15-26)."
+      }
+    ],
+    "sailor-moon-crystal-s3": [
+      {
+        "label": "Death Busters",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "infinity-arc"
+        },
+        "filler": false,
+        "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_Crystal_episodes&oldid=1386507162",
+        "note": "Season 3: Death Busters (episodes 27-39). Sailor Moon Crystal article: the third season covers \"the Infinity arc of the manga (known as Death Busters arc in Japan)\"."
+      }
+    ]
+  },
+  "unit_groupings": {
+    "sailor-moon-eternal-part1": {
+      "arc": "dream-arc"
+    },
+    "sailor-moon-eternal-part2": {
+      "arc": "dream-arc"
+    },
+    "sailor-moon-cosmos-part1": {
+      "arc": "stars-arc"
+    },
+    "sailor-moon-cosmos-part2": {
+      "arc": "stars-arc"
+    },
+    "sailor-moon-pgsm": {
+      "arc": "dark-kingdom-arc"
+    }
+  },
+  "replace_unit_groupings": [],
+  "not_found": {
+    "eternal/cosmos groupings": "Source: Sailor Moon Crystal list article: Eternal \"covered the Dream arc of the manga\", Cosmos \"covered the Stars arc of the manga\" (revision https://en.wikipedia.org/w/index.php?title=List_of_Sailor_Moon_Crystal_episodes&oldid=1386507162).",
+    "pgsm grouping": "Only the lead sentence says it retells \"the first Sailor Moon story arc\"; the arc is not named, so the Dark Kingdom grouping is the first manga arc by order (inferred from the manga chapter list).",
+    "anime films": "The three 1990s films are not assigned to arcs: their articles do not name one.",
+    "saga/part scheme": "No parent grouping (saga or part) is used by Wikipedia for Sailor Moon; none was added."
+  },
+  "summary": "One scheme, arc, with seven values: the manga's five arcs (Dark Kingdom, Black Moon, Infinity, Dream, Stars), the 1992 anime's two original arcs (Makai Tree, Resurrection of Nehelenia, both marked filler because the articles call them filler / original) and Crystal's season names mapped to the same values. Manga boundaries come from the Wikipedia chapter list (acts 1-60). Anime boundaries come from each season's article and episode table; Sailor Moon R's article says 29 episodes follow the 13 Makai Tree ones, but the season has 43, so Black Moon is 60-89. Episode counts 46+43+38+39+34 = 200 match."
+}

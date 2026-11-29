@@ -1,0 +1,154 @@
+[
+  {
+    "id": "firefly",
+    "title": "Firefly",
+    "sort_title": null,
+    "type": "series",
+    "universe": "firefly",
+    "continuity": "firefly-main",
+    "studio_brand": "mutant-enemy-productions",
+    "label": null,
+    "platform_or_network": "fox",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Firefly (TV series)",
+      "wikidata": "Q11622",
+      "tmdb": "1437",
+      "imdb": "tt0303461"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Firefly_(TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Firefly_(TV_series)&oldid=1387840652"
+    ],
+    "notes": "Wikipedia: \"Firefly consists of a two-hour pilot and thirteen one-hour episodes\"; the series was cancelled after 11 episodes had aired in the US.",
+    "units": [
+      {
+        "id": "firefly",
+        "label": "Season 1",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 14,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2517
+          },
+          "end": {
+            "y": 2517
+          },
+          "label": "2517",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "The series takes place in the year 2517, on a variety of planets with numerous habitable moons. (Wikipedia) Firefly Wiki Timeline agrees: \"2517 … The majority of the episodes of the television series Firefly take place during this year.\" release_end is the last Fox broadcast; the three unaired episodes first appeared later (the table lists 2003-07-21 for a UK broadcast).",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2002-09-20",
+          "end_date": "2002-12-20",
+          "year": 2002,
+          "note": "Wikipedia: \"Firefly premiered in the United States on the Fox network on September 20, 2002.\" … \"canceled after 11 of the 14 produced episodes\" [infobox: num_seasons 1, num_episodes 14, first_aired 2002-09-20; last Fox air date in the episode table 2002-12-20]"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Firefly_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Firefly_(TV_series)&oldid=1387840652"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "serenity-2005",
+    "title": "Serenity (2005 film)",
+    "sort_title": null,
+    "type": "film",
+    "universe": "firefly",
+    "continuity": "firefly-main",
+    "studio_brand": "universal-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Serenity (2005 film)",
+      "wikidata": "Q691611",
+      "tmdb": "16320",
+      "imdb": "tt0379786"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Serenity_(2005_film)",
+      "https://firefly.fandom.com/wiki/Timeline?oldid=27451"
+    ],
+    "notes": "Written and directed by Joss Whedon.",
+    "units": [
+      {
+        "id": "serenity-2005",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 119,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2518
+          },
+          "end": {
+            "y": 2518
+          },
+          "label": "2518",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Firefly Wiki (Timeline): \"2518 — The origin of the Reavers of Miranda is revealed. (Serenity) … The Universe battle annihilates the Reaver fleet\". Wikipedia: the film is \"a continuation of Whedon's short-lived 2002 Fox television series Firefly, taking place after the events of the final episode\". The 2518 year is given by the fan wiki Timeline; Wikipedia only places it after the series (2517).",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2005-09-30",
+          "end_date": null,
+          "year": 2005,
+          "note": "Wikipedia: \"Serenity was released in North America on September 30, 2005, by Universal Pictures\" (infobox: released 2005-08-22 at the Edinburgh International Film Festival, 2005-09-30 in the United States)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Serenity_(2005_film)",
+          "https://firefly.fandom.com/wiki/Timeline?oldid=27451"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "firefly",
+        "kind": "continues",
+        "note": "takes place after the final episode"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

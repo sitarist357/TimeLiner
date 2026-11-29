@@ -1,0 +1,69 @@
+[
+  {
+    "id": "black-clover-anime",
+    "universe": "black-clover",
+    "name": "Black Clover (anime)",
+    "short_name": "Black Clover",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The Studio Pierrot TV anime (170 episodes in the first run, a second season airing from October 2026) and the film Sword of the Wizard King. Ordered only: no calendar. Wikipedia: \"Black Clover is a Japanese anime television series based on the manga series Black Clover by Yūki Tabata. [Black Clover: Sword of the Wizard King] The events of the animated movie take place during the 6-month gap right before the Heart Kingdom Joint Struggle Arc.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Black_Clover_episodes&oldid=1387284357",
+      "https://en.wikipedia.org/w/index.php?title=Black_Clover:_Sword_of_the_Wizard_King&oldid=1377625728"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "black-clover-manga",
+    "universe": "black-clover",
+    "name": "Black Clover (manga)",
+    "short_name": "Black Clover",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Yūki Tabata's manga (392 chapters, 38 volumes, 2015-2026). Ordered only. Wikipedia: \"Infobox: first = February 16, 2015, last = May 1, 2026, volumes = 38.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Black_Clover&oldid=1388028119"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "pushpa-main",
+    "universe": "pushpa",
+    "name": "Pushpa film series",
+    "short_name": "Pushpa film series",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Pushpa: The Rise and its sequel Pushpa 2: The Rule, one continuous story. Wikipedia: \"Pushpa 2: The Rule ... A sequel to Pushpa: The Rise (2021), it is the second installment in the Pushpa film series.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Pushpa_2:_The_Rule&oldid=1388474956",
+      "https://en.wikipedia.org/w/index.php?title=Pushpa_(film_series)&oldid=1387449550"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,394 @@
+{
+  "universe": "chainsaw-man",
+  "schemes": [
+    {
+      "id": "part",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "part-1",
+          "label": "Part 1 (Public Safety Saga)",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "part-2",
+          "label": "Part 2 (Academy Saga)",
+          "order": 2,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "part",
+      "values": [
+        {
+          "id": "introduction-arc",
+          "label": "Introduction Arc",
+          "order": 1,
+          "parent": "part-1"
+        },
+        {
+          "id": "bat-devil-arc",
+          "label": "Bat Devil Arc",
+          "order": 2,
+          "parent": "part-1"
+        },
+        {
+          "id": "eternity-devil-arc",
+          "label": "Eternity Devil Arc",
+          "order": 3,
+          "parent": "part-1"
+        },
+        {
+          "id": "katana-man-arc",
+          "label": "Katana Man Arc",
+          "order": 4,
+          "parent": "part-1"
+        },
+        {
+          "id": "bomb-girl-arc",
+          "label": "Bomb Girl Arc",
+          "order": 5,
+          "parent": "part-1"
+        },
+        {
+          "id": "international-assassins-arc",
+          "label": "International Assassins Arc",
+          "order": 6,
+          "parent": "part-1"
+        },
+        {
+          "id": "gun-devil-arc",
+          "label": "Gun Devil Arc",
+          "order": 7,
+          "parent": "part-1"
+        },
+        {
+          "id": "control-devil-arc",
+          "label": "Control Devil Arc",
+          "order": 8,
+          "parent": "part-1"
+        },
+        {
+          "id": "justice-devil-arc",
+          "label": "Justice Devil Arc",
+          "order": 9,
+          "parent": "part-2"
+        },
+        {
+          "id": "dating-denji-arc",
+          "label": "Dating Denji Arc",
+          "order": 10,
+          "parent": "part-2"
+        },
+        {
+          "id": "falling-devil-arc",
+          "label": "Falling Devil Arc",
+          "order": 11,
+          "parent": "part-2"
+        },
+        {
+          "id": "chainsaw-man-church-arc",
+          "label": "Chainsaw Man Church Arc",
+          "order": 12,
+          "parent": "part-2"
+        },
+        {
+          "id": "aging-devil-arc",
+          "label": "Aging Devil Arc",
+          "order": 13,
+          "parent": "part-2"
+        },
+        {
+          "id": "war-devil-arc",
+          "label": "War Devil Arc",
+          "order": 14,
+          "parent": "part-2"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "csm-manga": [
+      "part",
+      "arc"
+    ],
+    "csm-anime": [
+      "part",
+      "arc"
+    ]
+  },
+  "segments": {
+    "chainsaw-man-manga": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Bat Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "bat-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Eternity Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "eternity-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Katana Man Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 22,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "katana-man-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Bomb Girl Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 39,
+          "to": 52
+        },
+        "groupings": {
+          "arc": "bomb-girl-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "International Assassins Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 53,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "international-assassins-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Gun Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 71,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "gun-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Control Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 80,
+          "to": 97
+        },
+        "groupings": {
+          "arc": "control-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Justice Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 98,
+          "to": 111
+        },
+        "groupings": {
+          "arc": "justice-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Dating Denji Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 112,
+          "to": 120
+        },
+        "groupings": {
+          "arc": "dating-denji-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Falling Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 121,
+          "to": 131
+        },
+        "groupings": {
+          "arc": "falling-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Chainsaw Man Church Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 132,
+          "to": 155
+        },
+        "groupings": {
+          "arc": "chainsaw-man-church-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Aging Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 156,
+          "to": 190
+        },
+        "groupings": {
+          "arc": "aging-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "War Devil Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 191,
+          "to": 232
+        },
+        "groupings": {
+          "arc": "war-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      }
+    ],
+    "chainsaw-man-anime": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": "Episode 2 is listed under both Introduction and Bat Devil ('partially'); given to the earlier arc."
+      },
+      {
+        "label": "Bat Devil Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "bat-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": "Episode 5 ('Gun Devil') is listed under both Bat Devil and Eternity Devil ('partially'); given to the earlier arc."
+      },
+      {
+        "label": "Eternity Devil Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "eternity-devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      },
+      {
+        "label": "Katana Man Arc",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "katana-man-arc"
+        },
+        "filler": false,
+        "source_url": "https://chainsaw-man.fandom.com/wiki/Story_Arcs?oldid=42964",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {
+    "chainsaw-man-reze-arc": {
+      "arc": "bomb-girl-arc"
+    }
+  },
+  "replace_unit_groupings": [],
+  "not_found": {
+    "chainsaw-man-anime filler": "The wiki flags no filler.",
+    "Assassins Arc anime": "Announced without a date; not a unit."
+  },
+  "summary": "Arcs and parts come from the Chainsaw Man Wiki Story Arcs page (8 arcs in Part 1, chapters 1-97; 6 in Part 2, chapters 98-232). The manga is finished (March 2026), so every arc has an end. The season 1 anime covers four arcs (episodes 1-12); the wiki lists episodes 2 and 5 under two arcs each, and each is given to the earlier arc. The Reze Arc film is grouped whole under the Bomb Girl Arc via unit_groupings, as the wiki says it adapts that arc. Checks: manga 1-232 contiguous, anime 1-12."
+}

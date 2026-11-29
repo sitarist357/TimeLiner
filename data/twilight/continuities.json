@@ -1,0 +1,102 @@
+[
+  {
+    "id": "twilight-films",
+    "universe": "twilight",
+    "name": "Twilight films (2008-2012)",
+    "short_name": "Twilight films",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The five Summit Entertainment films: Twilight, New Moon, Eclipse, Breaking Dawn Part 1 and Part 2. Kept apart from the novels as adaptations. Wikipedia: \"[Twilight (2008 film)] Twilight is a 2008 American romantic fantasy film directed by Catherine Hardwicke ... based on the 2005 novel of the same name by Stephenie Meyer. [The Twilight Saga: Eclipse] The film was followed by two sequels, The Twilight Saga: Breaking Dawn – Part 1 (2011) and Part 2 (2012), which conclude the series.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Twilight_(2008_film)&oldid=1388486120",
+      "https://en.wikipedia.org/w/index.php?title=The_Twilight_Saga:_Eclipse&oldid=1388485437",
+      "https://en.wikipedia.org/w/index.php?title=The_Twilight_Saga:_Breaking_Dawn_–_Part_2&oldid=1387055940"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "twilight-novels",
+    "universe": "twilight",
+    "name": "Stephenie Meyer's Twilight novels",
+    "short_name": "Stephenie Meyer's Twilight novels",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Twilight saga novels, the Eclipse novella (The Short Second Life of Bree Tanner) and the companion Midnight Sun (2020). Kept as one continuity, separate from the films. Wikipedia: \"[Midnight Sun (Meyer novel)] Midnight Sun is a 2020 companion novel to the 2005 book Twilight by author Stephenie Meyer. The work retells the events of Twilight from the perspective of Edward Cullen. [The Short Second Life of Bree Tanner] The Short Second Life of Bree Tanner is a novella in the Twilight series by author Stephenie Meyer.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Twilight_(Meyer_novel)&oldid=1386251454",
+      "https://en.wikipedia.org/w/index.php?title=New_Moon_(novel)&oldid=1386251463",
+      "https://en.wikipedia.org/w/index.php?title=Eclipse_(Meyer_novel)&oldid=1386800038",
+      "https://en.wikipedia.org/w/index.php?title=Breaking_Dawn&oldid=1386251493",
+      "https://en.wikipedia.org/w/index.php?title=The_Short_Second_Life_of_Bree_Tanner&oldid=1388485302",
+      "https://en.wikipedia.org/w/index.php?title=Midnight_Sun_(Meyer_novel)&oldid=1386251372"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "twilight-reimagined",
+    "universe": "twilight",
+    "name": "Life and Death: Twilight Reimagined (2015)",
+    "short_name": "Life and Death: Twilight Reimagined",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "A gender-swapped retelling of Twilight (Beau Swan and Edythe Cullen). The article calls it a retelling, not the same story, so it is kept as its own continuity. Wikipedia: \"Mirroring the plot of Twilight, Life and Death: Twilight Reimagined follows 17-year-old Beaufort Swan ... The story is a gender-swapped retelling of the Twilight (Meyer novel)\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Life_and_Death:_Twilight_Reimagined&oldid=1386251622"
+    ],
+    "notes": ""
+  }
+]

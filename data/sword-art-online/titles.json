@@ -1,0 +1,1516 @@
+[
+  {
+    "id": "sword-art-online-light-novel",
+    "title": "Sword Art Online",
+    "sort_title": null,
+    "type": "novel",
+    "universe": "sword-art-online",
+    "continuity": "sao-ln",
+    "studio_brand": "reki-kawahara",
+    "label": null,
+    "platform_or_network": "dengeki-bunko",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online",
+      "wikidata": "Q27863",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online",
+      "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online&oldid=1386048705",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "The web novel (2002-2008, self-published) is the origin (Wikipedia). Volumes 1-29; the series is ongoing. Progressive, Alternative, Material Edition and other side novels are not in this unit. Arc-by-volume segments are in the arcs file.",
+    "units": [
+      {
+        "id": "sword-art-online-light-novel",
+        "label": "Light novel (main series)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2022
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2022 to 2026",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia (Sword Art Online): \"In 2022, a virtual reality massively multiplayer online role-playing game (VRMMORPG) called Sword Art Online (SAO) was released. ... On November 6, 10,000 players log into SAO's mainframe cyberspace for the first time\" Sword Art Online Wiki (Alicization): \"Begin = June 26, 2026\"; Timeline: \"Beginning of the Unital Ring Arc.\" (September 2026) Aincrad starts November 6, 2022 (Wikipedia; Sword Art Online Wiki Aincrad infobox: Begin = November 6, 2022). Fairy Dance 2025, Phantom Bullet 2025, Mother's Rosario 2026, Alicization from June 26, 2026, Unital Ring from September 2026 (Sword Art Online Wiki arc infoboxes and Timeline). Unital Ring is still running. The wiki notes web-novel-only dates need 10 years added; the light novel years are used.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-04-10",
+          "end_date": null,
+          "year": 2009,
+          "note": "Wikipedia: Infobox (light novel): imprint = Dengeki Bunko; first = April 10, 2009; last = (blank, ongoing); volumes = 29. Volume list: volume 1 RelDate = April 10, 2009; volume 29 = April 10, 2026."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online&oldid=1386048705",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Aincrad",
+            "range": {
+              "kind": "volume",
+              "from": 1,
+              "to": 2
+            },
+            "groupings": {
+              "arc": "aincrad-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Range numbers are light novel volume numbers; Wikipedia volume titles: 1 and 2 are \"Aincrad\"."
+          },
+          {
+            "label": "Fairy Dance",
+            "range": {
+              "kind": "volume",
+              "from": 3,
+              "to": 4
+            },
+            "groupings": {
+              "arc": "fairy-dance-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume numbers; volumes 3 and 4 are titled \"Fairy Dance\"."
+          },
+          {
+            "label": "Phantom Bullet",
+            "range": {
+              "kind": "volume",
+              "from": 5,
+              "to": 6
+            },
+            "groupings": {
+              "arc": "phantom-bullet-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume numbers; volumes 5 and 6 are titled \"Phantom Bullet\"."
+          },
+          {
+            "label": "Mother's Rosario",
+            "range": {
+              "kind": "volume",
+              "from": 7,
+              "to": 7
+            },
+            "groupings": {
+              "arc": "mothers-rosario-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number; volume 7 is titled \"Mother's Rosary\" on Wikipedia (\"Rosario\" elsewhere)."
+          },
+          {
+            "label": "Alicization Beginning",
+            "range": {
+              "kind": "volume",
+              "from": 9,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "alicization-beginning-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 9."
+          },
+          {
+            "label": "Alicization Running",
+            "range": {
+              "kind": "volume",
+              "from": 10,
+              "to": 10
+            },
+            "groupings": {
+              "arc": "alicization-running-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 10."
+          },
+          {
+            "label": "Alicization Turning",
+            "range": {
+              "kind": "volume",
+              "from": 11,
+              "to": 11
+            },
+            "groupings": {
+              "arc": "alicization-turning-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 11."
+          },
+          {
+            "label": "Alicization Rising",
+            "range": {
+              "kind": "volume",
+              "from": 12,
+              "to": 12
+            },
+            "groupings": {
+              "arc": "alicization-rising-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 12."
+          },
+          {
+            "label": "Alicization Dividing",
+            "range": {
+              "kind": "volume",
+              "from": 13,
+              "to": 13
+            },
+            "groupings": {
+              "arc": "alicization-dividing-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 13."
+          },
+          {
+            "label": "Alicization Uniting",
+            "range": {
+              "kind": "volume",
+              "from": 14,
+              "to": 14
+            },
+            "groupings": {
+              "arc": "alicization-uniting-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 14."
+          },
+          {
+            "label": "Alicization Invading",
+            "range": {
+              "kind": "volume",
+              "from": 15,
+              "to": 15
+            },
+            "groupings": {
+              "arc": "alicization-invading-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 15."
+          },
+          {
+            "label": "Alicization Exploding",
+            "range": {
+              "kind": "volume",
+              "from": 16,
+              "to": 16
+            },
+            "groupings": {
+              "arc": "alicization-exploding-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 16."
+          },
+          {
+            "label": "Alicization Awakening",
+            "range": {
+              "kind": "volume",
+              "from": 17,
+              "to": 17
+            },
+            "groupings": {
+              "arc": "alicization-awakening-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 17."
+          },
+          {
+            "label": "Alicization Lasting",
+            "range": {
+              "kind": "volume",
+              "from": 18,
+              "to": 18
+            },
+            "groupings": {
+              "arc": "alicization-lasting-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 18."
+          },
+          {
+            "label": "Unital Ring",
+            "range": {
+              "kind": "volume",
+              "from": 21,
+              "to": 21
+            },
+            "groupings": {
+              "arc": "unital-ring-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number 21 (\"Unital Ring I\")."
+          },
+          {
+            "label": "Unital Ring",
+            "range": {
+              "kind": "volume",
+              "from": 23,
+              "to": null
+            },
+            "groupings": {
+              "arc": "unital-ring-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume numbers from 23 (\"Unital Ring II\"; volume 29 = \"Unital Ring VIII\", April 10, 2026). The arc is still running, so the end is open."
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-anime",
+    "title": "Sword Art Online (anime)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "sword-art-online",
+    "continuity": "sao-anime",
+    "studio_brand": "a-1-pictures",
+    "label": null,
+    "platform_or_network": "tokyo-mx",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online (TV series)",
+      "wikidata": "Q63348493",
+      "tmdb": "45782",
+      "imdb": "tt2250192"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+      "https://swordartonline.fandom.com/wiki/Aincrad_(story_arc)?oldid=190499",
+      "https://swordartonline.fandom.com/wiki/Fairy_Dance_(story_arc)?oldid=190500",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+      "https://swordartonline.fandom.com/wiki/Phantom_Bullet_(story_arc)?oldid=190508",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930",
+      "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+      "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
+    ],
+    "notes": "Wikipedia counts the series as three seasons (Season 3 = Alicization, 24 episodes, plus War of Underworld, 23 episodes, shown as separate sections with their own dates), so War of Underworld is listed here as its own season unit, as requested. Season 3's date quote notes a September 15, 2018 world premiere. Recap specials are left out.",
+    "units": [
+      {
+        "id": "sword-art-online-anime-s1",
+        "label": "Season 1: Sword Art Online",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2022
+          },
+          "end": {
+            "y": 2025
+          },
+          "label": "2022 to 2025",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Sword Art Online Wiki (Aincrad): \"Begin = November 6, 2022 / End = November 7, 2024\". (Fairy Dance): \"Begin = January 19, 2025 / End = May 17, 2025\". Anime main page: episodes 1-14 are the Aincrad arc, 15-25 the Fairy Dance arc. Aincrad (episodes 1-14) and Fairy Dance (15-25). Wikipedia (TV series): \"The anime is adapted from the first four novels and parts of volume 8.\"",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-07-08",
+          "end_date": "2012-12-23",
+          "year": 2012,
+          "note": "Wikipedia: Series overview: episodes1 = 25; start1 = 2012-07-08; end1 = 2012-12-23."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Aincrad_(story_arc)?oldid=190499",
+          "https://swordartonline.fandom.com/wiki/Fairy_Dance_(story_arc)?oldid=190500",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Aincrad",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 14
+            },
+            "groupings": {
+              "arc": "aincrad-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Anime main page: \"Aincrad arc\" table, episodes 1-14."
+          },
+          {
+            "label": "Fairy Dance",
+            "range": {
+              "kind": "episode",
+              "from": 15,
+              "to": 25
+            },
+            "groupings": {
+              "arc": "fairy-dance-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Anime main page: \"Fairy Dance arc\" table, episodes 15-25."
+          }
+        ]
+      },
+      {
+        "id": "sword-art-online-anime-s2",
+        "label": "Season 2: II",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 24,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2025
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2025 to 2026",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Sword Art Online Wiki (Phantom Bullet): \"Begin = November 9, 2025 / End = December 16, 2025\". Timeline: \"Beginning of \"Mother's Rosario\".\" (January 2026) ... \"End of \"Mother's Rosario\".\" (April 2026). Wikipedia: \"The first 14 episodes of the second season are an adaptation of volumes 5 and 6 ... Phantom Bullet arc. Episodes 15 to 17 cover the Calibur arc ... episodes 18 to 24 ... Mother's Rosario arc.\" Phantom Bullet (Nov-Dec 2025), Calibur (December 2025, Timeline) and Mother's Rosario (January-April 2026, Timeline).",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-07-05",
+          "end_date": "2014-12-20",
+          "year": 2014,
+          "note": "Wikipedia: Series overview: episodes2 = 24; start2 = 2014-07-05; end2 = 2014-12-20."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Phantom_Bullet_(story_arc)?oldid=190508",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Phantom Bullet",
+            "range": {
+              "kind": "episode",
+              "from": 26,
+              "to": 39
+            },
+            "groupings": {
+              "arc": "phantom-bullet-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+            "note": "Wikipedia (TV series): \"The first 14 episodes of the second season ... Phantom Bullet arc.\" Season episodes 1-14 = overall 26-39."
+          },
+          {
+            "label": "Calibur",
+            "range": {
+              "kind": "episode",
+              "from": 40,
+              "to": 42
+            },
+            "groupings": {
+              "arc": "calibur-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+            "note": "Wikipedia: \"Episodes 15 to 17 cover the Calibur arc\" (season numbers; overall 40-42). The wiki anime page agrees (Calibur arc 15-17)."
+          },
+          {
+            "label": "Mother's Rosario",
+            "range": {
+              "kind": "episode",
+              "from": 43,
+              "to": 49
+            },
+            "groupings": {
+              "arc": "mothers-rosario-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
+            "note": "Wikipedia: \"episodes 18 to 24 covering volume 7 of the novels, the Mother's Rosario arc\" (season numbers; overall 43-49). The wiki anime page agrees (18-24)."
+          }
+        ]
+      },
+      {
+        "id": "sword-art-online-anime-s3",
+        "label": "Season 3: Alicization",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 24,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Sword Art Online Wiki (Alicization): \"By June, 2026, Kirigaya Kazuto (Kirito) was offered a job at a private enterprise, named Rath\"; infobox \"Begin = June 26, 2026 / End = August, 2026\". Alicization Beginning to Alicization Uniting (episodes 50-73). The Underworld uses its own calendar (Human Era, 372-380 HE in Timeline); the real-world year is 2026.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-10-07",
+          "end_date": "2019-03-31",
+          "year": 2018,
+          "note": "Wikipedia: Wikipedia: \"The first half of Sword Art Online: Alicization aired from October 7, 2018, through March 31, 2019.\" (Episode list: 24 episodes, 2018-10-07 to 2019-03-31; a one-hour world premiere aired September 15, 2018.)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Alicization Beginning",
+            "range": {
+              "kind": "episode",
+              "from": 50,
+              "to": 53
+            },
+            "groupings": {
+              "arc": "alicization-beginning-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Running",
+            "range": {
+              "kind": "episode",
+              "from": 54,
+              "to": 57
+            },
+            "groupings": {
+              "arc": "alicization-running-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Turning",
+            "range": {
+              "kind": "episode",
+              "from": 58,
+              "to": 61
+            },
+            "groupings": {
+              "arc": "alicization-turning-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Rising",
+            "range": {
+              "kind": "episode",
+              "from": 62,
+              "to": 65
+            },
+            "groupings": {
+              "arc": "alicization-rising-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Dividing",
+            "range": {
+              "kind": "episode",
+              "from": 66,
+              "to": 69
+            },
+            "groupings": {
+              "arc": "alicization-dividing-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Uniting",
+            "range": {
+              "kind": "episode",
+              "from": 70,
+              "to": 73
+            },
+            "groupings": {
+              "arc": "alicization-uniting-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here. Wikipedia: season 3 \"ended with episode 24 - completing the fourteenth volume of the novel, Alicization Uniting\"."
+          }
+        ]
+      },
+      {
+        "id": "sword-art-online-anime-s4",
+        "label": "Season 4: Alicization – War of Underworld",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 23,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Sword Art Online Wiki (Alicization): \"After Chapter 16, the New Chapter (latter part) of the story is titled War of the Underworld\"; infobox \"Begin = June 26, 2026 / End = August, 2026\". Alicization Invading to Alicization Lasting (episodes 74-96), July-August 2026.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-10-13",
+          "end_date": "2020-09-20",
+          "year": 2019,
+          "note": "Wikipedia: Wikipedia (episode list): the War of Underworld section runs 23 episodes (series overview start3B = 2019-10-13; end3C = 2020-09-20; parts of 12 and 11 episodes)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Alicization Invading",
+            "range": {
+              "kind": "episode",
+              "from": 74,
+              "to": 78
+            },
+            "groupings": {
+              "arc": "alicization-invading-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Exploding",
+            "range": {
+              "kind": "episode",
+              "from": 79,
+              "to": 83
+            },
+            "groupings": {
+              "arc": "alicization-exploding-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Awakening",
+            "range": {
+              "kind": "episode",
+              "from": 84,
+              "to": 90
+            },
+            "groupings": {
+              "arc": "alicization-awakening-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          },
+          {
+            "label": "Alicization Lasting",
+            "range": {
+              "kind": "episode",
+              "from": 91,
+              "to": 96
+            },
+            "groupings": {
+              "arc": "alicization-lasting-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-light-novel",
+        "kind": "adapts",
+        "note": "Adapts volumes 1-8 and 9-18."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-extra-edition",
+    "title": "Sword Art Online: Extra Edition",
+    "sort_title": null,
+    "type": "special",
+    "universe": "sword-art-online",
+    "continuity": "sao-anime",
+    "studio_brand": "a-1-pictures",
+    "label": null,
+    "platform_or_network": "tokyo-mx",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online (TV series)",
+      "wikidata": "Q63348493",
+      "tmdb": "45782",
+      "imdb": "tt2250192"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "sword-art-online-extra-edition",
+        "label": "Special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2025
+          },
+          "end": {
+            "y": 2025
+          },
+          "label": "July 2025",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Sword Art Online Wiki (Timeline), July 2025: \"Sword Art Online Extra Edition takes place.\" Wikipedia: it \"recounts the events of the original Sword Art Online anime, told in retrospect by the series characters and features new footage\"; the wiki timeline dates it to July 2025.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-12-31",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: Wikipedia (season 1 page): \"Sword Art Online: Extra Edition is a special anime episode which was simulcast worldwide on December 31, 2013.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-anime",
+        "kind": "references",
+        "note": "Recap special after season 1."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-ordinal-scale",
+    "title": "Sword Art Online the Movie: Ordinal Scale",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "sword-art-online",
+    "continuity": "sao-anime",
+    "studio_brand": "a-1-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online the Movie: Ordinal Scale",
+      "wikidata": "Q24238538",
+      "tmdb": "413594",
+      "imdb": "tt5544384"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_the_Movie:_Ordinal_Scale",
+      "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_the_Movie:_Ordinal_Scale&oldid=1380582699",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "sword-art-online-ordinal-scale",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 119,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia (plot): \"In the year 2026, the Augma is released to the public as an alternative system to the AmuSphere\". Sword Art Online Wiki (Timeline): \"Beginning of \"Ordinal Scale\"\" (April 2026) ... \"End of \"Ordinal Scale\"\" (May 2026). Between season 2 and Alicization (Wikipedia: \"The events of the film take place between the second and third seasons\").",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-02-18",
+          "end_date": null,
+          "year": 2017,
+          "note": "Wikipedia: Wikipedia: \"It was released in Japan, Southeast Asia, and Germany on February 18, 2017\"; infobox: released = 2017-02-18."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_the_Movie:_Ordinal_Scale",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_the_Movie:_Ordinal_Scale&oldid=1380582699",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-anime",
+        "kind": "sequel",
+        "note": "Follows season 2."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-integral-domain",
+    "title": "Sword Art Online the Movie: Integral Domain",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "sword-art-online",
+    "continuity": "sao-anime",
+    "studio_brand": "a-1-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "upcoming",
+    "external_ids": {
+      "enwiki": "Sword Art Online the Movie -Integral Domain-",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_the_Movie_-Integral_Domain-",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Integral_Domain-?oldid=197752"
+    ],
+    "notes": "Announced film with a year only (2028); the exact date is not given. Sourced from the Sword Art Online Wiki only; the Wikipedia pages fetched do not cover it, so the wiki_url shown is the TV series article.",
+    "units": [
+      {
+        "id": "sword-art-online-integral-domain",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Alicization (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Sword Art Online Wiki (Integral Domain): infobox Previous = \"Alicization Episode 47 (timeline)\"; blurb: \"depicting what lies beyond the \"Alicization\" arc.\" The wiki places it after Alicization episode 47 but gives no year.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2028",
+          "end_date": null,
+          "year": 2028,
+          "note": "Wikipedia: Sword Art Online Wiki (Integral Domain): \"It is scheduled for release in 2028.\" (infobox: Air Date = 2028 (Japan))"
+        },
+        "status": "upcoming",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_the_Movie_-Integral_Domain-",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_the_Movie_-Integral_Domain-?oldid=197752"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-anime",
+        "kind": "sequel",
+        "note": "Follows the Alicization story (wiki: \"Previous: Alicization Episode 47 (timeline)\")."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-progressive-aria-of-a-starless-night",
+    "title": "Sword Art Online Progressive: Aria of a Starless Night",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "sword-art-online",
+    "continuity": "sao-progressive",
+    "studio_brand": "a-1-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online Progressive: Aria of a Starless Night",
+      "wikidata": "Q105424646",
+      "tmdb": "761898",
+      "imdb": "tt13424422"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_Progressive:_Aria_of_a_Starless_Night",
+      "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_Progressive:_Aria_of_a_Starless_Night&oldid=1379471395",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "sword-art-online-progressive-aria-of-a-starless-night",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 97,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2022
+          },
+          "end": {
+            "y": 2022
+          },
+          "label": "December 2022",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"In 2022, Akihiko Kayaba creates a virtual reality massively multiplayer online role-playing game (VRMMORPG) named Sword Art Online (SAO).\" Sword Art Online Wiki (Timeline), December 2022: \"Beginning of Progressive Volume 1, Aria of a Starless Night\" (December 2nd) ... \"End\" (December 4th). The first-floor boss fight, December 2-4, 2022 per the wiki timeline.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-10-30",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: Wikipedia: \"The film premiered in Japan on October 30, 2021.\"; infobox released = 2021-10-30."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Progressive:_Aria_of_a_Starless_Night",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_Progressive:_Aria_of_a_Starless_Night&oldid=1379471395",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-progressive-scherzo-of-deep-night",
+    "title": "Sword Art Online Progressive: Scherzo of Deep Night",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "sword-art-online",
+    "continuity": "sao-progressive",
+    "studio_brand": "a-1-pictures",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online Progressive: Scherzo of Deep Night",
+      "wikidata": "Q111338381",
+      "tmdb": "893712",
+      "imdb": "tt15830702"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_Progressive:_Scherzo_of_Deep_Night",
+      "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_Progressive:_Scherzo_of_Deep_Night&oldid=1379553958",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "Wikipedia's lead says the film \"was released on July 14, 2023\" while its infobox and body give October 22, 2022 for Japan (the lead date matches no Japanese release); the infobox date is used.",
+    "units": [
+      {
+        "id": "sword-art-online-progressive-scherzo-of-deep-night",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 101,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2022
+          },
+          "end": {
+            "y": 2023
+          },
+          "label": "December 2022 to January 2023",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia (plot): \"In December 2022, the two lead guilds ALS and DKB, along with a few other players, defeat the 4th floor boss.\" Sword Art Online Wiki (Timeline): \"Beginning of Progressive Volume 4, Scherzo of Deep Night.\" (December 2022); \"End of Progressive Volume 4, Scherzo of Deep Night.\" (January 2023). Covers the 5th-floor story.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-10-22",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia: Wikipedia: infobox released = 2022-10-22; \"However, the release was delayed to October 22 due to the COVID-19 pandemic in Japan.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Progressive:_Scherzo_of_Deep_Night",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_Progressive:_Scherzo_of_Deep_Night&oldid=1379553958",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-progressive-aria-of-a-starless-night",
+        "kind": "sequel",
+        "note": "Sequel to Aria of a Starless Night."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-alternative-ggo-light-novel",
+    "title": "Sword Art Online Alternative: Gun Gale Online",
+    "sort_title": null,
+    "type": "novel",
+    "universe": "sword-art-online",
+    "continuity": "sao-ggo-ln",
+    "studio_brand": "keiichi-sigsawa",
+    "label": null,
+    "platform_or_network": "dengeki-bunko",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online Alternative: Gun Gale Online",
+      "wikidata": "Q48734645",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "sword-art-online-alternative-ggo-light-novel",
+        "label": "Light novel",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Sword Art Online Wiki (Timeline), January 2026: \"Beginning of Gun Gale Online Volume 1 - Prologue and SECT.3\"; September 2026: \"13:00 JST: The fifth Squad Jam starts.\" The wiki timeline places volumes 1-13 (Squad Jam 1-5) from January to September 2026 (Karen starts GGO in August 2025). Volume 14 is not placed on the timeline, so only 2026 is given, as inferred.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-12-10",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia: Infobox (light novel): imprint = Dengeki Bunko; first = December 10, 2014; last = (blank, ongoing); volumes = 14. Volume list: volume 14 RelDate = October 10, 2024."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Squad Jam",
+            "range": {
+              "kind": "volume",
+              "from": 1,
+              "to": 1
+            },
+            "groupings": {
+              "arc": "squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume number; volume 1 \"Squad Jam\"."
+          },
+          {
+            "label": "2nd Squad Jam",
+            "range": {
+              "kind": "volume",
+              "from": 2,
+              "to": 3
+            },
+            "groupings": {
+              "arc": "2nd-squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volumes 2-3 \"2nd Squad Jam: Start / Finish\"."
+          },
+          {
+            "label": "3rd Squad Jam: Betrayers' Choice",
+            "range": {
+              "kind": "volume",
+              "from": 4,
+              "to": 5
+            },
+            "groupings": {
+              "arc": "3rd-squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volumes 4-5 \"3rd Squad Jam: Betrayers' Choice\"."
+          },
+          {
+            "label": "One Summer Day",
+            "range": {
+              "kind": "volume",
+              "from": 6,
+              "to": 6
+            },
+            "groupings": {
+              "arc": "one-summer-day-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume 6 \"One Summer Day\"."
+          },
+          {
+            "label": "4th Squad Jam",
+            "range": {
+              "kind": "volume",
+              "from": 7,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "4th-squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volumes 7-9 \"4th Squad Jam: Start / Continue / Finish\"."
+          },
+          {
+            "label": "Five Ordeals",
+            "range": {
+              "kind": "volume",
+              "from": 10,
+              "to": 10
+            },
+            "groupings": {
+              "arc": "five-ordeals-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume 10 \"Five Ordeals\"."
+          },
+          {
+            "label": "5th Squad Jam",
+            "range": {
+              "kind": "volume",
+              "from": 11,
+              "to": 13
+            },
+            "groupings": {
+              "arc": "5th-squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volumes 11-13 \"5th Squad Jam: Start / Continue / Finish\"."
+          },
+          {
+            "label": "Invitation from Vivi",
+            "range": {
+              "kind": "volume",
+              "from": 14,
+              "to": 14
+            },
+            "groupings": {
+              "arc": "invitation-from-vivi-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
+            "note": "Volume 14 \"Invitation from Vivi\" (a volume title, not a named arc)."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-light-novel",
+        "kind": "references",
+        "note": "Spin-off set in the same virtual-reality world; the wiki timeline interleaves it with the main story."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sword-art-online-alternative-ggo-anime",
+    "title": "Sword Art Online Alternative: Gun Gale Online (anime)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "sword-art-online",
+    "continuity": "sao-ggo-anime",
+    "studio_brand": "3hz",
+    "label": null,
+    "platform_or_network": "tokyo-mx",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sword Art Online Alternative: Gun Gale Online",
+      "wikidata": "Q48734645",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
+      "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+    ],
+    "notes": "The Wikipedia article text says season 1 ran April 8 to June 30 while the episode list says 2018-07-01 (a JST-midnight convention); the list dates are used.",
+    "units": [
+      {
+        "id": "sword-art-online-alternative-ggo-anime-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Wikipedia (episode 1): \"a girl with the username LLENN participates in a team-based Squad Jam event\". Sword Art Online Wiki (Timeline): first Squad Jam \"14:00 JST: The first Squad Jam starts.\" (February 2026); second Squad Jam \"13:00 JST: The second Squad Jam starts.\" (April 2026). Season 1 = the Squad Jam and 2nd Squad Jam arcs (Sword Art Online Wiki anime page); both are in 2026 on the timeline.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-04-08",
+          "end_date": "2018-07-01",
+          "year": 2018,
+          "note": "Wikipedia: Episode list: series overview episodes1 = 12; start1 = 2018-04-08; end1 = 2018-07-01 (Wikipedia footnote: Tokyo MX \"April 7, 2018 at 24:00, which is effectively April 8 at midnight JST\"; the Wikipedia article text says April 8 to June 30)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Squad Jam",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 5
+            },
+            "groupings": {
+              "arc": "squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Anime main page, Gun Gale Online section: \"Squad Jam arc\" (episodes 1-5, plus recap 5.5)."
+          },
+          {
+            "label": "2nd Squad Jam",
+            "range": {
+              "kind": "episode",
+              "from": 6,
+              "to": 12
+            },
+            "groupings": {
+              "arc": "2nd-squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "\"2nd Squad Jam arc\" (episodes 6-12, plus recap 12.5)."
+          }
+        ]
+      },
+      {
+        "id": "sword-art-online-alternative-ggo-anime-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2026
+          },
+          "end": {
+            "y": 2026
+          },
+          "label": "2026",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Wikipedia (episode 13 summary): \"With the Third Squad Jam beginning\". Sword Art Online Wiki (Timeline), July 2026: \"12:00 JST: The third Squad Jam starts.\" Season 2 = the 3rd Squad Jam: Betrayers' Choice and One Summer Day arcs (Sword Art Online Wiki anime page).",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-10-05",
+          "end_date": "2024-12-21",
+          "year": 2024,
+          "note": "Wikipedia: Episode list: series overview episodes2 = 12; start2 = 2024-10-05; end2 = 2024-12-21."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "3rd Squad Jam: Betrayers' Choice",
+            "range": {
+              "kind": "episode",
+              "from": 13,
+              "to": 20
+            },
+            "groupings": {
+              "arc": "3rd-squad-jam-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "Anime main page, Gun Gale Online II section: \"3rd Squad Jam: Betrayers' Choice arc\", season episodes 1-8 (overall 13-20)."
+          },
+          {
+            "label": "One Summer Day",
+            "range": {
+              "kind": "episode",
+              "from": 21,
+              "to": 24
+            },
+            "groupings": {
+              "arc": "one-summer-day-arc"
+            },
+            "filler": false,
+            "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
+            "note": "\"One Summer Day arc\", season episodes 9-12 (overall 21-24)."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "sword-art-online-alternative-ggo-light-novel",
+        "kind": "adapts",
+        "note": "Adapts volumes 1-6."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

@@ -1,0 +1,500 @@
+{
+  "universe": "mob-psycho-100",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "spring-of-youth-arc",
+          "label": "Spring of Youth Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "lol-cult-arc",
+          "label": "(LOL) Cult Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "teruki-hanazawa-arc",
+          "label": "Teruki Hanazawa Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "big-cleanup-arc",
+          "label": "Big Cleanup Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "7th-division-arc",
+          "label": "7th Division Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "mobs-girlfriend-mini-arc",
+          "label": "Mob's Girlfriend Mini-Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "urban-legend-arc",
+          "label": "Urban Legend Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "keiji-mogami-arc",
+          "label": "Keiji Mogami Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "separate-ways-arc",
+          "label": "Separate Ways Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "world-domination-arc",
+          "label": "World Domination Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "divine-tree-arc",
+          "label": "Divine Tree Arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "telepathy-mini-arc",
+          "label": "Telepathy Mini-Arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "percent-arc",
+          "label": "???% Arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "epilogue",
+          "label": "Epilogue",
+          "order": 14,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "mp100-manga": [
+      "arc"
+    ],
+    "mp100-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "mp100-manga": [
+      {
+        "label": "Spring of Youth Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "spring-of-youth-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "(LOL) Cult Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "lol-cult-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Teruki Hanazawa Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "teruki-hanazawa-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Big Cleanup Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 20,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "big-cleanup-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "7th Division Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 34,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "7th-division-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Mob's Girlfriend Mini-Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 51,
+          "to": 52
+        },
+        "groupings": {
+          "arc": "mobs-girlfriend-mini-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Urban Legend Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 53,
+          "to": 58
+        },
+        "groupings": {
+          "arc": "urban-legend-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Keiji Mogami Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 59,
+          "to": 67
+        },
+        "groupings": {
+          "arc": "keiji-mogami-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Separate Ways Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 68,
+          "to": 73
+        },
+        "groupings": {
+          "arc": "separate-ways-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "World Domination Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 74,
+          "to": 91
+        },
+        "groupings": {
+          "arc": "world-domination-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Divine Tree Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 92,
+          "to": 97
+        },
+        "groupings": {
+          "arc": "divine-tree-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Telepathy Mini-Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 98,
+          "to": 98
+        },
+        "groupings": {
+          "arc": "telepathy-mini-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "???% Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 99,
+          "to": 100
+        },
+        "groupings": {
+          "arc": "percent-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Epilogue",
+        "range": {
+          "kind": "chapter",
+          "from": 101,
+          "to": 101
+        },
+        "groupings": {
+          "arc": "epilogue"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": "The wiki calls the Epilogue a final chapter outside the named arcs."
+      }
+    ],
+    "mp100-anime-s1": [
+      {
+        "label": "Spring of Youth Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "spring-of-youth-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "(LOL) Cult Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "lol-cult-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": "The wiki lists episode 4 under both this arc (episodes 3-4) and the Teruki Hanazawa Arc (4-5); kept with this arc so segments do not overlap."
+      },
+      {
+        "label": "Teruki Hanazawa Arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "teruki-hanazawa-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Big Cleanup Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "big-cleanup-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": "The wiki lists episode 8 under both this arc (6-8) and the 7th Division Arc (8-12); kept with this arc."
+      },
+      {
+        "label": "7th Division Arc",
+        "range": {
+          "kind": "episode",
+          "from": 9,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "7th-division-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      }
+    ],
+    "mp100-anime-s2": [
+      {
+        "label": "Mob's Girlfriend Mini-Arc",
+        "range": {
+          "kind": "episode",
+          "from": 13,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "mobs-girlfriend-mini-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Urban Legend Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "urban-legend-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Keiji Mogami Arc",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "keiji-mogami-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Separate Ways Arc",
+        "range": {
+          "kind": "episode",
+          "from": 18,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "separate-ways-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "World Domination Arc",
+        "range": {
+          "kind": "episode",
+          "from": 20,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "world-domination-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      }
+    ],
+    "mp100-anime-s3": [
+      {
+        "label": "Divine Tree Arc",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 31
+        },
+        "groupings": {
+          "arc": "divine-tree-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "Telepathy Mini-Arc",
+        "range": {
+          "kind": "episode",
+          "from": 32,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "telepathy-mini-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": ""
+      },
+      {
+        "label": "???% Arc",
+        "range": {
+          "kind": "episode",
+          "from": 34,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "percent-arc"
+        },
+        "filler": false,
+        "source_url": "https://mob-psycho-100.fandom.com/wiki/Story_Arcs?oldid=23292",
+        "note": "The wiki also lists episode 37 under the Epilogue; kept with this arc."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "not_found": {
+    "saga": "The Mob Psycho 100 Wiki Story Arcs page has no saga or part level above arcs (it lists 13 arcs and mini-arcs plus an Epilogue).",
+    "filler": "The wiki marks no anime-original episodes or arcs; none flagged.",
+    "omake and specials": "The wiki's \"Omakes and Specials\" lists (e.g. The Most Horrific Haunted Place, Fake Pot) are not numbered chapters and have no arc.",
+    "mp100-reigen-manga / OVAs / live-action": "Spin-off, OVAs and the live-action drama have no arcs on the wiki."
+  },
+  "summary": "Thirteen arcs and mini-arcs plus an Epilogue from the Mob Psycho 100 Wiki Story Arcs page. Manga segments are contiguous over chapters 1-101 (the wiki gives chapter ranges and total counts per arc). Anime segments use overall episode numbers (1-12, 13-25, 26-37, matching Wikipedia's season counts 12/13/12); the wiki lists episodes 4 and 8 under two arcs each and they stay with the earlier arc; the Epilogue (chapter 101) is covered by the last part of episode 37 and has no anime segment of its own."
+}

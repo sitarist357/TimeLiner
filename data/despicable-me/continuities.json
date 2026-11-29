@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dm-main",
+    "universe": "despicable-me",
+    "name": "Despicable Me (films and Minions prequels)",
+    "short_name": "Despicable Me",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The four Despicable Me films and the two Minions films. The Minions films are prequels in the same continuity. Wikipedia: \"Minions \"is a spin-off and prequel to Despicable Me\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Minions_%28film%29&oldid=1386464772",
+      "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1387303050"
+    ],
+    "notes": ""
+  }
+]

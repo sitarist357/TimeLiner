@@ -1,0 +1,33 @@
+[
+  {
+    "id": "pa-main",
+    "universe": "paranormal-activity",
+    "name": "Paranormal Activity (films 2007-2021)",
+    "short_name": "Paranormal Activity",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "One continuity for the seven films, with the years the franchise article gives for each. Wikipedia: \"Set in August to October 2006, beginning two months before the events of the first film\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Paranormal_Activity_%28franchise%29&oldid=1385111996"
+    ],
+    "notes": ""
+  }
+]

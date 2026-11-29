@@ -1,0 +1,33 @@
+[
+  {
+    "id": "metroid-main",
+    "universe": "metroid",
+    "name": "Metroid (one continuity)",
+    "short_name": "Metroid",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "All the Metroid games share one story, ordered from the first mission on Zebes to Dread and Ravenous. Wikipedia: \"The first three Metroid Prime games take place between Metroid and Metroid II.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Metroid&oldid=1387432171"
+    ],
+    "notes": ""
+  }
+]

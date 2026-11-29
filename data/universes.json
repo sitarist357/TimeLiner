@@ -9424,5 +9424,4349 @@
     "category": "Action, spy & adventure",
     "description": "Will Smith's Apple TV+ spy thriller (2022–present) about the MI5 rejects of Slough House under Jackson Lamb, and Mick Herron's Slough House novels and novellas it adapts.",
     "last_verified": "2026-11-29"
+  },
+  {
+    "id": "toy-story",
+    "name": "Toy Story",
+    "short_name": "Toy Story",
+    "order": 155,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E86DE",
+      "secondary": "#F2C230"
+    },
+    "default_continuity": "toy-story-main",
+    "grouping_schemes": [],
+    "data_dir": "toy-story",
+    "category": "Animation & toys",
+    "description": "Pixar's Toy Story films, the Toy Story Toons shorts and ABC specials, plus Lightyear as the in-universe film the characters watch.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "cars",
+    "name": "Cars",
+    "short_name": "Cars",
+    "order": 156,
+    "enabled": true,
+    "accent": {
+      "primary": "#D7262E",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "cars-main",
+    "grouping_schemes": [],
+    "data_dir": "cars",
+    "category": "Animation & toys",
+    "description": "Pixar's Cars films, the Planes spin-off films, Cars Toons shorts and the Cars on the Road Disney+ series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "despicable-me",
+    "name": "Despicable Me",
+    "short_name": "Despicable Me",
+    "order": 157,
+    "enabled": true,
+    "accent": {
+      "primary": "#F7D117",
+      "secondary": "#3B2A1A"
+    },
+    "default_continuity": "dm-main",
+    "grouping_schemes": [],
+    "data_dir": "despicable-me",
+    "category": "Animation & toys",
+    "description": "Illumination's Despicable Me films and the two Minions prequels, which share one continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "ice-age",
+    "name": "Ice Age",
+    "short_name": "Ice Age",
+    "order": 158,
+    "enabled": true,
+    "accent": {
+      "primary": "#8FD3F4",
+      "secondary": "#2C3E50"
+    },
+    "default_continuity": "ice-age-main",
+    "grouping_schemes": [],
+    "data_dir": "ice-age",
+    "category": "Animation & toys",
+    "description": "Blue Sky Studios' Ice Age films, the Mammoth Christmas and Egg-Scapade specials, and The Ice Age Adventures of Buck Wild.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "madagascar",
+    "name": "Madagascar",
+    "short_name": "Madagascar",
+    "order": 159,
+    "enabled": true,
+    "accent": {
+      "primary": "#F5A623",
+      "secondary": "#2F6FB4"
+    },
+    "default_continuity": "madagascar-main",
+    "grouping_schemes": [],
+    "data_dir": "madagascar",
+    "category": "Animation & toys",
+    "description": "DreamWorks Animation's Madagascar films, the Merry Madagascar special, the Netflix prequel All Hail King Julien and the Nickelodeon Penguins series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "how-to-train-your-dragon",
+    "name": "How to Train Your Dragon",
+    "short_name": "How to Train Your Dragon",
+    "order": 160,
+    "enabled": true,
+    "accent": {
+      "primary": "#2C7BB6",
+      "secondary": "#0E2A47"
+    },
+    "default_continuity": "httyd-main",
+    "grouping_schemes": [],
+    "data_dir": "how-to-train-your-dragon",
+    "category": "Animation & toys",
+    "description": "Cressida Cowell novels, DreamWorks Animation films (2010, 2014, 2019), the DreamWorks Dragons TV series and shorts, the 2025 live-action remake and the announced 2027 remake of the second film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kung-fu-panda",
+    "name": "Kung Fu Panda",
+    "short_name": "Kung Fu Panda",
+    "order": 161,
+    "enabled": true,
+    "accent": {
+      "primary": "#D9782D",
+      "secondary": "#1F4E79"
+    },
+    "default_continuity": "kfp-main",
+    "grouping_schemes": [],
+    "data_dir": "kung-fu-panda",
+    "category": "Animation & toys",
+    "description": "DreamWorks Animation films (2008-2024), the Legends of Awesomeness, The Paws of Destiny and The Dragon Knight series, and the shorts.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "frozen",
+    "name": "Frozen",
+    "short_name": "Frozen",
+    "order": 162,
+    "enabled": true,
+    "accent": {
+      "primary": "#7DD3FC",
+      "secondary": "#1E3A5F"
+    },
+    "default_continuity": "frozen-main",
+    "grouping_schemes": [],
+    "data_dir": "frozen",
+    "category": "Animation & toys",
+    "description": "Disney films Frozen (2013) and Frozen II (2019), the scheduled Frozen III (2027), and the shorts Frozen Fever, Olaf's Frozen Adventure and Once Upon a Snowman.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "back-to-the-future",
+    "name": "Back to the Future",
+    "short_name": "Back to the Future",
+    "order": 163,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2A900",
+      "secondary": "#1D2B53"
+    },
+    "default_continuity": "bttf-films",
+    "grouping_schemes": [],
+    "data_dir": "back-to-the-future",
+    "category": "Science fiction",
+    "description": "The Back to the Future film trilogy (1985, 1989, 1990), the Back to the Future animated series (1991-92) and the stage musical.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "men-in-black",
+    "name": "Men in Black",
+    "short_name": "Men in Black",
+    "order": 164,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B2A41",
+      "secondary": "#D4AF37"
+    },
+    "default_continuity": "mib-films",
+    "grouping_schemes": [],
+    "data_dir": "men-in-black",
+    "category": "Science fiction",
+    "description": "The Men in Black films (1997, 2002, 2012, 2019) and the animated series Men in Black: The Series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "insidious",
+    "name": "Insidious",
+    "short_name": "Insidious",
+    "order": 165,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F2A44",
+      "secondary": "#8A9BB8"
+    },
+    "default_continuity": "insidious-main",
+    "grouping_schemes": [],
+    "data_dir": "insidious",
+    "category": "Horror",
+    "description": "The Insidious films 1-5: the Lambert family and Elise Rainier, with the prequels Chapter 3 and The Last Key and the 2023 sequel The Red Door.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "a-nightmare-on-elm-street",
+    "name": "A Nightmare on Elm Street",
+    "short_name": "Elm Street",
+    "order": 166,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B0000",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "elm-main",
+    "grouping_schemes": [],
+    "data_dir": "a-nightmare-on-elm-street",
+    "category": "Horror",
+    "description": "Freddy Krueger films: the 1984 original and its sequels, the 2010 remake, Wes Craven's New Nightmare and the Freddy's Nightmares TV series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "childs-play",
+    "name": "Child's Play (Chucky)",
+    "short_name": "Chucky",
+    "order": 167,
+    "enabled": true,
+    "accent": {
+      "primary": "#B22222",
+      "secondary": "#2E2E2E"
+    },
+    "default_continuity": "chucky-main",
+    "grouping_schemes": [],
+    "data_dir": "childs-play",
+    "category": "Horror",
+    "description": "The Chucky films and TV series (1988-2017, plus the TV series) and the 2019 remake.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-exorcist",
+    "name": "The Exorcist",
+    "short_name": "Exorcist",
+    "order": 168,
+    "enabled": true,
+    "accent": {
+      "primary": "#4A3F2F",
+      "secondary": "#D8C8A4"
+    },
+    "default_continuity": "exorcist-classic",
+    "grouping_schemes": [],
+    "data_dir": "the-exorcist",
+    "category": "Horror",
+    "description": "The Exorcist (1973), II, III, the TV series, Believer and the two prequel versions (Exorcist: The Beginning and Dominion).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "paranormal-activity",
+    "name": "Paranormal Activity",
+    "short_name": "Paranormal",
+    "order": 169,
+    "enabled": true,
+    "accent": {
+      "primary": "#2F4F4F",
+      "secondary": "#A9B8B8"
+    },
+    "default_continuity": "pa-main",
+    "grouping_schemes": [],
+    "data_dir": "paranormal-activity",
+    "category": "Horror",
+    "description": "The Paranormal Activity films (2007 to 2021) with their in-universe years.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-sopranos",
+    "name": "The Sopranos",
+    "short_name": "The Sopranos",
+    "order": 170,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B1A1A",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "sopranos",
+    "grouping_schemes": [],
+    "data_dir": "the-sopranos",
+    "category": "TV drama & procedurals",
+    "description": "David Chase's HBO crime drama about New Jersey mob boss Tony Soprano (six seasons, 1999 to 2007) and its 2021 prequel film The Many Saints of Newark, set in 1967 to 1972.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-wire",
+    "name": "The Wire",
+    "short_name": "The Wire",
+    "order": 171,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F3A5F",
+      "secondary": "#0B0B0B"
+    },
+    "default_continuity": "the-wire",
+    "grouping_schemes": [],
+    "data_dir": "the-wire",
+    "category": "TV drama & procedurals",
+    "description": "David Simon's HBO drama about Baltimore's drugs trade, ports, politics, schools and press, one season per institution (2002 to 2008).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dexter",
+    "name": "Dexter",
+    "short_name": "Dexter",
+    "order": 172,
+    "enabled": true,
+    "accent": {
+      "primary": "#B5121B",
+      "secondary": "#0E0E0E"
+    },
+    "default_continuity": "dexter-tv",
+    "grouping_schemes": [],
+    "data_dir": "dexter",
+    "category": "TV drama & procedurals",
+    "description": "Showtime's drama about Miami forensic analyst and vigilante serial killer Dexter Morgan: eight seasons (2006 to 2013), the 1991 prequel Original Sin, the New Blood revival and Resurrection, plus Jeff Lindsay's source novels as a separate continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "supernatural",
+    "name": "Supernatural",
+    "short_name": "Supernatural",
+    "order": 173,
+    "enabled": true,
+    "accent": {
+      "primary": "#B22222",
+      "secondary": "#1C1C1C"
+    },
+    "default_continuity": "spn-main",
+    "grouping_schemes": [],
+    "data_dir": "supernatural",
+    "category": "TV drama & procedurals",
+    "description": "Eric Kripke's horror-fantasy series about brothers Sam and Dean Winchester hunting monsters (15 seasons, 2005 to 2020) and its 1972-set spin-off The Winchesters.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-x-files",
+    "name": "The X-Files",
+    "short_name": "The X-Files",
+    "order": 174,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B4D3E",
+      "secondary": "#0A0A0A"
+    },
+    "default_continuity": "xfiles",
+    "grouping_schemes": [],
+    "data_dir": "the-x-files",
+    "category": "TV drama & procedurals",
+    "description": "Chris Carter's FBI supernatural-conspiracy series (1993 to 2002, revived 2016 and 2018), the films Fight the Future (1998) and I Want to Believe (2008), and the spin-off The Lone Gunmen (2001).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-office",
+    "name": "The Office",
+    "short_name": "The Office",
+    "order": 175,
+    "enabled": true,
+    "accent": {
+      "primary": "#8C5A2B",
+      "secondary": "#2E4A62"
+    },
+    "default_continuity": "office-us",
+    "grouping_schemes": [],
+    "data_dir": "the-office",
+    "category": "TV drama & procedurals",
+    "description": "The BBC mockumentary and its NBC remake: Wernham Hogg in Slough (UK) and Dunder Mifflin in Scranton (US), plus the US follow-up The Paper.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "big-bang-theory",
+    "name": "The Big Bang Theory",
+    "short_name": "Big Bang Theory",
+    "order": 176,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2B600",
+      "secondary": "#1F3A5F"
+    },
+    "default_continuity": "tbbt-main",
+    "grouping_schemes": [],
+    "data_dir": "big-bang-theory",
+    "category": "TV drama & procedurals",
+    "description": "The CBS sitcom about Caltech physicists in Pasadena, its prequel Young Sheldon (1989-1994) and the Young Sheldon sequel Georgie & Mandy's First Marriage.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "friends",
+    "name": "Friends",
+    "short_name": "Friends",
+    "order": 177,
+    "enabled": true,
+    "accent": {
+      "primary": "#E5413B",
+      "secondary": "#F5C531"
+    },
+    "default_continuity": "friends-main",
+    "grouping_schemes": [],
+    "data_dir": "friends",
+    "category": "TV drama & procedurals",
+    "description": "The NBC sitcom about six friends in Manhattan (1994-2004) and its spin-off Joey; the 2021 reunion is a non-fiction special and not a unit.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "how-i-met-your-mother",
+    "name": "How I Met Your Mother",
+    "short_name": "HIMYM",
+    "order": 178,
+    "enabled": true,
+    "accent": {
+      "primary": "#F0A30A",
+      "secondary": "#2B4B7A"
+    },
+    "default_continuity": "himym-main",
+    "grouping_schemes": [],
+    "data_dir": "how-i-met-your-mother",
+    "category": "TV drama & procedurals",
+    "description": "Ted Mosby tells his kids in 2030 how he met their mother (story September 2005 to May 2013), and the Hulu spin-off How I Met Your Father, set in 2022.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "seinfeld",
+    "name": "Seinfeld",
+    "short_name": "Seinfeld",
+    "order": 179,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#F2C75C"
+    },
+    "default_continuity": "seinfeld-main",
+    "grouping_schemes": [],
+    "data_dir": "seinfeld",
+    "category": "TV drama & procedurals",
+    "description": "The NBC sitcom about Jerry, George, Elaine and Kramer in Manhattan (1989-1998).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "suits",
+    "name": "Suits",
+    "short_name": "Suits",
+    "order": 180,
+    "enabled": true,
+    "accent": {
+      "primary": "#1C2B3A",
+      "secondary": "#B08D57"
+    },
+    "default_continuity": "suits-main",
+    "grouping_schemes": [],
+    "data_dir": "suits",
+    "category": "TV drama & procedurals",
+    "description": "The USA Network legal drama about Harvey Specter and Mike Ross, plus the spin-offs Pearson and Suits LA.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-simpsons",
+    "name": "The Simpsons",
+    "short_name": "The Simpsons",
+    "order": 181,
+    "enabled": true,
+    "accent": {
+      "primary": "#FED90F",
+      "secondary": "#1F75FE"
+    },
+    "default_continuity": "simpsons-main",
+    "grouping_schemes": [],
+    "data_dir": "the-simpsons",
+    "category": "Animation & toys",
+    "description": "Matt Groening's animated sitcom on Fox, now past 38 seasons, and The Simpsons Movie. The timeline floats, so nothing is dated by year.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "rick-and-morty",
+    "name": "Rick and Morty",
+    "short_name": "Rick and Morty",
+    "order": 182,
+    "enabled": true,
+    "accent": {
+      "primary": "#97CE4C",
+      "secondary": "#00B5CC"
+    },
+    "default_continuity": "rm-main",
+    "grouping_schemes": [],
+    "data_dir": "rick-and-morty",
+    "category": "Animation & toys",
+    "description": "Adult Swim's multiverse sitcom (9 seasons) and the separate anime series. No source gives an in-universe year.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "futurama",
+    "name": "Futurama",
+    "short_name": "Futurama",
+    "order": 183,
+    "enabled": true,
+    "accent": {
+      "primary": "#FF6B35",
+      "secondary": "#2BB8A5"
+    },
+    "default_continuity": "fut-main",
+    "grouping_schemes": [],
+    "data_dir": "futurama",
+    "category": "Animation & toys",
+    "description": "Matt Groening's future-set sitcom: Fox seasons, four films, the Comedy Central run and the Hulu revival. Starts 31 December 2999.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "south-park",
+    "name": "South Park",
+    "short_name": "South Park",
+    "order": 184,
+    "enabled": true,
+    "accent": {
+      "primary": "#FF9E1B",
+      "secondary": "#2D7DD2"
+    },
+    "default_continuity": "sp-main",
+    "grouping_schemes": [],
+    "data_dir": "south-park",
+    "category": "Animation & toys",
+    "description": "Parker and Stone's Colorado sitcom: 29 seasons, the 1999 film and seven Paramount+ specials. No stated in-universe years.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "family-guy",
+    "name": "Family Guy",
+    "short_name": "Family Guy",
+    "order": 185,
+    "enabled": true,
+    "accent": {
+      "primary": "#4A90D9",
+      "secondary": "#F5A623"
+    },
+    "default_continuity": "fg-main",
+    "grouping_schemes": [],
+    "data_dir": "family-guy",
+    "category": "Animation & toys",
+    "description": "Seth MacFarlane's Quahog sitcom (25 seasons), the Stewie Griffin special and spin-off The Cleveland Show. No stated years.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "fullmetal-alchemist",
+    "name": "Fullmetal Alchemist",
+    "short_name": "Fullmetal Alchemist",
+    "order": 186,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3282D",
+      "secondary": "#C8A24A"
+    },
+    "default_continuity": "fma-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "first-arc",
+            "label": "First Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "scar-arc",
+            "label": "Scar Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "laboratory-5-arc",
+            "label": "Laboratory 5 Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "winrys-arrival-arc",
+            "label": "Winry's Arrival Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "rush-valley-arc",
+            "label": "Rush Valley Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "dublith-arc",
+            "label": "Dublith Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "ling-arc",
+            "label": "Ling Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "revelations-arc",
+            "label": "Revelations Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "scar-returns-arc",
+            "label": "Scar Returns Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "envy-arc",
+            "label": "Envy Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "ishval-arc",
+            "label": "Ishval Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "briggs-arc",
+            "label": "Briggs Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "the-promised-day-arc",
+            "label": "The Promised Day Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "lior-arc-2003",
+            "label": "Lior Arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "flashback-arc-2003",
+            "label": "Flashback Arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "search-for-the-stone-arc-2003",
+            "label": "Search for the Stone Arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "marcoh-arc-2003",
+            "label": "Marcoh Arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "laboratory-5-arc-2003",
+            "label": "Laboratory 5 Arc (2003 anime)",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "recovery-arc-2003",
+            "label": "Recovery Arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "teacher-arc-2003",
+            "label": "Teacher Arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "wrath-greed-arc-2003",
+            "label": "Wrath-Greed Arc",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "separation-arc-2003",
+            "label": "Separation Arc",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "unlikely-allies-arc-2003",
+            "label": "Unlikely Allies Arc",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "final-struggle-arc-2003",
+            "label": "Final Struggle Arc",
+            "order": 24,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "fullmetal-alchemist",
+    "category": "Anime & tokusatsu",
+    "description": "Hiromu Arakawa's alchemy adventure: the manga, the faithful Brotherhood anime and Sacred Star of Milos, the separate 2003 anime and Conqueror of Shamballa, and the live-action films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "death-note",
+    "name": "Death Note",
+    "short_name": "Death Note",
+    "order": 187,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3002D",
+      "secondary": "#121212"
+    },
+    "default_continuity": "dn-manga",
+    "grouping_schemes": [
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-i",
+            "label": "Part I (L arc)",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "part-ii",
+            "label": "Part II (Near and Mello arc)",
+            "order": 2,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "part",
+        "values": [
+          {
+            "id": "kira-vs-l-arc",
+            "label": "Kira vs L Arc",
+            "order": 1,
+            "parent": "part-i"
+          },
+          {
+            "id": "second-kira-arc",
+            "label": "Second Kira Arc",
+            "order": 2,
+            "parent": "part-i"
+          },
+          {
+            "id": "yotsuba-arc",
+            "label": "Yotsuba Arc",
+            "order": 3,
+            "parent": "part-i"
+          },
+          {
+            "id": "america-arc",
+            "label": "America Arc",
+            "order": 4,
+            "parent": "part-ii"
+          },
+          {
+            "id": "new-world-arc",
+            "label": "New World Arc",
+            "order": 5,
+            "parent": "part-ii"
+          }
+        ]
+      }
+    ],
+    "data_dir": "death-note",
+    "category": "Anime & tokusatsu",
+    "description": "Light Yagami, L and the Death Note: the manga with its two one-shots, the 2006 anime, the Japanese live-action films, the 2015 TV drama and the 2017 Netflix film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "chainsaw-man",
+    "name": "Chainsaw Man",
+    "short_name": "Chainsaw Man",
+    "order": 188,
+    "enabled": true,
+    "accent": {
+      "primary": "#E4252A",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "csm-manga",
+    "grouping_schemes": [
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-1",
+            "label": "Part 1 (Public Safety Saga)",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "part-2",
+            "label": "Part 2 (Academy Saga)",
+            "order": 2,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "part",
+        "values": [
+          {
+            "id": "introduction-arc",
+            "label": "Introduction Arc",
+            "order": 1,
+            "parent": "part-1"
+          },
+          {
+            "id": "bat-devil-arc",
+            "label": "Bat Devil Arc",
+            "order": 2,
+            "parent": "part-1"
+          },
+          {
+            "id": "eternity-devil-arc",
+            "label": "Eternity Devil Arc",
+            "order": 3,
+            "parent": "part-1"
+          },
+          {
+            "id": "katana-man-arc",
+            "label": "Katana Man Arc",
+            "order": 4,
+            "parent": "part-1"
+          },
+          {
+            "id": "bomb-girl-arc",
+            "label": "Bomb Girl Arc",
+            "order": 5,
+            "parent": "part-1"
+          },
+          {
+            "id": "international-assassins-arc",
+            "label": "International Assassins Arc",
+            "order": 6,
+            "parent": "part-1"
+          },
+          {
+            "id": "gun-devil-arc",
+            "label": "Gun Devil Arc",
+            "order": 7,
+            "parent": "part-1"
+          },
+          {
+            "id": "control-devil-arc",
+            "label": "Control Devil Arc",
+            "order": 8,
+            "parent": "part-1"
+          },
+          {
+            "id": "justice-devil-arc",
+            "label": "Justice Devil Arc",
+            "order": 9,
+            "parent": "part-2"
+          },
+          {
+            "id": "dating-denji-arc",
+            "label": "Dating Denji Arc",
+            "order": 10,
+            "parent": "part-2"
+          },
+          {
+            "id": "falling-devil-arc",
+            "label": "Falling Devil Arc",
+            "order": 11,
+            "parent": "part-2"
+          },
+          {
+            "id": "chainsaw-man-church-arc",
+            "label": "Chainsaw Man Church Arc",
+            "order": 12,
+            "parent": "part-2"
+          },
+          {
+            "id": "aging-devil-arc",
+            "label": "Aging Devil Arc",
+            "order": 13,
+            "parent": "part-2"
+          },
+          {
+            "id": "war-devil-arc",
+            "label": "War Devil Arc",
+            "order": 14,
+            "parent": "part-2"
+          }
+        ]
+      }
+    ],
+    "data_dir": "chainsaw-man",
+    "category": "Anime & tokusatsu",
+    "description": "Tatsuki Fujimoto's devil-hunting manga in two parts, MAPPA's anime season 1 and the Reze Arc film, set in an alternate 1997.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "frieren",
+    "name": "Frieren: Beyond Journey's End",
+    "short_name": "Frieren",
+    "order": 189,
+    "enabled": true,
+    "accent": {
+      "primary": "#8FB8DE",
+      "secondary": "#D9A441"
+    },
+    "default_continuity": "frieren-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "beyond-journeys-end-arc",
+            "label": "Beyond Journey's End Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "aura-the-guillotine-arc",
+            "label": "Aura the Guillotine Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "travels-to-ausserst-arc",
+            "label": "Travels to Äußerst Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "first-class-mage-exam-arc",
+            "label": "First-Class Mage Exam Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "continued-northern-travels-arc",
+            "label": "Continued Northern Travels Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "divine-revolte-arc",
+            "label": "Divine Revolte Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "the-golden-land-arc",
+            "label": "The Golden Land Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "goddess-monument-arc",
+            "label": "Goddess's Monument Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "imperial-territory-travels-arc",
+            "label": "Imperial Territory Travels Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "foundation-festival-arc",
+            "label": "Foundation Festival Arc",
+            "order": 10,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "frieren",
+    "category": "Anime & tokusatsu",
+    "description": "Kanehito Yamada and Tsukasa Abe's fantasy manga about the elf mage Frieren, who outlives her hero party and travels to understand them, and Madhouse's anime adaptation.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "mob-psycho-100",
+    "name": "Mob Psycho 100",
+    "short_name": "Mob Psycho 100",
+    "order": 190,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2C230",
+      "secondary": "#7B4FD1"
+    },
+    "default_continuity": "mp100-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "spring-of-youth-arc",
+            "label": "Spring of Youth Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "lol-cult-arc",
+            "label": "(LOL) Cult Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "teruki-hanazawa-arc",
+            "label": "Teruki Hanazawa Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "big-cleanup-arc",
+            "label": "Big Cleanup Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "7th-division-arc",
+            "label": "7th Division Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "mobs-girlfriend-mini-arc",
+            "label": "Mob's Girlfriend Mini-Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "urban-legend-arc",
+            "label": "Urban Legend Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "keiji-mogami-arc",
+            "label": "Keiji Mogami Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "separate-ways-arc",
+            "label": "Separate Ways Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "world-domination-arc",
+            "label": "World Domination Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "divine-tree-arc",
+            "label": "Divine Tree Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "telepathy-mini-arc",
+            "label": "Telepathy Mini-Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "percent-arc",
+            "label": "???% Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "epilogue",
+            "label": "Epilogue",
+            "order": 14,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "mob-psycho-100",
+    "category": "Anime & tokusatsu",
+    "description": "ONE's comedy about the psychic middle-schooler Mob and his con-man mentor Reigen: the web manga with its Reigen spin-off, the Bones anime with its OVAs, and the live-action drama.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "evangelion",
+    "name": "Neon Genesis Evangelion",
+    "short_name": "Evangelion",
+    "order": 191,
+    "enabled": true,
+    "accent": {
+      "primary": "#6B2FA0",
+      "secondary": "#F28C28"
+    },
+    "default_continuity": "eva-tv",
+    "grouping_schemes": [],
+    "data_dir": "evangelion",
+    "category": "Anime & tokusatsu",
+    "description": "Hideaki Anno's mecha series about Shinji Ikari and the Angels: the 1995 TV anime and its two 1997 films, Studio Khara's Rebuild of Evangelion films, and Yoshiyuki Sadamoto's manga.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "resident-evil",
+    "name": "Resident Evil",
+    "short_name": "Resident Evil",
+    "order": 192,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3121C",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "re-games",
+    "grouping_schemes": [],
+    "data_dir": "resident-evil",
+    "category": "Video games",
+    "description": "Capcom's survival horror series (1996 onward) and its CGI films, plus four separate screen adaptations: Paul W. S. Anderson's films, the 2021 reboot, the 2022 Netflix series and the 2026 reboot.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "silent-hill",
+    "name": "Silent Hill",
+    "short_name": "Silent Hill",
+    "order": 193,
+    "enabled": true,
+    "accent": {
+      "primary": "#8C8F94",
+      "secondary": "#25282D"
+    },
+    "default_continuity": "sh-games",
+    "grouping_schemes": [],
+    "data_dir": "silent-hill",
+    "category": "Video games",
+    "description": "Konami's psychological horror series (1999 onward), the Christophe Gans films, and the Shattered Memories reimagining.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dead-space",
+    "name": "Dead Space",
+    "short_name": "Dead Space",
+    "order": 194,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E8FD0",
+      "secondary": "#0A1520"
+    },
+    "default_continuity": "ds-main",
+    "grouping_schemes": [],
+    "data_dir": "dead-space",
+    "category": "Video games",
+    "description": "Visceral's sci-fi survival horror series set from 2214 to 2514: Necromorphs, the Markers and Isaac Clarke, across games, animated films, comics and novels.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-elder-scrolls",
+    "name": "The Elder Scrolls",
+    "short_name": "Elder Scrolls",
+    "order": 195,
+    "enabled": true,
+    "accent": {
+      "primary": "#C9A227",
+      "secondary": "#2B2D31"
+    },
+    "default_continuity": "tes-main",
+    "grouping_schemes": [],
+    "data_dir": "the-elder-scrolls",
+    "category": "Video games",
+    "description": "Bethesda's Tamriel RPG series from Arena (3E 389) to Skyrim (4E 201) and The Elder Scrolls Online (2E 582), with its expansions, spin-offs and Greg Keyes' novels.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "mass-effect",
+    "name": "Mass Effect",
+    "short_name": "Mass Effect",
+    "order": 196,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F6FEB",
+      "secondary": "#0B1020"
+    },
+    "default_continuity": "me-main",
+    "grouping_schemes": [],
+    "data_dir": "mass-effect",
+    "category": "Video games",
+    "description": "BioWare's space-opera RPG series: the Shepard trilogy (2183-2186), Andromeda (2819), the tie-in novels and comics, and the anime film Paragon Lost.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dragon-age",
+    "name": "Dragon Age",
+    "short_name": "Dragon Age",
+    "order": 197,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B1A1A",
+      "secondary": "#1A1410"
+    },
+    "default_continuity": "da-main",
+    "grouping_schemes": [],
+    "data_dir": "dragon-age",
+    "category": "Video games",
+    "description": "BioWare's dark-fantasy RPG series set in Thedas: the Fifth Blight (Origins, 9:30 Dragon), Kirkwall (II), the Inquisition (9:41) and The Veilguard (9:52), with the Tor novels and the Netflix series Absolution.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "top-gun",
+    "name": "Top Gun",
+    "short_name": "Top Gun",
+    "order": 198,
+    "enabled": true,
+    "accent": {
+      "primary": "#0B2545",
+      "secondary": "#D4AF37"
+    },
+    "default_continuity": "tg-main",
+    "grouping_schemes": [],
+    "data_dir": "top-gun",
+    "category": "Action, spy & adventure",
+    "description": "The Tony Scott film (1986) and its sequel Top Gun: Maverick (2022), in one continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "bad-boys",
+    "name": "Bad Boys",
+    "short_name": "Bad Boys",
+    "order": 199,
+    "enabled": true,
+    "accent": {
+      "primary": "#E4572E",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "bb-main",
+    "grouping_schemes": [],
+    "data_dir": "bad-boys",
+    "category": "Action, spy & adventure",
+    "description": "Will Smith and Martin Lawrence as Miami detectives Mike Lowrey and Marcus Burnett, with the Spectrum spin-off L.A.'s Finest.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "lethal-weapon",
+    "name": "Lethal Weapon",
+    "short_name": "Lethal Weapon",
+    "order": 200,
+    "enabled": true,
+    "accent": {
+      "primary": "#2B2D42",
+      "secondary": "#EF233C"
+    },
+    "default_continuity": "lw-films",
+    "grouping_schemes": [],
+    "data_dir": "lethal-weapon",
+    "category": "Action, spy & adventure",
+    "description": "Riggs and Murtaugh in the four films (1987 to 1998), and the 2016 Fox series, which is a separate continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "rush-hour",
+    "name": "Rush Hour",
+    "short_name": "Rush Hour",
+    "order": 201,
+    "enabled": true,
+    "accent": {
+      "primary": "#C1121F",
+      "secondary": "#FFB703"
+    },
+    "default_continuity": "rh-films",
+    "grouping_schemes": [],
+    "data_dir": "rush-hour",
+    "category": "Action, spy & adventure",
+    "description": "Chan and Tucker's three films (1998, 2001, 2007) and the 2016 CBS series, which is a separate continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "taken",
+    "name": "Taken",
+    "short_name": "Taken",
+    "order": 202,
+    "enabled": true,
+    "accent": {
+      "primary": "#22223B",
+      "secondary": "#8D99AE"
+    },
+    "default_continuity": "taken-films",
+    "grouping_schemes": [],
+    "data_dir": "taken",
+    "category": "Action, spy & adventure",
+    "description": "Liam Neeson as Bryan Mills in the three films, and the 2017 NBC prequel series starring Clive Standen.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-transporter",
+    "name": "The Transporter",
+    "short_name": "Transporter",
+    "order": 203,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2B705",
+      "secondary": "#111111"
+    },
+    "default_continuity": "transporter-films",
+    "grouping_schemes": [],
+    "data_dir": "the-transporter",
+    "category": "Action, spy & adventure",
+    "description": "Frank Martin, the professional driver: the Statham films (2002-2008), the Ed Skrein reboot (2015) and the Chris Vance TV series (2012-2014).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kingsman",
+    "name": "Kingsman",
+    "short_name": "Kingsman",
+    "order": 204,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F3A5F",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "kingsman-films",
+    "grouping_schemes": [],
+    "data_dir": "kingsman",
+    "category": "Action, spy & adventure",
+    "description": "Eggsy Unwin and the Kingsman spy agency: the Matthew Vaughn films (2014-2021) and the Millarworld comics that started them.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "oceans",
+    "name": "Ocean's",
+    "short_name": "Ocean's",
+    "order": 205,
+    "enabled": true,
+    "accent": {
+      "primary": "#C9A227",
+      "secondary": "#0B3D2E"
+    },
+    "default_continuity": "oceans-2001",
+    "grouping_schemes": [],
+    "data_dir": "oceans",
+    "category": "Action, spy & adventure",
+    "description": "Danny Ocean's casino heists: the 1960 Rat Pack film, the 2001-2007 Soderbergh trilogy and the 2018 all-female Ocean's 8.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "national-treasure",
+    "name": "National Treasure",
+    "short_name": "National Treasure",
+    "order": 206,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A4B2A",
+      "secondary": "#D4AF37"
+    },
+    "default_continuity": "nt-main",
+    "grouping_schemes": [],
+    "data_dir": "national-treasure",
+    "category": "Action, spy & adventure",
+    "description": "Ben Gates and the hunt for the Templar treasure: the 2004 and 2007 films and the Disney+ series Edge of History.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "jumanji",
+    "name": "Jumanji",
+    "short_name": "Jumanji",
+    "order": 207,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E7D32",
+      "secondary": "#8D6E63"
+    },
+    "default_continuity": "jumanji-main",
+    "grouping_schemes": [],
+    "data_dir": "jumanji",
+    "category": "Fantasy",
+    "description": "The cursed board game: the 1995 film with Robin Williams, the 1996-1999 animated series, Zathura (2005), Welcome to the Jungle (2017) and The Next Level (2019).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "night-at-the-museum",
+    "name": "Night at the Museum",
+    "short_name": "Night at the Museum",
+    "order": 208,
+    "enabled": true,
+    "accent": {
+      "primary": "#B8860B",
+      "secondary": "#2F4F4F"
+    },
+    "default_continuity": "night-main",
+    "grouping_schemes": [],
+    "data_dir": "night-at-the-museum",
+    "category": "Fantasy",
+    "description": "Larry Daley and the museum tablet that brings exhibits to life: three live-action films (2006-2014) and the 2022 animated spin-off Kahmunrah Rises Again.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-purge",
+    "name": "The Purge",
+    "short_name": "The Purge",
+    "order": 209,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3121C",
+      "secondary": "#111111"
+    },
+    "default_continuity": "purge-main",
+    "grouping_schemes": [],
+    "data_dir": "the-purge",
+    "category": "Horror",
+    "description": "Annual 12-hour purge nights in an America run by the New Founding Fathers: five films (2013-2021) and a USA Network series (2018-2019).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "a-quiet-place",
+    "name": "A Quiet Place",
+    "short_name": "A Quiet Place",
+    "order": 210,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E4A3F",
+      "secondary": "#C8B560"
+    },
+    "default_continuity": "aqp-main",
+    "grouping_schemes": [],
+    "data_dir": "a-quiet-place",
+    "category": "Horror",
+    "description": "Blind sound-hunting aliens and the Abbott family: two films, a prequel (Day One) and a scheduled third film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "hellraiser",
+    "name": "Hellraiser",
+    "short_name": "Hellraiser",
+    "order": 211,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A0C0C",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "hellraiser-classic",
+    "grouping_schemes": [],
+    "data_dir": "hellraiser",
+    "category": "Horror",
+    "description": "Clive Barker's Cenobites and the Lament Configuration: ten classic films (1987-2018) and a 2022 reboot.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "underworld",
+    "name": "Underworld",
+    "short_name": "Underworld",
+    "order": 212,
+    "enabled": true,
+    "accent": {
+      "primary": "#2B2D42",
+      "secondary": "#8D99AE"
+    },
+    "default_continuity": "underworld-main",
+    "grouping_schemes": [],
+    "data_dir": "underworld",
+    "category": "Horror",
+    "description": "Vampires and Lycans at war for centuries: five live-action films (2003-2016) and an animated anthology (2011).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "pacific-rim",
+    "name": "Pacific Rim",
+    "short_name": "Pacific Rim",
+    "order": 213,
+    "enabled": true,
+    "accent": {
+      "primary": "#1C4E80",
+      "secondary": "#E4572E"
+    },
+    "default_continuity": "pacific-rim-main",
+    "grouping_schemes": [],
+    "data_dir": "pacific-rim",
+    "category": "Science fiction",
+    "description": "Giant mecha (Jaegers) versus Kaiju from a Pacific Rim portal: two films and a Netflix anime set in the same world.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "cloverfield",
+    "name": "Cloverfield",
+    "short_name": "Cloverfield",
+    "order": 214,
+    "enabled": true,
+    "accent": {
+      "primary": "#2B2B2B",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "cloververse",
+    "grouping_schemes": [],
+    "data_dir": "cloverfield",
+    "category": "Science fiction",
+    "description": "The monster-and-multiverse franchise from Bad Robot: Cloverfield (2008), 10 Cloverfield Lane (2016) and The Cloverfield Paradox (2018).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "lost",
+    "name": "Lost",
+    "short_name": "Lost",
+    "order": 215,
+    "enabled": true,
+    "accent": {
+      "primary": "#0F5C7A",
+      "secondary": "#E8C170"
+    },
+    "default_continuity": "lost-main",
+    "grouping_schemes": [],
+    "data_dir": "lost",
+    "category": "TV drama & procedurals",
+    "description": "The ABC series about the survivors of Oceanic Flight 815, from the 2004 crash through time shifts, flash-forwards and a flash-sideways afterlife.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "prison-break",
+    "name": "Prison Break",
+    "short_name": "Prison Break",
+    "order": 216,
+    "enabled": true,
+    "accent": {
+      "primary": "#B5121B",
+      "secondary": "#2B2B2B"
+    },
+    "default_continuity": "pb-main",
+    "grouping_schemes": [],
+    "data_dir": "prison-break",
+    "category": "TV drama & procedurals",
+    "description": "Michael Scofield breaks into prison to free his brother Lincoln: five seasons of the Fox series and the 2009 film The Final Break.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "24",
+    "name": "24",
+    "short_name": "24",
+    "order": 217,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B5FAA",
+      "secondary": "#111111"
+    },
+    "default_continuity": "24-main",
+    "grouping_schemes": [],
+    "data_dir": "24",
+    "category": "TV drama & procedurals",
+    "description": "Jack Bauer's days at CTU, told in real time: eight seasons, a prequel film, the Live Another Day event series and the spin-off Legacy.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "fargo",
+    "name": "Fargo",
+    "short_name": "Fargo",
+    "order": 218,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#EDEDED"
+    },
+    "default_continuity": "fargo-main",
+    "grouping_schemes": [],
+    "data_dir": "fargo",
+    "category": "TV drama & procedurals",
+    "description": "The Coen brothers' 1996 crime film and the FX anthology series, whose self-contained seasons span 1950 to 2019 in the American Midwest.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "true-detective",
+    "name": "True Detective",
+    "short_name": "True Detective",
+    "order": 219,
+    "enabled": true,
+    "accent": {
+      "primary": "#8C6B2F",
+      "secondary": "#14110C"
+    },
+    "default_continuity": "td-main",
+    "grouping_schemes": [],
+    "data_dir": "true-detective",
+    "category": "TV drama & procedurals",
+    "description": "HBO's crime anthology: a new pair of detectives and a new place each season, from Louisiana in 1995 to Alaska's polar night.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "ptj-universe",
+    "name": "PTJ Universe (Park Tae-jun's webtoons)",
+    "short_name": "PTJ Universe",
+    "order": 220,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2B705",
+      "secondary": "#1F2A44"
+    },
+    "default_continuity": "ptj-main",
+    "grouping_schemes": [],
+    "data_dir": "ptj-universe",
+    "category": "Webtoons & web novels",
+    "description": "The shared world of Park Tae-jun's Lookism, with Viral Hit (How to Fight), Manager Kim, My Life as a Loser, Questism (Quest Supremacy) and Juvenile Offender, plus the Lookism and Viral Hit adaptations.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kang-full-universe",
+    "name": "Kang Full Universe",
+    "short_name": "Kang Full",
+    "order": 221,
+    "enabled": true,
+    "accent": {
+      "primary": "#FFB400",
+      "secondary": "#0B3D91"
+    },
+    "default_continuity": "kfu-webtoons",
+    "grouping_schemes": [],
+    "data_dir": "kang-full-universe",
+    "category": "Webtoons & web novels",
+    "description": "Kang Full's linked supernatural webtoons (Timing, Again, Light Shop, Moving, Bridge, and Apartment) and the Disney+ series Moving (2023) and Light Shop (2024).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "carnby-kim",
+    "name": "Carnby Kim and Hwang Young-chan",
+    "short_name": "Carnby Kim",
+    "order": 222,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B1E1E",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "ck-sweet-home-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "carnby-kim",
+    "category": "Webtoons & web novels",
+    "description": "Sweet Home (webtoon and Netflix series) and Bastard, the two webtoons by writer Kim Carnby and artist Hwang Young-chan.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "adventure-time",
+    "name": "Adventure Time",
+    "short_name": "Adventure Time",
+    "order": 223,
+    "enabled": true,
+    "accent": {
+      "primary": "#2AB7CA",
+      "secondary": "#F7A8C8"
+    },
+    "default_continuity": "at-main",
+    "grouping_schemes": [],
+    "data_dir": "adventure-time",
+    "category": "Animation & toys",
+    "description": "Pendleton Ward's Cartoon Network series (2010–2018), its HBO Max specials Distant Lands, and the alternate-universe spin-off Fionna and Cake.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "all-of-us-are-dead",
+    "name": "All of Us Are Dead",
+    "short_name": "All of Us Are Dead",
+    "order": 224,
+    "enabled": true,
+    "accent": {
+      "primary": "#B71C1C",
+      "secondary": "#0F0F14"
+    },
+    "default_continuity": "aoad-netflix",
+    "grouping_schemes": [],
+    "data_dir": "all-of-us-are-dead",
+    "category": "Webtoons & web novels",
+    "description": "Joo Dong-geun's zombie-outbreak school webtoon Now at Our School (2009-2011) and the Netflix series (2022).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "ben-10",
+    "name": "Ben 10",
+    "short_name": "Ben 10",
+    "order": 225,
+    "enabled": true,
+    "accent": {
+      "primary": "#16A34A",
+      "secondary": "#1B3B1B"
+    },
+    "default_continuity": "b10-classic",
+    "grouping_schemes": [],
+    "data_dir": "ben-10",
+    "category": "Animation & toys",
+    "description": "Man of Action's Cartoon Network franchise about Ben Tennyson and the Omnitrix: the 2005 original, three sequels, and the 2016 reboot.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "berserk",
+    "name": "Berserk",
+    "short_name": "Berserk",
+    "order": 226,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B0000",
+      "secondary": "#111111"
+    },
+    "default_continuity": "berserk-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "golden-age-arc",
+            "label": "Golden Age Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "black-swordsman-arc",
+            "label": "Black Swordsman Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "conviction-arc",
+            "label": "Conviction Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "millennium-falcon-arc",
+            "label": "Millennium Falcon Arc (Falcon of the Millennium Empire)",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "fantasia-arc",
+            "label": "Fantasia Arc",
+            "order": 5,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "berserk",
+    "category": "Anime & tokusatsu",
+    "description": "Kentaro Miura's dark-fantasy manga about the mercenary Guts and the Band of the Falcon, continued by Studio Gaga after Miura's death in 2021, with its 1997 anime, the Golden Age Arc films and the 2016-17 series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "bioshock",
+    "name": "BioShock",
+    "short_name": "BioShock",
+    "order": 227,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F6F8B",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "bs-main",
+    "grouping_schemes": [],
+    "data_dir": "bioshock",
+    "category": "Video games",
+    "description": "The BioShock series: Rapture (1958-1968), Columbia (1912), and Burial at Sea, which links them.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "black-clover",
+    "name": "Black Clover",
+    "short_name": "Black Clover",
+    "order": 228,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B1B1B",
+      "secondary": "#C0392B"
+    },
+    "default_continuity": "black-clover-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "magic-knights-entrance-arc",
+            "label": "Magic Knights Entrance Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "dungeon-exploration-arc",
+            "label": "Dungeon Exploration Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "royal-capital-assault-arc",
+            "label": "Royal Capital Assault Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "eye-of-the-midnight-sun-encounter-arc",
+            "label": "Eye of the Midnight Sun Encounter Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "seabed-temple-arc",
+            "label": "Seabed Temple Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "witches-forest-arc",
+            "label": "Witches' Forest Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "royal-knights-arc",
+            "label": "Royal Knights Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "elf-reincarnation-arc",
+            "label": "Elf Reincarnation Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "heart-kingdom-joint-struggle-arc",
+            "label": "Heart Kingdom Joint Struggle Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "spade-kingdom-raid-arc",
+            "label": "Spade Kingdom Raid Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "arc-11",
+            "label": "Arc 11",
+            "order": 11,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "black-clover",
+    "category": "Anime & tokusatsu",
+    "description": "Yūki Tabata's fantasy manga about Asta, born without magic, and Yuno, who both aim to be Wizard King; its Studio Pierrot anime and the film Sword of the Wizard King.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "black-mirror",
+    "name": "Black Mirror",
+    "short_name": "Black Mirror",
+    "order": 229,
+    "enabled": true,
+    "accent": {
+      "primary": "#0B0B0F",
+      "secondary": "#3A3F4A"
+    },
+    "default_continuity": "bm-anthology",
+    "grouping_schemes": [],
+    "data_dir": "black-mirror",
+    "category": "TV drama & procedurals",
+    "description": "Charlie Brooker's anthology of standalone speculative-fiction episodes, plus the interactive film Bandersnatch (1984).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "blue-lock",
+    "name": "Blue Lock",
+    "short_name": "Blue Lock",
+    "order": 230,
+    "enabled": true,
+    "accent": {
+      "primary": "#1565C0",
+      "secondary": "#0B1F3A"
+    },
+    "default_continuity": "bl-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "introduction-arc",
+            "label": "Introduction Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "first-selection-arc",
+            "label": "First Selection Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "second-selection-arc",
+            "label": "Second Selection Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "third-selection-arc",
+            "label": "Third Selection Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "u-20-arc",
+            "label": "U-20 Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "neo-egoist-league-arc",
+            "label": "Neo Egoist League Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "u-20-world-cup-arc",
+            "label": "U-20 World Cup Arc",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "blue-lock",
+    "category": "Anime & tokusatsu",
+    "description": "Muneyuki Kaneshiro and Yusuke Nomura's football survival manga, the Eight Bit anime, the Episode Nagi spin-off and the 2026 live-action film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "borderlands",
+    "name": "Borderlands",
+    "short_name": "Borderlands",
+    "order": 231,
+    "enabled": true,
+    "accent": {
+      "primary": "#F7B500",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "bl-games",
+    "grouping_schemes": [],
+    "data_dir": "borderlands",
+    "category": "Video games",
+    "description": "Gearbox's Borderlands games, the Tales spin-offs, and the 2024 film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "buffyverse",
+    "name": "Buffyverse",
+    "short_name": "Buffyverse",
+    "order": 232,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B0000",
+      "secondary": "#1A1A2E"
+    },
+    "default_continuity": "buffy-main",
+    "grouping_schemes": [],
+    "data_dir": "buffyverse",
+    "category": "Fantasy",
+    "description": "Joss Whedon's Buffy the Vampire Slayer and its spin-off Angel, the Season 8 to 12 comics that continue them, and the separate 1992 film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "code-geass",
+    "name": "Code Geass",
+    "short_name": "Code Geass",
+    "order": 233,
+    "enabled": true,
+    "accent": {
+      "primary": "#5B2A86",
+      "secondary": "#C8102E"
+    },
+    "default_continuity": "cg-tv",
+    "grouping_schemes": [],
+    "data_dir": "code-geass",
+    "category": "Anime & tokusatsu",
+    "description": "Sunrise's alternate-history mecha series about Lelouch vi Britannia and his Zero rebellion: the TV anime Lelouch of the Rebellion (R1 and R2), the Akito the Exiled OVAs, and the film continuity of the recap trilogy, Re;surrection and Rozé of the Recapture.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "cowboy-bebop",
+    "name": "Cowboy Bebop",
+    "short_name": "Bebop",
+    "order": 234,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F3B73",
+      "secondary": "#E8923A"
+    },
+    "default_continuity": "bebop-anime",
+    "grouping_schemes": [],
+    "data_dir": "cowboy-bebop",
+    "category": "Anime & tokusatsu",
+    "description": "Shinichirō Watanabe's space-western anime about bounty hunters aboard the Bebop: the 1998 series, the 2001 film, and Netflix's 2021 live-action series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dabangg",
+    "name": "Dabangg",
+    "short_name": "Dabangg",
+    "order": 235,
+    "enabled": true,
+    "accent": {
+      "primary": "#C62828",
+      "secondary": "#F9A825"
+    },
+    "default_continuity": "dabangg-main",
+    "grouping_schemes": [],
+    "data_dir": "dabangg",
+    "category": "Indian cinema",
+    "description": "Hindi action comedy series around the corrupt cop Chulbul Pandey (Salman Khan). Three dated films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dark",
+    "name": "Dark",
+    "short_name": "Dark",
+    "order": 236,
+    "enabled": true,
+    "accent": {
+      "primary": "#27505A",
+      "secondary": "#0E1417"
+    },
+    "default_continuity": "dark-main",
+    "grouping_schemes": [],
+    "data_dir": "dark",
+    "category": "TV drama & procedurals",
+    "description": "The German time-travel mystery set in Winden, jumping between 1888, 1921, 1953, 1986, 2019 and 2052 across three seasons.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "destiny",
+    "name": "Destiny",
+    "short_name": "Destiny",
+    "order": 237,
+    "enabled": true,
+    "accent": {
+      "primary": "#5B8DB8",
+      "secondary": "#1C2230"
+    },
+    "default_continuity": "destiny-main",
+    "grouping_schemes": [],
+    "data_dir": "destiny",
+    "category": "Video games",
+    "description": "Bungie's science-fantasy shooter about Guardians defending the last city under the Traveler: Destiny and its expansions, then Destiny 2 and its expansions through The Final Shape and Renegades.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "detective-conan",
+    "name": "Detective Conan",
+    "short_name": "Detective Conan",
+    "order": 238,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F4E9E",
+      "secondary": "#C8102E"
+    },
+    "default_continuity": "detective-conan-manga",
+    "grouping_schemes": [],
+    "data_dir": "detective-conan",
+    "category": "Anime & tokusatsu",
+    "description": "Gosho Aoyama's detective manga (known as Case Closed in North America), its long-running TV anime and the annual films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "devil-may-cry",
+    "name": "Devil May Cry",
+    "short_name": "Devil May Cry",
+    "order": 239,
+    "enabled": true,
+    "accent": {
+      "primary": "#D7263D",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "dmc-main",
+    "grouping_schemes": [],
+    "data_dir": "devil-may-cry",
+    "category": "Video games",
+    "description": "Capcom's stylish action series about demon hunter Dante, with DmC: Devil May Cry as a separate reboot and the 2025 Netflix animated series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dhamaal",
+    "name": "Dhamaal",
+    "short_name": "Dhamaal",
+    "order": 240,
+    "enabled": true,
+    "accent": {
+      "primary": "#DC2626",
+      "secondary": "#FACC15"
+    },
+    "default_continuity": "dhamaal-main",
+    "grouping_schemes": [],
+    "data_dir": "dhamaal",
+    "category": "Indian cinema",
+    "description": "The Indra Kumar comedy series: Dhamaal (2007), Double Dhamaal (2011), Total Dhamaal (2019), and the standalone Dhamaal 4 (2026).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "diablo",
+    "name": "Diablo",
+    "short_name": "Diablo",
+    "order": 241,
+    "enabled": true,
+    "accent": {
+      "primary": "#B01E1E",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "diablo-main",
+    "grouping_schemes": [],
+    "data_dir": "diablo",
+    "category": "Video games",
+    "description": "Blizzard's action role-playing series set in the world of Sanctuary, from the Darkening of Tristram (1258 AK) through Diablo II, Diablo III (1285 AK) and Diablo IV (1336 AK), with expansions and Diablo Immortal.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "digimon",
+    "name": "Digimon",
+    "short_name": "Digimon",
+    "order": 242,
+    "enabled": true,
+    "accent": {
+      "primary": "#F7941D",
+      "secondary": "#1B6AC9"
+    },
+    "default_continuity": "digimon-adventure",
+    "grouping_schemes": [],
+    "data_dir": "digimon",
+    "category": "Anime & tokusatsu",
+    "description": "Toei Animation's Digimon anime: the Adventure story, Tamers, Frontier, Data Squad, Fusion, App Monsters, the 2020 Adventure reboot, Ghost Game and Beatbreak.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "eleceed",
+    "name": "Eleceed",
+    "short_name": "Eleceed",
+    "order": 243,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2B01E",
+      "secondary": "#1E6FD9"
+    },
+    "default_continuity": "eleceed-webtoon",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-1",
+            "label": "Part 1: The World of Awakened",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "part-2",
+            "label": "Part 2: The Academy Exchange",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "part-3",
+            "label": "Part 3: The Invasion",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "part-4",
+            "label": "Part 4: The Rescue",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "part-5",
+            "label": "Part 5: The Hunt",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "part-6",
+            "label": "Part 6: The Challenge",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "part-7",
+            "label": "Part 7 (ongoing)",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "the-beginning",
+            "label": "The Beginning",
+            "order": 1,
+            "parent": "part-1"
+          },
+          {
+            "id": "jiwoos-training",
+            "label": "Jiwoo's Training",
+            "order": 2,
+            "parent": "part-1"
+          },
+          {
+            "id": "the-klein-brothers-arc",
+            "label": "The Klein Brothers Arc",
+            "order": 3,
+            "parent": "part-1"
+          },
+          {
+            "id": "the-korean-awakened-academy",
+            "label": "The Korean Awakened Academy",
+            "order": 4,
+            "parent": "part-1"
+          },
+          {
+            "id": "the-rematch",
+            "label": "The Rematch",
+            "order": 5,
+            "parent": "part-2"
+          },
+          {
+            "id": "jiwoos-disappearance",
+            "label": "Jiwoo's Disappearance",
+            "order": 6,
+            "parent": "part-2"
+          },
+          {
+            "id": "the-exchange-students",
+            "label": "The Exchange Students",
+            "order": 7,
+            "parent": "part-2"
+          },
+          {
+            "id": "the-patrick-family",
+            "label": "The Patrick Family",
+            "order": 8,
+            "parent": "part-3"
+          },
+          {
+            "id": "vatore",
+            "label": "Vatore",
+            "order": 9,
+            "parent": "part-3"
+          },
+          {
+            "id": "the-world-awakened-academy",
+            "label": "The World Awakened Academy",
+            "order": 10,
+            "parent": "part-3"
+          },
+          {
+            "id": "subin-lee",
+            "label": "Subin Lee",
+            "order": 11,
+            "parent": "part-4"
+          },
+          {
+            "id": "dr-yujeong-kang",
+            "label": "Dr. Yujeong Kang",
+            "order": 12,
+            "parent": "part-4"
+          },
+          {
+            "id": "frame-arc",
+            "label": "Frame Arc",
+            "order": 13,
+            "parent": "part-4"
+          },
+          {
+            "id": "astra-arc",
+            "label": "Astra Arc",
+            "order": 14,
+            "parent": "part-4"
+          },
+          {
+            "id": "pluton",
+            "label": "Pluton",
+            "order": 15,
+            "parent": "part-5"
+          },
+          {
+            "id": "ians-challenge",
+            "label": "Ian's Challenge",
+            "order": 16,
+            "parent": "part-5"
+          },
+          {
+            "id": "madam-gestella",
+            "label": "Madam Gestella",
+            "order": 17,
+            "parent": "part-5"
+          },
+          {
+            "id": "kayden-vs-the-top-10",
+            "label": "Kayden vs The Top 10",
+            "order": 18,
+            "parent": "part-5"
+          },
+          {
+            "id": "jiwoos-challenge",
+            "label": "Jiwoo's Challenge",
+            "order": 19,
+            "parent": "part-6"
+          },
+          {
+            "id": "the-bryan-family",
+            "label": "The Bryan Family",
+            "order": 20,
+            "parent": "part-6"
+          },
+          {
+            "id": "the-hunt-for-dr-delein",
+            "label": "The Hunt For Dr. Delein",
+            "order": 21,
+            "parent": "part-6"
+          },
+          {
+            "id": "jiwoo-vs-siun",
+            "label": "Jiwoo vs. Siun",
+            "order": 22,
+            "parent": "part-6"
+          },
+          {
+            "id": "iodore-gharath",
+            "label": "Iodore & Gharath",
+            "order": 23,
+            "parent": "part-6"
+          },
+          {
+            "id": "jiwoo-seo-vs-jurion-patrick",
+            "label": "Jiwoo Seo vs. Jurion Patrick",
+            "order": 24,
+            "parent": "part-6"
+          },
+          {
+            "id": "the-patrick-family-pt-2",
+            "label": "The Patrick Family pt 2",
+            "order": 25,
+            "parent": "part-7"
+          }
+        ]
+      }
+    ],
+    "data_dir": "eleceed",
+    "category": "Webtoons & web novels",
+    "description": "Jeho Son and Zhena's Naver webtoon about the speedster Jiwoo Seo and Kayden, a top Awakener trapped in a cat's body, and the announced Dandelion Animation Studio anime for April 2027.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "fairy-tail",
+    "name": "Fairy Tail",
+    "short_name": "Fairy Tail",
+    "order": 244,
+    "enabled": true,
+    "accent": {
+      "primary": "#E8452C",
+      "secondary": "#1E5FA8"
+    },
+    "default_continuity": "fairy-tail-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "zero-arc",
+            "label": "Zerø arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "macao-arc",
+            "label": "Macao arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "daybreak-arc",
+            "label": "Daybreak arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "eisenwald-arc",
+            "label": "Eisenwald arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "sub-zero-emperor-lyon-arc",
+            "label": "Sub-Zero Emperor Lyon arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "phantom-lord-arc",
+            "label": "Phantom Lord arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "loke-arc",
+            "label": "Loke arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "tower-of-heaven-arc",
+            "label": "Tower of Heaven arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "the-battle-of-fairy-tail-arc",
+            "label": "The Battle of Fairy Tail arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "oraci-n-seis-arc",
+            "label": "Oración Seis arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "daphne-arc",
+            "label": "Daphne arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "edolas-arc",
+            "label": "Edolas arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "tenrou-island-arc",
+            "label": "Tenrou Island arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "x791-arc",
+            "label": "X791 arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "key-of-the-starry-sky-arc",
+            "label": "Key of the Starry Sky arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "grand-magic-games-arc",
+            "label": "Grand Magic Games arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "eclipse-celestial-spirits-arc",
+            "label": "Eclipse Celestial Spirits arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "sun-village-arc",
+            "label": "Sun Village arc",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "tartaros-arc",
+            "label": "Tartaros arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "avatar-arc",
+            "label": "Avatar arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "alvarez-arc",
+            "label": "Alvarez arc",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "water-dragon-god-arc",
+            "label": "Water Dragon God arc",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "wood-dragon-god-arc",
+            "label": "Wood Dragon God arc",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "moon-dragon-god-arc",
+            "label": "Moon Dragon God arc",
+            "order": 24,
+            "parent": null
+          },
+          {
+            "id": "great-labyrinth-arc",
+            "label": "Great Labyrinth arc",
+            "order": 25,
+            "parent": null
+          },
+          {
+            "id": "alchemist-guild-arc",
+            "label": "Alchemist Guild arc",
+            "order": 26,
+            "parent": null
+          },
+          {
+            "id": "true-dragon-king-festival-arc",
+            "label": "True Dragon King Festival arc",
+            "order": 27,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "fairy-tail",
+    "category": "Anime & tokusatsu",
+    "description": "Hiro Mashima's guild-fantasy manga about Natsu Dragneel and Lucy Heartfilia of the Fairy Tail guild, its three-season anime, the sequel 100 Years Quest (manga and anime) and two films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "far-cry",
+    "name": "Far Cry",
+    "short_name": "Far Cry",
+    "order": 245,
+    "enabled": true,
+    "accent": {
+      "primary": "#E5702A",
+      "secondary": "#1E3A2F"
+    },
+    "default_continuity": "fc-5",
+    "grouping_schemes": [],
+    "data_dir": "far-cry",
+    "category": "Video games",
+    "description": "Ubisoft's open-world shooter anthology: each mainline game is its own story, from the Stone Age of Primal to Far Cry 6, with Far Cry 5 and New Dawn sharing one.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "fate",
+    "name": "Fate",
+    "short_name": "Fate",
+    "order": 246,
+    "enabled": true,
+    "accent": {
+      "primary": "#B8860B",
+      "secondary": "#8B0000"
+    },
+    "default_continuity": "fate-vn",
+    "grouping_schemes": [],
+    "data_dir": "fate",
+    "category": "Anime & tokusatsu",
+    "description": "Type-Moon's Fate series: the Fate/stay night visual novel and its route adaptations, the Fourth Holy Grail War (Fate/Zero, 1994), Apocrypha, Extra, Grand Order, Prisma Illya, the Case Files and strange Fake.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "firefly",
+    "name": "Firefly",
+    "short_name": "Firefly",
+    "order": 247,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8782A",
+      "secondary": "#2B1B12"
+    },
+    "default_continuity": "firefly-main",
+    "grouping_schemes": [],
+    "data_dir": "firefly",
+    "category": "Science fiction",
+    "description": "Joss Whedon's space Western about the crew of the Serenity in the year 2517, and the film that finishes the story.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "fringe",
+    "name": "Fringe",
+    "short_name": "Fringe",
+    "order": 248,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B6CA8",
+      "secondary": "#0B1D2E"
+    },
+    "default_continuity": "fringe-main",
+    "grouping_schemes": [],
+    "data_dir": "fringe",
+    "category": "Science fiction",
+    "description": "The Fox series about the FBI's Fringe Division and a war between parallel universes, ending in the Observer-ruled future of 2036.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "fukrey",
+    "name": "Fukrey",
+    "short_name": "Fukrey",
+    "order": 249,
+    "enabled": true,
+    "accent": {
+      "primary": "#D32F2F",
+      "secondary": "#37474F"
+    },
+    "default_continuity": "fukrey-main",
+    "grouping_schemes": [],
+    "data_dir": "fukrey",
+    "category": "Indian cinema",
+    "description": "Mrighdeep Singh Lamba's Hindi comedy-thriller series about four Delhi slackers, produced by Excel Entertainment.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "gears-of-war",
+    "name": "Gears of War",
+    "short_name": "Gears of War",
+    "order": 250,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3282D",
+      "secondary": "#2A2A2E"
+    },
+    "default_continuity": "gow-main",
+    "grouping_schemes": [],
+    "data_dir": "gears-of-war",
+    "category": "Video games",
+    "description": "Humanity's war against the Locust Horde on the planet Sera, from Emergence Day to the Swarm: the games, their story expansions and the tie-in novels, counted in years After Emergence.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "ghost-in-the-shell",
+    "name": "Ghost in the Shell",
+    "short_name": "Ghost in the Shell",
+    "order": 251,
+    "enabled": true,
+    "accent": {
+      "primary": "#0E8F8F",
+      "secondary": "#1B1F3B"
+    },
+    "default_continuity": "gits-sac",
+    "grouping_schemes": [],
+    "data_dir": "ghost-in-the-shell",
+    "category": "Anime & tokusatsu",
+    "description": "Masamune Shirow's cyberpunk manga about Public Security Section 9 and Major Kusanagi, and its separate film, TV and live-action adaptations.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "gravity-falls",
+    "name": "Gravity Falls",
+    "short_name": "Gravity Falls",
+    "order": 252,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E6B4F",
+      "secondary": "#E8C547"
+    },
+    "default_continuity": "gf-main",
+    "grouping_schemes": [],
+    "data_dir": "gravity-falls",
+    "category": "Animation & toys",
+    "description": "Alex Hirsch's Disney Channel and Disney XD mystery series set in Gravity Falls, Oregon (2012–2016).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "haikyu",
+    "name": "Haikyu!!",
+    "short_name": "Haikyu!!",
+    "order": 253,
+    "enabled": true,
+    "accent": {
+      "primary": "#F37021",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "haikyu-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "karasuno-high-team-formation-arc",
+            "label": "Karasuno High Team Formation Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "interhigh-arc",
+            "label": "Interhigh Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "tokyo-expedition-arc",
+            "label": "Tokyo Expedition Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "spring-high-preliminary-arc",
+            "label": "Spring High Preliminary Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "tokyo-nationals-arc",
+            "label": "Tokyo Nationals Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "final-arc",
+            "label": "Final Arc",
+            "order": 6,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "haikyu",
+    "category": "Anime & tokusatsu",
+    "description": "Haruichi Furudate's volleyball manga, Production I.G's four anime seasons and the two Haikyu!! Final films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "half-life",
+    "name": "Half-Life",
+    "short_name": "Half-Life",
+    "order": 254,
+    "enabled": true,
+    "accent": {
+      "primary": "#F26B1D",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "hl-main",
+    "grouping_schemes": [],
+    "data_dir": "half-life",
+    "category": "Video games",
+    "description": "Valve's Half-Life series (the Black Mesa incident of \"200-\" and the Combine occupation about twenty years later) and the Portal games set in the same universe.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "hera-pheri",
+    "name": "Hera Pheri",
+    "short_name": "Hera Pheri",
+    "order": 255,
+    "enabled": true,
+    "accent": {
+      "primary": "#E07A1F",
+      "secondary": "#1E3A5F"
+    },
+    "default_continuity": "hera-pheri-main",
+    "grouping_schemes": [],
+    "data_dir": "hera-pheri",
+    "category": "Indian cinema",
+    "description": "Priyadarshan and Neeraj Vora's Hindi comedy series around Raju, Shyam and Baburao. Two dated films; the third is TBA.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "heroes",
+    "name": "Heroes",
+    "short_name": "Heroes",
+    "order": 256,
+    "enabled": true,
+    "accent": {
+      "primary": "#E8B923",
+      "secondary": "#1E2A3A"
+    },
+    "default_continuity": "heroes-main",
+    "grouping_schemes": [],
+    "data_dir": "heroes",
+    "category": "Science fiction",
+    "description": "NBC's Heroes, in which ordinary people discover superpowers, and its 2015 continuation Heroes Reborn.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "jailer",
+    "name": "Jailer",
+    "short_name": "Jailer",
+    "order": 257,
+    "enabled": true,
+    "accent": {
+      "primary": "#1E3A8A",
+      "secondary": "#F59E0B"
+    },
+    "default_continuity": "jailer-main",
+    "grouping_schemes": [],
+    "data_dir": "jailer",
+    "category": "Indian cinema",
+    "description": "Nelson Dilipkumar's Tamil action comedy: Jailer (2023) and its sequel Jailer 2 (2026), starring Rajinikanth.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kantara",
+    "name": "Kantara",
+    "short_name": "Kantara",
+    "order": 258,
+    "enabled": true,
+    "accent": {
+      "primary": "#A16207",
+      "secondary": "#14532D"
+    },
+    "default_continuity": "kantara-main",
+    "grouping_schemes": [],
+    "data_dir": "kantara",
+    "category": "Indian cinema",
+    "description": "The Rishab Shetty Kannada folklore films: Kantara (2022) and its prequel Kantara: Chapter 1 (2025).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "karate-kid",
+    "name": "The Karate Kid",
+    "short_name": "Karate Kid",
+    "order": 259,
+    "enabled": true,
+    "accent": {
+      "primary": "#D62828",
+      "secondary": "#1D3557"
+    },
+    "default_continuity": "karate-kid-original",
+    "grouping_schemes": [],
+    "data_dir": "karate-kid",
+    "category": "Action, spy & adventure",
+    "description": "The Karate Kid franchise: the 1984 film and its sequels, the Cobra Kai series, the 2010 remake and Karate Kid: Legends (2025).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kingdom-hearts",
+    "name": "Kingdom Hearts",
+    "short_name": "Kingdom Hearts",
+    "order": 260,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B3C8C",
+      "secondary": "#E8B923"
+    },
+    "default_continuity": "kh-main",
+    "grouping_schemes": [],
+    "data_dir": "kingdom-hearts",
+    "category": "Video games",
+    "description": "Square Enix and Disney's action RPG series, from Daybreak Town before the Keyblade War through Sora's story to the upcoming Kingdom Hearts IV.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kingdom",
+    "name": "Kingdom",
+    "short_name": "Kingdom",
+    "order": 261,
+    "enabled": true,
+    "accent": {
+      "primary": "#B30922",
+      "secondary": "#111111"
+    },
+    "default_continuity": "kingdom-main",
+    "grouping_schemes": [],
+    "data_dir": "kingdom",
+    "category": "TV drama & procedurals",
+    "description": "Netflix's Joseon-era zombie thriller: two seasons set in 1601 and the special Ashin of the North.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "like-a-dragon",
+    "name": "Like a Dragon (Yakuza)",
+    "short_name": "Like a Dragon",
+    "order": 262,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#111111"
+    },
+    "default_continuity": "lad-main",
+    "grouping_schemes": [],
+    "data_dir": "like-a-dragon",
+    "category": "Video games",
+    "description": "Sega's Yakuza / Like a Dragon crime-drama series from Kiryu's 1988 beginnings to the Hawaii games, with the Judgment spin-offs, period spin-offs, the 2007 film and the 2024 Prime Video series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "lore-olympus",
+    "name": "Lore Olympus",
+    "short_name": "Lore Olympus",
+    "order": 263,
+    "enabled": true,
+    "accent": {
+      "primary": "#C2185B",
+      "secondary": "#2A0A1F"
+    },
+    "default_continuity": "lore-olympus-main",
+    "grouping_schemes": [],
+    "data_dir": "lore-olympus",
+    "category": "Webtoons & web novels",
+    "description": "Rachel Smythe's modern retelling of Hades and Persephone, on WEBTOON from 2017 to 2024, with print volumes from Del Rey.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "metroid",
+    "name": "Metroid",
+    "short_name": "Metroid",
+    "order": 264,
+    "enabled": true,
+    "accent": {
+      "primary": "#D8521A",
+      "secondary": "#2F7F4F"
+    },
+    "default_continuity": "metroid-main",
+    "grouping_schemes": [],
+    "data_dir": "metroid",
+    "category": "Video games",
+    "description": "Nintendo's Samus Aran series, ordered by the story with the Prime trilogy between Metroid and Metroid II and Other M and Prime 4 leading into Fusion and Dread.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "money-heist",
+    "name": "Money Heist",
+    "short_name": "Money Heist",
+    "order": 265,
+    "enabled": true,
+    "accent": {
+      "primary": "#A90712",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "mh-main",
+    "grouping_schemes": [],
+    "data_dir": "money-heist",
+    "category": "TV drama & procedurals",
+    "description": "La casa de papel: the Professor's Royal Mint and Bank of Spain heists, its prequel Berlin, and the Korean remake set on a reunified peninsula.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "mortal-kombat",
+    "name": "Mortal Kombat",
+    "short_name": "Mortal Kombat",
+    "order": 266,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "mk-original",
+    "grouping_schemes": [],
+    "data_dir": "mortal-kombat",
+    "category": "Video games",
+    "description": "Midway and NetherRealm's fighting-game series, with its three game timelines (original, 2011 reboot, New Era), spin-offs, the live-action films and the Legends animated films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "munna-bhai",
+    "name": "Munna Bhai",
+    "short_name": "Munna Bhai",
+    "order": 267,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E7D32",
+      "secondary": "#F9A825"
+    },
+    "default_continuity": "munna-bhai-main",
+    "grouping_schemes": [],
+    "data_dir": "munna-bhai",
+    "category": "Indian cinema",
+    "description": "Rajkumar Hirani's Hindi comedy series around the gangster-turned-doctor Munna Bhai (Sanjay Dutt).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "nano-machine",
+    "name": "Nano Machine",
+    "short_name": "Nano Machine",
+    "order": 268,
+    "enabled": true,
+    "accent": {
+      "primary": "#00B8D4",
+      "secondary": "#101820"
+    },
+    "default_continuity": "nm-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "nano-machine",
+    "category": "Webtoons & web novels",
+    "description": "Hanjung Wolya's martial-arts web novel (Munpia, 2017-2018) and its Naver Webtoon adaptation (2020-).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "narcos",
+    "name": "Narcos",
+    "short_name": "Narcos",
+    "order": 269,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8A24A",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "narcos-main",
+    "grouping_schemes": [],
+    "data_dir": "narcos",
+    "category": "TV drama & procedurals",
+    "description": "Netflix crime dramas about the Colombian and Mexican drug trades: Narcos (3 seasons) and Narcos: Mexico (3 seasons).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "noblesse",
+    "name": "Noblesse",
+    "short_name": "Noblesse",
+    "order": 270,
+    "enabled": true,
+    "accent": {
+      "primary": "#7B1E3A",
+      "secondary": "#1B1F3B"
+    },
+    "default_continuity": "nob-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "noblesse",
+    "category": "Webtoons & web novels",
+    "description": "Son Je-ho and Lee Kwangsu's Noblesse webtoon (2007-2019) and its animated adaptations: the 2015 Studio Animal animation, the 2016 ONA Noblesse: Awakening and the 2020 Production I.G TV anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "ozark",
+    "name": "Ozark",
+    "short_name": "Ozark",
+    "order": 271,
+    "enabled": true,
+    "accent": {
+      "primary": "#0F3B4A",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "ozark-main",
+    "grouping_schemes": [],
+    "data_dir": "ozark",
+    "category": "TV drama & procedurals",
+    "description": "Netflix crime drama about Marty and Wendy Byrde laundering money for a Mexican cartel at the Lake of the Ozarks; four seasons 2017-2022.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "peaky-blinders",
+    "name": "Peaky Blinders",
+    "short_name": "Peaky Blinders",
+    "order": 272,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B1A1A",
+      "secondary": "#1C1C1C"
+    },
+    "default_continuity": "peaky-main",
+    "grouping_schemes": [],
+    "data_dir": "peaky-blinders",
+    "category": "TV drama & procedurals",
+    "description": "Steven Knight's Birmingham crime drama: six series from 1919 to the 1930s and the 2026 film The Immortal Man, set in 1940.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "persona",
+    "name": "Persona",
+    "short_name": "Persona",
+    "order": 273,
+    "enabled": true,
+    "accent": {
+      "primary": "#E60012",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "persona-main",
+    "grouping_schemes": [],
+    "data_dir": "persona",
+    "category": "Video games",
+    "description": "Atlus's school-life RPG series set in modern Japan: Persona 1 (1996), the Persona 2 duology (1999), Persona 3 (2009), 4 (2011) and 5 (2016), with Tactica.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "pushpa",
+    "name": "Pushpa",
+    "short_name": "Pushpa",
+    "order": 274,
+    "enabled": true,
+    "accent": {
+      "primary": "#B8860B",
+      "secondary": "#2B2B2B"
+    },
+    "default_continuity": "pushpa-main",
+    "grouping_schemes": [],
+    "data_dir": "pushpa",
+    "category": "Indian cinema",
+    "description": "Sukumar's Telugu action drama series around the red sandalwood smuggler Pushpa Raj (Allu Arjun). Two dated films; the third is TBA.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "race",
+    "name": "Race",
+    "short_name": "Race",
+    "order": 275,
+    "enabled": true,
+    "accent": {
+      "primary": "#B91C1C",
+      "secondary": "#1F2937"
+    },
+    "default_continuity": "race-main",
+    "grouping_schemes": [],
+    "data_dir": "race",
+    "category": "Indian cinema",
+    "description": "The Abbas-Mustan neo-noir film series (Race, Race 2) and the standalone Race 3, produced by Tips Industries.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "re-zero",
+    "name": "Re:Zero − Starting Life in Another World",
+    "short_name": "Re:Zero",
+    "order": 276,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A6AD0",
+      "secondary": "#E9E6F7"
+    },
+    "default_continuity": "rez-ln",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "the-tumultuous-first-day-arc",
+            "label": "Arc 1: The Tumultuous First Day",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "the-turbulent-week-arc",
+            "label": "Arc 2: The Turbulent Week",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "return-to-the-royal-capital-arc",
+            "label": "Arc 3: Return to the Royal Capital",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "the-everlasting-contract-arc",
+            "label": "Arc 4: The Everlasting Contract",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "the-stars-that-engrave-history-arc",
+            "label": "Arc 5: The Stars That Engrave History",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "the-corridor-of-memories-arc",
+            "label": "Arc 6: The Corridor of Memories",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "the-land-of-wolves-arc",
+            "label": "Arc 7: The Land of Wolves",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "vincent-vollachia-arc",
+            "label": "Arc 8: Vincent Vollachia",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "light-of-the-nameless-star-arc",
+            "label": "Arc 9: Light of the Nameless Star",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "the-land-of-the-lion-kings-arc",
+            "label": "Arc 10: The Land of the Lion Kings",
+            "order": 10,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "re-zero",
+    "category": "Anime & tokusatsu",
+    "description": "Tappei Nagatsuki's light novel series about Subaru Natsuki and Return by Death, with White Fox's four anime seasons and two OVA films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "red-dead-redemption",
+    "name": "Red Dead",
+    "short_name": "Red Dead",
+    "order": 277,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B0000",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "rdr-main",
+    "grouping_schemes": [],
+    "data_dir": "red-dead-redemption",
+    "category": "Video games",
+    "description": "Rockstar's Wild West series: Red Dead Revolver (1880s), Red Dead Redemption (1911) with its zombie expansion, and its prequel Red Dead Redemption 2 (1899) with Red Dead Online.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "return-of-the-mount-hua-sect",
+    "name": "Return of the Mount Hua Sect",
+    "short_name": "Mount Hua Sect",
+    "order": 278,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E7D5B",
+      "secondary": "#C2185B"
+    },
+    "default_continuity": "hua-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "return-of-the-mount-hua-sect",
+    "category": "Webtoons & web novels",
+    "description": "Biga's martial-arts web novel on Naver Series and its Studio Lico webtoon on Naver Webtoon, in which the Plum Blossom Sword Saint Cheongmyeong is reborn a century later to restore the Mount Hua Sect.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "robocop",
+    "name": "RoboCop",
+    "short_name": "RoboCop",
+    "order": 279,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B1A1A",
+      "secondary": "#2B2B2B"
+    },
+    "default_continuity": "robocop-films",
+    "grouping_schemes": [],
+    "data_dir": "robocop",
+    "category": "Science fiction",
+    "description": "The cyberpunk franchise that began with Paul Verhoeven's 1987 film: two sequels, a 2014 remake and reboot, and several TV series that keep their own continuities.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "sailor-moon",
+    "name": "Sailor Moon",
+    "short_name": "Sailor Moon",
+    "order": 280,
+    "enabled": true,
+    "accent": {
+      "primary": "#F46FA1",
+      "secondary": "#3B4FB8"
+    },
+    "default_continuity": "sm-anime-1992",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "dark-kingdom-arc",
+            "label": "Dark Kingdom",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "makai-tree-arc",
+            "label": "Makai Tree",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "black-moon-arc",
+            "label": "Black Moon",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "infinity-arc",
+            "label": "Infinity (Death Busters)",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "dream-arc",
+            "label": "Dream",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "nehelenia-arc",
+            "label": "Resurrection of Nehelenia",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "stars-arc",
+            "label": "Stars",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "sailor-moon",
+    "category": "Anime & tokusatsu",
+    "description": "Naoko Takeuchi's magical-girl manga about Usagi Tsukino and the Sailor Guardians, its 1992 and Crystal anime adaptations with films, and the live-action series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "scooby-doo",
+    "name": "Scooby-Doo",
+    "short_name": "Scooby-Doo",
+    "order": 281,
+    "enabled": true,
+    "accent": {
+      "primary": "#3E7BC4",
+      "secondary": "#E8A33A"
+    },
+    "default_continuity": "sd-where-are-you",
+    "grouping_schemes": [],
+    "data_dir": "scooby-doo",
+    "category": "Animation & toys",
+    "description": "Hanna-Barbera's Scooby-Doo franchise: ten notable series from 1969 to 2018 and the 2002 and 2004 live-action films. Each series is its own continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "sonic",
+    "name": "Sonic the Hedgehog",
+    "short_name": "Sonic",
+    "order": 282,
+    "enabled": true,
+    "accent": {
+      "primary": "#0055C8",
+      "secondary": "#E8B800"
+    },
+    "default_continuity": "sonic-games",
+    "grouping_schemes": [],
+    "data_dir": "sonic",
+    "category": "Video games",
+    "description": "Sega's Sonic the Hedgehog: the mainline games, the Paramount films and Knuckles, and each animated series (SatAM, Adventures, Underground, Sonic X, Boom, Prime) as its own story.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "souls",
+    "name": "Souls",
+    "short_name": "Souls",
+    "order": 283,
+    "enabled": true,
+    "accent": {
+      "primary": "#8C7A55",
+      "secondary": "#17171A"
+    },
+    "default_continuity": "souls-dark",
+    "grouping_schemes": [],
+    "data_dir": "souls",
+    "category": "Video games",
+    "description": "FromSoftware's Souls games, each world its own continuity: Demon's Souls, the Dark Souls trilogy, Bloodborne, Sekiro, Elden Ring with Shadow of the Erdtree, and Elden Ring Nightreign.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "squid-game",
+    "name": "Squid Game",
+    "short_name": "Squid Game",
+    "order": 284,
+    "enabled": true,
+    "accent": {
+      "primary": "#E5217E",
+      "secondary": "#0D6E6E"
+    },
+    "default_continuity": "squid-main",
+    "grouping_schemes": [],
+    "data_dir": "squid-game",
+    "category": "TV drama & procedurals",
+    "description": "Hwang Dong-hyuk's Korean survival drama in which 456 players in debt compete in deadly children's games, across three seasons (2021-2025).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "starcraft",
+    "name": "StarCraft",
+    "short_name": "StarCraft",
+    "order": 285,
+    "enabled": true,
+    "accent": {
+      "primary": "#2A6FDB",
+      "secondary": "#6B2D8C"
+    },
+    "default_continuity": "sc-main",
+    "grouping_schemes": [],
+    "data_dir": "starcraft",
+    "category": "Video games",
+    "description": "Blizzard's science-fiction real-time strategy series in the Koprulu Sector: StarCraft and Brood War, then the StarCraft II campaigns and Nova Covert Ops, on a calendar of years in the 25th and 26th centuries.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "steins-gate",
+    "name": "Steins;Gate",
+    "short_name": "Steins;Gate",
+    "order": 286,
+    "enabled": true,
+    "accent": {
+      "primary": "#F28C28",
+      "secondary": "#2B2D42"
+    },
+    "default_continuity": "sg-main",
+    "grouping_schemes": [],
+    "data_dir": "steins-gate",
+    "category": "Anime & tokusatsu",
+    "description": "The Science Adventure time-travel thriller about Rintaro Okabe and the Future Gadget Lab: the 2009 visual novel, the 2011 anime and 2013 film, and the Steins;Gate 0 visual novel and anime on the Beta world line.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "street-fighter",
+    "name": "Street Fighter",
+    "short_name": "Street Fighter",
+    "order": 287,
+    "enabled": true,
+    "accent": {
+      "primary": "#E4002B",
+      "secondary": "#FFD500"
+    },
+    "default_continuity": "sf-games",
+    "grouping_schemes": [],
+    "data_dir": "street-fighter",
+    "category": "Video games",
+    "description": "Capcom's fighting-game series, with the mainline games in story order, the live-action films and the animated films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "succession",
+    "name": "Succession",
+    "short_name": "Succession",
+    "order": 288,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F2A44",
+      "secondary": "#B08D57"
+    },
+    "default_continuity": "succession-main",
+    "grouping_schemes": [],
+    "data_dir": "succession",
+    "category": "TV drama & procedurals",
+    "description": "HBO's satirical drama about the Roy family and media empire Waystar RoyCo, four seasons 2018-2023.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "super-mario",
+    "name": "Super Mario",
+    "short_name": "Super Mario",
+    "order": 289,
+    "enabled": true,
+    "accent": {
+      "primary": "#E60012",
+      "secondary": "#049CD8"
+    },
+    "default_continuity": "mario-games",
+    "grouping_schemes": [],
+    "data_dir": "super-mario",
+    "category": "Video games",
+    "description": "Nintendo's main-series Super Mario platformers from Super Mario Bros. to Wonder, plus the 1993 film, the 2023 Illumination film with its sequel, and the 1989 Super Show!, each in its own story.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "sword-art-online",
+    "name": "Sword Art Online",
+    "short_name": "SAO",
+    "order": 290,
+    "enabled": true,
+    "accent": {
+      "primary": "#1E88E5",
+      "secondary": "#14213D"
+    },
+    "default_continuity": "sao-ln",
+    "grouping_schemes": [
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "alicization-part",
+            "label": "Alicization (Project Alicization)",
+            "order": 1,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "part",
+        "values": [
+          {
+            "id": "aincrad-arc",
+            "label": "Aincrad",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "fairy-dance-arc",
+            "label": "Fairy Dance",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "phantom-bullet-arc",
+            "label": "Phantom Bullet",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "calibur-arc",
+            "label": "Calibur",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "mothers-rosario-arc",
+            "label": "Mother's Rosario",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "alicization-beginning-arc",
+            "label": "Alicization Beginning",
+            "order": 6,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-running-arc",
+            "label": "Alicization Running",
+            "order": 7,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-turning-arc",
+            "label": "Alicization Turning",
+            "order": 8,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-rising-arc",
+            "label": "Alicization Rising",
+            "order": 9,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-dividing-arc",
+            "label": "Alicization Dividing",
+            "order": 10,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-uniting-arc",
+            "label": "Alicization Uniting",
+            "order": 11,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-invading-arc",
+            "label": "Alicization Invading",
+            "order": 12,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-exploding-arc",
+            "label": "Alicization Exploding",
+            "order": 13,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-awakening-arc",
+            "label": "Alicization Awakening",
+            "order": 14,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "alicization-lasting-arc",
+            "label": "Alicization Lasting",
+            "order": 15,
+            "parent": "alicization-part"
+          },
+          {
+            "id": "unital-ring-arc",
+            "label": "Unital Ring",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "squad-jam-arc",
+            "label": "Squad Jam",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "2nd-squad-jam-arc",
+            "label": "2nd Squad Jam",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "3rd-squad-jam-arc",
+            "label": "3rd Squad Jam: Betrayers' Choice",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "one-summer-day-arc",
+            "label": "One Summer Day",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "4th-squad-jam-arc",
+            "label": "4th Squad Jam",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "five-ordeals-arc",
+            "label": "Five Ordeals",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "5th-squad-jam-arc",
+            "label": "5th Squad Jam",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "invitation-from-vivi-arc",
+            "label": "Invitation from Vivi",
+            "order": 24,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "sword-art-online",
+    "category": "Anime & tokusatsu",
+    "description": "Reki Kawahara's virtual-reality light novels and their anime, set in 2022-2026, with the Progressive films and the Gun Gale Online spin-off.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-100",
+    "name": "The 100",
+    "short_name": "The 100",
+    "order": 291,
+    "enabled": true,
+    "accent": {
+      "primary": "#D6402B",
+      "secondary": "#101820"
+    },
+    "default_continuity": "the-100-main",
+    "grouping_schemes": [],
+    "data_dir": "the-100",
+    "category": "Science fiction",
+    "description": "The CW post-apocalyptic series that follows the first people to return to Earth from the Ark in 2149, 97 years after the nuclear apocalypse.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-god-of-high-school",
+    "name": "The God of High School",
+    "short_name": "God of High School",
+    "order": 292,
+    "enabled": true,
+    "accent": {
+      "primary": "#D62828",
+      "secondary": "#1B4F9C"
+    },
+    "default_continuity": "goh-webtoon",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Volume",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-1",
+            "label": "Volume 1: The Match With Gods",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "part-2",
+            "label": "Volume 2: The National Competition",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "part-3",
+            "label": "Volume 3: Adventures",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "part-4",
+            "label": "Volume 4: World Competition",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "part-5",
+            "label": "Volume 5: Ragnarok",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "part-6",
+            "label": "Volume 6: RE: A BATTLE WITH THE GODS",
+            "order": 6,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "introduction-arc",
+            "label": "Introduction Arc",
+            "order": 1,
+            "parent": "part-1"
+          },
+          {
+            "id": "tournament-preliminaries-arc",
+            "label": "Tournament Preliminaries Arc",
+            "order": 2,
+            "parent": "part-1"
+          },
+          {
+            "id": "nationals-arc",
+            "label": "Nationals Arc",
+            "order": 3,
+            "parent": "part-2"
+          },
+          {
+            "id": "gods-arrival-arc",
+            "label": "Gods Arrival Arc",
+            "order": 4,
+            "parent": "part-2"
+          },
+          {
+            "id": "jin-taejin-arc",
+            "label": "Jin Taejin Arc",
+            "order": 5,
+            "parent": "part-2"
+          },
+          {
+            "id": "sage-realm-arc",
+            "label": "Sage Realm Arc",
+            "order": 6,
+            "parent": "part-3"
+          },
+          {
+            "id": "second-great-war-arc",
+            "label": "Second Great War Arc",
+            "order": 7,
+            "parent": "part-3"
+          },
+          {
+            "id": "post-war-arc",
+            "label": "Post-War Arc",
+            "order": 8,
+            "parent": "part-3"
+          },
+          {
+            "id": "consolation-match-arc",
+            "label": "Consolation Match Arc",
+            "order": 9,
+            "parent": "part-4"
+          },
+          {
+            "id": "pre-world-tournament-arc",
+            "label": "Pre-World Tournament Arc",
+            "order": 10,
+            "parent": "part-4"
+          },
+          {
+            "id": "world-tournament-arc",
+            "label": "World Tournament Arc",
+            "order": 11,
+            "parent": "part-5"
+          },
+          {
+            "id": "ritual-arc",
+            "label": "Ritual Arc",
+            "order": 12,
+            "parent": "part-5"
+          },
+          {
+            "id": "ragnarok-arc",
+            "label": "Ragnarok Arc",
+            "order": 13,
+            "parent": "part-5"
+          },
+          {
+            "id": "preliminaries-again-arc",
+            "label": "Preliminaries (Again) Arc",
+            "order": 14,
+            "parent": "part-6"
+          },
+          {
+            "id": "world-tournament-again-arc",
+            "label": "World Tournament (Again) Arc",
+            "order": 15,
+            "parent": "part-6"
+          },
+          {
+            "id": "against-world-government-arc",
+            "label": "Against World Government Arc",
+            "order": 16,
+            "parent": "part-6"
+          },
+          {
+            "id": "the-sage-and-the-witch-arc",
+            "label": "The Sage and The Witch Arc",
+            "order": 17,
+            "parent": "part-6"
+          },
+          {
+            "id": "supreme-god-resurrection-arc",
+            "label": "Supreme God Resurrection Arc",
+            "order": 18,
+            "parent": "part-6"
+          },
+          {
+            "id": "advent-of-maitreya-arc",
+            "label": "Advent of Maitreya Arc",
+            "order": 19,
+            "parent": "part-6"
+          },
+          {
+            "id": "new-world-arc",
+            "label": "New World Arc",
+            "order": 20,
+            "parent": "part-6"
+          }
+        ]
+      }
+    ],
+    "data_dir": "the-god-of-high-school",
+    "category": "Webtoons & web novels",
+    "description": "Park Yongje's martial-arts webtoon on Naver Webtoon (2011-2022), the spin-off light novel Eclipse and MAPPA's 2020 TV anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-last-kingdom",
+    "name": "The Last Kingdom",
+    "short_name": "Last Kingdom",
+    "order": 293,
+    "enabled": true,
+    "accent": {
+      "primary": "#4A5A3C",
+      "secondary": "#1D1F24"
+    },
+    "default_continuity": "tlk-screen",
+    "grouping_schemes": [],
+    "data_dir": "the-last-kingdom",
+    "category": "TV drama & procedurals",
+    "description": "Uhtred of Bebbanburg's life across the making of England, from the Great Heathen Army in 866 to Brunanburh in 937, as a BBC/Netflix series and film and as Bernard Cornwell's Saxon Stories novels.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-maze-runner",
+    "name": "The Maze Runner",
+    "short_name": "Maze Runner",
+    "order": 294,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E7D32",
+      "secondary": "#1B1B1B"
+    },
+    "default_continuity": "maze-runner-films",
+    "grouping_schemes": [],
+    "data_dir": "the-maze-runner",
+    "category": "Science fiction",
+    "description": "James Dashner's dystopian Maze Runner: three 20th Century Fox films and the novels, with two prequels (The Kill Order and The Fever Code).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "tokyo-ghoul",
+    "name": "Tokyo Ghoul",
+    "short_name": "Tokyo Ghoul",
+    "order": 295,
+    "enabled": true,
+    "accent": {
+      "primary": "#B71C1C",
+      "secondary": "#212121"
+    },
+    "default_continuity": "tokyo-ghoul-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "introduction-arc",
+            "label": "Introduction Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "nishiki-arc",
+            "label": "Nishiki Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "doves-emergence-arc",
+            "label": "Doves Emergence Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "gourmet-arc",
+            "label": "Gourmet Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "aogiri-tree-11th-ward-battle-arc",
+            "label": "Aogiri Tree/11th Ward Battle Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "post-aogiri-tree-timeskip-arc",
+            "label": "Post-Aogiri Tree/Timeskip Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "raid-on-kanous-lab-arc",
+            "label": "Raid on Kanous Lab Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "decision-arc",
+            "label": "Decision Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "owl-suppression-operation-arc",
+            "label": "Owl Suppression Operation Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "epilogue",
+            "label": "Epilogue",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "re-torso-investigation-arc",
+            "label": "Torso Investigation Arc (:re)",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "re-nutcracker-investigation-arc",
+            "label": "Nutcracker Investigation Arc (:re)",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "re-auction-mopping-up-operation-arc",
+            "label": "Auction Mopping-Up Operation Arc (:re)",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "re-rose-investigation-arc",
+            "label": "Rose Investigation Arc (:re)",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "re-tsukiyama-family-extermination-operation-arc",
+            "label": "Tsukiyama Family Extermination Operation Arc (:re)",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "re-third-cochlea-raid-rushima-landing-operation",
+            "label": "Third Cochlea Raid/Rushima Landing Operation (:re)",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "re-clown-siege-ccg-lab-infiltration-arc",
+            "label": "Clown Siege/CCG Lab Infiltration Arc (:re)",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "re-24th-ward-raid",
+            "label": "24th Ward Raid (:re)",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "re-dragon-war-arc",
+            "label": "Dragon War Arc (:re)",
+            "order": 19,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "tokyo-ghoul",
+    "category": "Anime & tokusatsu",
+    "description": "Sui Ishida's dark-fantasy manga about the half-ghoul Ken Kaneki and its sequel :re, the Pierrot anime (including the alternate-story √A) and two live-action films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "tomb-raider",
+    "name": "Tomb Raider",
+    "short_name": "Tomb Raider",
+    "order": 296,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8A24A",
+      "secondary": "#1E2A24"
+    },
+    "default_continuity": "tr-survivor",
+    "grouping_schemes": [],
+    "data_dir": "tomb-raider",
+    "category": "Video games",
+    "description": "Lara Croft's adventures: the Core Design games, the Legend trilogy, the Survivor trilogy with the Netflix series, the Lara Croft subseries, the films and the announced new games, each kept in its own continuity.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "twilight",
+    "name": "Twilight",
+    "short_name": "Twilight",
+    "order": 297,
+    "enabled": true,
+    "accent": {
+      "primary": "#7B1E3A",
+      "secondary": "#1C2B3A"
+    },
+    "default_continuity": "twilight-films",
+    "grouping_schemes": [],
+    "data_dir": "twilight",
+    "category": "Fantasy",
+    "description": "Stephenie Meyer's Twilight saga: five films (2008-2012), the novels including Midnight Sun (2020), and a gender-swapped retelling. No source gives an in-universe year.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "unordinary",
+    "name": "unOrdinary",
+    "short_name": "unOrdinary",
+    "order": 298,
+    "enabled": true,
+    "accent": {
+      "primary": "#7C4DFF",
+      "secondary": "#1A1033"
+    },
+    "default_continuity": "unordinary-main",
+    "grouping_schemes": [],
+    "data_dir": "unordinary",
+    "category": "Webtoons & web novels",
+    "description": "uru-chan's superhero webcomic about a powerless student at Wellston Private High School, on WEBTOON since 2016.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "vikings",
+    "name": "Vikings",
+    "short_name": "Vikings",
+    "order": 299,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A1F1F",
+      "secondary": "#1C2B36"
+    },
+    "default_continuity": "vikings-main",
+    "grouping_schemes": [],
+    "data_dir": "vikings",
+    "category": "TV drama & procedurals",
+    "description": "Michael Hirst's History Channel drama following Ragnar Lothbrok and his sons from the Lindisfarne raid in 793, and its Netflix sequel Valhalla, set a century or more later.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "vinland-saga",
+    "name": "Vinland Saga",
+    "short_name": "Vinland Saga",
+    "order": 300,
+    "enabled": true,
+    "accent": {
+      "primary": "#3A5A78",
+      "secondary": "#B08D57"
+    },
+    "default_continuity": "vinland-saga-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "war-arc",
+            "label": "War Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "slave-arc",
+            "label": "Slave Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "eastern-expedition-arc",
+            "label": "Eastern Expedition Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "vinland-arc",
+            "label": "Vinland Arc",
+            "order": 4,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "vinland-saga",
+    "category": "Anime & tokusatsu",
+    "description": "Makoto Yukimura's historical epic about the Viking Thorfinn, from the Danish invasion of England in 1013 to the voyage to Vinland, and its two-season anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "warcraft",
+    "name": "Warcraft",
+    "short_name": "Warcraft",
+    "order": 301,
+    "enabled": true,
+    "accent": {
+      "primary": "#C79C28",
+      "secondary": "#1B3A6B"
+    },
+    "default_continuity": "wc-games",
+    "grouping_schemes": [],
+    "data_dir": "warcraft",
+    "category": "Video games",
+    "description": "Blizzard's Warcraft real-time strategy games and World of Warcraft with its expansions, on a calendar counted from the opening of the Dark Portal, plus the 2016 film as its own story. Hearthstone is only a note.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "weak-hero",
+    "name": "Weak Hero",
+    "short_name": "Weak Hero",
+    "order": 302,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F3A5F",
+      "secondary": "#E0A30B"
+    },
+    "default_continuity": "wh-webtoon",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "byuksan-arc",
+            "label": "Byuksan Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "hyeongshin-arc",
+            "label": "Hyeongshin Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "daehyeon-arc",
+            "label": "Daehyeon Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "mok-ha-duo-introduction-arc",
+            "label": "Mok-Ha Duo Introduction Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "jimmy-bae-and-jack-kang-arc",
+            "label": "Jimmy Bae and Jack Kang Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "han-river-battle-arc",
+            "label": "Han River Battle Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "stray-dog-arc",
+            "label": "Stray Dog Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "aftermath-arc",
+            "label": "Aftermath Arc",
+            "order": 8,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "weak-hero",
+    "category": "Webtoons & web novels",
+    "description": "Seopass and Kim Jin-seok's Naver webtoon about the physically weak but brilliant Yeon Si-eun, and the live-action series Weak Hero Class 1 (Wavve, 2022) and Class 2 (Netflix, 2025).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "welcome",
+    "name": "Welcome",
+    "short_name": "Welcome",
+    "order": 303,
+    "enabled": true,
+    "accent": {
+      "primary": "#D97706",
+      "secondary": "#7C2D12"
+    },
+    "default_continuity": "welcome-main",
+    "grouping_schemes": [],
+    "data_dir": "welcome",
+    "category": "Indian cinema",
+    "description": "The Anees Bazmee comedy series: Welcome (2007) and Welcome Back (2015), plus the standalone Welcome to the Jungle (2026).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "wind-breaker",
+    "name": "Wind Breaker",
+    "short_name": "Wind Breaker",
+    "order": 304,
+    "enabled": true,
+    "accent": {
+      "primary": "#1E88E5",
+      "secondary": "#0D1B2A"
+    },
+    "default_continuity": "wind-breaker-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "wind-breaker",
+    "category": "Webtoons & web novels",
+    "description": "Yongseok Jo's Korean fixed-gear cycling webtoon, serialized on Naver Webtoon from 2013 until it was suspended in 2025.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "yu-gi-oh",
+    "name": "Yu-Gi-Oh!",
+    "short_name": "Yu-Gi-Oh!",
+    "order": 305,
+    "enabled": true,
+    "accent": {
+      "primary": "#7B2CBF",
+      "secondary": "#F2B705"
+    },
+    "default_continuity": "yu-gi-oh-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "school-arc",
+            "label": "School Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "death-t-arc",
+            "label": "Death-T Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "monster-world-arc",
+            "label": "Monster World Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "duelist-kingdom-arc",
+            "label": "Duelist Kingdom Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "dungeon-dice-monsters-arc",
+            "label": "Dungeon Dice Monsters Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "battle-city-arc",
+            "label": "Battle City Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "kings-memories-arc",
+            "label": "King's Memories Arc",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "yu-gi-oh",
+    "category": "Anime & tokusatsu",
+    "description": "Kazuki Takahashi's manga and the anime series and films built on it, from Duel Monsters to Go Rush!!.",
+    "last_verified": "2026-11-29"
   }
 ]

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "red-dead-revolver",
+    "title": "Red Dead Revolver",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "red-dead-redemption",
+    "continuity": "rdr-revolver",
+    "studio_brand": "rockstar-san-diego",
+    "label": null,
+    "platform_or_network": "playstation-2",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Red Dead Revolver",
+      "wikidata": "Q641697",
+      "tmdb": null,
+      "imdb": "tt0363934"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Red_Dead_Revolver",
+      "https://en.wikipedia.org/w/index.php?title=Red_Dead_(series)&oldid=1386319677"
+    ],
+    "notes": "Own continuity per Dan Houser (quoted in the continuity). Originally a Capcom project, cancelled in 2002 and finished by Rockstar San Diego.",
+    "units": [
+      {
+        "id": "red-dead-revolver",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1880
+          },
+          "end": {
+            "y": 1889
+          },
+          "label": "1880s (year not given)",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Red Dead Revolver takes place at an unidentified point in time during the 1880s Only the decade is given, no year. The plot also reaches back to the 1870s (\"In the 1870s, two prospectors called Nate Harlow ... find gold\").",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2004-05-04",
+          "end_date": null,
+          "year": 2004,
+          "note": "Wikipedia: Red Dead Revolver was released for PlayStation 2 and Xbox on May 4, 2004 in North America and on June 11 in PAL regions."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Red_Dead_Revolver",
+          "https://en.wikipedia.org/w/index.php?title=Red_Dead_(series)&oldid=1386319677"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "red-dead-redemption",
+        "kind": "references",
+        "note": "Revolver characters appear in the Legends and Killers multiplayer pack of Redemption; Dan Houser says it is a separate universe"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "red-dead-redemption",
+    "title": "Red Dead Redemption",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "red-dead-redemption",
+    "continuity": "rdr-main",
+    "studio_brand": "rockstar-san-diego",
+    "label": null,
+    "platform_or_network": "playstation-3",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Red Dead Redemption",
+      "wikidata": "Q548203",
+      "tmdb": null,
+      "imdb": "tt1479962"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+      "https://en.wikipedia.org/w/index.php?title=Red_Dead_Redemption&oldid=1387985081"
+    ],
+    "notes": "Release date is the North American one, quoted from the Red Dead Revolver article text; the Redemption article itself gives only May 2010. Ports (2023-2025) not listed.",
+    "units": [
+      {
+        "id": "red-dead-redemption",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1911
+          },
+          "end": {
+            "y": 1914
+          },
+          "label": "1911 (epilogue 1914)",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Red Dead Redemption is set during the decline of the American frontier in the year 1911. … In 1914, Jack buries Abigail next to John after she dies Main story 1911; the epilogue is 1914.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-05-18",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: After a few delays in release dates, it was finally released on May 18, 2010 in North America, and on May 21, 2010 in Europe and Australia"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+          "https://en.wikipedia.org/w/index.php?title=Red_Dead_Redemption&oldid=1387985081"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "red-dead-redemption-2",
+        "kind": "sequel",
+        "note": "Redemption 2 is its prequel (1899)"
+      },
+      {
+        "to": "red-dead-redemption-undead-nightmare",
+        "kind": "spinoff",
+        "note": "non-canon alternate-timeline expansion"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "red-dead-redemption-undead-nightmare",
+    "title": "Red Dead Redemption: Undead Nightmare",
+    "sort_title": null,
+    "type": "expansion",
+    "universe": "red-dead-redemption",
+    "continuity": "rdr-undead",
+    "studio_brand": "rockstar-san-diego",
+    "label": null,
+    "platform_or_network": "playstation-3",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Red Dead Redemption: Undead Nightmare",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Red_Dead_Redemption:_Undead_Nightmare",
+      "https://reddead.fandom.com/wiki/Timeline?oldid=477760"
+    ],
+    "notes": "Standalone expansion pack; also sold as DLC.",
+    "units": [
+      {
+        "id": "red-dead-redemption-undead-nightmare",
+        "label": "Expansion",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1911
+          },
+          "end": {
+            "y": 1911
+          },
+          "label": "1911 (alternate timeline)",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "[Red Dead Wiki, Timeline] the latter is set in 1911 towards the end of the events of Red Dead Redemption. [Wikipedia] Set in an alternate timeline from the base game's story The year is stated by the Red Dead Wiki only; Wikipedia gives no year for the expansion, only that it is a non-canon alternate timeline, so it is kept in its own continuity.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-10-26",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: The company released Undead Nightmare as downloadable content for PlayStation 3 and Xbox 360 platforms on October 26, 2010, and as a retail disc bundle with other downloadable content packs in late November."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Red_Dead_Redemption:_Undead_Nightmare",
+          "https://reddead.fandom.com/wiki/Timeline?oldid=477760"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "red-dead-redemption",
+        "kind": "spinoff",
+        "note": "non-canon alternate timeline of the 1911 game"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "red-dead-redemption-2",
+    "title": "Red Dead Redemption 2",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "red-dead-redemption",
+    "continuity": "rdr-main",
+    "studio_brand": "rockstar-games",
+    "label": null,
+    "platform_or_network": "playstation-4",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Red Dead Redemption 2",
+      "wikidata": "Q27438121",
+      "tmdb": null,
+      "imdb": "tt6161168"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+      "https://en.wikipedia.org/w/index.php?title=Red_Dead_Redemption_2&oldid=1387449252"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "red-dead-redemption-2",
+        "label": "Game",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1899
+          },
+          "end": {
+            "y": 1907
+          },
+          "label": "1899 (epilogue 1907)",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "The story is set in a fictionalized representation of the United States in 1899 … Eight years later, in 1907, John and his family are trying to lead honest lives. Main story 1899; the epilogue is 1907. Windows release 2019-11-05.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-10-26",
+          "end_date": null,
+          "year": 2018,
+          "note": "Wikipedia: Red Dead Redemption 2 was confirmed by Rockstar in October 2016, and was released on October 26, 2018 for PlayStation 4 and Xbox One."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+          "https://en.wikipedia.org/w/index.php?title=Red_Dead_Redemption_2&oldid=1387449252"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "red-dead-redemption",
+        "kind": "sequel",
+        "note": "prequel to Red Dead Redemption"
+      },
+      {
+        "to": "red-dead-online",
+        "kind": "spinoff",
+        "note": "online component"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "red-dead-online",
+    "title": "Red Dead Online",
+    "sort_title": null,
+    "type": "video-game",
+    "universe": "red-dead-redemption",
+    "continuity": "rdr-main",
+    "studio_brand": "rockstar-games",
+    "label": null,
+    "platform_or_network": "playstation-4",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Red Dead Online",
+      "wikidata": "Q56739638",
+      "tmdb": null,
+      "imdb": "tt16528798"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Red_Dead_Online",
+      "https://en.wikipedia.org/w/index.php?title=Red_Dead_Online&oldid=1384343890"
+    ],
+    "notes": "Beta date used; full release 2019-05-15 (Red Dead series article).",
+    "units": [
+      {
+        "id": "red-dead-online",
+        "label": "Online",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1898
+          },
+          "end": {
+            "y": 1898
+          },
+          "label": "1898",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Set in 1898, one year before the events of Red Dead Redemption 2",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-11-27",
+          "end_date": null,
+          "year": 2018,
+          "note": "Wikipedia: The online multiplayer component to Red Dead Redemption 2, titled Red Dead Online, was released as a public beta on November 27, 2018"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Red_Dead_Online",
+          "https://en.wikipedia.org/w/index.php?title=Red_Dead_Online&oldid=1384343890"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "red-dead-redemption-2",
+        "kind": "spinoff",
+        "note": "set one year before Redemption 2"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

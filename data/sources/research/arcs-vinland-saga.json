@@ -1,0 +1,143 @@
+{
+  "universe": "vinland-saga",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "war-arc",
+          "label": "War Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "slave-arc",
+          "label": "Slave Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "eastern-expedition-arc",
+          "label": "Eastern Expedition Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "vinland-arc",
+          "label": "Vinland Arc",
+          "order": 4,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "vinland-saga-anime": [
+      "arc"
+    ],
+    "vinland-saga-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "vinland-saga-anime-s1": [
+      {
+        "label": "War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "war-arc"
+        },
+        "filler": false,
+        "source_url": "https://vinlandsaga.fandom.com/wiki/Story_Arcs?oldid=18452",
+        "note": "Vinland Saga Wiki Story Arcs: Season 1 = \"24 (Episode 1-Episode 24)\", chapters 1-54."
+      }
+    ],
+    "vinland-saga-anime-s2": [
+      {
+        "label": "Slave Arc",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 48
+        },
+        "groupings": {
+          "arc": "slave-arc"
+        },
+        "filler": false,
+        "source_url": "https://vinlandsaga.fandom.com/wiki/Story_Arcs?oldid=18452",
+        "note": "Season 2 = \"24 (Episode 25-Episode 48)\", chapters 55-101 (p. 19-25). The wiki also lists episode 48 under the Eastern Expedition Arc (\"Season 2-TBD, 48-TBD, Chapter 100-TBD\"); it is counted here in the Slave Arc, which the wiki gives the full 24 episodes."
+      }
+    ],
+    "vinland-saga-manga": [
+      {
+        "label": "War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 54
+        },
+        "groupings": {
+          "arc": "war-arc"
+        },
+        "filler": false,
+        "source_url": "https://vinlandsaga.fandom.com/wiki/Story_Arcs?oldid=18452",
+        "note": ""
+      },
+      {
+        "label": "Slave Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 55,
+          "to": 99
+        },
+        "groupings": {
+          "arc": "slave-arc"
+        },
+        "filler": false,
+        "source_url": "https://vinlandsaga.fandom.com/wiki/Story_Arcs?oldid=18452",
+        "note": ""
+      },
+      {
+        "label": "Eastern Expedition Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 100,
+          "to": 166
+        },
+        "groupings": {
+          "arc": "eastern-expedition-arc"
+        },
+        "filler": false,
+        "source_url": "https://vinlandsaga.fandom.com/wiki/Story_Arcs?oldid=18452",
+        "note": ""
+      },
+      {
+        "label": "Vinland Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 167,
+          "to": 220
+        },
+        "groupings": {
+          "arc": "vinland-arc"
+        },
+        "filler": false,
+        "source_url": "https://vinlandsaga.fandom.com/wiki/Story_Arcs?oldid=18452",
+        "note": "The Vinland Saga Wiki: the final arc is \"unofficially titled Vinland Arc\"."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "saga": "The Vinland Saga Wiki has only the four arcs (it calls them \"four distinct parts\"), no saga level.",
+    "filler": "None marked: the anime adapts the manga without anime-original arcs on the pages checked."
+  },
+  "summary": "From the Vinland Saga Wiki \"Story Arcs\" page: four arcs (War 1-54, Slave 55-99, Eastern Expedition 100-166, Vinland 167-220; the last unofficially named). Anime season 1 = War Arc (episodes 1-24), season 2 = Slave Arc (25-48, though the wiki says it also reaches chapters 100-101, the start of the Eastern Expedition Arc). The manga ended on July 25, 2025 with chapter 220, so no segment is open."
+}

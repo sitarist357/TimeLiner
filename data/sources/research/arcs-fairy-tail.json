@@ -1,0 +1,891 @@
+{
+  "universe": "fairy-tail",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "zero-arc",
+          "label": "Zerø arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "macao-arc",
+          "label": "Macao arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "daybreak-arc",
+          "label": "Daybreak arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "eisenwald-arc",
+          "label": "Eisenwald arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "sub-zero-emperor-lyon-arc",
+          "label": "Sub-Zero Emperor Lyon arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "phantom-lord-arc",
+          "label": "Phantom Lord arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "loke-arc",
+          "label": "Loke arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "tower-of-heaven-arc",
+          "label": "Tower of Heaven arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "the-battle-of-fairy-tail-arc",
+          "label": "The Battle of Fairy Tail arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "oraci-n-seis-arc",
+          "label": "Oración Seis arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "daphne-arc",
+          "label": "Daphne arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "edolas-arc",
+          "label": "Edolas arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "tenrou-island-arc",
+          "label": "Tenrou Island arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "x791-arc",
+          "label": "X791 arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "key-of-the-starry-sky-arc",
+          "label": "Key of the Starry Sky arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "grand-magic-games-arc",
+          "label": "Grand Magic Games arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "eclipse-celestial-spirits-arc",
+          "label": "Eclipse Celestial Spirits arc",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "sun-village-arc",
+          "label": "Sun Village arc",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "tartaros-arc",
+          "label": "Tartaros arc",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "avatar-arc",
+          "label": "Avatar arc",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "alvarez-arc",
+          "label": "Alvarez arc",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "water-dragon-god-arc",
+          "label": "Water Dragon God arc",
+          "order": 22,
+          "parent": null
+        },
+        {
+          "id": "wood-dragon-god-arc",
+          "label": "Wood Dragon God arc",
+          "order": 23,
+          "parent": null
+        },
+        {
+          "id": "moon-dragon-god-arc",
+          "label": "Moon Dragon God arc",
+          "order": 24,
+          "parent": null
+        },
+        {
+          "id": "great-labyrinth-arc",
+          "label": "Great Labyrinth arc",
+          "order": 25,
+          "parent": null
+        },
+        {
+          "id": "alchemist-guild-arc",
+          "label": "Alchemist Guild arc",
+          "order": 26,
+          "parent": null
+        },
+        {
+          "id": "true-dragon-king-festival-arc",
+          "label": "True Dragon King Festival arc",
+          "order": 27,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "fairy-tail-anime": [
+      "arc"
+    ],
+    "fairy-tail-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "fairy-tail-anime-s1": [
+      {
+        "label": "Macao arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "macao-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Daybreak arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "daybreak-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Eisenwald arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "eisenwald-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Sub-Zero Emperor Lyon arc",
+        "range": {
+          "kind": "episode",
+          "from": 11,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "sub-zero-emperor-lyon-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Phantom Lord arc",
+        "range": {
+          "kind": "episode",
+          "from": 21,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "phantom-lord-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Loke arc",
+        "range": {
+          "kind": "episode",
+          "from": 30,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "loke-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Tower of Heaven arc",
+        "range": {
+          "kind": "episode",
+          "from": 33,
+          "to": 40
+        },
+        "groupings": {
+          "arc": "tower-of-heaven-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "The Battle of Fairy Tail arc",
+        "range": {
+          "kind": "episode",
+          "from": 41,
+          "to": 51
+        },
+        "groupings": {
+          "arc": "the-battle-of-fairy-tail-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Oración Seis arc",
+        "range": {
+          "kind": "episode",
+          "from": 52,
+          "to": 68
+        },
+        "groupings": {
+          "arc": "oraci-n-seis-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Daphne arc",
+        "range": {
+          "kind": "episode",
+          "from": 69,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "daphne-arc"
+        },
+        "filler": true,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "Marked as a filler arc (\"Filler Arc\" template) on the Fairy Tail Wiki.  The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Edolas arc",
+        "range": {
+          "kind": "episode",
+          "from": 76,
+          "to": 95
+        },
+        "groupings": {
+          "arc": "edolas-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Tenrou Island arc",
+        "range": {
+          "kind": "episode",
+          "from": 96,
+          "to": 122
+        },
+        "groupings": {
+          "arc": "tenrou-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "X791 arc",
+        "range": {
+          "kind": "episode",
+          "from": 123,
+          "to": 124
+        },
+        "groupings": {
+          "arc": "x791-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Key of the Starry Sky arc",
+        "range": {
+          "kind": "episode",
+          "from": 125,
+          "to": 150
+        },
+        "groupings": {
+          "arc": "key-of-the-starry-sky-arc"
+        },
+        "filler": true,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "Marked as a filler arc (\"Filler Arc\" template) on the Fairy Tail Wiki. "
+      },
+      {
+        "label": "Grand Magic Games arc",
+        "range": {
+          "kind": "episode",
+          "from": 151,
+          "to": 175
+        },
+        "groupings": {
+          "arc": "grand-magic-games-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      }
+    ],
+    "fairy-tail-anime-s2": [
+      {
+        "label": "Grand Magic Games arc",
+        "range": {
+          "kind": "episode",
+          "from": 176,
+          "to": 203
+        },
+        "groupings": {
+          "arc": "grand-magic-games-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Eclipse Celestial Spirits arc",
+        "range": {
+          "kind": "episode",
+          "from": 204,
+          "to": 226
+        },
+        "groupings": {
+          "arc": "eclipse-celestial-spirits-arc"
+        },
+        "filler": true,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "Marked as a filler arc (\"Filler Arc\" template) on the Fairy Tail Wiki. "
+      },
+      {
+        "label": "Sun Village arc",
+        "range": {
+          "kind": "episode",
+          "from": 227,
+          "to": 233
+        },
+        "groupings": {
+          "arc": "sun-village-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Tartaros arc",
+        "range": {
+          "kind": "episode",
+          "from": 234,
+          "to": 265
+        },
+        "groupings": {
+          "arc": "tartaros-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Zerø arc",
+        "range": {
+          "kind": "episode",
+          "from": 266,
+          "to": 275
+        },
+        "groupings": {
+          "arc": "zero-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "Adapts the separate Fairy Tail Zerø manga (13 chapters), a prequel set decades earlier; not anime-original. "
+      },
+      {
+        "label": "Avatar arc",
+        "range": {
+          "kind": "episode",
+          "from": 276,
+          "to": 277
+        },
+        "groupings": {
+          "arc": "avatar-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      }
+    ],
+    "fairy-tail-anime-s3": [
+      {
+        "label": "Avatar arc",
+        "range": {
+          "kind": "episode",
+          "from": 278,
+          "to": 284
+        },
+        "groupings": {
+          "arc": "avatar-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Alvarez arc",
+        "range": {
+          "kind": "episode",
+          "from": 285,
+          "to": 328
+        },
+        "groupings": {
+          "arc": "alvarez-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      }
+    ],
+    "fairy-tail-100-years-quest-anime": [
+      {
+        "label": "Water Dragon God arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "water-dragon-god-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "The Fairy Tail Wiki Story Arcs page gives this arc \"Total Episodes = 7\" but no episode numbers; the range is counted in arc order from episode 1 (7 + 11 + 7 = 25, the series' 25 episodes; the recap episode 13.5 is not numbered)."
+      },
+      {
+        "label": "Wood Dragon God arc",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "wood-dragon-god-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "The Fairy Tail Wiki Story Arcs page gives this arc \"Total Episodes = 11\" but no episode numbers; the range is counted in arc order from episode 1 (7 + 11 + 7 = 25, the series' 25 episodes; the recap episode 13.5 is not numbered)."
+      },
+      {
+        "label": "Moon Dragon God arc",
+        "range": {
+          "kind": "episode",
+          "from": 19,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "moon-dragon-god-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": "The Fairy Tail Wiki Story Arcs page gives this arc \"Total Episodes = 7\" but no episode numbers; the range is counted in arc order from episode 1 (7 + 11 + 7 = 25, the series' 25 episodes; the recap episode 13.5 is not numbered)."
+      }
+    ],
+    "fairy-tail-manga": [
+      {
+        "label": "Macao arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "macao-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Daybreak arc",
+        "range": {
+          "kind": "chapter",
+          "from": 4,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "daybreak-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Eisenwald arc",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "eisenwald-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Sub-Zero Emperor Lyon arc",
+        "range": {
+          "kind": "chapter",
+          "from": 24,
+          "to": 46
+        },
+        "groupings": {
+          "arc": "sub-zero-emperor-lyon-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Phantom Lord arc",
+        "range": {
+          "kind": "chapter",
+          "from": 47,
+          "to": 69
+        },
+        "groupings": {
+          "arc": "phantom-lord-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Loke arc",
+        "range": {
+          "kind": "chapter",
+          "from": 70,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "loke-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Tower of Heaven arc",
+        "range": {
+          "kind": "chapter",
+          "from": 75,
+          "to": 102
+        },
+        "groupings": {
+          "arc": "tower-of-heaven-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "The Battle of Fairy Tail arc",
+        "range": {
+          "kind": "chapter",
+          "from": 103,
+          "to": 130
+        },
+        "groupings": {
+          "arc": "the-battle-of-fairy-tail-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Oración Seis arc",
+        "range": {
+          "kind": "chapter",
+          "from": 131,
+          "to": 164
+        },
+        "groupings": {
+          "arc": "oraci-n-seis-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Edolas arc",
+        "range": {
+          "kind": "chapter",
+          "from": 165,
+          "to": 199
+        },
+        "groupings": {
+          "arc": "edolas-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Tenrou Island arc",
+        "range": {
+          "kind": "chapter",
+          "from": 200,
+          "to": 253
+        },
+        "groupings": {
+          "arc": "tenrou-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The page lists 53 of the 54 chapters it counts (200-253); the range is kept whole."
+      },
+      {
+        "label": "X791 arc",
+        "range": {
+          "kind": "chapter",
+          "from": 254,
+          "to": 257
+        },
+        "groupings": {
+          "arc": "x791-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Grand Magic Games arc",
+        "range": {
+          "kind": "chapter",
+          "from": 258,
+          "to": 340
+        },
+        "groupings": {
+          "arc": "grand-magic-games-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Sun Village arc",
+        "range": {
+          "kind": "chapter",
+          "from": 341,
+          "to": 355
+        },
+        "groupings": {
+          "arc": "sun-village-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "Tartaros arc",
+        "range": {
+          "kind": "chapter",
+          "from": 356,
+          "to": 417
+        },
+        "groupings": {
+          "arc": "tartaros-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Avatar arc",
+        "range": {
+          "kind": "chapter",
+          "from": 418,
+          "to": 437
+        },
+        "groupings": {
+          "arc": "avatar-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Alvarez arc",
+        "range": {
+          "kind": "chapter",
+          "from": 438,
+          "to": 545
+        },
+        "groupings": {
+          "arc": "alvarez-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      }
+    ],
+    "fairy-tail-100-years-quest-manga": [
+      {
+        "label": "Water Dragon God arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "water-dragon-god-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Wood Dragon God arc",
+        "range": {
+          "kind": "chapter",
+          "from": 25,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "wood-dragon-god-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Moon Dragon God arc",
+        "range": {
+          "kind": "chapter",
+          "from": 64,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "moon-dragon-god-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Great Labyrinth arc",
+        "range": {
+          "kind": "chapter",
+          "from": 91,
+          "to": 122
+        },
+        "groupings": {
+          "arc": "great-labyrinth-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": ""
+      },
+      {
+        "label": "Alchemist Guild arc",
+        "range": {
+          "kind": "chapter",
+          "from": 123,
+          "to": 153
+        },
+        "groupings": {
+          "arc": "alchemist-guild-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " The Fairy Tail Wiki marks this arc name with \"*\": not the official naming."
+      },
+      {
+        "label": "True Dragon King Festival arc",
+        "range": {
+          "kind": "chapter",
+          "from": 154,
+          "to": null
+        },
+        "groupings": {
+          "arc": "true-dragon-king-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://fairytail.fandom.com/wiki/Story_Arcs?oldid=1076531",
+        "note": " Still running; the Fairy Tail Wiki lists chapters from 154 on."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "saga": "The Fairy Tail Wiki Story Arcs page has no saga level above arcs.",
+    "Re:Fantasia arc": "Listed on the wiki page for a separate spin-off manga (9 chapters, no episodes); not used.",
+    "Zerø arc (manga)": "Fairy Tail Zerø chapters are a separate manga and are not a segment of the main manga unit; only its anime episodes 266-275 are segmented.",
+    "100 Years Quest anime episode numbers": "The wiki gives only per-arc episode counts (7, 11, 7); ranges are counted from episode 1."
+  },
+  "summary": "Arcs, chapter and episode lists come from the Fairy Tail Wiki \"Story Arcs\" page (21 main-series arcs incl. three marked \"Filler Arc\": Daphne, Key of the Starry Sky, Eclipse Celestial Spirits; plus six 100 Years Quest arcs). Anime segments cover episodes 1-328 contiguously and split the Grand Magic Games arc (151-203) at the season 1/2 edge 175/176 and the Avatar arc (276-284) at 277/278. The Zerø arc (episodes 266-275) adapts the separate prequel manga. Manga segments cover chapters 1-545 and 100 Years Quest chapters 1-90 (anime) / 1-153 plus the running True Dragon King Festival arc (manga). The wiki lists 53 of 54 chapters for the Tenrou Island arc; ranges kept whole."
+}

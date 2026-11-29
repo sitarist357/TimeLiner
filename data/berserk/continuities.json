@@ -1,0 +1,101 @@
+[
+  {
+    "id": "berserk-manga",
+    "universe": "berserk",
+    "name": "Berserk (manga)",
+    "short_name": "Berserk",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Kentaro Miura's manga (1989-), continued after his death in May 2021 under Kouji Mori with Studio Gaga. No calendar: the wiki dates events relative to the Eclipse. Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of Miura's fellow manga artist and childhood friend Kouji Mori and Miura's group of assistants and apprentices from Studio Gaga.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Berserk_(manga)&oldid=1388653595"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "berserk-1997-anime",
+    "universe": "berserk",
+    "name": "Berserk (1997 anime)",
+    "short_name": "Berserk",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 25-episode 1997 series that adapts part of the Black Swordsman arc and the Golden Age Arc. Ordered only. Wikipedia: \"The series begins with the original manga's Black Swordsman arc, continuing through the Golden Age arc, covering twelve volumes (and part of the thirteenth volume) of the manga.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Berserk_(1997_TV_series)&oldid=1388483529"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "berserk-2012-anime",
+    "universe": "berserk",
+    "name": "Berserk (2012 films and 2016 series)",
+    "short_name": "Berserk",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The Golden Age Arc film trilogy (2012-13), its 2022 Memorial Edition TV re-edit, and the 2016-17 TV series that continues from the films. Ordered only. Wikipedia: \"Wikipedia (2016 series): \"It continues on from the Golden Age Arc animated film trilogy.\" Berserk Wiki (Golden Age Arc films): \"serve as a prequel to the 2016 anime\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Berserk_(2016_TV_series)&oldid=1381425374",
+      "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624",
+      "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070"
+    ],
+    "notes": ""
+  }
+]

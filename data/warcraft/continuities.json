@@ -1,0 +1,70 @@
+[
+  {
+    "id": "wc-games",
+    "universe": "warcraft",
+    "name": "Warcraft (games)",
+    "short_name": "Warcraft",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "era",
+      "before_label": "BDP",
+      "after_label": "ADP",
+      "has_year_zero": true,
+      "label_position": "after",
+      "pad": 0,
+      "note": "Years counted from the opening of the Dark Portal. Warcraft Wiki, Timeline: \"Numbering in this timeline is based on the opening of the Dark Portal, as this is the method used by the official sources.\" Its year 0 is the Dark Portal opening (\"0 (Year 592 by the King's calendar)\"). BDP (before) and ADP (after) are labels chosen here for the two directions; the wiki itself writes years before the portal as negative numbers."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Warcraft I-III with expansions and World of Warcraft with every expansion to date, on the Warcraft Wiki's Dark Portal numbering. Hearthstone is a note only. Wikipedia: \"[Warcraft Wiki, Timeline] \"Numbering in this timeline is based on the opening of the Dark Portal, as this is the method used by the official sources.\" … \"All dates are considered to be spans of time from one to the next since many events are only given vague ordering and estimated dates.\"\"",
+    "source_urls": [
+      "https://warcraft.wiki.gg/index.php?title=Timeline&oldid=6991263"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "wc-film",
+    "universe": "warcraft",
+    "name": "Warcraft (2016 film)",
+    "short_name": "Warcraft",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2016 film, kept apart from the games. Wikipedia: \"[Wikipedia] Warcraft … is a 2016 American action fantasy film based on the video game series of the same name.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Warcraft_(film)&oldid=1387672160"
+    ],
+    "notes": ""
+  }
+]

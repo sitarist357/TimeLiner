@@ -1,0 +1,96 @@
+[
+  {
+    "id": "sh-games",
+    "universe": "silent-hill",
+    "name": "Silent Hill (games)",
+    "short_name": "Silent Hill",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Konami games set in the main Silent Hill universe, including Silent Hill f and Townfall. Wikipedia: \"[Silent Hill Wiki, Shattered Memories] It is set in a different universe from the main canon, including the story, characters, relations, and locations. (Shattered Memories is therefore kept out of this continuity.)\"",
+    "source_urls": [
+      "https://silenthill.fandom.com/wiki/Silent_Hill:_Shattered_Memories?oldid=245464"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sh-films",
+    "universe": "silent-hill",
+    "name": "Silent Hill (films)",
+    "short_name": "Silent Hill",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Christophe Gans films: Silent Hill (2006), Revelation (2012) and Return to Silent Hill (2026). Wikipedia: \"[Silent Hill Wiki, Revelation] The film universe is separate from the game universe\"",
+    "source_urls": [
+      "https://silenthill.fandom.com/wiki/Silent_Hill:_Revelation?oldid=244037",
+      "https://en.wikipedia.org/w/index.php?title=Silent_Hill:_Revelation&oldid=1388245110"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sh-shattered",
+    "universe": "silent-hill",
+    "name": "Silent Hill: Shattered Memories (alternate universe)",
+    "short_name": "Silent Hill: Shattered Memories",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Wii reimagining of the first game, in its own universe. Wikipedia: \"[Wikipedia] Shattered Memories is a reimagination of the first game and retains the premise—Harry Mason's quest to find his missing daughter in the fictitious American town of Silent Hill—but is set in a different fictional universe and has a different plot, and altered characters, alongside new ones.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Silent_Hill:_Shattered_Memories&oldid=1383768623"
+    ],
+    "notes": ""
+  }
+]

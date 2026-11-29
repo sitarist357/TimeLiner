@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fairy-tail-anime",
+    "universe": "fairy-tail",
+    "name": "Fairy Tail (anime)",
+    "short_name": "Fairy Tail",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "era",
+      "before_label": "Pre-X",
+      "after_label": "X",
+      "has_year_zero": false,
+      "label_position": "before",
+      "pad": 0,
+      "note": "In-world years are written with an \"X\" prefix (X784, X791). The Fairy Tail Wiki Timeline gives every dated event this way (\"July 4, X784\", \"October 15, X784\", \"X791\"). The calendar's epoch is not explained by any source, and the Timeline page itself warns \"most of this is theoretical, based upon actual dates given in the series\". Years are stored as the number after the X."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The 2009-2019 TV anime in three seasons, its 2024 sequel 100 Years Quest, and the two original-story films. In-world years use the \"X\" calendar. Wikipedia: \"Wikipedia: \"A sequel series, titled Fairy Tail: 100 Years Quest, aired from July 2024 to January 2025.\" Fairy Tail Wiki (100 Years Quest): \"the sequel to the main series\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Fairy_Tail_(TV_series)&oldid=1383174103",
+      "https://fairytail.fandom.com/wiki/Fairy_Tail:_100_Years_Quest?oldid=1076553"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "fairy-tail-manga",
+    "universe": "fairy-tail",
+    "name": "Fairy Tail (manga)",
+    "short_name": "Fairy Tail",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "era",
+      "before_label": "Pre-X",
+      "after_label": "X",
+      "has_year_zero": false,
+      "label_position": "before",
+      "pad": 0,
+      "note": "In-world years are written with an \"X\" prefix (X784, X791). The Fairy Tail Wiki Timeline gives every dated event this way (\"July 4, X784\", \"October 15, X784\", \"X791\"). The calendar's epoch is not explained by any source, and the Timeline page itself warns \"most of this is theoretical, based upon actual dates given in the series\". Years are stored as the number after the X."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Hiro Mashima's 545-chapter manga (2006-2017) and its sequel 100 Years Quest (2018-). In-world years use the \"X\" calendar. Wikipedia: \"Wikipedia: \"[100 Years Quest] is a sequel to Mashima's previous series, Fairy Tail.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Fairy_Tail:_100_Years_Quest&oldid=1370247082",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Fairy_Tail_volumes&oldid=1382877593"
+    ],
+    "notes": ""
+  }
+]

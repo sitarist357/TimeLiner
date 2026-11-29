@@ -1,0 +1,151 @@
+[
+  {
+    "id": "kantara-2022",
+    "title": "Kantara",
+    "sort_title": null,
+    "type": "film",
+    "universe": "kantara",
+    "continuity": "kantara-main",
+    "studio_brand": "hombale-films",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Kantara (2022 film)",
+      "wikidata": "Q114322727",
+      "tmdb": "858485",
+      "imdb": "tt15327088"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+      "https://en.wikipedia.org/w/index.php?title=Kantara_(2022_film)&oldid=1387702314"
+    ],
+    "notes": "Production company and distributor Hombale Films (infobox). Kannada-language; theatrical release 30 September 2022. Won the Silver Peacock special jury award per the article.",
+    "units": [
+      {
+        "id": "kantara-2022",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 148,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1847
+          },
+          "end": {
+            "y": 1990
+          },
+          "label": "1847 to 1990 (three timelines: 1847, 1970, 1990)",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "\"In 1847, a king in coastal Karnataka, despite living with his devoted wife and children, finds himself spiritually unfulfilled.\" \"In 1970, a descendent of the king demands the return of the land from Annappa\" \"Twenty years later, in 1990, forest officer Murali is assigned to convert the villagers' land into a forest reserve.\" The article's production section says: \"The film had to present three timelines: 1847, 1970s and 1990s.\" Earliest stated year used as the start (1847). The main story is 1990; 1970 is the middle timeline. The 1970 and 1990 years are in the plot section of the article.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-09-30",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia: \"The film was released on 30 September 2022 to critical acclaim\" (Kantara (2022 film))"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Kantara_(2022_film)",
+          "https://en.wikipedia.org/w/index.php?title=Kantara_(2022_film)&oldid=1387702314"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "kantara-chapter-1-2025",
+    "title": "Kantara: Chapter 1",
+    "sort_title": null,
+    "type": "film",
+    "universe": "kantara",
+    "continuity": "kantara-main",
+    "studio_brand": "hombale-films",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Kantara: Chapter 1",
+      "wikidata": "Q122021056",
+      "tmdb": "1083637",
+      "imdb": "tt26439764"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Kantara:_Chapter_1"
+    ],
+    "notes": "Kannada-language; distributor Hombale Films in Karnataka (article). Streaming on Amazon Prime Video from 31 October 2025 (article). Chapter 2 is announced in the article with no date; not included.",
+    "units": [
+      {
+        "id": "kantara-chapter-1-2025",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Kadamba-dynasty era, ancient coastal Karnataka (no calendar year stated)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The article gives no calendar year. Its story setting is \"Set during the reign of the Kadamba dynasty in ancient coastal Karnataka\", which is not a year. Placed before Kantara (2022) because the article calls it the prequel. The 1847 date of Kantara (2022) is not used to place it.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "kantara-2022",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2025-10-02",
+          "end_date": null,
+          "year": 2025,
+          "note": "Wikipedia: \"Kantara: Chapter 1 was released in theatres worldwide on 2 October 2025\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Kantara:_Chapter_1"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "kantara-2022",
+        "kind": "references",
+        "note": "A prequel to Kantara (2022): \"Set in pre-colonial coastal Karnataka, the prequel blends regional folklore and divinity\" (Kantara: Chapter 1)."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

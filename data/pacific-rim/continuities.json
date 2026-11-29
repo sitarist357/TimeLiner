@@ -1,0 +1,36 @@
+[
+  {
+    "id": "pacific-rim-main",
+    "universe": "pacific-rim",
+    "name": "Pacific Rim (films and Netflix anime)",
+    "short_name": "Pacific Rim",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2013 film, Uprising, and The Black: one world per the sources. Wikipedia: \"The Black article: \"Set in the same universe as the original film, a race of monsters called Kaiju arise from the Pacific Rim and overrun the continent of Australia.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Pacific_Rim_(franchise)&oldid=1372967649",
+      "https://en.wikipedia.org/w/index.php?title=Pacific_Rim_(film)&oldid=1388430214",
+      "https://en.wikipedia.org/w/index.php?title=Pacific_Rim_Uprising&oldid=1387415383",
+      "https://en.wikipedia.org/w/index.php?title=Pacific_Rim%3A_The_Black&oldid=1387242759"
+    ],
+    "notes": ""
+  }
+]

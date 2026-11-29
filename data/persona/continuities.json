@@ -1,0 +1,33 @@
+[
+  {
+    "id": "persona-main",
+    "universe": "persona",
+    "name": "Persona (one continuity)",
+    "short_name": "Persona",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Persona games, linked by shared elements, from Mikage-cho in 1996 through the Persona 2 duology (1999) to Persona 3, 4 and 5. Wikipedia: \"Although they are typically stand-alone games that only share thematic elements, the Persona games share a continuity, with elements from previous games turning up in later ones.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Persona_(franchise)&oldid=1384341927"
+    ],
+    "notes": ""
+  }
+]

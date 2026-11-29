@@ -1,0 +1,33 @@
+[
+  {
+    "id": "squid-main",
+    "universe": "squid-game",
+    "name": "Squid Game",
+    "short_name": "Squid Game",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Netflix drama, three seasons. Squid Game: The Challenge is a separate reality competition and is left out (see notes). Wikipedia: \"Infobox: related = Squid Game: The Challenge; hatnote: \"the Netflix reality competition show\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Squid_Game&oldid=1383799503"
+    ],
+    "notes": ""
+  }
+]

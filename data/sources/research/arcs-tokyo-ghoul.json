@@ -1,0 +1,411 @@
+{
+  "universe": "tokyo-ghoul",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "introduction-arc",
+          "label": "Introduction Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "nishiki-arc",
+          "label": "Nishiki Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "doves-emergence-arc",
+          "label": "Doves Emergence Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "gourmet-arc",
+          "label": "Gourmet Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "aogiri-tree-11th-ward-battle-arc",
+          "label": "Aogiri Tree/11th Ward Battle Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "post-aogiri-tree-timeskip-arc",
+          "label": "Post-Aogiri Tree/Timeskip Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "raid-on-kanous-lab-arc",
+          "label": "Raid on Kanous Lab Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "decision-arc",
+          "label": "Decision Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "owl-suppression-operation-arc",
+          "label": "Owl Suppression Operation Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "epilogue",
+          "label": "Epilogue",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "re-torso-investigation-arc",
+          "label": "Torso Investigation Arc (:re)",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "re-nutcracker-investigation-arc",
+          "label": "Nutcracker Investigation Arc (:re)",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "re-auction-mopping-up-operation-arc",
+          "label": "Auction Mopping-Up Operation Arc (:re)",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "re-rose-investigation-arc",
+          "label": "Rose Investigation Arc (:re)",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "re-tsukiyama-family-extermination-operation-arc",
+          "label": "Tsukiyama Family Extermination Operation Arc (:re)",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "re-third-cochlea-raid-rushima-landing-operation",
+          "label": "Third Cochlea Raid/Rushima Landing Operation (:re)",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "re-clown-siege-ccg-lab-infiltration-arc",
+          "label": "Clown Siege/CCG Lab Infiltration Arc (:re)",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "re-24th-ward-raid",
+          "label": "24th Ward Raid (:re)",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "re-dragon-war-arc",
+          "label": "Dragon War Arc (:re)",
+          "order": 19,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "tokyo-ghoul-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "tokyo-ghoul-manga": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Nishiki Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 4,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "nishiki-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Doves Emergence Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "doves-emergence-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Gourmet Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 31,
+          "to": 46
+        },
+        "groupings": {
+          "arc": "gourmet-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Aogiri Tree/11th Ward Battle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 47,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "aogiri-tree-11th-ward-battle-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Post-Aogiri Tree/Timeskip Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 80,
+          "to": 94
+        },
+        "groupings": {
+          "arc": "post-aogiri-tree-timeskip-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Raid on Kanous Lab Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 95,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "raid-on-kanous-lab-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Decision Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 108,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "decision-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Owl Suppression Operation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 122,
+          "to": 142
+        },
+        "groupings": {
+          "arc": "owl-suppression-operation-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Epilogue",
+        "range": {
+          "kind": "chapter",
+          "from": 143,
+          "to": 143
+        },
+        "groupings": {
+          "arc": "epilogue"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      }
+    ],
+    "tokyo-ghoul-re-manga": [
+      {
+        "label": "Torso Investigation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "re-torso-investigation-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Nutcracker Investigation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 8,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "re-nutcracker-investigation-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Auction Mopping-Up Operation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 17,
+          "to": 31
+        },
+        "groupings": {
+          "arc": "re-auction-mopping-up-operation-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Rose Investigation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 32,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "re-rose-investigation-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Tsukiyama Family Extermination Operation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "re-tsukiyama-family-extermination-operation-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Third Cochlea Raid/Rushima Landing Operation",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 98
+        },
+        "groupings": {
+          "arc": "re-third-cochlea-raid-rushima-landing-operation"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Clown Siege/CCG Lab Infiltration Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 99,
+          "to": 116
+        },
+        "groupings": {
+          "arc": "re-clown-siege-ccg-lab-infiltration-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "24th Ward Raid",
+        "range": {
+          "kind": "chapter",
+          "from": 117,
+          "to": 144
+        },
+        "groupings": {
+          "arc": "re-24th-ward-raid"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      },
+      {
+        "label": "Dragon War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 145,
+          "to": 179
+        },
+        "groupings": {
+          "arc": "re-dragon-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://tokyoghoul.fandom.com/wiki/Story_Arcs?oldid=493501",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "anime arcs": "The Tokyo Ghoul Wiki anime pages and Wikipedia episode lists give no arc or chapter mapping per episode, so no anime segments are given.",
+    "filler": "No filler flags: the wiki marks √A as an alternate story, not as filler episodes.",
+    "saga": "No saga level on the Story Arcs page."
+  },
+  "summary": "Manga arcs only, from the Tokyo Ghoul Wiki \"Story Arcs\" page (chapter tables). Tokyo Ghoul: 10 segments covering chapters 1-143 (Introduction, Nishiki, Doves Emergence, Gourmet, Aogiri Tree/11th Ward Battle, Post-Aogiri Tree/Timeskip, Raid on Kanou's Lab, Decision, Owl Suppression Operation, Epilogue). :re: 9 segments covering chapters 1-179. Both ranges are contiguous. No sagas. The Jack prequel (7 chapters, \"Lantern Arc\") and the Joker one-shot are separate and not included."
+}

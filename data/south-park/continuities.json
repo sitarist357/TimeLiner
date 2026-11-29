@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sp-main",
+    "universe": "south-park",
+    "name": "South Park (series, film and specials)",
+    "short_name": "South Park",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Comedy Central series, the 1999 film and the Paramount+ specials. Wikipedia: \"Paramount+ advertises the projects as \"exclusive events\", and they are generally accepted to be television specials.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=South_Park&oldid=1388108744",
+      "https://en.wikipedia.org/w/index.php?title=List_of_South_Park_episodes&oldid=1388305980",
+      "https://en.wikipedia.org/w/index.php?title=South_Park:_Bigger,_Longer_&_Uncut&oldid=1388200324"
+    ],
+    "notes": ""
+  }
+]

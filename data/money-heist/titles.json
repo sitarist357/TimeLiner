@@ -1,0 +1,507 @@
+[
+  {
+    "id": "money-heist-series",
+    "title": "Money Heist",
+    "sort_title": null,
+    "type": "series",
+    "universe": "money-heist",
+    "continuity": "mh-main",
+    "studio_brand": "atresmedia",
+    "label": null,
+    "platform_or_network": "netflix",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Money Heist",
+      "wikidata": "Q29647346",
+      "tmdb": "71446",
+      "imdb": "tt6468322"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Money_Heist",
+      "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+    ],
+    "notes": "Wikipedia counts 3 seasons / 5 parts (41 episodes as originally aired: 15 on Antena 3 plus parts 3-5). Units here are the Netflix parts: part 1 = 13 episodes, part 2 = 9 (the 22 re-cut episodes), part 3 = 8, part 4 = 8, part 5 = 10. Release_date is the Netflix date; Antena 3 dates are in the part notes.",
+    "units": [
+      {
+        "id": "money-heist-series-s1",
+        "label": "Part 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "the Royal Mint heist (multi-day)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Part 1 begins with the aftermath of a failed bank robbery by a woman using the alias \"Tokyo\" ... the story jumps to the beginning of a multi-day assault on the Royal Mint of Spain. No calendar year given. Original Antena 3 run: 9 episodes, 2017-05-02 to 2017-06-27 (series overview).",
+          "order_index": 30,
+          "relative_to": {
+            "after": "money-heist-berlin-s2",
+            "before": "money-heist-series-s2"
+          }
+        },
+        "release": {
+          "date": "2017-12-20",
+          "end_date": "2017-12-20",
+          "year": 2017,
+          "note": "Wikipedia: Part 1 was re-cut and released as 13 episodes on 20 December 2017 on Netflix"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "money-heist-series-s2",
+        "label": "Part 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 9,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "the Royal Mint heist (128 hours) and a year after",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "At the end of part 2, after 128 hours, the robbers escape from the Mint with EUR 984 million ... One year after the heist, Raquel finds a series of postcards left by the Professor No calendar year given. Original Antena 3 run: 6 episodes, 2017-10-16 to 2017-11-23.",
+          "order_index": 40,
+          "relative_to": {
+            "after": "money-heist-series-s1",
+            "before": "money-heist-series-s3"
+          }
+        },
+        "release": {
+          "date": "2018-04-06",
+          "end_date": "2018-04-06",
+          "year": 2018,
+          "note": "Wikipedia: Part 2 was re-cut and released as 9 episodes on 6 April 2018 on Netflix"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "money-heist-series-s3",
+        "label": "Part 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "three years after the Mint heist",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Part 3 begins three years after the heist on the Royal Mint of Spain Relative only; Wikipedia gives no calendar year.",
+          "order_index": 50,
+          "relative_to": {
+            "after": "money-heist-series-s2",
+            "before": "money-heist-series-s4"
+          }
+        },
+        "release": {
+          "date": "2019-07-19",
+          "end_date": "2019-07-19",
+          "year": 2019,
+          "note": "Wikipedia: Part 3, with eight episodes, was released on 19 July 2019."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "money-heist-series-s4",
+        "label": "Part 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "during the Bank of Spain heist",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Part 4 begins with the robbers rushing to save Nairobi's life. Continues directly from part 3; no calendar year given.",
+          "order_index": 60,
+          "relative_to": {
+            "after": "money-heist-series-s3",
+            "before": "money-heist-series-s5"
+          }
+        },
+        "release": {
+          "date": "2020-04-03",
+          "end_date": "2020-04-03",
+          "year": 2020,
+          "note": "Wikipedia: Part 4, also with eight episodes, was released on 3 April 2020."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "money-heist-series-s5",
+        "label": "Part 5",
+        "season": 5,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "end of the Bank of Spain heist",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Part 5 Volume 1 begins with Sierra finding the Professor and knocking him out Continues directly from part 4; no calendar year given.",
+          "order_index": 70,
+          "relative_to": {
+            "after": "money-heist-series-s4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2021-09-03",
+          "end_date": "2021-12-03",
+          "year": 2021,
+          "note": "Wikipedia: In July 2020, Netflix renewed the show for a fifth and final part, which was released in two five-episode volumes, on 3 September and 3 December 2021, respectively."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "5"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "money-heist-berlin",
+        "kind": "spinoff",
+        "note": "Berlin is a prequel spin-off"
+      },
+      {
+        "to": "money-heist-korea",
+        "kind": "remake",
+        "note": "South Korean remake"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "money-heist-berlin",
+    "title": "Berlin",
+    "sort_title": null,
+    "type": "series",
+    "universe": "money-heist",
+    "continuity": "mh-main",
+    "studio_brand": "vancouver-media",
+    "label": null,
+    "platform_or_network": "netflix",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berlin (Spanish TV series)",
+      "wikidata": "Q109850709",
+      "tmdb": "146176",
+      "imdb": "tt16288804"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berlin_(Spanish_TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Berlin_(Spanish_TV_series)&oldid=1385920380"
+    ],
+    "notes": "Infobox: 2 seasons, 16 episodes, first aired 2023-12-29, last aired 2026-05-15. Seasons are released as separate miniseries.",
+    "units": [
+      {
+        "id": "money-heist-berlin-s1",
+        "label": "Season 1: Berlin and the Jewels of Paris",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "many years before Money Heist",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Many years before the events of Money Heist, Berlin made another heist, stealing EUR 44 million in jewels No calendar year given anywhere checked; prequel \"before the events of the first two seasons of the original series\".",
+          "order_index": 10,
+          "relative_to": {
+            "after": null,
+            "before": "money-heist-berlin-s2"
+          }
+        },
+        "release": {
+          "date": "2023-12-29",
+          "end_date": "2023-12-29",
+          "year": 2023,
+          "note": "Wikipedia: The series premiered on 29 December 2023 and consists of eight episodes. (released1 = 2023-12-29)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berlin_(Spanish_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Berlin_(Spanish_TV_series)&oldid=1385920380"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "money-heist-berlin-s2",
+        "label": "Season 2: Berlin and the Lady with an Ermine",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "before Money Heist, after season 1 (assumed)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "A prequel to Money Heist, it focuses on the life of Andrés de Fonollosa, aka \"Berlin\", before the events of the first two seasons of the original series. Wikipedia does not say how season 2 sits against season 1; ordered after season 1 by default.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "money-heist-berlin-s1",
+            "before": "money-heist-series-s1"
+          }
+        },
+        "release": {
+          "date": "2026-05-15",
+          "end_date": "2026-05-15",
+          "year": 2026,
+          "note": "Wikipedia: On 19 February 2024, the show was renewed for a second season, Berlin and the Lady with an Ermine, which was released on 15 May 2026."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berlin_(Spanish_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Berlin_(Spanish_TV_series)&oldid=1385920380"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "money-heist-series",
+        "kind": "spinoff",
+        "note": "prequel; \"before the events of the first two seasons\""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "money-heist-korea",
+    "title": "Money Heist: Korea - Joint Economic Area",
+    "sort_title": null,
+    "type": "series",
+    "universe": "money-heist",
+    "continuity": "mh-korea",
+    "studio_brand": "bh-entertainment",
+    "label": null,
+    "platform_or_network": "netflix",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Money Heist: Korea – Joint Economic Area",
+      "wikidata": "Q107565086",
+      "tmdb": "112836",
+      "imdb": "tt13696452"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Money_Heist:_Korea_%E2%80%93_Joint_Economic_Area",
+      "https://en.wikipedia.org/w/index.php?title=Money_Heist:_Korea_%E2%80%93_Joint_Economic_Area&oldid=1388143863",
+      "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+    ],
+    "notes": "Infobox: 12 episodes in two 6-episode parts, 2022-06-24 and 2022-12-09.",
+    "units": [
+      {
+        "id": "money-heist-korea-s1",
+        "label": "Part 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2025
+          },
+          "end": {
+            "y": 2025
+          },
+          "label": "from 2025",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "The story begins in 2025 when the North-South border of the Korean peninsula opens to allow North Koreans and South Koreans to commute between both countries for work Stated in the episode 1 summary; start year only. The Money Heist article calls the remake \"set in an alternate universe\".",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-06-24",
+          "end_date": "2022-06-24",
+          "year": 2022,
+          "note": "Wikipedia: released1A = 2022-06-24 (episodes1A = 6)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist:_Korea_%E2%80%93_Joint_Economic_Area",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist:_Korea_%E2%80%93_Joint_Economic_Area&oldid=1388143863"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "money-heist-korea-s2",
+        "label": "Part 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after part 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Part 1 would be released on 24 June 2022 and Part 2 would be released on 9 December 2022. [Money Heist article] No year found for part 2; follows part 1 in the same story.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "money-heist-korea-s1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2022-12-09",
+          "end_date": "2022-12-09",
+          "year": 2022,
+          "note": "Wikipedia: released1B = 2022-12-09 (episodes1B = 6)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Money_Heist:_Korea_%E2%80%93_Joint_Economic_Area",
+          "https://en.wikipedia.org/w/index.php?title=Money_Heist&oldid=1381220767"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "money-heist-series",
+        "kind": "remake",
+        "note": "follows the storyline and characters of the original Spanish series"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "td-main",
+    "universe": "true-detective",
+    "name": "True Detective (anthology)",
+    "short_name": "True Detective",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "All four seasons as one anthology world: separate stories, with Night Country explicitly tying back to season 1. Wikipedia: \"Wikipedia: \"each season of the series is structured as a self-contained narrative, employing new cast ensembles\"; Wikipedia (season 4): Pizzolatto \"described its connections to earlier seasons as 'so stupid'\" (the cast includes a Travis Cohle); True Detective Wiki Timeline: \"This page chronicles the timeline of the universe of True Detective\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=True_Detective&oldid=1387966365",
+      "https://en.wikipedia.org/w/index.php?title=True_Detective_season_4&oldid=1388640281",
+      "https://truedetective.fandom.com/wiki/Timeline?oldid=8270"
+    ],
+    "notes": ""
+  }
+]

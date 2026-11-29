@@ -1,0 +1,710 @@
+[
+  {
+    "id": "the-office-uk",
+    "title": "The Office (UK)",
+    "sort_title": "Office (UK)",
+    "type": "series",
+    "universe": "the-office",
+    "continuity": "office-uk",
+    "studio_brand": "capital-united-nations-entertainment",
+    "label": null,
+    "platform_or_network": "bbc-two",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Office (British TV series)",
+      "wikidata": "Q23829",
+      "tmdb": "2996",
+      "imdb": "tt0290978"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=The_Office_%28British_TV_series%29&oldid=1387296431",
+      "https://en.wikipedia.org/w/index.php?title=The_Office_Christmas_specials&oldid=1354495688"
+    ],
+    "notes": "Series count per Wikipedia: \"Two six-episode series were made, followed by a two-part Christmas special\" (14 episodes). Later UK-set follow-ups (The Return of Brent 2013, David Brent: Life on the Road 2016) are not included here. The US adaptation is a separate continuity.",
+    "units": [
+      {
+        "id": "the-office-uk-s1",
+        "label": "Series 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Undated (series 1)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia (The Office British TV series; List of episodes) gives no in-universe year for series 1: it only describes \"the day-to-day lives of office employees in the Slough branch of the fictional Wernham Hogg paper company\".",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001-07-09",
+          "end_date": "2001-08-20",
+          "year": 2001,
+          "note": "Wikipedia: start1 = July 9, 2001; end1 = August 20, 2001 | \"the first aired from July to August 2001\"; \"Two six-episode series were made\" (series article)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=The_Office_%28British_TV_series%29&oldid=1387296431"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-uk-s2",
+        "label": "Series 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Undated (series 2)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year found for series 2 (Wikipedia). Follows series 1 directly.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2002-09-30",
+          "end_date": "2002-11-04",
+          "year": 2002,
+          "note": "Wikipedia: start2 = September 30, 2002; end2 = November 4, 2002 | \"the second from September to November 2002\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=The_Office_%28British_TV_series%29&oldid=1387296431"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-uk-s3",
+        "label": "Christmas specials",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 2,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Three years after the original documentary",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The Office Christmas specials (Wikipedia): \"Three years after the filming of the original documentary, its makers revisit the office to see what the staff members are doing now.\" No calendar year is stated for the original documentary, so the specials stay relative.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2003-12-26",
+          "end_date": "2003-12-27",
+          "year": 2003,
+          "note": "Wikipedia: A two-part Christmas special aired on 26 and 27 December 2003. (start 2003|12|26, end 2003|12|27 in the overview table)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=The_Office_Christmas_specials&oldid=1354495688"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "the-office-us",
+    "title": "The Office (US)",
+    "sort_title": "Office (US)",
+    "type": "series",
+    "universe": "the-office",
+    "continuity": "office-us",
+    "studio_brand": "deedle-dee-productions",
+    "label": null,
+    "platform_or_network": "nbc",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Office (American TV series)",
+      "wikidata": "Q23831",
+      "tmdb": "2316",
+      "imdb": "tt0386676"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+      "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+    ],
+    "notes": "Episode counts are the Wikipedia season-infobox counts (201 in total; the season articles count \"super-sized\" and hour-long episodes as extra half-hours of material in some seasons). In-universe years come only from the fan Timeline page, derived from the episodes; Wikipedia states none.",
+    "units": [
+      {
+        "id": "the-office-us-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2005
+          },
+          "end": {
+            "y": 2005
+          },
+          "label": "Spring 2005",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Spring: The documentary crew arrives at the office. Ryan Howard is hired at the Scranton branch as a temporary employee. [Pilot]; May: Michael challenges the warehouse workers to a basketball game [Basketball]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 1\" lists only 2005 (Spring to May). Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2005-03-24",
+          "end_date": "2005-04-26",
+          "year": 2005,
+          "note": "Wikipedia: infobox first_aired = March 24, 2005; last_aired = April 26, 2005; num_episodes = 6 | The first season of the American television comedy The Office premiered in the United States on NBC on March 24, 2005, concluded on April 26, 2005, and consists of six episodes. The Office is an American adaptation of the British TV series, and is presented in a mockumentary format, portraying t"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 22,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2005
+          },
+          "end": {
+            "y": 2006
+          },
+          "label": "Autumn 2005 to May 2006",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2005 - September: Ryan accidentally sets a cheese pita on fire in the kitchen [The Fire]; 2006 - May: Jim and Pam share a kiss ... Jim is offered and accepts a promotion at the Stamford branch [Casino Night]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 2\" runs from the 8th Dundies (2005) to May 2006. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2005-09-20",
+          "end_date": "2006-05-11",
+          "year": 2005,
+          "note": "Wikipedia: infobox first_aired = September 20, 2005; last_aired = May 11, 2006; num_episodes = 22 | The second season of the American situation comedy television series, The Office, premiered in the United States on NBC on September 20, 2005, and ended on May 11, 2006. The season had 22 episodes, including its first 40-minute \"super-sized\" episode. The Office is an American adaptation of the"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2006
+          },
+          "end": {
+            "y": 2007
+          },
+          "label": "Summer 2006 to May 2007",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2006 - Summer: Pam calls off her wedding with Roy. Jim transfers to Stamford [Gay Witch Hunt]; 2007 - May: David Wallace recruits Michael for Jan's job [Beach Games]; Jim and Pam begin dating secretly [The Job]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 3\" runs from Summer 2006 to May 2007. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2006-09-21",
+          "end_date": "2007-05-17",
+          "year": 2006,
+          "note": "Wikipedia: infobox first_aired = September 21, 2006; last_aired = May 17, 2007; num_episodes = 25 | The third season of the American sitcom The Office premiered in the United States on NBC on September 21, 2006, and concluded on May 17, 2007. The season had a total of 25 half-hours of material, divided into 16 half-hour episodes, five 40-minute \"super-sized\" episodes, and two one-hour episode"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s4",
+        "label": "Season 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 19,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2007
+          },
+          "end": {
+            "y": 2008
+          },
+          "label": "September 2007 to spring 2008",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2007 - September: Jim and Pam go public with their relationship [Dunder Mifflin Infinity]; 2008 - April: Dunder Mifflin Infinity is in trouble [Night Out]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 4\" runs from September 2007 to April 2008. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-09-27",
+          "end_date": "2008-05-15",
+          "year": 2007,
+          "note": "Wikipedia: infobox first_aired = September 27, 2007; last_aired = May 15, 2008; num_episodes = 19 | The fourth season of the American television comedy The Office premiered in the United States on NBC on September 27, 2007, and concluded on May 15, 2008. The season consisted of 9 half-hour episodes, and 5 hour-long episodes to comprise the 19 total episodes of material created. The Office is"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s5",
+        "label": "Season 5",
+        "season": 5,
+        "episode_range": null,
+        "episode_count": 28,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2008
+          },
+          "end": {
+            "y": 2009
+          },
+          "label": "Summer 2008 to summer 2009",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2008 - July: Pam leaves for art school ... August: Jim proposes to Pam [Weight Loss]; 2009 - May: Pam finds out she is pregnant after a volleyball injury at the company picnic [Company Picnic]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 5\" runs from May 2008 to summer 2009. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2008-09-25",
+          "end_date": "2009-05-14",
+          "year": 2008,
+          "note": "Wikipedia: infobox first_aired = September 25, 2008; last_aired = May 14, 2009; num_episodes = 28 | The fifth season of the American television comedy The Office premiered in the United States in the 2008–2009 television season on NBC on September 25, 2008 and concluded on May 14, 2009. The fifth season consisted of 28 half-hours of material, divided into 24 half-hour episodes and two hour-lo"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "5"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s6",
+        "label": "Season 6",
+        "season": 6,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2009
+          },
+          "end": {
+            "y": 2010
+          },
+          "label": "September 2009 to spring 2010",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2009 - September: Most of the Scranton office discovers that Pam is pregnant [Gossip]; 2010 - March: Pam gives birth to Cecelia Halpert and goes on maternity leave [The Delivery]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 6\" runs from September 2009 to April 2010. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-09-17",
+          "end_date": "2010-05-20",
+          "year": 2009,
+          "note": "Wikipedia: infobox first_aired = September 17, 2009; last_aired = May 20, 2010; num_episodes = 26 | The sixth season of the American television comedy The Office premiered in the United States on NBC on September 17, 2009, and concluded on May 20, 2010. The season consisted of 22 half-hour episodes, and 2 hour-long episodes to comprise the 26 total episodes of material created. The Office is"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "6"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s7",
+        "label": "Season 7",
+        "season": 7,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2010
+          },
+          "end": {
+            "y": 2011
+          },
+          "label": "Summer 2010 to spring 2011",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2010 - Summer: Michael hires his nephew [Nepotism]; 2011 - February: Michael Scott becomes engaged to Holly Flax and moves to Boulder, Colorado [Goodbye, Michael]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 7\" runs from Summer 2010 to spring 2011. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-09-23",
+          "end_date": "2011-05-19",
+          "year": 2010,
+          "note": "Wikipedia: infobox first_aired = September 23, 2010; last_aired = May 19, 2011; num_episodes = 26 | The seventh season of the American television comedy The Office premiered on September 23, 2010, and concluded on May 19, 2011, on NBC. The season consisted of 26 half-hours of material, divided into 22 half-hour episodes and two hour-long episodes. The seventh season aired on Thursdays at 9:00"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "7"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s8",
+        "label": "Season 8",
+        "season": 8,
+        "episode_range": null,
+        "episode_count": 24,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2011
+          },
+          "end": {
+            "y": 2012
+          },
+          "label": "August 2011 to spring 2012",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2011 - August: The warehouse crew of the Scranton Branch win the lottery and quit [Lotto]; 2012 - Spring: Robert California accidentally closes the Binghamton branch [Turf War]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 8\" runs from August 2011 to spring 2012. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-09-22",
+          "end_date": "2012-05-10",
+          "year": 2011,
+          "note": "Wikipedia: infobox first_aired = September 22, 2011; last_aired = May 10, 2012; num_episodes = 24 | The eighth season of the American television comedy The Office commenced airing on NBC in the United States on September 22, 2011, and concluded on May 10, 2012, consisting of 24 episodes. The series is an American adaptation of the British comedy series of the same name, and is presented in a"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "8"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-office-us-s9",
+        "label": "Season 9",
+        "season": 9,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2012
+          },
+          "end": {
+            "y": 2013
+          },
+          "label": "Summer 2012 to May 2013",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "2012 - Summer: Kelly Kapoor quits and moves to Ohio, Ryan follows her [New Guys]; 2013 - May: ... The documentary crew conclude their 8-year filming period with Dunder Mifflin and premieres The Office: An American Workplace on PBS [A.A.R.M.]. The Office Wiki (Timeline of The Office, a fan wiki). Derived from the dated entries under each season heading (episode names in square brackets are the wiki's own citations); quotes are lightly trimmed. Wiki timeline section \"Season 9\" runs from Summer 2012 to May 2013; the same page also lists Dwight and Angela marrying on June 14, 2014, after the season. Year(s) are the wiki's, not a statement in the show or on Wikipedia.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-09-20",
+          "end_date": "2013-05-16",
+          "year": 2012,
+          "note": "Wikipedia: infobox first_aired = September 20, 2012; last_aired = May 16, 2013; num_episodes = 25 | The ninth and final season of the American television comedy The Office premiered on NBC on September 20, 2012, and concluded on May 16, 2013, consisting of 25 episodes. The Office is an American adaptation of the British comedy series, and is presented in a mockumentary format, portraying the"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "9"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+          "https://theoffice.fandom.com/wiki/Timeline_of_The_Office?oldid=125435"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "the-office-uk",
+        "kind": "adapts",
+        "note": "American adaptation of the BBC series; separate continuity"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "the-paper",
+    "title": "The Paper",
+    "sort_title": "Paper",
+    "type": "series",
+    "universe": "the-office",
+    "continuity": "office-us",
+    "studio_brand": "deedle-dee-productions",
+    "label": null,
+    "platform_or_network": "peacock",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Paper (2025 TV series)",
+      "wikidata": "Q125893974",
+      "tmdb": "253941",
+      "imdb": "tt32159809"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Paper_(2025_TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=The_Paper_%282025_TV_series%29&oldid=1388232578"
+    ],
+    "notes": "Whether all episodes of a season dropped on one day is not stated beyond the episode table; release_end repeats the premiere date for that reason.",
+    "units": [
+      {
+        "id": "the-paper-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After 2019 (Toledo Truth Teller)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia (The Paper, S1 E1 summary): \"Dunder Mifflin has gone out of business and its trademark was sold in 2019 to Enervate\". The Office Wiki timeline likewise has \"Dunder Mifflin is purchased in 2019 by the Toledo, Ohio based Enervate corporation\". No year is given for the show itself, so it stays relative (after 2019).",
+          "order_index": 100,
+          "relative_to": {
+            "after": "the-office-us-s9",
+            "before": "the-paper-s2"
+          }
+        },
+        "release": {
+          "date": "2025-09-04",
+          "end_date": "2025-09-04",
+          "year": 2025,
+          "note": "Wikipedia: Series overview: released1 = September 4, 2025; episodes1 = 10 | \"premiered on Peacock on September 4, 2025, with its ten-episode first season\" (the episode table lists every episode at this date)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Paper_(2025_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=The_Paper_%282025_TV_series%29&oldid=1388232578"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-paper-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year found; follows season 1.",
+          "order_index": 110,
+          "relative_to": {
+            "after": "the-paper-s1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2026-09-09",
+          "end_date": "2026-09-09",
+          "year": 2026,
+          "note": "Wikipedia: Series overview: released2 = September 9, 2026; episodes2 = 10 | \"the series was renewed for a second season which premiered on September 9, 2026\" (the episode table lists every episode at this date)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Paper_(2025_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=The_Paper_%282025_TV_series%29&oldid=1388232578"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "the-office-us",
+        "kind": "spinoff",
+        "note": "\"a follow-up to and spin-off of the American mockumentary series The Office\"; Oscar Martinez and Bob Vance reprise their roles"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

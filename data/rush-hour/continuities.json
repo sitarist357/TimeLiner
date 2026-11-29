@@ -1,0 +1,65 @@
+[
+  {
+    "id": "rh-films",
+    "universe": "rush-hour",
+    "name": "Rush Hour (films)",
+    "short_name": "Rush Hour",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The three New Line Cinema films with Jackie Chan and Chris Tucker. Wikipedia: \"Rush Hour 3 is \"the third installment in the Rush Hour franchise and the sequel to Rush Hour 2 (2001).\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Rush_Hour_3&oldid=1384464252",
+      "https://en.wikipedia.org/w/index.php?title=Rush_Hour_(1998_film)&oldid=1387999398"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "rh-tv",
+    "universe": "rush-hour",
+    "name": "Rush Hour (2016 TV series)",
+    "short_name": "Rush Hour",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The CBS series, \"based on the film of the same name\" with new leads (Jon Foo and Justin Hires). Separate continuity per the brief. Wikipedia: \"Rush Hour (TV) \"is an American police procedural comedy-drama television series ... that is based on the film of the same name.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Rush_Hour_(American_TV_series)&oldid=1388374767"
+    ],
+    "notes": ""
+  }
+]

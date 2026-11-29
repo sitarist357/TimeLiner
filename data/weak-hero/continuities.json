@@ -1,0 +1,67 @@
+[
+  {
+    "id": "wh-webtoon",
+    "universe": "weak-hero",
+    "name": "Weak Hero (webtoon)",
+    "short_name": "Weak Hero",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Seopass and Kim Jin-seok (Razen)'s webtoon on Naver Webtoon (2018-2023). Wikipedia: \"[Wikipedia] It is based on the Naver webtoon Weak Hero by Seopass and Kim Jin-seok (Razen), which was published in 2018.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673",
+      "https://comic.naver.com/webtoon/list?titleId=710751"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "wh-series",
+    "universe": "weak-hero",
+    "name": "Weak Hero (Class 1 and Class 2 TV series)",
+    "short_name": "Weak Hero",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The live-action series Weak Hero Class 1 (Wavve) and Class 2 (Netflix). Wikipedia: \"[Wikipedia] The first season was released on Wavve on November 18, 2022. The second season was released on Netflix on April 25, 2025 as a Netflix Original.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
+    ],
+    "notes": ""
+  }
+]

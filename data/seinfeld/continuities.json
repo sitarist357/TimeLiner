@@ -1,0 +1,33 @@
+[
+  {
+    "id": "seinfeld-main",
+    "universe": "seinfeld",
+    "name": "Seinfeld",
+    "short_name": "Seinfeld",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The NBC sitcom, nine seasons. Wikipedia: \"Seinfeld is set mostly in and around the titular character's apartment in Manhattan's Upper West Side in New York City.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Seinfeld&oldid=1388114787"
+    ],
+    "notes": ""
+  }
+]

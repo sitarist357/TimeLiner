@@ -1,0 +1,35 @@
+[
+  {
+    "id": "underworld-main",
+    "universe": "underworld",
+    "name": "Underworld (film series, incl. Endless War)",
+    "short_name": "Underworld",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The five live-action films and the animated anthology Endless War, one mythology. Wikipedia: \"Endless War article: \"takes place during different periods of history to highlight new events within the Underworld mythology\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Underworld_(film_series)&oldid=1387315796",
+      "https://en.wikipedia.org/w/index.php?title=Underworld_(2003_film)&oldid=1387288863",
+      "https://en.wikipedia.org/w/index.php?title=Underworld%3A_Endless_War&oldid=1371321414"
+    ],
+    "notes": ""
+  }
+]

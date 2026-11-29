@@ -1,0 +1,36 @@
+[
+  {
+    "id": "hl-main",
+    "universe": "half-life",
+    "name": "Half-Life and Portal",
+    "short_name": "Half-Life and Portal",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Half-Life, its three expansions, Half-Life 2 with Episodes One and Two, Alyx, and the Portal games. Wikipedia: \"[Wikipedia, Half-Life (series)] Also set in the same universe as Half-Life is the Portal series; the first game was released in 2007 followed by a sequel in 2011. [Portal] Portal takes place in the Half-Life universe. [Blue Shift] Blue Shift is set in the same location and time frame as that of Half-Life. [Decay] Decay is set in the same location and timeframe as Half-Life.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Half-Life_(series)&oldid=1386388391",
+      "https://en.wikipedia.org/w/index.php?title=Portal_(video_game)&oldid=1386319381",
+      "https://en.wikipedia.org/w/index.php?title=Half-Life:_Blue_Shift&oldid=1379071112",
+      "https://en.wikipedia.org/w/index.php?title=Half-Life:_Decay&oldid=1319105343"
+    ],
+    "notes": ""
+  }
+]

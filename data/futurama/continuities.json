@@ -1,0 +1,34 @@
+[
+  {
+    "id": "fut-main",
+    "universe": "futurama",
+    "name": "Futurama (series and films)",
+    "short_name": "Futurama",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Fox, Comedy Central and Hulu seasons and the four direct-to-DVD films, one continuity. Wikipedia: \"The series follows Philip J. Fry, a young man who is cryogenically preserved for 1,000 years and revived on December 31, 2999. [Futurama, lead] Starting in 2007, 20th Century Fox Television released four straight-to-DVD Futurama films. These films were subsequently reconfigured into four episodes each and were broadcast ... as a fifth season.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Futurama&oldid=1388538049",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Futurama_episodes&oldid=1386659275"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "insidious-main",
+    "universe": "insidious",
+    "name": "Insidious (films 1-5)",
+    "short_name": "Insidious",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "One continuity: all five films share the Lambert and Rainier story, and the franchise article gives their order. Out of the Further (2026) is outside the brief. Wikipedia: \"Insidious: The Last Key is the fourth film in the series while chronologically taking place between the third and first installments.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Insidious_%28film_series%29&oldid=1387260001"
+    ],
+    "notes": ""
+  }
+]

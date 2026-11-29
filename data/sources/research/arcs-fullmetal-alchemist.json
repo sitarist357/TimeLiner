@@ -1,0 +1,713 @@
+{
+  "universe": "fullmetal-alchemist",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "first-arc",
+          "label": "First Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "scar-arc",
+          "label": "Scar Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "laboratory-5-arc",
+          "label": "Laboratory 5 Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "winrys-arrival-arc",
+          "label": "Winry's Arrival Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "rush-valley-arc",
+          "label": "Rush Valley Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "dublith-arc",
+          "label": "Dublith Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "ling-arc",
+          "label": "Ling Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "revelations-arc",
+          "label": "Revelations Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "scar-returns-arc",
+          "label": "Scar Returns Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "envy-arc",
+          "label": "Envy Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "ishval-arc",
+          "label": "Ishval Arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "briggs-arc",
+          "label": "Briggs Arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "the-promised-day-arc",
+          "label": "The Promised Day Arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "lior-arc-2003",
+          "label": "Lior Arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "flashback-arc-2003",
+          "label": "Flashback Arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "search-for-the-stone-arc-2003",
+          "label": "Search for the Stone Arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "marcoh-arc-2003",
+          "label": "Marcoh Arc",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "laboratory-5-arc-2003",
+          "label": "Laboratory 5 Arc (2003 anime)",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "recovery-arc-2003",
+          "label": "Recovery Arc",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "teacher-arc-2003",
+          "label": "Teacher Arc",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "wrath-greed-arc-2003",
+          "label": "Wrath-Greed Arc",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "separation-arc-2003",
+          "label": "Separation Arc",
+          "order": 22,
+          "parent": null
+        },
+        {
+          "id": "unlikely-allies-arc-2003",
+          "label": "Unlikely Allies Arc",
+          "order": 23,
+          "parent": null
+        },
+        {
+          "id": "final-struggle-arc-2003",
+          "label": "Final Struggle Arc",
+          "order": 24,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "fma-manga": [
+      "arc"
+    ],
+    "fma-2003": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "fma-manga": [
+      {
+        "label": "First Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "first-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Scar Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 6,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "scar-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Laboratory 5 Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "laboratory-5-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Winry's Arrival Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 14,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "winrys-arrival-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Rush Valley Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 17,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "rush-valley-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Dublith Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 20,
+          "to": 31
+        },
+        "groupings": {
+          "arc": "dublith-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Ling Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 32,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "ling-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Revelations Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 40,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "revelations-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Scar Returns Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 45,
+          "to": 48
+        },
+        "groupings": {
+          "arc": "scar-returns-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Envy Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 49,
+          "to": 56
+        },
+        "groupings": {
+          "arc": "envy-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Ishval Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 57,
+          "to": 62
+        },
+        "groupings": {
+          "arc": "ishval-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Briggs Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 63,
+          "to": 83
+        },
+        "groupings": {
+          "arc": "briggs-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "The Promised Day Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 84,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "the-promised-day-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      }
+    ],
+    "fma-brotherhood": [
+      {
+        "label": "Brotherhood episode 1 (pilot)",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 1
+        },
+        "groupings": {
+          "arc": "first-arc"
+        },
+        "filler": true,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": "FMA Wiki Story Arcs/Manga lists Brotherhood episode 1 as (non-canon) and the Brotherhood section says its only fully filler episode is the pilot, before the events of Reole."
+      },
+      {
+        "label": "First Arc",
+        "range": {
+          "kind": "episode",
+          "from": 2,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "first-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Scar Arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "scar-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Laboratory 5 Arc",
+        "range": {
+          "kind": "episode",
+          "from": 7,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "laboratory-5-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": "Episode 9 is listed under both Laboratory 5 and Winry's Arrival; given to the earlier arc."
+      },
+      {
+        "label": "Winry's Arrival Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "winrys-arrival-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Rush Valley Arc",
+        "range": {
+          "kind": "episode",
+          "from": 11,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "rush-valley-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Dublith Arc",
+        "range": {
+          "kind": "episode",
+          "from": 12,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "dublith-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Ling Arc",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "ling-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "Revelations Arc",
+        "range": {
+          "kind": "episode",
+          "from": 20,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "revelations-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": "Episode 19 is listed under both Ling and Revelations; given to the earlier arc (Ling)."
+      },
+      {
+        "label": "Scar Returns Arc",
+        "range": {
+          "kind": "episode",
+          "from": 21,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "scar-returns-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": "Episode 22 is listed under both Scar Returns and Ishval; given to Scar Returns."
+      },
+      {
+        "label": "Envy Arc",
+        "range": {
+          "kind": "episode",
+          "from": 24,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "envy-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": "Episode 29 is listed under both Envy and Ishval; given to Envy."
+      },
+      {
+        "label": "Ishval Arc",
+        "range": {
+          "kind": "episode",
+          "from": 30,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "ishval-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": "The wiki lists Ishval as episodes 22, 29 and 30; 22 and 29 are given to the earlier arcs, so only episode 30 remains."
+      },
+      {
+        "label": "Briggs Arc",
+        "range": {
+          "kind": "episode",
+          "from": 31,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "briggs-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      },
+      {
+        "label": "The Promised Day Arc",
+        "range": {
+          "kind": "episode",
+          "from": 46,
+          "to": 64
+        },
+        "groupings": {
+          "arc": "the-promised-day-arc"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/Manga?oldid=78256",
+        "note": ""
+      }
+    ],
+    "fma-2003-anime": [
+      {
+        "label": "Lior Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "lior-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Flashback Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "flashback-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Search for the Stone Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "search-for-the-stone-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Marcoh Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "marcoh-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Laboratory 5 Arc (2003 anime)",
+        "range": {
+          "kind": "episode",
+          "from": 18,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "laboratory-5-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Recovery Arc",
+        "range": {
+          "kind": "episode",
+          "from": 23,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "recovery-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Teacher Arc",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 28
+        },
+        "groupings": {
+          "arc": "teacher-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Wrath-Greed Arc",
+        "range": {
+          "kind": "episode",
+          "from": 29,
+          "to": 34
+        },
+        "groupings": {
+          "arc": "wrath-greed-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Separation Arc",
+        "range": {
+          "kind": "episode",
+          "from": 35,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "separation-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Unlikely Allies Arc",
+        "range": {
+          "kind": "episode",
+          "from": 42,
+          "to": 47
+        },
+        "groupings": {
+          "arc": "unlikely-allies-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      },
+      {
+        "label": "Final Struggle Arc",
+        "range": {
+          "kind": "episode",
+          "from": 48,
+          "to": 51
+        },
+        "groupings": {
+          "arc": "final-struggle-arc-2003"
+        },
+        "filler": false,
+        "source_url": "https://fma.fandom.com/wiki/Story_Arcs/2003_Anime?oldid=78282",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "fma-conqueror-of-shamballa": "The FMA Wiki Story Arcs/2003 Anime page lists 'Shamballa' as the film itself; the film is a single unit and is not segmented.",
+    "fma-sacred-star-of-milos": "Single film; the FMA Wiki places it around Brotherhood episode 20 (Wikipedia: 21) but gives no arc for it.",
+    "fma-live-action": "Live-action films: no arc data; the wikis do not map them to arcs.",
+    "filler 2003": "The 2003 anime's arcs page is a work in progress and flags no filler; no 2003 segment is marked filler even though the series is mostly original."
+  },
+  "summary": "Arc names and ranges come from the FMA Wiki: Story Arcs/Manga (13 arcs, chapters 1-108 covering the whole manga, plus Brotherhood episodes 1-64) and Story Arcs/2003 Anime (11 arcs over episodes 1-51; its page says the arcs are a work in progress with placeholder names). The wiki states the arc names are unofficial ('Fullmetal Alchemist has never been given official Story Arcs'), so there is no saga/part scheme. The wiki lists some Brotherhood episodes under two arcs (9, 19, 22, 29) and Ishval as episodes 22, 29, 30; to make non-overlapping segments each shared episode is given to the earlier arc, which leaves Ishval as episode 30 only. Brotherhood episode 1 is split out as filler because the wiki marks it non-canon; the 2003 anime has no filler flags on its arcs page. Segment totals check: Brotherhood 1-64 (64 episodes), 2003 anime 1-51 (51 episodes), manga 1-108. The 2003 'Laboratory 5' arc is labelled '(2003 anime)' to tell it from the manga arc of the same name."
+}

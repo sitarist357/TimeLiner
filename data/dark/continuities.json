@@ -1,0 +1,33 @@
+[
+  {
+    "id": "dark-main",
+    "universe": "dark",
+    "name": "Dark",
+    "short_name": "Dark",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Netflix series including its parallel world tethered to the first, all in one continuity as the show presents it. Wikipedia: \"The third season follows the four families across time in the wake of the apocalypse in 2020. It introduces a parallel world tethered to the first.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dark_(TV_series)&oldid=1386789048"
+    ],
+    "notes": ""
+  }
+]

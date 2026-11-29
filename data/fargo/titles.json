@@ -1,0 +1,333 @@
+[
+  {
+    "id": "fargo-1996",
+    "title": "Fargo",
+    "sort_title": null,
+    "type": "film",
+    "universe": "fargo",
+    "continuity": "fargo-main",
+    "studio_brand": "working-title-films",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Fargo (1996 film)",
+      "wikidata": "Q222720",
+      "tmdb": "275",
+      "imdb": "tt0116282"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+      "https://en.wikipedia.org/w/index.php?title=Fargo_(1996_film)&oldid=1388358247"
+    ],
+    "notes": "Infobox studio: Working Title Films; runtime 98 minutes.",
+    "units": [
+      {
+        "id": "fargo-1996",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 98,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1987
+          },
+          "end": {
+            "y": 1987
+          },
+          "label": "1987",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia (Fargo 1996): opening card \"The events depicted in this film took place in Minnesota in 1987.\" Season 1 episode 2: \"In 1987, the Milos family car runs out of gas along a deserted highway in winter ... he finds a satchel filled with money buried in the snow.\" The 'true story' card is a fiction device; the year is what the film states and what the series echoes.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1996-03-08",
+          "end_date": null,
+          "year": 1996,
+          "note": "Wikipedia: released = March 8, 1996 (United States); May 31, 1996 (United Kingdom) (infobox); \"Released theatrically in the United States on March 8, 1996\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fargo_(1996_film)",
+          "https://en.wikipedia.org/w/index.php?title=Fargo_(1996_film)&oldid=1388358247"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "fargo-tv",
+    "title": "Fargo",
+    "sort_title": null,
+    "type": "series",
+    "universe": "fargo",
+    "continuity": "fargo-main",
+    "studio_brand": "fx-productions",
+    "label": null,
+    "platform_or_network": "fx",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Fargo (TV series)",
+      "wikidata": "Q15931555",
+      "tmdb": "60622",
+      "imdb": "tt2802850"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1387209818",
+      "https://en.wikipedia.org/w/index.php?title=Fargo_season_3&oldid=1371400370"
+    ],
+    "notes": "Infobox: 5 seasons, 51 episodes, first aired 2014-04-15. Season 4 has 11 episodes, the others 10. No sixth season appears in the sources read.",
+    "units": [
+      {
+        "id": "fargo-tv-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2006
+          },
+          "end": {
+            "y": 2007
+          },
+          "label": "January 2006 - February 2007",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia (Fargo TV series): \"The first season, set primarily in Minnesota and North Dakota from January 2006 to February 2007\" Episode 2 also shows 1987 (the film's buried money).",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-04-15",
+          "end_date": "2014-06-17",
+          "year": 2014,
+          "note": "Wikipedia: April 15, 2014 first_aired; June 17, 2014 last_aired; num_episodes = 10 (infobox of Fargo season 1)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1387209818"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fargo-tv-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1979
+          },
+          "end": {
+            "y": 1979
+          },
+          "label": "March 1979",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"The second season, set in Minnesota, North Dakota, and South Dakota in March 1979\"",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-10-12",
+          "end_date": "2015-12-14",
+          "year": 2015,
+          "note": "Wikipedia: October 12, 2015 first_aired; December 14, 2015 last_aired; num_episodes = 10 (infobox of Fargo season 2)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1387209818"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fargo-tv-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2010
+          },
+          "end": {
+            "y": 2010
+          },
+          "label": "December 2010",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia (season 3, episode 1): \"In December 2010, St. Cloud, Minnesota, parking lot realtor Emmit Stussy denies his estranged parole officer brother Ray's request for a loan\" Flashbacks (East Berlin 1988, Los Angeles 1975) are not placed; how far past December 2010 the season runs was not checked.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-04-19",
+          "end_date": "2017-06-21",
+          "year": 2017,
+          "note": "Wikipedia: April 19, 2017 first_aired; June 21, 2017 last_aired; num_episodes = 10 (infobox of Fargo season 3)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fargo_season_3&oldid=1371400370"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fargo-tv-s4",
+        "label": "Season 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 11,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1950
+          },
+          "end": {
+            "y": 1951
+          },
+          "label": "1950 - 1951",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia: \"The fourth season, set primarily in Kansas City, Missouri from 1950 to 1951\" Opens with 1920 and 1934 prologue scenes.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-09-27",
+          "end_date": "2020-11-29",
+          "year": 2020,
+          "note": "Wikipedia: September 27, 2020 first_aired; November 29, 2020 last_aired; num_episodes = 11 (infobox of Fargo season 4)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1387209818"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "fargo-tv-s5",
+        "label": "Season 5",
+        "season": 5,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2019
+          },
+          "end": {
+            "y": 2019
+          },
+          "label": "Late 2019",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"The fifth season, set primarily in Minnesota and North Dakota in late 2019\"; episode 1: \"In 2019, Scandia housewife Dorothy 'Dot' Lyon\"",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-11-21",
+          "end_date": "2024-01-16",
+          "year": 2023,
+          "note": "Wikipedia: November 21, 2023 first_aired; January 16, 2024 last_aired; num_episodes = 10 (infobox of Fargo season 5)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "5"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Fargo_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1387209818"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "fargo-1996",
+        "kind": "references",
+        "note": "same continuity; season 1 reuses the film's buried ransom money"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

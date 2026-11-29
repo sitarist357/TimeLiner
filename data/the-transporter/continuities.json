@@ -1,0 +1,98 @@
+[
+  {
+    "id": "transporter-films",
+    "universe": "the-transporter",
+    "name": "Transporter films (2002-2008)",
+    "short_name": "Transporter films",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Original trilogy: The Transporter, Transporter 2, Transporter 3 (Jason Statham as Frank Martin). Wikipedia: \"the final installment of the original trilogy\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Transporter_3&oldid=1387554182",
+      "https://en.wikipedia.org/w/index.php?title=Transporter_(franchise)&oldid=1386769486"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "transporter-reboot",
+    "universe": "the-transporter",
+    "name": "Transporter reboot (The Transporter Refueled)",
+    "short_name": "Transporter reboot",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Reboot with Ed Skrein; no returning cast from the first three films. Wikipedia: \"It serves as a reboot and the fourth installment in the Transporter film series.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Transporter_Refueled&oldid=1387314372",
+      "https://en.wikipedia.org/w/index.php?title=Transporter_(franchise)&oldid=1386769486"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "transporter-tv",
+    "universe": "the-transporter",
+    "name": "Transporter: The Series (TV)",
+    "short_name": "Transporter: The Series",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Spinoff TV series with Chris Vance as Frank Martin. Kept separate: the sources call it a spinoff and state no canon link to the films. Wikipedia: \"Transporter: The Series ... is an action-thriller television series, a spinoff of the Transporter film series\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Transporter:_The_Series&oldid=1387315385",
+      "https://en.wikipedia.org/w/index.php?title=Transporter_(franchise)&oldid=1386769486"
+    ],
+    "notes": ""
+  }
+]

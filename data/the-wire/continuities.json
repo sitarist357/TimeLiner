@@ -1,0 +1,33 @@
+[
+  {
+    "id": "the-wire",
+    "universe": "the-wire",
+    "name": "The Wire",
+    "short_name": "The Wire",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The five seasons of the HBO series, set in Baltimore. Wikipedia: \"[The Wire Wiki, Timeline] \"Although there are minor contradictions or inaccuracies, there is a fairly accurate timeline that can be deduced from The Wire.\" Single series, no spin-offs, films or alternate versions.\"",
+    "source_urls": [
+      "https://thewire.fandom.com/wiki/Timeline?oldid=16830"
+    ],
+    "notes": ""
+  }
+]

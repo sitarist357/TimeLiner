@@ -1,0 +1,34 @@
+[
+  {
+    "id": "friends-main",
+    "universe": "friends",
+    "name": "Friends and Joey",
+    "short_name": "Friends and Joey",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The NBC sitcom Friends and its spin-off sequel Joey. Wikipedia: \"[Joey] It is a spin-off sequel to Friends, with Matt LeBlanc reprising his role as Joey Tribbiani. … The series roughly picks up where Friends left off, with Joey at the beginning of the show making a move from New York to Los Angeles.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Joey_%28TV_series%29&oldid=1387907668",
+      "https://en.wikipedia.org/w/index.php?title=Friends&oldid=1387967495"
+    ],
+    "notes": ""
+  }
+]

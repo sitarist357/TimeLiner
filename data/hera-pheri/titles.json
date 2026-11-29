@@ -1,0 +1,148 @@
+[
+  {
+    "id": "hera-pheri",
+    "title": "Hera Pheri",
+    "sort_title": null,
+    "type": "film",
+    "universe": "hera-pheri",
+    "continuity": "hera-pheri-main",
+    "studio_brand": "eros",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Hera Pheri (2000 film)",
+      "wikidata": "Q5732486",
+      "tmdb": "21614",
+      "imdb": "tt0242519"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)"
+    ],
+    "notes": "Remake of the 1989 Malayalam film Ramji Rao Speaking (per article). Studio field is not sourced in this article; left as the producer named in the article (A. G. Nadiadwala).",
+    "units": [
+      {
+        "id": "hera-pheri",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 145,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "undated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year is stated in the article; left undated (relative order only).",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2000-03-31",
+          "end_date": null,
+          "year": 2000,
+          "note": "Wikipedia: \"The film was released on 31 March 2000.\"; infobox March 31, 2000"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Hera_Pheri_(2000_film)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "phir-hera-pheri",
+        "kind": "sequel",
+        "note": "sequel, Phir Hera Pheri (2006)"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "phir-hera-pheri",
+    "title": "Phir Hera Pheri",
+    "sort_title": null,
+    "type": "film",
+    "universe": "hera-pheri",
+    "continuity": "hera-pheri-main",
+    "studio_brand": "a-g-nadiadwala",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Phir Hera Pheri",
+      "wikidata": "Q11816211",
+      "tmdb": "20359",
+      "imdb": "tt0419058"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Phir_Hera_Pheri"
+    ],
+    "notes": "Hera Pheri 3 is listed as TBA with no date (shelved and revived). Not included.",
+    "units": [
+      {
+        "id": "phir-hera-pheri",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 153,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "undated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year is stated in the article; left undated (relative order only).",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2006-06-09",
+          "end_date": null,
+          "year": 2006,
+          "note": "Wikipedia: \"The film released on 9 June 2006\" (Hera Pheri article); infobox June 9, 2006"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Phir_Hera_Pheri"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "hera-pheri",
+        "kind": "sequel",
+        "note": "sequel to Hera Pheri (2000)"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

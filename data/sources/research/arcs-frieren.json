@@ -1,0 +1,335 @@
+{
+  "universe": "frieren",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "beyond-journeys-end-arc",
+          "label": "Beyond Journey's End Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "aura-the-guillotine-arc",
+          "label": "Aura the Guillotine Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "travels-to-ausserst-arc",
+          "label": "Travels to Äußerst Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "first-class-mage-exam-arc",
+          "label": "First-Class Mage Exam Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "continued-northern-travels-arc",
+          "label": "Continued Northern Travels Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "divine-revolte-arc",
+          "label": "Divine Revolte Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "the-golden-land-arc",
+          "label": "The Golden Land Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "goddess-monument-arc",
+          "label": "Goddess's Monument Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "imperial-territory-travels-arc",
+          "label": "Imperial Territory Travels Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "foundation-festival-arc",
+          "label": "Foundation Festival Arc",
+          "order": 10,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "frieren-manga": [
+      "arc"
+    ],
+    "frieren-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "frieren-manga": [
+      {
+        "label": "Beyond Journey's End Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "beyond-journeys-end-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Aura the Guillotine Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 14,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "aura-the-guillotine-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Travels to Äußerst Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 24,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "travels-to-ausserst-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "First-Class Mage Exam Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 37,
+          "to": 60
+        },
+        "groupings": {
+          "arc": "first-class-mage-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Continued Northern Travels Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 61,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "continued-northern-travels-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Divine Revolte Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 71,
+          "to": 76
+        },
+        "groupings": {
+          "arc": "divine-revolte-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "The Golden Land Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 77,
+          "to": 104
+        },
+        "groupings": {
+          "arc": "the-golden-land-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Goddess's Monument Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 105,
+          "to": 119
+        },
+        "groupings": {
+          "arc": "goddess-monument-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Imperial Territory Travels Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 120,
+          "to": 125
+        },
+        "groupings": {
+          "arc": "imperial-territory-travels-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Foundation Festival Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 126,
+          "to": null
+        },
+        "groupings": {
+          "arc": "foundation-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": "Still running; the wiki marks the chapter total with \"+\" (22 chapters, 126-147, at this revision)."
+      }
+    ],
+    "frieren-anime-s1": [
+      {
+        "label": "Beyond Journey's End Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "beyond-journeys-end-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": "The wiki lists episode 7 under both the Beyond Journey's End and Aura the Guillotine arcs (its infobox: arc = Beyond Journey's End, arc2 = Aura the Guillotine; manga chapters 13, 14, 15 partially); it is kept with the first so segments do not overlap."
+      },
+      {
+        "label": "Aura the Guillotine Arc",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "aura-the-guillotine-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": "The wiki lists episode 11 under both the Aura the Guillotine and Travels to Äußerst arcs (infobox: arc = Aura the Guillotine, arc2 = Travels to Äußerst; chapters 23, 24); it is kept with the first so segments do not overlap."
+      },
+      {
+        "label": "Travels to Äußerst Arc",
+        "range": {
+          "kind": "episode",
+          "from": 12,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "travels-to-ausserst-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "First-Class Mage Exam Arc",
+        "range": {
+          "kind": "episode",
+          "from": 18,
+          "to": 28
+        },
+        "groupings": {
+          "arc": "first-class-mage-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      }
+    ],
+    "frieren-anime-s2": [
+      {
+        "label": "Continued Northern Travels Arc",
+        "range": {
+          "kind": "episode",
+          "from": 29,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "continued-northern-travels-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "Divine Revolte Arc",
+        "range": {
+          "kind": "episode",
+          "from": 34,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "divine-revolte-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": ""
+      },
+      {
+        "label": "The Golden Land Arc",
+        "range": {
+          "kind": "episode",
+          "from": 37,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "the-golden-land-arc"
+        },
+        "filler": false,
+        "source_url": "https://frieren.fandom.com/wiki/Story_Arcs?oldid=39611",
+        "note": "Season 2 ends partway through this arc (chapters 77-78 are adapted in episodes 37-38); the wiki says the arc is \"Seasons 2 (partially), 3\"."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "not_found": {
+    "saga": "The Frieren Wiki Story Arcs page has no saga or part level above arcs, and says \"All of the following arc names and classifications are unofficial and subject to change.\"",
+    "frieren-anime-s3": "Announced for October 2027 as covering the \"Golden Land\" arc; no episode count or range is published, so no segments.",
+    "frieren-betsutan": "Mini-series set between chapters 1 and 2; not yet published and not assigned to an arc by the wiki.",
+    "First-Class Mage Exam stages": "The wiki splits the arc into First, Second and Final Stage in each chapter/episode infobox, but they share one arc page; kept as one arc.",
+    "filler": "The wiki flags no anime-original arcs or episodes in its arc categories; none flagged."
+  },
+  "summary": "Ten arcs from the Frieren Wiki Story Arcs page (names are unofficial per the wiki). Manga segments are contiguous over chapters 1-147 with the Foundation Festival Arc open-ended. Chapter and episode ranges come from the wiki's arc categories (Category:<arc> chapters / episodes) cross-checked against episode infoboxes. Anime segments use overall episode numbers 1-38: season 1 (28 episodes) ends at the end of the First-Class Mage Exam Arc, season 2 (10 episodes) holds the Continued Northern Travels and Divine Revolte arcs and the start of the Golden Land Arc. Episodes 7 and 11 are listed by the wiki under two arcs each and stay with the earlier one."
+}

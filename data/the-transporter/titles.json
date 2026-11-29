@@ -1,0 +1,429 @@
+[
+  {
+    "id": "the-transporter",
+    "title": "The Transporter",
+    "sort_title": "Transporter",
+    "type": "film",
+    "universe": "the-transporter",
+    "continuity": "transporter-films",
+    "studio_brand": "europacorp",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Transporter (film)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Transporter_(film)"
+    ],
+    "notes": "Studio EuropaCorp taken from the article's distributor line, not re-checked.",
+    "units": [
+      {
+        "id": "the-transporter",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated in the fetched revision; the plot has no dated anchor. Release date is the US date (the LA date is a premiere).",
+          "order_index": 10,
+          "relative_to": {
+            "after": null,
+            "before": "transporter-2"
+          }
+        },
+        "release": {
+          "date": "2002-10-11",
+          "end_date": null,
+          "year": 2002,
+          "note": "Wikipedia: October 2, 2002 (Los Angeles); October 11, 2002 (United States); October 23, 2002 (France)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Transporter_(film)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "transporter-2",
+        "kind": "sequel",
+        "note": "Wikipedia lead: 'It is the sequel to The Transporter (2002)'."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "transporter-2",
+    "title": "Transporter 2",
+    "sort_title": null,
+    "type": "film",
+    "universe": "the-transporter",
+    "continuity": "transporter-films",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Transporter 2",
+      "wikidata": "Q841114",
+      "tmdb": "9335",
+      "imdb": "tt0388482"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Transporter_2"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "transporter-2",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 87,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated; the plot is undated.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "the-transporter",
+            "before": "transporter-3"
+          }
+        },
+        "release": {
+          "date": "2005-08-03",
+          "end_date": null,
+          "year": 2005,
+          "note": "Wikipedia: Transporter 2 was theatrically released in France on August 3, 2005, by EuropaCorp"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Transporter_2"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "transporter-3",
+        "kind": "sequel",
+        "note": "Third installment follows Transporter 2 (2005)."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "transporter-3",
+    "title": "Transporter 3",
+    "sort_title": null,
+    "type": "film",
+    "universe": "the-transporter",
+    "continuity": "transporter-films",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Transporter 3",
+      "wikidata": "Q815550",
+      "tmdb": "13387",
+      "imdb": "tt1129442"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Transporter_3"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "transporter-3",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 104,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated; the plot is undated.",
+          "order_index": 30,
+          "relative_to": {
+            "after": "transporter-2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2008-11-26",
+          "end_date": null,
+          "year": 2008,
+          "note": "Wikipedia: November 26, 2008"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Transporter_3"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "the-transporter-refueled",
+        "kind": "reboot-of",
+        "note": "The Refueled reboot follows as the fourth film in a new continuity."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "the-transporter-refueled",
+    "title": "The Transporter Refueled",
+    "sort_title": "Transporter Refueled",
+    "type": "film",
+    "universe": "the-transporter",
+    "continuity": "transporter-reboot",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Transporter Refueled",
+      "wikidata": "Q18170549",
+      "tmdb": "287948",
+      "imdb": "tt2938956"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Transporter_Refueled",
+      "https://en.wikipedia.org/w/index.php?title=The_Transporter_Refueled&oldid=1387314372"
+    ],
+    "notes": "Kept as its own continuity (source calls it a reboot with no returning cast).",
+    "units": [
+      {
+        "id": "the-transporter-refueled",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 96,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2010
+          },
+          "end": {
+            "y": 2010
+          },
+          "label": "2010 (1995 prologue; main story 'Fifteen years later')",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "In 1995, Russian criminal mobster Arkady Karasov and his associates Leo Imasov and Yuri took over rival gangs' sex trafficking business at the French Riviera. ... Fifteen years later, Anna arranges to dismantle Karasov's criminal enterprise. Arithmetic: 1995 + 15 = 2010. The 1995 opening is a prologue; the main story is 'Fifteen years later'. No explicit 2010 in the text, so inferred.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-09-09",
+          "end_date": null,
+          "year": 2015,
+          "note": "Wikipedia: September 9, 2015 (France); November 19, 2015 (China)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Transporter_Refueled",
+          "https://en.wikipedia.org/w/index.php?title=The_Transporter_Refueled&oldid=1387314372"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "transporter-3",
+        "kind": "reboot-of",
+        "note": "Wikipedia: 'a reboot and the fourth installment in the Transporter film series'; separate continuity."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "transporter-the-series",
+    "title": "Transporter: The Series",
+    "sort_title": null,
+    "type": "series",
+    "universe": "the-transporter",
+    "continuity": "transporter-tv",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "platform_or_network": "tv",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Transporter: The Series",
+      "wikidata": "Q445816",
+      "tmdb": "39497",
+      "imdb": "tt1885102"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Transporter:_The_Series"
+    ],
+    "notes": "Season episode counts are from article prose, not a full episode-table count.",
+    "units": [
+      {
+        "id": "transporter-the-series-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated. Season 2 is described as 'Now two years later', with no anchor year.",
+          "order_index": 10,
+          "relative_to": {
+            "after": null,
+            "before": "transporter-the-series-s2"
+          }
+        },
+        "release": {
+          "date": "2012-10-11",
+          "end_date": "2013-03-15",
+          "year": 2012,
+          "note": "Wikipedia: The series started airing out-of-order on RTL in Germany on 11 October 2012"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Transporter:_The_Series"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "transporter-the-series-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year stated.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "transporter-the-series-s1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2014-10-05",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia: Season 2 premiered in Canada on The Movie Network and Movie Central on 5 October 2014."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Transporter:_The_Series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "transporter-3",
+        "kind": "spinoff",
+        "note": "Wikipedia: 'a spinoff of the Transporter film series'; Chris Vance replaces Statham."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

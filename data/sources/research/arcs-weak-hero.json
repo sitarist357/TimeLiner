@@ -1,0 +1,192 @@
+{
+  "universe": "weak-hero",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "byuksan-arc",
+          "label": "Byuksan Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "hyeongshin-arc",
+          "label": "Hyeongshin Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "daehyeon-arc",
+          "label": "Daehyeon Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "mok-ha-duo-introduction-arc",
+          "label": "Mok-Ha Duo Introduction Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "jimmy-bae-and-jack-kang-arc",
+          "label": "Jimmy Bae and Jack Kang Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "han-river-battle-arc",
+          "label": "Han River Battle Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "stray-dog-arc",
+          "label": "Stray Dog Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "aftermath-arc",
+          "label": "Aftermath Arc",
+          "order": 8,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "wh-webtoon": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "weak-hero-webtoon-s1": [
+      {
+        "label": "Byuksan Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 26,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "byuksan-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      },
+      {
+        "label": "Hyeongshin Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 60
+        },
+        "groupings": {
+          "arc": "hyeongshin-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      }
+    ],
+    "weak-hero-webtoon-s2": [
+      {
+        "label": "Daehyeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 101,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "daehyeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      }
+    ],
+    "weak-hero-webtoon-s3": [
+      {
+        "label": "Mok-Ha Duo Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 128,
+          "to": 134
+        },
+        "groupings": {
+          "arc": "mok-ha-duo-introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      },
+      {
+        "label": "Jimmy Bae and Jack Kang Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 195,
+          "to": 201
+        },
+        "groupings": {
+          "arc": "jimmy-bae-and-jack-kang-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      },
+      {
+        "label": "Han River Battle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 229,
+          "to": 256
+        },
+        "groupings": {
+          "arc": "han-river-battle-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      },
+      {
+        "label": "Stray Dog Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 257,
+          "to": 263
+        },
+        "groupings": {
+          "arc": "stray-dog-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      },
+      {
+        "label": "Aftermath Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 264,
+          "to": 267
+        },
+        "groupings": {
+          "arc": "aftermath-arc"
+        },
+        "filler": false,
+        "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
+        "note": ""
+      }
+    ]
+  },
+  "not_found": {
+    "Eunjang Arc / Yoosun Arc (chapters 1-25)": "The Weak Hero Wiki lists these as interleaved, overlapping chapter sets (Eunjang 1-19 with gaps, Yoosun 3-25 with gaps), so they cannot be cut into contiguous ranges.",
+    "Ganghak Arc / Big Ben and Gogo Arc (61-100)": "Wiki lists Ganghak as chapters 61-91 plus 100, with Big Ben and Gogo as 92-99; not contiguous.",
+    "Gerard Jin / Wild Goose Chase / Union VS Cheongang / Minsu Gong / Calm Before the Storm / Jailbreak / Eunjang VS Cheongang / Manhunt (135-228)": "Wiki chapter sets overlap or are interleaved; only the cleanly bounded arcs are given. Chapters 135-194 and 202-228 are therefore left without an arc.",
+    "TV series": "The wiki's arcs are for the webtoon only."
+  },
+  "summary": "Only the Weak Hero Wiki arcs with clean, non-overlapping chapter ranges are given (8 of 17 listed): Byuksan 26-37, Hyeongshin 38-60, Daehyeon 101-127, Mok-Ha Duo Introduction 128-134, Jimmy Bae and Jack Kang 195-201, Han River Battle 229-256, Stray Dog 257-263 and Aftermath 264-267. The wiki's other arcs share chapters or are interleaved, so there are gaps in the segments (1-25, 61-100, 135-194, 202-228). Chapter numbers follow the wiki, which matches Naver's numbering (Naver's last chapter, 마지막화, is 267 on the wiki's list). No parent saga scheme is given; the wiki's 'Season' headings are the units' seasons."
+}

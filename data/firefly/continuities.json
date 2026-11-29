@@ -1,0 +1,34 @@
+[
+  {
+    "id": "firefly-main",
+    "universe": "firefly",
+    "name": "Firefly",
+    "short_name": "Firefly",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2002 series and its continuation, the film Serenity. Wikipedia: \"Wikipedia: Serenity \"is a continuation of Whedon's short-lived 2002 Fox television series Firefly, taking place after the events of the final episode\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Serenity_(2005_film)&oldid=1359094278",
+      "https://en.wikipedia.org/w/index.php?title=Firefly_(TV_series)&oldid=1387840652"
+    ],
+    "notes": ""
+  }
+]

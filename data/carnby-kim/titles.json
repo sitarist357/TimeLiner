@@ -1,0 +1,295 @@
+[
+  {
+    "id": "sweet-home-webtoon",
+    "title": "Sweet Home",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "carnby-kim",
+    "continuity": "ck-sweet-home-webtoon",
+    "studio_brand": "kim-carnby",
+    "label": null,
+    "platform_or_network": "naver-webtoon",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sweet Home (webtoon)",
+      "wikidata": "Q103820430",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sweet_Home_(webtoon)",
+      "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(webtoon)&oldid=1384916497"
+    ],
+    "notes": "141 = 140 chapters plus the prologue (Wikipedia); Naver lists 141 rows. Print: Wisdom House, 12 volumes.",
+    "units": [
+      {
+        "id": "sweet-home-webtoon",
+        "label": "Webtoon",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 141,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Relative only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"tries to survive a 'monsterization' apocalypse (goemulhwa) where people turn into monsters that reflect their innermost, most desperate desires.\" No source gives an in-story year. Single unit.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-10-12",
+          "end_date": "2020-07-02",
+          "year": 2017,
+          "note": "Wikipedia: [Wikipedia] \"the webtoon ran for a total of 140 chapters plus 1 prologue from October 12, 2017, to July 2, 2020.\" [Naver Webtoon episode list API, titleId 701081, accessed 2026-11-29] first dated 17.10.12, last 20.07.02, finished = true."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sweet_Home_(webtoon)",
+          "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(webtoon)&oldid=1384916497"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sweet-home-netflix",
+    "title": "Sweet Home (Netflix series)",
+    "sort_title": null,
+    "type": "series",
+    "universe": "carnby-kim",
+    "continuity": "ck-sweet-home-netflix",
+    "studio_brand": "studio-dragon",
+    "label": null,
+    "platform_or_network": "netflix",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sweet Home (TV series)",
+      "wikidata": "Q65266317",
+      "tmdb": "96648",
+      "imdb": "tt11612120"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sweet_Home_(TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(TV_series)&oldid=1386789175"
+    ],
+    "notes": "Infobox: 3 seasons, 26 episodes (10 + 8 + 8). Netflix release, so each season's end date equals its start date in the episode table.",
+    "units": [
+      {
+        "id": "sweet-home-netflix-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 10,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "First outbreak",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] Cha Hyun-su relocates into the run down apartment complex known as Green Home. One night, horrific monsters begin appearing and ravage the city. No in-story year in the article; order is by season. Wikipedia's category list marks the series as set in 2020, but that is a category tag, so it is not used as a year.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-12-18",
+          "end_date": "2020-12-18",
+          "year": 2020,
+          "note": "Wikipedia: [Wikipedia] \"The first season was released on Netflix on December 18, 2020.\" episodes1 = 10; all episodes dated 2020-12-18."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sweet_Home_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(TV_series)&oldid=1386789175"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "sweet-home-netflix-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"The survivors of Green Home venture out into the ruined world beyond its walls.\" Follows season 1; no in-story year.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-12-01",
+          "end_date": "2023-12-01",
+          "year": 2023,
+          "note": "Wikipedia: [Wikipedia] \"The second season was released on December 1, 2023.\" episodes2 = 8."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sweet_Home_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(TV_series)&oldid=1386789175"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "sweet-home-netflix-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After season 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"The survivors continue to face new threats and challenges ...\" Follows season 2; no in-story year.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-07-19",
+          "end_date": "2024-07-19",
+          "year": 2024,
+          "note": "Wikipedia: [Wikipedia] \"The third and final season was released on July 19, 2024.\" episodes3 = 8."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sweet_Home_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(TV_series)&oldid=1386789175"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "sweet-home-webtoon",
+        "kind": "adapts",
+        "note": "based on the Naver webtoon"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "bastard-webtoon",
+    "title": "Bastard",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "carnby-kim",
+    "continuity": "ck-bastard-webtoon",
+    "studio_brand": "kim-carnby",
+    "label": null,
+    "platform_or_network": "naver-webtoon",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(webtoon)&oldid=1384916497"
+    ],
+    "notes": "Korean title 후레자식. English Wikipedia has no article of its own for it. Not linked to Sweet Home by any source beyond the shared writer and artist.",
+    "units": [
+      {
+        "id": "bastard-webtoon",
+        "label": "Webtoon",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 97,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Relative only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] a thriller story about son who lives with his father, a serial killer. No in-story year in any source. Single unit.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-07-05",
+          "end_date": "2016-04-29",
+          "year": 2014,
+          "note": "Wikipedia: [Korean Wikipedia, 후레자식 (웹툰), infobox] 개시 2014년 7월 5일, 종료 2016년 4월 29일, 화수 97화, Saturdays on Naver Webtoon. [English Wikipedia, Sweet Home] \"Bastard (2014-16), a thriller story about son who lives with his father, a serial killer.\" Naver's own episode list is login-restricted (HTTP 401), so the Korean Wikipedia dates could not be checked against it."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Sweet_Home_(webtoon)&oldid=1384916497"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  }
+]

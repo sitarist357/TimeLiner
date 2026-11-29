@@ -1,0 +1,66 @@
+[
+  {
+    "id": "toy-story-main",
+    "universe": "toy-story",
+    "name": "Toy Story (films, Toons shorts and TV specials)",
+    "short_name": "Toy Story",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The theatrical films, the Toy Story Toons shorts and the ABC specials. The sources place the specials in the films' own timeline. Wikipedia: \"Toy Story of Terror! \"It is set after the events of Toy Story 3 and before Toy Story Toons.\" Toy Story That Time Forgot: \"taking place after the events Toy Story Toons and months before the events of Toy Story 4 (2019).\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Toy_Story_%28franchise%29&oldid=1387618277",
+      "https://en.wikipedia.org/w/index.php?title=Toy_Story_of_Terror%21&oldid=1380747078",
+      "https://en.wikipedia.org/w/index.php?title=Toy_Story_That_Time_Forgot&oldid=1380114267"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "toy-story-lightyear",
+    "universe": "toy-story",
+    "name": "Lightyear (in-universe film)",
+    "short_name": "Lightyear",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Lightyear is a film inside the Toy Story world. The source calls it a fiction within a fiction, so it is kept as its own continuity. Wikipedia: \"The concept of a human Buzz Lightyear, who exists in a fictional universe within a fictional universe, was first introduced in the 2000 direct-to-video film Buzz Lightyear of Star Command\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Lightyear_%28film%29&oldid=1387161201"
+    ],
+    "notes": ""
+  }
+]

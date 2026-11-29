@@ -1,0 +1,64 @@
+[
+  {
+    "id": "b10-classic",
+    "universe": "ben-10",
+    "name": "Ben 10 classic continuity (2005–2014)",
+    "short_name": "Ben 10 classic continuity",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original series and its three sequels, one continuity per the Ben 10 article. Wikipedia: \"the classic continuity, including the original series and its sequels – Ben 10 (2005–2008), Ben 10: Alien Force (2008–2010), Ben 10: Ultimate Alien (2010–2012), and Ben 10: Omniverse (2012–2014), and the reboot continuity of Ben 10 (2016–2021)\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Ben_10&oldid=1388607791"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "b10-reboot",
+    "universe": "ben-10",
+    "name": "Ben 10 reboot continuity (2016–2021)",
+    "short_name": "Ben 10 reboot continuity",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2016 reboot, its own continuity per the Ben 10 article. Wikipedia: \"the reboot continuity of Ben 10 (2016–2021)\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Ben_10&oldid=1388607791"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "pushpa-the-rise",
+    "title": "Pushpa: The Rise",
+    "sort_title": null,
+    "type": "film",
+    "universe": "pushpa",
+    "continuity": "pushpa-main",
+    "studio_brand": "mythri-movie-makers",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Pushpa: The Rise",
+      "wikidata": "Q86751411",
+      "tmdb": "690957",
+      "imdb": "tt9389998"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+      "https://en.wikipedia.org/w/index.php?title=Pushpa:_The_Rise&oldid=1388482477"
+    ],
+    "notes": "Series article: the film series is one story; Pushpa 3: The Rampage is listed as TBA and is not included (no date).",
+    "units": [
+      {
+        "id": "pushpa-the-rise",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "late 1990s",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "In the late 1990s, Pushpa Raju, a fiercely proud labourer in the Seshachalam forests, begins working as a red sandalwood cutter Only a decade is given (late 1990s); no exact year is stated, so year is null and the unit is relative.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-12-17",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: December 17, 2021 (infobox released); lead: \"Pushpa: The Rise (2021)\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Pushpa:_The_Rise",
+          "https://en.wikipedia.org/w/index.php?title=Pushpa:_The_Rise&oldid=1388482477"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "pushpa-2-the-rule",
+        "kind": "sequel",
+        "note": "Pushpa 2: The Rule is the second installment"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "pushpa-2-the-rule",
+    "title": "Pushpa 2: The Rule",
+    "sort_title": null,
+    "type": "film",
+    "universe": "pushpa",
+    "continuity": "pushpa-main",
+    "studio_brand": "mythri-movie-makers",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Pushpa 2: The Rule",
+      "wikidata": "Q112083510",
+      "tmdb": "857598",
+      "imdb": "tt16539454"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+    ],
+    "notes": "Pushpa 3: The Rampage (TBA in the series article, no date) is not included.",
+    "units": [
+      {
+        "id": "pushpa-2-the-rule",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "undated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year is stated in the article; left undated (relative order only).",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-12-05",
+          "end_date": null,
+          "year": 2024,
+          "note": "Wikipedia: \"Pushpa 2: The Rule was released worldwide on 5 December 2024\"; infobox December 5, 2024"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "pushpa-the-rise",
+        "kind": "sequel",
+        "note": "A sequel to Pushpa: The Rise (2021)"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

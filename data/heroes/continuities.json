@@ -1,0 +1,34 @@
+[
+  {
+    "id": "heroes-main",
+    "universe": "heroes",
+    "name": "Heroes",
+    "short_name": "Heroes",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The NBC series Heroes (four seasons) and its continuation Heroes Reborn. Wikipedia: \"Wikipedia: Heroes Reborn \"premiered on September 24, 2015, as a continuation of the NBC superhero drama series Heroes.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Heroes_Reborn_(miniseries)&oldid=1387219433",
+      "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1388435290"
+    ],
+    "notes": ""
+  }
+]

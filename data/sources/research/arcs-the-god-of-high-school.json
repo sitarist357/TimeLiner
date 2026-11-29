@@ -1,0 +1,470 @@
+{
+  "universe": "the-god-of-high-school",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Volume",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "part-1",
+          "label": "Volume 1: The Match With Gods",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "part-2",
+          "label": "Volume 2: The National Competition",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "part-3",
+          "label": "Volume 3: Adventures",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "part-4",
+          "label": "Volume 4: World Competition",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "part-5",
+          "label": "Volume 5: Ragnarok",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "part-6",
+          "label": "Volume 6: RE: A BATTLE WITH THE GODS",
+          "order": 6,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "introduction-arc",
+          "label": "Introduction Arc",
+          "order": 1,
+          "parent": "part-1"
+        },
+        {
+          "id": "tournament-preliminaries-arc",
+          "label": "Tournament Preliminaries Arc",
+          "order": 2,
+          "parent": "part-1"
+        },
+        {
+          "id": "nationals-arc",
+          "label": "Nationals Arc",
+          "order": 3,
+          "parent": "part-2"
+        },
+        {
+          "id": "gods-arrival-arc",
+          "label": "Gods Arrival Arc",
+          "order": 4,
+          "parent": "part-2"
+        },
+        {
+          "id": "jin-taejin-arc",
+          "label": "Jin Taejin Arc",
+          "order": 5,
+          "parent": "part-2"
+        },
+        {
+          "id": "sage-realm-arc",
+          "label": "Sage Realm Arc",
+          "order": 6,
+          "parent": "part-3"
+        },
+        {
+          "id": "second-great-war-arc",
+          "label": "Second Great War Arc",
+          "order": 7,
+          "parent": "part-3"
+        },
+        {
+          "id": "post-war-arc",
+          "label": "Post-War Arc",
+          "order": 8,
+          "parent": "part-3"
+        },
+        {
+          "id": "consolation-match-arc",
+          "label": "Consolation Match Arc",
+          "order": 9,
+          "parent": "part-4"
+        },
+        {
+          "id": "pre-world-tournament-arc",
+          "label": "Pre-World Tournament Arc",
+          "order": 10,
+          "parent": "part-4"
+        },
+        {
+          "id": "world-tournament-arc",
+          "label": "World Tournament Arc",
+          "order": 11,
+          "parent": "part-5"
+        },
+        {
+          "id": "ritual-arc",
+          "label": "Ritual Arc",
+          "order": 12,
+          "parent": "part-5"
+        },
+        {
+          "id": "ragnarok-arc",
+          "label": "Ragnarok Arc",
+          "order": 13,
+          "parent": "part-5"
+        },
+        {
+          "id": "preliminaries-again-arc",
+          "label": "Preliminaries (Again) Arc",
+          "order": 14,
+          "parent": "part-6"
+        },
+        {
+          "id": "world-tournament-again-arc",
+          "label": "World Tournament (Again) Arc",
+          "order": 15,
+          "parent": "part-6"
+        },
+        {
+          "id": "against-world-government-arc",
+          "label": "Against World Government Arc",
+          "order": 16,
+          "parent": "part-6"
+        },
+        {
+          "id": "the-sage-and-the-witch-arc",
+          "label": "The Sage and The Witch Arc",
+          "order": 17,
+          "parent": "part-6"
+        },
+        {
+          "id": "supreme-god-resurrection-arc",
+          "label": "Supreme God Resurrection Arc",
+          "order": 18,
+          "parent": "part-6"
+        },
+        {
+          "id": "advent-of-maitreya-arc",
+          "label": "Advent of Maitreya Arc",
+          "order": 19,
+          "parent": "part-6"
+        },
+        {
+          "id": "new-world-arc",
+          "label": "New World Arc",
+          "order": 20,
+          "parent": "part-6"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "goh-webtoon": [
+      "saga",
+      "arc"
+    ]
+  },
+  "segments": {
+    "the-god-of-high-school-webtoon": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Tournament Preliminaries Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "tournament-preliminaries-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Nationals Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 42,
+          "to": 96
+        },
+        "groupings": {
+          "arc": "nationals-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Gods Arrival Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 97,
+          "to": 112
+        },
+        "groupings": {
+          "arc": "gods-arrival-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": "The wiki list repeats chapters 100-104 inside this arc; counted once."
+      },
+      {
+        "label": "Jin Taejin Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 113,
+          "to": 118
+        },
+        "groupings": {
+          "arc": "jin-taejin-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Sage Realm Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 119,
+          "to": 150
+        },
+        "groupings": {
+          "arc": "sage-realm-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Second Great War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 151,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "second-great-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Post-War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 169,
+          "to": 175
+        },
+        "groupings": {
+          "arc": "post-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Consolation Match Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 176,
+          "to": 206
+        },
+        "groupings": {
+          "arc": "consolation-match-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Pre-World Tournament Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 207,
+          "to": 216
+        },
+        "groupings": {
+          "arc": "pre-world-tournament-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "World Tournament Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 217,
+          "to": 232
+        },
+        "groupings": {
+          "arc": "world-tournament-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Ritual Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 233,
+          "to": 268
+        },
+        "groupings": {
+          "arc": "ritual-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Ragnarok Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 269,
+          "to": 307
+        },
+        "groupings": {
+          "arc": "ragnarok-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Preliminaries (Again) Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 308,
+          "to": 340
+        },
+        "groupings": {
+          "arc": "preliminaries-again-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "World Tournament (Again) Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 341,
+          "to": 387
+        },
+        "groupings": {
+          "arc": "world-tournament-again-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Against World Government Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 388,
+          "to": 424
+        },
+        "groupings": {
+          "arc": "against-world-government-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "The Sage and The Witch Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 425,
+          "to": 438
+        },
+        "groupings": {
+          "arc": "the-sage-and-the-witch-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Supreme God Resurrection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 439,
+          "to": 475
+        },
+        "groupings": {
+          "arc": "supreme-god-resurrection-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "Advent of Maitreya Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 476,
+          "to": 532
+        },
+        "groupings": {
+          "arc": "advent-of-maitreya-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": ""
+      },
+      {
+        "label": "New World Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 533,
+          "to": 555
+        },
+        "groupings": {
+          "arc": "new-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
+        "note": "The wiki list stops at chapter 555; Naver's chapter list runs to 569, and chapters 556-569 are not assigned to an arc by the wiki."
+      }
+    ]
+  },
+  "not_found": {
+    "chapters 556-569": "The God Of High School Wiki's 'Chapters and Volumes' list ends at chapter 555 (New World Arc); the webtoon's last chapter on Naver is 569 (epilogue chapters 565-569). No arc is given for 556-569.",
+    "anime episodes": "The wiki has no per-episode arc list for the 2020 anime; no segments given."
+  },
+  "summary": "Arcs and volumes for the webtoon from the God Of High School Wiki's 'Chapters and Volumes' page (20 arcs in 6 volumes, chapters 1-555, contiguous). The wiki's six 'volumes' line up with Naver's part markers (part 5 ends after chapter 307, matching the end of the Ragnarok Arc). Chapters 556-569 (rest of the New World Arc / epilogue) have no wiki arc, so the last segment ends at 555. The Gods Arrival Arc list repeats chapters 100-104, counted once. The wiki's volume titles (e.g. 'The Match With Gods') are used as the parent grouping."
+}

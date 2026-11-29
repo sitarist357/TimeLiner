@@ -1,0 +1,64 @@
+[
+  {
+    "id": "aoad-webtoon",
+    "universe": "all-of-us-are-dead",
+    "name": "Now at Our School (webtoon)",
+    "short_name": "Now at Our School",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Joo Dong-geun's original webtoon. Wikipedia: \"Wikipedia: \"a South Korean manhwa series written and illustrated by Joo Dong-geun\"; \"Adapted into the live-action series\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=All_of_Us_Are_Dead_(webtoon)&oldid=1388180192"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "aoad-netflix",
+    "universe": "all-of-us-are-dead",
+    "name": "All of Us Are Dead (Netflix series)",
+    "short_name": "All of Us Are Dead",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Netflix live-action adaptation, its own continuity. Wikipedia: \"Wikipedia: the series is \"based on the webtoon of the same name\"; kept separate as an adaptation.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=All_of_Us_Are_Dead&oldid=1386789068"
+    ],
+    "notes": ""
+  }
+]

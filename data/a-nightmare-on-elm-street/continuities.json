@@ -1,0 +1,127 @@
+[
+  {
+    "id": "elm-main",
+    "universe": "a-nightmare-on-elm-street",
+    "name": "A Nightmare on Elm Street (films 1984-2003)",
+    "short_name": "A Nightmare on Elm Street",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original line: the 1984 film, its sequels to Freddy's Dead, and Freddy vs. Jason (a crossover shared with Friday the 13th, noted only). Wikipedia: \"A series of sequels produced by the independent film company New Line Cinema followed.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=A_Nightmare_on_Elm_Street_%28franchise%29&oldid=1387793241"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "elm-2010",
+    "universe": "a-nightmare-on-elm-street",
+    "name": "A Nightmare on Elm Street (2010 remake)",
+    "short_name": "A Nightmare on Elm Street",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Platinum Dunes remake, its own continuity. Wikipedia: \"it is a remake of Wes Craven's 1984 film of the same name\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=A_Nightmare_on_Elm_Street_%282010_film%29&oldid=1388461758"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "elm-meta",
+    "universe": "a-nightmare-on-elm-street",
+    "name": "Wes Craven's New Nightmare (meta)",
+    "short_name": "Wes Craven's New Nightmare",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Non-canonical meta film, per the Freddy's Dead article. Wikipedia: \"followed by the non-canonical Wes Craven's New Nightmare in 1994\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Freddy's_Dead:_The_Final_Nightmare&oldid=1386190797",
+      "https://en.wikipedia.org/w/index.php?title=Wes_Craven's_New_Nightmare&oldid=1386442223"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "elm-tv",
+    "universe": "a-nightmare-on-elm-street",
+    "name": "Freddy's Nightmares (TV anthology)",
+    "short_name": "Freddy's Nightmares",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Anthology series, kept apart from the films. Wikipedia: \"Beginning on October 8, 1988, Freddy's Nightmares was an anthology series, in the vein of The Twilight Zone, which featured different horror stories each week.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=A_Nightmare_on_Elm_Street_%28franchise%29&oldid=1387793241"
+    ],
+    "notes": ""
+  }
+]

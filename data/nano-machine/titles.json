@@ -1,0 +1,146 @@
+[
+  {
+    "id": "nano-machine-novel",
+    "title": "Nano Machine (novel)",
+    "sort_title": null,
+    "type": "novel",
+    "universe": "nano-machine",
+    "continuity": "nm-novel",
+    "studio_brand": "hanjung-wolya",
+    "label": null,
+    "platform_or_network": "munpia",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Nano Machine",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Nano_Machine",
+      "https://en.everybodywiki.com/Nano_Machine_(Web_novel)"
+    ],
+    "notes": "Platform Munpia per EverybodyWiki; e-book volumes on Naver Series (one source says 51 volumes; unverified, not used). Grand prize at the 3rd Korea Web Novel Contest 2017 per the same article. No Wikipedia article exists (English or Korean, searched) and Namu Wiki blocked bots. The dates come from one secondary source that I could read only as a search excerpt (a direct fetch returned HTTP 403), so treat them as unverified. No side-story release confirmed, so none added.",
+    "units": [
+      {
+        "id": "nano-machine-novel",
+        "label": "Web novel",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "not dated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe date stated by the source. No source consulted gives an in-universe year; left null.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-06-26",
+          "end_date": "2018-05-16",
+          "year": 2017,
+          "note": "Wikipedia: Nano Machine (Hangul: 나노 마신) is a South Korean web-novel written by Hanjung Wolya. It was first published on June 26, 2017, on the platform Munpia, and ended on May 16, 2018."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Nano_Machine",
+          "https://en.everybodywiki.com/Nano_Machine_(Web_novel)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "nano-machine-webtoon",
+    "title": "Nano Machine (webtoon)",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "nano-machine",
+    "continuity": "nm-webtoon",
+    "studio_brand": "ggbg",
+    "label": null,
+    "platform_or_network": "naver-webtoon",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Nano Machine",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Nano_Machine",
+      "https://www.mangaupdates.com/series/01w7hvo/nano-machine"
+    ],
+    "notes": "Only the year 2020 is sourced (MangaUpdates 'Year: 2020'); the exact start date was not found. MangaUpdates lists 338 chapters (S1: 142, S2: 195, SS: 1+) and ongoing; the English WEBTOON page (accessed 2026-11-29, https://www.webtoons.com/en/action/nano-machine/list?title_no=2194, titled 'Nano Mashin') lists 322 episodes, latest 24 Nov 2026. The counts differ (different editions) and no dated season split was found, so one unit is used and `episodes` is left empty.",
+    "units": [
+      {
+        "id": "nano-machine-webtoon",
+        "label": "Webtoon",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "not dated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe date stated by the source. No source consulted gives an in-universe year; left null.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia: MangaUpdates: Year 2020; serialized on Naver Webtoon and Naver Series; Great H (HANJUNG WOLYA, original) and GGBG (artist)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Nano_Machine",
+          "https://www.mangaupdates.com/series/01w7hvo/nano-machine"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "nano-machine-novel",
+        "kind": "adapts",
+        "note": "webtoon adaptation of the web novel"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

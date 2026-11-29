@@ -1,0 +1,64 @@
+[
+  {
+    "id": "oceans-2001",
+    "universe": "oceans",
+    "name": "Ocean's films (2001-2018)",
+    "short_name": "Ocean's films",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Soderbergh's remake trilogy and the all-female Ocean's 8 spin-off, in one continuity. Wikipedia: \"a remake trilogy directed by Steven Soderbergh was released from 2001 to 2007\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Ocean%27s_(franchise)&oldid=1383311149"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "oceans-1960",
+    "universe": "oceans",
+    "name": "Ocean's 11 (1960)",
+    "short_name": "Ocean's 11",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original Rat Pack film, its own continuity (the 2001 film is a remake). Wikipedia: \"After the 1960 film, a remake trilogy directed by Steven Soderbergh was released\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Ocean%27s_(franchise)&oldid=1383311149"
+    ],
+    "notes": ""
+  }
+]

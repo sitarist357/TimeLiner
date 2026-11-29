@@ -1,0 +1,575 @@
+{
+  "universe": "eleceed",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "part-1",
+          "label": "Part 1: The World of Awakened",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "part-2",
+          "label": "Part 2: The Academy Exchange",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "part-3",
+          "label": "Part 3: The Invasion",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "part-4",
+          "label": "Part 4: The Rescue",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "part-5",
+          "label": "Part 5: The Hunt",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "part-6",
+          "label": "Part 6: The Challenge",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "part-7",
+          "label": "Part 7 (ongoing)",
+          "order": 7,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "the-beginning",
+          "label": "The Beginning",
+          "order": 1,
+          "parent": "part-1"
+        },
+        {
+          "id": "jiwoos-training",
+          "label": "Jiwoo's Training",
+          "order": 2,
+          "parent": "part-1"
+        },
+        {
+          "id": "the-klein-brothers-arc",
+          "label": "The Klein Brothers Arc",
+          "order": 3,
+          "parent": "part-1"
+        },
+        {
+          "id": "the-korean-awakened-academy",
+          "label": "The Korean Awakened Academy",
+          "order": 4,
+          "parent": "part-1"
+        },
+        {
+          "id": "the-rematch",
+          "label": "The Rematch",
+          "order": 5,
+          "parent": "part-2"
+        },
+        {
+          "id": "jiwoos-disappearance",
+          "label": "Jiwoo's Disappearance",
+          "order": 6,
+          "parent": "part-2"
+        },
+        {
+          "id": "the-exchange-students",
+          "label": "The Exchange Students",
+          "order": 7,
+          "parent": "part-2"
+        },
+        {
+          "id": "the-patrick-family",
+          "label": "The Patrick Family",
+          "order": 8,
+          "parent": "part-3"
+        },
+        {
+          "id": "vatore",
+          "label": "Vatore",
+          "order": 9,
+          "parent": "part-3"
+        },
+        {
+          "id": "the-world-awakened-academy",
+          "label": "The World Awakened Academy",
+          "order": 10,
+          "parent": "part-3"
+        },
+        {
+          "id": "subin-lee",
+          "label": "Subin Lee",
+          "order": 11,
+          "parent": "part-4"
+        },
+        {
+          "id": "dr-yujeong-kang",
+          "label": "Dr. Yujeong Kang",
+          "order": 12,
+          "parent": "part-4"
+        },
+        {
+          "id": "frame-arc",
+          "label": "Frame Arc",
+          "order": 13,
+          "parent": "part-4"
+        },
+        {
+          "id": "astra-arc",
+          "label": "Astra Arc",
+          "order": 14,
+          "parent": "part-4"
+        },
+        {
+          "id": "pluton",
+          "label": "Pluton",
+          "order": 15,
+          "parent": "part-5"
+        },
+        {
+          "id": "ians-challenge",
+          "label": "Ian's Challenge",
+          "order": 16,
+          "parent": "part-5"
+        },
+        {
+          "id": "madam-gestella",
+          "label": "Madam Gestella",
+          "order": 17,
+          "parent": "part-5"
+        },
+        {
+          "id": "kayden-vs-the-top-10",
+          "label": "Kayden vs The Top 10",
+          "order": 18,
+          "parent": "part-5"
+        },
+        {
+          "id": "jiwoos-challenge",
+          "label": "Jiwoo's Challenge",
+          "order": 19,
+          "parent": "part-6"
+        },
+        {
+          "id": "the-bryan-family",
+          "label": "The Bryan Family",
+          "order": 20,
+          "parent": "part-6"
+        },
+        {
+          "id": "the-hunt-for-dr-delein",
+          "label": "The Hunt For Dr. Delein",
+          "order": 21,
+          "parent": "part-6"
+        },
+        {
+          "id": "jiwoo-vs-siun",
+          "label": "Jiwoo vs. Siun",
+          "order": 22,
+          "parent": "part-6"
+        },
+        {
+          "id": "iodore-gharath",
+          "label": "Iodore & Gharath",
+          "order": 23,
+          "parent": "part-6"
+        },
+        {
+          "id": "jiwoo-seo-vs-jurion-patrick",
+          "label": "Jiwoo Seo vs. Jurion Patrick",
+          "order": 24,
+          "parent": "part-6"
+        },
+        {
+          "id": "the-patrick-family-pt-2",
+          "label": "The Patrick Family pt 2",
+          "order": 25,
+          "parent": "part-7"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "eleceed-webtoon": [
+      "saga",
+      "arc"
+    ]
+  },
+  "segments": {
+    "eleceed-webtoon": [
+      {
+        "label": "The Beginning",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "the-beginning"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Jiwoo's Training",
+        "range": {
+          "kind": "chapter",
+          "from": 16,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "jiwoos-training"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Klein Brothers Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 31,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "the-klein-brothers-arc"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Korean Awakened Academy",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 100
+        },
+        "groupings": {
+          "arc": "the-korean-awakened-academy"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Rematch",
+        "range": {
+          "kind": "chapter",
+          "from": 101,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "the-rematch"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": "The wiki gives this arc as Ep. 100-121 and also ends the previous arc at Ep. 100; it is given to the earlier arc and this one starts at 101 (Part 2 is stated as 70 episodes, 101-170)."
+      },
+      {
+        "label": "Jiwoo's Disappearance",
+        "range": {
+          "kind": "chapter",
+          "from": 122,
+          "to": 142
+        },
+        "groupings": {
+          "arc": "jiwoos-disappearance"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Exchange Students",
+        "range": {
+          "kind": "chapter",
+          "from": 143,
+          "to": 170
+        },
+        "groupings": {
+          "arc": "the-exchange-students"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Patrick Family",
+        "range": {
+          "kind": "chapter",
+          "from": 171,
+          "to": 180
+        },
+        "groupings": {
+          "arc": "the-patrick-family"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Vatore",
+        "range": {
+          "kind": "chapter",
+          "from": 181,
+          "to": 190
+        },
+        "groupings": {
+          "arc": "vatore"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The World Awakened Academy",
+        "range": {
+          "kind": "chapter",
+          "from": 191,
+          "to": 222
+        },
+        "groupings": {
+          "arc": "the-world-awakened-academy"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Subin Lee",
+        "range": {
+          "kind": "chapter",
+          "from": 223,
+          "to": 229
+        },
+        "groupings": {
+          "arc": "subin-lee"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Dr. Yujeong Kang",
+        "range": {
+          "kind": "chapter",
+          "from": 230,
+          "to": 238
+        },
+        "groupings": {
+          "arc": "dr-yujeong-kang"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Frame Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 239,
+          "to": 262
+        },
+        "groupings": {
+          "arc": "frame-arc"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Astra Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 263,
+          "to": 275
+        },
+        "groupings": {
+          "arc": "astra-arc"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Pluton",
+        "range": {
+          "kind": "chapter",
+          "from": 276,
+          "to": 280
+        },
+        "groupings": {
+          "arc": "pluton"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Ian's Challenge",
+        "range": {
+          "kind": "chapter",
+          "from": 281,
+          "to": 289
+        },
+        "groupings": {
+          "arc": "ians-challenge"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Madam Gestella",
+        "range": {
+          "kind": "chapter",
+          "from": 290,
+          "to": 307
+        },
+        "groupings": {
+          "arc": "madam-gestella"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Kayden vs The Top 10",
+        "range": {
+          "kind": "chapter",
+          "from": 308,
+          "to": 323
+        },
+        "groupings": {
+          "arc": "kayden-vs-the-top-10"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Jiwoo's Challenge",
+        "range": {
+          "kind": "chapter",
+          "from": 324,
+          "to": 336
+        },
+        "groupings": {
+          "arc": "jiwoos-challenge"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Bryan Family",
+        "range": {
+          "kind": "chapter",
+          "from": 337,
+          "to": 345
+        },
+        "groupings": {
+          "arc": "the-bryan-family"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Hunt For Dr. Delein",
+        "range": {
+          "kind": "chapter",
+          "from": 346,
+          "to": 354
+        },
+        "groupings": {
+          "arc": "the-hunt-for-dr-delein"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Jiwoo vs. Siun",
+        "range": {
+          "kind": "chapter",
+          "from": 355,
+          "to": 363
+        },
+        "groupings": {
+          "arc": "jiwoo-vs-siun"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Iodore & Gharath",
+        "range": {
+          "kind": "chapter",
+          "from": 364,
+          "to": 388
+        },
+        "groupings": {
+          "arc": "iodore-gharath"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "Jiwoo Seo vs. Jurion Patrick",
+        "range": {
+          "kind": "chapter",
+          "from": 389,
+          "to": 401
+        },
+        "groupings": {
+          "arc": "jiwoo-seo-vs-jurion-patrick"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": ""
+      },
+      {
+        "label": "The Patrick Family pt 2",
+        "range": {
+          "kind": "chapter",
+          "from": 402,
+          "to": null
+        },
+        "groupings": {
+          "arc": "the-patrick-family-pt-2"
+        },
+        "filler": false,
+        "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
+        "note": "Still running."
+      }
+    ]
+  },
+  "not_found": {
+    "anime": "The anime is announced for April 2027; no episodes yet, so no episode arcs."
+  },
+  "summary": "Arcs for the webtoon from the Eleceed Wiki's 'Story Arcs' page, which groups them into seven 'Season/Part' groups (fan groupings; Naver does not split the series). Chapters 1-402+ are contiguous; the last arc (The Patrick Family pt 2) is still running. The wiki lists Ep. 100 under both the last arc of Part 1 and the first arc of Part 2; chapter 100 is given to the earlier arc. The wiki's stated episode totals per part (100/70/51/52/45/77) do not always match its own ranges; the ranges are used as given. Arcs are the wiki's own labels, not Naver's."
+}

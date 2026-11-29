@@ -1,0 +1,83 @@
+[
+  {
+    "id": "da-main",
+    "universe": "dragon-age",
+    "name": "Dragon Age (games, novels and Absolution)",
+    "short_name": "Dragon Age",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ages",
+      "ages": [
+        {
+          "label": "Divine",
+          "name": "Divine Age",
+          "length": 99
+        },
+        {
+          "label": "Glory",
+          "name": "Glory Age",
+          "length": 100
+        },
+        {
+          "label": "Towers",
+          "name": "Towers Age",
+          "length": 100
+        },
+        {
+          "label": "Black",
+          "name": "Black Age",
+          "length": 100
+        },
+        {
+          "label": "Exalted",
+          "name": "Exalted Age",
+          "length": 100
+        },
+        {
+          "label": "Steel",
+          "name": "Steel Age",
+          "length": 100
+        },
+        {
+          "label": "Storm",
+          "name": "Storm Age",
+          "length": 100
+        },
+        {
+          "label": "Blessed",
+          "name": "Blessed Age",
+          "length": 100
+        },
+        {
+          "label": "Dragon",
+          "name": "Dragon Age",
+          "length": null
+        }
+      ],
+      "note": "Chantry calendar of Thedas, written \"age:year Age\" (\"9:30 Dragon\"). Dragon Age Wiki, Timeline: \"Each age lasts one hundred years; the current age is the Dragon Age, the ninth since the founding of the Chantry\". Calendar page: \"Anything prior to 1:01 Divine is known as the Ancient Era and denoted using negative numbers\", and the Divine Age \"only comprises ninety-nine years\" while the other ages run from year 00 to 99. Ages in order: Divine, Glory, Towers, Black, Exalted, Steel, Storm, Blessed, Dragon (Timeline headings). The Ancient Era is not used here. In this file each unit's `year` is the year inside its age and `era` is the age label."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The BioWare games, the Tor novels and the Netflix series, dated on the Chantry calendar of Thedas. Wikipedia: \"Dragon Age Wiki, Timeline: \"The most common calendar is the Chantry calendar, which measures time in 'Ages.' ... the current age is the Dragon Age, the ninth since the founding of the Chantry\". The Calendar and Timeline pages date the games and novels on this one calendar; Wikipedia (Absolution): \"Set in BioWare's Dragon Age fictional universe\".\"",
+    "source_urls": [
+      "https://dragonage.fandom.com/wiki/Timeline?oldid=1007493",
+      "https://dragonage.fandom.com/wiki/Calendar?oldid=992887",
+      "https://en.wikipedia.org/w/index.php?title=Dragon_Age&oldid=1380967391"
+    ],
+    "notes": ""
+  }
+]

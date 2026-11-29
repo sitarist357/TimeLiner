@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mib-films",
+    "universe": "men-in-black",
+    "name": "Men in Black (films)",
+    "short_name": "Men in Black",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The four theatrical films. Wikipedia: \"In 1997, MIB agents K and D disrupt a border patrol operation\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Men_in_Black_%281997_film%29&oldid=1380771034",
+      "https://en.wikipedia.org/w/index.php?title=Men_in_Black_II&oldid=1387324338",
+      "https://en.wikipedia.org/w/index.php?title=Men_in_Black_3&oldid=1388478372",
+      "https://en.wikipedia.org/w/index.php?title=Men_in_Black%3A_International&oldid=1385911701"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "mib-animated",
+    "universe": "men-in-black",
+    "name": "Men in Black: The Series",
+    "short_name": "Men in Black: The Series",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Animated series in an alternate timeline. Wikipedia: \"The show is set after the first Men in Black film in an alternate timeline.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Men_in_Black%3A_The_Series&oldid=1387236001"
+    ],
+    "notes": ""
+  }
+]

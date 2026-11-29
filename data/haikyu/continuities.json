@@ -1,0 +1,70 @@
+[
+  {
+    "id": "haikyu-manga",
+    "universe": "haikyu",
+    "name": "Haikyu!! (manga)",
+    "short_name": "Haikyu!!",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Haruichi Furudate's volleyball manga, 402 chapters in 45 volumes (2012-2020). Wikipedia: \"Haikyuu Wiki (Timeline): \"An official timeline of Haikyū!! was released in the 6-7th issue of Weekly Shōnen Jump's 2020 series. ... It confirms that majority of the series took place during 2012 - 2013 and Hinata being born in 1996.\"\"",
+    "source_urls": [
+      "https://haikyuu.fandom.com/wiki/Timeline?oldid=155145",
+      "https://en.wikipedia.org/w/index.php?title=Haikyu!!&oldid=1387614994"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "haikyu-anime",
+    "universe": "haikyu",
+    "name": "Haikyu!! (anime)",
+    "short_name": "Haikyu!!",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Production I.G's four TV seasons and the two Haikyu!! Final films, which are direct sequels to the TV series. Wikipedia: \"Wikipedia (Dumpster Battle): \"it is a direct sequel to the anime television series.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Haikyu!!_The_Dumpster_Battle&oldid=1375703713",
+      "https://en.wikipedia.org/w/index.php?title=Haikyu!!&oldid=1387614994"
+    ],
+    "notes": ""
+  }
+]

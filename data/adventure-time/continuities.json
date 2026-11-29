@@ -1,0 +1,65 @@
+[
+  {
+    "id": "at-main",
+    "universe": "adventure-time",
+    "name": "Adventure Time (series and Distant Lands)",
+    "short_name": "Adventure Time",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The ten-season Cartoon Network series and its HBO Max specials, which share the Land of Ooo cast. Wikipedia: \"Adventure Time: Distant Lands is an American animated anthology television limited series ... It is a spin-off of the Cartoon Network series Adventure Time (2010–2018).\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Adventure_Time&oldid=1388668699",
+      "https://en.wikipedia.org/w/index.php?title=Adventure_Time:_Distant_Lands&oldid=1387186934"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "at-fionna",
+    "universe": "adventure-time",
+    "name": "Adventure Time: Fionna and Cake",
+    "short_name": "Adventure Time: Fionna and Cake",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Alternate-universe spin-off; the sources describe Fionna and Cake as alternate-universe versions of Finn and Jake. Wikipedia: \"The series follows the eponymous Fionna and Cake the Cat, alternate-universe versions of Finn the Human and Jake the Dog.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Adventure_Time:_Fionna_and_Cake&oldid=1387186937"
+    ],
+    "notes": ""
+  }
+]

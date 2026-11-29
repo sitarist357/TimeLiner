@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lost-main",
+    "universe": "lost",
+    "name": "Lost (TV series)",
+    "short_name": "Lost",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The six seasons of the ABC series about the survivors of Oceanic Flight 815. Wikipedia: \"Lostpedia (Timeline): \"On September 22, 2004, Oceanic Airlines Flight 815 departed from Kingsford Smith International Airport in Sydney, Australia, bound for Los Angeles, California.\" Wikipedia: six seasons, 121 episodes.\"",
+    "source_urls": [
+      "https://lostpedia.fandom.com/wiki/Timeline?oldid=1133015",
+      "https://en.wikipedia.org/w/index.php?title=Lost_(TV_series)&oldid=1388196915"
+    ],
+    "notes": ""
+  }
+]

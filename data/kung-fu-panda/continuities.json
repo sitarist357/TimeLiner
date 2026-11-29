@@ -1,0 +1,36 @@
+[
+  {
+    "id": "kfp-main",
+    "universe": "kung-fu-panda",
+    "name": "Kung Fu Panda (films, TV series and shorts)",
+    "short_name": "Kung Fu Panda",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The four DreamWorks Animation films, the three TV series and the shorts, in one timeline. Wikipedia: \"Kung Fu Panda: The Dragon Knight \"serves as a bridge between the third and fourth films\"; The Paws of Destiny is \"set after the events of Kung Fu Panda 3 (2016) and before The Dragon Knight\"; Legends of Awesomeness is \"set between the first two films\".\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda_%28franchise%29&oldid=1388380188",
+      "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda%3A_Legends_of_Awesomeness&oldid=1388653511",
+      "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda%3A_The_Paws_of_Destiny&oldid=1387228793",
+      "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda%3A_The_Dragon_Knight&oldid=1387228779"
+    ],
+    "notes": ""
+  }
+]

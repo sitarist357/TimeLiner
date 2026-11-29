@@ -1,0 +1,69 @@
+[
+  {
+    "id": "vinland-saga-anime",
+    "universe": "vinland-saga",
+    "name": "Vinland Saga (anime)",
+    "short_name": "Vinland Saga",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The two TV seasons (2019, 2023) adapting the War and Slave arcs. Gregorian years. Wikipedia: \"[Vinland Saga Wiki, Timeline] \"A timeline of all events from the Vinland Saga manga. Though Vinland Saga is based on historical events, it makes several changes to many historical facts\". Wikipedia: \"Vinland Saga is initially set mostly in England in 1013 AD\".\"",
+    "source_urls": [
+      "https://vinlandsaga.fandom.com/wiki/Timeline?oldid=18290",
+      "https://en.wikipedia.org/w/index.php?title=Vinland_Saga_(manga)&oldid=1386583483"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "vinland-saga-manga",
+    "universe": "vinland-saga",
+    "name": "Vinland Saga (manga)",
+    "short_name": "Vinland Saga",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Makoto Yukimura's manga (2005-2025, 220 chapters). Gregorian years. Wikipedia: \"Wikipedia: \"Vinland Saga is initially set mostly in England in 1013 AD, which has been mostly conquered by the Danish King Sweyn Forkbeard.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Vinland_Saga_(manga)&oldid=1386583483"
+    ],
+    "notes": ""
+  }
+]

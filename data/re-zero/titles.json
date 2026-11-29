@@ -1,0 +1,683 @@
+[
+  {
+    "id": "re-zero-light-novel",
+    "title": "Re:Zero − Starting Life in Another World",
+    "sort_title": null,
+    "type": "novel",
+    "universe": "re-zero",
+    "continuity": "rez-ln",
+    "studio_brand": "tappei-nagatsuki",
+    "label": null,
+    "platform_or_network": "mf-bunko-j",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Re:Zero − Starting Life in Another World",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Re:Zero_%E2%88%92_Starting_Life_in_Another_World",
+      "https://rezero.fandom.com/wiki/World_Timeline?oldid=184478"
+    ],
+    "notes": "Web novel on Shōsetsuka ni Narō began April 20, 2012 (Wikipedia infobox, first = April 20, 2012); the dated unit is the published light novel. Wikipedia's infobox says \"45 + 6 side stories and 14 short story collections\" while its lead says 46 light novels; the Re:Zero Wiki Arc 10 page lists volumes 44-46. Arc-by-volume segments are in the arcs file.",
+    "units": [
+      {
+        "id": "re-zero-light-novel",
+        "label": "Light novel",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "No calendar year (relative to Subaru's arrival)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Re:Zero Wiki (World Timeline): \"The characters within the story rarely describe historical events within helpful context, so the unit BA, “Before Arrival”, and AA, “After Arrival”, will be used to place moments in time with the best available knowledge. ... Also, note that the units are not official.\" No source gives a calendar year for the light novel. The Re:Zero Wiki timeline is relative (BA/AA = before/after Subaru's arrival) and says its units are not official, so year stays null. Story arcs 1-10 so far; Arc 10 still running.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-01-24",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia: Infobox (light novel): publisher = Media Factory; imprint = MF Bunko J; first = January 24, 2014; last = (blank, ongoing). Lead: \"46 light novels, as well as six side story volumes and fourteen short story collections have been published by Media Factory under their MF Bunko J imprint.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_%E2%88%92_Starting_Life_in_Another_World",
+          "https://rezero.fandom.com/wiki/World_Timeline?oldid=184478"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Arc 1: The Tumultuous First Day",
+            "range": {
+              "kind": "volume",
+              "from": 1,
+              "to": 1
+            },
+            "groupings": {
+              "arc": "the-tumultuous-first-day-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_1?oldid=182989",
+            "note": "Range numbers are light novel volume numbers (Re:Zero Wiki arc page synopsis headings: Volume 1)."
+          },
+          {
+            "label": "Arc 2: The Turbulent Week",
+            "range": {
+              "kind": "volume",
+              "from": 2,
+              "to": 3
+            },
+            "groupings": {
+              "arc": "the-turbulent-week-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_2?oldid=182994",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 2-3)."
+          },
+          {
+            "label": "Arc 3: Return to the Royal Capital",
+            "range": {
+              "kind": "volume",
+              "from": 4,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "return-to-the-royal-capital-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 4-9)."
+          },
+          {
+            "label": "Arc 4: The Everlasting Contract",
+            "range": {
+              "kind": "volume",
+              "from": 10,
+              "to": 15
+            },
+            "groupings": {
+              "arc": "the-everlasting-contract-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_4?oldid=183792",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 10-15)."
+          },
+          {
+            "label": "Arc 5: The Stars That Engrave History",
+            "range": {
+              "kind": "volume",
+              "from": 16,
+              "to": 20
+            },
+            "groupings": {
+              "arc": "the-stars-that-engrave-history-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 16-20)."
+          },
+          {
+            "label": "Arc 6: The Corridor of Memories",
+            "range": {
+              "kind": "volume",
+              "from": 21,
+              "to": 25
+            },
+            "groupings": {
+              "arc": "the-corridor-of-memories-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_6?oldid=184409",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 21-25)."
+          },
+          {
+            "label": "Arc 7: The Land of Wolves",
+            "range": {
+              "kind": "volume",
+              "from": 26,
+              "to": 33
+            },
+            "groupings": {
+              "arc": "the-land-of-wolves-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_7?oldid=183915",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 26-33)."
+          },
+          {
+            "label": "Arc 8: Vincent Vollachia",
+            "range": {
+              "kind": "volume",
+              "from": 34,
+              "to": 38
+            },
+            "groupings": {
+              "arc": "vincent-vollachia-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_8?oldid=184096",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 34-38)."
+          },
+          {
+            "label": "Arc 9: Light of the Nameless Star",
+            "range": {
+              "kind": "volume",
+              "from": 39,
+              "to": 43
+            },
+            "groupings": {
+              "arc": "light-of-the-nameless-star-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_9?oldid=184231",
+            "note": "Range numbers are light novel volume numbers (arc page: Volumes 39-43)."
+          },
+          {
+            "label": "Arc 10: The Land of the Lion Kings",
+            "range": {
+              "kind": "volume",
+              "from": 44,
+              "to": null
+            },
+            "groupings": {
+              "arc": "the-land-of-the-lion-kings-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_10?oldid=184959",
+            "note": "Range numbers are light novel volume numbers. The arc page lists Volumes 44-46 so far and says the web novel arc began January 29, 2026 and is still running, so the end is open."
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "re-zero-anime",
+    "title": "Re:Zero − Starting Life in Another World (anime)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "re-zero",
+    "continuity": "rez-anime",
+    "studio_brand": "white-fox",
+    "label": null,
+    "platform_or_network": "tv-tokyo",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Re:Zero (TV series)",
+      "wikidata": "Q65086934",
+      "tmdb": "65942",
+      "imdb": "tt5607616"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+      "https://rezero.fandom.com/wiki/Season_1?oldid=179295",
+      "https://rezero.fandom.com/wiki/Season_2?oldid=176241",
+      "https://rezero.fandom.com/wiki/Season_3?oldid=176240",
+      "https://rezero.fandom.com/wiki/Season_4?oldid=184406"
+    ],
+    "notes": "Lead says the first season \"premiered on April 3, 2016\" while the series overview and infobox give April 4; the table date is used. Season 1 episode 1 is an extended-length episode. The Wikipedia season counts are 25/25/16/19 (85 episodes). A fifth season is announced without a date, so it is not included. The Break Time and Re:Petit shorts are left out.",
+    "units": [
+      {
+        "id": "re-zero-anime-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Arcs 1-3 (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Re:Zero Wiki (Season 1): \"The season adapts Arc 1, Arc 2, and a majority of Arc 3.\" Re:Zero Wiki (Season 1): \"The season adapts Arc 1, Arc 2, and a majority of Arc 3.\" No calendar year exists; Arc 3 opens \"A couple months after Subaru managed to successfully drive away the Witchbeast Master\" (Re:Zero Wiki, Arc 3).",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-04-04",
+          "end_date": "2016-09-19",
+          "year": 2016,
+          "note": "Wikipedia: Series overview: episodes1 = 25; start1 = 2016-04-04; end1 = 2016-09-19. (Infobox first_aired = 2016-04-04.)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_1?oldid=179295"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Arc 1: The Tumultuous First Day",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 3
+            },
+            "groupings": {
+              "arc": "the-tumultuous-first-day-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_1?oldid=182989",
+            "note": "Boundary taken from the Re:Zero Wiki episode pages' Volume field (episode 3 = Volume 1 Ch 5, episode 4 = Volume 2 Ch 1-2; episode 11 = Volume 3 Ch 5, episode 12 = Volume 4 Ch 1-3), and the arc pages' volume lists (Arc 1 = volume 1, Arc 2 = volumes 2-3, Arc 3 = volumes 4-9)."
+          },
+          {
+            "label": "Arc 2: The Turbulent Week",
+            "range": {
+              "kind": "episode",
+              "from": 4,
+              "to": 11
+            },
+            "groupings": {
+              "arc": "the-turbulent-week-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_2?oldid=182994",
+            "note": "Boundary taken from the Re:Zero Wiki episode pages' Volume field (episode 3 = Volume 1 Ch 5, episode 4 = Volume 2 Ch 1-2; episode 11 = Volume 3 Ch 5, episode 12 = Volume 4 Ch 1-3), and the arc pages' volume lists (Arc 1 = volume 1, Arc 2 = volumes 2-3, Arc 3 = volumes 4-9)."
+          },
+          {
+            "label": "Arc 3: Return to the Royal Capital",
+            "range": {
+              "kind": "episode",
+              "from": 12,
+              "to": 25
+            },
+            "groupings": {
+              "arc": "return-to-the-royal-capital-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
+            "note": "Episode 25 is Volume 9 Ch 4-5 (Re:Zero Wiki, Episode 25)."
+          }
+        ]
+      },
+      {
+        "id": "re-zero-anime-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Arc 3 end and Arc 4 (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Re:Zero Wiki (Season 2): \"The season adapts the remainder of Arc 3 not included in Season 1 and all of Arc 4.\" Re:Zero Wiki (Season 2): \"The season adapts the remainder of Arc 3 not included in Season 1 and all of Arc 4.\" No calendar year is given.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-07-08",
+          "end_date": "2021-03-24",
+          "year": 2020,
+          "note": "Wikipedia: Series overview: episodes2 = 25 (Part 1: 13, July 8-September 30, 2020; Part 2: 12, January 6-March 24, 2021)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_2?oldid=176241"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Arc 3: Return to the Royal Capital",
+            "range": {
+              "kind": "episode",
+              "from": 26,
+              "to": 26
+            },
+            "groupings": {
+              "arc": "return-to-the-royal-capital-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
+            "note": "Episode 26 is Volume 9 (Interlude-Ch 6), the last volume of Arc 3 (Re:Zero Wiki, Episode 26); the season page says season 2 adapts \"the remainder of Arc 3\"."
+          },
+          {
+            "label": "Arc 4: The Everlasting Contract",
+            "range": {
+              "kind": "episode",
+              "from": 27,
+              "to": 50
+            },
+            "groupings": {
+              "arc": "the-everlasting-contract-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_4?oldid=183792",
+            "note": "Episode 27 is Volume 10 Ch 1-2 and episode 50 is Volume 15 Ch 8-Final Chapter (Re:Zero Wiki episode pages); Arc 4 = volumes 10-15. The Arc 4 page says \"twenty-five episodes\"; the episode pages give 24 plus the shared episode 26."
+          }
+        ]
+      },
+      {
+        "id": "re-zero-anime-s3",
+        "label": "Season 3",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 16,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Arc 5, a year after the Sanctuary (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Re:Zero Wiki (Season 3): \"The season adapts a majority of Arc 5.\" Re:Zero Wiki (Season 3): \"The season adapts a majority of Arc 5.\" Its synopsis: \"a full year passes\" after the Sanctuary is liberated. No calendar year is given.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-10-02",
+          "end_date": "2025-03-26",
+          "year": 2024,
+          "note": "Wikipedia: Series overview: episodes3 = 16 (8 from October 2 to November 20, 2024; 8 from February 5 to March 26, 2025)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_3?oldid=176240"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Arc 5: The Stars That Engrave History",
+            "range": {
+              "kind": "episode",
+              "from": 51,
+              "to": 66
+            },
+            "groupings": {
+              "arc": "the-stars-that-engrave-history-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
+            "note": "Episode 51 is Volume 16 Ch 1-5 and episode 66 is Volume 20 (Ch 1, Ch 6-7) (Re:Zero Wiki episode pages); Arc 5 = volumes 16-20."
+          }
+        ]
+      },
+      {
+        "id": "re-zero-anime-s4",
+        "label": "Season 4",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 19,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Arc 5 end and Arc 6 (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Re:Zero Wiki (Season 4): \"The season will adapt the remainder of Arc 5 not included in Season 3 and Arc 6.\" Re:Zero Wiki (Season 4): \"The season will adapt the remainder of Arc 5 not included in Season 3 and Arc 6.\" No calendar year is given.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-04-08",
+          "end_date": "2026-09-30",
+          "year": 2026,
+          "note": "Wikipedia: Series overview: episodes4 = 19 (11 from April 8 to June 17, 2026; 8 from August 12 to September 30, 2026)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_4?oldid=184406"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Arc 5: The Stars That Engrave History",
+            "range": {
+              "kind": "episode",
+              "from": 67,
+              "to": 67
+            },
+            "groupings": {
+              "arc": "the-stars-that-engrave-history-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
+            "note": "Episode 67 spans Volume 20 Ch 7 and Volume 21 (Prologue-Ch 1, Interlude) (Re:Zero Wiki, Episode 67). It is kept with the earlier arc so segments do not overlap."
+          },
+          {
+            "label": "Arc 6: The Corridor of Memories",
+            "range": {
+              "kind": "episode",
+              "from": 68,
+              "to": 85
+            },
+            "groupings": {
+              "arc": "the-corridor-of-memories-arc"
+            },
+            "filler": false,
+            "source_url": "https://rezero.fandom.com/wiki/Arc_6?oldid=184409",
+            "note": "Episode 68 is Volume 21 Ch 1-3; Arc 6 = volumes 21-25. Season 4 ends at episode 85 (Wikipedia list: 19 episodes)."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "re-zero-light-novel",
+        "kind": "adapts",
+        "note": "Adapts Arcs 1-6 (volumes 1-25)."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "re-zero-memory-snow",
+    "title": "Re:Zero − Starting Life in Another World: Memory Snow",
+    "sort_title": null,
+    "type": "special",
+    "universe": "re-zero",
+    "continuity": "rez-anime",
+    "studio_brand": "white-fox",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Re:Zero (TV series)",
+      "wikidata": "Q65086934",
+      "tmdb": "65942",
+      "imdb": "tt5607616"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+      "https://rezero.fandom.com/wiki/Episode_11?oldid=182286"
+    ],
+    "notes": "Wikipedia's episode list gives 2018-10-13 as the OVA's list date (home video); the theatrical start of October 6, 2018 is used.",
+    "units": [
+      {
+        "id": "re-zero-memory-snow",
+        "label": "OVA (theatrical screening)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between episodes 11 and 12 (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Re:Zero Wiki (Episode 11): Next = Episode 12 (Released) / Re:Zero OVA, Memory Snow (Chronological) Re:Zero Wiki (Episode 11): the next episode in chronological order is \"Memory Snow\" (released order: Episode 12). Wikipedia (episode list): \"Shortly after the Mabeast incident, Subaru goes the Village...\". It is ranked after season 1 because a season is one unit.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-10-06",
+          "end_date": null,
+          "year": 2018,
+          "note": "Wikipedia: Wikipedia: \"Titled Memory Snow, the OVA was screened in Japanese theaters starting on 6 October 2018.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Episode_11?oldid=182286"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "re-zero-anime",
+        "kind": "sequel",
+        "note": "Set inside season 1, between episodes 11 and 12 (Re:Zero Wiki)."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "re-zero-frozen-bond",
+    "title": "Re:Zero − Starting Life in Another World: The Frozen Bond",
+    "sort_title": null,
+    "type": "special",
+    "universe": "re-zero",
+    "continuity": "rez-anime",
+    "studio_brand": "white-fox",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Re:Zero (TV series)",
+      "wikidata": "Q65086934",
+      "tmdb": "65942",
+      "imdb": "tt5607616"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Re:Zero_(TV_series)&oldid=1388687685"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "re-zero-frozen-bond",
+        "label": "OVA (theatrical screening)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Before the main story: Emilia meets Puck (relative)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"The OVA is an adaptation of the prequel novel Re:Zero Kara Hajimeru Zenjitsu-tan: Hyōketsu no Kizuna ... focused on the meeting of Emilia and Puck.\" Wikipedia: the OVA adapts the prequel novel \"and focused on the meeting of Emilia and Puck\"; the Re:Zero Wiki lists it by release only. Placed first as a prequel; no year is given.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-11-08",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia: Wikipedia: \"A second OVA, titled The Frozen Bond ... It was released in Japanese theaters on 8 November 2019.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Re:Zero_(TV_series)&oldid=1388687685"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "re-zero-anime",
+        "kind": "references",
+        "note": "Prequel to the main story."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

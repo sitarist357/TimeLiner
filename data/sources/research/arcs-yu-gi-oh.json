@@ -1,0 +1,166 @@
+{
+  "universe": "yu-gi-oh",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "school-arc",
+          "label": "School Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "death-t-arc",
+          "label": "Death-T Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "monster-world-arc",
+          "label": "Monster World Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "duelist-kingdom-arc",
+          "label": "Duelist Kingdom Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "dungeon-dice-monsters-arc",
+          "label": "Dungeon Dice Monsters Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "battle-city-arc",
+          "label": "Battle City Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "kings-memories-arc",
+          "label": "King's Memories Arc",
+          "order": 7,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "yu-gi-oh-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "yu-gi-oh-manga": [
+      {
+        "label": "School Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "school-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": "Bunkoban / Duel Art column of the Yugipedia arc table."
+      },
+      {
+        "label": "Death-T Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 26,
+          "to": 40
+        },
+        "groupings": {
+          "arc": "death-t-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": ""
+      },
+      {
+        "label": "Monster World Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 41,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "monster-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": ""
+      },
+      {
+        "label": "Duelist Kingdom Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 133
+        },
+        "groupings": {
+          "arc": "duelist-kingdom-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": ""
+      },
+      {
+        "label": "Dungeon Dice Monsters Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 134,
+          "to": 145
+        },
+        "groupings": {
+          "arc": "dungeon-dice-monsters-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": ""
+      },
+      {
+        "label": "Battle City Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 146,
+          "to": 278
+        },
+        "groupings": {
+          "arc": "battle-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": ""
+      },
+      {
+        "label": "King's Memories Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 279,
+          "to": 343
+        },
+        "groupings": {
+          "arc": "kings-memories-arc"
+        },
+        "filler": false,
+        "source_url": "https://yugipedia.com/wiki/Yu-Gi-Oh!_(manga)?oldid=5977959",
+        "note": ""
+      }
+    ]
+  },
+  "not_found": {
+    "anime arcs": "Neither Wikipedia nor Yugipedia (Yu-Gi-Oh! (anime)) gives arcs with episode ranges for Duel Monsters or the spin-off series; only season titles exist, so no anime segments are given.",
+    "other manga splits": "Yugipedia says the 343 chapters \"may be organized into six, seven, or nine arcs\" depending on the source; the 7-arc Bunkoban / Duel Art split is used. The Millennium Book splits Battle City into Dungeon Dice Monsters, Battle City (146-201) and Tournament Finals (202-278), and King's Memories into King's Memories (279-336) and Rite of the Duel (337-343); the Jump Remix column merges School and Death-T and Dungeon Dice Monsters into Battle City."
+  },
+  "summary": "Seven manga arcs on the single manga unit, chapters 1-343, from the Bunkoban / Duel Art column of the Yugipedia arc table (Yugipedia: \"Depending on the source, these chapters may be organized into six, seven, or nine arcs\"). No anime arcs are given because no fetched wiki lists them with episode ranges. No filler flags (the manga has none)."
+}

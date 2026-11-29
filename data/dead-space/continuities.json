@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ds-main",
+    "universe": "dead-space",
+    "name": "Dead Space",
+    "short_name": "Dead Space",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "All Dead Space games, animated films, comics and novels, in one story told out of order. Wikipedia: \"[Wikipedia, Dead Space] The franchise's chronology is not presented in a linear format; each installment in the Dead Space franchise is a continuation or addition to a continuing storyline, with sections of the storyline presented in prequels or sequels, sometimes presented in other media from the originating video game series. [Dead Space Wiki, Timeline] The following page is a timeline providing\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dead_Space&oldid=1388168317",
+      "https://deadspace.fandom.com/wiki/Timeline?oldid=180024"
+    ],
+    "notes": ""
+  }
+]

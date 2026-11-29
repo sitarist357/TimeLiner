@@ -93,3 +93,4 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-78 | maps | D-87 | Library of Ohara map | Embed with credit: their interactive One Piece map is shown in the Atlas in a frame, loaded only when picked, with a credit line and a link to their site. Nothing of theirs is copied into TimeLiner. |
 | R-79 | data | dates | A year sourced only to a Wikipedia "set in <year>" category is `inferred`, not `stated`; null release dates are filled only from the cited quote, otherwise the title is left out. |
 | R-80 | agents | cost | Research subagents run on Sonnet (sourced research) or Haiku (simple film lists); Opus only for hard calls (your instruction, 2026-11-29). |
+| R-81 | data | integrity | Data files must contain every field the schema defaults (production reads the JSON without the schema); verify fails on a missing one. Ids are unique across all universes. |

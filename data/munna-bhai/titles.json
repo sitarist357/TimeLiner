@@ -1,0 +1,148 @@
+[
+  {
+    "id": "munna-bhai-mbbs",
+    "title": "Munna Bhai M.B.B.S.",
+    "sort_title": null,
+    "type": "film",
+    "universe": "munna-bhai",
+    "continuity": "munna-bhai-main",
+    "studio_brand": "vinod-chopra-films",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Munna Bhai M.B.B.S.",
+      "wikidata": "Q262778",
+      "tmdb": "19625",
+      "imdb": "tt0374887"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S."
+    ],
+    "notes": "Remade in Telugu, Tamil and Kannada (per article). In-universe dates not given.",
+    "units": [
+      {
+        "id": "munna-bhai-mbbs",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 156,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "undated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year is stated in the article; left undated (relative order only).",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2003-12-18",
+          "end_date": null,
+          "year": 2003,
+          "note": "Wikipedia: \"Released on 18 December 2003\"; infobox December 18, 2003 (India)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Munna_Bhai_M.B.B.S."
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "lage-raho-munna-bhai",
+        "kind": "sequel",
+        "note": "sequel"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "lage-raho-munna-bhai",
+    "title": "Lage Raho Munna Bhai",
+    "sort_title": null,
+    "type": "film",
+    "universe": "munna-bhai",
+    "continuity": "munna-bhai-main",
+    "studio_brand": "vinod-chopra-films",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Lage Raho Munna Bhai",
+      "wikidata": "Q980677",
+      "tmdb": "21461",
+      "imdb": "tt0456144"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lage_Raho_Munna_Bhai"
+    ],
+    "notes": "Gandhigiri-themed sequel with the same characters; the lead says it is a sequel.",
+    "units": [
+      {
+        "id": "lage-raho-munna-bhai",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 144,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "undated",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year is stated in the article; left undated (relative order only).",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2006-09-01",
+          "end_date": null,
+          "year": 2006,
+          "note": "Wikipedia: \"Released worldwide on 1 September 2006\"; infobox September 1, 2006"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Lage_Raho_Munna_Bhai"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "munna-bhai-mbbs",
+        "kind": "sequel",
+        "note": "\"A sequel to Munna Bhai M.B.B.S. (2003)\" (lead)"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

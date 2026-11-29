@@ -1,0 +1,34 @@
+[
+  {
+    "id": "fargo-main",
+    "universe": "fargo",
+    "name": "Fargo (film and anthology series)",
+    "short_name": "Fargo",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1996 film and all five seasons of the FX anthology, in one shared world with minor overlaps. Wikipedia: \"Wikipedia (Fargo TV series): \"Fargo is an anthology series consisting of self-contained seasons, although they all share the same continuity as the film and feature minor overlaps.\" Wikipedia (Fargo 1996): \"Existing in the same fictional continuity as the film, each season features a different story, cast, and timespan.\"\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Fargo_(TV_series)&oldid=1387209818",
+      "https://en.wikipedia.org/w/index.php?title=Fargo_(1996_film)&oldid=1388358247"
+    ],
+    "notes": ""
+  }
+]

@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "berserk-manga",
+    "title": "Berserk",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "berserk",
+    "continuity": "berserk-manga",
+    "studio_brand": "kentaro-miura",
+    "label": null,
+    "platform_or_network": "young-animal",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk (manga)",
+      "wikidata": "Q18558978",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk_(manga)",
+      "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+      "https://berserk.fandom.com/wiki/Black_Swordsman_Arc?oldid=100075",
+      "https://en.wikipedia.org/w/index.php?title=Berserk_(manga)&oldid=1388653595"
+    ],
+    "notes": "Miura died in May 2021 (Wikipedia); Kouji Mori supervises and Studio Gaga draws from volume 42. Chapters (\"episodes\") are numbered here continuously: the 16 Animal House chapters (\"Episode 0-1\" to \"0-16\", unnumbered on Wikipedia) are 1-16 and Young Animal \"Episode N\" is chapter N + 16 (the Young Animal numbering reset to 1 in 1992, Berserk Wiki). Split into volumes from volumes-berserk.json.",
+    "units": [
+      {
+        "id": "berserk-manga-v001",
+        "label": "Volume 1",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1990-11-26",
+          "end_date": null,
+          "year": 1990,
+          "note": "Japanese release (Hakusensha). Chapters 1–3."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Black Swordsman Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 1,
+              "to": 3
+            },
+            "groupings": {
+              "arc": "black-swordsman-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Black_Swordsman_Arc?oldid=100075",
+            "note": "Fandom: episodes 0-1 to 0-8 (total 8). In the story this arc sits between episodes 94 and 95 (chapters 110 and 111 here)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 1,
+            "title": "The Black Swordsman (Episode 0-1)"
+          },
+          {
+            "n": 2,
+            "title": "The Brand (Episode 0-2)"
+          },
+          {
+            "n": 3,
+            "title": "The Guardians of Desire (1) (Episode 0-3)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v002",
+        "label": "Volume 2",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1991-02-26",
+          "end_date": null,
+          "year": 1991,
+          "note": "Japanese release (Hakusensha). Chapters 4–5."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Black Swordsman Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 4,
+              "to": 5
+            },
+            "groupings": {
+              "arc": "black-swordsman-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Black_Swordsman_Arc?oldid=100075",
+            "note": "Fandom: episodes 0-1 to 0-8 (total 8). In the story this arc sits between episodes 94 and 95 (chapters 110 and 111 here)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 4,
+            "title": "The Guardians of Desire (2) (Episode 0-4)"
+          },
+          {
+            "n": 5,
+            "title": "The Guardians of Desire (3) (Episode 0-5)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v003",
+        "label": "Volume 3",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1991-10-25",
+          "end_date": null,
+          "year": 1991,
+          "note": "Japanese release (Hakusensha). Chapters 6–9."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Black Swordsman Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 6,
+              "to": 8
+            },
+            "groupings": {
+              "arc": "black-swordsman-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Black_Swordsman_Arc?oldid=100075",
+            "note": "Fandom: episodes 0-1 to 0-8 (total 8). In the story this arc sits between episodes 94 and 95 (chapters 110 and 111 here)."
+          },
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 9,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 6,
+            "title": "The Guardians of Desire (4) (Episode 0-6)"
+          },
+          {
+            "n": 7,
+            "title": "The Guardians of Desire (5) (Episode 0-7)"
+          },
+          {
+            "n": 8,
+            "title": "The Guardians of Desire (6) (Episode 0-8)"
+          },
+          {
+            "n": 9,
+            "title": "The Golden Age (1) (Episode 0-9)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v004",
+        "label": "Volume 4",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1992-02-26",
+          "end_date": null,
+          "year": 1992,
+          "note": "Japanese release (Hakusensha). Chapters 10–14."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 10,
+              "to": 14
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 10,
+            "title": "The Golden Age (2) (Episode 0-10)"
+          },
+          {
+            "n": 11,
+            "title": "The Golden Age (3) (Episode 0-11)"
+          },
+          {
+            "n": 12,
+            "title": "The Golden Age (4) (Episode 0-12)"
+          },
+          {
+            "n": 13,
+            "title": "The Golden Age (5) (Episode 0-13)"
+          },
+          {
+            "n": 14,
+            "title": "The Golden Age (6) (Episode 0-14)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v005",
+        "label": "Volume 5",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1993-03-29",
+          "end_date": null,
+          "year": 1993,
+          "note": "Japanese release (Hakusensha). Chapters 15–22."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 15,
+              "to": 22
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 15,
+            "title": "The Golden Age (7) (Episode 0-15)"
+          },
+          {
+            "n": 16,
+            "title": "The Golden Age (8) (Episode 0-16)"
+          },
+          {
+            "n": 17,
+            "title": "A Wind of Swords"
+          },
+          {
+            "n": 18,
+            "title": "Nosferatu Zodd (1)"
+          },
+          {
+            "n": 19,
+            "title": "Nosferatu Zodd (2)"
+          },
+          {
+            "n": 20,
+            "title": "Nosferatu Zodd (3)"
+          },
+          {
+            "n": 21,
+            "title": "Nosferatu Zodd (4)"
+          },
+          {
+            "n": 22,
+            "title": "Master of the Sword (1)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v006",
+        "label": "Volume 6",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1993-09-29",
+          "end_date": null,
+          "year": 1993,
+          "note": "Japanese release (Hakusensha). Chapters 23–32."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 23,
+              "to": 32
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 23,
+            "title": "Master of the Sword (2)"
+          },
+          {
+            "n": 24,
+            "title": "Assassin (1)"
+          },
+          {
+            "n": 25,
+            "title": "Assassin (2)"
+          },
+          {
+            "n": 26,
+            "title": "Assassin (3)"
+          },
+          {
+            "n": 27,
+            "title": "Assassin (4)"
+          },
+          {
+            "n": 28,
+            "title": "Precious Thing"
+          },
+          {
+            "n": 29,
+            "title": "Departure for the Front"
+          },
+          {
+            "n": 30,
+            "title": "Engagement"
+          },
+          {
+            "n": 31,
+            "title": "Casca (1)"
+          },
+          {
+            "n": 32,
+            "title": "Casca (2)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v007",
+        "label": "Volume 7",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1994-03-29",
+          "end_date": null,
+          "year": 1994,
+          "note": "Japanese release (Hakusensha). Chapters 33–42."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 33,
+              "to": 42
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 33,
+            "title": "Casca (3)"
+          },
+          {
+            "n": 34,
+            "title": "Prepared for Death (1)"
+          },
+          {
+            "n": 35,
+            "title": "Prepared for Death (2)"
+          },
+          {
+            "n": 36,
+            "title": "Prepared for Death (3)"
+          },
+          {
+            "n": 37,
+            "title": "Survival"
+          },
+          {
+            "n": 38,
+            "title": "Campfire of Dreams"
+          },
+          {
+            "n": 39,
+            "title": "The Battle for Doldrey (1)"
+          },
+          {
+            "n": 40,
+            "title": "The Battle for Doldrey (2)"
+          },
+          {
+            "n": 41,
+            "title": "The Battle for Doldrey (3)"
+          },
+          {
+            "n": 42,
+            "title": "The Battle for Doldrey (4)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v008",
+        "label": "Volume 8",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1994-09-29",
+          "end_date": null,
+          "year": 1994,
+          "note": "Japanese release (Hakusensha). Chapters 43–52."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 43,
+              "to": 52
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 43,
+            "title": "The Battle for Doldrey (5)"
+          },
+          {
+            "n": 44,
+            "title": "The Battle for Doldrey (6)"
+          },
+          {
+            "n": 45,
+            "title": "Triumphant Return"
+          },
+          {
+            "n": 46,
+            "title": "Moment of Glory"
+          },
+          {
+            "n": 47,
+            "title": "Tombstone of Flame (1)"
+          },
+          {
+            "n": 48,
+            "title": "Tombstone of Flame (2)"
+          },
+          {
+            "n": 49,
+            "title": "One Snowy Night"
+          },
+          {
+            "n": 50,
+            "title": "The Morning Departure (1)"
+          },
+          {
+            "n": 51,
+            "title": "The Morning Departure (2)"
+          },
+          {
+            "n": 52,
+            "title": "The Morning Departure (3)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v009",
+        "label": "Volume 9",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1995-03-29",
+          "end_date": null,
+          "year": 1995,
+          "note": "Japanese release (Hakusensha). Chapters 53–63."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 53,
+              "to": 63
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 53,
+            "title": "Knight of Skeleton"
+          },
+          {
+            "n": 54,
+            "title": "Start of the Everlasting Night"
+          },
+          {
+            "n": 55,
+            "title": "The Fallen Hawk"
+          },
+          {
+            "n": 56,
+            "title": "Demise of a Dream"
+          },
+          {
+            "n": 57,
+            "title": "Arms Tournament"
+          },
+          {
+            "n": 58,
+            "title": "The Fugitives"
+          },
+          {
+            "n": 59,
+            "title": "The Fighter"
+          },
+          {
+            "n": 60,
+            "title": "Comrades in Arms"
+          },
+          {
+            "n": 61,
+            "title": "Confession"
+          },
+          {
+            "n": 62,
+            "title": "Wounds (1)"
+          },
+          {
+            "n": 63,
+            "title": "Wounds (2)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v010",
+        "label": "Volume 10",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1995-09-29",
+          "end_date": null,
+          "year": 1995,
+          "note": "Japanese release (Hakusensha). Chapters 64–74."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 64,
+              "to": 74
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 64,
+            "title": "Sparks from a Sword Tip"
+          },
+          {
+            "n": 65,
+            "title": "Infiltrating Windham (1)"
+          },
+          {
+            "n": 66,
+            "title": "Infiltrating Windham (2)"
+          },
+          {
+            "n": 67,
+            "title": "Festival's Eve (1)"
+          },
+          {
+            "n": 68,
+            "title": "Festival's Eve (2)"
+          },
+          {
+            "n": 69,
+            "title": "Thousand-Year Fiefdom"
+          },
+          {
+            "n": 70,
+            "title": "Reunion in the Abyss"
+          },
+          {
+            "n": 71,
+            "title": "A Way Through"
+          },
+          {
+            "n": 72,
+            "title": "Bakiraka (1)"
+          },
+          {
+            "n": 73,
+            "title": "Bakiraka (2)"
+          },
+          {
+            "n": 74,
+            "title": "Flower of the Stone Castle"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v011",
+        "label": "Volume 11",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1996-03-29",
+          "end_date": null,
+          "year": 1996,
+          "note": "Japanese release (Hakusensha). Chapters 75–85."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 75,
+              "to": 85
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 75,
+            "title": "Devil Dogs (1)"
+          },
+          {
+            "n": 76,
+            "title": "Devil Dogs (2)"
+          },
+          {
+            "n": 77,
+            "title": "Devil Dogs (3)"
+          },
+          {
+            "n": 78,
+            "title": "Devil Dogs (4)"
+          },
+          {
+            "n": 79,
+            "title": "Roar of the Wild Beast"
+          },
+          {
+            "n": 80,
+            "title": "Forest of Tragedy"
+          },
+          {
+            "n": 81,
+            "title": "Mortal Combat (1)"
+          },
+          {
+            "n": 82,
+            "title": "Mortal Combat (2)"
+          },
+          {
+            "n": 83,
+            "title": "Armour to the Heart"
+          },
+          {
+            "n": 84,
+            "title": "The Flying One"
+          },
+          {
+            "n": 85,
+            "title": "The Immortal Once Again"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v012",
+        "label": "Volume 12",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1996-09-27",
+          "end_date": null,
+          "year": 1996,
+          "note": "Japanese release (Hakusensha). Chapters 86–95."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 86,
+              "to": 95
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 86,
+            "title": "Requiem of the Wind"
+          },
+          {
+            "n": 87,
+            "title": "The Warriors of Twilight"
+          },
+          {
+            "n": 88,
+            "title": "Back Alley Boy"
+          },
+          {
+            "n": 89,
+            "title": "Eclipse"
+          },
+          {
+            "n": 90,
+            "title": "The Promised Time"
+          },
+          {
+            "n": 91,
+            "title": "Advent"
+          },
+          {
+            "n": 92,
+            "title": "The Inhuman Host"
+          },
+          {
+            "n": 93,
+            "title": "The Castle"
+          },
+          {
+            "n": 94,
+            "title": "Parting"
+          },
+          {
+            "n": 95,
+            "title": "The Feast"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v013",
+        "label": "Volume 13",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1997-03-27",
+          "end_date": null,
+          "year": 1997,
+          "note": "Japanese release (Hakusensha). Chapters 96–107."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 96,
+              "to": 107
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 96,
+            "title": "Storm of Death (1)"
+          },
+          {
+            "n": 97,
+            "title": "Storm of Death (2)"
+          },
+          {
+            "n": 98,
+            "title": "God of the Abyss"
+          },
+          {
+            "n": 100,
+            "title": "Lifeblood"
+          },
+          {
+            "n": 101,
+            "title": "Quickening"
+          },
+          {
+            "n": 102,
+            "title": "Birth"
+          },
+          {
+            "n": 103,
+            "title": "Afterglow of the Right Eye"
+          },
+          {
+            "n": 104,
+            "title": "Escape"
+          },
+          {
+            "n": 105,
+            "title": "Awakening to a Nightmare"
+          },
+          {
+            "n": 106,
+            "title": "The Sprint"
+          },
+          {
+            "n": 107,
+            "title": "Vow of Retaliation"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v014",
+        "label": "Volume 14",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 140,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1997-09-29",
+          "end_date": null,
+          "year": 1997,
+          "note": "Japanese release (Hakusensha). Chapters 108–115."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Golden Age Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 108,
+              "to": 110
+            },
+            "groupings": {
+              "arc": "golden-age-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Golden_Age_Arc?oldid=100077",
+            "note": "Fandom: episodes 0-9 to 94 (the infobox says \"Total: 101\", the listed range is 8 + 94 = 102). Chapter n = Young Animal episode + 16."
+          },
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 111,
+              "to": 115
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 108,
+            "title": "Demon Infant"
+          },
+          {
+            "n": 109,
+            "title": "Armament"
+          },
+          {
+            "n": 110,
+            "title": "He Who Hunts Dragons"
+          },
+          {
+            "n": 111,
+            "title": "The Black Swordsman, Once More"
+          },
+          {
+            "n": 112,
+            "title": "The Elves of Misty Valley"
+          },
+          {
+            "n": 113,
+            "title": "Jill"
+          },
+          {
+            "n": 114,
+            "title": "By Air"
+          },
+          {
+            "n": 115,
+            "title": "Elf Bugs"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v015",
+        "label": "Volume 15",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 150,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1998-01-29",
+          "end_date": null,
+          "year": 1998,
+          "note": "Japanese release (Hakusensha). Chapters 116–126."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 116,
+              "to": 126
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 116,
+            "title": "Queen"
+          },
+          {
+            "n": 117,
+            "title": "Elf Fire"
+          },
+          {
+            "n": 118,
+            "title": "Red-Eyed Peekaf"
+          },
+          {
+            "n": 119,
+            "title": "The Recollected Girl"
+          },
+          {
+            "n": 120,
+            "title": "The World of Winged Things"
+          },
+          {
+            "n": 121,
+            "title": "Guardians (1)"
+          },
+          {
+            "n": 122,
+            "title": "Guardians (2)"
+          },
+          {
+            "n": 123,
+            "title": "Pursuers"
+          },
+          {
+            "n": 124,
+            "title": "The Misty Valley (1)"
+          },
+          {
+            "n": 125,
+            "title": "The Misty Valley (2)"
+          },
+          {
+            "n": 126,
+            "title": "Cocoons"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v016",
+        "label": "Volume 16",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 160,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1998-08-26",
+          "end_date": null,
+          "year": 1998,
+          "note": "Japanese release (Hakusensha). Chapters 127–137."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 127,
+              "to": 137
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 127,
+            "title": "Monster"
+          },
+          {
+            "n": 128,
+            "title": "Sky Demon"
+          },
+          {
+            "n": 129,
+            "title": "A Bloody Night Sky"
+          },
+          {
+            "n": 130,
+            "title": "The Space Between Demon and Man"
+          },
+          {
+            "n": 131,
+            "title": "Firefly"
+          },
+          {
+            "n": 132,
+            "title": "The Way Home"
+          },
+          {
+            "n": 133,
+            "title": "Blue Sky Elf"
+          },
+          {
+            "n": 134,
+            "title": ""
+          },
+          {
+            "n": 135,
+            "title": "The Holy Iron Chain Knights (1)"
+          },
+          {
+            "n": 136,
+            "title": "The Holy Iron Chain Knights (2)"
+          },
+          {
+            "n": 137,
+            "title": "The Hollow Idol"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v017",
+        "label": "Volume 17",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 170,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1999-03-29",
+          "end_date": null,
+          "year": 1999,
+          "note": "Japanese release (Hakusensha). Chapters 138–148."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 138,
+              "to": 148
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 138,
+            "title": "The Unseen"
+          },
+          {
+            "n": 139,
+            "title": "Night of Miracles"
+          },
+          {
+            "n": 140,
+            "title": "Past and Future"
+          },
+          {
+            "n": 141,
+            "title": "Morning of Truth"
+          },
+          {
+            "n": 142,
+            "title": "Revelations (1)"
+          },
+          {
+            "n": 143,
+            "title": "Revelations (2)"
+          },
+          {
+            "n": 144,
+            "title": "Revelations (3)"
+          },
+          {
+            "n": 145,
+            "title": "Cracks in the Blade"
+          },
+          {
+            "n": 146,
+            "title": "A Feeble Flame"
+          },
+          {
+            "n": 147,
+            "title": "To Holy Ground (1)"
+          },
+          {
+            "n": 148,
+            "title": "To Holy Ground (2)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v018",
+        "label": "Volume 18",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 180,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1999-10-01",
+          "end_date": null,
+          "year": 1999,
+          "note": "Japanese release (Hakusensha). Chapters 149–159."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 149,
+              "to": 159
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 149,
+            "title": "Kushan Scouts (1)"
+          },
+          {
+            "n": 150,
+            "title": "Kushan Scouts (2)"
+          },
+          {
+            "n": 151,
+            "title": "Tower of Shadow (1)"
+          },
+          {
+            "n": 152,
+            "title": "Tower of Shadow (2)"
+          },
+          {
+            "n": 153,
+            "title": "Children of Shadow"
+          },
+          {
+            "n": 154,
+            "title": "Fierce Believer"
+          },
+          {
+            "n": 155,
+            "title": "Bowels of the Holy Ground"
+          },
+          {
+            "n": 156,
+            "title": "The Witch"
+          },
+          {
+            "n": 157,
+            "title": "Spirit Road (1)"
+          },
+          {
+            "n": 158,
+            "title": "Spirit Road (2)"
+          },
+          {
+            "n": 159,
+            "title": "Pillar of Flame"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v019",
+        "label": "Volume 19",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 190,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2000-03-29",
+          "end_date": null,
+          "year": 2000,
+          "note": "Japanese release (Hakusensha). Chapters 160–170."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 160,
+              "to": 170
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 160,
+            "title": "The Black Swordsman on Holy Ground"
+          },
+          {
+            "n": 161,
+            "title": "Straying"
+          },
+          {
+            "n": 162,
+            "title": "Ambition Boy"
+          },
+          {
+            "n": 163,
+            "title": "Den of Evil"
+          },
+          {
+            "n": 164,
+            "title": "The Reunion"
+          },
+          {
+            "n": 165,
+            "title": "Ambush"
+          },
+          {
+            "n": 166,
+            "title": "The Cliff"
+          },
+          {
+            "n": 167,
+            "title": "Captives"
+          },
+          {
+            "n": 168,
+            "title": "The Iron Maiden"
+          },
+          {
+            "n": 169,
+            "title": "Blood Flow of the Dead (1)"
+          },
+          {
+            "n": 170,
+            "title": "Blood Flow of the Dead (2)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v020",
+        "label": "Volume 20",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 200,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2000-10-27",
+          "end_date": null,
+          "year": 2000,
+          "note": "Japanese release (Hakusensha). Chapters 171–181."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 171,
+              "to": 181
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 171,
+            "title": "The Spider's Thread"
+          },
+          {
+            "n": 172,
+            "title": "Those Who Dance at the Summit, Those Who Creep in the Depths"
+          },
+          {
+            "n": 173,
+            "title": "Hell's Angels"
+          },
+          {
+            "n": 174,
+            "title": "One Unknown in the Depths of Depths"
+          },
+          {
+            "n": 175,
+            "title": "The Threatened"
+          },
+          {
+            "n": 176,
+            "title": "Omens"
+          },
+          {
+            "n": 177,
+            "title": "Martyrdom"
+          },
+          {
+            "n": 178,
+            "title": "Collapse"
+          },
+          {
+            "n": 179,
+            "title": "Shadows of Idea (1)"
+          },
+          {
+            "n": 180,
+            "title": "Shadows of Idea (2)"
+          },
+          {
+            "n": 181,
+            "title": "Shadows of Idea (3)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v021",
+        "label": "Volume 21",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 210,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001-05-29",
+          "end_date": null,
+          "year": 2001,
+          "note": "Japanese release (Hakusensha). Chapters 182–192."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 182,
+              "to": 192
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Conviction_Arc?oldid=99469",
+            "note": "Fandom: episodes 95-176 (total 82). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 182,
+            "title": "Leaping Fish"
+          },
+          {
+            "n": 183,
+            "title": "Bestial Priest (1)"
+          },
+          {
+            "n": 184,
+            "title": "Bestial Priest (2)"
+          },
+          {
+            "n": 185,
+            "title": "Those Who Cling, Those Who Struggle"
+          },
+          {
+            "n": 186,
+            "title": "Tidal Wave of Darkness (1)"
+          },
+          {
+            "n": 187,
+            "title": "Tidal Wave of Darkness (2)"
+          },
+          {
+            "n": 188,
+            "title": "Resonance"
+          },
+          {
+            "n": 189,
+            "title": "The Sky Fall"
+          },
+          {
+            "n": 190,
+            "title": "Daybreak"
+          },
+          {
+            "n": 191,
+            "title": "The Arrival"
+          },
+          {
+            "n": 192,
+            "title": "Determination and Departure"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v022",
+        "label": "Volume 22",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 220,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001-12-19",
+          "end_date": null,
+          "year": 2001,
+          "note": "Japanese release (Hakusensha). Chapters 193–202."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 193,
+              "to": 202
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 193,
+            "title": "The Rent World"
+          },
+          {
+            "n": 194,
+            "title": "Reunion on the Hill of Swords"
+          },
+          {
+            "n": 195,
+            "title": "The Beast Swordsman VS The Black Swordsman"
+          },
+          {
+            "n": 196,
+            "title": "Unchanged"
+          },
+          {
+            "n": 197,
+            "title": "Prologue to the War"
+          },
+          {
+            "n": 198,
+            "title": "Fierce Kushan Attack"
+          },
+          {
+            "n": 199,
+            "title": "War Cry of the Wind (1)"
+          },
+          {
+            "n": 200,
+            "title": "War Cry of the Wind (2)"
+          },
+          {
+            "n": 201,
+            "title": "Of Snow and Flames/First Act"
+          },
+          {
+            "n": 202,
+            "title": "Of Snow and Flames/Final Act"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v023",
+        "label": "Volume 23",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 230,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2002-06-28",
+          "end_date": null,
+          "year": 2002,
+          "note": "Japanese release (Hakusensha). Chapters 203–212."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 203,
+              "to": 212
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 203,
+            "title": "Winter Journey (1)"
+          },
+          {
+            "n": 204,
+            "title": "Winter Journey (2)"
+          },
+          {
+            "n": 205,
+            "title": "Scattered Time"
+          },
+          {
+            "n": 206,
+            "title": "Fangs of Ego"
+          },
+          {
+            "n": 207,
+            "title": "Wilderness Reunion"
+          },
+          {
+            "n": 208,
+            "title": "The War Demons"
+          },
+          {
+            "n": 209,
+            "title": "Banner of the Flying Sword"
+          },
+          {
+            "n": 210,
+            "title": "Wings of Light and Darkness"
+          },
+          {
+            "n": 211,
+            "title": "The Night of Falling Stars"
+          },
+          {
+            "n": 212,
+            "title": "Like a Baby"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v024",
+        "label": "Volume 24",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 240,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2002-12-19",
+          "end_date": null,
+          "year": 2002,
+          "note": "Japanese release (Hakusensha). Chapters 213–222."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 213,
+              "to": 222
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 213,
+            "title": "Trolls"
+          },
+          {
+            "n": 214,
+            "title": "The Witch"
+          },
+          {
+            "n": 215,
+            "title": "Mansion of the Spirit Tree (1)"
+          },
+          {
+            "n": 216,
+            "title": "Mansion of the Spirit Tree (2)"
+          },
+          {
+            "n": 217,
+            "title": "The Astral World"
+          },
+          {
+            "n": 218,
+            "title": "Magic Stone"
+          },
+          {
+            "n": 219,
+            "title": "Elementals"
+          },
+          {
+            "n": 220,
+            "title": "Enoch Village"
+          },
+          {
+            "n": 221,
+            "title": "Ambition and Reflection"
+          },
+          {
+            "n": 222,
+            "title": "Troll Raid"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v025",
+        "label": "Volume 25",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 250,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2003-06-27",
+          "end_date": null,
+          "year": 2003,
+          "note": "Japanese release (Hakusensha). Chapters 223–232."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 223,
+              "to": 232
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 223,
+            "title": "Magic Sword"
+          },
+          {
+            "n": 224,
+            "title": "Mirror of Sin"
+          },
+          {
+            "n": 225,
+            "title": "Magic"
+          },
+          {
+            "n": 226,
+            "title": "The Arcana of Invocation"
+          },
+          {
+            "n": 227,
+            "title": "Evil Horde (1)"
+          },
+          {
+            "n": 228,
+            "title": "Evil Horde (2)"
+          },
+          {
+            "n": 229,
+            "title": "Raging Torrent"
+          },
+          {
+            "n": 230,
+            "title": "Shaman"
+          },
+          {
+            "n": 231,
+            "title": "Qliphoth"
+          },
+          {
+            "n": 232,
+            "title": "Taint"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v026",
+        "label": "Volume 26",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 260,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2003-12-19",
+          "end_date": null,
+          "year": 2003,
+          "note": "Japanese release (Hakusensha). Chapters 233–242."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 233,
+              "to": 242
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 233,
+            "title": "Retribution"
+          },
+          {
+            "n": 234,
+            "title": "Redemption"
+          },
+          {
+            "n": 235,
+            "title": "Vicinity of the Netherworld"
+          },
+          {
+            "n": 236,
+            "title": "Whore Princess of the Uterine Sea"
+          },
+          {
+            "n": 237,
+            "title": "Companions"
+          },
+          {
+            "n": 238,
+            "title": "Claw Marks"
+          },
+          {
+            "n": 239,
+            "title": "The Blaze (1)"
+          },
+          {
+            "n": 240,
+            "title": "The Blaze (2)"
+          },
+          {
+            "n": 241,
+            "title": "The Berserker Armor (1)"
+          },
+          {
+            "n": 242,
+            "title": "The Berserker Armor (2)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v027",
+        "label": "Volume 27",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 270,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2004-07-29",
+          "end_date": null,
+          "year": 2004,
+          "note": "Japanese release (Hakusensha). Chapters 243–252."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 243,
+              "to": 252
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 243,
+            "title": "Fire Dragon"
+          },
+          {
+            "n": 244,
+            "title": "The Depths of Hellfire"
+          },
+          {
+            "n": 245,
+            "title": "Departure of Flame"
+          },
+          {
+            "n": 246,
+            "title": "Demon City"
+          },
+          {
+            "n": 247,
+            "title": "Dread Emperor"
+          },
+          {
+            "n": 248,
+            "title": "The Daka"
+          },
+          {
+            "n": 249,
+            "title": "Demon Knights"
+          },
+          {
+            "n": 250,
+            "title": "Demon God"
+          },
+          {
+            "n": 251,
+            "title": "The Sleeping Princess Awakens"
+          },
+          {
+            "n": 252,
+            "title": "The Sound of the Sea"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v028",
+        "label": "Volume 28",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 280,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2005-02-28",
+          "end_date": null,
+          "year": 2005,
+          "note": "Japanese release (Hakusensha). Chapters 253–262."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 253,
+              "to": 262
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 253,
+            "title": "Proclaimed Omens"
+          },
+          {
+            "n": 254,
+            "title": "The Boy in the Moonlight"
+          },
+          {
+            "n": 255,
+            "title": "Familiars"
+          },
+          {
+            "n": 256,
+            "title": "Supernatural Fog"
+          },
+          {
+            "n": 257,
+            "title": "Sea Beast (Makara)"
+          },
+          {
+            "n": 258,
+            "title": "The Roar of the Sea"
+          },
+          {
+            "n": 259,
+            "title": "Superhuman (Jnanin)"
+          },
+          {
+            "n": 260,
+            "title": "Navy Yard"
+          },
+          {
+            "n": 261,
+            "title": "City of Humans"
+          },
+          {
+            "n": 262,
+            "title": "The Kite and the Owl of the Wharf"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v029",
+        "label": "Volume 29",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 290,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2005-09-29",
+          "end_date": null,
+          "year": 2005,
+          "note": "Japanese release (Hakusensha). Chapters 263–272."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 263,
+              "to": 272
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 263,
+            "title": "Bloodshed"
+          },
+          {
+            "n": 264,
+            "title": "Warrior"
+          },
+          {
+            "n": 265,
+            "title": "A Meager Supper"
+          },
+          {
+            "n": 266,
+            "title": "Homing"
+          },
+          {
+            "n": 267,
+            "title": "Vandimion"
+          },
+          {
+            "n": 268,
+            "title": "In the Garden"
+          },
+          {
+            "n": 269,
+            "title": "The White Lily of the Field"
+          },
+          {
+            "n": 270,
+            "title": "Mother"
+          },
+          {
+            "n": 271,
+            "title": "The Ball"
+          },
+          {
+            "n": 272,
+            "title": "The Colonnade Chamber"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v030",
+        "label": "Volume 30",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 300,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2006-03-29",
+          "end_date": null,
+          "year": 2006,
+          "note": "Japanese release (Hakusensha). Chapters 273–282."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 273,
+              "to": 282
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 273,
+            "title": "Duel"
+          },
+          {
+            "n": 274,
+            "title": "Suzerain of the Religious Domain"
+          },
+          {
+            "n": 275,
+            "title": "Enchanted Tiger"
+          },
+          {
+            "n": 276,
+            "title": "Intrusion"
+          },
+          {
+            "n": 277,
+            "title": "The Rusted Birdcage"
+          },
+          {
+            "n": 278,
+            "title": "A Proclamation of War"
+          },
+          {
+            "n": 279,
+            "title": "Demon Beast Invasion"
+          },
+          {
+            "n": 280,
+            "title": "Divine Revelation"
+          },
+          {
+            "n": 281,
+            "title": "City of Demon Beasts (1)"
+          },
+          {
+            "n": 282,
+            "title": "City of Demon Beasts (2)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v031",
+        "label": "Volume 31",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 310,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2006-09-29",
+          "end_date": null,
+          "year": 2006,
+          "note": "Japanese release (Hakusensha). Chapters 283–292."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 283,
+              "to": 292
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 283,
+            "title": "Scorching Bay"
+          },
+          {
+            "n": 284,
+            "title": "Blaze Rod"
+          },
+          {
+            "n": 285,
+            "title": "Sword Beast"
+          },
+          {
+            "n": 286,
+            "title": "Paramarishia Senani"
+          },
+          {
+            "n": 287,
+            "title": "Eastern Magic"
+          },
+          {
+            "n": 288,
+            "title": "The Coiler"
+          },
+          {
+            "n": 289,
+            "title": "Bursting Flame"
+          },
+          {
+            "n": 290,
+            "title": "Thunder Emperor"
+          },
+          {
+            "n": 291,
+            "title": "Attack of the Demon Army"
+          },
+          {
+            "n": 292,
+            "title": "Cloud Cluster"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v032",
+        "label": "Volume 32",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 320,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-11-29",
+          "end_date": null,
+          "year": 2007,
+          "note": "Japanese release (Hakusensha). Chapters 293–302."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 293,
+              "to": 302
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 293,
+            "title": "Human Bullet"
+          },
+          {
+            "n": 294,
+            "title": "Setting Sail"
+          },
+          {
+            "n": 295,
+            "title": "Massive Invasion (1)"
+          },
+          {
+            "n": 296,
+            "title": "Massive Invasion (2)"
+          },
+          {
+            "n": 297,
+            "title": "The Flight"
+          },
+          {
+            "n": 298,
+            "title": "The Torn Battlefield"
+          },
+          {
+            "n": 299,
+            "title": "Wind Coil"
+          },
+          {
+            "n": 300,
+            "title": "The Midland Regular Army"
+          },
+          {
+            "n": 301,
+            "title": "Hero"
+          },
+          {
+            "n": 302,
+            "title": "On Board"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v033",
+        "label": "Volume 33",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 330,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2008-10-24",
+          "end_date": null,
+          "year": 2008,
+          "note": "Japanese release (Hakusensha). Chapters 303–312."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 303,
+              "to": 312
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 303,
+            "title": "Bubbles of Futility"
+          },
+          {
+            "n": 304,
+            "title": "Naval Battle (1)"
+          },
+          {
+            "n": 305,
+            "title": "Naval Battle (2)"
+          },
+          {
+            "n": 306,
+            "title": "A Howl from the Darkness"
+          },
+          {
+            "n": 307,
+            "title": "Dream of Foresight"
+          },
+          {
+            "n": 308,
+            "title": "Fog of Death"
+          },
+          {
+            "n": 309,
+            "title": "Silent Darkness"
+          },
+          {
+            "n": 310,
+            "title": "Exodus"
+          },
+          {
+            "n": 311,
+            "title": "Shiva"
+          },
+          {
+            "n": 312,
+            "title": "The Heavens Shook"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v034",
+        "label": "Volume 34",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 340,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-09-25",
+          "end_date": null,
+          "year": 2009,
+          "note": "Japanese release (Hakusensha). Chapters 313–322."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 313,
+              "to": 322
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 313,
+            "title": "Giant God of Blindness"
+          },
+          {
+            "n": 314,
+            "title": "Demonic Release"
+          },
+          {
+            "n": 315,
+            "title": "Inhuman Battlefield"
+          },
+          {
+            "n": 316,
+            "title": "The Medium of the Hawk"
+          },
+          {
+            "n": 317,
+            "title": "Chaos"
+          },
+          {
+            "n": 318,
+            "title": "The Flight"
+          },
+          {
+            "n": 319,
+            "title": "Backlighting"
+          },
+          {
+            "n": 320,
+            "title": "Fissure"
+          },
+          {
+            "n": 321,
+            "title": "Creation"
+          },
+          {
+            "n": 322,
+            "title": "Fantasia"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v035",
+        "label": "Volume 35",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 350,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-09-29",
+          "end_date": null,
+          "year": 2010,
+          "note": "Japanese release (Hakusensha). Chapters 323–331."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 323,
+              "to": 323
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Millennium_Falcon_Arc?oldid=100439",
+            "note": "Fandom: episodes 177-307 (131 total). Chapter n = episode + 16."
+          },
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 324,
+              "to": 331
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 323,
+            "title": "Falconia"
+          },
+          {
+            "n": 324,
+            "title": "Ghost Ship (1)"
+          },
+          {
+            "n": 325,
+            "title": "Ghost Ship (2)"
+          },
+          {
+            "n": 326,
+            "title": "Ghost Ship (3)"
+          },
+          {
+            "n": 327,
+            "title": "Solitary Island"
+          },
+          {
+            "n": 328,
+            "title": "Girl of the Roaring Torrent"
+          },
+          {
+            "n": 329,
+            "title": "Denizens of the Sinister Sea"
+          },
+          {
+            "n": 330,
+            "title": "Human Tentacles"
+          },
+          {
+            "n": 331,
+            "title": "The Tentacled Ship"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v036",
+        "label": "Volume 36",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 360,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-09-23",
+          "end_date": null,
+          "year": 2011,
+          "note": "Japanese release (Hakusensha). Chapters 332–340."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 332,
+              "to": 340
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 332,
+            "title": "Full Moon (1)"
+          },
+          {
+            "n": 333,
+            "title": "Full Moon (2)"
+          },
+          {
+            "n": 334,
+            "title": "Beastman"
+          },
+          {
+            "n": 335,
+            "title": "Sea God (1)"
+          },
+          {
+            "n": 336,
+            "title": "Sea God (2)"
+          },
+          {
+            "n": 337,
+            "title": "Sea God (3)"
+          },
+          {
+            "n": 338,
+            "title": "Booming Art"
+          },
+          {
+            "n": 339,
+            "title": "A Call from the Deep"
+          },
+          {
+            "n": 340,
+            "title": "Merrow (1)"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v037",
+        "label": "Volume 37",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 370,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-03-29",
+          "end_date": null,
+          "year": 2013,
+          "note": "Japanese release (Hakusensha). Chapters 341–349."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 341,
+              "to": 349
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 341,
+            "title": "Merrow (2)"
+          },
+          {
+            "n": 342,
+            "title": "Siren"
+          },
+          {
+            "n": 343,
+            "title": "Surfacing"
+          },
+          {
+            "n": 344,
+            "title": "Shooting Star"
+          },
+          {
+            "n": 345,
+            "title": "Spring Flowers of Distant Days (1)"
+          },
+          {
+            "n": 346,
+            "title": "Spring Flowers of Distant Days (2)"
+          },
+          {
+            "n": 347,
+            "title": "Spring Flowers of Distant Days (3)"
+          },
+          {
+            "n": 348,
+            "title": "Covered Wagon"
+          },
+          {
+            "n": 349,
+            "title": "Paradise"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v038",
+        "label": "Volume 38",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 380,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-06-24",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Hakusensha). Chapters 350–358."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 350,
+              "to": 358
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 350,
+            "title": "City of Men"
+          },
+          {
+            "n": 351,
+            "title": "The Divine Right of Kings"
+          },
+          {
+            "n": 352,
+            "title": "Pandemonium"
+          },
+          {
+            "n": 353,
+            "title": "Bridge of Parting"
+          },
+          {
+            "n": 354,
+            "title": "Twilight Assassin"
+          },
+          {
+            "n": 355,
+            "title": "Royal Capital in the Moonlight"
+          },
+          {
+            "n": 356,
+            "title": "Night Fight"
+          },
+          {
+            "n": 357,
+            "title": "Soaring Escape"
+          },
+          {
+            "n": 358,
+            "title": "Landfall"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v039",
+        "label": "Volume 39",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 390,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-06-23",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Hakusensha). Chapters 359–366."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 359,
+              "to": 366
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 359,
+            "title": "Flame Puppet"
+          },
+          {
+            "n": 360,
+            "title": "Village of Witches"
+          },
+          {
+            "n": 361,
+            "title": "Great Gurus"
+          },
+          {
+            "n": 362,
+            "title": "Elfhelm"
+          },
+          {
+            "n": 363,
+            "title": "The Flower Storm Monarch"
+          },
+          {
+            "n": 364,
+            "title": "Dimly Lit Wasteland"
+          },
+          {
+            "n": 365,
+            "title": "The Corridor of Dreams"
+          },
+          {
+            "n": 366,
+            "title": "Fragments of Memory"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v040",
+        "label": "Volume 40",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 400,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-09-28",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Hakusensha). Chapters 367–373."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 367,
+              "to": 373
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 367,
+            "title": "Forest of Corpses and Thorned Cedars"
+          },
+          {
+            "n": 368,
+            "title": "Main Culprits"
+          },
+          {
+            "n": 369,
+            "title": "The Final Fragment"
+          },
+          {
+            "n": 370,
+            "title": "Awakening"
+          },
+          {
+            "n": 371,
+            "title": "On the Sun-Dappled Ground"
+          },
+          {
+            "n": 372,
+            "title": "Jötunn"
+          },
+          {
+            "n": 373,
+            "title": "Triumphant Return at Dawn"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v041",
+        "label": "Volume 41",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 410,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-12-24",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Hakusensha). Chapters 374–380."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 374,
+              "to": 380
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 374,
+            "title": "The Dawn of an Empire"
+          },
+          {
+            "n": 375,
+            "title": "Barrier"
+          },
+          {
+            "n": 376,
+            "title": "The Cherry Orchard"
+          },
+          {
+            "n": 377,
+            "title": "The Ravine"
+          },
+          {
+            "n": 378,
+            "title": "Death Vision"
+          },
+          {
+            "n": 379,
+            "title": "Leaping Monkey"
+          },
+          {
+            "n": 380,
+            "title": "Tears of Morning Dew"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v042",
+        "label": "Volume 42",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 420,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-09-29",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Hakusensha). Chapters 381–389."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 381,
+              "to": 389
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 381,
+            "title": "Stillness Following the Full Moon"
+          },
+          {
+            "n": 382,
+            "title": "Eye of the Maelstrom"
+          },
+          {
+            "n": 383,
+            "title": "Petals Into Thin Air"
+          },
+          {
+            "n": 384,
+            "title": "The Corroders"
+          },
+          {
+            "n": 385,
+            "title": "The Fleeting Crescent Island"
+          },
+          {
+            "n": 386,
+            "title": "Refugees on the Western Sea"
+          },
+          {
+            "n": 387,
+            "title": "A Dying Light in the Night's Dark Confines"
+          },
+          {
+            "n": 388,
+            "title": "The Red Raven Sleeps in Her Cage"
+          },
+          {
+            "n": 389,
+            "title": "The Crippled Rusty Frame"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-v043",
+        "label": "Volume 43",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 430,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-08-29",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Hakusensha). Chapters 390–398."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 390,
+              "to": 398
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 390,
+            "title": "Will the Sleeping Beast of Darkness Just Quietly Loiter?"
+          },
+          {
+            "n": 391,
+            "title": "An Early Morning of Lingering Night Fog"
+          },
+          {
+            "n": 392,
+            "title": "The Trembling Water’s Surface and the Specter of War"
+          },
+          {
+            "n": 393,
+            "title": "Wolf in Sheep’s Clothing"
+          },
+          {
+            "n": 394,
+            "title": "The Summoned Assassin"
+          },
+          {
+            "n": 395,
+            "title": "Those Who Dance in the Depths of Hell"
+          },
+          {
+            "n": 396,
+            "title": "The Shadow Dies Twice"
+          },
+          {
+            "n": 397,
+            "title": "The Crescent Moon Shines Upon the Exile's Back"
+          },
+          {
+            "n": 398,
+            "title": "Burial Chamber"
+          }
+        ]
+      },
+      {
+        "id": "berserk-manga-uncollected",
+        "label": "Chapters 399–402 (not yet in a volume)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), Black Swordsman, Conviction, Millennium Falcon and Fantasia arcs",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" [Fandom, Black Swordsman Arc] \"In-universe, this arc takes place between episodes 94 and 95 of the manga, in-between the Golden Age Arc and Conviction Arc.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Story order is the Golden Age Arc (chapters 9-110 here), then the Black Swordsman Arc (1-8), then Conviction onwards; the unit is ordered as one run. Ongoing: Wikipedia: \"Following Miura's death in May 2021, the final chapter that he worked on was published posthumously in September of that same year; the series resumed in June 2022, under the supervision of … Kouji Mori and … Studio Gaga.\"",
+          "order_index": 440,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-09",
+          "end_date": "2026-07",
+          "year": 2025,
+          "note": "Wikipedia lists chapters 383-386 (n 399-402) among \"The following have not been released in collected volumes\" without dates; the months come from the Berserk Wiki episode pages: Episode 383 \"pub date = 2025-09-12\" (https://berserk.fandom.com/wiki/Episode_383_(Manga)?oldid=100095) and Episode 386 \"pub date = 2026-07-10\" (https://berserk.fandom.com/wiki/Episode_386_(Manga)?oldid=100330)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Berserk_chapters&oldid=1387624861"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Fantasia Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 399,
+              "to": null
+            },
+            "groupings": {
+              "arc": "fantasia-arc"
+            },
+            "filler": false,
+            "source_url": "https://berserk.fandom.com/wiki/Fantasia_Arc?oldid=100403",
+            "note": "Fandom: \"308-ongoing\", the current arc. Chapter n = episode + 16."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 399,
+            "title": "Anadi-avidya"
+          },
+          {
+            "n": 400,
+            "title": "The Shifting Mirrorlike Waters and the Lingering Glow of Eidolic Fires"
+          },
+          {
+            "n": 401,
+            "title": "The Tide Turns"
+          },
+          {
+            "n": 402,
+            "title": "Can You Catch Hold of a Migrating Bird in the Clouds?"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-1997-anime",
+        "kind": "adapts",
+        "note": "volumes 1-13 in part"
+      },
+      {
+        "to": "berserk-golden-age-arc-1",
+        "kind": "adapts",
+        "note": "Golden Age Arc"
+      },
+      {
+        "to": "berserk-2016-anime",
+        "kind": "adapts",
+        "note": "Conviction and the first half of the Millennium Falcon arc"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "berserk-1997-anime",
+    "title": "Berserk (1997)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "berserk",
+    "continuity": "berserk-1997-anime",
+    "studio_brand": "olm-team-iguchi",
+    "label": null,
+    "platform_or_network": "tv-japan",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk (1997 TV series)",
+      "wikidata": "Q18559016",
+      "tmdb": "35935",
+      "imdb": "tt0318871"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk_(1997_TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Berserk_(1997_TV_series)&oldid=1388483529",
+      "https://berserk.fandom.com/wiki/Timeline?oldid=100051"
+    ],
+    "notes": "A separate adaptation that \"removed plot-threads and key characters\" (Berserk Wiki, 1997 series page); it is not connected to the 2012 films or the 2016 series.",
+    "units": [
+      {
+        "id": "berserk-1997-anime",
+        "label": "Series",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"The series begins with the original manga's Black Swordsman arc, continuing through the Golden Age arc, covering twelve volumes (and part of the thirteenth volume) of the manga.\" [Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. The 1997 series ends with the Eclipse (the Golden Age Arc, 04 to 00 BE in the Timeline).",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1997-10-08",
+          "end_date": "1998-04-01",
+          "year": 1997,
+          "note": "Wikipedia: Its 25 episodes were broadcast in Japan on Nippon TV from October 8, 1997, to April 1, 1998. (Infobox: first_aired October 8, 1997, last_aired April 1, 1998)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk_(1997_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Berserk_(1997_TV_series)&oldid=1388483529",
+          "https://berserk.fandom.com/wiki/Timeline?oldid=100051"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-manga",
+        "kind": "adapts",
+        "note": "volumes 1-13 in part; \"Volume 11 is omitted entirely\" (Berserk Wiki)"
+      },
+      {
+        "to": "berserk-golden-age-arc-1",
+        "kind": "references",
+        "note": "the films later retell the same Golden Age Arc"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "berserk-golden-age-arc-1",
+    "title": "Berserk: The Golden Age Arc I – The Egg of the King",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "berserk",
+    "continuity": "berserk-2012-anime",
+    "studio_brand": "studio-4-c",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk: The Golden Age Arc",
+      "wikidata": "Q3604759",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+      "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070",
+      "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+      "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624"
+    ],
+    "notes": "Film trilogy of \"the Golden Age arc\" (Wikipedia). Part of the shelved \"Berserk Saga Project\".",
+    "units": [
+      {
+        "id": "berserk-golden-age-arc-1",
+        "label": "Film 1",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE): from Guts' first encounter with the Band of the Falcon to Griffith telling Charlotte of his views on friendship",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, The Golden Age Arc] airdate: February 4, 2012 (part I), \"arc = Golden Age Arc\". [Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-02-04",
+          "end_date": null,
+          "year": 2012,
+          "note": "Wikipedia: Infobox: released = February 4, 2012 | June 23, 2012 | February 1, 2013 (parts I, II, III); \"The first two films … were released in Japan in February and June 2012, and the third film, The Advent, was released in February 2013.\""
+        },
+        "status": "released",
+        "groupings": {
+          "arc": "golden-age-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+          "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070",
+          "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+          "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-manga",
+        "kind": "adapts",
+        "note": "Golden Age Arc"
+      },
+      {
+        "to": "berserk-2016-anime",
+        "kind": "sequel",
+        "note": "Wikipedia: the 2016 series \"continues on from the Golden Age Arc animated film trilogy\""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "berserk-golden-age-arc-2",
+    "title": "Berserk: The Golden Age Arc II – The Battle for Doldrey",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "berserk",
+    "continuity": "berserk-2012-anime",
+    "studio_brand": "studio-4-c",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk: The Golden Age Arc",
+      "wikidata": "Q3604759",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+      "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070",
+      "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+      "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624"
+    ],
+    "notes": "Film trilogy of \"the Golden Age arc\" (Wikipedia). Part of the shelved \"Berserk Saga Project\".",
+    "units": [
+      {
+        "id": "berserk-golden-age-arc-2",
+        "label": "Film 2",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE): the Hundred-Year War and the fall of Doldrey",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, The Golden Age Arc] airdate: June 23, 2012 (part II), \"arc = Golden Age Arc\". [Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Covers the second part of the Golden Age Arc.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-06-23",
+          "end_date": null,
+          "year": 2012,
+          "note": "Wikipedia: Infobox: released = February 4, 2012 | June 23, 2012 | February 1, 2013 (parts I, II, III); \"The first two films … were released in Japan in February and June 2012, and the third film, The Advent, was released in February 2013.\""
+        },
+        "status": "released",
+        "groupings": {
+          "arc": "golden-age-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+          "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070",
+          "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+          "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-golden-age-arc-1",
+        "kind": "continues",
+        "note": ""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "berserk-golden-age-arc-3",
+    "title": "Berserk: The Golden Age Arc III – The Advent",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "berserk",
+    "continuity": "berserk-2012-anime",
+    "studio_brand": "studio-4-c",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk: The Golden Age Arc",
+      "wikidata": "Q3604759",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+      "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070",
+      "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+      "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624"
+    ],
+    "notes": "Film trilogy of \"the Golden Age arc\" (Wikipedia). Part of the shelved \"Berserk Saga Project\".",
+    "units": [
+      {
+        "id": "berserk-golden-age-arc-3",
+        "label": "Film 3",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE): Griffith's imprisonment, the rescue and the Eclipse",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Berserk Wiki, The Golden Age Arc] airdate: February 1, 2013 (part III), \"arc = Golden Age Arc\". [Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Covers the third part of the Golden Age Arc.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-02-01",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: Infobox: released = February 4, 2012 | June 23, 2012 | February 1, 2013 (parts I, II, III); \"The first two films … were released in Japan in February and June 2012, and the third film, The Advent, was released in February 2013.\""
+        },
+        "status": "released",
+        "groupings": {
+          "arc": "golden-age-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+          "https://berserk.fandom.com/wiki/Berserk:_The_Golden_Age_Arc?oldid=100070",
+          "https://berserk.fandom.com/wiki/Timeline?oldid=100051",
+          "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-golden-age-arc-2",
+        "kind": "continues",
+        "note": ""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "berserk-golden-age-arc-memorial-edition",
+    "title": "Berserk: The Golden Age Arc – Memorial Edition",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "berserk",
+    "continuity": "berserk-2012-anime",
+    "studio_brand": "studio-4-c",
+    "label": null,
+    "platform_or_network": "tv-japan",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk: The Golden Age Arc",
+      "wikidata": "Q3604759",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+      "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624",
+      "https://berserk.fandom.com/wiki/Timeline?oldid=100051"
+    ],
+    "notes": "Ranked after the films it re-edits.",
+    "units": [
+      {
+        "id": "berserk-golden-age-arc-memorial-edition",
+        "label": "Series",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Golden Age (04-00 BE), same events as the films",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"A remastered edited version for television with new scenes, labeled as “Memorial Edition”, was broadcast for 13 episodes from October to December 2022.\" [Berserk Wiki, Timeline] \"04 BE | Guts defeats the infamous warrior Bazuso at fifteen and attracts Griffith's attention. … Griffith defeats Guts twice, then forces him to join the Band of the Falcon.\" … \"00 BE | … Griffith … unknowingly triggers the Eclipse's sacrificial ceremony.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. A re-edit of the same three films, so it shares their place in the story.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-10-02",
+          "end_date": "2022-12-25",
+          "year": 2022,
+          "note": "Wikipedia: Infobox: \"Berserk: The Golden Age Arc – Memorial Edition | first = October 2, 2022 | last = December 25, 2022 | episodes = 13\""
+        },
+        "status": "released",
+        "groupings": {
+          "arc": "golden-age-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk:_The_Golden_Age_Arc",
+          "https://en.wikipedia.org/w/index.php?title=Berserk:_The_Golden_Age_Arc&oldid=1388632624",
+          "https://berserk.fandom.com/wiki/Timeline?oldid=100051"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-golden-age-arc-1",
+        "kind": "remake",
+        "note": "remastered television edit of the film trilogy with new scenes"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "berserk-2016-anime",
+    "title": "Berserk (2016)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "berserk",
+    "continuity": "berserk-2012-anime",
+    "studio_brand": "liden-films",
+    "label": null,
+    "platform_or_network": "tv-japan",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Berserk (2016 TV series)",
+      "wikidata": "Q23419123",
+      "tmdb": "66053",
+      "imdb": "tt5847454"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Berserk_(2016_TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Berserk_(2016_TV_series)&oldid=1381425374",
+      "https://berserk.fandom.com/wiki/Berserk_(2016_Anime)?oldid=96421"
+    ],
+    "notes": "Episodes are numbered 1-24 overall; the unnumbered recap episodes 12.5 and 21.5 are not counted. Wikipedia: \"num_seasons = 2, num_episodes = 24\".",
+    "units": [
+      {
+        "id": "berserk-2016-anime-s1",
+        "label": "Season 1 (2016)",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Conviction Arc, about two years after the Eclipse",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"covering the Conviction story arc from the manga.\" [Berserk Wiki, Berserk (2016 Anime), episode 1] \"Two years after an solar eclipse said to mark the birth of the Falcon of Darkness who would usher a dark age, the vengeful swordsman named Guts ends up beating up a group of bandits\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. The Eclipse is \"00 BE\" in the Timeline; no year after it is given.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-07-01",
+          "end_date": "2016-09-16",
+          "year": 2016,
+          "note": "Wikipedia: Infobox: first_aired July 1, 2016, last_aired June 23, 2017; \"It aired from July to September 2016.\" Episodes 1-12 aired 2016-07-01 to 2016-09-16."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk_(2016_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Berserk_(2016_TV_series)&oldid=1381425374",
+          "https://berserk.fandom.com/wiki/Berserk_(2016_Anime)?oldid=96421"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Conviction Arc",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 12
+            },
+            "groupings": {
+              "arc": "conviction-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=Berserk_(2016_TV_series)&oldid=1381425374",
+            "note": "Wikipedia: \"covering the Conviction story arc from the manga\"."
+          }
+        ]
+      },
+      {
+        "id": "berserk-2016-anime-s2",
+        "label": "Season 2 (2017)",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "first half of the Millennium Falcon Arc, after season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "[Wikipedia] \"A second season covering the first half of the Hawk of the Millennium Empire story arc aired from April to June 2017.\" Berserk has no calendar year: the Berserk Wiki Timeline counts \"relative to “Before the Birth of Guts” (BG), “Before the Eclipse” (BE), and the “Age of Darkness” (AD)\", so no year is given. Follows season 1 in story order.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-04-07",
+          "end_date": "2017-06-23",
+          "year": 2017,
+          "note": "Wikipedia: \"A second season covering the first half of the Hawk of the Millennium Empire story arc aired from April to June 2017.\" Episodes 13-24 aired 2017-04-07 to 2017-06-23."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Berserk_(2016_TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Berserk_(2016_TV_series)&oldid=1381425374"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Millennium Falcon Arc (first half)",
+            "range": {
+              "kind": "episode",
+              "from": 13,
+              "to": 24
+            },
+            "groupings": {
+              "arc": "millennium-falcon-arc"
+            },
+            "filler": false,
+            "source_url": "https://en.wikipedia.org/w/index.php?title=Berserk_(2016_TV_series)&oldid=1381425374",
+            "note": "Wikipedia: \"A second season covering the first half of the Hawk of the Millennium Empire story arc\"."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "berserk-golden-age-arc-3",
+        "kind": "continues",
+        "note": "Wikipedia: it \"continues on from the Golden Age Arc animated film trilogy\""
+      },
+      {
+        "to": "berserk-manga",
+        "kind": "adapts",
+        "note": "Conviction Arc and the first half of the Millennium Falcon Arc"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]
