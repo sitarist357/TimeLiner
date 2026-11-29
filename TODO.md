@@ -152,5 +152,6 @@
 - [x] Continuity picker applies to every list view (R-76)
 - [x] One Piece manga by volume with chapters; story events; reading map (R-77)
 - [x] One Piece Atlas: places explorer (102 cited places), 6 Commons place maps with drill-down and back, link to the Library of Ohara map (D-87)
-- [ ] More island maps need a licence: ask the Library of Ohara (D-87 c) or find free ones
+- [x] Library of Ohara map embedded with credit (R-78)
+- [ ] More island maps of our own need a licence (ask the Library of Ohara, or find free ones)
 - [ ] Volumes + events for other manga (Naruto, Dragon Ball has no manga units yet)

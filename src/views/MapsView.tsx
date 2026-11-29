@@ -88,10 +88,11 @@ export function MapsView({ universe }: { universe: string }) {
   const [placeId, setPlaceId] = useState<string | null>(null);
   const [gazId, setGazId] = useState<string | null>(null);
   const [history, setHistory] = useState<string[]>([]);
+  const [external, setExternal] = useState<string | null>(null); // url of an embedded atlas being shown
 
   useEffect(() => {
     let live = true;
-    setMaps(null); setMapId(null); setPlaceId(null); setGazId(null); setHistory([]);
+    setMaps(null); setMapId(null); setPlaceId(null); setGazId(null); setHistory([]); setExternal(null);
     Promise.all([loadMaps(universe), loadPlaces(universe)]).then(([m, p]) => { if (live) { setMaps(m); setPlaces(p); } }, (e) => { if (live) setError(String(e)); });
     return () => { live = false; };
   }, [universe]);
@@ -113,6 +114,16 @@ export function MapsView({ universe }: { universe: string }) {
 
   return (
     <section aria-labelledby="map-heading" className="space-y-4" data-testid="maps-view">
+      {links.some((l) => l.embed) && (
+        <div role="group" aria-label="Map source" className="flex flex-wrap gap-2">
+          <Button size="sm" variant={external ? 'outline' : 'default'} aria-pressed={!external} onClick={() => setExternal(null)}>Maps here</Button>
+          {links.filter((l) => l.embed).map((l) => (
+            <Button key={l.url} size="sm" variant={external === l.url ? 'default' : 'outline'} aria-pressed={external === l.url} onClick={() => setExternal(l.url)}>
+              {l.label} (by {l.by})
+            </Button>
+          ))}
+        </div>
+      )}
       {links.length > 0 && (
         <ul className="space-y-1 border-l-2 border-[var(--u-primary)] pl-3 text-sm" aria-label="Other atlases" data-testid="atlas-links">
           {links.map((l) => (
@@ -123,6 +134,19 @@ export function MapsView({ universe }: { universe: string }) {
           ))}
         </ul>
       )}
+      {external && (() => {
+        const l = links.find((x) => x.url === external)!;
+        return (
+          <figure className="space-y-2" data-testid="embedded-atlas">
+            <iframe src={l.url} aria-label={`${l.label}, by ${l.by} (embedded from their site)`} className="h-[75vh] min-h-96 w-full border border-border bg-card"
+              loading="lazy" referrerPolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" allowFullScreen />
+            <figcaption className="text-sm text-muted-foreground">
+              Embedded from <a href={l.url} target="_blank" rel="noreferrer" className="underline">{new URL(l.url).hostname}</a>: made by {l.by}, shown here with credit. Their map, art and text belong to them; nothing is copied into TimeLiner.
+            </figcaption>
+          </figure>
+        );
+      })()}
+      {!external && <>
       {maps.length > 1 && <MapPicker maps={maps} value={map.id} onChange={(id) => openMap(id)} />}
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div>
@@ -140,6 +164,7 @@ export function MapsView({ universe }: { universe: string }) {
         <PlaceList map={map} placeId={placeId} onSelect={(id) => { setPlaceId(id); if (gazIds.has(id)) setGazId(id); }} />
         <AboutMap map={map} />
       </div>
+      </>}
     </section>
   );
 }

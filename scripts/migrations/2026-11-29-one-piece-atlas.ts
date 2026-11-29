@@ -1,7 +1,7 @@
 // One Piece atlas: the cited gazetteer (data/sources/research/op-places.json, One Piece Wiki revisions) becomes
 // data/one-piece/places.json; the world map gains pins for the seas measured on the map's own labels; freely licensed
 // Wikimedia Commons maps of single places become maps tied to their place; the Library of Ohara's interactive map is
-// linked (D-87 default: a credited link, nothing copied). Idempotent.
+// linked and embedded in a frame with credit (D-87: user chose embed), nothing copied. Idempotent.
 // Usage: tsx scripts/migrations/2026-11-29-one-piece-atlas.ts
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -52,7 +52,8 @@ const unis: any[] = read('data/universes.json');
 const op = unis.find((u) => u.id === 'one-piece');
 op.atlas_links = [{
   label: 'One Piece interactive world map', url: 'https://onepieceworldmap.com/index.html', by: 'Library of Ohara',
-  note: 'A detailed fan-made map with island maps and lore, made by the Library of Ohara. It opens on their site; nothing from it is copied here.',
+  note: 'A detailed fan-made map with island maps and lore, made by the Library of Ohara. Shown here from their site with credit; nothing from it is copied into TimeLiner.',
+  embed: true,
 }];
 write('data/universes.json', unis);
 console.log(`one-piece atlas: ${R.places.length} places, ${placeMaps.length} place maps, ${world.places.length} world pins`);

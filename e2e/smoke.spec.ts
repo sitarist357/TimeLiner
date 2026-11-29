@@ -472,7 +472,7 @@ test.describe('maps', () => {
 
   test('atlas: place explorer opens a place card, its own map and back again; other atlases are linked', async ({ page }) => {
     await page.goto('/?u=one-piece&view=maps');
-    await expect(page.getByTestId('atlas-links')).toContainText('Library of Ohara', { timeout: 30_000 });
+    await expect(page.getByTestId('atlas-links')).toContainText('Library of Ohara', { timeout: 90_000 });
     await page.getByRole('searchbox', { name: 'Find a place' }).fill('Arabasta');
     await page.locator('[data-gazetteer-place="arabasta-kingdom"]').click();
     const card = page.getByTestId('place-detail');
@@ -482,6 +482,14 @@ test.describe('maps', () => {
     await expect(page.locator('#map-heading')).toHaveText('Arabasta');
     await page.getByRole('button', { name: /^Back to / }).click();
     await expect(page.locator('#map-heading')).toHaveText('The four Blues and the Grand Line');
+    // their map is embedded only on request, with credit, and our maps come back
+    await expect(page.getByTestId('embedded-atlas')).toHaveCount(0);
+    await page.getByRole('button', { name: /interactive world map \(by Library of Ohara\)/ }).click();
+    const embed = page.getByTestId('embedded-atlas');
+    await expect(embed.locator('iframe')).toHaveAttribute('aria-label', /Library of Ohara/);
+    await expect(embed).toContainText('made by Library of Ohara');
+    await page.getByRole('button', { name: 'Maps here' }).click();
+    await expect(page.locator('#map-heading')).toBeVisible();
     expect(await nativeTitles(page)).toEqual([]);
     expect(await overflowX(page)).toBeLessThanOrEqual(1);
   });

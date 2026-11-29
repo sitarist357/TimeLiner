@@ -90,8 +90,9 @@ export const Universe = z.object({
   category: z.string().optional(),
   description: z.string().default(''),
   last_verified: isoDate.nullable(),
-  /** Other atlases worth opening (shown in the Atlas with their credit), e.g. a fan-made interactive map. */
-  atlas_links: z.array(z.object({ label: z.string().min(1), url, by: z.string().min(1), note: z.string().default('') })).optional(),
+  /** Other atlases worth opening (shown in the Atlas with their credit), e.g. a fan-made interactive map. `embed`:
+   *  the site may be shown inside the Atlas in a frame (by the user's decision), loaded only when picked. */
+  atlas_links: z.array(z.object({ label: z.string().min(1), url, by: z.string().min(1), note: z.string().default(''), embed: z.boolean().optional() })).optional(),
 });
 
 // ---------- Continuity ----------
