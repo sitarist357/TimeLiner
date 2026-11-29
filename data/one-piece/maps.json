@@ -46,7 +46,242 @@
         "source_url": "https://en.wikipedia.org/w/index.php?title=One_Piece&oldid=1386443140",
         "confidence": "inferred",
         "note": "Position read from the map image (the label or dot drawn on the source file). Wikipedia (One Piece): \"the Grand Line, which is a sea that runs perpendicular to the Red Line, along what would be the equator on Earth\"."
+      },
+      {
+        "id": "north-blue",
+        "name": "North Blue",
+        "x": 127,
+        "y": 104,
+        "title_ids": [
+          "one-piece-manga",
+          "one-piece-anime"
+        ],
+        "note": "The northern quarter of the ocean, separated from the East Blue by the Red Line. Position: the map's own label or drawn line for it.",
+        "source_url": "https://onepiece.fandom.com/wiki/North_Blue?oldid=2132979",
+        "confidence": "stated"
+      },
+      {
+        "id": "west-blue",
+        "name": "West Blue",
+        "x": 123,
+        "y": 404,
+        "title_ids": [
+          "one-piece-manga",
+          "one-piece-anime"
+        ],
+        "note": "The western quarter of the ocean, home to islands such as Ohara. Position: the map's own label or drawn line for it.",
+        "source_url": "https://onepiece.fandom.com/wiki/West_Blue?oldid=2132981",
+        "confidence": "stated"
+      },
+      {
+        "id": "south-blue",
+        "name": "South Blue",
+        "x": 487,
+        "y": 404,
+        "title_ids": [
+          "one-piece-manga",
+          "one-piece-anime"
+        ],
+        "note": "The southern quarter of the ocean, lying across the Grand Line from the East Blue. Position: the map's own label or drawn line for it.",
+        "source_url": "https://onepiece.fandom.com/wiki/South_Blue?oldid=2132980",
+        "confidence": "stated"
+      },
+      {
+        "id": "red-line",
+        "name": "Red Line",
+        "x": 242,
+        "y": 172,
+        "title_ids": [
+          "one-piece-manga",
+          "one-piece-anime"
+        ],
+        "note": "A ring-shaped continent around the planet that divides the four Blues and splits the Grand Line in two. Position: the map's own label or drawn line for it.",
+        "source_url": "https://onepiece.fandom.com/wiki/Red_Line?oldid=2135187",
+        "confidence": "stated"
+      },
+      {
+        "id": "paradise",
+        "name": "Paradise",
+        "x": 450,
+        "y": 267,
+        "title_ids": [
+          "one-piece-manga",
+          "one-piece-anime"
+        ],
+        "note": "The first half of the Grand Line, running from the Twin Capes to Mary Geoise. Position: the map's own label or drawn line for it.",
+        "source_url": "https://onepiece.fandom.com/wiki/Paradise?oldid=2136306",
+        "confidence": "stated"
+      },
+      {
+        "id": "new-world",
+        "name": "New World",
+        "x": 170,
+        "y": 267,
+        "title_ids": [
+          "one-piece-manga",
+          "one-piece-anime"
+        ],
+        "note": "The second, far more dangerous half of the Grand Line beyond the Red Line. Position: the map's own label or drawn line for it.",
+        "source_url": "https://onepiece.fandom.com/wiki/New_World?oldid=2136445",
+        "confidence": "stated"
       }
-    ]
+    ],
+    "group": "World"
+  },
+  {
+    "id": "grand-line-route",
+    "universe": "one-piece",
+    "title": "The Grand Line and the Straw Hats' route",
+    "group": "Places",
+    "description": "A diagram of the Grand Line with the route in red; the file page calls it a personal rendering.",
+    "kind": "image",
+    "continuity": null,
+    "image": {
+      "path": "maps/one-piece/grand-line.png",
+      "width": 1526,
+      "height": 492
+    },
+    "credit": {
+      "title": "File:Grand Line.png",
+      "author": "Binabik155",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Grand_Line.png&oldid=1277087292",
+      "modified": false,
+      "fan_made": true,
+      "note": "A fan-drawn diagram on Wikimedia Commons, not an official map."
+    },
+    "places": [],
+    "place": "grand-line"
+  },
+  {
+    "id": "arabasta-map",
+    "universe": "one-piece",
+    "title": "Arabasta",
+    "group": "Places",
+    "description": "Towns of the kingdom (the file is named Alabasta).",
+    "kind": "image",
+    "continuity": null,
+    "image": {
+      "path": "maps/one-piece/arabasta.svg",
+      "width": 754,
+      "height": 407
+    },
+    "credit": {
+      "title": "File:Alabasta.svg",
+      "author": "DaniDF1995",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Alabasta.svg&oldid=787594135",
+      "modified": false,
+      "fan_made": true,
+      "note": "A fan-drawn diagram on Wikimedia Commons, not an official map."
+    },
+    "places": [],
+    "place": "arabasta-kingdom"
+  },
+  {
+    "id": "jaya-map",
+    "universe": "one-piece",
+    "title": "Jaya",
+    "group": "Places",
+    "description": "Outline of the island.",
+    "kind": "image",
+    "continuity": null,
+    "image": {
+      "path": "maps/one-piece/jaya.svg",
+      "width": 311,
+      "height": 283
+    },
+    "credit": {
+      "title": "File:Jaya.svg",
+      "author": "DaniDF1995",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Jaya.svg&oldid=475680180",
+      "modified": false,
+      "fan_made": true,
+      "note": "A fan-drawn diagram on Wikimedia Commons, not an official map."
+    },
+    "places": [],
+    "place": "jaya"
+  },
+  {
+    "id": "skypiea-map",
+    "universe": "one-piece",
+    "title": "Skypiea",
+    "group": "Places",
+    "description": "Labels in Italian.",
+    "kind": "image",
+    "continuity": null,
+    "image": {
+      "path": "maps/one-piece/skypiea.svg",
+      "width": 920,
+      "height": 748
+    },
+    "credit": {
+      "title": "File:Skypiea.svg",
+      "author": "DaniDF1995",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Skypiea.svg&oldid=447177671",
+      "modified": false,
+      "fan_made": true,
+      "note": "A fan-drawn diagram on Wikimedia Commons, not an official map."
+    },
+    "places": [],
+    "place": "skypiea"
+  },
+  {
+    "id": "sabaody-map",
+    "universe": "one-piece",
+    "title": "Sabaody Archipelago",
+    "group": "Places",
+    "description": "The numbered groves; labels in Italian.",
+    "kind": "image",
+    "continuity": null,
+    "image": {
+      "path": "maps/one-piece/sabaody-archipelago.svg",
+      "width": 796,
+      "height": 585
+    },
+    "credit": {
+      "title": "File:Isole Sabaody.svg",
+      "author": "DaniDF1995",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:Isole_Sabaody.svg&oldid=483482074",
+      "modified": false,
+      "fan_made": true,
+      "note": "A fan-drawn diagram on Wikimedia Commons, not an official map."
+    },
+    "places": [],
+    "place": "sabaody-archipelago"
+  },
+  {
+    "id": "tarai-current-map",
+    "universe": "one-piece",
+    "title": "The Tarai Current",
+    "group": "Places",
+    "description": "The current linking Enies Lobby, Impel Down and Marineford.",
+    "kind": "image",
+    "continuity": null,
+    "image": {
+      "path": "maps/one-piece/tarai-current.svg",
+      "width": 446,
+      "height": 327
+    },
+    "credit": {
+      "title": "File:One Piece Current (world gouv).svg",
+      "author": "DaniDF1995; derivative work (English labels): Binabik155",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?title=File:One_Piece_Current_(world_gouv).svg&oldid=1122065407",
+      "modified": false,
+      "fan_made": true,
+      "note": "A fan-drawn diagram on Wikimedia Commons, not an official map."
+    },
+    "places": [],
+    "place": "tarai-current"
   }
 ]

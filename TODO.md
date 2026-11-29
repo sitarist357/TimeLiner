@@ -151,5 +151,6 @@
 - [ ] Maybe later: per-arc watched state; a "hide filler" toggle (filler is per segment, units are seasons)
 - [x] Continuity picker applies to every list view (R-76)
 - [x] One Piece manga by volume with chapters; story events; reading map (R-77)
-- [ ] One Piece Atlas: places explorer (102 cited places), Commons island maps, link to the Library of Ohara map (D-87)
+- [x] One Piece Atlas: places explorer (102 cited places), 6 Commons place maps with drill-down and back, link to the Library of Ohara map (D-87)
+- [ ] More island maps need a licence: ask the Library of Ohara (D-87 c) or find free ones
 - [ ] Volumes + events for other manga (Naruto, Dragon Ball has no manga units yet)

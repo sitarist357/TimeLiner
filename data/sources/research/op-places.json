@@ -1,0 +1,1500 @@
+{
+  "places": [
+    {
+      "id": "east-blue",
+      "name": "East Blue",
+      "kind": "sea",
+      "parent": null,
+      "description": "The eastern quarter of the world's ocean, a calm sea where Luffy's voyage begins.",
+      "first_chapter": 1,
+      "first_episode": 1,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/East_Blue?oldid=2136297"
+    },
+    {
+      "id": "north-blue",
+      "name": "North Blue",
+      "kind": "sea",
+      "parent": null,
+      "description": "The northern quarter of the ocean, separated from the East Blue by the Red Line.",
+      "first_chapter": 292,
+      "first_episode": 189,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/North_Blue?oldid=2132979"
+    },
+    {
+      "id": "west-blue",
+      "name": "West Blue",
+      "kind": "sea",
+      "parent": null,
+      "description": "The western quarter of the ocean, home to islands such as Ohara.",
+      "first_chapter": 391,
+      "first_episode": 275,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/West_Blue?oldid=2132981"
+    },
+    {
+      "id": "south-blue",
+      "name": "South Blue",
+      "kind": "sea",
+      "parent": null,
+      "description": "The southern quarter of the ocean, lying across the Grand Line from the East Blue.",
+      "first_chapter": 524,
+      "first_episode": 419,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/South_Blue?oldid=2132980"
+    },
+    {
+      "id": "grand-line",
+      "name": "Grand Line",
+      "kind": "sea",
+      "parent": null,
+      "description": "A sea route circling the planet, split in two by the Red Line and fenced off from the four Blues by the Calm Belts.",
+      "first_chapter": 48,
+      "first_episode": 23,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Grand_Line?oldid=2132974"
+    },
+    {
+      "id": "paradise",
+      "name": "Paradise",
+      "kind": "region",
+      "parent": "grand-line",
+      "description": "The first half of the Grand Line, running from the Twin Capes to Mary Geoise.",
+      "first_chapter": 101,
+      "first_episode": 62,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Paradise?oldid=2136306"
+    },
+    {
+      "id": "new-world",
+      "name": "New World",
+      "kind": "region",
+      "parent": "grand-line",
+      "description": "The second, far more dangerous half of the Grand Line beyond the Red Line.",
+      "first_chapter": 234,
+      "first_episode": 151,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/New_World?oldid=2136445"
+    },
+    {
+      "id": "calm-belt",
+      "name": "Calm Belts",
+      "kind": "sea",
+      "parent": null,
+      "description": "Two bands of sea bordering the Grand Line to the north and south.",
+      "first_chapter": 101,
+      "first_episode": 54,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Calm_Belt?oldid=2133004"
+    },
+    {
+      "id": "red-line",
+      "name": "Red Line",
+      "kind": "region",
+      "parent": null,
+      "description": "A ring-shaped continent around the planet that divides the four Blues and splits the Grand Line in two.",
+      "first_chapter": 101,
+      "first_episode": 63,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Red_Line?oldid=2135187"
+    },
+    {
+      "id": "reverse-mountain",
+      "name": "Reverse Mountain",
+      "kind": "landmark",
+      "parent": "red-line",
+      "description": "A towering mountain on the Red Line that serves as an entrance from the Blues into the Grand Line.",
+      "first_chapter": 101,
+      "first_episode": 61,
+      "arcs": [
+        "reverse-mountain-arc"
+      ],
+      "route_order": 9,
+      "source_url": "https://onepiece.fandom.com/wiki/Reverse_Mountain?oldid=2132497"
+    },
+    {
+      "id": "twin-cape",
+      "name": "Twin Cape",
+      "kind": "landmark",
+      "parent": "red-line",
+      "description": "The lighthouse cape at the foot of Reverse Mountain where ships enter Paradise and pick a route.",
+      "first_chapter": 102,
+      "first_episode": 62,
+      "arcs": [
+        "reverse-mountain-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Twin_Cape?oldid=2135182"
+    },
+    {
+      "id": "tarai-current",
+      "name": "Tarai Current",
+      "kind": "region",
+      "parent": "paradise",
+      "description": "A huge spiral current linking Enies Lobby, Impel Down and Marineford, the three main government facilities.",
+      "first_chapter": 522,
+      "first_episode": 416,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Tarai_Current?oldid=2112544"
+    },
+    {
+      "id": "rainbase",
+      "name": "Rainbase",
+      "kind": "town",
+      "parent": "arabasta-kingdom",
+      "description": "A gambling city in Arabasta that served as Baroque Works' headquarters.",
+      "first_chapter": 126,
+      "first_episode": 76,
+      "arcs": [
+        "arabasta-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Rainbase?oldid=1830757"
+    },
+    {
+      "id": "florian-triangle",
+      "name": "Florian Triangle",
+      "kind": "region",
+      "parent": "paradise",
+      "description": "A stretch of sea between Water 7 and Fish-Man Island where ships often vanish.",
+      "first_chapter": 442,
+      "first_episode": 337,
+      "arcs": [
+        "thriller-bark-arc",
+        "ice-hunter-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Florian_Triangle?oldid=2117279"
+    },
+    {
+      "id": "dawn-island",
+      "name": "Dawn Island",
+      "kind": "island",
+      "parent": "east-blue",
+      "description": "Luffy's home island in the East Blue, where his journey starts.",
+      "first_chapter": 1,
+      "first_episode": 4,
+      "arcs": [
+        "romance-dawn-arc"
+      ],
+      "route_order": 1,
+      "source_url": "https://onepiece.fandom.com/wiki/Dawn_Island?oldid=2114740"
+    },
+    {
+      "id": "goa-kingdom",
+      "name": "Goa Kingdom",
+      "kind": "region",
+      "parent": "dawn-island",
+      "description": "The kingdom on Dawn Island where Luffy, Ace and Sabo grew up.",
+      "first_chapter": 585,
+      "first_episode": 496,
+      "arcs": [
+        "post-war-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Goa_Kingdom?oldid=2130302"
+    },
+    {
+      "id": "foosha-village",
+      "name": "Foosha Village",
+      "kind": "town",
+      "parent": "goa-kingdom",
+      "description": "A small windmill village on Dawn Island where Luffy was born and met Shanks.",
+      "first_chapter": 1,
+      "first_episode": 4,
+      "arcs": [
+        "romance-dawn-arc",
+        "utas-past-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Foosha_Village?oldid=2112170"
+    },
+    {
+      "id": "goat-island",
+      "name": "Goat Island",
+      "kind": "island",
+      "parent": "east-blue",
+      "description": "An East Blue island used as a hideout by Alvida's crew, where Luffy first meets Koby.",
+      "first_chapter": 2,
+      "first_episode": 1153,
+      "arcs": [
+        "romance-dawn-arc"
+      ],
+      "route_order": 2,
+      "source_url": "https://onepiece.fandom.com/wiki/Goat_Island?oldid=2100762"
+    },
+    {
+      "id": "shells-town",
+      "name": "Shells Town",
+      "kind": "town",
+      "parent": "east-blue",
+      "description": "An East Blue town with a Marine base, where Luffy meets Zoro.",
+      "first_chapter": 3,
+      "first_episode": 1,
+      "arcs": [
+        "romance-dawn-arc"
+      ],
+      "route_order": 3,
+      "source_url": "https://onepiece.fandom.com/wiki/Shells_Town?oldid=2136135"
+    },
+    {
+      "id": "shimotsuki-village",
+      "name": "Shimotsuki Village",
+      "kind": "town",
+      "parent": "east-blue",
+      "description": "Zoro's home village in the East Blue, founded by pirates.",
+      "first_chapter": 5,
+      "first_episode": 2,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Shimotsuki_Village?oldid=2108476"
+    },
+    {
+      "id": "organ-islands",
+      "name": "Organ Islands",
+      "kind": "island",
+      "parent": "east-blue",
+      "description": "The East Blue archipelago that contains Orange Town.",
+      "first_chapter": 8,
+      "first_episode": 4,
+      "arcs": [
+        "orange-town-arc"
+      ],
+      "route_order": 4,
+      "source_url": "https://onepiece.fandom.com/wiki/Organ_Islands?oldid=1988812"
+    },
+    {
+      "id": "orange-town",
+      "name": "Orange Town",
+      "kind": "town",
+      "parent": "organ-islands",
+      "description": "A small town under Buggy's rule, where Luffy and Zoro meet Nami.",
+      "first_chapter": 8,
+      "first_episode": 4,
+      "arcs": [
+        "orange-town-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Orange_Town?oldid=2137720"
+    },
+    {
+      "id": "gecko-islands",
+      "name": "Gecko Islands",
+      "kind": "island",
+      "parent": "east-blue",
+      "description": "The East Blue archipelago that contains Syrup Village.",
+      "first_chapter": 23,
+      "first_episode": 8,
+      "arcs": [
+        "syrup-village-arc"
+      ],
+      "route_order": 5,
+      "source_url": "https://onepiece.fandom.com/wiki/Gecko_Islands?oldid=2043652"
+    },
+    {
+      "id": "syrup-village",
+      "name": "Syrup Village",
+      "kind": "town",
+      "parent": "gecko-islands",
+      "description": "Usopp's home village, threatened by the Black Cat Pirates.",
+      "first_chapter": 23,
+      "first_episode": 8,
+      "arcs": [
+        "syrup-village-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Syrup_Village?oldid=2118581"
+    },
+    {
+      "id": "baratie",
+      "name": "Baratie",
+      "kind": "landmark",
+      "parent": "east-blue",
+      "description": "A floating sea restaurant run by Zeff, where the crew finds its cook.",
+      "first_chapter": 43,
+      "first_episode": 20,
+      "arcs": [
+        "baratie-arc"
+      ],
+      "route_order": 6,
+      "source_url": "https://onepiece.fandom.com/wiki/Baratie?oldid=2117795"
+    },
+    {
+      "id": "conomi-islands",
+      "name": "Conomi Islands",
+      "kind": "island",
+      "parent": "east-blue",
+      "description": "An archipelago in the north-west East Blue where Nami lived before joining the crew.",
+      "first_chapter": 69,
+      "first_episode": 30,
+      "arcs": [
+        "arlong-park-arc"
+      ],
+      "route_order": 7,
+      "source_url": "https://onepiece.fandom.com/wiki/Conomi_Islands?oldid=2114739"
+    },
+    {
+      "id": "cocoyasi-village",
+      "name": "Cocoyasi Village",
+      "kind": "town",
+      "parent": "conomi-islands",
+      "description": "The village where Nami and Nojiko grew up with Bell-mere.",
+      "first_chapter": 70,
+      "first_episode": 32,
+      "arcs": [
+        "arlong-park-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Cocoyasi_Village?oldid=2122251"
+    },
+    {
+      "id": "arlong-park",
+      "name": "Arlong Park",
+      "kind": "landmark",
+      "parent": "conomi-islands",
+      "description": "The Arlong Pirates' seaside headquarters, wrecked by Luffy.",
+      "first_chapter": 69,
+      "first_episode": 30,
+      "arcs": [
+        "arlong-park-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Arlong_Park?oldid=2060946"
+    },
+    {
+      "id": "loguetown",
+      "name": "Loguetown",
+      "kind": "town",
+      "parent": "east-blue",
+      "description": "The last port before the Grand Line, where Gol D. Roger was born and executed.",
+      "first_chapter": 1,
+      "first_episode": null,
+      "arcs": [
+        "loguetown-arc"
+      ],
+      "route_order": 8,
+      "source_url": "https://onepiece.fandom.com/wiki/Loguetown?oldid=2138604"
+    },
+    {
+      "id": "warship-island",
+      "name": "Warship Island",
+      "kind": "island",
+      "parent": "east-blue",
+      "description": "An anime-only island shaped like a battleship, where the thousand-year dragons go to die.",
+      "first_chapter": null,
+      "first_episode": 55,
+      "arcs": [
+        "warship-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Warship_Island?oldid=1971336"
+    },
+    {
+      "id": "tequila-wolf",
+      "name": "Tequila Wolf",
+      "kind": "landmark",
+      "parent": "east-blue",
+      "description": "A huge stone bridge in the East Blue under construction for centuries, where Robin lands after Sabaody.",
+      "first_chapter": 524,
+      "first_episode": 420,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Tequila_Wolf?oldid=2094193"
+    },
+    {
+      "id": "cactus-island",
+      "name": "Cactus Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "The first Grand Line island the crew visits.",
+      "first_chapter": 106,
+      "first_episode": 64,
+      "arcs": [
+        "whisky-peak-arc"
+      ],
+      "route_order": 10,
+      "source_url": "https://onepiece.fandom.com/wiki/Cactus_Island?oldid=2095134"
+    },
+    {
+      "id": "whisky-peak",
+      "name": "Whisky Peak",
+      "kind": "town",
+      "parent": "cactus-island",
+      "description": "The only town on Cactus Island, whose welcoming party hides a trap.",
+      "first_chapter": 106,
+      "first_episode": 64,
+      "arcs": [
+        "whisky-peak-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Whisky_Peak?oldid=2107848"
+    },
+    {
+      "id": "little-garden",
+      "name": "Little Garden",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A prehistoric island where dinosaurs still live and two giants duel.",
+      "first_chapter": 114,
+      "first_episode": 67,
+      "arcs": [
+        "little-garden-arc"
+      ],
+      "route_order": 11,
+      "source_url": "https://onepiece.fandom.com/wiki/Little_Garden?oldid=2093847"
+    },
+    {
+      "id": "drum-island",
+      "name": "Drum Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A winter island and Chopper's birthplace.",
+      "first_chapter": 132,
+      "first_episode": 79,
+      "arcs": [
+        "drum-island-arc"
+      ],
+      "route_order": 12,
+      "source_url": "https://onepiece.fandom.com/wiki/Drum_Island?oldid=2108034"
+    },
+    {
+      "id": "sakura-kingdom",
+      "name": "Sakura Kingdom",
+      "kind": "region",
+      "parent": "drum-island",
+      "description": "The kingdom on Drum Island, formerly the Drum Kingdom, known for its doctors.",
+      "first_chapter": 142,
+      "first_episode": 81,
+      "arcs": [
+        "drum-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Sakura_Kingdom?oldid=2085835"
+    },
+    {
+      "id": "arabasta-kingdom",
+      "name": "Arabasta Kingdom",
+      "kind": "region",
+      "parent": "paradise",
+      "description": "A desert kingdom on the brink of civil war stirred up by Crocodile.",
+      "first_chapter": 113,
+      "first_episode": 78,
+      "arcs": [
+        "arabasta-arc"
+      ],
+      "route_order": 13,
+      "source_url": "https://onepiece.fandom.com/wiki/Arabasta_Kingdom?oldid=2135408"
+    },
+    {
+      "id": "alubarna",
+      "name": "Alubarna",
+      "kind": "town",
+      "parent": "arabasta-kingdom",
+      "description": "The capital city of Arabasta.",
+      "first_chapter": 129,
+      "first_episode": 78,
+      "arcs": [
+        "arabasta-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Alubarna?oldid=2103144"
+    },
+    {
+      "id": "nanohana",
+      "name": "Nanohana",
+      "kind": "town",
+      "parent": "arabasta-kingdom",
+      "description": "A port town in Arabasta known for its shops and perfume.",
+      "first_chapter": 155,
+      "first_episode": 92,
+      "arcs": [
+        "arabasta-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Nanohana?oldid=1907041"
+    },
+    {
+      "id": "yuba",
+      "name": "Yuba",
+      "kind": "town",
+      "parent": "arabasta-kingdom",
+      "description": "A small oasis town in Arabasta, home of Toto.",
+      "first_chapter": 162,
+      "first_episode": 103,
+      "arcs": [
+        "arabasta-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Yuba?oldid=2047639"
+    },
+    {
+      "id": "goat-island-anime",
+      "name": "Goat Island (anime)",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "An anime-only island inhabited by goats and an old man named Zenny.",
+      "first_chapter": null,
+      "first_episode": 136,
+      "arcs": [
+        "goat-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Goat_Island_(Non-Canon)?oldid=1950844"
+    },
+    {
+      "id": "ruluka-island",
+      "name": "Ruluka Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "An anime-only island ruled by an over-taxing former pirate.",
+      "first_chapter": null,
+      "first_episode": 139,
+      "arcs": [
+        "ruluka-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Ruluka?oldid=2102806"
+    },
+    {
+      "id": "jaya",
+      "name": "Jaya",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A lawless pirate island, once more than twice its present size.",
+      "first_chapter": 222,
+      "first_episode": 146,
+      "arcs": [
+        "jaya-arc"
+      ],
+      "route_order": 14,
+      "source_url": "https://onepiece.fandom.com/wiki/Jaya?oldid=2085525"
+    },
+    {
+      "id": "mock-town",
+      "name": "Mock Town",
+      "kind": "town",
+      "parent": "jaya",
+      "description": "A port town on Jaya's west coast populated mostly by pirates.",
+      "first_chapter": 222,
+      "first_episode": 146,
+      "arcs": [
+        "jaya-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Mock_Town?oldid=2086807"
+    },
+    {
+      "id": "skypiea",
+      "name": "Skypiea",
+      "kind": "region",
+      "parent": "paradise",
+      "description": "A nation in the sky above Paradise.",
+      "first_chapter": 239,
+      "first_episode": 154,
+      "arcs": [
+        "skypiea-arc"
+      ],
+      "route_order": 15,
+      "source_url": "https://onepiece.fandom.com/wiki/Skypiea?oldid=2138283"
+    },
+    {
+      "id": "upper-yard",
+      "name": "Upper Yard",
+      "kind": "island",
+      "parent": "skypiea",
+      "description": "A piece of solid ground in Skypiea that was once the eastern part of Jaya.",
+      "first_chapter": 240,
+      "first_episode": 154,
+      "arcs": [
+        "skypiea-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Upper_Yard?oldid=2132636"
+    },
+    {
+      "id": "shandora",
+      "name": "Shandora",
+      "kind": "landmark",
+      "parent": "upper-yard",
+      "description": "The ancient City of Gold, blasted from Jaya up to Upper Yard.",
+      "first_chapter": 268,
+      "first_episode": 174,
+      "arcs": [
+        "skypiea-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Shandora?oldid=2132377"
+    },
+    {
+      "id": "navarone-island",
+      "name": "Navarone",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "An anime-only island that houses the Marine base G-8.",
+      "first_chapter": null,
+      "first_episode": 195,
+      "arcs": [
+        "g-8-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Navarone_Island?oldid=1750318"
+    },
+    {
+      "id": "g-8",
+      "name": "G-8",
+      "kind": "landmark",
+      "parent": "navarone-island",
+      "description": "A non-canon, heavily fortified Marine branch base on Navarone.",
+      "first_chapter": null,
+      "first_episode": 195,
+      "arcs": [
+        "g-8-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/G-8?oldid=2127782"
+    },
+    {
+      "id": "long-ring-long-land",
+      "name": "Long Ring Long Land",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "An archipelago where the crew plays a Davy Back Fight against Foxy.",
+      "first_chapter": 304,
+      "first_episode": 207,
+      "arcs": [
+        "long-ring-long-land-arc"
+      ],
+      "route_order": 16,
+      "source_url": "https://onepiece.fandom.com/wiki/Long_Ring_Long_Land?oldid=2124973"
+    },
+    {
+      "id": "water-7",
+      "name": "Water 7",
+      "kind": "town",
+      "parent": "paradise",
+      "description": "A city of shipwrights on Shipbuilding Island.",
+      "first_chapter": 323,
+      "first_episode": 229,
+      "arcs": [
+        "water-7-arc",
+        "post-enies-lobby-arc"
+      ],
+      "route_order": 17,
+      "source_url": "https://onepiece.fandom.com/wiki/Water_7?oldid=2137218"
+    },
+    {
+      "id": "enies-lobby",
+      "name": "Enies Lobby",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A former World Government stronghold on an island where night never fell.",
+      "first_chapter": 358,
+      "first_episode": 263,
+      "arcs": [
+        "enies-lobby-arc"
+      ],
+      "route_order": 18,
+      "source_url": "https://onepiece.fandom.com/wiki/Enies_Lobby?oldid=2132863"
+    },
+    {
+      "id": "hyokaido",
+      "name": "Hyokaido",
+      "kind": "region",
+      "parent": "paradise",
+      "description": "An anime-only area of frozen seas and glaciers held by the Accino Family.",
+      "first_chapter": null,
+      "first_episode": 327,
+      "arcs": [
+        "ice-hunter-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Hyokaido?oldid=2129726"
+    },
+    {
+      "id": "lovely-land",
+      "name": "Lovely Land",
+      "kind": "landmark",
+      "parent": "hyokaido",
+      "description": "The anime-only headquarters of the Accino Family deep inside Hyokaido.",
+      "first_chapter": null,
+      "first_episode": 330,
+      "arcs": [
+        "ice-hunter-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Lovely_Land?oldid=2136368"
+    },
+    {
+      "id": "thriller-bark",
+      "name": "Thriller Bark",
+      "kind": "island",
+      "parent": "florian-triangle",
+      "description": "A former West Blue island turned into a giant ship, Gecko Moria's haunted base.",
+      "first_chapter": 443,
+      "first_episode": 338,
+      "arcs": [
+        "thriller-bark-arc"
+      ],
+      "route_order": 19,
+      "source_url": "https://onepiece.fandom.com/wiki/Thriller_Bark?oldid=2128554"
+    },
+    {
+      "id": "spa-island",
+      "name": "Spa Island",
+      "kind": "landmark",
+      "parent": "paradise",
+      "description": "An anime-only resort ship where the crew rests after the Florian Triangle.",
+      "first_chapter": null,
+      "first_episode": 382,
+      "arcs": [
+        "spa-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Spa_Island?oldid=2126386"
+    },
+    {
+      "id": "sabaody-archipelago",
+      "name": "Sabaody Archipelago",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A cluster of giant mangrove trees near the Red Line, the last stop in Paradise.",
+      "first_chapter": 496,
+      "first_episode": 390,
+      "arcs": [
+        "sabaody-archipelago-arc",
+        "return-to-sabaody-arc"
+      ],
+      "route_order": 20,
+      "source_url": "https://onepiece.fandom.com/wiki/Sabaody_Archipelago?oldid=2137239"
+    },
+    {
+      "id": "amazon-lily",
+      "name": "Amazon Lily",
+      "kind": "island",
+      "parent": "calm-belt",
+      "description": "An empire of Kuja women on an island in the Calm Belt.",
+      "first_chapter": 514,
+      "first_episode": 408,
+      "arcs": [
+        "amazon-lily-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Amazon_Lily?oldid=2137863"
+    },
+    {
+      "id": "impel-down",
+      "name": "Impel Down",
+      "kind": "landmark",
+      "parent": "calm-belt",
+      "description": "The World Government's underwater maximum-security prison.",
+      "first_chapter": 525,
+      "first_episode": 422,
+      "arcs": [
+        "impel-down-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Impel_Down?oldid=2138043"
+    },
+    {
+      "id": "little-east-blue",
+      "name": "Little East Blue",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "An anime-only island settled by people from the East Blue and built to resemble it.",
+      "first_chapter": null,
+      "first_episode": 426,
+      "arcs": [
+        "little-east-blue-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Little_East_Blue?oldid=2050482"
+    },
+    {
+      "id": "marineford",
+      "name": "Marineford",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "The island of the former Marine Headquarters.",
+      "first_chapter": 94,
+      "first_episode": 43,
+      "arcs": [
+        "marineford-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Marineford?oldid=2114284"
+    },
+    {
+      "id": "rusukaina",
+      "name": "Rusukaina",
+      "kind": "island",
+      "parent": "calm-belt",
+      "description": "A harsh Calm Belt island north-west of Amazon Lily with rapidly changing seasons.",
+      "first_chapter": 597,
+      "first_episode": 516,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Rusukaina?oldid=2127516"
+    },
+    {
+      "id": "kuraigana-island",
+      "name": "Kuraigana Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A gloomy island of a fallen kingdom, once Mihawk's home, where Zoro trains.",
+      "first_chapter": 524,
+      "first_episode": 421,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Kuraigana_Island?oldid=2120892"
+    },
+    {
+      "id": "momoiro-island",
+      "name": "Momoiro Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A pink island that is home to the Kamabakka Kingdom.",
+      "first_chapter": 523,
+      "first_episode": 419,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Momoiro_Island?oldid=2131398"
+    },
+    {
+      "id": "boin-archipelago",
+      "name": "Boin Archipelago",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "A set of flower-shaped islands where Usopp lands after Sabaody.",
+      "first_chapter": 524,
+      "first_episode": 420,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Boin_Archipelago?oldid=2100417"
+    },
+    {
+      "id": "karakuri-island",
+      "name": "Karakuri Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "The island of the futuristic country Baldimore.",
+      "first_chapter": 448,
+      "first_episode": 418,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Karakuri_Island?oldid=2132599"
+    },
+    {
+      "id": "namakura-island",
+      "name": "Namakura Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "An island home to a poor nation, where Brook is sent after Sabaody.",
+      "first_chapter": 524,
+      "first_episode": 421,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Namakura_Island?oldid=2120928"
+    },
+    {
+      "id": "kenzan-island",
+      "name": "Kenzan Island",
+      "kind": "island",
+      "parent": "paradise",
+      "description": "The island of the Tehna Gehna Kingdom.",
+      "first_chapter": 596,
+      "first_episode": 512,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Kenzan_Island?oldid=2127695"
+    },
+    {
+      "id": "lulusia-kingdom",
+      "name": "Lulusia Kingdom",
+      "kind": "region",
+      "parent": "paradise",
+      "description": "A former World Government member kingdom near Momoiro Island and Mary Geoise.",
+      "first_chapter": 272,
+      "first_episode": 880,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Lulusia_Kingdom?oldid=2121387"
+    },
+    {
+      "id": "weatheria",
+      "name": "Weatheria",
+      "kind": "island",
+      "parent": null,
+      "description": "An artificial sky island where Nami spends two years.",
+      "first_chapter": 523,
+      "first_episode": 418,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Weatheria?oldid=2038254"
+    },
+    {
+      "id": "mary-geoise",
+      "name": "Mary Geoise",
+      "kind": "town",
+      "parent": "red-line",
+      "description": "The capital of the World Government, home of the Celestial Dragons.",
+      "first_chapter": 142,
+      "first_episode": 91,
+      "arcs": [
+        "levely-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Mary_Geoise?oldid=2133506"
+    },
+    {
+      "id": "fish-man-island",
+      "name": "Fish-Man Island",
+      "kind": "island",
+      "parent": "grand-line",
+      "description": "An undersea island beneath the Red Line, home of most fish-men and merfolk.",
+      "first_chapter": 607,
+      "first_episode": 526,
+      "arcs": [
+        "fish-man-island-arc"
+      ],
+      "route_order": 21,
+      "source_url": "https://onepiece.fandom.com/wiki/Fish-Man_Island?oldid=2133053"
+    },
+    {
+      "id": "ryugu-kingdom",
+      "name": "Ryugu Kingdom",
+      "kind": "region",
+      "parent": "fish-man-island",
+      "description": "King Neptune's kingdom, covering Fish-Man Island and its surroundings.",
+      "first_chapter": 609,
+      "first_episode": 528,
+      "arcs": [
+        "fish-man-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Ryugu_Kingdom?oldid=2091939"
+    },
+    {
+      "id": "maubeugemour-sea",
+      "name": "Maubeugemour Sea",
+      "kind": "sea",
+      "parent": "new-world",
+      "description": "A non-canon sea at the start of the New World with bizarre weather.",
+      "first_chapter": null,
+      "first_episode": null,
+      "arcs": [
+        "zs-ambition-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Maubeugemour_Sea?oldid=2115114"
+    },
+    {
+      "id": "punk-hazard",
+      "name": "Punk Hazard",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "A government-owned island, the crew's first landing in the New World.",
+      "first_chapter": 655,
+      "first_episode": 579,
+      "arcs": [
+        "punk-hazard-arc"
+      ],
+      "route_order": 22,
+      "source_url": "https://onepiece.fandom.com/wiki/Punk_Hazard?oldid=2109392"
+    },
+    {
+      "id": "dressrosa",
+      "name": "Dressrosa",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "An island kingdom in the New World known as the land of love and passion.",
+      "first_chapter": 682,
+      "first_episode": 608,
+      "arcs": [
+        "dressrosa-arc"
+      ],
+      "route_order": 23,
+      "source_url": "https://onepiece.fandom.com/wiki/Dressrosa?oldid=2132351"
+    },
+    {
+      "id": "green-bit",
+      "name": "Green Bit",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "An island just north of Dressrosa whose underground holds the Tontatta Kingdom.",
+      "first_chapter": 710,
+      "first_episode": 639,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Green_Bit?oldid=2095583"
+    },
+    {
+      "id": "silver-mine",
+      "name": "Silver Mine",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "An anime-only deserted island near Dressrosa that later sank.",
+      "first_chapter": null,
+      "first_episode": 747,
+      "arcs": [
+        "silver-mine-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Silver_Mine?oldid=2103006"
+    },
+    {
+      "id": "zou",
+      "name": "Zou",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "A land on the back of a giant wandering elephant, home of the Mink Tribe.",
+      "first_chapter": 795,
+      "first_episode": 739,
+      "arcs": [
+        "zou-arc"
+      ],
+      "route_order": 24,
+      "source_url": "https://onepiece.fandom.com/wiki/Zou?oldid=2137477"
+    },
+    {
+      "id": "totto-land",
+      "name": "Totto Land",
+      "kind": "region",
+      "parent": "new-world",
+      "description": "Big Mom's 35-island archipelago.",
+      "first_chapter": 651,
+      "first_episode": 571,
+      "arcs": [
+        "whole-cake-island-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Totto_Land?oldid=2131753"
+    },
+    {
+      "id": "whole-cake-island",
+      "name": "Whole Cake Island",
+      "kind": "island",
+      "parent": "totto-land",
+      "description": "The central island of Totto Land and the Big Mom Pirates' base.",
+      "first_chapter": 651,
+      "first_episode": 571,
+      "arcs": [
+        "whole-cake-island-arc"
+      ],
+      "route_order": 25,
+      "source_url": "https://onepiece.fandom.com/wiki/Whole_Cake_Island?oldid=2124861"
+    },
+    {
+      "id": "fron-island",
+      "name": "Fron Island",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "A non-canon island near Totto Land with a Marine base.",
+      "first_chapter": null,
+      "first_episode": 780,
+      "arcs": [
+        "marine-rookie-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Fron_Island?oldid=2103061"
+    },
+    {
+      "id": "wano-country",
+      "name": "Wano Country",
+      "kind": "region",
+      "parent": "new-world",
+      "description": "A country in the north of the New World outside the World Government.",
+      "first_chapter": 793,
+      "first_episode": 736,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": 26,
+      "source_url": "https://onepiece.fandom.com/wiki/Wano_Country?oldid=2138359"
+    },
+    {
+      "id": "onigashima",
+      "name": "Onigashima",
+      "kind": "island",
+      "parent": "wano-country",
+      "description": "A former mountain peak in Wano that became the Beasts Pirates' island base.",
+      "first_chapter": 793,
+      "first_episode": 736,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Onigashima?oldid=2127011"
+    },
+    {
+      "id": "flower-capital",
+      "name": "Flower Capital",
+      "kind": "town",
+      "parent": "wano-country",
+      "description": "The region of Wano ruled directly by the shogun.",
+      "first_chapter": 909,
+      "first_episode": 892,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Flower_Capital?oldid=2105231"
+    },
+    {
+      "id": "kuri",
+      "name": "Kuri",
+      "kind": "region",
+      "parent": "wano-country",
+      "description": "A region of Wano once ruled by Kouzuki Oden.",
+      "first_chapter": 910,
+      "first_episode": 892,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Kuri?oldid=2107419"
+    },
+    {
+      "id": "ringo",
+      "name": "Ringo",
+      "kind": "region",
+      "parent": "wano-country",
+      "description": "A region in the north of Wano.",
+      "first_chapter": 934,
+      "first_episode": 929,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Ringo?oldid=2104559"
+    },
+    {
+      "id": "udon",
+      "name": "Udon",
+      "kind": "region",
+      "parent": "wano-country",
+      "description": "A region in south-east Wano that Queen turned into an industrial zone.",
+      "first_chapter": 924,
+      "first_episode": 916,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Udon?oldid=2092891"
+    },
+    {
+      "id": "hakumai",
+      "name": "Hakumai",
+      "kind": "region",
+      "parent": "wano-country",
+      "description": "A region in north-east Wano.",
+      "first_chapter": 950,
+      "first_episode": 951,
+      "arcs": [
+        "wano-country-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Hakumai?oldid=2091361"
+    },
+    {
+      "id": "egghead",
+      "name": "Egghead",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "A winter island that houses Dr. Vegapunk's laboratory.",
+      "first_chapter": 1061,
+      "first_episode": 1090,
+      "arcs": [
+        "egghead-arc"
+      ],
+      "route_order": 27,
+      "source_url": "https://onepiece.fandom.com/wiki/Egghead?oldid=2129192"
+    },
+    {
+      "id": "elbaph",
+      "name": "Elbaph",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "The nation of the giants in the New World.",
+      "first_chapter": 865,
+      "first_episode": 836,
+      "arcs": [
+        "elbaph-arc"
+      ],
+      "route_order": 28,
+      "source_url": "https://onepiece.fandom.com/wiki/Elbaph?oldid=2134181"
+    },
+    {
+      "id": "hachinosu",
+      "name": "Hachinosu",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "A pirate haven in the New World now held by the Blackbeard Pirates.",
+      "first_chapter": 925,
+      "first_episode": 917,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Hachinosu?oldid=2133033"
+    },
+    {
+      "id": "foodvalten",
+      "name": "Foodvalten",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "A New World island once under Whitebeard's protection.",
+      "first_chapter": 581,
+      "first_episode": 490,
+      "arcs": [
+        "post-war-arc"
+      ],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Foodvalten?oldid=1718853"
+    },
+    {
+      "id": "germa-kingdom",
+      "name": "Germa Kingdom",
+      "kind": "region",
+      "parent": "new-world",
+      "description": "The Vinsmoke family's seafaring kingdom of science, formerly in the North Blue.",
+      "first_chapter": 832,
+      "first_episode": 787,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Germa_Kingdom?oldid=2129316"
+    },
+    {
+      "id": "lodestar-island",
+      "name": "Lodestar Island",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "The last New World island reachable by an ordinary Log Pose.",
+      "first_chapter": 820,
+      "first_episode": 772,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Lodestar_Island?oldid=2092820"
+    },
+    {
+      "id": "laugh-tale",
+      "name": "Laugh Tale",
+      "kind": "island",
+      "parent": "new-world",
+      "description": "The island at the end of the New World said to hold the One Piece treasure.",
+      "first_chapter": 967,
+      "first_episode": 968,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Laugh_Tale?oldid=2134182"
+    },
+    {
+      "id": "baltigo",
+      "name": "Baltigo",
+      "kind": "island",
+      "parent": "grand-line",
+      "description": "An island of white soil that long served as the Revolutionary Army's headquarters.",
+      "first_chapter": 440,
+      "first_episode": 324,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Baltigo?oldid=2117506"
+    },
+    {
+      "id": "ohara",
+      "name": "Ohara",
+      "kind": "island",
+      "parent": "west-blue",
+      "description": "A West Blue island of archaeologists and Robin's birthplace.",
+      "first_chapter": 374,
+      "first_episode": 263,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Ohara?oldid=2138606"
+    },
+    {
+      "id": "god-valley",
+      "name": "God Valley",
+      "kind": "island",
+      "parent": "west-blue",
+      "description": "A West Blue island that sank after the God Valley Incident.",
+      "first_chapter": 957,
+      "first_episode": 958,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/God_Valley?oldid=2130255"
+    },
+    {
+      "id": "flevance",
+      "name": "Flevance",
+      "kind": "region",
+      "parent": "north-blue",
+      "description": "The White City, a North Blue country and Law's birthplace.",
+      "first_chapter": 762,
+      "first_episode": 701,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Flevance?oldid=2120850"
+    },
+    {
+      "id": "torino-kingdom",
+      "name": "Torino Kingdom",
+      "kind": "island",
+      "parent": "south-blue",
+      "description": "A South Blue island whose people are ruled by giant birds.",
+      "first_chapter": 524,
+      "first_episode": 419,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Torino_Kingdom?oldid=2085204"
+    },
+    {
+      "id": "elegia",
+      "name": "Elegia",
+      "kind": "island",
+      "parent": null,
+      "description": "The island of music where Uta's concert in One Piece Film: Red is held.",
+      "first_chapter": null,
+      "first_episode": 1029,
+      "arcs": [],
+      "route_order": null,
+      "source_url": "https://onepiece.fandom.com/wiki/Elegia?oldid=2131366"
+    }
+  ],
+  "world_map_positions": {
+    "north-blue": {
+      "x": 127,
+      "y": 104
+    },
+    "east-blue": {
+      "x": 479,
+      "y": 104
+    },
+    "west-blue": {
+      "x": 123,
+      "y": 404
+    },
+    "south-blue": {
+      "x": 487,
+      "y": 404
+    },
+    "grand-line": {
+      "x": 358,
+      "y": 267
+    },
+    "red-line": {
+      "x": 242,
+      "y": 172
+    },
+    "paradise": {
+      "x": 450,
+      "y": 267
+    },
+    "new-world": {
+      "x": 170,
+      "y": 267
+    }
+  },
+  "free_maps": [
+    {
+      "place": "sabaody-archipelago",
+      "file": "File:Isole Sabaody.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Isole_Sabaody.svg",
+      "licence": "CC BY-SA 3.0",
+      "author": "DaniDF1995",
+      "note": "Fan-drawn diagram of the archipelago; labels in Italian."
+    },
+    {
+      "place": "sabaody-archipelago",
+      "file": "File:Archipel Sabaody fr.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Archipel_Sabaody_fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "author": "DaniDF1995; derivative work: Binabik155",
+      "note": "French-labelled derivative of Isole Sabaody.svg."
+    },
+    {
+      "place": "skypiea",
+      "file": "File:Skypiea.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skypiea.svg",
+      "licence": "CC BY-SA 3.0",
+      "author": "DaniDF1995",
+      "note": "Fan-drawn map of Skypiea; labels in Italian."
+    },
+    {
+      "place": "skypiea",
+      "file": "File:Skypiea fr.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skypiea_fr.svg",
+      "licence": "CC BY-SA 3.0",
+      "author": "DaniDF1995; derivative work: Binabik155",
+      "note": "French-labelled derivative of Skypiea.svg."
+    },
+    {
+      "place": "jaya",
+      "file": "File:Jaya.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Jaya.svg",
+      "licence": "CC BY-SA 3.0",
+      "author": "DaniDF1995",
+      "note": "Fan-drawn outline of Jaya; Italian description."
+    },
+    {
+      "place": "arabasta-kingdom",
+      "file": "File:Alabasta.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alabasta.svg",
+      "licence": "CC BY-SA 3.0",
+      "author": "DaniDF1995",
+      "note": "Fan-drawn map of Arabasta (spelled Alabasta); labels in Italian. Chinese-labelled PNG derivatives exist (File:Alabasta svg zh-tw.png, File:Alabasta svg zh-hk.png, by Wongpong, same licence)."
+    },
+    {
+      "place": "tarai-current",
+      "file": "File:Corrente di Tarai.svg",
+      "url": "https://commons.wikimedia.org/wiki/File:Corrente_di_Tarai.svg",
+      "licence": "CC BY 3.0",
+      "author": "DaniDF1995",
+      "note": "Diagram of the current between Enies Lobby, Impel Down and Marineford; Italian labels."
+    },
+    {
+      "place": "tarai-current",
+      "file": "File:One Piece Current (world gouv).svg",
+      "url": "https://commons.wikimedia.org/wiki/File:One_Piece_Current_(world_gouv).svg",
+      "licence": "CC BY 3.0",
+      "author": "DaniDF1995; derivative work: Binabik155",
+      "note": "English-labelled derivative of Corrente di Tarai.svg."
+    },
+    {
+      "place": "grand-line",
+      "file": "File:Grand Line.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Grand_Line.png",
+      "licence": "CC BY-SA 3.0",
+      "author": "Binabik155",
+      "note": "Diagram of the Grand Line with Luffy's route in red; the file page calls it a personal rendering."
+    },
+    {
+      "place": "grand-line",
+      "file": "File:Rotta maggiore.png",
+      "url": "https://commons.wikimedia.org/wiki/File:Rotta_maggiore.png",
+      "licence": "Public domain",
+      "author": "Shakleton87 (Italian Wikipedia)",
+      "note": "Strip diagram of the Grand Line; the file page says distances are not to scale."
+    }
+  ],
+  "not_found": {
+    "world_map_positions": "Calm Belts, Reverse Mountain/Twin Cape and Mary Geoise are not drawn or labelled on world-of-one-piece.svg. The drawing is a globe where the Red Line crosses the Grand Line once at about (237, 267); the SVG alone does not show whether that point is Reverse Mountain or Mary Geoise, so neither was placed. Paradise and New World are placed on the blue Grand Line stroke between the Blues the wiki names (Paradise: between East and South Blue; New World: between West and North Blue).",
+    "free_maps": "Searched Wikimedia Commons (File namespace) for One Piece map, Grand Line, East Blue, Sabaody, Skypiea, Jaya, Alabasta/Arabasta, Water Seven, Enies Lobby, Marineford, Impel Down, Thriller Bark, Fishman Island, Dressrosa, Wano and the uploaders DaniDF1995/Binabik155. No free maps were found for Water 7, Enies Lobby, Marineford, Impel Down, Thriller Bark, Fish-Man Island, Dressrosa, Wano or any New World island. File:One Piece World.png (public domain, Mav3 at Italian Wikipedia, 1425x720) is a whole-world map and is not tied to a single place. File:Mondo di One Piece.png is only an Italian copy of the world map already in the repo.",
+    "arcs_without_named_place": "Ocean's Dream, Foxy's Return, Caesar Retrieval, Cidre Guild and Post-Arabasta (all anime filler) take place on islands the fan wiki does not name or give a page, so they are not on any place. The Z's Ambition Arc is linked only to the Maubeugemour Sea (its arc page names that sea).",
+    "Twin Capes": "The fan wiki page is 'Twin Cape' (singular); the place is included under that name.",
+    "Polestar Islands": "Named in the Loguetown page as the island group the town sits on, but it has no page of its own; Loguetown's parent is East Blue.",
+    "Maubeugemour Sea first appearance": "The page has no infobox debut field (only an inline citation to episode 575), so first_episode is null.",
+    "Elegia parent": "Its infobox lists the region as 'East Blue, South Blue, Paradise, or Calm Belt', so parent is null.",
+    "Weatheria parent": "The infobox region is 'Sky' and no sea is given, so parent is null.",
+    "Wikipedia": "Not needed: every place, debut and region came from the One Piece Wiki. Wikipedia's One Piece article does not cover individual islands."
+  },
+  "summary": "102 places from the One Piece Wiki (onepiece.fandom.com), each citing its own page revision. Counts by kind: island 49, landmark 10, region 20, sea 7, town 16. 70 places carry arc ids; 28 have route_order (1-28). 8 world-map positions; 10 free Commons maps. Debuts: first_chapter/first_episode come from each page's infobox 'first' field. Where the field separates a mention from the first time the place is shown, the shown or seen debut is used: Grand Line (shown ch 48/ep 23; mentioned ch 2/ep 1), Paradise (ch 101/ep 62; mentioned ch 69), Red Line (shown ch 101/ep 63; mentioned ch 22/ep 3), Fish-Man Island (seen ch 607/ep 526; mentioned ch 68/ep 30) and Hachinosu (ch 925/ep 917; mentioned ch 306/ep 208). These are taken as stated but are odd: Lodestar Island ch 820/ep 772 is only a mention; Lulusia Kingdom ch 272 is a cover page; Goat Island's field lists 'Episode of Luffy; Episode 1153'; Loguetown has no episode number (its anime debut is listed as the opening 'We Are!'); Marineford ch 94/ep 43 is as stated. Anime-only or film-only places have first_chapter null. G-8 and Navarone debut in Movie 4 and episode 195; Elegia in Film: Red and episode 1029. Arcs: each place-to-arc link is supported by the place page naming the arc, by the Story Arcs page summary (https://onepiece.fandom.com/wiki/Story_Arcs?oldid=2138633) naming the place, or by the arc's own page naming the place. Two are inferred from containment: Dawn Island gets romance-dawn-arc because Foosha Village (on Dawn Island) is the arc's first setting, and Shandora gets skypiea-arc because Upper Yard, where it stands, hosts most of that arc. route_order is the order of the main-story (canon) stops, following the arc order on the Story Arcs page. Luffy's solo detours (Amazon Lily, Impel Down, Marineford), filler islands and sub-locations have route_order null. The four Blue positions are the centres of their text labels, measured in headless Chromium. They agree with the repo's existing East Blue point (480, 105). The Grand Line and Red Line points sit on their drawn strokes. Kinds are a judgement call: Arabasta, Skypiea, Wano, Totto Land, Goa, Sakura, Ryugu, Germa, Lulusia and Flevance are 'region' (country or archipelago); Baratie, Spa Island, Arlong Park, Impel Down, G-8, Shandora, Reverse Mountain and Twin Cape are 'landmark'; Thriller Bark (an island turned into a ship) is 'island'. Free maps are fan-drawn diagrams on Commons with free licences; licence and author were taken from the file pages' extmetadata."
+}
