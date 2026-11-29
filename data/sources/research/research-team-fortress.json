@@ -1,0 +1,404 @@
+{
+ "team-fortress": {
+  "continuities": [
+   {
+    "id": "team-fortress-main",
+    "name": "Team Fortress",
+    "description": "Valve's Team Fortress universe: Team Fortress Classic, Team Fortress 2 and the official webcomics about the Mann family, Australium and the RED/BLU Gravel War.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[TF Wiki, Storyline] Although Team Fortress 2 does not have a story mode or single-player campaign, the storyline of the game has been mostly revealed through comics, Meet the Team videos, and media released in connection with major updates, all adding to the official Team Fortress continuity in one way or another. … [TF Wiki, Team Fortress Classic] …Catch-Up comic, confirm that Team Fortress Classic and Team Fortress 2 take place in the same universe, with TFC taking place in the 1930s.",
+    "source": [
+     "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+     "https://wiki.teamfortress.com/w/index.php?title=Team_Fortress_Classic&oldid=4171703",
+     "https://en.wikipedia.org/w/index.php?title=Team_Fortress_Comics&oldid=1385746526"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "team-fortress-classic",
+    "title": "Team Fortress Classic",
+    "type": "video-game",
+    "wiki_article": "Team Fortress Classic",
+    "continuity": "team-fortress-main",
+    "studio_or_developer": "Valve",
+    "publisher": "Sierra Studios",
+    "platform": "Windows",
+    "platforms": [
+     "Windows",
+     "OS X",
+     "Linux"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1999-04-07",
+      "release_quote": "{{Collapsible list | title = {{nobold|April 7, 1999}} | '''Windows''' | April 7, 1999 | '''OS X, Linux''' | August 12, 2013 }}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Team_Fortress_Classic&oldid=1387600187",
+      "note": "The TF Wiki gives April 1, 1999 for the release; Wikipedia (used) gives April 7, 1999.",
+      "in_universe": {
+       "year": 1930,
+       "year_end": 1939,
+       "label": "1930s",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Team Fortress Classic] …Catch-Up comic, confirm that Team Fortress Classic and Team Fortress 2 take place in the same universe, with TFC taking place in the 1930s. [Wikipedia, Team Fortress Comics] The fictional history of the Team Fortress universe was compiled in the \"Catch-Up Comic\", which retroactively set Team Fortress Classic in the 1930s and 1940s",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Team_Fortress_Classic&oldid=4171703",
+       "precision": "range",
+       "note": "Decade only, set retroactively by the Catch-Up comic. Wikipedia says \"the 1930s and 1940s\", so the range end is uncertain; 1930s kept as the TF Wiki states. Wikipedia also files the game under \"Video games set in 1930\"."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "A Half-Life mod port of the 1996 Quake mod Team Fortress (TF Software), which is not included here (not a Valve release).",
+    "revid": 1387600187,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Team_Fortress_Classic&oldid=1387600187"
+   },
+   {
+    "id": "team-fortress-2",
+    "title": "Team Fortress 2",
+    "type": "video-game",
+    "wiki_article": "Team Fortress 2",
+    "continuity": "team-fortress-main",
+    "studio_or_developer": "Valve",
+    "publisher": "Valve",
+    "platform": "Windows",
+    "platforms": [
+     "Windows",
+     "Xbox 360",
+     "PlayStation 3",
+     "macOS",
+     "Linux"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2007-10-10",
+      "release_quote": "{{Collapsible list | title = {{nobold|October 10, 2007}} | '''Windows''', '''Xbox 360''' (The Orange Box) …",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Team_Fortress_2&oldid=1388251860",
+      "in_universe": {
+       "year": 1968,
+       "year_end": null,
+       "label": "1968 (Gravel War)",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==1968== ===Gravel War=== This is the main setting for the in-game events of Team Fortress 2. During the Summer of 1968, nine individuals - the Scout, the Soldier, the Pyro, the Demoman, the Heavy Weapons Guy, the Engineer, the Medic, the Sniper, and the Spy - were recruited by Reliable Excavation & Demolition (RED) and Builders League United (BLU)",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year",
+       "note": "The Mann vs. Machine mode (added 2012) belongs to the 1971–72 Robot War; the unit is placed at the main 1968 setting. Wikipedia: \"The game is set in the 1960s\" (Team Fortress Comics) and categories \"Video games set in the 1960s/1970s\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "team-fortress-classic",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Released in The Orange Box; free-to-play since 2011 (not checked here).",
+    "revid": 1388251860,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Team_Fortress_2&oldid=1388251860"
+   },
+   {
+    "id": "team-fortress-2-update-comics",
+    "title": "Team Fortress 2 update comics",
+    "type": "comic",
+    "wiki_article": "Team Fortress Comics",
+    "continuity": "team-fortress-main",
+    "studio_or_developer": "Valve",
+    "publisher": "Valve",
+    "platform": "web",
+    "platforms": [
+     "web"
+    ],
+    "units": [
+     {
+      "key": "loose-canon",
+      "label": "Loose Canon",
+      "release_date": "2010-07-02",
+      "release_quote": "{{patch name|7|2|2010|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1850,
+       "year_end": 1890,
+       "label": "1850–1890",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Loose Canon] The comic then cuts to 1850 to the reading of Zepheniah Mann's will … The comic then jumps 40 years to 1890, where Radigan is in a meeting with a now-aged Blutarch",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Loose_Canon&oldid=4170062",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "war-comic",
+      "label": "WAR! Comic",
+      "release_date": "2009-12-17",
+      "release_quote": "{{patch name|12|17|2009|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1968,
+       "year_end": null,
+       "label": "1968",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==1968== ===Gravel War=== … During the Summer of 1968, nine individuals … ===Recent developments WAR!=== {{Main|WAR! Comic}} When the RED Demoman and BLU Soldier meet and become friends at an explosives convention, the Administrator is severely angered",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year",
+       "note": "The year comes from the Storyline page, which files this comic under its 1968 heading."
+      }
+     },
+     {
+      "key": "blood-brothers",
+      "label": "Blood Brothers",
+      "release_date": "2012-08-12",
+      "release_quote": "{{patch name|8|12|2012|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1971,
+       "year_end": null,
+       "label": "1971 (flashback to 1822)",
+       "confidence": "inferred",
+       "quote": "[TF Wiki, Blood Brothers] \"Sometime in the future\" Presuming the narrator's present time is 1968, give or take, this would be 1971, one year before the end of the Robot War in the first half of 1972 … The comic then flashes back to 1822 in the stately hall of Mann Manor",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Blood_Brothers&oldid=4201352",
+       "precision": "year",
+       "note": "The Storyline page files it under ==1971==, but the comic page shows the year is worked out: the caption says only \"Sometime in the future\" after 1968, and the wiki reasons back from the Robot War ending in early 1972."
+      }
+     },
+     {
+      "key": "grave-matters",
+      "label": "Grave Matters",
+      "release_date": "2013-10-28",
+      "release_quote": "{{patch name|10|28|2013|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1971,
+       "year_end": null,
+       "label": "1971 (the night after Blood Brothers)",
+       "confidence": "inferred",
+       "quote": "[TF Wiki, Storyline] ==1971== … [[Grave Matters|That night]], the ghosts of Redmond and Blutarch argue over who outlived the other.",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year",
+       "note": "Same night as Blood Brothers, which the wiki places in 1971 (itself inferred)."
+      }
+     },
+     {
+      "key": "a-fate-worse-than-chess",
+      "label": "A Fate Worse Than Chess",
+      "release_date": "2012-08-13",
+      "release_quote": "{{patch name|8|13|2012|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1971,
+       "year_end": null,
+       "label": "1971",
+       "confidence": "inferred",
+       "quote": "[TF Wiki, Storyline] ===Robot War=== {{Main|A Fate Worse Than Chess|Mann vs. Machine Update}} … Gray makes his move against Mann Co., sending a massive robot army to attack all of the company's facilities three days after slaying his brothers.",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year",
+       "note": "Three days after Blood Brothers (1971, inferred), so 1971."
+      }
+     },
+     {
+      "key": "shadow-boxers",
+      "label": "Shadow Boxers",
+      "release_date": "2012-12-20",
+      "release_quote": "{{patch name|12|20|2012|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1971,
+       "year_end": 1972,
+       "label": "1971–early 1972 (Robot War)",
+       "confidence": "inferred",
+       "quote": "[TF Wiki, Storyline] {{Main|Shadow Boxers}} The Robot War continues for about a year, with the cooperating mercenaries successfully defending hundreds of Mann Co. facilities in the Badlands and worldwide.",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "range",
+       "note": "The Robot War starts in 1971 and lasts \"about a year\", ending before the early-1972 takeover in Ring of Fired."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "team-fortress-2",
+      "kind": "spinoff",
+      "note": "promotional webcomics for game updates"
+     }
+    ],
+    "notes": "Story-bearing comics released with TF2 updates (2009–2013), one unit each. Not included: gag/promo comics (Jarate, A Visual History, Bidwell's Big Plan, Meet the Director, Grordbort's Crash, Bombinomicon, True Meaning, A Smissmas Story, Doom-Mates, Death of a Salesbot, later seasonal comics) and the Catch-Up recap. The 2009–2010 comics were collected by Dark Horse in \"Valve Presents: The Sacrifice and Other Steam-Powered Stories\" (November 2011). TF Wiki: \"The storyline boasts a very loose continuity - although comics serve to explain concepts such as the origins of a weapon, some events may conflict.\"",
+    "revid": 4214378,
+    "wiki_url": "https://wiki.teamfortress.com/w/index.php?title=Comics&oldid=4214378"
+   },
+   {
+    "id": "team-fortress-comics",
+    "title": "Team Fortress Comics",
+    "type": "comic",
+    "wiki_article": "Team Fortress Comics",
+    "continuity": "team-fortress-main",
+    "studio_or_developer": "Valve",
+    "publisher": "Valve",
+    "platform": "web",
+    "platforms": [
+     "web"
+    ],
+    "units": [
+     {
+      "key": "issue-1",
+      "label": "#1: Ring of Fired",
+      "release_date": "2013-08-27",
+      "release_quote": "{{patch name|8|27|2013|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": null,
+       "label": "1972 (early, then six months later)",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==Early 1972== ===Takeover of Mann Co.=== {{Main|Ring of Fired}} … ==Late 1972== ===Assemble the team.=== {{Main|Ring of Fired}} Six months after the loss of Mann Co. to Gray, Pauling receives a message to \"Assemble the team.\"",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "issue-2",
+      "label": "#2: Unhappy Returns",
+      "release_date": "2013-12-04",
+      "release_quote": "{{patch name|12|4|2013|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": null,
+       "label": "Late 1972",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==Late 1972== … ===Trial at Teufort=== {{Main|Unhappy Returns|A Cold Day in Hell|Blood in the Water}}",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "issue-3",
+      "label": "#3: A Cold Day in Hell",
+      "release_date": "2014-04-02",
+      "release_quote": "{{patch name|4|2|2014|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": null,
+       "label": "Late 1972",
+       "confidence": "stated",
+       "quote": "[TF Wiki, A Cold Day in Hell] In 1972, the time-frame of the Comic, Sears was the largest American retailer",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=A_Cold_Day_in_Hell&oldid=4244003",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "issue-4",
+      "label": "#4: Blood in the Water",
+      "release_date": "2014-10-02",
+      "release_quote": "{{patch name|10|2|2014|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": null,
+       "label": "Late 1972",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==Late 1972== … ===Australium chase=== {{Main|Loose Canon|A Cold Day in Hell|Blood in the Water}}",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "issue-5",
+      "label": "#5: Old Wounds",
+      "release_date": "2015-08-31",
+      "release_quote": "{{patch name|8|31|2015|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": null,
+       "label": "Late 1972",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==Late 1972== … === TFC vs TF2 === {{Main|Old Wounds|The Naked and the Dead|The Days Have Worn Away}}",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "issue-6",
+      "label": "#6: The Naked and the Dead",
+      "release_date": "2017-01-10",
+      "release_quote": "{{patch name|1|10|2017|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": null,
+       "label": "Late 1972",
+       "confidence": "stated",
+       "quote": "[TF Wiki, Storyline] ==Late 1972== … === TFC vs TF2 === {{Main|Old Wounds|The Naked and the Dead|The Days Have Worn Away}}",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=Storyline&oldid=4278183",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "issue-7",
+      "label": "#7: The Days Have Worn Away",
+      "release_date": "2024-12-20",
+      "release_quote": "{{patch name|12|20|2024|date-only=yes}} (TF Wiki comic list)",
+      "release_source": "https://wiki.teamfortress.com/w/index.php?title=Template%3AComic_list&oldid=4250487",
+      "in_universe": {
+       "year": 1972,
+       "year_end": 1979,
+       "label": "1979 frame, story ends in late 1972",
+       "confidence": "stated",
+       "quote": "[TF Wiki, The Days Have Worn Away] The comic opens in 1979, seven years after the defeat of the TFC team in 1972 … [Storyline] == 1979 == {{Main|The Days Have Worn Away}} … == Now == After resigning, now-elderly Saxton Hale and Maggie are found beating up exotic animals again in Africa.",
+       "source": "https://wiki.teamfortress.com/w/index.php?title=The_Days_Have_Worn_Away&oldid=4216435",
+       "precision": "range",
+       "note": "Both years are stated: the frame is 1979 and the end of the 1972 story is told in it (Storyline files the finale under Late 1972 and the aftermath under 1979). A final \"Now\" scene is undated (a wiki editor's comment guesses 2024; not used)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "team-fortress-2-update-comics",
+      "kind": "continues",
+      "note": "after the Robot War"
+     }
+    ],
+    "notes": "Seven-issue series, 2013–2024. Writers per Wikipedia: Jay Pinkerton, Erik Wolpaw; artist Michael Avon Oeming. TF Wiki: \"the series of comics telling the story of events following Gray Mann's takeover of Mann Co., largely the year 1972\".",
+    "revid": 1385746526,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Team_Fortress_Comics&oldid=1385746526"
+   }
+  ]
+ },
+ "_ranks": {
+  "team-fortress": [
+   "team-fortress-2-update-comics:loose-canon",
+   "team-fortress-classic:game",
+   "team-fortress-2:game",
+   "team-fortress-2-update-comics:war-comic",
+   "team-fortress-2-update-comics:blood-brothers",
+   "team-fortress-2-update-comics:grave-matters",
+   "team-fortress-2-update-comics:a-fate-worse-than-chess",
+   "team-fortress-2-update-comics:shadow-boxers",
+   "team-fortress-comics:issue-1",
+   "team-fortress-comics:issue-2",
+   "team-fortress-comics:issue-3",
+   "team-fortress-comics:issue-4",
+   "team-fortress-comics:issue-5",
+   "team-fortress-comics:issue-6",
+   "team-fortress-comics:issue-7"
+  ]
+ },
+ "_meta": {
+  "team-fortress": {
+   "name": "Team Fortress",
+   "short_name": "Team Fortress",
+   "description": "Valve's RED vs. BLU mercenary shooters and the webcomics behind them, from Zepheniah Mann's 1850 will to the end of the Australium hunt in 1972.",
+   "category": "Video games",
+   "accent": [
+    "#B8383B",
+    "#5885A2"
+   ],
+   "default_continuity": "team-fortress-main",
+   "why_continuities": "One continuity. TF Wiki (Storyline): the storyline \"has been mostly revealed through comics, Meet the Team videos, and media released in connection with major updates, all adding to the official Team Fortress continuity\"; TF Wiki (Team Fortress Classic): the Catch-Up comic \"confirm[s] that Team Fortress Classic and Team Fortress 2 take place in the same universe, with TFC taking place in the 1930s.\" The comics introduce \"the Team Fortress Classic mercenaries as adversaries\". Years come from the TF Wiki Storyline timeline (1822, 1850, 1890, 1968, 1971, early/late 1972, 1979). The original 1996 Quake mod (TF Software) is left out."
+  }
+ }
+}

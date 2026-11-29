@@ -1,0 +1,303 @@
+{
+ "jujutsu-kaisen": {
+  "continuities": [
+   {
+    "id": "jjk-anime",
+    "name": "Jujutsu Kaisen anime (TV series and film)",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "description": "The MAPPA TV series and the prequel film Jujutsu Kaisen 0. Kept apart from the manga (anime and manga are separate continuities in TimeLiner, and the film adds scenes not in the manga). Set in 2017–2018, with a 2006–2007 flashback arc in season 2.",
+    "quote": "[TV series] a television series adaptation produced by MAPPA … A prequel film, Jujutsu Kaisen 0, premiered in Japanese theaters on December 24, 2021. [Film] The staff decided to expand the narrative from that of the original manga by adding new scenes focused on Yuta's mentor Satoru Gojo and the antagonist Suguru Geto.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665",
+     "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_0_(film)&oldid=1385807207"
+    ]
+   },
+   {
+    "id": "jjk-manga",
+    "name": "Jujutsu Kaisen manga (Jujutsu Kaisen 0, Jujutsu Kaisen, Modulo)",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "description": "Gege Akutami's manga: the prologue Jujutsu Kaisen 0 (2017), the main series (2018–2024) and the spin-off sequel Jujutsu Kaisen Modulo, set in 2086.",
+    "quote": "Jujutsu Kaisen is a sequel to Akutami's previous work, Tokyo Metropolitan Curse Technical School, which was retroactively titled Jujutsu Kaisen 0 … A short-term spin-off sequel manga series … titled Jujutsu Kaisen Modulo, ran in Weekly Shōnen Jump from September 2025 to March 2026.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665",
+     "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_Modulo&oldid=1387761188"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "jujutsu-kaisen-0-film",
+    "title": "Jujutsu Kaisen 0",
+    "type": "animated-film",
+    "wiki_article": "Jujutsu Kaisen 0 (film)",
+    "continuity": "jjk-anime",
+    "studio_or_developer": "MAPPA",
+    "publisher": "Toho",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2021-12-24",
+      "release_quote": "| released = {{Film date|2021|12|24}} … Jujutsu Kaisen 0 was released in Japan on December 24, 2021, by Toho.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_0_(film)&oldid=1385807207",
+      "in_universe": {
+       "year": 2017,
+       "year_end": null,
+       "label": "December 2017",
+       "confidence": "stated",
+       "quote": "He uses the opportunity and attention to announce that on December 24, 2017, the Night Parade of a Hundred Demons will commence in both Shinjuku and Kyoto",
+       "source": "https://jujutsu-kaisen.fandom.com/wiki/Cursed_Child_Arc?oldid=85064",
+       "precision": "year",
+       "note": "Jujutsu Kaisen Wiki, Cursed Child Arc; the wiki lists \"Jujutsu Kaisen 0: The Movie\" as the anime adaptation of this arc, so the manga date applies to the film."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "jujutsu-kaisen-tv",
+      "kind": "references",
+      "note": "prequel to the TV series (released between seasons 1 and 2)"
+     }
+    ],
+    "notes": "Directed by Sunghoo Park; based on the 2017 manga Jujutsu Kaisen 0. The film adds scenes not in the manga.",
+    "revid": 1385807207,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_0_(film)&oldid=1385807207"
+   },
+   {
+    "id": "jujutsu-kaisen-tv",
+    "title": "Jujutsu Kaisen",
+    "type": "animated-series",
+    "wiki_article": "Jujutsu Kaisen (TV series)",
+    "continuity": "jjk-anime",
+    "studio_or_developer": "MAPPA",
+    "publisher": null,
+    "platform": "MBS / TBS",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 24,
+      "release_date": "2020-10-03",
+      "release_end": "2021-03-27",
+      "release_quote": "| num_episodes = 24 | first_aired = {{Start date|2020|10|3}} | last_aired = {{End date|2021|3|27}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_1&oldid=1385382628",
+      "in_universe": {
+       "year": 2018,
+       "year_end": null,
+       "label": "2018 (before the Shibuya Incident of October 31)",
+       "confidence": "inferred",
+       "quote": "[Wikipedia, Jujutsu Kaisen] The group is led by Suguru Geto, a mysterious sorcerer and Curse User believed to have been killed by Gojo a year earlier … [Season 1] Geto reiterates his plan to enact a major operation in Shibuya on October 31 … [Jujutsu Kaisen Wiki, Cursed Child Arc] on December 24, 2017, the Night Parade of a Hundred Demons will commence",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665",
+        "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_1&oldid=1385382628",
+        "https://jujutsu-kaisen.fandom.com/wiki/Cursed_Child_Arc?oldid=85064"
+       ],
+       "precision": "year",
+       "note": "No page dates the season-1 arcs (Fearsome Womb to Death Painting) outright. Geto was \"killed by Gojo a year earlier\" at the Night Parade of December 24, 2017, and the season ends with the plan for Shibuya on October 31, which the wiki dates October 31, 2018. So the season falls in 2018 (2017 + 1)."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2: Hidden Inventory / Premature Death and Shibuya Incident",
+      "season": 2,
+      "episodes": 23,
+      "release_date": "2023-07-06",
+      "release_end": "2023-12-28",
+      "release_quote": "| num_episodes = 23 | first_aired = {{Start date|2023|7|6}} | last_aired = {{End date|2023|12|28}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_2&oldid=1385779576",
+      "in_universe": {
+       "year": 2018,
+       "year_end": null,
+       "label": "October 31, 2018 (episodes 25–29 flash back to 2006–2007)",
+       "confidence": "stated",
+       "quote": "\"Hidden Inventory / Premature Death\" acts as a prequel to Jujutsu Kaisen 0 and the first season, as it focuses on a teenage Satoru Gojo and Suguru Geto during their time as students at Jujutsu High in 2006 and how the two went from friends to enemies. \"Shibuya Incident\" takes place back in present-day 2018 as the Sorcerers and Curses engage in an all-out war in Shibuya on Halloween night. [Jujutsu Kaisen Wiki, Shibuya Incident Arc] It follows the entirety of the Shibuya Incident on October 31, 2018, when the alliance between cursed spirits and curse users forged by Mahito and Pseudo-Geto finally makes their move to seal Satoru Gojo.",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_2&oldid=1385779576",
+        "https://jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident_Arc?oldid=82436"
+       ],
+       "precision": "year",
+       "note": "Placed by its main story (Shibuya, 2018). The first five episodes (Hidden Inventory / Premature Death) are a flashback; the Jujutsu Kaisen Wiki dates that arc \"August 2006 - 2007\" (Gojo's Past Arc: \"In August 2006 … A year later in August 2007\")."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3: The Culling Game: Part 1",
+      "season": 3,
+      "episodes": 12,
+      "release_date": "2026-01-09",
+      "release_end": "2026-03-27",
+      "release_quote": "| num_episodes = 12 | first_aired = {{Start date|2026|1|9}} | last_aired = {{End date|2026|3|27}} … The third season concluded with its twelfth episode on March 27, 2026.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_3&oldid=1385203919",
+      "in_universe": {
+       "year": 2018,
+       "year_end": null,
+       "label": "November 2018",
+       "confidence": "stated",
+       "quote": "[Jujutsu Kaisen Wiki, Culling Game Arc] This occurred on November 1, 2018, around 6:00 AM just hours after the Shibuya Incident concluded … On November 12, 2018, around noon, all four of the Jujutsu High students, Yuji, Megumi, Hakari, and Panda, declare their participation in the Culling Game … The three of them ultimately agree to delay their showdown until December 24, 2018.",
+       "source": "https://jujutsu-kaisen.fandom.com/wiki/Culling_Game_Arc?oldid=88708",
+       "precision": "year",
+       "note": "The season adapts the first part of the Culling Game Arc (episodes 48–59)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia: \"A fourth season, titled The Culling Game: Part 2, was announced\" (no date yet, so no unit). The compilation film Jujutsu Kaisen: Execution was not checked and is not included.",
+    "revid": 1388690645,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_(TV_series)&oldid=1388690645"
+   },
+   {
+    "id": "jujutsu-kaisen-0-manga",
+    "title": "Jujutsu Kaisen 0",
+    "type": "comic",
+    "wiki_article": "Jujutsu Kaisen 0",
+    "continuity": "jjk-manga",
+    "studio_or_developer": "Gege Akutami",
+    "publisher": "Shueisha",
+    "platform": "Jump Giga",
+    "platforms": [],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (1 volume)",
+      "release_date": "2017-04-28",
+      "release_quote": "| first = April 28, 2017 | last = July 28, 2017 | volumes = 1 … The four-chapter series Tokyo Metropolitan Curse Technical School, was published in Shueisha's magazine Jump Giga from April 28 to July 28, 2017",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_0&oldid=1387647052",
+      "in_universe": {
+       "year": 2017,
+       "year_end": null,
+       "label": "December 2017",
+       "confidence": "stated",
+       "quote": "He uses the opportunity and attention to announce that on December 24, 2017, the Night Parade of a Hundred Demons will commence in both Shinjuku and Kyoto",
+       "source": "https://jujutsu-kaisen.fandom.com/wiki/Cursed_Child_Arc?oldid=85064",
+       "precision": "year",
+       "note": "Jujutsu Kaisen Wiki, Cursed Child Arc (chapters 0-1 to 0-4)."
+      },
+      "release_end": "2017-07-28"
+     }
+    ],
+    "links": [],
+    "notes": "Originally titled Tokyo Metropolitan Curse Technical School; retitled Jujutsu Kaisen 0 and collected in one volume on December 4, 2018.",
+    "revid": 1387647052,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_0&oldid=1387647052"
+   },
+   {
+    "id": "jujutsu-kaisen-manga",
+    "title": "Jujutsu Kaisen",
+    "type": "comic",
+    "wiki_article": "Jujutsu Kaisen",
+    "continuity": "jjk-manga",
+    "studio_or_developer": "Gege Akutami",
+    "publisher": "Shueisha",
+    "platform": "Weekly Shōnen Jump",
+    "platforms": [],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (30 volumes)",
+      "release_date": "2018-03-05",
+      "release_quote": "| first = March 5, 2018 | last = September 30, 2024 | volumes = 30 … serialized in Shueisha's Weekly Shōnen Jump magazine from March 5, 2018, to September 30, 2024.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665",
+      "in_universe": {
+       "year": 2018,
+       "year_end": null,
+       "label": "2018 (Shibuya Incident October 31, 2018; Shinjuku Showdown December 24, 2018)",
+       "confidence": "stated",
+       "quote": "[Shibuya Incident Arc] It follows the entirety of the Shibuya Incident on October 31, 2018, when the alliance between cursed spirits and curse users forged by Mahito and Pseudo-Geto finally makes their move to seal Satoru Gojo. [Culling Game Arc] This occurred on November 1, 2018, around 6:00 AM just hours after the Shibuya Incident concluded … On November 12, 2018, around noon, all four of the Jujutsu High students, Yuji, Megumi, Hakari, and Panda, declare their participation in the Culling Game … The three of them ultimately agree to delay their showdown until December 24, 2018.",
+       "source": [
+        "https://jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident_Arc?oldid=82436",
+        "https://jujutsu-kaisen.fandom.com/wiki/Culling_Game_Arc?oldid=88708"
+       ],
+       "precision": "year",
+       "note": "Jujutsu Kaisen Wiki. The earlier arcs (chapters 1–64) carry no stated date but come a year after the Night Parade of December 24, 2017, so also 2018. Chapters 65–78 (Gojo's Past Arc) are a flashback to \"August 2006 - 2007\". The epilogue chapters are not dated."
+      },
+      "release_end": "2024-09-30"
+     }
+    ],
+    "links": [
+     {
+      "to": "jujutsu-kaisen-0-manga",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Chapters 1–271 in 30 volumes (List of Jujutsu Kaisen chapters). Two light novels and the stage plays are not included.",
+    "revid": 1387793665,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665"
+   },
+   {
+    "id": "jujutsu-kaisen-modulo",
+    "title": "Jujutsu Kaisen Modulo",
+    "type": "comic",
+    "wiki_article": "Jujutsu Kaisen Modulo",
+    "continuity": "jjk-manga",
+    "studio_or_developer": "Gege Akutami (story) / Yūji Iwasaki (art)",
+    "publisher": "Shueisha",
+    "platform": "Weekly Shōnen Jump",
+    "platforms": [],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (3 volumes)",
+      "release_date": "2025-09-08",
+      "release_quote": "| first = September 8, 2025 | last = March 9, 2026 | volumes = 3",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_Modulo&oldid=1387761188",
+      "in_universe": {
+       "year": 2086,
+       "year_end": null,
+       "label": "2086",
+       "confidence": "stated",
+       "quote": "The story takes place in 2086, 68 years after the Culling Games event featured in Jujutsu Kaisen.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_Modulo&oldid=1387761188",
+       "precision": "year",
+       "note": "Jujutsu Kaisen Wiki agrees: \"In 2086, an alien race known as the Simurians arrive on Earth in a spaceship\". 2018 + 68 = 2086."
+      },
+      "release_end": "2026-03-09"
+     }
+    ],
+    "links": [
+     {
+      "to": "jujutsu-kaisen-manga",
+      "kind": "sequel",
+      "note": "spin-off sequel set 68 years later"
+     }
+    ],
+    "notes": "",
+    "revid": 1387761188,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_Modulo&oldid=1387761188"
+   }
+  ]
+ },
+ "_ranks": {
+  "jujutsu-kaisen": [
+   "jujutsu-kaisen-0-film:film",
+   "jujutsu-kaisen-tv:s1",
+   "jujutsu-kaisen-tv:s2",
+   "jujutsu-kaisen-tv:s3",
+   "jujutsu-kaisen-0-manga:manga",
+   "jujutsu-kaisen-manga:manga",
+   "jujutsu-kaisen-modulo:manga"
+  ]
+ },
+ "_meta": {
+  "jujutsu-kaisen": {
+   "name": "Jujutsu Kaisen",
+   "short_name": "Jujutsu Kaisen",
+   "description": "Gege Akutami's dark-fantasy manga about Yuji Itadori and the sorcerers of Jujutsu High: the prologue Jujutsu Kaisen 0, the main series, the 2086 sequel Modulo, and MAPPA's anime series and film.",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#5B2A86",
+    "#1F2937"
+   ],
+   "default_continuity": "jjk-anime",
+   "why_continuities": "Anime and manga are separate continuities (as for Naruto and One Piece). The film Jujutsu Kaisen 0 goes with the anime: Wikipedia says the staff \"decided to expand the narrative from that of the original manga by adding new scenes\". The manga continuity holds Jujutsu Kaisen 0 (\"retroactively titled … making it a prologue\"), the main series and Modulo, \"a spin-off sequel\" that \"takes place in 2086, 68 years after the Culling Games\". Years come from the Jujutsu Kaisen Wiki (Night Parade December 24, 2017; Shibuya Incident October 31, 2018; Culling Game November 2018; Shinjuku Showdown December 24, 2018)."
+  }
+ }
+}

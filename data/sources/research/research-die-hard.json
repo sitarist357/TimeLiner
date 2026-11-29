@@ -1,0 +1,290 @@
+{
+ "die-hard": {
+  "continuities": [
+   {
+    "id": "die-hard-films",
+    "name": "Die Hard (films)",
+    "description": "The five John McClane films (1988–2013). Real-world calendar.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[Die Hard Wiki, Die Hard] On Christmas Eve of 1988, John McClane sits on a flight headed towards Los Angeles … [Die Hard 2] The story begins on Christmas Eve 1990, two years after the Nakatomi Plaza incident.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Die_Hard_(franchise)&oldid=1387500141",
+     "https://diehard.fandom.com/wiki/Die_Hard?oldid=26676",
+     "https://diehard.fandom.com/wiki/Die_Hard_2?oldid=26677"
+    ]
+   },
+   {
+    "id": "die-hard-novel",
+    "name": "Nothing Lasts Forever (novel)",
+    "description": "Roderick Thorp's 1979 novel, the basis for Die Hard. Different hero (retired detective Joe Leland), building and ending, and a sequel to Thorp's The Detective (1966), so it is kept apart.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "Nothing Lasts Forever is a 1979 action thriller novel by American author Roderick Thorp, a sequel to his 1966 novel The Detective. It continues the story of detective Joseph Leland … The novel is mostly known through its 1988 film adaptation Die Hard",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Nothing_Lasts_Forever_(Thorp_novel)&oldid=1388274107"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "nothing-lasts-forever",
+    "title": "Nothing Lasts Forever",
+    "type": "novel",
+    "wiki_article": "Nothing Lasts Forever (Thorp novel)",
+    "continuity": "die-hard-novel",
+    "studio_or_developer": "Roderick Thorp",
+    "publisher": "W. W. Norton & Company",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "1979",
+      "release_quote": "| publication_date = 1979",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Nothing_Lasts_Forever_(Thorp_novel)&oldid=1388274107",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Christmas Eve (year not stated)",
+       "confidence": "inferred",
+       "quote": "Retired NYPD detective and recovering alcoholic Joe Leland is visiting the 40-story office headquarters of the Klaxon Oil Corporation in Los Angeles on Christmas Eve",
+       "source": "https://en.wikipedia.org/w/index.php?title=Nothing_Lasts_Forever_(Thorp_novel)&oldid=1388274107",
+       "precision": "relative",
+       "note": "No year given by Wikipedia or the Die Hard Wiki (Nothing Lasts Forever page)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Year-only release date. Sequel to Thorp's The Detective (1966), which is not included.",
+    "revid": 1388274107,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Nothing_Lasts_Forever_(Thorp_novel)&oldid=1388274107"
+   },
+   {
+    "id": "die-hard-1988",
+    "title": "Die Hard",
+    "type": "film",
+    "wiki_article": "Die Hard",
+    "continuity": "die-hard-films",
+    "studio_or_developer": "Gordon Company / Silver Pictures",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1988-07-15",
+      "release_quote": "{{Film date|1988|07|12|Avco Theater|1988|07|15|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Die_Hard&oldid=1387999034",
+      "in_universe": {
+       "year": 1988,
+       "year_end": null,
+       "label": "Christmas Eve 1988",
+       "confidence": "stated",
+       "quote": "[Die Hard Wiki] On Christmas Eve of 1988, John McClane sits on a flight headed towards Los Angeles … [Wikipedia] Category:Films set in 1988",
+       "source": "https://diehard.fandom.com/wiki/Die_Hard?oldid=26676",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "nothing-lasts-forever",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Premiered at the Avco Theater July 12, 1988; US release July 15, 1988.",
+    "revid": 1387999034,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Die_Hard&oldid=1387999034"
+   },
+   {
+    "id": "die-hard-2",
+    "title": "Die Hard 2",
+    "type": "film",
+    "wiki_article": "Die Hard 2",
+    "continuity": "die-hard-films",
+    "studio_or_developer": "Gordon Company / Silver Pictures",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1990-07-04",
+      "release_quote": "{{Film date|1990|07|04}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Die_Hard_2&oldid=1388630493",
+      "in_universe": {
+       "year": 1990,
+       "year_end": null,
+       "label": "Christmas Eve 1990",
+       "confidence": "stated",
+       "quote": "[Die Hard Wiki] The story begins on Christmas Eve 1990, two years after the Nakatomi Plaza incident. [Wikipedia] During Christmas week, two years after the events of the previous film … Category:Films set in 1990",
+       "source": "https://diehard.fandom.com/wiki/Die_Hard_2?oldid=26677",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "die-hard-1988",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Also marketed as Die Hard 2: Die Harder.",
+    "revid": 1388630493,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Die_Hard_2&oldid=1388630493"
+   },
+   {
+    "id": "die-hard-with-a-vengeance",
+    "title": "Die Hard with a Vengeance",
+    "type": "film",
+    "wiki_article": "Die Hard with a Vengeance",
+    "continuity": "die-hard-films",
+    "studio_or_developer": "Cinergi Pictures",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1995-05-19",
+      "release_quote": "{{Film date|1995|05|19|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Die_Hard_with_a_Vengeance&oldid=1388003213",
+      "in_universe": {
+       "year": 1995,
+       "year_end": null,
+       "label": "Summer 1995",
+       "confidence": "disputed",
+       "quote": "[Die Hard Wiki] In the summer of 1995, New York City, a bomb detonates and destroys the Bonwit-Teller department store. [Wikipedia] Several months after the airport incident, in New York City, the Bonwit Teller department store is blown up",
+       "source": "https://diehard.fandom.com/wiki/Die_Hard_with_a_Vengeance?oldid=26682",
+       "precision": "year",
+       "note": "Conflict: the Die Hard Wiki gives summer 1995, but Wikipedia's plot says \"several months after\" Die Hard 2 (Christmas 1990), which would be 1991. Wikipedia has no \"Films set in\" year category. 1995 is used (it keeps the order either way)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "die-hard-2",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1388003213,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Die_Hard_with_a_Vengeance&oldid=1388003213"
+   },
+   {
+    "id": "live-free-or-die-hard",
+    "title": "Live Free or Die Hard",
+    "type": "film",
+    "wiki_article": "Live Free or Die Hard",
+    "continuity": "die-hard-films",
+    "studio_or_developer": "Cheyenne Enterprises / Dune Entertainment / Ingenious Film Partners",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2007-06-27",
+      "release_quote": "{{Film date|2007|06|12|Tokyo|2007|06|27|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Live_Free_or_Die_Hard&oldid=1386987113",
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "2007",
+       "confidence": "inferred",
+       "quote": "[Die Hard Wiki, John McClane] In the 19 years since the Nakatomi Plaza Heist, McClane's actions seem to have been forgotten",
+       "source": "https://diehard.fandom.com/wiki/John_McClane?oldid=26710",
+       "precision": "year",
+       "note": "Inferred: Die Hard is stated as Christmas Eve 1988 (Die Hard Wiki); 1988 + 19 = 2007. Wikipedia gives no year. Released as Die Hard 4.0 outside North America."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "die-hard-with-a-vengeance",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Premiered in Tokyo June 12, 2007; US release June 27, 2007. Known as Die Hard 4.0 outside North America.",
+    "revid": 1386987113,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Live_Free_or_Die_Hard&oldid=1386987113"
+   },
+   {
+    "id": "a-good-day-to-die-hard",
+    "title": "A Good Day to Die Hard",
+    "type": "film",
+    "wiki_article": "A Good Day to Die Hard",
+    "continuity": "die-hard-films",
+    "studio_or_developer": "Giant Pictures / Temple Hill Entertainment",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2013-02-14",
+      "release_quote": "{{Film date|2013|01|31|Leicester Square|2013|02|14|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=A_Good_Day_to_Die_Hard&oldid=1388120346",
+      "in_universe": {
+       "year": 2013,
+       "year_end": null,
+       "label": "2013",
+       "confidence": "inferred",
+       "quote": "[Die Hard Wiki, John McClane] Around 5 years after the Fire Sale cyber-terrorist attack and 25 years after the Nakatomi Plaza takeover, McClane learns that his son Jack has been arrested in Russia",
+       "source": "https://diehard.fandom.com/wiki/John_McClane?oldid=26710",
+       "precision": "year",
+       "note": "Inferred: 1988 (Die Hard, stated) + 25 = 2013. The other anchor, \"around 5 years\" after Live Free or Die Hard (2007, inferred), gives about 2012, which is approximate and fits. Wikipedia gives no year."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "live-free-or-die-hard",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Premiered at Leicester Square January 31, 2013; US release February 14, 2013. A sixth film (McClane) was cancelled after Disney bought Fox, per the franchise article.",
+    "revid": 1388120346,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=A_Good_Day_to_Die_Hard&oldid=1388120346"
+   }
+  ]
+ },
+ "_ranks": {
+  "die-hard": [
+   "die-hard-1988:film",
+   "die-hard-2:film",
+   "die-hard-with-a-vengeance:film",
+   "live-free-or-die-hard:film",
+   "a-good-day-to-die-hard:film",
+   "nothing-lasts-forever:book"
+  ]
+ },
+ "_meta": {
+  "die-hard": {
+   "name": "Die Hard",
+   "short_name": "Die Hard",
+   "description": "NYPD detective John McClane against terrorists and thieves in five films (1988–2013), plus Roderick Thorp's 1979 source novel Nothing Lasts Forever.",
+   "category": "Action, spy & adventure",
+   "accent": [
+    "#C1440E",
+    "#1C1C1C"
+   ],
+   "default_continuity": "die-hard-films",
+   "why_continuities": "Films: one continuity of direct sequels. The novel Nothing Lasts Forever is its own continuity: it has a different hero (\"detective Joseph Leland\"), it is \"a sequel to his 1966 novel The Detective\", and it ends differently (Leland's daughter falls to her death with Gruber). Die Hard is listed as an adaptation (based_on: Nothing Lasts Forever by Roderick Thorp). Years: Die Hard (1988) and Die Hard 2 (1990) are stated by the Die Hard Wiki and Wikipedia categories. With a Vengeance is 1995 per the Die Hard Wiki, but Wikipedia's \"several months after\" conflicts, so it is disputed. Live Free (2007) and A Good Day (2013) are inferred from \"19 years\" and \"25 years\" after 1988 (Die Hard Wiki, John McClane page)."
+  }
+ }
+}

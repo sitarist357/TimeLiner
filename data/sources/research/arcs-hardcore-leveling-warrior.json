@@ -1,0 +1,1396 @@
+{
+  "universe": "hardcore-leveling-warrior",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "ryus-candidates-arc",
+          "label": "Ryu's Candidates Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "the-path-of-trials-arc",
+          "label": "The Path of Trials Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "mind-exam-arc",
+          "label": "Mind Exam Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "ensemble-exam-arc",
+          "label": "Ensemble Exam Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "knight-errantry-arc",
+          "label": "Knight Errantry Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "yuseong-invasion-arc",
+          "label": "Yuseong Invasion Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "treasure-arena-arc",
+          "label": "Treasure Arena Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "loop-dungeon-arc",
+          "label": "Loop Dungeon Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "demon-war-arc",
+          "label": "Demon War Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "cheongsan-arc",
+          "label": "Cheongsan Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "the-reset-arc",
+          "label": "The Reset Arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "dungeon-of-black-magic-arc",
+          "label": "Dungeon of Black Magic Arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "leaf-dungeon-arc",
+          "label": "Leaf Dungeon Arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "personal-attribute-arc",
+          "label": "Personal Attribute Arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "combat-tournament-prelude-arc",
+          "label": "Combat Tournament Prelude Arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "preliminary-round-arc",
+          "label": "Preliminary Round Arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "subjugation-round-arc",
+          "label": "Subjugation Round Arc",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "zara-guild-arc",
+          "label": "Zara Guild Arc",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "the-hohoian-arc",
+          "label": "The Hohoian Arc",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "the-undead-in-cobalt-castle-arc",
+          "label": "The Undead in Cobalt Castle Arc",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "siege-round-prelude-arc",
+          "label": "Siege Round Prelude Arc",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "genesis-arc",
+          "label": "Genesis Arc",
+          "order": 22,
+          "parent": null
+        },
+        {
+          "id": "siege-round-arc",
+          "label": "Siege Round Arc",
+          "order": 23,
+          "parent": null
+        },
+        {
+          "id": "pooh-upooh-retrieval-arc",
+          "label": "Pooh Upooh Retrieval Arc",
+          "order": 24,
+          "parent": null
+        },
+        {
+          "id": "darks-birthday-arc",
+          "label": "Dark's Birthday Arc",
+          "order": 25,
+          "parent": null
+        },
+        {
+          "id": "post-darks-birthday-arc",
+          "label": "Post-Dark's Birthday Arc",
+          "order": 26,
+          "parent": null
+        },
+        {
+          "id": "martial-arts-combat-round-prelude-arc",
+          "label": "Martial Arts Combat Round Prelude Arc",
+          "order": 27,
+          "parent": null
+        },
+        {
+          "id": "martial-arts-combat-round-quarterfinals-arc",
+          "label": "Martial Arts Combat Round Quarterfinals Arc",
+          "order": 28,
+          "parent": null
+        },
+        {
+          "id": "the-trial-of-a-dragon-arc",
+          "label": "The Trial of a Dragon Arc",
+          "order": 29,
+          "parent": null
+        },
+        {
+          "id": "martial-arts-combat-round-semifinals-arc",
+          "label": "Martial Arts Combat Round Semifinals Arc",
+          "order": 30,
+          "parent": null
+        },
+        {
+          "id": "escape-from-seoul-arc",
+          "label": "Escape From Seoul Arc",
+          "order": 31,
+          "parent": null
+        },
+        {
+          "id": "martial-arts-combat-round-final-arc",
+          "label": "Martial Arts Combat Round Final Arc",
+          "order": 32,
+          "parent": null
+        },
+        {
+          "id": "ragnarok-arc",
+          "label": "Ragnarök Arc",
+          "order": 33,
+          "parent": null
+        },
+        {
+          "id": "exodus-arc",
+          "label": "Exodus Arc",
+          "order": 34,
+          "parent": null
+        },
+        {
+          "id": "reunion-arc",
+          "label": "Reunion Arc",
+          "order": 35,
+          "parent": null
+        },
+        {
+          "id": "sleepwalking-arc",
+          "label": "Sleepwalking Arc",
+          "order": 36,
+          "parent": null
+        },
+        {
+          "id": "lucid-adventure-arc",
+          "label": "Lucid Adventure Arc",
+          "order": 37,
+          "parent": null
+        },
+        {
+          "id": "dark-arc",
+          "label": "Dark Arc",
+          "order": 38,
+          "parent": null
+        },
+        {
+          "id": "finding-lucky-coin-pieces-arc",
+          "label": "Finding Lucky Coin Pieces Arc",
+          "order": 39,
+          "parent": null
+        },
+        {
+          "id": "summit-arc",
+          "label": "Summit Arc",
+          "order": 40,
+          "parent": null
+        },
+        {
+          "id": "the-great-war-begins-arc",
+          "label": "The Great War Begins Arc",
+          "order": 41,
+          "parent": null
+        },
+        {
+          "id": "beyond-the-boundary-arc",
+          "label": "Beyond the Boundary Arc",
+          "order": 42,
+          "parent": null
+        },
+        {
+          "id": "demon-world-arc",
+          "label": "Demon World Arc",
+          "order": 43,
+          "parent": null
+        },
+        {
+          "id": "advent-of-the-demon-king-arc",
+          "label": "Advent of the Demon King Arc",
+          "order": 44,
+          "parent": null
+        },
+        {
+          "id": "retribution-arc",
+          "label": "Retribution Arc",
+          "order": 45,
+          "parent": null
+        },
+        {
+          "id": "fight-your-nightmare-arc",
+          "label": "Fight Your Nightmare Arc",
+          "order": 46,
+          "parent": null
+        },
+        {
+          "id": "hardcore-leveling-warrior-retrieval-arc",
+          "label": "Hardcore Leveling Warrior Retrieval Arc",
+          "order": 47,
+          "parent": null
+        },
+        {
+          "id": "grass-roots-guild-arc",
+          "label": "Grass Roots Guild Arc",
+          "order": 48,
+          "parent": null
+        },
+        {
+          "id": "advent-of-the-dragons-arc",
+          "label": "Advent of the Dragons Arc",
+          "order": 49,
+          "parent": null
+        },
+        {
+          "id": "the-road-to-divinity-arc",
+          "label": "The Road to Divinity Arc",
+          "order": 50,
+          "parent": null
+        },
+        {
+          "id": "the-absolute-quest-arc",
+          "label": "The Absolute Quest Arc",
+          "order": 51,
+          "parent": null
+        },
+        {
+          "id": "the-final-gamble-arc",
+          "label": "The Final Gamble Arc",
+          "order": 52,
+          "parent": null
+        },
+        {
+          "id": "epilogue-arc",
+          "label": "Epilogue Arc",
+          "order": 53,
+          "parent": null
+        },
+        {
+          "id": "the-resurgence-arc",
+          "label": "The Resurgence Arc",
+          "order": 54,
+          "parent": null
+        },
+        {
+          "id": "deep-sea-dungeon-arc",
+          "label": "Deep Sea Dungeon Arc",
+          "order": 55,
+          "parent": null
+        },
+        {
+          "id": "a-new-world-arc",
+          "label": "A New World Arc",
+          "order": 56,
+          "parent": null
+        },
+        {
+          "id": "doppelganger-dungeon-arc",
+          "label": "Doppelganger Dungeon Arc",
+          "order": 57,
+          "parent": null
+        },
+        {
+          "id": "god-of-dungeons-arc",
+          "label": "God of Dungeons Arc",
+          "order": 58,
+          "parent": null
+        },
+        {
+          "id": "republic-of-korea-representive-guild-selection-tournament-arc",
+          "label": "Republic of Korea Representive Guild Selection Tournament Arc",
+          "order": 59,
+          "parent": null
+        },
+        {
+          "id": "world-summit-arc",
+          "label": "World Summit Arc",
+          "order": 60,
+          "parent": null
+        },
+        {
+          "id": "korea-invasion-arc",
+          "label": "Korea Invasion Arc",
+          "order": 61,
+          "parent": null
+        },
+        {
+          "id": "underground-palace-arc",
+          "label": "Underground Palace Arc",
+          "order": 62,
+          "parent": null
+        },
+        {
+          "id": "memorial-dungeon-arc",
+          "label": "Memorial Dungeon Arc",
+          "order": 63,
+          "parent": null
+        },
+        {
+          "id": "guild-war-arc",
+          "label": "Guild War Arc",
+          "order": 64,
+          "parent": null
+        },
+        {
+          "id": "hardcore-leveling-arc",
+          "label": "Hardcore Leveling Arc",
+          "order": 65,
+          "parent": null
+        },
+        {
+          "id": "combat-tournament-arc",
+          "label": "Combat Tournament Arc",
+          "order": 66,
+          "parent": null
+        },
+        {
+          "id": "defence-game-arc",
+          "label": "Defence Game Arc",
+          "order": 67,
+          "parent": null
+        },
+        {
+          "id": "operation-babel-arc",
+          "label": "Operation Babel Arc",
+          "order": 68,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "hlw-main": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "hardcore-leveling-warrior-s1": [
+      {
+        "label": "The Reset Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "the-reset-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Dungeon of Black Magic Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 7,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "dungeon-of-black-magic-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Leaf Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "leaf-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Personal Attribute Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 22,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "personal-attribute-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Combat Tournament Prelude Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 26,
+          "to": 28
+        },
+        "groupings": {
+          "arc": "combat-tournament-prelude-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Preliminary Round Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 29,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "preliminary-round-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Subjugation Round Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "subjugation-round-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Zara Guild Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 51,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "zara-guild-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "The Hohoian Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 58,
+          "to": 61
+        },
+        "groupings": {
+          "arc": "the-hohoian-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "The Undead in Cobalt Castle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 62,
+          "to": 67
+        },
+        "groupings": {
+          "arc": "the-undead-in-cobalt-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Siege Round Prelude Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 68,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "siege-round-prelude-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Genesis Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 75,
+          "to": 77
+        },
+        "groupings": {
+          "arc": "genesis-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Siege Round Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 78,
+          "to": 87
+        },
+        "groupings": {
+          "arc": "siege-round-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Pooh Upooh Retrieval Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 88,
+          "to": 98
+        },
+        "groupings": {
+          "arc": "pooh-upooh-retrieval-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Dark's Birthday Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 99,
+          "to": 109
+        },
+        "groupings": {
+          "arc": "darks-birthday-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Post-Dark's Birthday Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 110,
+          "to": 117
+        },
+        "groupings": {
+          "arc": "post-darks-birthday-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Martial Arts Combat Round Prelude Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 118,
+          "to": 123
+        },
+        "groupings": {
+          "arc": "martial-arts-combat-round-prelude-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Martial Arts Combat Round Quarterfinals Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 124,
+          "to": 136
+        },
+        "groupings": {
+          "arc": "martial-arts-combat-round-quarterfinals-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "The Trial of a Dragon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 137,
+          "to": 143
+        },
+        "groupings": {
+          "arc": "the-trial-of-a-dragon-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Martial Arts Combat Round Semifinals Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 144,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "martial-arts-combat-round-semifinals-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Escape From Seoul Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 160,
+          "to": 163
+        },
+        "groupings": {
+          "arc": "escape-from-seoul-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Martial Arts Combat Round Final Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 164,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "martial-arts-combat-round-final-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Ragnarök Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 169,
+          "to": 174
+        },
+        "groupings": {
+          "arc": "ragnarok-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      },
+      {
+        "label": "Exodus Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 175,
+          "to": 176
+        },
+        "groupings": {
+          "arc": "exodus-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427",
+        "note": ""
+      }
+    ],
+    "hardcore-leveling-warrior-s2": [
+      {
+        "label": "Reunion Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "reunion-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Sleepwalking Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "sleepwalking-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Lucid Adventure Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 9,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "lucid-adventure-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Dark Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 17,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "dark-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Finding Lucky Coin Pieces Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "finding-lucky-coin-pieces-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Summit Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 31,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "summit-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "The Great War Begins Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 40,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "the-great-war-begins-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Beyond the Boundary Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 61
+        },
+        "groupings": {
+          "arc": "beyond-the-boundary-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Demon World Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 62,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "demon-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Advent of the Demon King Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 71,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "advent-of-the-demon-king-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Retribution Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 80,
+          "to": 86
+        },
+        "groupings": {
+          "arc": "retribution-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Fight Your Nightmare Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 87,
+          "to": 97
+        },
+        "groupings": {
+          "arc": "fight-your-nightmare-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Hardcore Leveling Warrior Retrieval Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 98,
+          "to": 103
+        },
+        "groupings": {
+          "arc": "hardcore-leveling-warrior-retrieval-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Grass Roots Guild Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 104,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "grass-roots-guild-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Advent of the Dragons Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 108,
+          "to": 116
+        },
+        "groupings": {
+          "arc": "advent-of-the-dragons-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "The Road to Divinity Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 117,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "the-road-to-divinity-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "The Absolute Quest Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 122,
+          "to": 126
+        },
+        "groupings": {
+          "arc": "the-absolute-quest-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "The Final Gamble Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 127,
+          "to": 131
+        },
+        "groupings": {
+          "arc": "the-final-gamble-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      },
+      {
+        "label": "Epilogue Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 132,
+          "to": 134
+        },
+        "groupings": {
+          "arc": "epilogue-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430",
+        "note": ""
+      }
+    ],
+    "hardcore-leveling-warrior-s3": [
+      {
+        "label": "The Resurgence Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "the-resurgence-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Deep Sea Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 4,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "deep-sea-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "A New World Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 11,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "a-new-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Doppelganger Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "doppelganger-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "God of Dungeons Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 24,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "god-of-dungeons-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Republic of Korea Representive Guild Selection Tournament Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 33,
+          "to": 46
+        },
+        "groupings": {
+          "arc": "republic-of-korea-representive-guild-selection-tournament-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "World Summit Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 47,
+          "to": 49
+        },
+        "groupings": {
+          "arc": "world-summit-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Korea Invasion Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 50,
+          "to": 64
+        },
+        "groupings": {
+          "arc": "korea-invasion-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Underground Palace Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 65,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "underground-palace-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Memorial Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 84,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "memorial-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Guild War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 91,
+          "to": 97
+        },
+        "groupings": {
+          "arc": "guild-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Hardcore Leveling Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 98,
+          "to": 101
+        },
+        "groupings": {
+          "arc": "hardcore-leveling-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Combat Tournament Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 102,
+          "to": 120
+        },
+        "groupings": {
+          "arc": "combat-tournament-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Defence Game Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 121,
+          "to": 128
+        },
+        "groupings": {
+          "arc": "defence-game-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      },
+      {
+        "label": "Operation Babel Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 138,
+          "to": 152
+        },
+        "groupings": {
+          "arc": "operation-babel-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039",
+        "note": ""
+      }
+    ],
+    "x-ash": [
+      {
+        "label": "Ryu's Candidates Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "ryus-candidates-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "The Path of Trials Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 6,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "the-path-of-trials-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Mind Exam Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "mind-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Ensemble Exam Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 19,
+          "to": 34
+        },
+        "groupings": {
+          "arc": "ensemble-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Knight Errantry Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 35,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "knight-errantry-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Yuseong Invasion Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 44,
+          "to": 56
+        },
+        "groupings": {
+          "arc": "yuseong-invasion-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Treasure Arena Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 57,
+          "to": 66
+        },
+        "groupings": {
+          "arc": "treasure-arena-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Loop Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 67,
+          "to": 83
+        },
+        "groupings": {
+          "arc": "loop-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Demon War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 84,
+          "to": 89
+        },
+        "groupings": {
+          "arc": "demon-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      },
+      {
+        "label": "Cheongsan Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 90,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "cheongsan-arc"
+        },
+        "filler": false,
+        "source_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408",
+        "note": ""
+      }
+    ]
+  },
+  "not_found": {
+    "hardcore-leveling-warrior-s3 chapters 80-83": "Listed on the wiki's Season 3 episode page with no arc (blank arc cells); left without a segment.",
+    "hardcore-leveling-warrior-s3 chapters 129-137": "Wiki row for arc 16 has an empty name cell; left without a segment.",
+    "hardcore-leveling-warrior-s3 chapters 153-171": "The wiki's Season 3 episode page stops at episode 152 (Operation Babel Arc, episode 141 missing from the table); Naver has reached episode 171. Operation Babel is closed at 152 rather than left open, because the wiki does not say whether it continues.",
+    "hardcore-leveling-warrior-s3 prologue (chapter 0)": "Not in any arc on the wiki.",
+    "hardcore-leveling-tank": "No arcs on the wiki (8 chapters).",
+    "AE chapters": "The 7 AE (After Episode) chapters between seasons 1 and 2 have no arc and are not part of any unit."
+  },
+  "summary": "Arcs come from the Hardcore Leveling Warrior Wiki's episode lists for Season 1 (24 arcs), Season 2 (19), Season 3 (15 named arcs through episode 152) and X Ash Part 1 (10). The wiki says these 'are unofficial divisions created by the wiki to make the plot more manageable and not official segments created by Kim Sehoon'. Chapter numbers are per season, as Naver labels them (2부 1화 = season 2 chapter 1), not the overall running number. Ranges come from the tables' rowspans and were checked to cover each season exactly (176 / 134 / 107 chapters). The older wiki 'Checklist/Episodes and Arc' page has slightly different early boundaries (e.g. Dungeon of Black Magic 7–11); the newer episode-list pages were preferred. No parent saga scheme: the wiki has none. Teenage Mercenary, Doom Breaker and A Man's Man have no fan-wiki arc lists, so they have no arcs file."
+}

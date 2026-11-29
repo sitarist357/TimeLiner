@@ -1,0 +1,64 @@
+[
+  {
+    "id": "amm-novel",
+    "universe": "a-mans-man",
+    "name": "A Man's Man (web novel)",
+    "short_name": "A Man's Man",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Kim Taegung's 874-chapter web novel 상남자 on Naver Series (2019–2021). Ordered only. Wikipedia: \"상남자 [독점] — 874 화 완결, #NOVEL, #현판 … 글 김태궁 출판사 마이더스스토리\"",
+    "source_urls": [
+      "https://series.naver.com/novel/detail.series?productNo=4166689"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "amm-webtoon",
+    "universe": "a-mans-man",
+    "name": "A Man's Man (webtoon)",
+    "short_name": "A Man's Man",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Naver webtoon adaptation 상남자 (2020–), in seasons. Wikipedia: \"A Man's Man (상남자, 上男子, Sangnamja) is a drama Webtoon Original art by Dogado and original work by Lucas … The Webtoon is based on a web novel by the same name created by Lucas.\"",
+    "source_urls": [
+      "https://webtoon.fandom.com/wiki/A_Man%27s_Man?oldid=38909"
+    ],
+    "notes": ""
+  }
+]

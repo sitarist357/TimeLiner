@@ -1,0 +1,2746 @@
+{
+  "universe": "tower-of-god",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Story part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "part-i",
+          "label": "Part I: The Irregular",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "the-prince-of-zahard",
+          "label": "Part II, Act 1: The Prince of Zahard",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "extra-floor",
+          "label": "Part II: Extra Floor",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "the-workshop-battle",
+          "label": "Part II, Act 2: The Workshop Battle",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "the-hell-train",
+          "label": "Part II, Act 3: The Hell Train",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "the-last-station",
+          "label": "Part II, Act 4: The Last Station",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "part-iii",
+          "label": "Part III",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "the-battle-between-the-family-leaders",
+          "label": "Part III: The Battle Between the Family Leaders",
+          "order": 8,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "headons-floor",
+          "label": "Headon's Floor",
+          "order": 1,
+          "parent": "part-i"
+        },
+        {
+          "id": "evankhells-hell",
+          "label": "Evankhell's Hell",
+          "order": 2,
+          "parent": "part-i"
+        },
+        {
+          "id": "lero-ros-test",
+          "label": "Lero-Ro's Test",
+          "order": 3,
+          "parent": "part-i"
+        },
+        {
+          "id": "yu-han-sungs-examination",
+          "label": "Yu Han Sung's Examination",
+          "order": 4,
+          "parent": "part-i"
+        },
+        {
+          "id": "crown-game",
+          "label": "Crown Game",
+          "order": 5,
+          "parent": "part-i"
+        },
+        {
+          "id": "rest",
+          "label": "Rest",
+          "order": 6,
+          "parent": "part-i"
+        },
+        {
+          "id": "position-test",
+          "label": "Position Test",
+          "order": 7,
+          "parent": "part-i"
+        },
+        {
+          "id": "zahards-princess",
+          "label": "Zahard's Princess",
+          "order": 8,
+          "parent": "part-i"
+        },
+        {
+          "id": "hide-and-seek",
+          "label": "Hide-and-Seek",
+          "order": 9,
+          "parent": "part-i"
+        },
+        {
+          "id": "submerged-fish",
+          "label": "Submerged Fish",
+          "order": 10,
+          "parent": "part-i"
+        },
+        {
+          "id": "last-examination",
+          "label": "Last Examination",
+          "order": 11,
+          "parent": "part-i"
+        },
+        {
+          "id": "epilogue-rachel",
+          "label": "Epilogue - Rachel",
+          "order": 12,
+          "parent": "part-i"
+        },
+        {
+          "id": "last-chance",
+          "label": "Last Chance",
+          "order": 13,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "the-strongest-regular",
+          "label": "The Strongest Regular",
+          "order": 14,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "bath",
+          "label": "Bath",
+          "order": 15,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "the-untrustworthy-room",
+          "label": "The Untrustworthy Room",
+          "order": 16,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "the-preys",
+          "label": "The Preys",
+          "order": 17,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "epilogue-20f",
+          "label": "Epilogue (20F)",
+          "order": 18,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "the-wools-knot",
+          "label": "The Wool's Knot",
+          "order": 19,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "fug",
+          "label": "FUG",
+          "order": 20,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "zygaenas-flower",
+          "label": "Zygaena's Flower",
+          "order": 21,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "epilogue-path",
+          "label": "Epilogue, Path",
+          "order": 22,
+          "parent": "the-prince-of-zahard"
+        },
+        {
+          "id": "extra-floor",
+          "label": "Extra Floor",
+          "order": 23,
+          "parent": "extra-floor"
+        },
+        {
+          "id": "workshop-battle-prologue-emile",
+          "label": "Workshop Battle - Prologue: Emile",
+          "order": 24,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "connection",
+          "label": "Connection",
+          "order": 25,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "devil-of-the-right-arm",
+          "label": "Devil of the Right Arm",
+          "order": 26,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "bet",
+          "label": "Bet",
+          "order": 27,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "workshop-battle",
+          "label": "Workshop Battle",
+          "order": 28,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "one-shot-one-opportunity",
+          "label": "One Shot, One Opportunity",
+          "order": 29,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "archimedes",
+          "label": "Archimedes",
+          "order": 30,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "battle-x-gamble",
+          "label": "Battle x Gamble",
+          "order": 31,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "the-truth",
+          "label": "The Truth",
+          "order": 32,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "tournament",
+          "label": "Tournament",
+          "order": 33,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "thorn",
+          "label": "Thorn",
+          "order": 34,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "the-summoning",
+          "label": "The Summoning",
+          "order": 35,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "closure",
+          "label": "Closure",
+          "order": 36,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "workshop-battle-epilogue",
+          "label": "Workshop Battle: Epilogue",
+          "order": 37,
+          "parent": "the-workshop-battle"
+        },
+        {
+          "id": "hell-train-prologue",
+          "label": "Hell Train: Prologue",
+          "order": 38,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "revolution-road",
+          "label": "Revolution Road",
+          "order": 39,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "hoaqin",
+          "label": "Hoaqin",
+          "order": 40,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "wooden-horse",
+          "label": "Wooden Horse",
+          "order": 41,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "a-month",
+          "label": "A Month",
+          "order": 42,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-dallar-show",
+          "label": "The Dallar Show",
+          "order": 43,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "yuri-zahard",
+          "label": "Yuri Zahard",
+          "order": 44,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-name-hunt-station",
+          "label": "The 'Name Hunt' Station",
+          "order": 45,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "wangnan",
+          "label": "Wangnan",
+          "order": 46,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-floor-of-death",
+          "label": "The Floor of Death",
+          "order": 47,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "new-power",
+          "label": "New Power",
+          "order": 48,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-hidden-floor",
+          "label": "The Hidden Floor",
+          "order": 49,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-hidden-hidden-floor",
+          "label": "The Hidden Hidden Floor",
+          "order": 50,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "khun-eduan",
+          "label": "Khun Eduan",
+          "order": 51,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "zahards-data",
+          "label": "Zahard's Data",
+          "order": 52,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "training",
+          "label": "Training",
+          "order": 53,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "tomorrow",
+          "label": "Tomorrow",
+          "order": 54,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "power",
+          "label": "Power",
+          "order": 55,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-advent",
+          "label": "The Advent",
+          "order": 56,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "three-orders",
+          "label": "Three Orders",
+          "order": 57,
+          "parent": "the-hell-train"
+        },
+        {
+          "id": "the-last-station",
+          "label": "The Last Station",
+          "order": 58,
+          "parent": "the-last-station"
+        },
+        {
+          "id": "evankhell",
+          "label": "Evankhell",
+          "order": 59,
+          "parent": "the-last-station"
+        },
+        {
+          "id": "kallavan",
+          "label": "Kallavan",
+          "order": 60,
+          "parent": "the-last-station"
+        },
+        {
+          "id": "new-wave",
+          "label": "New Wave",
+          "order": 61,
+          "parent": "the-last-station"
+        },
+        {
+          "id": "deng-deng",
+          "label": "Deng Deng",
+          "order": 62,
+          "parent": "part-iii"
+        },
+        {
+          "id": "baylord-yama",
+          "label": "Baylord Yama",
+          "order": 63,
+          "parent": "part-iii"
+        },
+        {
+          "id": "stealing-the-fang",
+          "label": "Stealing the Fang",
+          "order": 64,
+          "parent": "part-iii"
+        },
+        {
+          "id": "heart",
+          "label": "Heart",
+          "order": 65,
+          "parent": "part-iii"
+        },
+        {
+          "id": "baylord-doom",
+          "label": "Baylord Doom",
+          "order": 66,
+          "parent": "part-iii"
+        },
+        {
+          "id": "stealing-the-fang-2",
+          "label": "Stealing the Fang 2",
+          "order": 67,
+          "parent": "part-iii"
+        },
+        {
+          "id": "king-of-the-dogs",
+          "label": "King of the Dogs",
+          "order": 68,
+          "parent": "part-iii"
+        },
+        {
+          "id": "khel-hellam",
+          "label": "Khel Hellam",
+          "order": 69,
+          "parent": "part-iii"
+        },
+        {
+          "id": "transformation",
+          "label": "Transformation",
+          "order": 70,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-wall-of-peaceful-coexistence",
+          "label": "The Wall of Peaceful Coexistence",
+          "order": 71,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-wall-with-a-sleeping-forget-me-not",
+          "label": "The Wall with a Sleeping Forget-Me-Not",
+          "order": 72,
+          "parent": "part-iii"
+        },
+        {
+          "id": "kallavan-vs-white",
+          "label": "Kallavan vs White",
+          "order": 73,
+          "parent": "part-iii"
+        },
+        {
+          "id": "dowon",
+          "label": "Dowon",
+          "order": 74,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-nest",
+          "label": "The Nest",
+          "order": 75,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-intrusion",
+          "label": "The Intrusion",
+          "order": 76,
+          "parent": "part-iii"
+        },
+        {
+          "id": "a-rough-war",
+          "label": "A Rough War",
+          "order": 77,
+          "parent": "part-iii"
+        },
+        {
+          "id": "vs-kallavan",
+          "label": "VS. Kallavan",
+          "order": 78,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-second-defensive-wall",
+          "label": "The Second Defensive Wall",
+          "order": 79,
+          "parent": "part-iii"
+        },
+        {
+          "id": "gakjadosaeng",
+          "label": "Gakjadosaeng",
+          "order": 80,
+          "parent": "part-iii"
+        },
+        {
+          "id": "battle-royale",
+          "label": "Battle Royale",
+          "order": 81,
+          "parent": "part-iii"
+        },
+        {
+          "id": "a-dark-twist",
+          "label": "A Dark Twist",
+          "order": 82,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-one-high-above",
+          "label": "The One High Above",
+          "order": 83,
+          "parent": "part-iii"
+        },
+        {
+          "id": "warp-gate",
+          "label": "Warp Gate",
+          "order": 84,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-descent",
+          "label": "The Descent",
+          "order": 85,
+          "parent": "part-iii"
+        },
+        {
+          "id": "a-dog-and-a-cat",
+          "label": "A Dog And A Cat",
+          "order": 86,
+          "parent": "part-iii"
+        },
+        {
+          "id": "defensive-battle",
+          "label": "Defensive Battle",
+          "order": 87,
+          "parent": "part-iii"
+        },
+        {
+          "id": "turning-the-tide",
+          "label": "Turning The Tide",
+          "order": 88,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-offer",
+          "label": "The Offer",
+          "order": 89,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-ten-great-family-leaders-calamity",
+          "label": "The Ten Great Family Leaders (Calamity)",
+          "order": 90,
+          "parent": "part-iii"
+        },
+        {
+          "id": "warp",
+          "label": "Warp",
+          "order": 91,
+          "parent": "part-iii"
+        },
+        {
+          "id": "lilial-jahad",
+          "label": "Lilial Jahad",
+          "order": 92,
+          "parent": "part-iii"
+        },
+        {
+          "id": "declaration-of-war",
+          "label": "Declaration Of War",
+          "order": 93,
+          "parent": "part-iii"
+        },
+        {
+          "id": "lo-po-bia-ren",
+          "label": "Lo Po Bia Ren",
+          "order": 94,
+          "parent": "part-iii"
+        },
+        {
+          "id": "yuri-military-conscription",
+          "label": "Yuri (Military Conscription)",
+          "order": 95,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-serpent-master",
+          "label": "The Serpent Master",
+          "order": 96,
+          "parent": "part-iii"
+        },
+        {
+          "id": "showdown-with-ren",
+          "label": "Showdown with Ren",
+          "order": 97,
+          "parent": "part-iii"
+        },
+        {
+          "id": "new-participant",
+          "label": "New Participant",
+          "order": 98,
+          "parent": "part-iii"
+        },
+        {
+          "id": "daughter-of-snakes",
+          "label": "Daughter of Snakes",
+          "order": 99,
+          "parent": "part-iii"
+        },
+        {
+          "id": "showdown",
+          "label": "Showdown",
+          "order": 100,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-deal",
+          "label": "The Deal",
+          "order": 101,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-escape",
+          "label": "The Escape",
+          "order": 102,
+          "parent": "part-iii"
+        },
+        {
+          "id": "conflict",
+          "label": "Conflict",
+          "order": 103,
+          "parent": "part-iii"
+        },
+        {
+          "id": "gustangs-library",
+          "label": "Gustang's Library",
+          "order": 104,
+          "parent": "part-iii"
+        },
+        {
+          "id": "jinsung-vs-dumas",
+          "label": "Jinsung VS Dumas",
+          "order": 105,
+          "parent": "part-iii"
+        },
+        {
+          "id": "grace",
+          "label": "Grace",
+          "order": 106,
+          "parent": "part-iii"
+        },
+        {
+          "id": "lo-po-bias-split",
+          "label": "Lo Po Bia's Split",
+          "order": 107,
+          "parent": "part-iii"
+        },
+        {
+          "id": "heading-for-the-arena",
+          "label": "Heading for the Arena",
+          "order": 108,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-unauthorized-one",
+          "label": "The Unauthorized One",
+          "order": 109,
+          "parent": "part-iii"
+        },
+        {
+          "id": "enkidu",
+          "label": "Enkidu",
+          "order": 110,
+          "parent": "part-iii"
+        },
+        {
+          "id": "slay-the-chess-pieces",
+          "label": "Slay the Chess Pieces",
+          "order": 111,
+          "parent": "part-iii"
+        },
+        {
+          "id": "bam-vs-dumas",
+          "label": "Bam VS Dumas",
+          "order": 112,
+          "parent": "part-iii"
+        },
+        {
+          "id": "tiaras-battle",
+          "label": "Tiara's Battle",
+          "order": 113,
+          "parent": "part-iii"
+        },
+        {
+          "id": "traumereis-past",
+          "label": "Traumerei's Past",
+          "order": 114,
+          "parent": "part-iii"
+        },
+        {
+          "id": "the-decision-to-kill",
+          "label": "The Decision to Kill",
+          "order": 115,
+          "parent": "part-iii"
+        },
+        {
+          "id": "reunion",
+          "label": "Reunion",
+          "order": 116,
+          "parent": "part-iii"
+        },
+        {
+          "id": "battle-in-the-heart-chamber",
+          "label": "Battle in the Heart Chamber",
+          "order": 117,
+          "parent": "part-iii"
+        },
+        {
+          "id": "traumerei-vs-gustang",
+          "label": "Traumerei VS Gustang",
+          "order": 118,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "traumereis-memory-fragment",
+          "label": "Traumerei's Memory Fragment",
+          "order": 119,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "po-bidau-gustangs-memory-fragment",
+          "label": "Po Bidau Gustang's Memory Fragment",
+          "order": 120,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "the-promised-one",
+          "label": "The Promised One",
+          "order": 121,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "the-promised-path",
+          "label": "The Promised Path",
+          "order": 122,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "intruders",
+          "label": "Intruders",
+          "order": 123,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "hidden-memory-fragments-of-that-day",
+          "label": "Hidden Memory Fragments of that Day",
+          "order": 124,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "v",
+          "label": "V",
+          "order": 125,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "the-game",
+          "label": "The Game",
+          "order": 126,
+          "parent": "the-battle-between-the-family-leaders"
+        },
+        {
+          "id": "the-growing-rift",
+          "label": "The Growing Rift",
+          "order": 127,
+          "parent": "part-iii"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "tog-webtoon": [
+      "saga",
+      "arc"
+    ],
+    "tog-anime": [
+      "saga"
+    ]
+  },
+  "segments": {
+    "tower-of-god-webtoon-s1": [
+      {
+        "label": "Headon's Floor",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "headons-floor"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Evankhell's Hell",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "evankhells-hell"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Lero-Ro's Test",
+        "range": {
+          "kind": "chapter",
+          "from": 9,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "lero-ros-test"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Yu Han Sung's Examination",
+        "range": {
+          "kind": "chapter",
+          "from": 11,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "yu-han-sungs-examination"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Crown Game",
+        "range": {
+          "kind": "chapter",
+          "from": 14,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "crown-game"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Rest",
+        "range": {
+          "kind": "chapter",
+          "from": 26,
+          "to": 27
+        },
+        "groupings": {
+          "arc": "rest"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Position Test",
+        "range": {
+          "kind": "chapter",
+          "from": 28,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "position-test"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Zahard's Princess",
+        "range": {
+          "kind": "chapter",
+          "from": 31,
+          "to": 34
+        },
+        "groupings": {
+          "arc": "zahards-princess"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Hide-and-Seek",
+        "range": {
+          "kind": "chapter",
+          "from": 35,
+          "to": 51
+        },
+        "groupings": {
+          "arc": "hide-and-seek"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Submerged Fish",
+        "range": {
+          "kind": "chapter",
+          "from": 52,
+          "to": 56
+        },
+        "groupings": {
+          "arc": "submerged-fish"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Last Examination",
+        "range": {
+          "kind": "chapter",
+          "from": 57,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "last-examination"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      },
+      {
+        "label": "Epilogue - Rachel",
+        "range": {
+          "kind": "chapter",
+          "from": 75,
+          "to": 78
+        },
+        "groupings": {
+          "arc": "epilogue-rachel"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+        "note": ""
+      }
+    ],
+    "tower-of-god-webtoon-s2": [
+      {
+        "label": "Last Chance",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "last-chance"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.1-5"
+      },
+      {
+        "label": "The Strongest Regular",
+        "range": {
+          "kind": "chapter",
+          "from": 6,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "the-strongest-regular"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.6-8"
+      },
+      {
+        "label": "Bath",
+        "range": {
+          "kind": "chapter",
+          "from": 9,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "bath"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.9-10"
+      },
+      {
+        "label": "The Untrustworthy Room",
+        "range": {
+          "kind": "chapter",
+          "from": 11,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "the-untrustworthy-room"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.11-18"
+      },
+      {
+        "label": "The Preys",
+        "range": {
+          "kind": "chapter",
+          "from": 19,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "the-preys"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.19-21"
+      },
+      {
+        "label": "Epilogue (20F)",
+        "range": {
+          "kind": "chapter",
+          "from": 22,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "epilogue-20f"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.22-22"
+      },
+      {
+        "label": "The Wool's Knot",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "the-wools-knot"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.23-25"
+      },
+      {
+        "label": "FUG",
+        "range": {
+          "kind": "chapter",
+          "from": 26,
+          "to": 28
+        },
+        "groupings": {
+          "arc": "fug"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.26-28"
+      },
+      {
+        "label": "Zygaena's Flower",
+        "range": {
+          "kind": "chapter",
+          "from": 29,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "zygaenas-flower"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.29-33"
+      },
+      {
+        "label": "Epilogue, Path",
+        "range": {
+          "kind": "chapter",
+          "from": 34,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "epilogue-path"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.34-35"
+      },
+      {
+        "label": "Extra Floor",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "extra-floor"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Two extra chapters between the Prince of Zahard and Workshop Battle acts; the arcs template lists them under neither act."
+      },
+      {
+        "label": "Workshop Battle - Prologue: Emile",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "workshop-battle-prologue-emile"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.38-38"
+      },
+      {
+        "label": "Connection",
+        "range": {
+          "kind": "chapter",
+          "from": 39,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "connection"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.39-41"
+      },
+      {
+        "label": "Devil of the Right Arm",
+        "range": {
+          "kind": "chapter",
+          "from": 42,
+          "to": 51
+        },
+        "groupings": {
+          "arc": "devil-of-the-right-arm"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.42-51"
+      },
+      {
+        "label": "Bet",
+        "range": {
+          "kind": "chapter",
+          "from": 52,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "bet"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.52-55"
+      },
+      {
+        "label": "Workshop Battle",
+        "range": {
+          "kind": "chapter",
+          "from": 56,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "workshop-battle"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.56-57"
+      },
+      {
+        "label": "One Shot, One Opportunity",
+        "range": {
+          "kind": "chapter",
+          "from": 58,
+          "to": 65
+        },
+        "groupings": {
+          "arc": "one-shot-one-opportunity"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.58-65"
+      },
+      {
+        "label": "Archimedes",
+        "range": {
+          "kind": "chapter",
+          "from": 66,
+          "to": 68
+        },
+        "groupings": {
+          "arc": "archimedes"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.66-68"
+      },
+      {
+        "label": "Battle x Gamble",
+        "range": {
+          "kind": "chapter",
+          "from": 69,
+          "to": 76
+        },
+        "groupings": {
+          "arc": "battle-x-gamble"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.69-76"
+      },
+      {
+        "label": "The Truth",
+        "range": {
+          "kind": "chapter",
+          "from": 77,
+          "to": 80
+        },
+        "groupings": {
+          "arc": "the-truth"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.77-80"
+      },
+      {
+        "label": "Tournament",
+        "range": {
+          "kind": "chapter",
+          "from": 81,
+          "to": 84
+        },
+        "groupings": {
+          "arc": "tournament"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.81-84"
+      },
+      {
+        "label": "Thorn",
+        "range": {
+          "kind": "chapter",
+          "from": 85,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "thorn"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.85-90"
+      },
+      {
+        "label": "The Summoning",
+        "range": {
+          "kind": "chapter",
+          "from": 91,
+          "to": 94
+        },
+        "groupings": {
+          "arc": "the-summoning"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.91-94"
+      },
+      {
+        "label": "Closure",
+        "range": {
+          "kind": "chapter",
+          "from": 95,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "closure"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.95-107"
+      },
+      {
+        "label": "Workshop Battle: Epilogue",
+        "range": {
+          "kind": "chapter",
+          "from": 108,
+          "to": 110
+        },
+        "groupings": {
+          "arc": "workshop-battle-epilogue"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.108-110"
+      },
+      {
+        "label": "Hell Train: Prologue",
+        "range": {
+          "kind": "chapter",
+          "from": 111,
+          "to": 112
+        },
+        "groupings": {
+          "arc": "hell-train-prologue"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.111-112"
+      },
+      {
+        "label": "Revolution Road",
+        "range": {
+          "kind": "chapter",
+          "from": 113,
+          "to": 152
+        },
+        "groupings": {
+          "arc": "revolution-road"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.113-152"
+      },
+      {
+        "label": "Hoaqin",
+        "range": {
+          "kind": "chapter",
+          "from": 153,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "hoaqin"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.153-159"
+      },
+      {
+        "label": "Wooden Horse",
+        "range": {
+          "kind": "chapter",
+          "from": 160,
+          "to": 165
+        },
+        "groupings": {
+          "arc": "wooden-horse"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.160-165"
+      },
+      {
+        "label": "A Month",
+        "range": {
+          "kind": "chapter",
+          "from": 166,
+          "to": 171
+        },
+        "groupings": {
+          "arc": "a-month"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.166-171"
+      },
+      {
+        "label": "The Dallar Show",
+        "range": {
+          "kind": "chapter",
+          "from": 172,
+          "to": 195
+        },
+        "groupings": {
+          "arc": "the-dallar-show"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.172-195"
+      },
+      {
+        "label": "Yuri Zahard",
+        "range": {
+          "kind": "chapter",
+          "from": 196,
+          "to": 197
+        },
+        "groupings": {
+          "arc": "yuri-zahard"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.196-197"
+      },
+      {
+        "label": "The 'Name Hunt' Station",
+        "range": {
+          "kind": "chapter",
+          "from": 198,
+          "to": 225
+        },
+        "groupings": {
+          "arc": "the-name-hunt-station"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.198-225"
+      },
+      {
+        "label": "Wangnan",
+        "range": {
+          "kind": "chapter",
+          "from": 226,
+          "to": 231
+        },
+        "groupings": {
+          "arc": "wangnan"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.226-231"
+      },
+      {
+        "label": "The Floor of Death",
+        "range": {
+          "kind": "chapter",
+          "from": 232,
+          "to": 259
+        },
+        "groupings": {
+          "arc": "the-floor-of-death"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.232-259"
+      },
+      {
+        "label": "New Power",
+        "range": {
+          "kind": "chapter",
+          "from": 260,
+          "to": 263
+        },
+        "groupings": {
+          "arc": "new-power"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.260-263"
+      },
+      {
+        "label": "The Hidden Floor",
+        "range": {
+          "kind": "chapter",
+          "from": 264,
+          "to": 274
+        },
+        "groupings": {
+          "arc": "the-hidden-floor"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.264-274"
+      },
+      {
+        "label": "The Hidden Hidden Floor",
+        "range": {
+          "kind": "chapter",
+          "from": 275,
+          "to": 277
+        },
+        "groupings": {
+          "arc": "the-hidden-hidden-floor"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.275-277"
+      },
+      {
+        "label": "Khun Eduan",
+        "range": {
+          "kind": "chapter",
+          "from": 278,
+          "to": 283
+        },
+        "groupings": {
+          "arc": "khun-eduan"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.278-283"
+      },
+      {
+        "label": "Zahard's Data",
+        "range": {
+          "kind": "chapter",
+          "from": 284,
+          "to": 287
+        },
+        "groupings": {
+          "arc": "zahards-data"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.284-287"
+      },
+      {
+        "label": "Training",
+        "range": {
+          "kind": "chapter",
+          "from": 288,
+          "to": 297
+        },
+        "groupings": {
+          "arc": "training"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.288-297"
+      },
+      {
+        "label": "Tomorrow",
+        "range": {
+          "kind": "chapter",
+          "from": 298,
+          "to": 301
+        },
+        "groupings": {
+          "arc": "tomorrow"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.298-301"
+      },
+      {
+        "label": "Power",
+        "range": {
+          "kind": "chapter",
+          "from": 302,
+          "to": 305
+        },
+        "groupings": {
+          "arc": "power"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.302-305"
+      },
+      {
+        "label": "The Advent",
+        "range": {
+          "kind": "chapter",
+          "from": 306,
+          "to": 308
+        },
+        "groupings": {
+          "arc": "the-advent"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.306-308"
+      },
+      {
+        "label": "Three Orders",
+        "range": {
+          "kind": "chapter",
+          "from": 309,
+          "to": 315
+        },
+        "groupings": {
+          "arc": "three-orders"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.309-315"
+      },
+      {
+        "label": "The Last Station",
+        "range": {
+          "kind": "chapter",
+          "from": 316,
+          "to": 322
+        },
+        "groupings": {
+          "arc": "the-last-station"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.316-322"
+      },
+      {
+        "label": "Evankhell",
+        "range": {
+          "kind": "chapter",
+          "from": 323,
+          "to": 326
+        },
+        "groupings": {
+          "arc": "evankhell"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.323-326"
+      },
+      {
+        "label": "Kallavan",
+        "range": {
+          "kind": "chapter",
+          "from": 327,
+          "to": 335
+        },
+        "groupings": {
+          "arc": "kallavan"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.327-335"
+      },
+      {
+        "label": "New Wave",
+        "range": {
+          "kind": "chapter",
+          "from": 336,
+          "to": 337
+        },
+        "groupings": {
+          "arc": "new-wave"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
+        "note": "Vol.2 Ch.336-337"
+      }
+    ],
+    "tower-of-god-webtoon-s3": [
+      {
+        "label": "Deng Deng",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "deng-deng"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Baylord Yama",
+        "range": {
+          "kind": "chapter",
+          "from": 8,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "baylord-yama"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Stealing the Fang",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "stealing-the-fang"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Heart",
+        "range": {
+          "kind": "chapter",
+          "from": 17,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "heart"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Baylord Doom",
+        "range": {
+          "kind": "chapter",
+          "from": 20,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "baylord-doom"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Stealing the Fang 2",
+        "range": {
+          "kind": "chapter",
+          "from": 22,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "stealing-the-fang-2"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "King of the Dogs",
+        "range": {
+          "kind": "chapter",
+          "from": 24,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "king-of-the-dogs"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Khel Hellam",
+        "range": {
+          "kind": "chapter",
+          "from": 27,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "khel-hellam"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Transformation",
+        "range": {
+          "kind": "chapter",
+          "from": 30,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "transformation"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Wall of Peaceful Coexistence",
+        "range": {
+          "kind": "chapter",
+          "from": 33,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "the-wall-of-peaceful-coexistence"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Wall with a Sleeping Forget-Me-Not",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 42
+        },
+        "groupings": {
+          "arc": "the-wall-with-a-sleeping-forget-me-not"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Kallavan vs White",
+        "range": {
+          "kind": "chapter",
+          "from": 43,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "kallavan-vs-white"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Dowon",
+        "range": {
+          "kind": "chapter",
+          "from": 45,
+          "to": 48
+        },
+        "groupings": {
+          "arc": "dowon"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Nest",
+        "range": {
+          "kind": "chapter",
+          "from": 49,
+          "to": 52
+        },
+        "groupings": {
+          "arc": "the-nest"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Intrusion",
+        "range": {
+          "kind": "chapter",
+          "from": 53,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "the-intrusion"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "A Rough War",
+        "range": {
+          "kind": "chapter",
+          "from": 56,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "a-rough-war"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "VS. Kallavan",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 66
+        },
+        "groupings": {
+          "arc": "vs-kallavan"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Second Defensive Wall",
+        "range": {
+          "kind": "chapter",
+          "from": 67,
+          "to": 69
+        },
+        "groupings": {
+          "arc": "the-second-defensive-wall"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Gakjadosaeng",
+        "range": {
+          "kind": "chapter",
+          "from": 70,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "gakjadosaeng"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Battle Royale",
+        "range": {
+          "kind": "chapter",
+          "from": 75,
+          "to": 81
+        },
+        "groupings": {
+          "arc": "battle-royale"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Named 'Battle Royale' on the Part 3 page (rev 182989) and 'All Out Fight' on the older arcs template."
+      },
+      {
+        "label": "A Dark Twist",
+        "range": {
+          "kind": "chapter",
+          "from": 82,
+          "to": 96
+        },
+        "groupings": {
+          "arc": "a-dark-twist"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The One High Above",
+        "range": {
+          "kind": "chapter",
+          "from": 97,
+          "to": 101
+        },
+        "groupings": {
+          "arc": "the-one-high-above"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Warp Gate",
+        "range": {
+          "kind": "chapter",
+          "from": 102,
+          "to": 106
+        },
+        "groupings": {
+          "arc": "warp-gate"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Descent",
+        "range": {
+          "kind": "chapter",
+          "from": 107,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "the-descent"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "A Dog And A Cat",
+        "range": {
+          "kind": "chapter",
+          "from": 109,
+          "to": 112
+        },
+        "groupings": {
+          "arc": "a-dog-and-a-cat"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Defensive Battle",
+        "range": {
+          "kind": "chapter",
+          "from": 113,
+          "to": 118
+        },
+        "groupings": {
+          "arc": "defensive-battle"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Turning The Tide",
+        "range": {
+          "kind": "chapter",
+          "from": 119,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "turning-the-tide"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Offer",
+        "range": {
+          "kind": "chapter",
+          "from": 122,
+          "to": 123
+        },
+        "groupings": {
+          "arc": "the-offer"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Ten Great Family Leaders (Calamity)",
+        "range": {
+          "kind": "chapter",
+          "from": 124,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "the-ten-great-family-leaders-calamity"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Warp",
+        "range": {
+          "kind": "chapter",
+          "from": 128,
+          "to": 129
+        },
+        "groupings": {
+          "arc": "warp"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Lilial Jahad",
+        "range": {
+          "kind": "chapter",
+          "from": 130,
+          "to": 133
+        },
+        "groupings": {
+          "arc": "lilial-jahad"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Declaration Of War",
+        "range": {
+          "kind": "chapter",
+          "from": 134,
+          "to": 135
+        },
+        "groupings": {
+          "arc": "declaration-of-war"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Lo Po Bia Ren",
+        "range": {
+          "kind": "chapter",
+          "from": 136,
+          "to": 137
+        },
+        "groupings": {
+          "arc": "lo-po-bia-ren"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Yuri (Military Conscription)",
+        "range": {
+          "kind": "chapter",
+          "from": 138,
+          "to": 138
+        },
+        "groupings": {
+          "arc": "yuri-military-conscription"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Serpent Master",
+        "range": {
+          "kind": "chapter",
+          "from": 139,
+          "to": 141
+        },
+        "groupings": {
+          "arc": "the-serpent-master"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Showdown with Ren",
+        "range": {
+          "kind": "chapter",
+          "from": 142,
+          "to": 145
+        },
+        "groupings": {
+          "arc": "showdown-with-ren"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "New Participant",
+        "range": {
+          "kind": "chapter",
+          "from": 146,
+          "to": 149
+        },
+        "groupings": {
+          "arc": "new-participant"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Daughter of Snakes",
+        "range": {
+          "kind": "chapter",
+          "from": 150,
+          "to": 151
+        },
+        "groupings": {
+          "arc": "daughter-of-snakes"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Showdown",
+        "range": {
+          "kind": "chapter",
+          "from": 152,
+          "to": 156
+        },
+        "groupings": {
+          "arc": "showdown"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Deal",
+        "range": {
+          "kind": "chapter",
+          "from": 157,
+          "to": 158
+        },
+        "groupings": {
+          "arc": "the-deal"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Escape",
+        "range": {
+          "kind": "chapter",
+          "from": 159,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "the-escape"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Conflict",
+        "range": {
+          "kind": "chapter",
+          "from": 160,
+          "to": 162
+        },
+        "groupings": {
+          "arc": "conflict"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Gustang's Library",
+        "range": {
+          "kind": "chapter",
+          "from": 163,
+          "to": 169
+        },
+        "groupings": {
+          "arc": "gustangs-library"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Jinsung VS Dumas",
+        "range": {
+          "kind": "chapter",
+          "from": 170,
+          "to": 171
+        },
+        "groupings": {
+          "arc": "jinsung-vs-dumas"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Grace",
+        "range": {
+          "kind": "chapter",
+          "from": 172,
+          "to": 172
+        },
+        "groupings": {
+          "arc": "grace"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Lo Po Bia's Split",
+        "range": {
+          "kind": "chapter",
+          "from": 173,
+          "to": 176
+        },
+        "groupings": {
+          "arc": "lo-po-bias-split"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Heading for the Arena",
+        "range": {
+          "kind": "chapter",
+          "from": 177,
+          "to": 180
+        },
+        "groupings": {
+          "arc": "heading-for-the-arena"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Unauthorized One",
+        "range": {
+          "kind": "chapter",
+          "from": 181,
+          "to": 183
+        },
+        "groupings": {
+          "arc": "the-unauthorized-one"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Enkidu",
+        "range": {
+          "kind": "chapter",
+          "from": 184,
+          "to": 188
+        },
+        "groupings": {
+          "arc": "enkidu"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Slay the Chess Pieces",
+        "range": {
+          "kind": "chapter",
+          "from": 189,
+          "to": 193
+        },
+        "groupings": {
+          "arc": "slay-the-chess-pieces"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Bam VS Dumas",
+        "range": {
+          "kind": "chapter",
+          "from": 194,
+          "to": 196
+        },
+        "groupings": {
+          "arc": "bam-vs-dumas"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Tiara's Battle",
+        "range": {
+          "kind": "chapter",
+          "from": 197,
+          "to": 198
+        },
+        "groupings": {
+          "arc": "tiaras-battle"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Traumerei's Past",
+        "range": {
+          "kind": "chapter",
+          "from": 199,
+          "to": 204
+        },
+        "groupings": {
+          "arc": "traumereis-past"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "The Decision to Kill",
+        "range": {
+          "kind": "chapter",
+          "from": 205,
+          "to": 205
+        },
+        "groupings": {
+          "arc": "the-decision-to-kill"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": ""
+      },
+      {
+        "label": "Reunion",
+        "range": {
+          "kind": "chapter",
+          "from": 206,
+          "to": 206
+        },
+        "groupings": {
+          "arc": "reunion"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Battle in the Heart Chamber",
+        "range": {
+          "kind": "chapter",
+          "from": 207,
+          "to": 208
+        },
+        "groupings": {
+          "arc": "battle-in-the-heart-chamber"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Reunion",
+        "range": {
+          "kind": "chapter",
+          "from": 209,
+          "to": 209
+        },
+        "groupings": {
+          "arc": "reunion"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Traumerei VS Gustang",
+        "range": {
+          "kind": "chapter",
+          "from": 210,
+          "to": 213
+        },
+        "groupings": {
+          "arc": "traumerei-vs-gustang"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Traumerei's Memory Fragment",
+        "range": {
+          "kind": "chapter",
+          "from": 214,
+          "to": 214
+        },
+        "groupings": {
+          "arc": "traumereis-memory-fragment"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Po Bidau Gustang's Memory Fragment",
+        "range": {
+          "kind": "chapter",
+          "from": 215,
+          "to": 215
+        },
+        "groupings": {
+          "arc": "po-bidau-gustangs-memory-fragment"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Battle in the Heart Chamber",
+        "range": {
+          "kind": "chapter",
+          "from": 216,
+          "to": 217
+        },
+        "groupings": {
+          "arc": "battle-in-the-heart-chamber"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Traumerei VS Gustang",
+        "range": {
+          "kind": "chapter",
+          "from": 218,
+          "to": 218
+        },
+        "groupings": {
+          "arc": "traumerei-vs-gustang"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "The Promised One",
+        "range": {
+          "kind": "chapter",
+          "from": 219,
+          "to": 219
+        },
+        "groupings": {
+          "arc": "the-promised-one"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "The Promised Path",
+        "range": {
+          "kind": "chapter",
+          "from": 220,
+          "to": 220
+        },
+        "groupings": {
+          "arc": "the-promised-path"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Traumerei VS Gustang",
+        "range": {
+          "kind": "chapter",
+          "from": 221,
+          "to": 222
+        },
+        "groupings": {
+          "arc": "traumerei-vs-gustang"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Po Bidau Gustang's Memory Fragment",
+        "range": {
+          "kind": "chapter",
+          "from": 223,
+          "to": 223
+        },
+        "groupings": {
+          "arc": "po-bidau-gustangs-memory-fragment"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Intruders",
+        "range": {
+          "kind": "chapter",
+          "from": 224,
+          "to": 226
+        },
+        "groupings": {
+          "arc": "intruders"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "Hidden Memory Fragments of that Day",
+        "range": {
+          "kind": "chapter",
+          "from": 227,
+          "to": 228
+        },
+        "groupings": {
+          "arc": "hidden-memory-fragments-of-that-day"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "V",
+        "range": {
+          "kind": "chapter",
+          "from": 229,
+          "to": 232
+        },
+        "groupings": {
+          "arc": "v"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "The Game",
+        "range": {
+          "kind": "chapter",
+          "from": 233,
+          "to": 233
+        },
+        "groupings": {
+          "arc": "the-game"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      },
+      {
+        "label": "The Growing Rift",
+        "range": {
+          "kind": "chapter",
+          "from": 234,
+          "to": 235
+        },
+        "groupings": {
+          "arc": "the-growing-rift"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+        "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
+      }
+    ],
+    "tower-of-god-anime-s1": [
+      {
+        "label": "Part I: The Irregular",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 13
+        },
+        "groupings": {
+          "saga": "part-i"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God_(anime)?oldid=183000",
+        "note": "Season 1 adapts Part I (Ch.0-78); last episode adapts Ch.75-78 per the episode page."
+      }
+    ],
+    "tower-of-god-anime-s2": [
+      {
+        "label": "Part II, Act 1: The Prince of Zahard",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 20
+        },
+        "groupings": {
+          "saga": "the-prince-of-zahard"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Mazino_Magic?oldid=177532",
+        "note": "Episodes 14-20; episode 20 (Mazino Magic) adapts Vol.2 Ch.32-36, ending the act plus the first Extra Floor chapter."
+      },
+      {
+        "label": "Part II, Act 2: The Workshop Battle",
+        "range": {
+          "kind": "episode",
+          "from": 21,
+          "to": 39
+        },
+        "groupings": {
+          "saga": "the-workshop-battle"
+        },
+        "filler": false,
+        "source_url": "https://towerofgod.fandom.com/wiki/Her_Name_is_Emily?oldid=178498",
+        "note": "Episode 21 (Her Name is Emily) adapts Vol.2 Ch.37-41 (Extra Floor, Prologue: Emile, Connection); episode 39 ends at Ch.110. Broadcast cours split differently: Wikipedia's first cour 'Return of the Prince' is episodes 14-26 and 'Workshop Battle' 27-39; this segment follows the webtoon acts instead."
+      }
+    ]
+  },
+  "not_found": {
+    "tower-of-god-urek-mazino": "The spin-off page lists arcs only through a dynamic page list (DPL) with no chapter ranges in the wikitext; no arcs given.",
+    "tower-of-god-anime arcs": "Anime episodes straddle webtoon arcs (each episode page lists 2-3 arcs), so anime segments are at story-part level only.",
+    "chapter 0 / 79": "Preview chapters (Ch.0, Vol.2 Ch.0) and the Part I review (Ch.79) belong to no arc and have no segment."
+  },
+  "summary": "Tower of God webtoon arcs from the Tower of God Wiki: Part I from the Part 1 page, Part II (four acts plus the Extra Floor) from Template:List of Arcs, Part III (including the Battle Between the Family Leaders sub-part) from the Part 3 page. Chapter numbers restart each season (Vol.2 Ch.1, Vol.3 Ch.1) exactly as the wiki and the platform number them; segments sit on the season units. Part III's last 30 chapters interleave arcs, so several arcs appear in more than one segment. Anime segments are given at story-part level, with the act boundary at episode 20/21 from the episode pages (the broadcast cour split is 26/27)."
+}

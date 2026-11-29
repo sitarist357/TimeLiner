@@ -1,0 +1,281 @@
+{
+ "westworld": {
+  "continuities": [
+   {
+    "id": "westworld-classic",
+    "name": "Westworld (1973 film, Futureworld and Beyond Westworld)",
+    "description": "Michael Crichton's 1973 film, its 1976 sequel Futureworld, and the 1980 CBS series Beyond Westworld, which follows the film but ignores Futureworld.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "Westworld was followed by a sequel, Futureworld (1976), and a short-lived television series, Beyond Westworld (1980). … [Beyond Westworld] Although the DVD box cover mentions that it follows the film's events, it ignored the 1976 film sequel Futureworld.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Westworld_(film)&oldid=1359505739",
+     "https://en.wikipedia.org/w/index.php?title=Beyond_Westworld&oldid=1377061177"
+    ]
+   },
+   {
+    "id": "westworld-hbo",
+    "name": "Westworld (HBO series)",
+    "description": "Jonathan Nolan and Lisa Joy's HBO series (2016–2022): a new story based on the film, set from about 2052 to 2083.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "It is based upon the 1973 film written and directed by Michael Crichton and loosely upon its 1976 sequel, Futureworld. … Later in the series, the hosts move outside the theme park into the real world, in the mid-21st century",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Westworld_(TV_series)&oldid=1387520142"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "westworld-1973",
+    "title": "Westworld",
+    "type": "film",
+    "wiki_article": "Westworld (film)",
+    "continuity": "westworld-classic",
+    "studio_or_developer": "Metro-Goldwyn-Mayer",
+    "publisher": "Metro-Goldwyn-Mayer",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1973-08-17",
+      "release_quote": "released = {{Film date|1973|08|17}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Westworld_(film)&oldid=1359505739",
+      "in_universe": {
+       "year": 1983,
+       "year_end": null,
+       "label": "1983",
+       "confidence": "stated",
+       "quote": "In 1983, a highly realistic adult amusement park called Delos features three themed \"worlds\" – Western World (the American Old West), Medieval World (medieval Europe) and Roman World",
+       "source": "https://en.wikipedia.org/w/index.php?title=Westworld_(film)&oldid=1359505739",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Written and directed by Michael Crichton. The 1996 video-game sequel Westworld 2000 (Byron Preiss Multimedia) is not included.",
+    "revid": 1359505739,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Westworld_(film)&oldid=1359505739"
+   },
+   {
+    "id": "futureworld",
+    "title": "Futureworld",
+    "type": "film",
+    "wiki_article": "Futureworld",
+    "continuity": "westworld-classic",
+    "studio_or_developer": "The Aubrey Company / American International Pictures",
+    "publisher": "American International Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1976-07-14",
+      "release_quote": "released = {{Film date|1976|07|14}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Futureworld&oldid=1387217112",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "1985",
+       "confidence": "stated",
+       "quote": "In 1985, two years after the Westworld tragedy, the Delos Corporation owners have reopened the park after spending $1.5 billion in safety improvements, and also shutting down Westworld.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Futureworld&oldid=1387217112",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "westworld-1973",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Crichton and MGM were not involved. Studio: The Aubrey Company; distributor: AIP.",
+    "revid": 1387217112,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Futureworld&oldid=1387217112"
+   },
+   {
+    "id": "beyond-westworld",
+    "title": "Beyond Westworld",
+    "type": "series",
+    "wiki_article": "Beyond Westworld",
+    "continuity": "westworld-classic",
+    "studio_or_developer": "Lou Shaw Productions / MGM Television",
+    "publisher": null,
+    "platform": "cbs",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 5,
+      "release_date": "1980-03-05",
+      "release_end": "1980-03-19",
+      "release_quote": "first_aired = {{start date|1980|3|5}} last_aired = {{end date|1980|3|19}} num_episodes = 5 (2 originally unaired) … Only three of these episodes aired by CBS before cancellation.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Beyond_Westworld&oldid=1377061177",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after the 1973 film",
+       "confidence": "inferred",
+       "quote": "Although the DVD box cover mentions that it follows the film's events, it ignored the 1976 film sequel Futureworld.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Beyond_Westworld&oldid=1377061177",
+       "precision": "relative",
+       "note": "No year is given. It follows Westworld (1973) but ignores Futureworld (a branch), so its order against Futureworld is undefined. It is ranked after Futureworld by release."
+      },
+      "note": "Five episodes were made. CBS aired three in the US (1980-03-05 to 1980-03-19). In the UK all five aired between August 2, 1980 and January 7, 1981."
+     }
+    ],
+    "links": [
+     {
+      "to": "westworld-1973",
+      "kind": "sequel",
+      "note": "follows the film"
+     },
+     {
+      "to": "futureworld",
+      "kind": "ignores",
+      "note": "\"it ignored the 1976 film sequel Futureworld\""
+     }
+    ],
+    "notes": "",
+    "revid": 1377061177,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Beyond_Westworld&oldid=1377061177"
+   },
+   {
+    "id": "westworld-hbo",
+    "title": "Westworld",
+    "type": "series",
+    "wiki_article": "Westworld (TV series)",
+    "continuity": "westworld-hbo",
+    "studio_or_developer": "HBO Entertainment / Kilter Films / Bad Robot / Warner Bros. Television",
+    "publisher": null,
+    "platform": "hbo",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 10,
+      "release_date": "2016-10-02",
+      "release_end": "2016-12-04",
+      "release_quote": "The first season … subtitled The Maze, premiered on HBO on October 2, 2016, and concluded on December 4, 2016, consisting of ten episodes.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_1&oldid=1387341666",
+      "in_universe": {
+       "year": 2052,
+       "year_end": null,
+       "label": "2052 (William's storyline about 30 years earlier)",
+       "confidence": "disputed",
+       "quote": "[Westworld Wiki, Timeline] Maeve's near escape was marked at June 15, 2052, on Delos' security footage. Several official sources cite the time period of 2053. … ==2022== Dates taken from William/Man in Black's comment that he has been coming to the park for \"30 years\" [Wikipedia, season 1] Ford … spent the last thirty-five years preparing them to fight back.",
+       "source": "https://westworld.fandom.com/wiki/Timeline?oldid=45172",
+       "precision": "year",
+       "note": "From the fan wiki only. 2052 comes from a date on Delos security footage shown on screen, but the same page notes official sources citing 2053 (and one citing 2058), so it is disputed. The season's second timeline (young William and Logan) is about 30 years earlier, c. 2022 by fan arithmetic. Arnold died about 35 years before the present."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 10,
+      "release_date": "2018-04-22",
+      "release_end": "2018-06-24",
+      "release_quote": "The second season … subtitled The Door, premiered on HBO on April 22, 2018, and concluded on June 24, 2018, consisting of ten episodes.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_2&oldid=1365379547",
+      "in_universe": {
+       "year": 2052,
+       "year_end": null,
+       "label": "2052 (the weeks after the gala; far-future coda)",
+       "confidence": "disputed",
+       "quote": "[Wikipedia] After killing Dr. Ford at the end of season one, Dolores converts and leads the other hosts in killing many of the other guests in the few weeks that follow. [Westworld Wiki, Timeline] ==2052== … ===Season Two=== … ===Two Weeks After the Gala Massacre===",
+       "source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_2&oldid=1365379547",
+       "precision": "year",
+       "note": "Continues straight from season 1 (\"the few weeks that follow\"), so it takes season 1's disputed 2052. It also has flashbacks across earlier decades, and a post-credits scene the Westworld Wiki puts in \"The Far Future\". Westworld Wiki: https://westworld.fandom.com/wiki/Timeline?oldid=45172"
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "season": 3,
+      "episodes": 8,
+      "release_date": "2020-03-15",
+      "release_end": "2020-05-03",
+      "release_quote": "The third season … subtitled The New World, premiered on HBO on March 15, 2020, and concluded on May 3, 2020, consisting of eight episodes.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_3&oldid=1365379567",
+      "in_universe": {
+       "year": 2053,
+       "year_end": null,
+       "label": "2053",
+       "confidence": "stated",
+       "quote": "Taking residence in neo-Los Angeles in 2053, Dolores develops a relationship with Caleb and comes to learn how artificial beings and lower-class humans are treated in the real world.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_3&oldid=1365379567",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Season 4",
+      "season": 4,
+      "episodes": 8,
+      "release_date": "2022-06-26",
+      "release_end": "2022-08-14",
+      "release_quote": "The fourth and final season … subtitled The Choice, premiered on HBO on June 26, 2022, and concluded on August 14, 2022, consisting of eight episodes.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_4&oldid=1375228457",
+      "in_universe": {
+       "year": 2060,
+       "year_end": 2083,
+       "label": "2060 and 2083",
+       "confidence": "stated",
+       "quote": "The first half of the fourth season picks up in 2060, seven years after the end of season 3, while the second half takes place 23 years later, in 2083.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Westworld_season_4&oldid=1375228457",
+       "precision": "range",
+       "note": "The Westworld Wiki timeline puts the two halves in 2061 and 2084 instead (fan arithmetic). Wikipedia's explicit years are used."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "westworld-1973",
+      "kind": "remake",
+      "note": "\"based upon the 1973 film … and loosely upon its 1976 sequel, Futureworld\""
+     }
+    ],
+    "notes": "Created by Jonathan Nolan and Lisa Joy. Infobox: 4 seasons, 36 episodes, 2016-10-02 to 2022-08-14. HBO cancelled the planned fifth season in November 2022. The tie-in games (Westworld mobile, Westworld Awakening) are not included.",
+    "revid": 1387520142,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Westworld_(TV_series)&oldid=1387520142"
+   }
+  ]
+ },
+ "_ranks": {
+  "westworld": [
+   "westworld-1973:film",
+   "futureworld:film",
+   "beyond-westworld:s1",
+   "westworld-hbo:s1",
+   "westworld-hbo:s2",
+   "westworld-hbo:s3",
+   "westworld-hbo:s4"
+  ]
+ },
+ "_meta": {
+  "westworld": {
+   "name": "Westworld",
+   "short_name": "Westworld",
+   "description": "Michael Crichton's 1973 film about a theme park of androids, its sequels Futureworld and Beyond Westworld, and the HBO series that reimagined it.",
+   "category": "Science fiction",
+   "accent": [
+    "#8B5A2B",
+    "#1E1E1E"
+   ],
+   "default_continuity": "westworld-hbo",
+   "why_continuities": "Two continuities. (1) The 1970s–80s works. Futureworld \"is a sequel to the 1973 Michael Crichton film Westworld\", set \"In 1985, two years after the Westworld tragedy\". Beyond Westworld (1980) \"is based on the 1973 film\" and \"follows the film's events\" but \"ignored the 1976 film sequel Futureworld\". That makes a branch (film → Futureworld, and film → Beyond Westworld). It is kept as one continuity because both branches share the film's history; the branch is recorded in the Beyond Westworld unit note and its `ignores` link. (2) The HBO series is a separate continuity: it \"is based upon the 1973 film … and loosely upon its 1976 sequel\" and tells a new story with new characters, set in the 2050s–2080s. HBO years: Wikipedia states season 3 (2053) and season 4 (2060 and 2083). Seasons 1–2 (2052) come only from the Westworld Wiki, which itself notes official sources citing 2053, so they are disputed. Left out: the 1996 video game Westworld 2000, the HBO tie-in games, and the long-stalled film remake."
+  }
+ }
+}

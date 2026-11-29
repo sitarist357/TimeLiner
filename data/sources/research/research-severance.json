@@ -1,0 +1,144 @@
+{
+ "severance": {
+  "continuities": [
+   {
+    "id": "severance-main",
+    "name": "Severance",
+    "description": "The Apple TV series (2022–) and its canon tie-in e-book, The Lexington Letter.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Severance Wiki] The Lexington Letter is a free ebook by the creators of Severance, supplementing and fleshing out the world of the show. Considered canonical, it offers many clues to in-universe mysteries",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381",
+     "https://severance-tv.fandom.com/wiki/The_Lexington_Letter?oldid=3238"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "severance",
+    "title": "Severance",
+    "type": "series",
+    "wiki_article": "Severance (TV series)",
+    "continuity": "severance-main",
+    "studio_or_developer": "Red Hour Productions / Fifth Season / Apple Studios",
+    "publisher": null,
+    "platform": "apple-tv",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 9,
+      "release_date": "2022-02-18",
+      "release_end": "2022-04-08",
+      "release_quote": "Its first season aired from February 18 until April 8, 2022 [overview: episodes1 = 9, start1 = {{Start date|2022|02|18}}, end1 = {{End date|2022|04|08}}]",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "present day (no year given)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381",
+       "precision": "relative",
+       "note": "No source fetched gives an in-universe year. Checked Wikipedia and the Severance Wiki (severance-tv.fandom.com)."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 10,
+      "release_date": "2025-01-17",
+      "release_end": "2025-03-21",
+      "release_quote": "its second season from January 17 to March 21, 2025. {{efn|The official release date is on January 17, 2025. However, Apple TV+ actually premiered the first episode at 9PM EST on January 16, 2025.}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 1",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381",
+       "precision": "relative",
+       "note": "Continues season 1; no year given."
+      },
+      "note": "The series-overview table gives 2025-01-16 to 2025-03-20 (the Thursday 9 pm ET releases). The lead and its footnote give the official Friday dates, which are used here."
+     }
+    ],
+    "links": [],
+    "notes": "Created by Dan Erickson; executive produced and mostly directed by Ben Stiller. Infobox: 2 seasons, 19 episodes. Renewed for a third season (filming began July 2026) but with no release date, so season 3 is not included. The in-world self-help book The You You Are (Apple Books, 2025) is not included.",
+    "revid": 1387249381,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381"
+   },
+   {
+    "id": "severance-the-lexington-letter",
+    "title": "Severance: The Lexington Letter",
+    "type": "novella",
+    "wiki_article": "Severance (TV series)",
+    "continuity": "severance-main",
+    "studio_or_developer": "Apple Books",
+    "publisher": "Apple, Inc.",
+    "platform": "apple-books",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "E-book",
+      "release_date": "2022-03-18",
+      "release_quote": "[Apple Books listing] Severance (The Lexington Letter) … Release date: March 18, 2022 … 43 pages … Available for free, and exclusively on Apple Books. [Wikipedia] An epistolary novel related to the series, Severance: The Lexington Letter, was released by Apple Books",
+      "release_source": [
+       "https://books.apple.com/us/book/severance/id1613220757",
+       "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381"
+      ],
+      "note": "The date is from the Apple Books listing, read with WebFetch (not a permanent revision). The Mashable article Wikipedia cites about the book is dated March 17, 2022, a day earlier, so the US listing date may be one day off because of time zones.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "unplaced (Peg Kincaid's letter, dated November 12, no year)",
+       "confidence": "inferred",
+       "quote": "[Severance Wiki] The story begins with a November 12 email from Topeka Star reporter Daria Thorne to her boss … The letter starts with its writer identifying herself as Peg Kincaid, a former employee of Lumon.",
+       "source": "https://severance-tv.fandom.com/wiki/The_Lexington_Letter?oldid=3238",
+       "precision": "relative",
+       "note": "No year is given, and no source places it against the series. It is ranked after season 1 only because it was released then; there is no in-universe source for that."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "severance",
+      "kind": "spinoff",
+      "note": "canon epistolary tie-in"
+     }
+    ],
+    "notes": "Credited to \"Anonymous\"; the Severance Wiki says it is by \"the creators of Severance\".",
+    "revid": 3238,
+    "wiki_url": "https://severance-tv.fandom.com/wiki/The_Lexington_Letter?oldid=3238"
+   }
+  ]
+ },
+ "_ranks": {
+  "severance": [
+   "severance:s1",
+   "severance-the-lexington-letter:book",
+   "severance:s2"
+  ]
+ },
+ "_meta": {
+  "severance": {
+   "name": "Severance",
+   "short_name": "Severance",
+   "description": "Dan Erickson's Apple TV series about Lumon Industries workers whose work and home memories are surgically split, with the tie-in e-book The Lexington Letter.",
+   "category": "Science fiction",
+   "accent": [
+    "#2B6F8A",
+    "#D9E4E8"
+   ],
+   "default_continuity": "severance-main",
+   "why_continuities": "One continuity. The Lexington Letter is included as canon: the Severance Wiki calls it \"a free ebook by the creators of Severance … Considered canonical\", and Wikipedia calls it \"an epistolary novel related to the series … released by Apple Books\". No source gives an in-universe year for the show or the letter. So the calendar is ordered-only, and the letter is placed by release date (after season 1)."
+  }
+ }
+}

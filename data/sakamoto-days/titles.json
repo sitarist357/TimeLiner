@@ -1,0 +1,3203 @@
+[
+  {
+    "id": "sakamoto-days-tv",
+    "title": "Sakamoto Days",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "sakamoto-days",
+    "continuity": "sd-anime",
+    "studio_brand": "tms-entertainment",
+    "label": null,
+    "platform_or_network": "tv-tokyo",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sakamoto Days (TV series)",
+      "wikidata": "Q126127689",
+      "tmdb": "207332",
+      "imdb": "tt17069148"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sakamoto_Days_(TV_series)",
+      "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726"
+    ],
+    "notes": "Episode count of season 2 not yet given.",
+    "units": [
+      {
+        "id": "sakamoto-days-tv-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 22,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Amusement Park Arc to JCC Transfer Exams Arc",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-01-11",
+          "end_date": "2025-09-23",
+          "year": 2025,
+          "note": "Wikipedia: | episodes1 = 22 | episodes1A = 11 | start1A = January 11, 2025 | end1A = March 22, 2025 | episodes1B = 11 | start1B = July 15, 2025 | end1B = September 23, 2025"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sakamoto_Days_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Amusement Park Arc",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 5
+            },
+            "groupings": {
+              "arc": "amusement-park-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "Lab Arc",
+            "range": {
+              "kind": "episode",
+              "from": 6,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "lab-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "Death Row Prisoners Arc",
+            "range": {
+              "kind": "episode",
+              "from": 10,
+              "to": 16
+            },
+            "groupings": {
+              "arc": "death-row-prisoners-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_16?oldid=13589",
+            "note": "Episode 16 is listed under both Death Row Prisoners and JCC Transfer Exams; it adapts chapters 51-54 (Death Row) and 55 (JCC), so it stays with Death Row Prisoners."
+          },
+          {
+            "label": "JCC Transfer Exams Arc",
+            "range": {
+              "kind": "episode",
+              "from": 17,
+              "to": 21
+            },
+            "groupings": {
+              "arc": "jcc-transfer-exams-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_22?oldid=13948",
+            "note": "The wiki lists episodes 16-22; 16 and 22 are shared with the neighbouring arcs (see notes there)."
+          },
+          {
+            "label": "JCC Infiltration Arc",
+            "range": {
+              "kind": "episode",
+              "from": 22,
+              "to": 22
+            },
+            "groupings": {
+              "arc": "jcc-infiltration-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_22?oldid=13948",
+            "note": "Episode 22 is listed under both JCC Transfer Exams and JCC Infiltration; it adapts chapter 72 (Transfer Exams) and 73-75, 77 (Infiltration), so it goes here. The arc continues in season 2 (not yet aired)."
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-tv-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story. Announced; episode count not yet given.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2027-01-19",
+          "end_date": null,
+          "year": 2027,
+          "note": "Wikipedia: | start2 = January 19, 2027 … It is set to premiere on January 19, 2027."
+        },
+        "status": "upcoming",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sakamoto_Days_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sakamoto-days-manga",
+    "title": "Sakamoto Days",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "sakamoto-days",
+    "continuity": "sd-manga",
+    "studio_brand": "yuto-suzuki",
+    "label": null,
+    "platform_or_network": "weekly-sho-nen-jump",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sakamoto Days",
+      "wikidata": "Q105087026",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sakamoto_Days",
+      "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+    ],
+    "notes": "Ended November 24, 2026 with chapter 284; chapters 265–284 are not yet in a volume (List of Sakamoto Days chapters). The spin-off Sakamoto Holidays and the novel are not included.",
+    "units": [
+      {
+        "id": "sakamoto-days-manga-v001",
+        "label": "Volume 1",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-04-02",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Shueisha). Chapters 1–7."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Amusement Park Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 1,
+              "to": 7
+            },
+            "groupings": {
+              "arc": "amusement-park-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 1,
+            "title": "The Legendary Hit Man"
+          },
+          {
+            "n": 2,
+            "title": "Sakamoto Family Rules"
+          },
+          {
+            "n": 3,
+            "title": "Officer Nakase and the Mysterious Hero"
+          },
+          {
+            "n": 4,
+            "title": "China Invasion!"
+          },
+          {
+            "n": 5,
+            "title": "Vs. Son Hee and Bacho"
+          },
+          {
+            "n": 6,
+            "title": "Nagumo"
+          },
+          {
+            "n": 7,
+            "title": "Welcome to Sugar Park!"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v002",
+        "label": "Volume 2",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-06-04",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Shueisha). Chapters 8–16."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Amusement Park Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 8,
+              "to": 15
+            },
+            "groupings": {
+              "arc": "amusement-park-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "Lab Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 16,
+              "to": 16
+            },
+            "groupings": {
+              "arc": "lab-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 8,
+            "title": "Showtime"
+          },
+          {
+            "n": 9,
+            "title": "Boiled and Obiguro"
+          },
+          {
+            "n": 10,
+            "title": "Hard-Boiled"
+          },
+          {
+            "n": 11,
+            "title": "Sakamoto vs. Boiled"
+          },
+          {
+            "n": 12,
+            "title": "Source of Strength"
+          },
+          {
+            "n": 13,
+            "title": "Video Rental"
+          },
+          {
+            "n": 14,
+            "title": "Stealth Mission"
+          },
+          {
+            "n": 15,
+            "title": "Initiation"
+          },
+          {
+            "n": 16,
+            "title": "Department Store War"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v003",
+        "label": "Volume 3",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-09-03",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Shueisha). Chapters 17–25."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Lab Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 17,
+              "to": 25
+            },
+            "groupings": {
+              "arc": "lab-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 17,
+            "title": "Heisuke Mashimo"
+          },
+          {
+            "n": 18,
+            "title": "Versus Sniper"
+          },
+          {
+            "n": 19,
+            "title": "Fight"
+          },
+          {
+            "n": 20,
+            "title": "Invisible Highway"
+          },
+          {
+            "n": 21,
+            "title": "Let's Go to the Museum!"
+          },
+          {
+            "n": 22,
+            "title": "Jurassic Bastard"
+          },
+          {
+            "n": 23,
+            "title": "Asakura and Shin"
+          },
+          {
+            "n": 24,
+            "title": "Assassins X Science"
+          },
+          {
+            "n": 25,
+            "title": "Science Bastard"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v004",
+        "label": "Volume 4",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-11-04",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Shueisha). Chapters 26–34."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Lab Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 26,
+              "to": 31
+            },
+            "groupings": {
+              "arc": "lab-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "Death Row Prisoners Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 32,
+              "to": 34
+            },
+            "groupings": {
+              "arc": "death-row-prisoners-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 26,
+            "title": "Order"
+          },
+          {
+            "n": 27,
+            "title": "Sakamoto's vs. The Lab"
+          },
+          {
+            "n": 28,
+            "title": "Top-Notch"
+          },
+          {
+            "n": 29,
+            "title": "All Aboard"
+          },
+          {
+            "n": 30,
+            "title": "Quiet on the Train"
+          },
+          {
+            "n": 31,
+            "title": "See?"
+          },
+          {
+            "n": 32,
+            "title": "Bathhouse Mode"
+          },
+          {
+            "n": 33,
+            "title": "Surprise"
+          },
+          {
+            "n": 34,
+            "title": "Wutang"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v005",
+        "label": "Volume 5",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-01-04",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 35–43."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Death Row Prisoners Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 35,
+              "to": 43
+            },
+            "groupings": {
+              "arc": "death-row-prisoners-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 35,
+            "title": "Wutang, Part 2"
+          },
+          {
+            "n": 36,
+            "title": "Wutang, Part 3"
+          },
+          {
+            "n": 37,
+            "title": "Death Row Prisoner"
+          },
+          {
+            "n": 38,
+            "title": "No Brakes"
+          },
+          {
+            "n": 39,
+            "title": "Encounter"
+          },
+          {
+            "n": 40,
+            "title": "Overload"
+          },
+          {
+            "n": 41,
+            "title": "How to Live"
+          },
+          {
+            "n": 42,
+            "title": "Just Desserts"
+          },
+          {
+            "n": 43,
+            "title": "I Love You"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v006",
+        "label": "Volume 6",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-03-04",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 44–52."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Death Row Prisoners Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 44,
+              "to": 52
+            },
+            "groupings": {
+              "arc": "death-row-prisoners-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 44,
+            "title": "Every Which Way"
+          },
+          {
+            "n": 45,
+            "title": "Strong Assault"
+          },
+          {
+            "n": 46,
+            "title": "Bad Luck"
+          },
+          {
+            "n": 47,
+            "title": "Going Up"
+          },
+          {
+            "n": 48,
+            "title": "The Heart Thread"
+          },
+          {
+            "n": 49,
+            "title": "Round and Round the Tower"
+          },
+          {
+            "n": 50,
+            "title": "Bicycle"
+          },
+          {
+            "n": 51,
+            "title": "Parade"
+          },
+          {
+            "n": 52,
+            "title": "Slice Slice Dance"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v007",
+        "label": "Volume 7",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-06-03",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 53–61."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Death Row Prisoners Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 53,
+              "to": 54
+            },
+            "groupings": {
+              "arc": "death-row-prisoners-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "JCC Transfer Exams Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 55,
+              "to": 61
+            },
+            "groupings": {
+              "arc": "jcc-transfer-exams-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 53,
+            "title": "No Way"
+          },
+          {
+            "n": 54,
+            "title": "I Got This"
+          },
+          {
+            "n": 55,
+            "title": "Break"
+          },
+          {
+            "n": 56,
+            "title": "JCC"
+          },
+          {
+            "n": 57,
+            "title": "Have a Nice Flight"
+          },
+          {
+            "n": 58,
+            "title": "Newbies"
+          },
+          {
+            "n": 59,
+            "title": "Cut"
+          },
+          {
+            "n": 60,
+            "title": "Kanaguri"
+          },
+          {
+            "n": 61,
+            "title": "Pretty Decent"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v008",
+        "label": "Volume 8",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-08-04",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 62–70."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JCC Transfer Exams Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 62,
+              "to": 70
+            },
+            "groupings": {
+              "arc": "jcc-transfer-exams-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 62,
+            "title": "Exam, Stage Three"
+          },
+          {
+            "n": 63,
+            "title": "Survival"
+          },
+          {
+            "n": 64,
+            "title": "Path"
+          },
+          {
+            "n": 65,
+            "title": "Mutual Fans"
+          },
+          {
+            "n": 66,
+            "title": "Lag"
+          },
+          {
+            "n": 67,
+            "title": "Remote Work"
+          },
+          {
+            "n": 68,
+            "title": "Fwollow Me"
+          },
+          {
+            "n": 69,
+            "title": "Kaji"
+          },
+          {
+            "n": 70,
+            "title": "Sounds vs. Gaku"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v009",
+        "label": "Volume 9",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-11-04",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 71–79."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JCC Transfer Exams Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 71,
+              "to": 72
+            },
+            "groupings": {
+              "arc": "jcc-transfer-exams-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "JCC Infiltration Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 73,
+              "to": 79
+            },
+            "groupings": {
+              "arc": "jcc-infiltration-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 71,
+            "title": "Hard Mode"
+          },
+          {
+            "n": 72,
+            "title": "So Long"
+          },
+          {
+            "n": 73,
+            "title": "Killer Lotto Scratch"
+          },
+          {
+            "n": 74,
+            "title": "Undercover"
+          },
+          {
+            "n": 75,
+            "title": "Damn Telepath"
+          },
+          {
+            "n": 76,
+            "title": "Each One's Mission"
+          },
+          {
+            "n": 77,
+            "title": "K-I-L-L-I-N-G"
+          },
+          {
+            "n": 78,
+            "title": "Banished"
+          },
+          {
+            "n": 79,
+            "title": "Invisible Intent to Kill"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v010",
+        "label": "Volume 10",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-02-03",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 80–88."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JCC Infiltration Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 80,
+              "to": 88
+            },
+            "groupings": {
+              "arc": "jcc-infiltration-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 80,
+            "title": "Reunion"
+          },
+          {
+            "n": 81,
+            "title": "Test"
+          },
+          {
+            "n": 82,
+            "title": "Aikido Love"
+          },
+          {
+            "n": 83,
+            "title": "Genius Style"
+          },
+          {
+            "n": 84,
+            "title": "What a Nice Smell"
+          },
+          {
+            "n": 85,
+            "title": "Nightmare"
+          },
+          {
+            "n": 86,
+            "title": "Third-Rate Style"
+          },
+          {
+            "n": 87,
+            "title": "Database"
+          },
+          {
+            "n": 88,
+            "title": "Clap"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v011",
+        "label": "Volume 11",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-04-04",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 89–97."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JCC Infiltration Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 89,
+              "to": 97
+            },
+            "groupings": {
+              "arc": "jcc-infiltration-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 89,
+            "title": "Sensei"
+          },
+          {
+            "n": 90,
+            "title": "Sensei, Part 2"
+          },
+          {
+            "n": 91,
+            "title": "Kanaguri Vs. Sakamoto"
+          },
+          {
+            "n": 92,
+            "title": "Deal"
+          },
+          {
+            "n": 93,
+            "title": "Rapport"
+          },
+          {
+            "n": 94,
+            "title": "Twisted"
+          },
+          {
+            "n": 95,
+            "title": "Amane"
+          },
+          {
+            "n": 96,
+            "title": "Healthy"
+          },
+          {
+            "n": 97,
+            "title": "One Blow"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v012",
+        "label": "Volume 12",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-06-02",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 98–106."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JCC Infiltration Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 98,
+              "to": 104
+            },
+            "groupings": {
+              "arc": "jcc-infiltration-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "Taro Sakamoto's Past Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 105,
+              "to": 106
+            },
+            "groupings": {
+              "arc": "taro-sakamotos-past-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 98,
+            "title": "Tora Tora"
+          },
+          {
+            "n": 99,
+            "title": "That Day"
+          },
+          {
+            "n": 100,
+            "title": "Lightning Strikes"
+          },
+          {
+            "n": 101,
+            "title": "Secret Maneuvers"
+          },
+          {
+            "n": 102,
+            "title": "Final Curtain"
+          },
+          {
+            "n": 103,
+            "title": "Roll Film"
+          },
+          {
+            "n": 104,
+            "title": "Strange Feeling"
+          },
+          {
+            "n": 105,
+            "title": "Each One's Goal"
+          },
+          {
+            "n": 106,
+            "title": "Reason"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v013",
+        "label": "Volume 13",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-09-04",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 107–115."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Taro Sakamoto's Past Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 107,
+              "to": 115
+            },
+            "groupings": {
+              "arc": "taro-sakamotos-past-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 107,
+            "title": "Reminiscence"
+          },
+          {
+            "n": 108,
+            "title": "Assassin Department Store"
+          },
+          {
+            "n": 109,
+            "title": "Kindaka"
+          },
+          {
+            "n": 110,
+            "title": "Mission"
+          },
+          {
+            "n": 111,
+            "title": "Bodyguard Assignment"
+          },
+          {
+            "n": 112,
+            "title": "Mini Mission"
+          },
+          {
+            "n": 113,
+            "title": "Car Chase"
+          },
+          {
+            "n": 114,
+            "title": "Each One's Task"
+          },
+          {
+            "n": 115,
+            "title": "The Good-Deed Collector"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v014",
+        "label": "Volume 14",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 140,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-11-02",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 116–124."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Taro Sakamoto's Past Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 116,
+              "to": 120
+            },
+            "groupings": {
+              "arc": "taro-sakamotos-past-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "Bangkok Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 121,
+              "to": 124
+            },
+            "groupings": {
+              "arc": "bangkok-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc: the wiki says \"the only unofficially named arcs are the Bangkok Arc and New JAA Arc\"."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 116,
+            "title": "Friends"
+          },
+          {
+            "n": 117,
+            "title": "Kill Without Moving"
+          },
+          {
+            "n": 118,
+            "title": "Strength"
+          },
+          {
+            "n": 119,
+            "title": "Goodbye"
+          },
+          {
+            "n": 120,
+            "title": "Final"
+          },
+          {
+            "n": 121,
+            "title": "Bizarre Data"
+          },
+          {
+            "n": 122,
+            "title": "Bad Feeling"
+          },
+          {
+            "n": 123,
+            "title": "One Shot"
+          },
+          {
+            "n": 124,
+            "title": "Kumanomi"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v015",
+        "label": "Volume 15",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 150,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-01-04",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 125–133."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Bangkok Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 125,
+              "to": 130
+            },
+            "groupings": {
+              "arc": "bangkok-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc: the wiki says \"the only unofficially named arcs are the Bangkok Arc and New JAA Arc\"."
+          },
+          {
+            "label": "Assassin Exhibition of the Century Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 131,
+              "to": 133
+            },
+            "groupings": {
+              "arc": "assassin-exhibition-of-the-century-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 125,
+            "title": "My Turn"
+          },
+          {
+            "n": 126,
+            "title": "I'll Kill You Later"
+          },
+          {
+            "n": 127,
+            "title": "See Ya"
+          },
+          {
+            "n": 128,
+            "title": "Convergence"
+          },
+          {
+            "n": 129,
+            "title": "Reunion"
+          },
+          {
+            "n": 130,
+            "title": "Reunion, Part 2"
+          },
+          {
+            "n": 131,
+            "title": "Deal"
+          },
+          {
+            "n": 132,
+            "title": "The Assassin Exhibition of the Century"
+          },
+          {
+            "n": 133,
+            "title": "Bait"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v016",
+        "label": "Volume 16",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 160,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-04-04",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 134–142."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Assassin Exhibition of the Century Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 134,
+              "to": 142
+            },
+            "groupings": {
+              "arc": "assassin-exhibition-of-the-century-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 134,
+            "title": "The End"
+          },
+          {
+            "n": 135,
+            "title": "Kamihate"
+          },
+          {
+            "n": 136,
+            "title": "Kamihate, Part 2"
+          },
+          {
+            "n": 137,
+            "title": "Trust"
+          },
+          {
+            "n": 138,
+            "title": "Delivery"
+          },
+          {
+            "n": 139,
+            "title": "Nothing Like It"
+          },
+          {
+            "n": 140,
+            "title": "Each One's Goal"
+          },
+          {
+            "n": 141,
+            "title": "Encounter"
+          },
+          {
+            "n": 142,
+            "title": "X's Goal"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v017",
+        "label": "Volume 17",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 170,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-06-04",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 143–151."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Assassin Exhibition of the Century Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 143,
+              "to": 151
+            },
+            "groupings": {
+              "arc": "assassin-exhibition-of-the-century-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 143,
+            "title": "Entry"
+          },
+          {
+            "n": 144,
+            "title": "Kaiju"
+          },
+          {
+            "n": 145,
+            "title": "Crackle"
+          },
+          {
+            "n": 146,
+            "title": "Ghost"
+          },
+          {
+            "n": 147,
+            "title": "Uproar"
+          },
+          {
+            "n": 148,
+            "title": "Fan Activities"
+          },
+          {
+            "n": 149,
+            "title": "Protrusion"
+          },
+          {
+            "n": 150,
+            "title": "Bullies"
+          },
+          {
+            "n": 151,
+            "title": "Nagumo vs. Gaku"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v018",
+        "label": "Volume 18",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 180,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-08-02",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 152–161."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Assassin Exhibition of the Century Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 152,
+              "to": 161
+            },
+            "groupings": {
+              "arc": "assassin-exhibition-of-the-century-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 152,
+            "title": "Speedrun"
+          },
+          {
+            "n": 153,
+            "title": "What It Takes to Kill"
+          },
+          {
+            "n": 154,
+            "title": "Maniacs"
+          },
+          {
+            "n": 155,
+            "title": "Melee"
+          },
+          {
+            "n": 156,
+            "title": "Sportsman"
+          },
+          {
+            "n": 157,
+            "title": "Sportsmanship"
+          },
+          {
+            "n": 158,
+            "title": "Super Sumo"
+          },
+          {
+            "n": 159,
+            "title": "The Final Attack"
+          },
+          {
+            "n": 160,
+            "title": "Like My Master"
+          },
+          {
+            "n": 161,
+            "title": "Shark"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v019",
+        "label": "Volume 19",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 190,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-11-01",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 162–170."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Assassin Exhibition of the Century Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 162,
+              "to": 168
+            },
+            "groupings": {
+              "arc": "assassin-exhibition-of-the-century-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "JAA Jail Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 169,
+              "to": 170
+            },
+            "groupings": {
+              "arc": "jaa-jail-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 162,
+            "title": "Familiar Faces"
+          },
+          {
+            "n": 163,
+            "title": "Misfortune"
+          },
+          {
+            "n": 164,
+            "title": "Takamura"
+          },
+          {
+            "n": 165,
+            "title": "Accessibility"
+          },
+          {
+            "n": 166,
+            "title": "False Madman"
+          },
+          {
+            "n": 167,
+            "title": "Peering Into the Abyss"
+          },
+          {
+            "n": 168,
+            "title": "Museum Closed"
+          },
+          {
+            "n": 169,
+            "title": "A New Mission"
+          },
+          {
+            "n": 170,
+            "title": "Cake"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v020",
+        "label": "Volume 20",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 200,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-01-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 171–180."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JAA Jail Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 171,
+              "to": 180
+            },
+            "groupings": {
+              "arc": "jaa-jail-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 171,
+            "title": "Belonging"
+          },
+          {
+            "n": 172,
+            "title": "Mirage"
+          },
+          {
+            "n": 173,
+            "title": "Escape"
+          },
+          {
+            "n": 174,
+            "title": "A Certain Skilled Assassin"
+          },
+          {
+            "n": 175,
+            "title": "Karma"
+          },
+          {
+            "n": 176,
+            "title": "Awaken"
+          },
+          {
+            "n": 177,
+            "title": "Kindaka"
+          },
+          {
+            "n": 178,
+            "title": "Means and End"
+          },
+          {
+            "n": 179,
+            "title": "Torres"
+          },
+          {
+            "n": 180,
+            "title": "I Know Someone"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v021",
+        "label": "Volume 21",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 210,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-03-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 181–190."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JAA Jail Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 181,
+              "to": 190
+            },
+            "groupings": {
+              "arc": "jaa-jail-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 181,
+            "title": "Welcome Party"
+          },
+          {
+            "n": 182,
+            "title": "A Peaceful Day"
+          },
+          {
+            "n": 183,
+            "title": "Jo Shackles"
+          },
+          {
+            "n": 184,
+            "title": "Told Ya"
+          },
+          {
+            "n": 185,
+            "title": "Hunter"
+          },
+          {
+            "n": 186,
+            "title": "Today's Fortune"
+          },
+          {
+            "n": 187,
+            "title": "Take A Chance"
+          },
+          {
+            "n": 188,
+            "title": "Here and Now"
+          },
+          {
+            "n": 189,
+            "title": "Great Misfortune"
+          },
+          {
+            "n": 190,
+            "title": "One in 10¯⁴⁰⁰⁰⁰"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v022",
+        "label": "Volume 22",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 220,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-06-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 191–199."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JAA Jail Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 191,
+              "to": 199
+            },
+            "groupings": {
+              "arc": "jaa-jail-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 191,
+            "title": "Out of Luck"
+          },
+          {
+            "n": 192,
+            "title": "True Feelings"
+          },
+          {
+            "n": 193,
+            "title": "Tenkyu vs. Shin"
+          },
+          {
+            "n": 194,
+            "title": "Tachypsychia"
+          },
+          {
+            "n": 195,
+            "title": "I Know"
+          },
+          {
+            "n": 196,
+            "title": "First Encounter"
+          },
+          {
+            "n": 197,
+            "title": "Seat Belt"
+          },
+          {
+            "n": 198,
+            "title": "Useful"
+          },
+          {
+            "n": 199,
+            "title": "Ikari"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v023",
+        "label": "Volume 23",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 230,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-08-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 200–208."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "JAA Jail Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 200,
+              "to": 207
+            },
+            "groupings": {
+              "arc": "jaa-jail-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": ""
+          },
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 208,
+              "to": 208
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 200,
+            "title": "Bubbles"
+          },
+          {
+            "n": 201,
+            "title": "What Took You?"
+          },
+          {
+            "n": 202,
+            "title": "Last Chance"
+          },
+          {
+            "n": 203,
+            "title": "Recovery"
+          },
+          {
+            "n": 204,
+            "title": "Revolution and Succession"
+          },
+          {
+            "n": 205,
+            "title": "A Three-Stage Revolution"
+          },
+          {
+            "n": 206,
+            "title": "Forbidden Zone"
+          },
+          {
+            "n": 207,
+            "title": "The New JAA"
+          },
+          {
+            "n": 208,
+            "title": "Domino Effect"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v024",
+        "label": "Volume 24",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 240,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-10-03",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 209–217."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 209,
+              "to": 217
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 209,
+            "title": "An Ideal World"
+          },
+          {
+            "n": 210,
+            "title": "Hostility and Hostility"
+          },
+          {
+            "n": 211,
+            "title": "Electric Shock Hazard"
+          },
+          {
+            "n": 212,
+            "title": "Shin's Mission"
+          },
+          {
+            "n": 213,
+            "title": "Resistance"
+          },
+          {
+            "n": 214,
+            "title": "Lost Child"
+          },
+          {
+            "n": 215,
+            "title": "Sea of Corpses"
+          },
+          {
+            "n": 216,
+            "title": "Tunnel"
+          },
+          {
+            "n": 217,
+            "title": "It Starts With Me"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v025",
+        "label": "Volume 25",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 250,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-12-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 218–226."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 218,
+              "to": 226
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 218,
+            "title": "Stop Acting Cool"
+          },
+          {
+            "n": 219,
+            "title": "Fake"
+          },
+          {
+            "n": 220,
+            "title": "I Won't Let You Die!"
+          },
+          {
+            "n": 221,
+            "title": "Protect"
+          },
+          {
+            "n": 222,
+            "title": "The Battle Begins"
+          },
+          {
+            "n": 223,
+            "title": "Conceited"
+          },
+          {
+            "n": 224,
+            "title": "Security Escort"
+          },
+          {
+            "n": 225,
+            "title": "Protecting What Matters"
+          },
+          {
+            "n": 226,
+            "title": "More than Friends, Less than Assassins"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v026",
+        "label": "Volume 26",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 260,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-03-04",
+          "end_date": null,
+          "year": 2026,
+          "note": "Japanese release (Shueisha). Chapters 227–235."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 227,
+              "to": 235
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 227,
+            "title": "Determined"
+          },
+          {
+            "n": 228,
+            "title": "Lu"
+          },
+          {
+            "n": 229,
+            "title": "New Record"
+          },
+          {
+            "n": 230,
+            "title": "Genius Sharpshooter"
+          },
+          {
+            "n": 231,
+            "title": "Expedition"
+          },
+          {
+            "n": 232,
+            "title": "Worry Wins"
+          },
+          {
+            "n": 233,
+            "title": "It Is What It Is"
+          },
+          {
+            "n": 234,
+            "title": "Room 307"
+          },
+          {
+            "n": 235,
+            "title": "Big Brother"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v027",
+        "label": "Volume 27",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 270,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-05-01",
+          "end_date": null,
+          "year": 2026,
+          "note": "Japanese release (Shueisha). Chapters 236–245."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 236,
+              "to": 245
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 236,
+            "title": "Car Wash"
+          },
+          {
+            "n": 237,
+            "title": "Diabolical Enemy"
+          },
+          {
+            "n": 238,
+            "title": "Revenge"
+          },
+          {
+            "n": 239,
+            "title": "Tinderbox"
+          },
+          {
+            "n": 240,
+            "title": "Pride"
+          },
+          {
+            "n": 241,
+            "title": "Generous Serving"
+          },
+          {
+            "n": 242,
+            "title": "A Young Girl's Memory"
+          },
+          {
+            "n": 243,
+            "title": "The First Time…"
+          },
+          {
+            "n": 244,
+            "title": "Commercial Break"
+          },
+          {
+            "n": 245,
+            "title": "Evolution"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v028",
+        "label": "Volume 28",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 280,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-08-04",
+          "end_date": null,
+          "year": 2026,
+          "note": "Japanese release (Shueisha). Chapters 246–255."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 246,
+              "to": 255
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 246,
+            "title": "Shishiba Said"
+          },
+          {
+            "n": 247,
+            "title": "On Me"
+          },
+          {
+            "n": 248,
+            "title": "Alike"
+          },
+          {
+            "n": 249,
+            "title": "Overclock"
+          },
+          {
+            "n": 250,
+            "title": "Splut Splut"
+          },
+          {
+            "n": 251,
+            "title": "Freedom"
+          },
+          {
+            "n": 252,
+            "title": "Reason"
+          },
+          {
+            "n": 253,
+            "title": "God of Thunder"
+          },
+          {
+            "n": 254,
+            "title": "Showdown"
+          },
+          {
+            "n": 255,
+            "title": "Just A Little Bit Now"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-v029",
+        "label": "Volume 29",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 290,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-11-04",
+          "end_date": null,
+          "year": 2026,
+          "note": "Japanese release (Shueisha). Chapters 256–264."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 256,
+              "to": 264
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 256,
+            "title": "Seconds"
+          },
+          {
+            "n": 257,
+            "title": "Genius"
+          },
+          {
+            "n": 258,
+            "title": "Sonic Boom"
+          },
+          {
+            "n": 259,
+            "title": "Band Man"
+          },
+          {
+            "n": 260,
+            "title": "♪"
+          },
+          {
+            "n": 261,
+            "title": "Wild Card"
+          },
+          {
+            "n": 262,
+            "title": "Extreme Rock"
+          },
+          {
+            "n": 263,
+            "title": "Awakening"
+          },
+          {
+            "n": 264,
+            "title": "The Ultimate Ideal"
+          }
+        ]
+      },
+      {
+        "id": "sakamoto-days-manga-uncollected",
+        "label": "Chapters 265–284 (not yet in a volume)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "present day (no year given)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 300,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-06",
+          "end_date": "2026-11",
+          "year": 2026,
+          "note": "Wikipedia (List of Sakamoto Days chapters): \"These chapters have yet to be published in a tankōbon volume. They were originally serialized in Japanese in issues of Shueisha's magazine Weekly Shōnen Jump\" and \"As of November 4, 2026, 29 volumes have been released\"; Wikipedia (Sakamoto Days) infobox: \"| last = November 24, 2026\". Wikipedia gives no date for chapter 265, so the first month is from the Sakamoto Days Wiki: Chapter 265 \"|date=June 28, 2026 |issue=31, 2026\" (https://sakamoto-days.fandom.com/wiki/Chapter_265?oldid=16202); Chapter 284 \"|date=November 23, 2026 |issue=52, 2026\" (https://sakamoto-days.fandom.com/wiki/Chapter_284?oldid=16456; Wikipedia says November 24)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "New JAA Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 265,
+              "to": 284
+            },
+            "groupings": {
+              "arc": "new-jaa-arc"
+            },
+            "filler": false,
+            "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+            "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 265,
+            "title": "Atari's Reading"
+          },
+          {
+            "n": 266,
+            "title": "No Limit"
+          },
+          {
+            "n": 267,
+            "title": "The Third Store"
+          },
+          {
+            "n": 268,
+            "title": "Prisoner of the Past"
+          },
+          {
+            "n": 269,
+            "title": "Inner Beast"
+          },
+          {
+            "n": 270,
+            "title": "Prime"
+          },
+          {
+            "n": 271,
+            "title": "Melting Pot of Slaughter"
+          },
+          {
+            "n": 272,
+            "title": "The Ultimate Assassin"
+          },
+          {
+            "n": 273,
+            "title": "Wish"
+          },
+          {
+            "n": 274,
+            "title": "Multiple Choices"
+          },
+          {
+            "n": 275,
+            "title": "Baton"
+          },
+          {
+            "n": 276,
+            "title": "Since You're Here"
+          },
+          {
+            "n": 277,
+            "title": "Whatever It Takes"
+          },
+          {
+            "n": 278,
+            "title": "Next-Level"
+          },
+          {
+            "n": 279,
+            "title": "Action!"
+          },
+          {
+            "n": 280,
+            "title": "Cinematic Violence"
+          },
+          {
+            "n": 281,
+            "title": "The Strongest Papa"
+          },
+          {
+            "n": 282,
+            "title": "Always Together"
+          },
+          {
+            "n": 283,
+            "title": "A New Normal"
+          },
+          {
+            "n": 284,
+            "title": "See You Tomorrow"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "sakamoto-days-live-action-film",
+    "title": "Sakamoto Days (live-action film)",
+    "sort_title": null,
+    "type": "film",
+    "universe": "sakamoto-days",
+    "continuity": "sd-live-action",
+    "studio_brand": "credeus",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Sakamoto Days",
+      "wikidata": "Q105087026",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Sakamoto_Days",
+      "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+    ],
+    "notes": "No standalone Wikipedia article (\"Sakamoto Days (film)\" does not exist); cited from the Live-action film section of the manga article. Written and directed by Yūichi Fukuda, starring Ren Meguro.",
+    "units": [
+      {
+        "id": "sakamoto-days-live-action-film",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "no year given",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-04-29",
+          "end_date": null,
+          "year": 2026,
+          "note": "Wikipedia: | type = live film … | released = April 29, 2026 … It premiered in Japan on April 29, 2026. … The film is set to premiere worldwide on Amazon Prime Video on October 30, 2026."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sakamoto_Days",
+          "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "sakamoto-days-manga",
+        "kind": "adapts",
+        "note": ""
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

@@ -155,3 +155,11 @@
 - [x] Library of Ohara map embedded with credit (R-78)
 - [ ] More island maps of our own need a licence (ask the Library of Ohara, or find free ones)
 - [ ] Volumes + events for other manga (Naruto, Dragon Ball has no manga units yet)
+- [ ] Wave 11 universes (user: "all are good", 2026-11-29). Research on Sonnet/Haiku. Queued after wave 1 (animation, HTTYD/KFP/Frozen/BTTF/MIB, horror x5, Sopranos/Wire/Dexter/SPN/X-Files, sitcoms, adult animation, FMA/Death Note/CSM, Frieren/Mob/Eva, RE/Silent Hill/Dead Space, Elder Scrolls/ME/DA):
+  - films: top-gun, bad-boys, lethal-weapon, rush-hour, taken · the-transporter, kingsman, oceans, national-treasure, jumanji, night-at-the-museum · the-purge, a-quiet-place, hellraiser, underworld, pacific-rim, cloverfield · robocop, twilight, the-maze-runner, karate-kid (+Cobra Kai)
+  - Indian: pushpa, hera-pheri, munna-bhai, dabangg, fukrey · race, welcome, dhamaal, kantara, jailer
+  - TV: lost, prison-break, 24, fargo, true-detective · peaky-blinders, black-mirror, succession, ozark, narcos · vikings, the-last-kingdom, dark, money-heist, squid-game · buffyverse, fringe, firefly, the-100, heroes · gravity-falls, adventure-time, ben-10, scooby-doo
+  - anime: code-geass, steins-gate · fate · re-zero, sword-art-online, haikyu, blue-lock · black-clover, fairy-tail, tokyo-ghoul, vinland-saga, berserk · cowboy-bebop, ghost-in-the-shell, sailor-moon · detective-conan, yu-gi-oh, digimon
+  - webtoons: ptj-universe (Lookism…), kang-full-universe (Moving…), carnby-kim (Sweet Home/Bastard) · return-of-the-mount-hua-sect, eleceed, noblesse, the-god-of-high-school, weak-hero · wind-breaker, nano-machine, unordinary, lore-olympus, all-of-us-are-dead, kingdom
+  - games: red-dead-redemption, half-life, bioshock, borderlands · mortal-kombat, street-fighter, devil-may-cry, like-a-dragon · kingdom-hearts, persona, metroid, far-cry · tomb-raider, souls, gears-of-war, destiny · warcraft, starcraft, diablo · sonic, super-mario
+  - additions: Marvel's Spider-Man (Insomniac) games into marvel

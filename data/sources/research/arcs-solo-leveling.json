@@ -1,0 +1,946 @@
+{
+  "universe": "solo-leveling",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "d-rank-dungeon-arc",
+          "label": "D-Rank Dungeon Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "reawakening-arc",
+          "label": "Reawakening Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "instant-dungeon-arc",
+          "label": "Instant Dungeon Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "dungeon-and-lizards-arc",
+          "label": "Dungeon & Lizards Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "dungeon-and-prisoners-arc",
+          "label": "Dungeon & Prisoners Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "yoo-jinho-raid-party-arc",
+          "label": "Yoo Jinho Raid Party Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "job-change-arc",
+          "label": "Job Change Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "red-gate-arc",
+          "label": "Red Gate Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "demon-castle-arc",
+          "label": "Demon Castle Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "retesting-rank-arc",
+          "label": "Retesting Rank Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "hunters-guild-gate-arc",
+          "label": "Hunters Guild Gate Arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "return-to-demon-castle-arc",
+          "label": "Return to Demon Castle Arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "jeju-island-arc",
+          "label": "Jeju Island Arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "recruitment-arc",
+          "label": "Recruitment Arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "ahjin-guild-arc",
+          "label": "Ahjin Guild Arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "double-dungeon-arc",
+          "label": "Double Dungeon Arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "japan-crisis-arc",
+          "label": "Japan Crisis Arc",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "international-guild-conference-arc",
+          "label": "International Guild Conference Arc",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "monarchs-war-arc",
+          "label": "Monarchs War Arc",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "final-battle-arc",
+          "label": "Final Battle Arc",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "epilogue",
+          "label": "Epilogue",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "academy-arc",
+          "label": "Academy Arc",
+          "order": 22,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "sl-novel": [
+      "arc"
+    ],
+    "sl-webtoon": [
+      "arc"
+    ],
+    "sl-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "solo-leveling-anime-s1": [
+      {
+        "label": "D-Rank Dungeon Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "d-rank-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "Episode 3 also contains the Reawakening Arc, which has no episode of its own."
+      },
+      {
+        "label": "Instant Dungeon Arc",
+        "range": {
+          "kind": "episode",
+          "from": 4,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "instant-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists episode 3 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Dungeon & Lizards Arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "dungeon-and-lizards-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Dungeon & Prisoners Arc",
+        "range": {
+          "kind": "episode",
+          "from": 7,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "dungeon-and-prisoners-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Yoo Jinho Raid Party Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "yoo-jinho-raid-party-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Job Change Arc",
+        "range": {
+          "kind": "episode",
+          "from": 11,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "job-change-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      }
+    ],
+    "solo-leveling-anime-s2": [
+      {
+        "label": "Red Gate Arc",
+        "range": {
+          "kind": "episode",
+          "from": 13,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "red-gate-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Demon Castle Arc",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "demon-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Retesting Rank Arc",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "retesting-rank-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Hunters Guild Gate Arc",
+        "range": {
+          "kind": "episode",
+          "from": 17,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "hunters-guild-gate-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists episode 16 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Return to Demon Castle Arc",
+        "range": {
+          "kind": "episode",
+          "from": 19,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "return-to-demon-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists episode 18 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Jeju Island Arc",
+        "range": {
+          "kind": "episode",
+          "from": 22,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "jeju-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists episode 21 under the previous arc; it is counted there. Episode 25 also contains the Recruitment Arc, which has no episode of its own."
+      }
+    ],
+    "solo-leveling-webtoon-s1": [
+      {
+        "label": "D-Rank Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "d-rank-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Reawakening Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 11,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "reawakening-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Instant Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "instant-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Dungeon & Lizards Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 18,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "dungeon-and-lizards-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Dungeon & Prisoners Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 25,
+          "to": 34
+        },
+        "groupings": {
+          "arc": "dungeon-and-prisoners-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Yoo Jinho Raid Party Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 35,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "yoo-jinho-raid-party-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Job Change Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "job-change-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Red Gate Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "red-gate-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Demon Castle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 56,
+          "to": 61
+        },
+        "groupings": {
+          "arc": "demon-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Retesting Rank Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 62,
+          "to": 64
+        },
+        "groupings": {
+          "arc": "retesting-rank-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists chapter 61 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Hunters Guild Gate Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 65,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "hunters-guild-gate-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Return to Demon Castle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 76,
+          "to": 89
+        },
+        "groupings": {
+          "arc": "return-to-demon-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Jeju Island Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 90,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "jeju-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Recruitment Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 108,
+          "to": 110
+        },
+        "groupings": {
+          "arc": "recruitment-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      }
+    ],
+    "solo-leveling-webtoon-s2": [
+      {
+        "label": "Ahjin Guild Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 111,
+          "to": 122
+        },
+        "groupings": {
+          "arc": "ahjin-guild-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Double Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 123,
+          "to": 131
+        },
+        "groupings": {
+          "arc": "double-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Japan Crisis Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 132,
+          "to": 139
+        },
+        "groupings": {
+          "arc": "japan-crisis-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "International Guild Conference Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 140,
+          "to": 149
+        },
+        "groupings": {
+          "arc": "international-guild-conference-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Monarchs War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 150,
+          "to": 166
+        },
+        "groupings": {
+          "arc": "monarchs-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Final Battle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 167,
+          "to": 177
+        },
+        "groupings": {
+          "arc": "final-battle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Epilogue",
+        "range": {
+          "kind": "chapter",
+          "from": 178,
+          "to": 179
+        },
+        "groupings": {
+          "arc": "epilogue"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      }
+    ],
+    "solo-leveling-webtoon-side": [
+      {
+        "label": "Academy Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 180,
+          "to": 200
+        },
+        "groupings": {
+          "arc": "academy-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      }
+    ],
+    "solo-leveling-novel": [
+      {
+        "label": "D-Rank Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "d-rank-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Reawakening Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 8,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "reawakening-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Instant Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "instant-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Dungeon & Lizards Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 17,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "dungeon-and-lizards-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Dungeon & Prisoners Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 25,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "dungeon-and-prisoners-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Yoo Jinho Raid Party Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "yoo-jinho-raid-party-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Job Change Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "job-change-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Red Gate Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 56,
+          "to": 64
+        },
+        "groupings": {
+          "arc": "red-gate-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Demon Castle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 65,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "demon-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Retesting Rank Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 76,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "retesting-rank-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists chapter 75 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Hunters Guild Gate Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 80,
+          "to": 92
+        },
+        "groupings": {
+          "arc": "hunters-guild-gate-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Return to Demon Castle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 93,
+          "to": 110
+        },
+        "groupings": {
+          "arc": "return-to-demon-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Jeju Island Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 111,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "jeju-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Recruitment Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 128,
+          "to": 135
+        },
+        "groupings": {
+          "arc": "recruitment-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists chapter 127 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Ahjin Guild Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 136,
+          "to": 150
+        },
+        "groupings": {
+          "arc": "ahjin-guild-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Double Dungeon Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 151,
+          "to": 164
+        },
+        "groupings": {
+          "arc": "double-dungeon-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": "The wiki also lists chapter 150 under the previous arc; it is counted there."
+      },
+      {
+        "label": "Japan Crisis Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 165,
+          "to": 182
+        },
+        "groupings": {
+          "arc": "japan-crisis-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "International Guild Conference Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 183,
+          "to": 199
+        },
+        "groupings": {
+          "arc": "international-guild-conference-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Monarchs War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 200,
+          "to": 224
+        },
+        "groupings": {
+          "arc": "monarchs-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Final Battle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 225,
+          "to": 243
+        },
+        "groupings": {
+          "arc": "final-battle-arc"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      },
+      {
+        "label": "Epilogue",
+        "range": {
+          "kind": "chapter",
+          "from": 244,
+          "to": 270
+        },
+        "groupings": {
+          "arc": "epilogue"
+        },
+        "filler": false,
+        "source_url": "https://sololeveling.fandom.com/wiki/Story_Arcs?oldid=44340",
+        "note": ""
+      }
+    ]
+  },
+  "not_found": {
+    "solo-leveling-ragnarok-novel / solo-leveling-ragnarok-webtoon": "The Solo Leveling Wiki's Story Arcs (Ragnarok) table is misaligned (webtoon and novel columns swap between rows, e.g. a webtoon arc 48-55 after one at 45-56, many TBA), so no Ragnarok arcs are given.",
+    "solo-leveling-webtoon-s1 chapter 0": "The prologue (chapter 0) belongs to no arc.",
+    "anime arcs Reawakening Arc / Recruitment Arc": "The wiki lists the Reawakening Arc only in episode 3 and the Recruitment Arc only in episode 25, both shared with a neighbouring arc, so they have no anime segment of their own (named in the notes).",
+    "parent scheme": "The Solo Leveling Wiki has no saga/part grouping above arcs."
+  },
+  "summary": "Solo Leveling arcs from the Solo Leveling Wiki's Story Arcs table, which gives anime episodes, webtoon chapters and novel chapters per arc (22 arcs; the Academy Arc is the webtoon side story only). Where the wiki lists a boundary chapter or episode under two arcs (webtoon ch. 61; novel ch. 75, 127, 150; anime ep. 3, 16, 18, 21, 25), it is given to the earlier arc and the later arc starts one later; arcs left with no episode of their own (Reawakening, Recruitment in the anime) are named in a note. Webtoon segments use the webtoon's continuous chapter numbers (0-200) on the season units. No Ragnarok arcs: the wiki table is too inconsistent."
+}

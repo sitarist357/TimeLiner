@@ -1,0 +1,146 @@
+[
+  {
+    "id": "twaf-novel-revised",
+    "title": "The World After the Fall (revised edition)",
+    "sort_title": "World After the Fall (revised edition)",
+    "type": "novel",
+    "universe": "the-world-after-the-fall",
+    "continuity": "twaf-novel-revised",
+    "studio_brand": "sing-shong",
+    "label": null,
+    "platform_or_network": "munpia",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The World After the Fall",
+      "wikidata": "Q130218813",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_World_After_the_Fall",
+      "https://en.wikipedia.org/w/index.php?title=The_World_After_the_Fall&oldid=1368867135"
+    ],
+    "notes": "Wikipedia's infobox (pub_date February 2, 2022 – present; publisher Noi Company) describes this revised edition: its \"Official novel website in Munpia\" link is novel 303365, the \"[개정판]\" (revised edition) page.",
+    "units": [
+      {
+        "id": "twaf-novel-revised",
+        "label": "Web novel (revised edition, 266 chapters)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Whole story",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Retelling of the same story as the first edition; no year given.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-02-07",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia: [Munpia, accessed 2026-11-29] [개정판] 멸망 이후의 세계 … 총 266화. 완결. … \"datePublished\":\"2022-02-07T10:00:00\" [Wikipedia] It was serialized in Munpia's digital comic and fiction platform Naver beginning on February 2, 2022."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_World_After_the_Fall",
+          "https://en.wikipedia.org/w/index.php?title=The_World_After_the_Fall&oldid=1368867135"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "twaf-webtoon",
+    "title": "The World After the Fall",
+    "sort_title": "World After the Fall",
+    "type": "comic",
+    "universe": "the-world-after-the-fall",
+    "continuity": "twaf-webtoon",
+    "studio_brand": "redice-studio",
+    "label": null,
+    "platform_or_network": "naver-webtoon",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The World After the Fall",
+      "wikidata": "Q130218813",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_World_After_the_Fall",
+      "https://en.wikipedia.org/w/index.php?title=The_World_After_the_Fall&oldid=1368867135"
+    ],
+    "notes": "Naver credits 언데드딸기 (Undead Ttalgi), 언데드감자 (Undead Gamja) and 싱숑. Fan wiki: \"adapted by S-Cynan, and the artist in charge of the illustrations is Undead Gamja. It is being produced by Redice studio\". Wikipedia's infobox website link (titleId=769209) points to a different Naver title; the correct id 789979 is in its references. An aeni (Korean TV anime) by Studio EEK has been announced (Wikipedia, \"When?\" tag) with no date, so it is not included.",
+    "units": [
+      {
+        "id": "twaf-webtoon",
+        "label": "Webtoon",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 261,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Whole story",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No year given; adapts the revised edition.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-02-07",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia: [Wikipedia] A webtoon adaptation launched in Webtoon on February 7, 2022. [Naver Webtoon episode list, accessed 2026-11-29] 1 프롤로그 22.02.07 … 251 제 250 화 26.11.23 … 261 제 260 화 (63일 후 무료)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_World_After_the_Fall",
+          "https://en.wikipedia.org/w/index.php?title=The_World_After_the_Fall&oldid=1368867135"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "twaf-novel-revised",
+        "kind": "adapts",
+        "note": "serialized alongside the revised edition (both February 2022)"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

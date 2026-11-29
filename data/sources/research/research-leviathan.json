@@ -1,0 +1,81 @@
+{
+ "leviathan": {
+  "continuities": [
+   {
+    "id": "leviathan-webtoon",
+    "name": "Leviathan (webtoon)",
+    "description": "Lee Gyuntak and Noh Miyoung's post-apocalyptic webtoon 심해수 (Leviathan).",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "2018년 | 이경탁/노미영 | 심해수 | 투믹스",
+    "source": [
+     "https://ko.wikipedia.org/w/index.php?title=SF_%EC%96%B4%EC%9B%8C%EB%93%9C&oldid=42890300",
+     "https://comic.naver.com/webtoon/list?titleId=824204"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "leviathan-webtoon",
+    "title": "Leviathan",
+    "type": "comic",
+    "wiki_article": null,
+    "continuity": "leviathan-webtoon",
+    "studio_or_developer": "Lee Gyuntak (story) / Noh Miyoung (art)",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "toomics"
+    ],
+    "units": [
+     {
+      "key": "webtoon",
+      "label": "Webtoon",
+      "episodes": 115,
+      "release_date": "2024-05-15",
+      "release_end": "2025-08-06",
+      "release_quote": "Naver Webtoon episode list: no. 1 \"1화 어항속의 물고기\" 2024-05-15 (nos. 1-51 all dated 2024-05-15) … no. 109 \"109화 수평선 아래\" 2025-06-25 … no. 115 \"외전6 HOME\" 2025-08-06; no. 116 \"후기 (Q&A)\" 2025-08-13",
+      "release_source": "https://comic.naver.com/webtoon/list?titleId=824204",
+      "release_note": "Naver Webtoon (no revisions), accessed 2026-11-29. 109 main chapters plus side stories 외전1-외전6 (nos. 110-115, 2025-07-02 to 2025-08-06) and an afterword Q&A (no. 116, not counted). The first 51 chapters were all posted on 2024-05-15, which shows they had been published before: the series first ran on Toomics (Korean Wikipedia, SF 어워드: \"2018년 | 이경탁/노미영 | 심해수 | 투믹스\"). No source fetched gives the Toomics start date, so the Naver dates are used.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After 70 years of rain",
+       "confidence": "inferred",
+       "quote": "지구에 다가온 얼음 유성이 달과 충돌하면서 시작된 끝없는 장마. 70년간 내린 비는 끝내 지구를 수몰시켰다.",
+       "source": "https://comic.naver.com/webtoon/list?titleId=824204",
+       "precision": "relative",
+       "note": "No calendar year: the Naver synopsis sets it after an endless rainy season (\"70년간 내린 비는 끝내 지구를 수몰시켰다\") but gives no year."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Korean title 심해수 (lit. \"deep-sea beasts\"); Naver credits 이경탁 (writer) and 노미영 (artist). Originally a monthly Toomics series (SF Award 2018 winner on Korean Wikipedia; also a 2018 오늘의 우리만화 winner, https://ko.wikipedia.org/w/index.php?title=%EC%98%A4%EB%8A%98%EC%9D%98_%EC%9A%B0%EB%A6%AC%EB%A7%8C%ED%99%94%EC%83%81&oldid=39612421). The Naver run (2024-2025) completes the story with chapters 52-109 and six side stories. A French WEBTOON edition (title_no 7320, 2025) exists; it is not a separate work and is not included. No English or Korean Wikipedia article; Namu Wiki blocked the fetch.",
+    "revid": 42890300,
+    "wiki_url": "https://ko.wikipedia.org/w/index.php?title=SF_%EC%96%B4%EC%9B%8C%EB%93%9C&oldid=42890300"
+   }
+  ]
+ },
+ "_ranks": {
+  "leviathan": [
+   "leviathan-webtoon:webtoon"
+  ]
+ },
+ "_meta": {
+  "leviathan": {
+   "name": "Leviathan",
+   "short_name": "Leviathan",
+   "description": "Lee Gyuntak and Noh Miyoung's post-apocalyptic webtoon (심해수): after seventy years of rain drown the Earth, survivors live on the sea among mutated sea creatures called leviathans.",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#0E5A73",
+    "#0A1A2A"
+   ],
+   "default_continuity": "leviathan-webtoon",
+   "why_continuities": "One title, one continuity. The Toomics run and the Naver run are the same work (Naver re-posted the earlier chapters on 2024-05-15 and continued it), so they are one unit.",
+   "summary": "Picked 심해수 / Leviathan by Lee Gyuntak and Noh Miyoung (Naver titleId 824204). It started on Toomics (by 2018, start date not found) and moved to Naver Webtoon in 2024, finishing in 2025 with six side stories. One unit dated by the Naver list; no seasons on the platform. No adaptations found."
+  }
+ }
+}

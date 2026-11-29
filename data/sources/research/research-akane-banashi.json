@@ -1,0 +1,159 @@
+{
+ "akane-banashi": {
+  "continuities": [
+   {
+    "id": "akane-banashi-manga",
+    "name": "Akane-banashi (manga)",
+    "description": "Yuki Suenaga and Takamasa Moue's ongoing rakugo manga in Weekly Shōnen Jump. No calendar years: ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "Akane-banashi has been serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump since February 2022",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088"
+    ]
+   },
+   {
+    "id": "akane-banashi-anime",
+    "name": "Akane-banashi (anime)",
+    "description": "The Zexcs TV anime (season 1 in 2026, season 2 from January 2027). Ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "An anime television series adaptation produced by Zexcs aired from April to June 2026. A second season is set to premiere in January 2027.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "akane-banashi-manga",
+    "title": "Akane-banashi",
+    "type": "comic",
+    "wiki_article": "Akane-banashi",
+    "continuity": "akane-banashi-manga",
+    "studio_or_developer": "Shueisha",
+    "publisher": "Shueisha",
+    "platform": "print-magazine-serial",
+    "platforms": [
+     "Weekly Shōnen Jump"
+    ],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga",
+      "release_date": "2022-02-14",
+      "release_end": null,
+      "release_quote": "Akane-banashi began serialization in Shueisha's shōnen manga magazine Weekly Shōnen Jump on February 14, 2022. … As of October 2, 2026, 24 volumes have been released.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Present-day Tokyo rakugo world",
+       "confidence": "inferred",
+       "quote": "But when she was in elementary school, her father and all the other applicants were expelled from the Arakawa School … Six years later, Akane … sets out to become a shin'uchi of the Arakawa School",
+       "source": "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088",
+       "precision": "relative",
+       "note": "No source gives a calendar year; only relative time (\"six years later\"). Ongoing (chapter 231 on November 23, 2026 per the Akane Banashi Wiki)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Written by Yuki Suenaga, illustrated by Takamasa Moue; rakugo supervised by Kikuhiko Hayashiya. English: Viz Media (digital from launch, print from August 8, 2023). Ongoing.",
+    "revid": 1387370088,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088"
+   },
+   {
+    "id": "akane-banashi-anime",
+    "title": "Akane-banashi",
+    "type": "animated-series",
+    "wiki_article": "Akane-banashi",
+    "continuity": "akane-banashi-anime",
+    "studio_or_developer": "Zexcs",
+    "publisher": null,
+    "platform": "tv-asahi",
+    "platforms": [
+     "tv-asahi",
+     "netflix"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 12,
+      "release_date": "2026-04-04",
+      "release_end": "2026-06-20",
+      "release_quote": "The series aired from April 4 to June 20, 2026, on the IMAnimation programming block on TV Asahi and its affiliates. (Infobox: episodes = 12; episode list 1–12, April 4 – June 20, 2026.)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088",
+      "note": "The world premiere of episode 1 was at the Japan Society, New York, on April 1, 2026; the release date uses the TV Asahi broadcast.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Intro Arc to Karaku Cup Arc",
+       "confidence": "inferred",
+       "quote": "Akane Banashi Wiki, Story Arcs: Intro Arc (episodes 1–3), Kyoji Mentor Arc (episodes 3–5), Karaku Cup Arc (episodes 6–12).",
+       "source": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+       "precision": "relative",
+       "note": "No calendar years in any source; order follows the anime."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": null,
+      "release_date": "2027-01-09",
+      "release_end": null,
+      "release_quote": "A second season was announced after the first season finale, and is set to premiere on January 9, 2027, on the same programming block.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 1 (Zenza Training Arc onward)",
+       "confidence": "inferred",
+       "quote": "Akane Banashi Wiki, Story Arcs: Zenza Training Arc, 'Number of Episodes 1+'.",
+       "source": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+       "precision": "relative",
+       "note": "Upcoming; episode count not announced. Continues from season 1."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "akane-banashi-manga",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Directed by Ayumu Watanabe; series composition Michihiro Tsuchiya. Streams on Netflix worldwide and on YouTube in the Americas; English dub on Netflix from May 17, 2026.",
+    "revid": 1387370088,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Akane-banashi&oldid=1387370088"
+   }
+  ]
+ },
+ "_ranks": {
+  "akane-banashi": [
+   "akane-banashi-anime:s1",
+   "akane-banashi-anime:s2",
+   "akane-banashi-manga:manga"
+  ]
+ },
+ "_meta": {
+  "akane-banashi": {
+   "name": "Akane-banashi",
+   "short_name": "Akane-banashi",
+   "description": "Yuki Suenaga and Takamasa Moue's manga about Akane Osaki's climb through the ranks of rakugo storytelling to vindicate her expelled father, and its TV anime.",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#E0457B",
+    "#2B2A4C"
+   ],
+   "default_continuity": "akane-banashi-manga",
+   "why_continuities": "Manga and anime are separate continuities (project rule: anime and manga are never merged). No source gives calendar years (the setting is present-day Japan with only relative time, \"Six years later\"), so both are ordered only."
+  }
+ }
+}

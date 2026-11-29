@@ -1,0 +1,5755 @@
+{
+  "universe": "jojo",
+  "schemes": [
+    {
+      "id": "part",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "phantom-blood",
+          "label": "Part 1: Phantom Blood",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "battle-tendency",
+          "label": "Part 2: Battle Tendency",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "stardust-crusaders",
+          "label": "Part 3: Stardust Crusaders",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "diamond-is-unbreakable",
+          "label": "Part 4: Diamond Is Unbreakable",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "golden-wind",
+          "label": "Part 5: Golden Wind",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "stone-ocean",
+          "label": "Part 6: Stone Ocean",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "steel-ball-run",
+          "label": "Part 7: Steel Ball Run",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "jojolion",
+          "label": "Part 8: JoJolion",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "the-jojolands",
+          "label": "Part 9: The JoJoLands",
+          "order": 9,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "part",
+      "values": [
+        {
+          "id": "dio-brando-the-invader-arc",
+          "label": "Dio Brando the Invader",
+          "order": 1,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "a-letter-from-the-past-arc",
+          "label": "A Letter from the Past",
+          "order": 2,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "the-stone-mask-arc",
+          "label": "The Stone Mask",
+          "order": 3,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "youth-with-dio-arc",
+          "label": "Youth with Dio",
+          "order": 4,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "jack-the-ripper-and-zeppeli-the-strange-arc",
+          "label": "Jack the Ripper and Zeppeli the Strange",
+          "order": 5,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "ripple-overdrive-arc",
+          "label": "Ripple Overdrive",
+          "order": 6,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "tarkus-and-the-dark-knight-bruford-arc",
+          "label": "Tarkus and the Dark Knight Bruford",
+          "order": 7,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "pluck-for-tomorrow-and-the-successor-arc",
+          "label": "Pluck for Tomorrow and the Successor",
+          "order": 8,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "the-three-from-a-faraway-land-arc",
+          "label": "The Three from a Faraway Land",
+          "order": 9,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "fire-and-ice-jonathan-and-dio-arc",
+          "label": "Fire and Ice, Jonathan and Dio",
+          "order": 10,
+          "parent": "phantom-blood"
+        },
+        {
+          "id": "joseph-joestar-of-new-york-arc",
+          "label": "Joseph Joestar of New York",
+          "order": 11,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "straizo-vs-joseph-arc",
+          "label": "Straizo vs. Joseph",
+          "order": 12,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "the-pillar-man-santana-arc",
+          "label": "The Pillar Man, Santana",
+          "order": 13,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "ultimate-warriors-from-ancient-times-arc",
+          "label": "Ultimate Warriors from Ancient Times",
+          "order": 14,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "ripple-teacher-lisa-lisa-arc",
+          "label": "Ripple Teacher Lisa Lisa",
+          "order": 15,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "flame-mode-esidisi-arc",
+          "label": "Flame Mode Esidisi",
+          "order": 16,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "the-remains-lurk-arc",
+          "label": "The Remains Lurk",
+          "order": 17,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "stroheims-unit-strikes-back-arc",
+          "label": "Stroheim's Unit Strikes Back",
+          "order": 18,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "light-mode-kars-arc",
+          "label": "Light Mode Kars",
+          "order": 19,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "caesar-a-lonely-youth-arc",
+          "label": "Caesar: A Lonely Youth",
+          "order": 20,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "the-wind-the-chariot-and-wamuu-arc",
+          "label": "The Wind, the Chariot, and Wamuu",
+          "order": 21,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "the-bond-that-binds-lisa-lisa-and-jojo-arc",
+          "label": "The Bond That Binds Lisa Lisa and JoJo",
+          "order": 22,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "jojo-the-final-ripple-arc",
+          "label": "JoJo: The Final Ripple",
+          "order": 23,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "kars-the-superbeing-is-born-arc",
+          "label": "Kars the Superbeing is Born",
+          "order": 24,
+          "parent": "battle-tendency"
+        },
+        {
+          "id": "jotaro-kujo-arc",
+          "label": "Jotaro Kujo",
+          "order": 25,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "noriaki-kakyoin-arc",
+          "label": "Noriaki Kakyoin",
+          "order": 26,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "tower-of-gray-arc",
+          "label": "Tower of Gray",
+          "order": 27,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "silver-chariot-arc",
+          "label": "Silver Chariot",
+          "order": 28,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "dark-blue-moon-arc",
+          "label": "Dark Blue Moon",
+          "order": 29,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "strength-arc",
+          "label": "Strength",
+          "order": 30,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "devil-arc",
+          "label": "Devil",
+          "order": 31,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "yellow-temperance-arc",
+          "label": "Yellow Temperance",
+          "order": 32,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "emperor-and-hanged-man-arc",
+          "label": "Emperor and Hanged Man",
+          "order": 33,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "empress-arc",
+          "label": "Empress",
+          "order": 34,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "wheel-of-fortune-arc",
+          "label": "Wheel of Fortune",
+          "order": 35,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "justice-arc",
+          "label": "Justice",
+          "order": 36,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "lovers-arc",
+          "label": "Lovers",
+          "order": 37,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "sun-arc",
+          "label": "Sun",
+          "order": 38,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "death-thirteen-arc",
+          "label": "Death Thirteen",
+          "order": 39,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "judgement-arc",
+          "label": "Judgement",
+          "order": 40,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "high-priestess-arc",
+          "label": "High Priestess",
+          "order": 41,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "the-fool-iggy-and-geb-ndoul-arc",
+          "label": "\"The Fool\" Iggy and \"Geb\" N'Doul",
+          "order": 42,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "khnum-oingo-and-tohth-boingo-arc",
+          "label": "\"Khnum\" Oingo and \"Tohth\" Boingo",
+          "order": 43,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "anubis-arc",
+          "label": "Anubis",
+          "order": 44,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "bastet-mariah-arc",
+          "label": "\"Bastet\" Mariah",
+          "order": 45,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "sethan-alessi-arc",
+          "label": "\"Sethan\" Alessi",
+          "order": 46,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "darby-the-gambler-arc",
+          "label": "D'Arby the Gambler",
+          "order": 47,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "hol-horse-and-boingo-arc",
+          "label": "Hol Horse and Boingo",
+          "order": 48,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "the-gatekeeper-of-hell-pet-shop-arc",
+          "label": "The Gatekeeper of Hell, Pet Shop",
+          "order": 49,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "darby-the-player-arc",
+          "label": "D'Arby the Player",
+          "order": 50,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "the-miasma-of-the-void-vanilla-ice-arc",
+          "label": "The Miasma of the Void, Vanilla Ice",
+          "order": 51,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "dios-world-arc",
+          "label": "DIO's World",
+          "order": 52,
+          "parent": "stardust-crusaders"
+        },
+        {
+          "id": "jotaro-kujo-meets-josuke-higashikata-arc",
+          "label": "Jotaro Kujo! Meets Josuke Higashikata",
+          "order": 53,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "josuke-higashikata-meets-angelo-arc",
+          "label": "Josuke Higashikata! Meets Angelo",
+          "order": 54,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "the-nijimura-brothers-arc",
+          "label": "The Nijimura Brothers",
+          "order": 55,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "koichi-hirose-echoes-arc",
+          "label": "Koichi Hirose (Echoes)",
+          "order": 56,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "toshikazu-hazamada-surface-arc",
+          "label": "Toshikazu Hazamada (Surface)",
+          "order": 57,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "yukako-yamagishi-falls-in-love-arc",
+          "label": "Yukako Yamagishi Falls in Love",
+          "order": 58,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "lets-go-eat-some-italian-food-arc",
+          "label": "Let's Go Eat Some Italian Food",
+          "order": 59,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "red-hot-chili-pepper-arc",
+          "label": "Red Hot Chili Pepper",
+          "order": 60,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "we-picked-up-something-crazy-arc",
+          "label": "We Picked Up Something Crazy!",
+          "order": 61,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "lets-go-to-the-manga-artists-house-arc",
+          "label": "Let's Go to the Manga Artist's House",
+          "order": 62,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "lets-go-hunting-arc",
+          "label": "Let's Go Hunting!",
+          "order": 63,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "rohan-kishibes-adventure-arc",
+          "label": "Rohan Kishibe's Adventure",
+          "order": 64,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "shigechis-harvest-arc",
+          "label": "Shigechi's Harvest",
+          "order": 65,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "yoshikage-kira-just-wants-to-live-quietly-arc",
+          "label": "Yoshikage Kira Just Wants to Live Quietly",
+          "order": 66,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "yukako-yamagishi-dreams-of-cinderella-arc",
+          "label": "Yukako Yamagishi Dreams of Cinderella",
+          "order": 67,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "sheer-heart-attack-arc",
+          "label": "Sheer Heart Attack",
+          "order": 68,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "atom-heart-father-arc",
+          "label": "Atom Heart Father",
+          "order": 69,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "yoshikage-kiras-new-situation-arc",
+          "label": "Yoshikage Kira's New Situation",
+          "order": 70,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "rock-paper-scissors-kid-is-coming-arc",
+          "label": "Rock-Paper-Scissors Kid is Coming!",
+          "order": 71,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "im-an-alien-arc",
+          "label": "I'm an Alien",
+          "order": 72,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "highway-star-arc",
+          "label": "Highway Star",
+          "order": 73,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "cats-love-yoshikage-kira-arc",
+          "label": "Cats Love Yoshikage Kira",
+          "order": 74,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "lets-live-on-a-transmission-tower-arc",
+          "label": "Let's Live on a Transmission Tower",
+          "order": 75,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "enigma-boy-arc",
+          "label": "Enigma Boy",
+          "order": 76,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "my-dad-is-not-my-dad-arc",
+          "label": "My Dad is Not My Dad",
+          "order": 77,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "cheap-trick-arc",
+          "label": "Cheap Trick",
+          "order": 78,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "another-one-bites-the-dust-arc",
+          "label": "Another One Bites the Dust",
+          "order": 79,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "crazy-diamond-is-unbreakable-arc",
+          "label": "Crazy Diamond is Unbreakable",
+          "order": 80,
+          "parent": "diamond-is-unbreakable"
+        },
+        {
+          "id": "gold-experience-arc",
+          "label": "Gold Experience",
+          "order": 81,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "bucciarati-is-coming-arc",
+          "label": "Bucciarati is Coming",
+          "order": 82,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "meet-the-gangster-behind-the-wall-arc",
+          "label": "Meet the Gangster Behind the Wall",
+          "order": 83,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "joining-the-gang-arc",
+          "label": "Joining the Gang",
+          "order": 84,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "the-mystery-of-soft-machine-arc",
+          "label": "The Mystery of Soft Machine",
+          "order": 85,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "moody-blues-strikes-back-arc",
+          "label": "Moody Blues Strikes Back",
+          "order": 86,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "sex-pistols-appears-arc",
+          "label": "Sex Pistols Appears",
+          "order": 87,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "narancias-aerosmith-arc",
+          "label": "Narancia's Aerosmith",
+          "order": 88,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "man-in-the-mirror-and-purple-haze-arc",
+          "label": "Man in the Mirror and Purple Haze",
+          "order": 89,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "express-train-to-florence-arc",
+          "label": "Express Train to Florence",
+          "order": 90,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "the-grateful-dead-arc",
+          "label": "The Grateful Dead",
+          "order": 91,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "baby-face-arc",
+          "label": "Baby Face",
+          "order": 92,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "white-album-arc",
+          "label": "White Album",
+          "order": 93,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "the-mystery-of-king-crimson-arc",
+          "label": "The Mystery of King Crimson",
+          "order": 94,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "clash-and-talking-head-arc",
+          "label": "Clash and Talking Head",
+          "order": 95,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "notorious-big-arc",
+          "label": "Notorious B.I.G",
+          "order": 96,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "spice-girl-arc",
+          "label": "Spice Girl",
+          "order": 97,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "my-name-is-doppio-arc",
+          "label": "My Name is Doppio",
+          "order": 98,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "king-crimson-vs-metallica-arc",
+          "label": "King Crimson vs. Metallica",
+          "order": 99,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "pronto-on-the-line-arc",
+          "label": "Pronto! On the Line",
+          "order": 100,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "green-day-and-oasis-arc",
+          "label": "\"Green Day\" and \"Oasis\"",
+          "order": 101,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "his-name-is-diavolo-arc",
+          "label": "His Name is Diavolo",
+          "order": 102,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "the-requiem-quietly-plays-arc",
+          "label": "The Requiem Quietly Plays",
+          "order": 103,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "diavolo-surfaces-arc",
+          "label": "Diavolo Surfaces",
+          "order": 104,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "gold-experience-requiem-arc",
+          "label": "Gold Experience Requiem",
+          "order": 105,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "sleeping-slaves-arc",
+          "label": "Sleeping Slaves",
+          "order": 106,
+          "parent": "golden-wind"
+        },
+        {
+          "id": "stone-ocean-arc",
+          "label": "Stone Ocean",
+          "order": 107,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "prisoner-fe40536-jolyne-cujoh-arc",
+          "label": "Prisoner FE40536: Jolyne Cujoh",
+          "order": 108,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "stone-free-arc",
+          "label": "Stone Free",
+          "order": 109,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "the-visitor-arc",
+          "label": "The Visitor",
+          "order": 110,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "ermess-stickers-arc",
+          "label": "Ermes's Stickers",
+          "order": 111,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "theres-six-of-us-arc",
+          "label": "There's Six of Us!",
+          "order": 112,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "foo-fighters-arc",
+          "label": "Foo Fighters",
+          "order": 113,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "debt-collector-marilyn-manson-arc",
+          "label": "Debt Collector Marilyn Manson",
+          "order": 114,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "operation-savage-garden-arc",
+          "label": "Operation Savage Garden",
+          "order": 115,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "torrential-downpour-warning-arc",
+          "label": "Torrential Downpour Warning",
+          "order": 116,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "kiss-of-love-and-revenge-arc",
+          "label": "Kiss of Love and Revenge",
+          "order": 117,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "the-secret-of-guard-westwood-arc",
+          "label": "The Secret of Guard Westwood",
+          "order": 118,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "enter-the-dragons-dream-arc",
+          "label": "Enter the Dragon's Dream",
+          "order": 119,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "birth-of-the-green-arc",
+          "label": "Birth of the \"Green\"",
+          "order": 120,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "yo-yo-ma-is-coming-arc",
+          "label": "Yo-Yo Ma is Coming!",
+          "order": 121,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "ff-the-witness-arc",
+          "label": "F.F. - The Witness",
+          "order": 122,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "awaken-arc",
+          "label": "Awaken",
+          "order": 123,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "whitesnake-the-pursuer-arc",
+          "label": "Whitesnake - The Pursuer",
+          "order": 124,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "jail-house-lock-arc",
+          "label": "Jail House Lock!",
+          "order": 125,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "bohemian-rhapsody-arc",
+          "label": "Bohemian Rhapsody",
+          "order": 126,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "sky-high-arc",
+          "label": "Sky High",
+          "order": 127,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "under-world-arc",
+          "label": "Under World",
+          "order": 128,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "heavy-weather-arc",
+          "label": "Heavy Weather",
+          "order": 129,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "gravity-of-the-new-moon-arc",
+          "label": "Gravity of the New Moon",
+          "order": 130,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "c-moon-arc",
+          "label": "C-MOON",
+          "order": 131,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "made-in-heaven-arc",
+          "label": "Made in Heaven",
+          "order": 132,
+          "parent": "stone-ocean"
+        },
+        {
+          "id": "san-diego-beach-arc",
+          "label": "San Diego Beach",
+          "order": 133,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "1st-stage-arc",
+          "label": "1st Stage",
+          "order": 134,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "across-the-arizona-desert-arc",
+          "label": "Across the Arizona Desert",
+          "order": 135,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-desert-born-outlaws-arc",
+          "label": "The Desert-Born Outlaws",
+          "order": 136,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-devils-palm-arc",
+          "label": "The Devil's Palm",
+          "order": 137,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "gyro-zeppelis-destiny-arc",
+          "label": "Gyro Zeppeli's Destiny",
+          "order": 138,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-terrorist-from-a-faraway-country-arc",
+          "label": "The Terrorist from a Faraway Country",
+          "order": 139,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "tusk-arc",
+          "label": "Tusk",
+          "order": 140,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "scary-monsters-arc",
+          "label": "Scary Monsters",
+          "order": 141,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-world-of-man-arc",
+          "label": "The World of Man",
+          "order": 142,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-green-tomb-arc",
+          "label": "The Green Tomb",
+          "order": 143,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "catch-the-rainbow-on-a-stormy-night-arc",
+          "label": "Catch the Rainbow (On a Stormy Night...)",
+          "order": 144,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "silent-way-arc",
+          "label": "Silent Way",
+          "order": 145,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-promised-land-sugar-mountain-arc",
+          "label": "The Promised Land: Sugar Mountain",
+          "order": 146,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "tubular-bells-arc",
+          "label": "Tubular Bells",
+          "order": 147,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "wrecking-ball-arc",
+          "label": "Wrecking Ball",
+          "order": 148,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "civil-war-arc",
+          "label": "Civil War",
+          "order": 149,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "both-sides-now-arc",
+          "label": "Both Sides Now",
+          "order": 150,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "chocolate-disco-arc",
+          "label": "Chocolate Disco",
+          "order": 151,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "d4c-arc",
+          "label": "D4C",
+          "order": 152,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "ticket-to-ride-arc",
+          "label": "Ticket to Ride",
+          "order": 153,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "ball-breaker-arc",
+          "label": "Ball Breaker",
+          "order": 154,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "break-my-heart-break-your-heart-arc",
+          "label": "Break My Heart, Break Your Heart",
+          "order": 155,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "high-voltage-arc",
+          "label": "High Voltage",
+          "order": 156,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "the-world-of-stars-and-stripes-arc",
+          "label": "The World of Stars and Stripes",
+          "order": 157,
+          "parent": "steel-ball-run"
+        },
+        {
+          "id": "soft-and-wet-arc",
+          "label": "Soft & Wet",
+          "order": 158,
+          "parent": "jojolion"
+        },
+        {
+          "id": "california-king-bed-arc",
+          "label": "California King Bed",
+          "order": 159,
+          "parent": "jojolion"
+        },
+        {
+          "id": "paisley-park-and-born-this-way-arc",
+          "label": "\"Paisley Park\" and \"Born This Way\"",
+          "order": 160,
+          "parent": "jojolion"
+        },
+        {
+          "id": "shakedown-road-arc",
+          "label": "\"Shakedown Road\"",
+          "order": 161,
+          "parent": "jojolion"
+        },
+        {
+          "id": "paper-moon-deception-arc",
+          "label": "Paper Moon Deception",
+          "order": 162,
+          "parent": "jojolion"
+        },
+        {
+          "id": "norisuke-higashikata-tsurugi-higashikata-and-yotsuyu-yagiyama-arc",
+          "label": "Norisuke Higashikata, Tsurugi Higashikata, and Yotsuyu Yagiyama",
+          "order": 163,
+          "parent": "jojolion"
+        },
+        {
+          "id": "i-am-a-rock-arc",
+          "label": "\"I Am a Rock\"",
+          "order": 164,
+          "parent": "jojolion"
+        },
+        {
+          "id": "its-a-summer-vacation-everyday-arc",
+          "label": "It's a Summer Vacation Everyday",
+          "order": 165,
+          "parent": "jojolion"
+        },
+        {
+          "id": "doobie-wah-arc",
+          "label": "Doobie Wah",
+          "order": 166,
+          "parent": "jojolion"
+        },
+        {
+          "id": "love-love-deluxe-arc",
+          "label": "Love Love Deluxe",
+          "order": 167,
+          "parent": "jojolion"
+        },
+        {
+          "id": "hato-brought-her-boyfriend-home-arc",
+          "label": "Hato Brought Her Boyfriend Home",
+          "order": 168,
+          "parent": "jojolion"
+        },
+        {
+          "id": "vitamin-c-and-killer-queen-arc",
+          "label": "Vitamin C and Killer Queen",
+          "order": 169,
+          "parent": "jojolion"
+        },
+        {
+          "id": "walking-heart-arc",
+          "label": "Walking Heart",
+          "order": 170,
+          "parent": "jojolion"
+        },
+        {
+          "id": "milagroman-arc",
+          "label": "Milagroman",
+          "order": 171,
+          "parent": "jojolion"
+        },
+        {
+          "id": "dolomites-blue-lagoon-arc",
+          "label": "Dolomite's Blue Lagoon",
+          "order": 172,
+          "parent": "jojolion"
+        },
+        {
+          "id": "the-plant-appraiser-rai-mamezuku-31-arc",
+          "label": "The Plant Appraiser - Rai Mamezuku (31)",
+          "order": 173,
+          "parent": "jojolion"
+        },
+        {
+          "id": "urban-guerrilla-and-doremifasolati-do-arc",
+          "label": "Urban Guerrilla and Doremifasolati Do",
+          "order": 174,
+          "parent": "jojolion"
+        },
+        {
+          "id": "ozon-babys-pressure-arc",
+          "label": "Ozon Baby's Pressure",
+          "order": 175,
+          "parent": "jojolion"
+        },
+        {
+          "id": "doctor-wu-and-awaking-3-leaves-arc",
+          "label": "Doctor Wu and Awaking 3 Leaves",
+          "order": 176,
+          "parent": "jojolion"
+        },
+        {
+          "id": "the-wonder-of-you-arc",
+          "label": "The Wonder of You",
+          "order": 177,
+          "parent": "jojolion"
+        },
+        {
+          "id": "go-beyond-arc",
+          "label": "Go Beyond",
+          "order": 178,
+          "parent": "jojolion"
+        },
+        {
+          "id": "the-radio-gaga-incident-arc",
+          "label": "The Radio Gaga Incident",
+          "order": 179,
+          "parent": "jojolion"
+        },
+        {
+          "id": "the-villa-on-hawaii-island-arc",
+          "label": "The Villa on Hawaii Island",
+          "order": 180,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "hualalai-cat-size-arc",
+          "label": "Hualalai - Cat Size",
+          "order": 181,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "kailua-kona-flight-waiting-time-arc",
+          "label": "Kailua-Kona - Flight Waiting Time",
+          "order": 182,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "aim-for-that-fifty-billion-dollars-arc",
+          "label": "Aim for That Fifty Billion Dollars",
+          "order": 183,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "lulus-bags-groove-arc",
+          "label": "Lulu's Bags' Groove",
+          "order": 184,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "lulu-and-bobby-jean-arc",
+          "label": "Lulu and Bobby Jean",
+          "order": 185,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "200-balloons-and-lyin-eyes-arc",
+          "label": "200 Balloons and Lyin' Eyes",
+          "order": 186,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "those-who-lurk-in-the-gaps-arc",
+          "label": "Those Who Lurk in the Gaps",
+          "order": 187,
+          "parent": "the-jojolands"
+        },
+        {
+          "id": "point-blank-seal-arc",
+          "label": "Point Blank Seal",
+          "order": 188,
+          "parent": "the-jojolands"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "jojo-manga-original": [
+      "part",
+      "arc"
+    ],
+    "jojo-manga-sbr": [
+      "part",
+      "arc"
+    ],
+    "jojo-anime-original": [
+      "part",
+      "arc"
+    ],
+    "jojo-anime-sbr": [
+      "part",
+      "arc"
+    ]
+  },
+  "segments": {
+    "jojo-manga": [
+      {
+        "label": "Dio Brando the Invader",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "dio-brando-the-invader-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Dio_Brando_the_Invader_(Story_Arc)?oldid=1308943",
+        "note": ""
+      },
+      {
+        "label": "A Letter from the Past",
+        "range": {
+          "kind": "chapter",
+          "from": 6,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "a-letter-from-the-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/A_Letter_from_the_Past_(Story_Arc)?oldid=1308973",
+        "note": ""
+      },
+      {
+        "label": "The Stone Mask",
+        "range": {
+          "kind": "chapter",
+          "from": 8,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "the-stone-mask-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Stone_Mask_(Story_Arc)?oldid=1308989",
+        "note": ""
+      },
+      {
+        "label": "Youth with Dio",
+        "range": {
+          "kind": "chapter",
+          "from": 12,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "youth-with-dio-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Youth_with_Dio_(Story_Arc)?oldid=1335757",
+        "note": ""
+      },
+      {
+        "label": "Jack the Ripper and Zeppeli the Strange",
+        "range": {
+          "kind": "chapter",
+          "from": 18,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "jack-the-ripper-and-zeppeli-the-strange-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jack_the_Ripper_and_Zeppeli_the_Strange_(Story_Arc)?oldid=1308958",
+        "note": ""
+      },
+      {
+        "label": "Ripple Overdrive",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "ripple-overdrive-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ripple_Overdrive_(Story_Arc)?oldid=1309008",
+        "note": ""
+      },
+      {
+        "label": "Tarkus and the Dark Knight Bruford",
+        "range": {
+          "kind": "chapter",
+          "from": 26,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "tarkus-and-the-dark-knight-bruford-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tarkus_and_the_Dark_Knight_Bruford_(Story_Arc)?oldid=1309017",
+        "note": ""
+      },
+      {
+        "label": "Pluck for Tomorrow and the Successor",
+        "range": {
+          "kind": "chapter",
+          "from": 31,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "pluck-for-tomorrow-and-the-successor-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Pluck_for_Tomorrow_and_the_Successor_(Story_Arc)?oldid=1308984",
+        "note": ""
+      },
+      {
+        "label": "The Three from a Faraway Land",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "the-three-from-a-faraway-land-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Three_from_a_Faraway_Land_(Story_Arc)?oldid=1309001",
+        "note": ""
+      },
+      {
+        "label": "Fire and Ice, Jonathan and Dio",
+        "range": {
+          "kind": "chapter",
+          "from": 39,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "fire-and-ice-jonathan-and-dio-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Fire_and_Ice,_Jonathan_and_Dio_(Story_Arc)?oldid=1308995",
+        "note": ""
+      },
+      {
+        "label": "Joseph Joestar of New York",
+        "range": {
+          "kind": "chapter",
+          "from": 45,
+          "to": 47
+        },
+        "groupings": {
+          "arc": "joseph-joestar-of-new-york-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Joseph_Joestar_of_New_York_(Story_Arc)?oldid=1309048",
+        "note": ""
+      },
+      {
+        "label": "Straizo vs. Joseph",
+        "range": {
+          "kind": "chapter",
+          "from": 48,
+          "to": 52
+        },
+        "groupings": {
+          "arc": "straizo-vs-joseph-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Straizo_vs._Joseph_(Story_Arc)?oldid=1366942",
+        "note": ""
+      },
+      {
+        "label": "The Pillar Man, Santana",
+        "range": {
+          "kind": "chapter",
+          "from": 53,
+          "to": 62
+        },
+        "groupings": {
+          "arc": "the-pillar-man-santana-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Pillar_Man,_Santana_(Story_Arc)?oldid=1309006",
+        "note": ""
+      },
+      {
+        "label": "Ultimate Warriors from Ancient Times",
+        "range": {
+          "kind": "chapter",
+          "from": 63,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "ultimate-warriors-from-ancient-times-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ultimate_Warriors_from_Ancient_Times_(Story_Arc)?oldid=1308935",
+        "note": ""
+      },
+      {
+        "label": "Ripple Teacher Lisa Lisa",
+        "range": {
+          "kind": "chapter",
+          "from": 71,
+          "to": 76
+        },
+        "groupings": {
+          "arc": "ripple-teacher-lisa-lisa-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ripple_Teacher_Lisa_Lisa_(Story_Arc)?oldid=1309041",
+        "note": ""
+      },
+      {
+        "label": "Flame Mode Esidisi",
+        "range": {
+          "kind": "chapter",
+          "from": 77,
+          "to": 80
+        },
+        "groupings": {
+          "arc": "flame-mode-esidisi-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Flame_Mode_Esidisi_(Story_Arc)?oldid=1309035",
+        "note": ""
+      },
+      {
+        "label": "The Remains Lurk",
+        "range": {
+          "kind": "chapter",
+          "from": 81,
+          "to": 82
+        },
+        "groupings": {
+          "arc": "the-remains-lurk-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Remains_Lurk_(Story_Arc)?oldid=1308955",
+        "note": ""
+      },
+      {
+        "label": "Stroheim's Unit Strikes Back",
+        "range": {
+          "kind": "chapter",
+          "from": 83,
+          "to": 85
+        },
+        "groupings": {
+          "arc": "stroheims-unit-strikes-back-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Stroheim's_Unit_Strikes_Back_(Story_Arc)?oldid=1308976",
+        "note": ""
+      },
+      {
+        "label": "Light Mode Kars",
+        "range": {
+          "kind": "chapter",
+          "from": 86,
+          "to": 87
+        },
+        "groupings": {
+          "arc": "light-mode-kars-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Light_Mode_Kars_(Story_Arc)?oldid=1309028",
+        "note": ""
+      },
+      {
+        "label": "Caesar: A Lonely Youth",
+        "range": {
+          "kind": "chapter",
+          "from": 88,
+          "to": 93
+        },
+        "groupings": {
+          "arc": "caesar-a-lonely-youth-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Caesar:_A_Lonely_Youth_(Story_Arc)?oldid=1309020",
+        "note": ""
+      },
+      {
+        "label": "The Wind, the Chariot, and Wamuu",
+        "range": {
+          "kind": "chapter",
+          "from": 94,
+          "to": 104
+        },
+        "groupings": {
+          "arc": "the-wind-the-chariot-and-wamuu-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Wind,_the_Chariot,_and_Wamuu_(Story_Arc)?oldid=1309002",
+        "note": ""
+      },
+      {
+        "label": "The Bond That Binds Lisa Lisa and JoJo",
+        "range": {
+          "kind": "chapter",
+          "from": 105,
+          "to": 106
+        },
+        "groupings": {
+          "arc": "the-bond-that-binds-lisa-lisa-and-jojo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Bond_That_Binds_Lisa_Lisa_and_JoJo_(Story_Arc)?oldid=1340818",
+        "note": ""
+      },
+      {
+        "label": "JoJo: The Final Ripple",
+        "range": {
+          "kind": "chapter",
+          "from": 107,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "jojo-the-final-ripple-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/JoJo:_The_Final_Ripple_(Story_Arc)?oldid=1308924",
+        "note": ""
+      },
+      {
+        "label": "Kars the Superbeing is Born",
+        "range": {
+          "kind": "chapter",
+          "from": 109,
+          "to": 113
+        },
+        "groupings": {
+          "arc": "kars-the-superbeing-is-born-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Kars_the_Superbeing_is_Born_(Story_Arc)?oldid=1309037",
+        "note": ""
+      },
+      {
+        "label": "Jotaro Kujo",
+        "range": {
+          "kind": "chapter",
+          "from": 114,
+          "to": 117
+        },
+        "groupings": {
+          "arc": "jotaro-kujo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jotaro_Kujo_(Story_Arc)?oldid=1305801",
+        "note": ""
+      },
+      {
+        "label": "Noriaki Kakyoin",
+        "range": {
+          "kind": "chapter",
+          "from": 118,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "noriaki-kakyoin-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Noriaki_Kakyoin_(Story_Arc)?oldid=1306366",
+        "note": ""
+      },
+      {
+        "label": "Tower of Gray",
+        "range": {
+          "kind": "chapter",
+          "from": 122,
+          "to": 123
+        },
+        "groupings": {
+          "arc": "tower-of-gray-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tower_of_Gray_(Story_Arc)?oldid=1308996",
+        "note": ""
+      },
+      {
+        "label": "Silver Chariot",
+        "range": {
+          "kind": "chapter",
+          "from": 124,
+          "to": 126
+        },
+        "groupings": {
+          "arc": "silver-chariot-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Silver_Chariot_(Story_Arc)?oldid=1306634",
+        "note": ""
+      },
+      {
+        "label": "Dark Blue Moon",
+        "range": {
+          "kind": "chapter",
+          "from": 127,
+          "to": 129
+        },
+        "groupings": {
+          "arc": "dark-blue-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Dark_Blue_Moon_(Story_Arc)?oldid=1306032",
+        "note": ""
+      },
+      {
+        "label": "Strength",
+        "range": {
+          "kind": "chapter",
+          "from": 130,
+          "to": 132
+        },
+        "groupings": {
+          "arc": "strength-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Strength_(Story_Arc)?oldid=1306563",
+        "note": ""
+      },
+      {
+        "label": "Devil",
+        "range": {
+          "kind": "chapter",
+          "from": 133,
+          "to": 135
+        },
+        "groupings": {
+          "arc": "devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Devil_(Story_Arc)?oldid=1306215",
+        "note": ""
+      },
+      {
+        "label": "Yellow Temperance",
+        "range": {
+          "kind": "chapter",
+          "from": 136,
+          "to": 139
+        },
+        "groupings": {
+          "arc": "yellow-temperance-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yellow_Temperance_(Story_Arc)?oldid=1309040",
+        "note": ""
+      },
+      {
+        "label": "Emperor and Hanged Man",
+        "range": {
+          "kind": "chapter",
+          "from": 140,
+          "to": 145
+        },
+        "groupings": {
+          "arc": "emperor-and-hanged-man-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Emperor_and_Hanged_Man_(Story_Arc)?oldid=1305907",
+        "note": ""
+      },
+      {
+        "label": "Empress",
+        "range": {
+          "kind": "chapter",
+          "from": 146,
+          "to": 149
+        },
+        "groupings": {
+          "arc": "empress-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Empress_(Story_Arc)?oldid=1305912",
+        "note": ""
+      },
+      {
+        "label": "Wheel of Fortune",
+        "range": {
+          "kind": "chapter",
+          "from": 150,
+          "to": 153
+        },
+        "groupings": {
+          "arc": "wheel-of-fortune-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Wheel_of_Fortune_(Story_Arc)?oldid=1309014",
+        "note": ""
+      },
+      {
+        "label": "Justice",
+        "range": {
+          "kind": "chapter",
+          "from": 154,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "justice-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Justice_(Story_Arc)?oldid=1305502",
+        "note": ""
+      },
+      {
+        "label": "Lovers",
+        "range": {
+          "kind": "chapter",
+          "from": 160,
+          "to": 165
+        },
+        "groupings": {
+          "arc": "lovers-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Lovers_(Story_Arc)?oldid=1306258",
+        "note": ""
+      },
+      {
+        "label": "Sun",
+        "range": {
+          "kind": "chapter",
+          "from": 166,
+          "to": 167
+        },
+        "groupings": {
+          "arc": "sun-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sun_(Story_Arc)?oldid=1308954",
+        "note": ""
+      },
+      {
+        "label": "Death Thirteen",
+        "range": {
+          "kind": "chapter",
+          "from": 168,
+          "to": 173
+        },
+        "groupings": {
+          "arc": "death-thirteen-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Death_Thirteen_(Story_Arc)?oldid=1309019",
+        "note": ""
+      },
+      {
+        "label": "Judgement",
+        "range": {
+          "kind": "chapter",
+          "from": 174,
+          "to": 178
+        },
+        "groupings": {
+          "arc": "judgement-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Judgement_(Story_Arc)?oldid=1308962",
+        "note": ""
+      },
+      {
+        "label": "High Priestess",
+        "range": {
+          "kind": "chapter",
+          "from": 179,
+          "to": 182
+        },
+        "groupings": {
+          "arc": "high-priestess-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/High_Priestess_(Story_Arc)?oldid=1305635",
+        "note": ""
+      },
+      {
+        "label": "\"The Fool\" Iggy and \"Geb\" N'Doul",
+        "range": {
+          "kind": "chapter",
+          "from": 183,
+          "to": 188
+        },
+        "groupings": {
+          "arc": "the-fool-iggy-and-geb-ndoul-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"The_Fool\"_Iggy_and_\"Geb\"_N'Doul_(Story_Arc)?oldid=1305539",
+        "note": ""
+      },
+      {
+        "label": "\"Khnum\" Oingo and \"Tohth\" Boingo",
+        "range": {
+          "kind": "chapter",
+          "from": 189,
+          "to": 192
+        },
+        "groupings": {
+          "arc": "khnum-oingo-and-tohth-boingo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Khnum\"_Oingo_and_\"Tohth\"_Boingo_(Story_Arc)?oldid=1309018",
+        "note": ""
+      },
+      {
+        "label": "Anubis",
+        "range": {
+          "kind": "chapter",
+          "from": 193,
+          "to": 198
+        },
+        "groupings": {
+          "arc": "anubis-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Anubis_(Story_Arc)?oldid=1308998",
+        "note": ""
+      },
+      {
+        "label": "\"Bastet\" Mariah",
+        "range": {
+          "kind": "chapter",
+          "from": 199,
+          "to": 204
+        },
+        "groupings": {
+          "arc": "bastet-mariah-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Bastet\"_Mariah_(Story_Arc)?oldid=1309044",
+        "note": ""
+      },
+      {
+        "label": "\"Sethan\" Alessi",
+        "range": {
+          "kind": "chapter",
+          "from": 205,
+          "to": 210
+        },
+        "groupings": {
+          "arc": "sethan-alessi-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Sethan\"_Alessi_(Story_Arc)?oldid=1309043",
+        "note": ""
+      },
+      {
+        "label": "D'Arby the Gambler",
+        "range": {
+          "kind": "chapter",
+          "from": 211,
+          "to": 216
+        },
+        "groupings": {
+          "arc": "darby-the-gambler-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/D'Arby_the_Gambler_(Story_Arc)?oldid=1305656",
+        "note": ""
+      },
+      {
+        "label": "Hol Horse and Boingo",
+        "range": {
+          "kind": "chapter",
+          "from": 217,
+          "to": 221
+        },
+        "groupings": {
+          "arc": "hol-horse-and-boingo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Hol_Horse_and_Boingo_(Story_Arc)?oldid=1308937",
+        "note": ""
+      },
+      {
+        "label": "The Gatekeeper of Hell, Pet Shop",
+        "range": {
+          "kind": "chapter",
+          "from": 222,
+          "to": 226
+        },
+        "groupings": {
+          "arc": "the-gatekeeper-of-hell-pet-shop-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Gatekeeper_of_Hell,_Pet_Shop_(Story_Arc)?oldid=1308983",
+        "note": ""
+      },
+      {
+        "label": "D'Arby the Player",
+        "range": {
+          "kind": "chapter",
+          "from": 227,
+          "to": 237
+        },
+        "groupings": {
+          "arc": "darby-the-player-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/D'Arby_the_Player_(Story_Arc)?oldid=1306197",
+        "note": ""
+      },
+      {
+        "label": "The Miasma of the Void, Vanilla Ice",
+        "range": {
+          "kind": "chapter",
+          "from": 238,
+          "to": 246
+        },
+        "groupings": {
+          "arc": "the-miasma-of-the-void-vanilla-ice-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Miasma_of_the_Void,_Vanilla_Ice_(Story_Arc)?oldid=1306344",
+        "note": ""
+      },
+      {
+        "label": "DIO's World",
+        "range": {
+          "kind": "chapter",
+          "from": 247,
+          "to": 265
+        },
+        "groupings": {
+          "arc": "dios-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/DIO's_World_(Story_Arc)?oldid=1319641",
+        "note": ""
+      },
+      {
+        "label": "Jotaro Kujo! Meets Josuke Higashikata",
+        "range": {
+          "kind": "chapter",
+          "from": 266,
+          "to": 268
+        },
+        "groupings": {
+          "arc": "jotaro-kujo-meets-josuke-higashikata-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jotaro_Kujo!_Meets_Josuke_Higashikata_(Story_Arc)?oldid=1309012",
+        "note": ""
+      },
+      {
+        "label": "Josuke Higashikata! Meets Angelo",
+        "range": {
+          "kind": "chapter",
+          "from": 269,
+          "to": 273
+        },
+        "groupings": {
+          "arc": "josuke-higashikata-meets-angelo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Josuke_Higashikata!_Meets_Angelo_(Story_Arc)?oldid=1308938",
+        "note": ""
+      },
+      {
+        "label": "The Nijimura Brothers",
+        "range": {
+          "kind": "chapter",
+          "from": 274,
+          "to": 283
+        },
+        "groupings": {
+          "arc": "the-nijimura-brothers-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Nijimura_Brothers_(Story_Arc)?oldid=1308985",
+        "note": ""
+      },
+      {
+        "label": "Koichi Hirose (Echoes)",
+        "range": {
+          "kind": "chapter",
+          "from": 284,
+          "to": 288
+        },
+        "groupings": {
+          "arc": "koichi-hirose-echoes-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Koichi_Hirose_(Echoes)_(Story_Arc)?oldid=1309009",
+        "note": ""
+      },
+      {
+        "label": "Toshikazu Hazamada (Surface)",
+        "range": {
+          "kind": "chapter",
+          "from": 289,
+          "to": 293
+        },
+        "groupings": {
+          "arc": "toshikazu-hazamada-surface-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Toshikazu_Hazamada_(Surface)_(Story_Arc)?oldid=1308992",
+        "note": ""
+      },
+      {
+        "label": "Yukako Yamagishi Falls in Love",
+        "range": {
+          "kind": "chapter",
+          "from": 294,
+          "to": 302
+        },
+        "groupings": {
+          "arc": "yukako-yamagishi-falls-in-love-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yukako_Yamagishi_Falls_in_Love_(Story_Arc)?oldid=1309025",
+        "note": ""
+      },
+      {
+        "label": "Let's Go Eat Some Italian Food",
+        "range": {
+          "kind": "chapter",
+          "from": 303,
+          "to": 306
+        },
+        "groupings": {
+          "arc": "lets-go-eat-some-italian-food-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Go_Eat_Some_Italian_Food_(Story_Arc)?oldid=1308932",
+        "note": ""
+      },
+      {
+        "label": "Red Hot Chili Pepper",
+        "range": {
+          "kind": "chapter",
+          "from": 307,
+          "to": 314
+        },
+        "groupings": {
+          "arc": "red-hot-chili-pepper-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Red_Hot_Chili_Pepper_(Story_Arc)?oldid=1308939",
+        "note": ""
+      },
+      {
+        "label": "We Picked Up Something Crazy!",
+        "range": {
+          "kind": "chapter",
+          "from": 315,
+          "to": 317
+        },
+        "groupings": {
+          "arc": "we-picked-up-something-crazy-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/We_Picked_Up_Something_Crazy!_(Story_Arc)?oldid=1308952",
+        "note": ""
+      },
+      {
+        "label": "Let's Go to the Manga Artist's House",
+        "range": {
+          "kind": "chapter",
+          "from": 318,
+          "to": 324
+        },
+        "groupings": {
+          "arc": "lets-go-to-the-manga-artists-house-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Go_to_the_Manga_Artist's_House_(Story_Arc)?oldid=1309000",
+        "note": ""
+      },
+      {
+        "label": "Let's Go Hunting!",
+        "range": {
+          "kind": "chapter",
+          "from": 325,
+          "to": 329
+        },
+        "groupings": {
+          "arc": "lets-go-hunting-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Go_Hunting!_(Story_Arc)?oldid=1309007",
+        "note": ""
+      },
+      {
+        "label": "Rohan Kishibe's Adventure",
+        "range": {
+          "kind": "chapter",
+          "from": 330,
+          "to": 334
+        },
+        "groupings": {
+          "arc": "rohan-kishibes-adventure-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Rohan_Kishibe's_Adventure_(Story_Arc)?oldid=1308941",
+        "note": ""
+      },
+      {
+        "label": "Shigechi's Harvest",
+        "range": {
+          "kind": "chapter",
+          "from": 335,
+          "to": 341
+        },
+        "groupings": {
+          "arc": "shigechis-harvest-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Shigechi's_Harvest_(Story_Arc)?oldid=1308923",
+        "note": ""
+      },
+      {
+        "label": "Yoshikage Kira Just Wants to Live Quietly",
+        "range": {
+          "kind": "chapter",
+          "from": 342,
+          "to": 347
+        },
+        "groupings": {
+          "arc": "yoshikage-kira-just-wants-to-live-quietly-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yoshikage_Kira_Just_Wants_to_Live_Quietly_(Story_Arc)?oldid=1308951",
+        "note": ""
+      },
+      {
+        "label": "Yukako Yamagishi Dreams of Cinderella",
+        "range": {
+          "kind": "chapter",
+          "from": 348,
+          "to": 353
+        },
+        "groupings": {
+          "arc": "yukako-yamagishi-dreams-of-cinderella-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yukako_Yamagishi_Dreams_of_Cinderella_(Story_Arc)?oldid=1308977",
+        "note": ""
+      },
+      {
+        "label": "Sheer Heart Attack",
+        "range": {
+          "kind": "chapter",
+          "from": 354,
+          "to": 364
+        },
+        "groupings": {
+          "arc": "sheer-heart-attack-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sheer_Heart_Attack_(Story_Arc)?oldid=1308994",
+        "note": ""
+      },
+      {
+        "label": "Atom Heart Father",
+        "range": {
+          "kind": "chapter",
+          "from": 365,
+          "to": 369
+        },
+        "groupings": {
+          "arc": "atom-heart-father-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Atom_Heart_Father_(Story_Arc)?oldid=1308927",
+        "note": ""
+      },
+      {
+        "label": "Yoshikage Kira's New Situation",
+        "range": {
+          "kind": "chapter",
+          "from": 370,
+          "to": 370
+        },
+        "groupings": {
+          "arc": "yoshikage-kiras-new-situation-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yoshikage_Kira's_New_Situation_(Story_Arc)?oldid=1308959",
+        "note": "The JoJo Wiki splits this arc around another arc, so it has two segments."
+      },
+      {
+        "label": "Rock-Paper-Scissors Kid is Coming!",
+        "range": {
+          "kind": "chapter",
+          "from": 371,
+          "to": 376
+        },
+        "groupings": {
+          "arc": "rock-paper-scissors-kid-is-coming-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Rock-Paper-Scissors_Kid_is_Coming!_(Story_Arc)?oldid=1308947",
+        "note": ""
+      },
+      {
+        "label": "Yoshikage Kira's New Situation",
+        "range": {
+          "kind": "chapter",
+          "from": 377,
+          "to": 377
+        },
+        "groupings": {
+          "arc": "yoshikage-kiras-new-situation-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yoshikage_Kira's_New_Situation_(Story_Arc)?oldid=1308959",
+        "note": "The JoJo Wiki splits this arc around another arc, so it has two segments."
+      },
+      {
+        "label": "I'm an Alien",
+        "range": {
+          "kind": "chapter",
+          "from": 378,
+          "to": 383
+        },
+        "groupings": {
+          "arc": "im-an-alien-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/I'm_an_Alien_(Story_Arc)?oldid=1308931",
+        "note": ""
+      },
+      {
+        "label": "Highway Star",
+        "range": {
+          "kind": "chapter",
+          "from": 384,
+          "to": 391
+        },
+        "groupings": {
+          "arc": "highway-star-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Highway_Star_(Story_Arc)?oldid=1308971",
+        "note": ""
+      },
+      {
+        "label": "Cats Love Yoshikage Kira",
+        "range": {
+          "kind": "chapter",
+          "from": 392,
+          "to": 397
+        },
+        "groupings": {
+          "arc": "cats-love-yoshikage-kira-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Cats_Love_Yoshikage_Kira_(Story_Arc)?oldid=1308960",
+        "note": ""
+      },
+      {
+        "label": "Let's Live on a Transmission Tower",
+        "range": {
+          "kind": "chapter",
+          "from": 398,
+          "to": 403
+        },
+        "groupings": {
+          "arc": "lets-live-on-a-transmission-tower-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Live_on_a_Transmission_Tower_(Story_Arc)?oldid=1309021",
+        "note": ""
+      },
+      {
+        "label": "Enigma Boy",
+        "range": {
+          "kind": "chapter",
+          "from": 404,
+          "to": 409
+        },
+        "groupings": {
+          "arc": "enigma-boy-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Enigma_Boy_(Story_Arc)?oldid=1309004",
+        "note": ""
+      },
+      {
+        "label": "My Dad is Not My Dad",
+        "range": {
+          "kind": "chapter",
+          "from": 410,
+          "to": 411
+        },
+        "groupings": {
+          "arc": "my-dad-is-not-my-dad-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/My_Dad_is_Not_My_Dad_(Story_Arc)?oldid=1315724",
+        "note": ""
+      },
+      {
+        "label": "Cheap Trick",
+        "range": {
+          "kind": "chapter",
+          "from": 412,
+          "to": 417
+        },
+        "groupings": {
+          "arc": "cheap-trick-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Cheap_Trick_(Story_Arc)?oldid=1308936",
+        "note": ""
+      },
+      {
+        "label": "Another One Bites the Dust",
+        "range": {
+          "kind": "chapter",
+          "from": 418,
+          "to": 427
+        },
+        "groupings": {
+          "arc": "another-one-bites-the-dust-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Another_One_Bites_the_Dust_(Story_Arc)?oldid=1309024",
+        "note": ""
+      },
+      {
+        "label": "Crazy Diamond is Unbreakable",
+        "range": {
+          "kind": "chapter",
+          "from": 428,
+          "to": 439
+        },
+        "groupings": {
+          "arc": "crazy-diamond-is-unbreakable-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Crazy_Diamond_is_Unbreakable_(Story_Arc)?oldid=1308950",
+        "note": ""
+      },
+      {
+        "label": "Gold Experience",
+        "range": {
+          "kind": "chapter",
+          "from": 440,
+          "to": 442
+        },
+        "groupings": {
+          "arc": "gold-experience-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gold_Experience_(Story_Arc)?oldid=1308987",
+        "note": ""
+      },
+      {
+        "label": "Bucciarati is Coming",
+        "range": {
+          "kind": "chapter",
+          "from": 443,
+          "to": 447
+        },
+        "groupings": {
+          "arc": "bucciarati-is-coming-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Bucciarati_is_Coming_(Story_Arc)?oldid=1308982",
+        "note": ""
+      },
+      {
+        "label": "Meet the Gangster Behind the Wall",
+        "range": {
+          "kind": "chapter",
+          "from": 448,
+          "to": 449
+        },
+        "groupings": {
+          "arc": "meet-the-gangster-behind-the-wall-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Meet_the_Gangster_Behind_the_Wall_(Story_Arc)?oldid=1309023",
+        "note": ""
+      },
+      {
+        "label": "Joining the Gang",
+        "range": {
+          "kind": "chapter",
+          "from": 450,
+          "to": 455
+        },
+        "groupings": {
+          "arc": "joining-the-gang-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Joining_the_Gang_(Story_Arc)?oldid=1308980",
+        "note": ""
+      },
+      {
+        "label": "The Mystery of Soft Machine",
+        "range": {
+          "kind": "chapter",
+          "from": 456,
+          "to": 459
+        },
+        "groupings": {
+          "arc": "the-mystery-of-soft-machine-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Mystery_of_Soft_Machine_(Story_Arc)?oldid=1308928",
+        "note": ""
+      },
+      {
+        "label": "Moody Blues Strikes Back",
+        "range": {
+          "kind": "chapter",
+          "from": 460,
+          "to": 461
+        },
+        "groupings": {
+          "arc": "moody-blues-strikes-back-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Moody_Blues_Strikes_Back_(Story_Arc)?oldid=1308942",
+        "note": ""
+      },
+      {
+        "label": "Sex Pistols Appears",
+        "range": {
+          "kind": "chapter",
+          "from": 462,
+          "to": 468
+        },
+        "groupings": {
+          "arc": "sex-pistols-appears-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sex_Pistols_Appears_(Story_Arc)?oldid=1309005",
+        "note": ""
+      },
+      {
+        "label": "Narancia's Aerosmith",
+        "range": {
+          "kind": "chapter",
+          "from": 469,
+          "to": 477
+        },
+        "groupings": {
+          "arc": "narancias-aerosmith-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Narancia's_Aerosmith_(Story_Arc)?oldid=1308970",
+        "note": ""
+      },
+      {
+        "label": "Man in the Mirror and Purple Haze",
+        "range": {
+          "kind": "chapter",
+          "from": 478,
+          "to": 485
+        },
+        "groupings": {
+          "arc": "man-in-the-mirror-and-purple-haze-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Man_in_the_Mirror_and_Purple_Haze_(Story_Arc)?oldid=1308933",
+        "note": ""
+      },
+      {
+        "label": "Express Train to Florence",
+        "range": {
+          "kind": "chapter",
+          "from": 486,
+          "to": 487
+        },
+        "groupings": {
+          "arc": "express-train-to-florence-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Express_Train_to_Florence_(Story_Arc)?oldid=1308988",
+        "note": ""
+      },
+      {
+        "label": "The Grateful Dead",
+        "range": {
+          "kind": "chapter",
+          "from": 488,
+          "to": 499
+        },
+        "groupings": {
+          "arc": "the-grateful-dead-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Grateful_Dead_(Story_Arc)?oldid=1308974",
+        "note": ""
+      },
+      {
+        "label": "Baby Face",
+        "range": {
+          "kind": "chapter",
+          "from": 500,
+          "to": 507
+        },
+        "groupings": {
+          "arc": "baby-face-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Baby_Face_(Story_Arc)?oldid=1308968",
+        "note": ""
+      },
+      {
+        "label": "White Album",
+        "range": {
+          "kind": "chapter",
+          "from": 508,
+          "to": 515
+        },
+        "groupings": {
+          "arc": "white-album-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/White_Album_(Story_Arc)?oldid=1309010",
+        "note": ""
+      },
+      {
+        "label": "The Mystery of King Crimson",
+        "range": {
+          "kind": "chapter",
+          "from": 516,
+          "to": 523
+        },
+        "groupings": {
+          "arc": "the-mystery-of-king-crimson-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Mystery_of_King_Crimson_(Story_Arc)?oldid=1308946",
+        "note": ""
+      },
+      {
+        "label": "Clash and Talking Head",
+        "range": {
+          "kind": "chapter",
+          "from": 524,
+          "to": 531
+        },
+        "groupings": {
+          "arc": "clash-and-talking-head-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Clash_and_Talking_Head_(Story_Arc)?oldid=1309013",
+        "note": ""
+      },
+      {
+        "label": "Notorious B.I.G",
+        "range": {
+          "kind": "chapter",
+          "from": 532,
+          "to": 538
+        },
+        "groupings": {
+          "arc": "notorious-big-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Notorious_B.I.G_(Story_Arc)?oldid=1309032",
+        "note": ""
+      },
+      {
+        "label": "Spice Girl",
+        "range": {
+          "kind": "chapter",
+          "from": 539,
+          "to": 540
+        },
+        "groupings": {
+          "arc": "spice-girl-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Spice_Girl_(Story_Arc)?oldid=1308926",
+        "note": ""
+      },
+      {
+        "label": "My Name is Doppio",
+        "range": {
+          "kind": "chapter",
+          "from": 541,
+          "to": 543
+        },
+        "groupings": {
+          "arc": "my-name-is-doppio-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/My_Name_is_Doppio_(Story_Arc)?oldid=1308964",
+        "note": ""
+      },
+      {
+        "label": "King Crimson vs. Metallica",
+        "range": {
+          "kind": "chapter",
+          "from": 544,
+          "to": 550
+        },
+        "groupings": {
+          "arc": "king-crimson-vs-metallica-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/King_Crimson_vs._Metallica_(Story_Arc)?oldid=1308925",
+        "note": ""
+      },
+      {
+        "label": "Pronto! On the Line",
+        "range": {
+          "kind": "chapter",
+          "from": 551,
+          "to": 552
+        },
+        "groupings": {
+          "arc": "pronto-on-the-line-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Pronto!_On_the_Line_(Story_Arc)?oldid=1346571",
+        "note": ""
+      },
+      {
+        "label": "\"Green Day\" and \"Oasis\"",
+        "range": {
+          "kind": "chapter",
+          "from": 553,
+          "to": 567
+        },
+        "groupings": {
+          "arc": "green-day-and-oasis-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Green_Day\"_and_\"Oasis\"_(Story_Arc)?oldid=1308999",
+        "note": ""
+      },
+      {
+        "label": "His Name is Diavolo",
+        "range": {
+          "kind": "chapter",
+          "from": 568,
+          "to": 571
+        },
+        "groupings": {
+          "arc": "his-name-is-diavolo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/His_Name_is_Diavolo_(Story_Arc)?oldid=1309039",
+        "note": ""
+      },
+      {
+        "label": "The Requiem Quietly Plays",
+        "range": {
+          "kind": "chapter",
+          "from": 572,
+          "to": 579
+        },
+        "groupings": {
+          "arc": "the-requiem-quietly-plays-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Requiem_Quietly_Plays_(Story_Arc)?oldid=1308986",
+        "note": ""
+      },
+      {
+        "label": "Diavolo Surfaces",
+        "range": {
+          "kind": "chapter",
+          "from": 580,
+          "to": 584
+        },
+        "groupings": {
+          "arc": "diavolo-surfaces-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Diavolo_Surfaces_(Story_Arc)?oldid=1308975",
+        "note": ""
+      },
+      {
+        "label": "Gold Experience Requiem",
+        "range": {
+          "kind": "chapter",
+          "from": 585,
+          "to": 589
+        },
+        "groupings": {
+          "arc": "gold-experience-requiem-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gold_Experience_Requiem_(Story_Arc)?oldid=1308948",
+        "note": ""
+      },
+      {
+        "label": "Sleeping Slaves",
+        "range": {
+          "kind": "chapter",
+          "from": 590,
+          "to": 594
+        },
+        "groupings": {
+          "arc": "sleeping-slaves-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sleeping_Slaves_(Story_Arc)?oldid=1308957",
+        "note": ""
+      },
+      {
+        "label": "Stone Ocean",
+        "range": {
+          "kind": "chapter",
+          "from": 595,
+          "to": 597
+        },
+        "groupings": {
+          "arc": "stone-ocean-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Stone_Ocean_(Story_Arc)?oldid=1309011",
+        "note": ""
+      },
+      {
+        "label": "Prisoner FE40536: Jolyne Cujoh",
+        "range": {
+          "kind": "chapter",
+          "from": 598,
+          "to": 600
+        },
+        "groupings": {
+          "arc": "prisoner-fe40536-jolyne-cujoh-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Prisoner_FE40536:_Jolyne_Cujoh_(Story_Arc)?oldid=1309022",
+        "note": ""
+      },
+      {
+        "label": "Stone Free",
+        "range": {
+          "kind": "chapter",
+          "from": 601,
+          "to": 603
+        },
+        "groupings": {
+          "arc": "stone-free-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Stone_Free_(Story_Arc)?oldid=1308965",
+        "note": ""
+      },
+      {
+        "label": "The Visitor",
+        "range": {
+          "kind": "chapter",
+          "from": 604,
+          "to": 614
+        },
+        "groupings": {
+          "arc": "the-visitor-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Visitor_(Story_Arc)?oldid=1308978",
+        "note": ""
+      },
+      {
+        "label": "Ermes's Stickers",
+        "range": {
+          "kind": "chapter",
+          "from": 615,
+          "to": 619
+        },
+        "groupings": {
+          "arc": "ermess-stickers-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ermes's_Stickers_(Story_Arc)?oldid=1314670",
+        "note": ""
+      },
+      {
+        "label": "There's Six of Us!",
+        "range": {
+          "kind": "chapter",
+          "from": 620,
+          "to": 624
+        },
+        "groupings": {
+          "arc": "theres-six-of-us-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/There's_Six_of_Us!_(Story_Arc)?oldid=1308949",
+        "note": ""
+      },
+      {
+        "label": "Foo Fighters",
+        "range": {
+          "kind": "chapter",
+          "from": 625,
+          "to": 627
+        },
+        "groupings": {
+          "arc": "foo-fighters-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Foo_Fighters_(Story_Arc)?oldid=1308929",
+        "note": "JoJo Wiki lists chapter 30 of Stone Ocean (overall 624) in both \"There's Six of Us!\" and \"Foo Fighters\"; it is given to the earlier arc."
+      },
+      {
+        "label": "Debt Collector Marilyn Manson",
+        "range": {
+          "kind": "chapter",
+          "from": 628,
+          "to": 633
+        },
+        "groupings": {
+          "arc": "debt-collector-marilyn-manson-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Debt_Collector_Marilyn_Manson_(Story_Arc)?oldid=1309026",
+        "note": ""
+      },
+      {
+        "label": "Operation Savage Garden",
+        "range": {
+          "kind": "chapter",
+          "from": 634,
+          "to": 641
+        },
+        "groupings": {
+          "arc": "operation-savage-garden-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Operation_Savage_Garden_(Story_Arc)?oldid=1309015",
+        "note": ""
+      },
+      {
+        "label": "Torrential Downpour Warning",
+        "range": {
+          "kind": "chapter",
+          "from": 642,
+          "to": 644
+        },
+        "groupings": {
+          "arc": "torrential-downpour-warning-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Torrential_Downpour_Warning_(Story_Arc)?oldid=1309003",
+        "note": ""
+      },
+      {
+        "label": "Kiss of Love and Revenge",
+        "range": {
+          "kind": "chapter",
+          "from": 645,
+          "to": 651
+        },
+        "groupings": {
+          "arc": "kiss-of-love-and-revenge-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Kiss_of_Love_and_Revenge_(Story_Arc)?oldid=1308930",
+        "note": ""
+      },
+      {
+        "label": "The Secret of Guard Westwood",
+        "range": {
+          "kind": "chapter",
+          "from": 652,
+          "to": 660
+        },
+        "groupings": {
+          "arc": "the-secret-of-guard-westwood-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Secret_of_Guard_Westwood_(Story_Arc)?oldid=1309031",
+        "note": ""
+      },
+      {
+        "label": "Enter the Dragon's Dream",
+        "range": {
+          "kind": "chapter",
+          "from": 661,
+          "to": 668
+        },
+        "groupings": {
+          "arc": "enter-the-dragons-dream-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Enter_the_Dragon's_Dream_(Story_Arc)?oldid=1308993",
+        "note": ""
+      },
+      {
+        "label": "Birth of the \"Green\"",
+        "range": {
+          "kind": "chapter",
+          "from": 669,
+          "to": 671
+        },
+        "groupings": {
+          "arc": "birth-of-the-green-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Birth_of_the_\"Green\"_(Story_Arc)?oldid=1309042",
+        "note": ""
+      },
+      {
+        "label": "Yo-Yo Ma is Coming!",
+        "range": {
+          "kind": "chapter",
+          "from": 672,
+          "to": 676
+        },
+        "groupings": {
+          "arc": "yo-yo-ma-is-coming-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yo-Yo_Ma_is_Coming!_(Story_Arc)?oldid=1351322",
+        "note": ""
+      },
+      {
+        "label": "F.F. - The Witness",
+        "range": {
+          "kind": "chapter",
+          "from": 677,
+          "to": 678
+        },
+        "groupings": {
+          "arc": "ff-the-witness-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/F.F._-_The_Witness_(Story_Arc)?oldid=1351323",
+        "note": ""
+      },
+      {
+        "label": "Awaken",
+        "range": {
+          "kind": "chapter",
+          "from": 679,
+          "to": 682
+        },
+        "groupings": {
+          "arc": "awaken-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Awaken_(Story_Arc)?oldid=1309046",
+        "note": ""
+      },
+      {
+        "label": "Whitesnake - The Pursuer",
+        "range": {
+          "kind": "chapter",
+          "from": 683,
+          "to": 689
+        },
+        "groupings": {
+          "arc": "whitesnake-the-pursuer-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Whitesnake_-_The_Pursuer_(Story_Arc)?oldid=1308953",
+        "note": ""
+      },
+      {
+        "label": "Jail House Lock!",
+        "range": {
+          "kind": "chapter",
+          "from": 690,
+          "to": 696
+        },
+        "groupings": {
+          "arc": "jail-house-lock-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jail_House_Lock!_(Story_Arc)?oldid=1308944",
+        "note": ""
+      },
+      {
+        "label": "Bohemian Rhapsody",
+        "range": {
+          "kind": "chapter",
+          "from": 697,
+          "to": 704
+        },
+        "groupings": {
+          "arc": "bohemian-rhapsody-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Bohemian_Rhapsody_(Story_Arc)?oldid=1308969",
+        "note": ""
+      },
+      {
+        "label": "Sky High",
+        "range": {
+          "kind": "chapter",
+          "from": 705,
+          "to": 711
+        },
+        "groupings": {
+          "arc": "sky-high-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sky_High_(Story_Arc)?oldid=1353193",
+        "note": ""
+      },
+      {
+        "label": "Under World",
+        "range": {
+          "kind": "chapter",
+          "from": 712,
+          "to": 718
+        },
+        "groupings": {
+          "arc": "under-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Under_World_(Story_Arc)?oldid=1309016",
+        "note": ""
+      },
+      {
+        "label": "Heavy Weather",
+        "range": {
+          "kind": "chapter",
+          "from": 719,
+          "to": 731
+        },
+        "groupings": {
+          "arc": "heavy-weather-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Heavy_Weather_(Story_Arc)?oldid=1309047",
+        "note": ""
+      },
+      {
+        "label": "Gravity of the New Moon",
+        "range": {
+          "kind": "chapter",
+          "from": 732,
+          "to": 734
+        },
+        "groupings": {
+          "arc": "gravity-of-the-new-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gravity_of_the_New_Moon_(Story_Arc)?oldid=1308991",
+        "note": ""
+      },
+      {
+        "label": "C-MOON",
+        "range": {
+          "kind": "chapter",
+          "from": 735,
+          "to": 742
+        },
+        "groupings": {
+          "arc": "c-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/C-MOON_(Story_Arc)?oldid=1308979",
+        "note": ""
+      },
+      {
+        "label": "Made in Heaven",
+        "range": {
+          "kind": "chapter",
+          "from": 743,
+          "to": 752
+        },
+        "groupings": {
+          "arc": "made-in-heaven-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Made_in_Heaven_(Story_Arc)?oldid=1309034",
+        "note": ""
+      }
+    ],
+    "jojo-manga-sbr": [
+      {
+        "label": "San Diego Beach",
+        "range": {
+          "kind": "chapter",
+          "from": 753,
+          "to": 756
+        },
+        "groupings": {
+          "arc": "san-diego-beach-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/San_Diego_Beach_(Story_Arc)?oldid=1337912",
+        "note": ""
+      },
+      {
+        "label": "1st Stage",
+        "range": {
+          "kind": "chapter",
+          "from": 757,
+          "to": 764
+        },
+        "groupings": {
+          "arc": "1st-stage-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/1st_Stage_(Story_Arc)?oldid=1349575",
+        "note": ""
+      },
+      {
+        "label": "Across the Arizona Desert",
+        "range": {
+          "kind": "chapter",
+          "from": 765,
+          "to": 766
+        },
+        "groupings": {
+          "arc": "across-the-arizona-desert-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Across_the_Arizona_Desert_(Story_Arc)?oldid=1343266",
+        "note": ""
+      },
+      {
+        "label": "The Desert-Born Outlaws",
+        "range": {
+          "kind": "chapter",
+          "from": 767,
+          "to": 769
+        },
+        "groupings": {
+          "arc": "the-desert-born-outlaws-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Desert-Born_Outlaws_(Story_Arc)?oldid=1348918",
+        "note": ""
+      },
+      {
+        "label": "The Devil's Palm",
+        "range": {
+          "kind": "chapter",
+          "from": 770,
+          "to": 771
+        },
+        "groupings": {
+          "arc": "the-devils-palm-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Devil's_Palm_(Story_Arc)?oldid=1348916",
+        "note": ""
+      },
+      {
+        "label": "Gyro Zeppeli's Destiny",
+        "range": {
+          "kind": "chapter",
+          "from": 772,
+          "to": 773
+        },
+        "groupings": {
+          "arc": "gyro-zeppelis-destiny-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gyro_Zeppeli's_Destiny_(Story_Arc)?oldid=1348919",
+        "note": ""
+      },
+      {
+        "label": "The Terrorist from a Faraway Country",
+        "range": {
+          "kind": "chapter",
+          "from": 774,
+          "to": 776
+        },
+        "groupings": {
+          "arc": "the-terrorist-from-a-faraway-country-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Terrorist_from_a_Faraway_Country_(Story_Arc)?oldid=1348914",
+        "note": ""
+      },
+      {
+        "label": "Tusk",
+        "range": {
+          "kind": "chapter",
+          "from": 777,
+          "to": 779
+        },
+        "groupings": {
+          "arc": "tusk-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tusk_(Story_Arc)?oldid=1350368",
+        "note": ""
+      },
+      {
+        "label": "Scary Monsters",
+        "range": {
+          "kind": "chapter",
+          "from": 780,
+          "to": 784
+        },
+        "groupings": {
+          "arc": "scary-monsters-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Scary_Monsters_(Story_Arc)?oldid=1366349",
+        "note": ""
+      },
+      {
+        "label": "The World of Man",
+        "range": {
+          "kind": "chapter",
+          "from": 785,
+          "to": 787
+        },
+        "groupings": {
+          "arc": "the-world-of-man-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_World_of_Man_(Story_Arc)?oldid=1362627",
+        "note": ""
+      },
+      {
+        "label": "The Green Tomb",
+        "range": {
+          "kind": "chapter",
+          "from": 788,
+          "to": 789
+        },
+        "groupings": {
+          "arc": "the-green-tomb-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Green_Tomb_(Story_Arc)?oldid=1348309",
+        "note": ""
+      },
+      {
+        "label": "Catch the Rainbow (On a Stormy Night...)",
+        "range": {
+          "kind": "chapter",
+          "from": 790,
+          "to": 791
+        },
+        "groupings": {
+          "arc": "catch-the-rainbow-on-a-stormy-night-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Catch_the_Rainbow_(On_a_Stormy_Night...)_(Story_Arc)?oldid=1347939",
+        "note": ""
+      },
+      {
+        "label": "Silent Way",
+        "range": {
+          "kind": "chapter",
+          "from": 792,
+          "to": 796
+        },
+        "groupings": {
+          "arc": "silent-way-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Silent_Way_(Story_Arc)?oldid=1362629",
+        "note": ""
+      },
+      {
+        "label": "The Promised Land: Sugar Mountain",
+        "range": {
+          "kind": "chapter",
+          "from": 797,
+          "to": 799
+        },
+        "groupings": {
+          "arc": "the-promised-land-sugar-mountain-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Promised_Land:_Sugar_Mountain_(Story_Arc)?oldid=1270992",
+        "note": ""
+      },
+      {
+        "label": "Tubular Bells",
+        "range": {
+          "kind": "chapter",
+          "from": 800,
+          "to": 802
+        },
+        "groupings": {
+          "arc": "tubular-bells-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tubular_Bells_(Story_Arc)?oldid=1284284",
+        "note": ""
+      },
+      {
+        "label": "Wrecking Ball",
+        "range": {
+          "kind": "chapter",
+          "from": 803,
+          "to": 807
+        },
+        "groupings": {
+          "arc": "wrecking-ball-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Wrecking_Ball_(Story_Arc)?oldid=1270996",
+        "note": ""
+      },
+      {
+        "label": "Civil War",
+        "range": {
+          "kind": "chapter",
+          "from": 808,
+          "to": 811
+        },
+        "groupings": {
+          "arc": "civil-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Civil_War_(Story_Arc)?oldid=1302498",
+        "note": ""
+      },
+      {
+        "label": "Both Sides Now",
+        "range": {
+          "kind": "chapter",
+          "from": 812,
+          "to": 814
+        },
+        "groupings": {
+          "arc": "both-sides-now-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Both_Sides_Now_(Story_Arc)?oldid=1306685",
+        "note": ""
+      },
+      {
+        "label": "Chocolate Disco",
+        "range": {
+          "kind": "chapter",
+          "from": 815,
+          "to": 817
+        },
+        "groupings": {
+          "arc": "chocolate-disco-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Chocolate_Disco_(Story_Arc)?oldid=1206731",
+        "note": ""
+      },
+      {
+        "label": "D4C",
+        "range": {
+          "kind": "chapter",
+          "from": 818,
+          "to": 822
+        },
+        "groupings": {
+          "arc": "d4c-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/D4C_(Story_Arc)?oldid=1348355",
+        "note": "The JoJo Wiki splits this arc around another arc, so it has two segments."
+      },
+      {
+        "label": "Ticket to Ride",
+        "range": {
+          "kind": "chapter",
+          "from": 823,
+          "to": 824
+        },
+        "groupings": {
+          "arc": "ticket-to-ride-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ticket_to_Ride_(Story_Arc)?oldid=1348312",
+        "note": ""
+      },
+      {
+        "label": "D4C",
+        "range": {
+          "kind": "chapter",
+          "from": 825,
+          "to": 834
+        },
+        "groupings": {
+          "arc": "d4c-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/D4C_(Story_Arc)?oldid=1348355",
+        "note": "The JoJo Wiki splits this arc around another arc, so it has two segments."
+      },
+      {
+        "label": "Ball Breaker",
+        "range": {
+          "kind": "chapter",
+          "from": 835,
+          "to": 839
+        },
+        "groupings": {
+          "arc": "ball-breaker-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ball_Breaker_(Story_Arc)?oldid=1347948",
+        "note": ""
+      },
+      {
+        "label": "Break My Heart, Break Your Heart",
+        "range": {
+          "kind": "chapter",
+          "from": 840,
+          "to": 841
+        },
+        "groupings": {
+          "arc": "break-my-heart-break-your-heart-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Break_My_Heart,_Break_Your_Heart_(Story_Arc)?oldid=1260879",
+        "note": ""
+      },
+      {
+        "label": "High Voltage",
+        "range": {
+          "kind": "chapter",
+          "from": 842,
+          "to": 845
+        },
+        "groupings": {
+          "arc": "high-voltage-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/High_Voltage_(Story_Arc)?oldid=1260880",
+        "note": ""
+      },
+      {
+        "label": "The World of Stars and Stripes",
+        "range": {
+          "kind": "chapter",
+          "from": 846,
+          "to": 847
+        },
+        "groupings": {
+          "arc": "the-world-of-stars-and-stripes-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_World_of_Stars_and_Stripes_(Story_Arc)?oldid=1347951",
+        "note": ""
+      },
+      {
+        "label": "Soft & Wet",
+        "range": {
+          "kind": "chapter",
+          "from": 848,
+          "to": 853
+        },
+        "groupings": {
+          "arc": "soft-and-wet-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Soft_&_Wet_(Story_Arc)?oldid=1229764",
+        "note": ""
+      },
+      {
+        "label": "California King Bed",
+        "range": {
+          "kind": "chapter",
+          "from": 854,
+          "to": 857
+        },
+        "groupings": {
+          "arc": "california-king-bed-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/California_King_Bed_(Story_Arc)?oldid=1206714",
+        "note": ""
+      },
+      {
+        "label": "\"Paisley Park\" and \"Born This Way\"",
+        "range": {
+          "kind": "chapter",
+          "from": 858,
+          "to": 864
+        },
+        "groupings": {
+          "arc": "paisley-park-and-born-this-way-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Paisley_Park\"_and_\"Born_This_Way\"_(Story_Arc)?oldid=1206650",
+        "note": ""
+      },
+      {
+        "label": "\"Shakedown Road\"",
+        "range": {
+          "kind": "chapter",
+          "from": 865,
+          "to": 869
+        },
+        "groupings": {
+          "arc": "shakedown-road-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Shakedown_Road\"_(Story_Arc)?oldid=1293496",
+        "note": ""
+      },
+      {
+        "label": "Paper Moon Deception",
+        "range": {
+          "kind": "chapter",
+          "from": 870,
+          "to": 872
+        },
+        "groupings": {
+          "arc": "paper-moon-deception-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Paper_Moon_Deception_(Story_Arc)?oldid=1206717",
+        "note": ""
+      },
+      {
+        "label": "Norisuke Higashikata, Tsurugi Higashikata, and Yotsuyu Yagiyama",
+        "range": {
+          "kind": "chapter",
+          "from": 873,
+          "to": 877
+        },
+        "groupings": {
+          "arc": "norisuke-higashikata-tsurugi-higashikata-and-yotsuyu-yagiyama-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Norisuke_Higashikata,_Tsurugi_Higashikata,_and_Yotsuyu_Yagiyama_(Story_Arc)?oldid=1206869",
+        "note": ""
+      },
+      {
+        "label": "\"I Am a Rock\"",
+        "range": {
+          "kind": "chapter",
+          "from": 878,
+          "to": 879
+        },
+        "groupings": {
+          "arc": "i-am-a-rock-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"I_Am_a_Rock\"_(Story_Arc)?oldid=1206864",
+        "note": ""
+      },
+      {
+        "label": "It's a Summer Vacation Everyday",
+        "range": {
+          "kind": "chapter",
+          "from": 880,
+          "to": 885
+        },
+        "groupings": {
+          "arc": "its-a-summer-vacation-everyday-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/It's_a_Summer_Vacation_Everyday_(Story_Arc)?oldid=1206696",
+        "note": ""
+      },
+      {
+        "label": "Doobie Wah",
+        "range": {
+          "kind": "chapter",
+          "from": 886,
+          "to": 889
+        },
+        "groupings": {
+          "arc": "doobie-wah-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Doobie_Wah_(Story_Arc)?oldid=1206718",
+        "note": ""
+      },
+      {
+        "label": "Love Love Deluxe",
+        "range": {
+          "kind": "chapter",
+          "from": 890,
+          "to": 893
+        },
+        "groupings": {
+          "arc": "love-love-deluxe-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Love_Love_Deluxe_(Story_Arc)?oldid=1206805",
+        "note": ""
+      },
+      {
+        "label": "Hato Brought Her Boyfriend Home",
+        "range": {
+          "kind": "chapter",
+          "from": 894,
+          "to": 896
+        },
+        "groupings": {
+          "arc": "hato-brought-her-boyfriend-home-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Hato_Brought_Her_Boyfriend_Home_(Story_Arc)?oldid=1295895",
+        "note": ""
+      },
+      {
+        "label": "Vitamin C and Killer Queen",
+        "range": {
+          "kind": "chapter",
+          "from": 897,
+          "to": 900
+        },
+        "groupings": {
+          "arc": "vitamin-c-and-killer-queen-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Vitamin_C_and_Killer_Queen_(Story_Arc)?oldid=1206826",
+        "note": ""
+      },
+      {
+        "label": "Walking Heart",
+        "range": {
+          "kind": "chapter",
+          "from": 901,
+          "to": 902
+        },
+        "groupings": {
+          "arc": "walking-heart-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Walking_Heart_(Story_Arc)?oldid=1206722",
+        "note": ""
+      },
+      {
+        "label": "Milagroman",
+        "range": {
+          "kind": "chapter",
+          "from": 903,
+          "to": 904
+        },
+        "groupings": {
+          "arc": "milagroman-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Milagroman_(Story_Arc)?oldid=1206798",
+        "note": ""
+      },
+      {
+        "label": "Dolomite's Blue Lagoon",
+        "range": {
+          "kind": "chapter",
+          "from": 905,
+          "to": 910
+        },
+        "groupings": {
+          "arc": "dolomites-blue-lagoon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Dolomite's_Blue_Lagoon_(Story_Arc)?oldid=1206706",
+        "note": ""
+      },
+      {
+        "label": "The Plant Appraiser - Rai Mamezuku (31)",
+        "range": {
+          "kind": "chapter",
+          "from": 911,
+          "to": 914
+        },
+        "groupings": {
+          "arc": "the-plant-appraiser-rai-mamezuku-31-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Plant_Appraiser_-_Rai_Mamezuku_(31)_(Story_Arc)?oldid=1206655",
+        "note": ""
+      },
+      {
+        "label": "Urban Guerrilla and Doremifasolati Do",
+        "range": {
+          "kind": "chapter",
+          "from": 915,
+          "to": 918
+        },
+        "groupings": {
+          "arc": "urban-guerrilla-and-doremifasolati-do-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Urban_Guerrilla_and_Doremifasolati_Do_(Story_Arc)?oldid=1206724",
+        "note": ""
+      },
+      {
+        "label": "Ozon Baby's Pressure",
+        "range": {
+          "kind": "chapter",
+          "from": 919,
+          "to": 923
+        },
+        "groupings": {
+          "arc": "ozon-babys-pressure-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ozon_Baby's_Pressure_(Story_Arc)?oldid=1293494",
+        "note": ""
+      },
+      {
+        "label": "Doctor Wu and Awaking 3 Leaves",
+        "range": {
+          "kind": "chapter",
+          "from": 924,
+          "to": 929
+        },
+        "groupings": {
+          "arc": "doctor-wu-and-awaking-3-leaves-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Doctor_Wu_and_Awaking_3_Leaves_(Story_Arc)?oldid=1293492",
+        "note": ""
+      },
+      {
+        "label": "The Wonder of You",
+        "range": {
+          "kind": "chapter",
+          "from": 930,
+          "to": 951
+        },
+        "groupings": {
+          "arc": "the-wonder-of-you-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Wonder_of_You_(Story_Arc)?oldid=1366419",
+        "note": ""
+      },
+      {
+        "label": "Go Beyond",
+        "range": {
+          "kind": "chapter",
+          "from": 952,
+          "to": 955
+        },
+        "groupings": {
+          "arc": "go-beyond-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Go_Beyond_(Story_Arc)?oldid=1366418",
+        "note": ""
+      },
+      {
+        "label": "The Radio Gaga Incident",
+        "range": {
+          "kind": "chapter",
+          "from": 956,
+          "to": 957
+        },
+        "groupings": {
+          "arc": "the-radio-gaga-incident-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Radio_Gaga_Incident_(Story_Arc)?oldid=1260884",
+        "note": ""
+      },
+      {
+        "label": "The Villa on Hawaii Island",
+        "range": {
+          "kind": "chapter",
+          "from": 958,
+          "to": 962
+        },
+        "groupings": {
+          "arc": "the-villa-on-hawaii-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Villa_on_Hawaii_Island_(Story_Arc)?oldid=1230824",
+        "note": ""
+      },
+      {
+        "label": "Hualalai - Cat Size",
+        "range": {
+          "kind": "chapter",
+          "from": 963,
+          "to": 965
+        },
+        "groupings": {
+          "arc": "hualalai-cat-size-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Hualalai_-_Cat_Size_(Story_Arc)?oldid=1337798",
+        "note": ""
+      },
+      {
+        "label": "Kailua-Kona - Flight Waiting Time",
+        "range": {
+          "kind": "chapter",
+          "from": 966,
+          "to": 968
+        },
+        "groupings": {
+          "arc": "kailua-kona-flight-waiting-time-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Kailua-Kona_-_Flight_Waiting_Time_(Story_Arc)?oldid=1206656",
+        "note": ""
+      },
+      {
+        "label": "Aim for That Fifty Billion Dollars",
+        "range": {
+          "kind": "chapter",
+          "from": 969,
+          "to": 972
+        },
+        "groupings": {
+          "arc": "aim-for-that-fifty-billion-dollars-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Aim_for_That_Fifty_Billion_Dollars_(Story_Arc)?oldid=1337814",
+        "note": ""
+      },
+      {
+        "label": "Lulu's Bags' Groove",
+        "range": {
+          "kind": "chapter",
+          "from": 973,
+          "to": 974
+        },
+        "groupings": {
+          "arc": "lulus-bags-groove-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Lulu's_Bags'_Groove_(Story_Arc)?oldid=1309976",
+        "note": ""
+      },
+      {
+        "label": "Lulu and Bobby Jean",
+        "range": {
+          "kind": "chapter",
+          "from": 975,
+          "to": 977
+        },
+        "groupings": {
+          "arc": "lulu-and-bobby-jean-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Lulu_and_Bobby_Jean_(Story_Arc)?oldid=1337748",
+        "note": ""
+      },
+      {
+        "label": "200 Balloons and Lyin' Eyes",
+        "range": {
+          "kind": "chapter",
+          "from": 978,
+          "to": 984
+        },
+        "groupings": {
+          "arc": "200-balloons-and-lyin-eyes-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/200_Balloons_and_Lyin'_Eyes_(Story_Arc)?oldid=1323196",
+        "note": ""
+      },
+      {
+        "label": "Those Who Lurk in the Gaps",
+        "range": {
+          "kind": "chapter",
+          "from": 985,
+          "to": 989
+        },
+        "groupings": {
+          "arc": "those-who-lurk-in-the-gaps-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Those_Who_Lurk_in_the_Gaps_(Story_Arc)?oldid=1337742",
+        "note": ""
+      },
+      {
+        "label": "Point Blank Seal",
+        "range": {
+          "kind": "chapter",
+          "from": 990,
+          "to": 995
+        },
+        "groupings": {
+          "arc": "point-blank-seal-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Point_Blank_Seal_(Story_Arc)?oldid=1358301",
+        "note": ""
+      }
+    ],
+    "jojo-anime-s1": [
+      {
+        "label": "Dio Brando the Invader",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 1
+        },
+        "groupings": {
+          "arc": "dio-brando-the-invader-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Dio_Brando_the_Invader_(Story_Arc)?oldid=1308943",
+        "note": ""
+      },
+      {
+        "label": "The Stone Mask",
+        "range": {
+          "kind": "episode",
+          "from": 2,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "the-stone-mask-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Stone_Mask_(Story_Arc)?oldid=1308989",
+        "note": ""
+      },
+      {
+        "label": "Youth with Dio",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "youth-with-dio-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Youth_with_Dio_(Story_Arc)?oldid=1335757",
+        "note": ""
+      },
+      {
+        "label": "Jack the Ripper and Zeppeli the Strange",
+        "range": {
+          "kind": "episode",
+          "from": 4,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "jack-the-ripper-and-zeppeli-the-strange-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jack_the_Ripper_and_Zeppeli_the_Strange_(Story_Arc)?oldid=1308958",
+        "note": ""
+      },
+      {
+        "label": "Tarkus and the Dark Knight Bruford",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "tarkus-and-the-dark-knight-bruford-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tarkus_and_the_Dark_Knight_Bruford_(Story_Arc)?oldid=1309017",
+        "note": ""
+      },
+      {
+        "label": "Pluck for Tomorrow and the Successor",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "pluck-for-tomorrow-and-the-successor-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Pluck_for_Tomorrow_and_the_Successor_(Story_Arc)?oldid=1308984",
+        "note": ""
+      },
+      {
+        "label": "Fire and Ice, Jonathan and Dio",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "fire-and-ice-jonathan-and-dio-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Fire_and_Ice,_Jonathan_and_Dio_(Story_Arc)?oldid=1308995",
+        "note": ""
+      },
+      {
+        "label": "Joseph Joestar of New York",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "joseph-joestar-of-new-york-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Joseph_Joestar_of_New_York_(Story_Arc)?oldid=1309048",
+        "note": ""
+      },
+      {
+        "label": "Straizo vs. Joseph",
+        "range": {
+          "kind": "episode",
+          "from": 11,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "straizo-vs-joseph-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Straizo_vs._Joseph_(Story_Arc)?oldid=1366942",
+        "note": ""
+      },
+      {
+        "label": "The Pillar Man, Santana",
+        "range": {
+          "kind": "episode",
+          "from": 12,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "the-pillar-man-santana-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Pillar_Man,_Santana_(Story_Arc)?oldid=1309006",
+        "note": ""
+      },
+      {
+        "label": "Ultimate Warriors from Ancient Times",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "ultimate-warriors-from-ancient-times-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ultimate_Warriors_from_Ancient_Times_(Story_Arc)?oldid=1308935",
+        "note": ""
+      },
+      {
+        "label": "Ripple Teacher Lisa Lisa",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "ripple-teacher-lisa-lisa-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ripple_Teacher_Lisa_Lisa_(Story_Arc)?oldid=1309041",
+        "note": ""
+      },
+      {
+        "label": "Flame Mode Esidisi",
+        "range": {
+          "kind": "episode",
+          "from": 17,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "flame-mode-esidisi-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Flame_Mode_Esidisi_(Story_Arc)?oldid=1309035",
+        "note": ""
+      },
+      {
+        "label": "The Remains Lurk",
+        "range": {
+          "kind": "episode",
+          "from": 18,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "the-remains-lurk-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Remains_Lurk_(Story_Arc)?oldid=1308955",
+        "note": ""
+      },
+      {
+        "label": "Light Mode Kars",
+        "range": {
+          "kind": "episode",
+          "from": 19,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "light-mode-kars-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Light_Mode_Kars_(Story_Arc)?oldid=1309028",
+        "note": ""
+      },
+      {
+        "label": "Caesar: A Lonely Youth",
+        "range": {
+          "kind": "episode",
+          "from": 20,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "caesar-a-lonely-youth-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Caesar:_A_Lonely_Youth_(Story_Arc)?oldid=1309020",
+        "note": ""
+      },
+      {
+        "label": "The Wind, the Chariot, and Wamuu",
+        "range": {
+          "kind": "episode",
+          "from": 21,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "the-wind-the-chariot-and-wamuu-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Wind,_the_Chariot,_and_Wamuu_(Story_Arc)?oldid=1309002",
+        "note": ""
+      },
+      {
+        "label": "The Bond That Binds Lisa Lisa and JoJo",
+        "range": {
+          "kind": "episode",
+          "from": 23,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "the-bond-that-binds-lisa-lisa-and-jojo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Bond_That_Binds_Lisa_Lisa_and_JoJo_(Story_Arc)?oldid=1340818",
+        "note": ""
+      },
+      {
+        "label": "JoJo: The Final Ripple",
+        "range": {
+          "kind": "episode",
+          "from": 24,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "jojo-the-final-ripple-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/JoJo:_The_Final_Ripple_(Story_Arc)?oldid=1308924",
+        "note": ""
+      },
+      {
+        "label": "Kars the Superbeing is Born",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "kars-the-superbeing-is-born-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Kars_the_Superbeing_is_Born_(Story_Arc)?oldid=1309037",
+        "note": ""
+      }
+    ],
+    "jojo-anime-s2": [
+      {
+        "label": "Jotaro Kujo",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 27
+        },
+        "groupings": {
+          "arc": "jotaro-kujo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jotaro_Kujo_(Story_Arc)?oldid=1305801",
+        "note": ""
+      },
+      {
+        "label": "Noriaki Kakyoin",
+        "range": {
+          "kind": "episode",
+          "from": 28,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "noriaki-kakyoin-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Noriaki_Kakyoin_(Story_Arc)?oldid=1306366",
+        "note": ""
+      },
+      {
+        "label": "Tower of Gray",
+        "range": {
+          "kind": "episode",
+          "from": 30,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "tower-of-gray-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tower_of_Gray_(Story_Arc)?oldid=1308996",
+        "note": ""
+      },
+      {
+        "label": "Silver Chariot",
+        "range": {
+          "kind": "episode",
+          "from": 31,
+          "to": 31
+        },
+        "groupings": {
+          "arc": "silver-chariot-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Silver_Chariot_(Story_Arc)?oldid=1306634",
+        "note": ""
+      },
+      {
+        "label": "Dark Blue Moon",
+        "range": {
+          "kind": "episode",
+          "from": 32,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "dark-blue-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Dark_Blue_Moon_(Story_Arc)?oldid=1306032",
+        "note": ""
+      },
+      {
+        "label": "Strength",
+        "range": {
+          "kind": "episode",
+          "from": 33,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "strength-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Strength_(Story_Arc)?oldid=1306563",
+        "note": ""
+      },
+      {
+        "label": "Devil",
+        "range": {
+          "kind": "episode",
+          "from": 34,
+          "to": 34
+        },
+        "groupings": {
+          "arc": "devil-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Devil_(Story_Arc)?oldid=1306215",
+        "note": ""
+      },
+      {
+        "label": "Yellow Temperance",
+        "range": {
+          "kind": "episode",
+          "from": 35,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "yellow-temperance-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yellow_Temperance_(Story_Arc)?oldid=1309040",
+        "note": ""
+      },
+      {
+        "label": "Emperor and Hanged Man",
+        "range": {
+          "kind": "episode",
+          "from": 36,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "emperor-and-hanged-man-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Emperor_and_Hanged_Man_(Story_Arc)?oldid=1305907",
+        "note": ""
+      },
+      {
+        "label": "Empress",
+        "range": {
+          "kind": "episode",
+          "from": 38,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "empress-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Empress_(Story_Arc)?oldid=1305912",
+        "note": ""
+      },
+      {
+        "label": "Wheel of Fortune",
+        "range": {
+          "kind": "episode",
+          "from": 39,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "wheel-of-fortune-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Wheel_of_Fortune_(Story_Arc)?oldid=1309014",
+        "note": ""
+      },
+      {
+        "label": "Justice",
+        "range": {
+          "kind": "episode",
+          "from": 40,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "justice-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Justice_(Story_Arc)?oldid=1305502",
+        "note": ""
+      },
+      {
+        "label": "Lovers",
+        "range": {
+          "kind": "episode",
+          "from": 42,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "lovers-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Lovers_(Story_Arc)?oldid=1306258",
+        "note": ""
+      },
+      {
+        "label": "Sun",
+        "range": {
+          "kind": "episode",
+          "from": 44,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "sun-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sun_(Story_Arc)?oldid=1308954",
+        "note": ""
+      },
+      {
+        "label": "Death Thirteen",
+        "range": {
+          "kind": "episode",
+          "from": 45,
+          "to": 46
+        },
+        "groupings": {
+          "arc": "death-thirteen-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Death_Thirteen_(Story_Arc)?oldid=1309019",
+        "note": ""
+      },
+      {
+        "label": "Judgement",
+        "range": {
+          "kind": "episode",
+          "from": 47,
+          "to": 48
+        },
+        "groupings": {
+          "arc": "judgement-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Judgement_(Story_Arc)?oldid=1308962",
+        "note": ""
+      },
+      {
+        "label": "High Priestess",
+        "range": {
+          "kind": "episode",
+          "from": 49,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "high-priestess-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/High_Priestess_(Story_Arc)?oldid=1305635",
+        "note": ""
+      },
+      {
+        "label": "\"The Fool\" Iggy and \"Geb\" N'Doul",
+        "range": {
+          "kind": "episode",
+          "from": 51,
+          "to": 52
+        },
+        "groupings": {
+          "arc": "the-fool-iggy-and-geb-ndoul-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"The_Fool\"_Iggy_and_\"Geb\"_N'Doul_(Story_Arc)?oldid=1305539",
+        "note": ""
+      },
+      {
+        "label": "\"Khnum\" Oingo and \"Tohth\" Boingo",
+        "range": {
+          "kind": "episode",
+          "from": 53,
+          "to": 53
+        },
+        "groupings": {
+          "arc": "khnum-oingo-and-tohth-boingo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Khnum\"_Oingo_and_\"Tohth\"_Boingo_(Story_Arc)?oldid=1309018",
+        "note": ""
+      },
+      {
+        "label": "Anubis",
+        "range": {
+          "kind": "episode",
+          "from": 54,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "anubis-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Anubis_(Story_Arc)?oldid=1308998",
+        "note": ""
+      },
+      {
+        "label": "\"Bastet\" Mariah",
+        "range": {
+          "kind": "episode",
+          "from": 56,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "bastet-mariah-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Bastet\"_Mariah_(Story_Arc)?oldid=1309044",
+        "note": ""
+      },
+      {
+        "label": "\"Sethan\" Alessi",
+        "range": {
+          "kind": "episode",
+          "from": 58,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "sethan-alessi-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Sethan\"_Alessi_(Story_Arc)?oldid=1309043",
+        "note": ""
+      },
+      {
+        "label": "D'Arby the Gambler",
+        "range": {
+          "kind": "episode",
+          "from": 60,
+          "to": 61
+        },
+        "groupings": {
+          "arc": "darby-the-gambler-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/D'Arby_the_Gambler_(Story_Arc)?oldid=1305656",
+        "note": ""
+      },
+      {
+        "label": "Hol Horse and Boingo",
+        "range": {
+          "kind": "episode",
+          "from": 62,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "hol-horse-and-boingo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Hol_Horse_and_Boingo_(Story_Arc)?oldid=1308937",
+        "note": ""
+      },
+      {
+        "label": "The Gatekeeper of Hell, Pet Shop",
+        "range": {
+          "kind": "episode",
+          "from": 64,
+          "to": 65
+        },
+        "groupings": {
+          "arc": "the-gatekeeper-of-hell-pet-shop-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Gatekeeper_of_Hell,_Pet_Shop_(Story_Arc)?oldid=1308983",
+        "note": ""
+      },
+      {
+        "label": "D'Arby the Player",
+        "range": {
+          "kind": "episode",
+          "from": 66,
+          "to": 67
+        },
+        "groupings": {
+          "arc": "darby-the-player-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/D'Arby_the_Player_(Story_Arc)?oldid=1306197",
+        "note": ""
+      },
+      {
+        "label": "The Miasma of the Void, Vanilla Ice",
+        "range": {
+          "kind": "episode",
+          "from": 68,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "the-miasma-of-the-void-vanilla-ice-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Miasma_of_the_Void,_Vanilla_Ice_(Story_Arc)?oldid=1306344",
+        "note": ""
+      },
+      {
+        "label": "DIO's World",
+        "range": {
+          "kind": "episode",
+          "from": 71,
+          "to": 74
+        },
+        "groupings": {
+          "arc": "dios-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/DIO's_World_(Story_Arc)?oldid=1319641",
+        "note": ""
+      }
+    ],
+    "jojo-anime-s3": [
+      {
+        "label": "Jotaro Kujo! Meets Josuke Higashikata",
+        "range": {
+          "kind": "episode",
+          "from": 75,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "jotaro-kujo-meets-josuke-higashikata-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jotaro_Kujo!_Meets_Josuke_Higashikata_(Story_Arc)?oldid=1309012",
+        "note": ""
+      },
+      {
+        "label": "Josuke Higashikata! Meets Angelo",
+        "range": {
+          "kind": "episode",
+          "from": 76,
+          "to": 76
+        },
+        "groupings": {
+          "arc": "josuke-higashikata-meets-angelo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Josuke_Higashikata!_Meets_Angelo_(Story_Arc)?oldid=1308938",
+        "note": ""
+      },
+      {
+        "label": "The Nijimura Brothers",
+        "range": {
+          "kind": "episode",
+          "from": 77,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "the-nijimura-brothers-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Nijimura_Brothers_(Story_Arc)?oldid=1308985",
+        "note": ""
+      },
+      {
+        "label": "Koichi Hirose (Echoes)",
+        "range": {
+          "kind": "episode",
+          "from": 80,
+          "to": 80
+        },
+        "groupings": {
+          "arc": "koichi-hirose-echoes-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Koichi_Hirose_(Echoes)_(Story_Arc)?oldid=1309009",
+        "note": ""
+      },
+      {
+        "label": "Toshikazu Hazamada (Surface)",
+        "range": {
+          "kind": "episode",
+          "from": 81,
+          "to": 81
+        },
+        "groupings": {
+          "arc": "toshikazu-hazamada-surface-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Toshikazu_Hazamada_(Surface)_(Story_Arc)?oldid=1308992",
+        "note": ""
+      },
+      {
+        "label": "Yukako Yamagishi Falls in Love",
+        "range": {
+          "kind": "episode",
+          "from": 82,
+          "to": 83
+        },
+        "groupings": {
+          "arc": "yukako-yamagishi-falls-in-love-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yukako_Yamagishi_Falls_in_Love_(Story_Arc)?oldid=1309025",
+        "note": ""
+      },
+      {
+        "label": "Let's Go Eat Some Italian Food",
+        "range": {
+          "kind": "episode",
+          "from": 84,
+          "to": 84
+        },
+        "groupings": {
+          "arc": "lets-go-eat-some-italian-food-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Go_Eat_Some_Italian_Food_(Story_Arc)?oldid=1308932",
+        "note": ""
+      },
+      {
+        "label": "Red Hot Chili Pepper",
+        "range": {
+          "kind": "episode",
+          "from": 85,
+          "to": 86
+        },
+        "groupings": {
+          "arc": "red-hot-chili-pepper-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Red_Hot_Chili_Pepper_(Story_Arc)?oldid=1308939",
+        "note": ""
+      },
+      {
+        "label": "We Picked Up Something Crazy!",
+        "range": {
+          "kind": "episode",
+          "from": 87,
+          "to": 87
+        },
+        "groupings": {
+          "arc": "we-picked-up-something-crazy-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/We_Picked_Up_Something_Crazy!_(Story_Arc)?oldid=1308952",
+        "note": ""
+      },
+      {
+        "label": "Let's Go to the Manga Artist's House",
+        "range": {
+          "kind": "episode",
+          "from": 88,
+          "to": 89
+        },
+        "groupings": {
+          "arc": "lets-go-to-the-manga-artists-house-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Go_to_the_Manga_Artist's_House_(Story_Arc)?oldid=1309000",
+        "note": ""
+      },
+      {
+        "label": "Let's Go Hunting!",
+        "range": {
+          "kind": "episode",
+          "from": 90,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "lets-go-hunting-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Go_Hunting!_(Story_Arc)?oldid=1309007",
+        "note": ""
+      },
+      {
+        "label": "Rohan Kishibe's Adventure",
+        "range": {
+          "kind": "episode",
+          "from": 91,
+          "to": 91
+        },
+        "groupings": {
+          "arc": "rohan-kishibes-adventure-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Rohan_Kishibe's_Adventure_(Story_Arc)?oldid=1308941",
+        "note": ""
+      },
+      {
+        "label": "Shigechi's Harvest",
+        "range": {
+          "kind": "episode",
+          "from": 92,
+          "to": 93
+        },
+        "groupings": {
+          "arc": "shigechis-harvest-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Shigechi's_Harvest_(Story_Arc)?oldid=1308923",
+        "note": ""
+      },
+      {
+        "label": "Yukako Yamagishi Dreams of Cinderella",
+        "range": {
+          "kind": "episode",
+          "from": 94,
+          "to": 94
+        },
+        "groupings": {
+          "arc": "yukako-yamagishi-dreams-of-cinderella-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yukako_Yamagishi_Dreams_of_Cinderella_(Story_Arc)?oldid=1308977",
+        "note": ""
+      },
+      {
+        "label": "Yoshikage Kira Just Wants to Live Quietly",
+        "range": {
+          "kind": "episode",
+          "from": 95,
+          "to": 96
+        },
+        "groupings": {
+          "arc": "yoshikage-kira-just-wants-to-live-quietly-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yoshikage_Kira_Just_Wants_to_Live_Quietly_(Story_Arc)?oldid=1308951",
+        "note": ""
+      },
+      {
+        "label": "Sheer Heart Attack",
+        "range": {
+          "kind": "episode",
+          "from": 97,
+          "to": 98
+        },
+        "groupings": {
+          "arc": "sheer-heart-attack-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sheer_Heart_Attack_(Story_Arc)?oldid=1308994",
+        "note": ""
+      },
+      {
+        "label": "Atom Heart Father",
+        "range": {
+          "kind": "episode",
+          "from": 99,
+          "to": 99
+        },
+        "groupings": {
+          "arc": "atom-heart-father-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Atom_Heart_Father_(Story_Arc)?oldid=1308927",
+        "note": ""
+      },
+      {
+        "label": "Rock-Paper-Scissors Kid is Coming!",
+        "range": {
+          "kind": "episode",
+          "from": 100,
+          "to": 100
+        },
+        "groupings": {
+          "arc": "rock-paper-scissors-kid-is-coming-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Rock-Paper-Scissors_Kid_is_Coming!_(Story_Arc)?oldid=1308947",
+        "note": ""
+      },
+      {
+        "label": "I'm an Alien",
+        "range": {
+          "kind": "episode",
+          "from": 101,
+          "to": 101
+        },
+        "groupings": {
+          "arc": "im-an-alien-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/I'm_an_Alien_(Story_Arc)?oldid=1308931",
+        "note": ""
+      },
+      {
+        "label": "Highway Star",
+        "range": {
+          "kind": "episode",
+          "from": 102,
+          "to": 103
+        },
+        "groupings": {
+          "arc": "highway-star-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Highway_Star_(Story_Arc)?oldid=1308971",
+        "note": ""
+      },
+      {
+        "label": "Cats Love Yoshikage Kira",
+        "range": {
+          "kind": "episode",
+          "from": 104,
+          "to": 104
+        },
+        "groupings": {
+          "arc": "cats-love-yoshikage-kira-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Cats_Love_Yoshikage_Kira_(Story_Arc)?oldid=1308960",
+        "note": ""
+      },
+      {
+        "label": "Let's Live on a Transmission Tower",
+        "range": {
+          "kind": "episode",
+          "from": 105,
+          "to": 106
+        },
+        "groupings": {
+          "arc": "lets-live-on-a-transmission-tower-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Let's_Live_on_a_Transmission_Tower_(Story_Arc)?oldid=1309021",
+        "note": ""
+      },
+      {
+        "label": "Enigma Boy",
+        "range": {
+          "kind": "episode",
+          "from": 107,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "enigma-boy-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Enigma_Boy_(Story_Arc)?oldid=1309004",
+        "note": ""
+      },
+      {
+        "label": "Cheap Trick",
+        "range": {
+          "kind": "episode",
+          "from": 108,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "cheap-trick-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Cheap_Trick_(Story_Arc)?oldid=1308936",
+        "note": ""
+      },
+      {
+        "label": "Another One Bites the Dust",
+        "range": {
+          "kind": "episode",
+          "from": 109,
+          "to": 110
+        },
+        "groupings": {
+          "arc": "another-one-bites-the-dust-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Another_One_Bites_the_Dust_(Story_Arc)?oldid=1309024",
+        "note": ""
+      },
+      {
+        "label": "Crazy Diamond is Unbreakable",
+        "range": {
+          "kind": "episode",
+          "from": 111,
+          "to": 113
+        },
+        "groupings": {
+          "arc": "crazy-diamond-is-unbreakable-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Crazy_Diamond_is_Unbreakable_(Story_Arc)?oldid=1308950",
+        "note": ""
+      }
+    ],
+    "jojo-anime-s4": [
+      {
+        "label": "Gold Experience",
+        "range": {
+          "kind": "episode",
+          "from": 114,
+          "to": 114
+        },
+        "groupings": {
+          "arc": "gold-experience-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gold_Experience_(Story_Arc)?oldid=1308987",
+        "note": ""
+      },
+      {
+        "label": "Bucciarati is Coming",
+        "range": {
+          "kind": "episode",
+          "from": 115,
+          "to": 115
+        },
+        "groupings": {
+          "arc": "bucciarati-is-coming-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Bucciarati_is_Coming_(Story_Arc)?oldid=1308982",
+        "note": ""
+      },
+      {
+        "label": "Meet the Gangster Behind the Wall",
+        "range": {
+          "kind": "episode",
+          "from": 116,
+          "to": 116
+        },
+        "groupings": {
+          "arc": "meet-the-gangster-behind-the-wall-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Meet_the_Gangster_Behind_the_Wall_(Story_Arc)?oldid=1309023",
+        "note": ""
+      },
+      {
+        "label": "Joining the Gang",
+        "range": {
+          "kind": "episode",
+          "from": 117,
+          "to": 117
+        },
+        "groupings": {
+          "arc": "joining-the-gang-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Joining_the_Gang_(Story_Arc)?oldid=1308980",
+        "note": ""
+      },
+      {
+        "label": "The Mystery of Soft Machine",
+        "range": {
+          "kind": "episode",
+          "from": 118,
+          "to": 118
+        },
+        "groupings": {
+          "arc": "the-mystery-of-soft-machine-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Mystery_of_Soft_Machine_(Story_Arc)?oldid=1308928",
+        "note": ""
+      },
+      {
+        "label": "Moody Blues Strikes Back",
+        "range": {
+          "kind": "episode",
+          "from": 119,
+          "to": 119
+        },
+        "groupings": {
+          "arc": "moody-blues-strikes-back-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Moody_Blues_Strikes_Back_(Story_Arc)?oldid=1308942",
+        "note": ""
+      },
+      {
+        "label": "Sex Pistols Appears",
+        "range": {
+          "kind": "episode",
+          "from": 120,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "sex-pistols-appears-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sex_Pistols_Appears_(Story_Arc)?oldid=1309005",
+        "note": ""
+      },
+      {
+        "label": "Narancia's Aerosmith",
+        "range": {
+          "kind": "episode",
+          "from": 122,
+          "to": 124
+        },
+        "groupings": {
+          "arc": "narancias-aerosmith-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Narancia's_Aerosmith_(Story_Arc)?oldid=1308970",
+        "note": ""
+      },
+      {
+        "label": "Man in the Mirror and Purple Haze",
+        "range": {
+          "kind": "episode",
+          "from": 125,
+          "to": 126
+        },
+        "groupings": {
+          "arc": "man-in-the-mirror-and-purple-haze-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Man_in_the_Mirror_and_Purple_Haze_(Story_Arc)?oldid=1308933",
+        "note": ""
+      },
+      {
+        "label": "Express Train to Florence",
+        "range": {
+          "kind": "episode",
+          "from": 127,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "express-train-to-florence-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Express_Train_to_Florence_(Story_Arc)?oldid=1308988",
+        "note": ""
+      },
+      {
+        "label": "The Grateful Dead",
+        "range": {
+          "kind": "episode",
+          "from": 128,
+          "to": 129
+        },
+        "groupings": {
+          "arc": "the-grateful-dead-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Grateful_Dead_(Story_Arc)?oldid=1308974",
+        "note": ""
+      },
+      {
+        "label": "Baby Face",
+        "range": {
+          "kind": "episode",
+          "from": 130,
+          "to": 130
+        },
+        "groupings": {
+          "arc": "baby-face-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Baby_Face_(Story_Arc)?oldid=1308968",
+        "note": ""
+      },
+      {
+        "label": "White Album",
+        "range": {
+          "kind": "episode",
+          "from": 131,
+          "to": 132
+        },
+        "groupings": {
+          "arc": "white-album-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/White_Album_(Story_Arc)?oldid=1309010",
+        "note": ""
+      },
+      {
+        "label": "The Mystery of King Crimson",
+        "range": {
+          "kind": "episode",
+          "from": 133,
+          "to": 134
+        },
+        "groupings": {
+          "arc": "the-mystery-of-king-crimson-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Mystery_of_King_Crimson_(Story_Arc)?oldid=1308946",
+        "note": ""
+      },
+      {
+        "label": "Clash and Talking Head",
+        "range": {
+          "kind": "episode",
+          "from": 135,
+          "to": 136
+        },
+        "groupings": {
+          "arc": "clash-and-talking-head-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Clash_and_Talking_Head_(Story_Arc)?oldid=1309013",
+        "note": ""
+      },
+      {
+        "label": "Notorious B.I.G",
+        "range": {
+          "kind": "episode",
+          "from": 137,
+          "to": 138
+        },
+        "groupings": {
+          "arc": "notorious-big-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Notorious_B.I.G_(Story_Arc)?oldid=1309032",
+        "note": ""
+      },
+      {
+        "label": "My Name is Doppio",
+        "range": {
+          "kind": "episode",
+          "from": 139,
+          "to": 139
+        },
+        "groupings": {
+          "arc": "my-name-is-doppio-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/My_Name_is_Doppio_(Story_Arc)?oldid=1308964",
+        "note": ""
+      },
+      {
+        "label": "King Crimson vs. Metallica",
+        "range": {
+          "kind": "episode",
+          "from": 140,
+          "to": 141
+        },
+        "groupings": {
+          "arc": "king-crimson-vs-metallica-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/King_Crimson_vs._Metallica_(Story_Arc)?oldid=1308925",
+        "note": ""
+      },
+      {
+        "label": "Pronto! On the Line",
+        "range": {
+          "kind": "episode",
+          "from": 142,
+          "to": 142
+        },
+        "groupings": {
+          "arc": "pronto-on-the-line-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Pronto!_On_the_Line_(Story_Arc)?oldid=1346571",
+        "note": ""
+      },
+      {
+        "label": "\"Green Day\" and \"Oasis\"",
+        "range": {
+          "kind": "episode",
+          "from": 143,
+          "to": 145
+        },
+        "groupings": {
+          "arc": "green-day-and-oasis-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/\"Green_Day\"_and_\"Oasis\"_(Story_Arc)?oldid=1308999",
+        "note": ""
+      },
+      {
+        "label": "His Name is Diavolo",
+        "range": {
+          "kind": "episode",
+          "from": 146,
+          "to": 146
+        },
+        "groupings": {
+          "arc": "his-name-is-diavolo-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/His_Name_is_Diavolo_(Story_Arc)?oldid=1309039",
+        "note": ""
+      },
+      {
+        "label": "The Requiem Quietly Plays",
+        "range": {
+          "kind": "episode",
+          "from": 147,
+          "to": 148
+        },
+        "groupings": {
+          "arc": "the-requiem-quietly-plays-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Requiem_Quietly_Plays_(Story_Arc)?oldid=1308986",
+        "note": ""
+      },
+      {
+        "label": "Diavolo Surfaces",
+        "range": {
+          "kind": "episode",
+          "from": 149,
+          "to": 149
+        },
+        "groupings": {
+          "arc": "diavolo-surfaces-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Diavolo_Surfaces_(Story_Arc)?oldid=1308975",
+        "note": ""
+      },
+      {
+        "label": "Gold Experience Requiem",
+        "range": {
+          "kind": "episode",
+          "from": 150,
+          "to": 151
+        },
+        "groupings": {
+          "arc": "gold-experience-requiem-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gold_Experience_Requiem_(Story_Arc)?oldid=1308948",
+        "note": ""
+      },
+      {
+        "label": "Sleeping Slaves",
+        "range": {
+          "kind": "episode",
+          "from": 152,
+          "to": 152
+        },
+        "groupings": {
+          "arc": "sleeping-slaves-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sleeping_Slaves_(Story_Arc)?oldid=1308957",
+        "note": ""
+      }
+    ],
+    "jojo-anime-s5": [
+      {
+        "label": "Stone Ocean",
+        "range": {
+          "kind": "episode",
+          "from": 153,
+          "to": 153
+        },
+        "groupings": {
+          "arc": "stone-ocean-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Stone_Ocean_(Story_Arc)?oldid=1309011",
+        "note": ""
+      },
+      {
+        "label": "Prisoner FE40536: Jolyne Cujoh",
+        "range": {
+          "kind": "episode",
+          "from": 154,
+          "to": 154
+        },
+        "groupings": {
+          "arc": "prisoner-fe40536-jolyne-cujoh-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Prisoner_FE40536:_Jolyne_Cujoh_(Story_Arc)?oldid=1309022",
+        "note": ""
+      },
+      {
+        "label": "The Visitor",
+        "range": {
+          "kind": "episode",
+          "from": 155,
+          "to": 157
+        },
+        "groupings": {
+          "arc": "the-visitor-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Visitor_(Story_Arc)?oldid=1308978",
+        "note": ""
+      },
+      {
+        "label": "Ermes's Stickers",
+        "range": {
+          "kind": "episode",
+          "from": 158,
+          "to": 158
+        },
+        "groupings": {
+          "arc": "ermess-stickers-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Ermes's_Stickers_(Story_Arc)?oldid=1314670",
+        "note": ""
+      },
+      {
+        "label": "There's Six of Us!",
+        "range": {
+          "kind": "episode",
+          "from": 159,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "theres-six-of-us-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/There's_Six_of_Us!_(Story_Arc)?oldid=1308949",
+        "note": ""
+      },
+      {
+        "label": "Foo Fighters",
+        "range": {
+          "kind": "episode",
+          "from": 160,
+          "to": 160
+        },
+        "groupings": {
+          "arc": "foo-fighters-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Foo_Fighters_(Story_Arc)?oldid=1308929",
+        "note": ""
+      },
+      {
+        "label": "Debt Collector Marilyn Manson",
+        "range": {
+          "kind": "episode",
+          "from": 161,
+          "to": 161
+        },
+        "groupings": {
+          "arc": "debt-collector-marilyn-manson-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Debt_Collector_Marilyn_Manson_(Story_Arc)?oldid=1309026",
+        "note": ""
+      },
+      {
+        "label": "Operation Savage Garden",
+        "range": {
+          "kind": "episode",
+          "from": 162,
+          "to": 163
+        },
+        "groupings": {
+          "arc": "operation-savage-garden-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Operation_Savage_Garden_(Story_Arc)?oldid=1309015",
+        "note": ""
+      },
+      {
+        "label": "Torrential Downpour Warning",
+        "range": {
+          "kind": "episode",
+          "from": 164,
+          "to": 164
+        },
+        "groupings": {
+          "arc": "torrential-downpour-warning-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Torrential_Downpour_Warning_(Story_Arc)?oldid=1309003",
+        "note": ""
+      },
+      {
+        "label": "Kiss of Love and Revenge",
+        "range": {
+          "kind": "episode",
+          "from": 165,
+          "to": 166
+        },
+        "groupings": {
+          "arc": "kiss-of-love-and-revenge-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Kiss_of_Love_and_Revenge_(Story_Arc)?oldid=1308930",
+        "note": ""
+      },
+      {
+        "label": "The Secret of Guard Westwood",
+        "range": {
+          "kind": "episode",
+          "from": 167,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "the-secret-of-guard-westwood-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Secret_of_Guard_Westwood_(Story_Arc)?oldid=1309031",
+        "note": ""
+      },
+      {
+        "label": "Enter the Dragon's Dream",
+        "range": {
+          "kind": "episode",
+          "from": 169,
+          "to": 170
+        },
+        "groupings": {
+          "arc": "enter-the-dragons-dream-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Enter_the_Dragon's_Dream_(Story_Arc)?oldid=1308993",
+        "note": ""
+      },
+      {
+        "label": "Birth of the \"Green\"",
+        "range": {
+          "kind": "episode",
+          "from": 171,
+          "to": 171
+        },
+        "groupings": {
+          "arc": "birth-of-the-green-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Birth_of_the_\"Green\"_(Story_Arc)?oldid=1309042",
+        "note": ""
+      },
+      {
+        "label": "Yo-Yo Ma is Coming!",
+        "range": {
+          "kind": "episode",
+          "from": 172,
+          "to": 172
+        },
+        "groupings": {
+          "arc": "yo-yo-ma-is-coming-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Yo-Yo_Ma_is_Coming!_(Story_Arc)?oldid=1351322",
+        "note": ""
+      },
+      {
+        "label": "Awaken",
+        "range": {
+          "kind": "episode",
+          "from": 173,
+          "to": 173
+        },
+        "groupings": {
+          "arc": "awaken-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Awaken_(Story_Arc)?oldid=1309046",
+        "note": ""
+      },
+      {
+        "label": "Whitesnake - The Pursuer",
+        "range": {
+          "kind": "episode",
+          "from": 174,
+          "to": 174
+        },
+        "groupings": {
+          "arc": "whitesnake-the-pursuer-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Whitesnake_-_The_Pursuer_(Story_Arc)?oldid=1308953",
+        "note": ""
+      },
+      {
+        "label": "Jail House Lock!",
+        "range": {
+          "kind": "episode",
+          "from": 175,
+          "to": 176
+        },
+        "groupings": {
+          "arc": "jail-house-lock-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Jail_House_Lock!_(Story_Arc)?oldid=1308944",
+        "note": ""
+      },
+      {
+        "label": "Bohemian Rhapsody",
+        "range": {
+          "kind": "episode",
+          "from": 177,
+          "to": 178
+        },
+        "groupings": {
+          "arc": "bohemian-rhapsody-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Bohemian_Rhapsody_(Story_Arc)?oldid=1308969",
+        "note": ""
+      },
+      {
+        "label": "Sky High",
+        "range": {
+          "kind": "episode",
+          "from": 179,
+          "to": 179
+        },
+        "groupings": {
+          "arc": "sky-high-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Sky_High_(Story_Arc)?oldid=1353193",
+        "note": ""
+      },
+      {
+        "label": "Under World",
+        "range": {
+          "kind": "episode",
+          "from": 180,
+          "to": 181
+        },
+        "groupings": {
+          "arc": "under-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Under_World_(Story_Arc)?oldid=1309016",
+        "note": ""
+      },
+      {
+        "label": "Heavy Weather",
+        "range": {
+          "kind": "episode",
+          "from": 182,
+          "to": 184
+        },
+        "groupings": {
+          "arc": "heavy-weather-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Heavy_Weather_(Story_Arc)?oldid=1309047",
+        "note": ""
+      },
+      {
+        "label": "Gravity of the New Moon",
+        "range": {
+          "kind": "episode",
+          "from": 185,
+          "to": 185
+        },
+        "groupings": {
+          "arc": "gravity-of-the-new-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gravity_of_the_New_Moon_(Story_Arc)?oldid=1308991",
+        "note": ""
+      },
+      {
+        "label": "C-MOON",
+        "range": {
+          "kind": "episode",
+          "from": 186,
+          "to": 187
+        },
+        "groupings": {
+          "arc": "c-moon-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/C-MOON_(Story_Arc)?oldid=1308979",
+        "note": ""
+      },
+      {
+        "label": "Made in Heaven",
+        "range": {
+          "kind": "episode",
+          "from": 188,
+          "to": 190
+        },
+        "groupings": {
+          "arc": "made-in-heaven-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Made_in_Heaven_(Story_Arc)?oldid=1309034",
+        "note": ""
+      }
+    ],
+    "jojo-steel-ball-run-anime-s1": [
+      {
+        "label": "1st Stage",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 1
+        },
+        "groupings": {
+          "arc": "1st-stage-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/1st_Stage_(Story_Arc)?oldid=1349575",
+        "note": ""
+      },
+      {
+        "label": "Across the Arizona Desert",
+        "range": {
+          "kind": "episode",
+          "from": 2,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "across-the-arizona-desert-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Across_the_Arizona_Desert_(Story_Arc)?oldid=1343266",
+        "note": ""
+      },
+      {
+        "label": "The Desert-Born Outlaws",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "the-desert-born-outlaws-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Desert-Born_Outlaws_(Story_Arc)?oldid=1348918",
+        "note": ""
+      },
+      {
+        "label": "The Devil's Palm",
+        "range": {
+          "kind": "episode",
+          "from": 4,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "the-devils-palm-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Devil's_Palm_(Story_Arc)?oldid=1348916",
+        "note": ""
+      },
+      {
+        "label": "The Terrorist from a Faraway Country",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "the-terrorist-from-a-faraway-country-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/The_Terrorist_from_a_Faraway_Country_(Story_Arc)?oldid=1348914",
+        "note": ""
+      },
+      {
+        "label": "Gyro Zeppeli's Destiny",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "gyro-zeppelis-destiny-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Gyro_Zeppeli's_Destiny_(Story_Arc)?oldid=1348919",
+        "note": ""
+      },
+      {
+        "label": "Tusk",
+        "range": {
+          "kind": "episode",
+          "from": 7,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "tusk-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Tusk_(Story_Arc)?oldid=1350368",
+        "note": ""
+      },
+      {
+        "label": "Scary Monsters",
+        "range": {
+          "kind": "episode",
+          "from": 9,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "scary-monsters-arc"
+        },
+        "filler": false,
+        "source_url": "https://jojowiki.com/Scary_Monsters_(Story_Arc)?oldid=1366349",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {
+    "jojo-ova-s1": {
+      "part": "stardust-crusaders"
+    },
+    "jojo-ova-s2": {
+      "part": "stardust-crusaders"
+    },
+    "jojo-phantom-blood-film": {
+      "part": "phantom-blood"
+    },
+    "jojo-diamond-is-unbreakable-chapter-1": {
+      "part": "diamond-is-unbreakable"
+    }
+  },
+  "not_found": {
+    "anime arcs without an episode of their own": "Every anime episode is given to the arc with most chapters in it, using the chapter list on each JoJo Wiki episode page (partial chapters count half). These arcs never win an episode, so they have no anime segment: A Letter from the Past; Ripple Overdrive; The Three from a Faraway Land; Stroheim's Unit Strikes Back; Yoshikage Kira's New Situation; My Dad is Not My Dad; Spice Girl; Stone Free; F.F. - The Witness; San Diego Beach",
+    "steel-ball-run anime, not adapted yet": "Episodes 1–11 reach chapter 783; later Steel Ball Run arcs have no anime segment yet: The World of Man; The Green Tomb; Catch the Rainbow (On a Stormy Night...); Silent Way; The Promised Land: Sugar Mountain; Tubular Bells; Wrecking Ball; Civil War; Both Sides Now; Chocolate Disco; D4C; Ticket to Ride; Ball Breaker; Break My Heart, Break Your Heart; High Voltage; The World of Stars and Stripes",
+    "jojo-manga-sbr ch 996-998": "Chapters 996–998 (The JoJoLands 39–41, uncollected) are not yet assigned to an arc by the JoJo Wiki (its arc list ends at \"Point Blank Seal\", TJL 33–38).",
+    "jojo-steel-ball-run-anime-s1 ep 12": "Episode 12 (December 4, 2026) has no chapter list yet (\"TBA\" on the JoJo Wiki).",
+    "jojo-ova": "No segments: the OVA adapts Stardust Crusaders out of order (episodes 8–13 were made first), and the JoJo Wiki only notes OVA episodes loosely per arc.",
+    "jojo-manga-original part 3 year": "Stardust Crusaders: Wikipedia (manga) \"In Japan, 1987\" with a note \"The arc's setting was later changed to 1988\"; JoJo Wiki \"The story begins in the year 1988 in Tokyo\". Disputed 1987/1988.",
+    "jojo-wiki revisions": "Module:SAVariables/data oldid=1346526; Category:Story Arcs https://jojowiki.com/Category:Story_Arcs?oldid=1362902"
+  },
+  "summary": "9 Parts (scheme 'part') over 188 story arcs from the JoJo Wiki's Category:Story Arcs list (Module:SAVariables/data gives the order and names; each arc page's infobox gives its chapters and episodes). Manga segments use the JoJo Wiki's overall chapter numbers (1–752 for Parts 1–6, 753–995 for Parts 7–9; e.g. Battle Tendency ch. 1 = 45, Stone Ocean ch. 1 = 595, Steel Ball Run ch. 1 = 753), which match Wikipedia's chapter lists for Parts 1–5. Anime segments use overall episode numbers matching the season units (S1 1–26, S2 27–74, S3 75–113, S4 114–152, S5 153–190); Steel Ball Run anime uses 1–12. Boundary episodes go to the arc with most chapters in the episode. No filler is marked. One overlap (Stone Ocean ch. 30 in two arcs) was given to the earlier arc."
+}

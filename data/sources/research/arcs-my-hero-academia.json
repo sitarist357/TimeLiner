@@ -1,0 +1,1353 @@
+{
+  "universe": "my-hero-academia",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Saga",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "ua-beginnings-saga",
+          "label": "U.A. Beginnings Saga",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "rise-of-villains-saga",
+          "label": "Rise of Villains Saga",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "final-act-saga",
+          "label": "Final Act Saga",
+          "order": 3,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "entrance-exam-arc",
+          "label": "Entrance Exam Arc",
+          "order": 1,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "quirk-apprehension-test-arc",
+          "label": "Quirk Apprehension Test Arc",
+          "order": 2,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "battle-trial-arc",
+          "label": "Battle Trial Arc",
+          "order": 3,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "usj-arc",
+          "label": "U.S.J. Arc",
+          "order": 4,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "ua-sports-festival-arc",
+          "label": "U.A. Sports Festival Arc",
+          "order": 5,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "vs-hero-killer-arc",
+          "label": "Vs. Hero Killer Arc",
+          "order": 6,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "final-exams-arc",
+          "label": "Final Exams Arc",
+          "order": 7,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "forest-training-camp-arc",
+          "label": "Forest Training Camp Arc",
+          "order": 8,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "hideout-raid-arc",
+          "label": "Hideout Raid Arc",
+          "order": 9,
+          "parent": "ua-beginnings-saga"
+        },
+        {
+          "id": "provisional-hero-license-exam-arc",
+          "label": "Provisional Hero License Exam Arc",
+          "order": 10,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "shie-hassaikai-arc",
+          "label": "Shie Hassaikai Arc",
+          "order": 11,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "remedial-course-arc",
+          "label": "Remedial Course Arc",
+          "order": 12,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "ua-school-festival-arc",
+          "label": "U.A. School Festival Arc",
+          "order": 13,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "pro-hero-arc",
+          "label": "Pro Hero Arc",
+          "order": 14,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "joint-training-arc",
+          "label": "Joint Training Arc",
+          "order": 15,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "meta-liberation-army-arc",
+          "label": "Meta Liberation Army Arc",
+          "order": 16,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "endeavor-agency-arc",
+          "label": "Endeavor Agency Arc",
+          "order": 17,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "paranormal-liberation-war-arc",
+          "label": "Paranormal Liberation War Arc",
+          "order": 18,
+          "parent": "rise-of-villains-saga"
+        },
+        {
+          "id": "dark-hero-arc",
+          "label": "Dark Hero Arc",
+          "order": 19,
+          "parent": "final-act-saga"
+        },
+        {
+          "id": "star-and-stripe-arc",
+          "label": "Star and Stripe Arc",
+          "order": 20,
+          "parent": "final-act-saga"
+        },
+        {
+          "id": "ua-traitor-arc",
+          "label": "U.A. Traitor Arc",
+          "order": 21,
+          "parent": "final-act-saga"
+        },
+        {
+          "id": "final-war-arc",
+          "label": "Final War Arc",
+          "order": 22,
+          "parent": "final-act-saga"
+        },
+        {
+          "id": "epilogue-arc",
+          "label": "Epilogue Arc",
+          "order": 23,
+          "parent": "final-act-saga"
+        },
+        {
+          "id": "vigilantes-beginnings-arc",
+          "label": "Vigilantes Beginnings Arc",
+          "order": 101,
+          "parent": null
+        },
+        {
+          "id": "stendhal-arc",
+          "label": "Stendhal Arc",
+          "order": 102,
+          "parent": null
+        },
+        {
+          "id": "senpai-arc",
+          "label": "Senpai Arc",
+          "order": 103,
+          "parent": null
+        },
+        {
+          "id": "vs-queen-bee-arc",
+          "label": "Vs. Queen Bee Arc",
+          "order": 104,
+          "parent": null
+        },
+        {
+          "id": "osaka-incident-arc",
+          "label": "Osaka Incident Arc",
+          "order": 105,
+          "parent": null
+        },
+        {
+          "id": "team-ups-arc",
+          "label": "Team Ups Arc",
+          "order": 106,
+          "parent": null
+        },
+        {
+          "id": "sky-egg-arc",
+          "label": "Sky Egg Arc",
+          "order": 107,
+          "parent": null
+        },
+        {
+          "id": "school-days-arc",
+          "label": "School Days Arc",
+          "order": 108,
+          "parent": null
+        },
+        {
+          "id": "final-performance-arc",
+          "label": "Final Performance Arc",
+          "order": 109,
+          "parent": null
+        },
+        {
+          "id": "underground-masquerade-arc",
+          "label": "Underground Masquerade Arc",
+          "order": 110,
+          "parent": null
+        },
+        {
+          "id": "naruhata-lockdown-arc",
+          "label": "Naruhata Lockdown Arc",
+          "order": 111,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "mha-anime": [
+      "saga",
+      "arc"
+    ],
+    "mha-manga": [
+      "saga",
+      "arc"
+    ]
+  },
+  "segments": {
+    "mha-anime-s1": [
+      {
+        "label": "Entrance Exam Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "entrance-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Entrance_Exam_Arc?oldid=491284",
+        "note": ""
+      },
+      {
+        "label": "Quirk Apprehension Test Arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "quirk-apprehension-test-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Quirk_Apprehension_Test_Arc?oldid=491289",
+        "note": ""
+      },
+      {
+        "label": "Battle Trial Arc",
+        "range": {
+          "kind": "episode",
+          "from": 7,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "battle-trial-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Battle_Trial_Arc?oldid=491288",
+        "note": "The wiki lists episode 6 under both this arc and the Quirk Apprehension Test Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "U.S.J. Arc",
+        "range": {
+          "kind": "episode",
+          "from": 9,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "usj-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.S.J._Arc?oldid=491536",
+        "note": ""
+      }
+    ],
+    "mha-anime-s2": [
+      {
+        "label": "U.A. Sports Festival Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "ua-sports-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.A._Sports_Festival_Arc?oldid=495199",
+        "note": ""
+      },
+      {
+        "label": "Vs. Hero Killer Arc",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "vs-hero-killer-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Vs._Hero_Killer_Arc?oldid=496011",
+        "note": ""
+      },
+      {
+        "label": "Final Exams Arc",
+        "range": {
+          "kind": "episode",
+          "from": 34,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "final-exams-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Final_Exams_Arc?oldid=496086",
+        "note": ""
+      }
+    ],
+    "mha-anime-s3": [
+      {
+        "label": "Forest Training Camp Arc",
+        "range": {
+          "kind": "episode",
+          "from": 39,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "forest-training-camp-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Forest_Training_Camp_Arc?oldid=494767",
+        "note": ""
+      },
+      {
+        "label": "Hideout Raid Arc",
+        "range": {
+          "kind": "episode",
+          "from": 46,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "hideout-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Hideout_Raid_Arc?oldid=491566",
+        "note": ""
+      },
+      {
+        "label": "Provisional Hero License Exam Arc",
+        "range": {
+          "kind": "episode",
+          "from": 51,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "provisional-hero-license-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Provisional_Hero_License_Exam_Arc?oldid=491705",
+        "note": ""
+      },
+      {
+        "label": "Provisional Hero License Exam Arc (anime-original episode)",
+        "range": {
+          "kind": "episode",
+          "from": 58,
+          "to": 58
+        },
+        "groupings": {
+          "arc": "provisional-hero-license-exam-arc"
+        },
+        "filler": true,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Episode_58?oldid=488932",
+        "note": "MHA Wiki, Episode 58: \"This episode is completely comprised of anime-original content and acts as a prologue for the movie My Hero Academia: Two Heroes.\""
+      },
+      {
+        "label": "Provisional Hero License Exam Arc",
+        "range": {
+          "kind": "episode",
+          "from": 59,
+          "to": 62
+        },
+        "groupings": {
+          "arc": "provisional-hero-license-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Provisional_Hero_License_Exam_Arc?oldid=491705",
+        "note": ""
+      },
+      {
+        "label": "Shie Hassaikai Arc",
+        "range": {
+          "kind": "episode",
+          "from": 63,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "shie-hassaikai-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Shie_Hassaikai_Arc?oldid=495933",
+        "note": "The wiki lists episode 62 under both this arc and the Provisional Hero License Exam Arc; it is kept with the earlier arc so segments do not overlap."
+      }
+    ],
+    "mha-anime-s4": [
+      {
+        "label": "Shie Hassaikai Arc",
+        "range": {
+          "kind": "episode",
+          "from": 64,
+          "to": 78
+        },
+        "groupings": {
+          "arc": "shie-hassaikai-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Shie_Hassaikai_Arc?oldid=495933",
+        "note": "The wiki lists episode 62 under both this arc and the Provisional Hero License Exam Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Remedial Course Arc",
+        "range": {
+          "kind": "episode",
+          "from": 79,
+          "to": 80
+        },
+        "groupings": {
+          "arc": "remedial-course-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Remedial_Course_Arc?oldid=494768",
+        "note": "The wiki lists episode 78 under both this arc and the Shie Hassaikai Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "U.A. School Festival Arc",
+        "range": {
+          "kind": "episode",
+          "from": 81,
+          "to": 86
+        },
+        "groupings": {
+          "arc": "ua-school-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.A._School_Festival_Arc?oldid=491606",
+        "note": ""
+      },
+      {
+        "label": "Pro Hero Arc",
+        "range": {
+          "kind": "episode",
+          "from": 87,
+          "to": 88
+        },
+        "groupings": {
+          "arc": "pro-hero-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Pro_Hero_Arc?oldid=491607",
+        "note": ""
+      }
+    ],
+    "mha-anime-s5": [
+      {
+        "label": "Pro Hero Arc",
+        "range": {
+          "kind": "episode",
+          "from": 89,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "pro-hero-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Pro_Hero_Arc?oldid=491607",
+        "note": ""
+      },
+      {
+        "label": "Joint Training Arc",
+        "range": {
+          "kind": "episode",
+          "from": 91,
+          "to": 100
+        },
+        "groupings": {
+          "arc": "joint-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Joint_Training_Arc?oldid=491626",
+        "note": ""
+      },
+      {
+        "label": "Endeavor Agency Arc",
+        "range": {
+          "kind": "episode",
+          "from": 101,
+          "to": 103
+        },
+        "groupings": {
+          "arc": "endeavor-agency-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Endeavor_Agency_Arc?oldid=491630",
+        "note": ""
+      },
+      {
+        "label": "Endeavor Agency Arc (anime-original episode)",
+        "range": {
+          "kind": "episode",
+          "from": 104,
+          "to": 104
+        },
+        "groupings": {
+          "arc": "endeavor-agency-arc"
+        },
+        "filler": true,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Episode_104?oldid=493690",
+        "note": "MHA Wiki, Episode 104: \"This episode is completely comprised of anime-original content, and acts as a prologue to the movie My Hero Academia: World Heroes' Mission.\""
+      },
+      {
+        "label": "Endeavor Agency Arc",
+        "range": {
+          "kind": "episode",
+          "from": 105,
+          "to": 106
+        },
+        "groupings": {
+          "arc": "endeavor-agency-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Endeavor_Agency_Arc?oldid=491630",
+        "note": ""
+      },
+      {
+        "label": "Paranormal Liberation War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 107,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "paranormal-liberation-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Paranormal_Liberation_War_Arc?oldid=491631",
+        "note": "Wiki episodes: \"Episode 107, 113 - 131\"; the anime interleaves it with the Meta Liberation Army Arc."
+      },
+      {
+        "label": "Meta Liberation Army Arc",
+        "range": {
+          "kind": "episode",
+          "from": 108,
+          "to": 112
+        },
+        "groupings": {
+          "arc": "meta-liberation-army-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Meta_Liberation_Army_Arc?oldid=496454",
+        "note": "Wiki episodes: \"Episode 100, 108 - 112, 126\". Episode 100 is kept with the Joint Training Arc (listed under both)."
+      },
+      {
+        "label": "Paranormal Liberation War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 113,
+          "to": 113
+        },
+        "groupings": {
+          "arc": "paranormal-liberation-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Paranormal_Liberation_War_Arc?oldid=491631",
+        "note": ""
+      }
+    ],
+    "mha-anime-s6": [
+      {
+        "label": "Paranormal Liberation War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 114,
+          "to": 125
+        },
+        "groupings": {
+          "arc": "paranormal-liberation-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Paranormal_Liberation_War_Arc?oldid=491631",
+        "note": ""
+      },
+      {
+        "label": "Meta Liberation Army Arc",
+        "range": {
+          "kind": "episode",
+          "from": 126,
+          "to": 126
+        },
+        "groupings": {
+          "arc": "meta-liberation-army-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Meta_Liberation_Army_Arc?oldid=496454",
+        "note": ""
+      },
+      {
+        "label": "Paranormal Liberation War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 127,
+          "to": 131
+        },
+        "groupings": {
+          "arc": "paranormal-liberation-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Paranormal_Liberation_War_Arc?oldid=491631",
+        "note": ""
+      },
+      {
+        "label": "Dark Hero Arc",
+        "range": {
+          "kind": "episode",
+          "from": 132,
+          "to": 138
+        },
+        "groupings": {
+          "arc": "dark-hero-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Dark_Hero_Arc?oldid=492654",
+        "note": ""
+      }
+    ],
+    "mha-anime-s7": [
+      {
+        "label": "Star and Stripe Arc",
+        "range": {
+          "kind": "episode",
+          "from": 139,
+          "to": 140
+        },
+        "groupings": {
+          "arc": "star-and-stripe-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Star_and_Stripe_Arc?oldid=491642",
+        "note": ""
+      },
+      {
+        "label": "U.A. Traitor Arc",
+        "range": {
+          "kind": "episode",
+          "from": 141,
+          "to": 143
+        },
+        "groupings": {
+          "arc": "ua-traitor-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.A._Traitor_Arc?oldid=491643",
+        "note": "The wiki lists episode 140 under both this arc and the Star and Stripe Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Final War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 144,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "final-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Final_War_Arc?oldid=491644",
+        "note": "The wiki lists episode 143 under both this arc and the U.A. Traitor Arc; it is kept with the earlier arc so segments do not overlap."
+      }
+    ],
+    "mha-anime-s8": [
+      {
+        "label": "Final War Arc",
+        "range": {
+          "kind": "episode",
+          "from": 160,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "final-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Final_War_Arc?oldid=491644",
+        "note": "The wiki lists episode 143 under both this arc and the U.A. Traitor Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Epilogue Arc",
+        "range": {
+          "kind": "episode",
+          "from": 169,
+          "to": 170
+        },
+        "groupings": {
+          "arc": "epilogue-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Epilogue_Arc?oldid=492073",
+        "note": "The wiki lists episode 168 under both this arc and the Final War Arc; it is kept with the earlier arc so segments do not overlap. The wiki range runs on to the bonus special and an OVA (\"Episode 168 - 171.5\")."
+      }
+    ],
+    "mha-vigilantes-anime-s1": [
+      {
+        "label": "Vigilantes Beginnings Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "vigilantes-beginnings-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Vigilantes_Beginnings_Arc?oldid=444532",
+        "note": ""
+      },
+      {
+        "label": "Stendhal Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "stendhal-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Stendhal_Arc?oldid=474279",
+        "note": "The wiki lists episode 5 under both this arc and the Vigilantes Beginnings Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Senpai Arc",
+        "range": {
+          "kind": "episode",
+          "from": 7,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "senpai-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Senpai_Arc?oldid=485406",
+        "note": ""
+      },
+      {
+        "label": "Vs. Queen Bee Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "vs-queen-bee-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Vs._Queen_Bee_Arc?oldid=474283",
+        "note": ""
+      }
+    ],
+    "mha-vigilantes-anime-s2": [
+      {
+        "label": "Osaka Incident Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "osaka-incident-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Osaka_Incident_Arc?oldid=479240",
+        "note": "The wiki lists episode 13 under both this arc and the Vs. Queen Bee Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Team Ups Arc",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "team-ups-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Team_Ups_Arc?oldid=494866",
+        "note": ""
+      },
+      {
+        "label": "School Days Arc",
+        "range": {
+          "kind": "episode",
+          "from": 19,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "school-days-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/School_Days_Arc?oldid=481432",
+        "note": "The anime airs School Days (manga ch. 59-65) before Sky Egg (ch. 46-58)."
+      },
+      {
+        "label": "Sky Egg Arc",
+        "range": {
+          "kind": "episode",
+          "from": 22,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "sky-egg-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Sky_Egg_Arc?oldid=482723",
+        "note": ""
+      }
+    ],
+    "mha-manga": [
+      {
+        "label": "Entrance Exam Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "entrance-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Entrance_Exam_Arc?oldid=491284",
+        "note": ""
+      },
+      {
+        "label": "Quirk Apprehension Test Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "quirk-apprehension-test-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Quirk_Apprehension_Test_Arc?oldid=491289",
+        "note": ""
+      },
+      {
+        "label": "Battle Trial Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 8,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "battle-trial-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Battle_Trial_Arc?oldid=491288",
+        "note": ""
+      },
+      {
+        "label": "U.S.J. Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 12,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "usj-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.S.J._Arc?oldid=491536",
+        "note": ""
+      },
+      {
+        "label": "U.A. Sports Festival Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 22,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "ua-sports-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.A._Sports_Festival_Arc?oldid=495199",
+        "note": ""
+      },
+      {
+        "label": "Vs. Hero Killer Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 45,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "vs-hero-killer-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Vs._Hero_Killer_Arc?oldid=496011",
+        "note": ""
+      },
+      {
+        "label": "Final Exams Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 69
+        },
+        "groupings": {
+          "arc": "final-exams-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Final_Exams_Arc?oldid=496086",
+        "note": ""
+      },
+      {
+        "label": "Forest Training Camp Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 70,
+          "to": 83
+        },
+        "groupings": {
+          "arc": "forest-training-camp-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Forest_Training_Camp_Arc?oldid=494767",
+        "note": ""
+      },
+      {
+        "label": "Hideout Raid Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 84,
+          "to": 97
+        },
+        "groupings": {
+          "arc": "hideout-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Hideout_Raid_Arc?oldid=491566",
+        "note": ""
+      },
+      {
+        "label": "Provisional Hero License Exam Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 98,
+          "to": 121
+        },
+        "groupings": {
+          "arc": "provisional-hero-license-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Provisional_Hero_License_Exam_Arc?oldid=491705",
+        "note": ""
+      },
+      {
+        "label": "Shie Hassaikai Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 122,
+          "to": 162
+        },
+        "groupings": {
+          "arc": "shie-hassaikai-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Shie_Hassaikai_Arc?oldid=495933",
+        "note": ""
+      },
+      {
+        "label": "Remedial Course Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 163,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "remedial-course-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Remedial_Course_Arc?oldid=494768",
+        "note": ""
+      },
+      {
+        "label": "U.A. School Festival Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 169,
+          "to": 183
+        },
+        "groupings": {
+          "arc": "ua-school-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.A._School_Festival_Arc?oldid=491606",
+        "note": ""
+      },
+      {
+        "label": "Pro Hero Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 184,
+          "to": 193
+        },
+        "groupings": {
+          "arc": "pro-hero-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Pro_Hero_Arc?oldid=491607",
+        "note": ""
+      },
+      {
+        "label": "Joint Training Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 194,
+          "to": 217
+        },
+        "groupings": {
+          "arc": "joint-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Joint_Training_Arc?oldid=491626",
+        "note": ""
+      },
+      {
+        "label": "Meta Liberation Army Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 218,
+          "to": 240
+        },
+        "groupings": {
+          "arc": "meta-liberation-army-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Meta_Liberation_Army_Arc?oldid=496454",
+        "note": ""
+      },
+      {
+        "label": "Endeavor Agency Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 241,
+          "to": 252
+        },
+        "groupings": {
+          "arc": "endeavor-agency-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Endeavor_Agency_Arc?oldid=491630",
+        "note": ""
+      },
+      {
+        "label": "Paranormal Liberation War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 253,
+          "to": 306
+        },
+        "groupings": {
+          "arc": "paranormal-liberation-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Paranormal_Liberation_War_Arc?oldid=491631",
+        "note": ""
+      },
+      {
+        "label": "Dark Hero Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 307,
+          "to": 328
+        },
+        "groupings": {
+          "arc": "dark-hero-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Dark_Hero_Arc?oldid=492654",
+        "note": ""
+      },
+      {
+        "label": "Star and Stripe Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 329,
+          "to": 334
+        },
+        "groupings": {
+          "arc": "star-and-stripe-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Star_and_Stripe_Arc?oldid=491642",
+        "note": ""
+      },
+      {
+        "label": "U.A. Traitor Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 335,
+          "to": 342
+        },
+        "groupings": {
+          "arc": "ua-traitor-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/U.A._Traitor_Arc?oldid=491643",
+        "note": ""
+      },
+      {
+        "label": "Final War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 343,
+          "to": 424
+        },
+        "groupings": {
+          "arc": "final-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Final_War_Arc?oldid=491644",
+        "note": ""
+      },
+      {
+        "label": "Epilogue Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 425,
+          "to": 431
+        },
+        "groupings": {
+          "arc": "epilogue-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Epilogue_Arc?oldid=492073",
+        "note": "Wiki range \"Chapter 425 - Chapter 431.5\". The serialization ended at chapter 430; chapter 431 (\"More\") is the bonus chapter collected in volume 42. 431.5 is not a numbered chapter in the volumes and is left out."
+      }
+    ],
+    "mha-vigilantes-manga": [
+      {
+        "label": "Vigilantes Beginnings Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "vigilantes-beginnings-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Vigilantes_Beginnings_Arc?oldid=444532",
+        "note": ""
+      },
+      {
+        "label": "Stendhal Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 9,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "stendhal-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Stendhal_Arc?oldid=474279",
+        "note": ""
+      },
+      {
+        "label": "Senpai Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 12,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "senpai-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Senpai_Arc?oldid=485406",
+        "note": ""
+      },
+      {
+        "label": "Vs. Queen Bee Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 19,
+          "to": 28
+        },
+        "groupings": {
+          "arc": "vs-queen-bee-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Vs._Queen_Bee_Arc?oldid=474283",
+        "note": ""
+      },
+      {
+        "label": "Osaka Incident Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 29,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "osaka-incident-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Osaka_Incident_Arc?oldid=479240",
+        "note": ""
+      },
+      {
+        "label": "Team Ups Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "team-ups-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Team_Ups_Arc?oldid=494866",
+        "note": ""
+      },
+      {
+        "label": "Sky Egg Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 58
+        },
+        "groupings": {
+          "arc": "sky-egg-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Sky_Egg_Arc?oldid=482723",
+        "note": ""
+      },
+      {
+        "label": "School Days Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 59,
+          "to": 65
+        },
+        "groupings": {
+          "arc": "school-days-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/School_Days_Arc?oldid=481432",
+        "note": ""
+      },
+      {
+        "label": "Final Performance Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 66,
+          "to": 85
+        },
+        "groupings": {
+          "arc": "final-performance-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Final_Performance_Arc?oldid=482724",
+        "note": ""
+      },
+      {
+        "label": "Underground Masquerade Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 86,
+          "to": 94
+        },
+        "groupings": {
+          "arc": "underground-masquerade-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Underground_Masquerade_Arc?oldid=476140",
+        "note": ""
+      },
+      {
+        "label": "Naruhata Lockdown Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 95,
+          "to": 126
+        },
+        "groupings": {
+          "arc": "naruhata-lockdown-arc"
+        },
+        "filler": false,
+        "source_url": "https://myheroacademia.fandom.com/wiki/Naruhata_Lockdown_Arc?oldid=476142",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {
+    "mha-more": {
+      "arc": "epilogue-arc"
+    }
+  },
+  "not_found": {
+    "saga for Vigilantes arcs": "The MHA Wiki groups the main series into three sagas but gives Vigilantes arcs no saga (Story Arcs/Vigilantes tab). Their arc values have parent null.",
+    "mha-vigilantes-anime Final Performance Arc": "The wiki lists \"Episode 26 -\" (open) for Final Performance; episode 26 is also the last Sky Egg episode, so it stays with Sky Egg and Final Performance has no anime segment. Season 2 ended at episode 26 and Wikipedia reports no third season.",
+    "films": "Films have no arc ranges on the wiki; they are placed by _ranks in the research file instead.",
+    "filler": "Only episodes 58 and 104 are flagged: the wiki calls them \"completely comprised of anime-original content\". Episodes 39, 64 and 89 are \"almost completely\" anime-original per the wiki and stay inside their arcs."
+  },
+  "summary": "23 main-series arcs in 3 sagas and 11 Vigilantes arcs from the My Hero Academia Wiki (each arc page infobox gives chapter and episode ranges; the wiki notes most names are fan-made). Anime segments use overall episode numbers 1-170, checked against the Wikipedia season counts (13/25/25/25/25/25/21/11). Where the wiki lists one episode under two arcs it is kept with the earlier arc. Seasons 5-6 interleave the Paranormal Liberation War and Meta Liberation Army arcs as the wiki lists them. The bonus special \"More\" (chapter 431) gets the Epilogue arc as a whole-unit grouping."
+}

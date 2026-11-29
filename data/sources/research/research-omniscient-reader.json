@@ -1,0 +1,255 @@
+{
+ "omniscient-reader": {
+  "continuities": [
+   {
+    "id": "orv-novel",
+    "name": "Omniscient Reader's Viewpoint (web novel)",
+    "description": "sing N song's Munpia web novel (main story 2018-2020, 551 chapters) and its ongoing side story (2023-).",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "It was first published on January 6, 2018, on the platform Munpia, and ended on February 2, 2020. … [Korean Wikipedia] 총 551화로 외전을 제외한 본편이 완결되었다. … 2023년 2월 15일부터 문피아에서 외전이 연재되고 있다.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%27s_Viewpoint&oldid=1384228095",
+     "https://ko.wikipedia.org/w/index.php?title=%EC%A0%84%EC%A7%80%EC%A0%81_%EB%8F%85%EC%9E%90_%EC%8B%9C%EC%A0%90&oldid=42898812"
+    ]
+   },
+   {
+    "id": "orv-webtoon",
+    "name": "Omniscient Reader (webtoon)",
+    "description": "Redice Studio's Naver Webtoon adaptation (2020-), which follows the revised e-book rather than the original web novel.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "It is following the events of the physical versions of the Ebook, not the original webnovel. … SingShong have confirmed that they revised some parts of the novel for the ebook … both versions are equally \"correct\" and likened to conflicting memories of the same events.",
+    "source": [
+     "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443",
+     "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader%27s_Viewpoint?oldid=20545"
+    ]
+   },
+   {
+    "id": "orv-film",
+    "name": "Omniscient Reader: The Prophecy (film)",
+    "description": "The 2025 Korean live-action film, a separate continuity.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "Omniscient Reader: The Prophecy … is a 2025 South Korean action fantasy film directed by Kim Byung-woo … It is adapted from the best-selling web novel Omniscient Reader's Viewpoint by Sing Shong.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%3A_The_Prophecy&oldid=1386063270"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "omniscient-readers-viewpoint-novel",
+    "title": "Omniscient Reader's Viewpoint",
+    "type": "novel",
+    "wiki_article": "Omniscient Reader's Viewpoint",
+    "continuity": "orv-novel",
+    "studio_or_developer": "sing N song (Sing Shong)",
+    "publisher": "Munpia",
+    "platform": "munpia",
+    "platforms": [
+     "munpia",
+     "naver-series"
+    ],
+    "units": [
+     {
+      "key": "main",
+      "label": "Web novel (main story)",
+      "episodes": 551,
+      "release_date": "2018-01-06",
+      "release_end": "2020-02-02",
+      "release_quote": "It was first published on January 6, 2018, on the platform Munpia, and ended on February 2, 2020. [Korean Wikipedia] 문피아에서 2018년 1월 6일부터 2020년 2월 2일까지 연재되었고, 총 551화로 외전을 제외한 본편이 완결되었다.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%27s_Viewpoint&oldid=1384228095",
+       "https://ko.wikipedia.org/w/index.php?title=%EC%A0%84%EC%A7%80%EC%A0%81_%EB%8F%85%EC%9E%90_%EC%8B%9C%EC%A0%90&oldid=42898812",
+       "https://omniscient-readers-viewpoint.fandom.com/wiki/Webnovel_Parts?oldid=21430"
+      ],
+      "note": "Five parts (Webnovel Parts: Volume 1 from 6 January 2018 … Volume 5 to 2 February 2020). Revised e-book edition 2021-2023 (20 volumes) not a separate unit.",
+      "in_universe": {
+       "year": 2018,
+       "year_end": null,
+       "label": "2018 (assumed: the year the novel began)",
+       "confidence": "disputed",
+       "quote": "[Omniscient Reader's Viewpoint Wiki, Kim Dokja] Taking the year that ORV started (2018) to be the same calendar year in-text at the start of the novel, and assuming that all ages are given according to the Korean system, Kim Dokja's date of birth is February, 1991.",
+       "source": "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja?oldid=21281",
+       "precision": "year",
+       "note": "No source found that states the in-story year outright. The Omniscient Reader's Viewpoint Wiki assumes the story year equals the publication year (2018) and says so as an assumption (same wording on the Lee Hyunsung and Shin Yoosung pages). Wikipedia gives only \"Kim Dokja is an ordinary 28-year-old office worker\" and \"when the clock hits 7:00 pm KST, a dokkaebi appears\". A web search turned up one review claiming the story opens in 2020 (not verified: page blocked). So 2018 is disputed, not stated."
+      }
+     },
+     {
+      "key": "side",
+      "label": "Side story",
+      "episodes": null,
+      "release_date": "2023-02-15",
+      "release_end": null,
+      "release_quote": "[Korean Wikipedia] 2023년 2월 15일부터 문피아에서 외전이 연재되고 있다. [ORV Wiki] The last side story began on February 15th 2023 and has been ongoing ever since with roughly four new chapters a week. It appears to be a direct continuation of ORV and is centered around webnovel author Lee Hakhyun.",
+      "release_source": [
+       "https://ko.wikipedia.org/w/index.php?title=%EC%A0%84%EC%A7%80%EC%A0%81_%EB%8F%85%EC%9E%90_%EC%8B%9C%EC%A0%90&oldid=42898812",
+       "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader%27s_Viewpoint?oldid=20545",
+       "https://omniscient-readers-viewpoint.fandom.com/wiki/Webnovel_Parts?oldid=21430"
+      ],
+      "note": "Date conflict: English Wikipedia says the side stories \"began publication on the official sites on February 15, 2024\"; Korean Wikipedia and the ORV Wiki (Webnovel Parts: Volume 6 \"15 February 2023 – 22 May 2023\") say 2023. 2023 used. Ongoing in seasons.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After the main story",
+       "confidence": "inferred",
+       "quote": "It appears to be a direct continuation of ORV and is centered around webnovel author Lee Hakhyun.",
+       "source": "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader%27s_Viewpoint?oldid=20545",
+       "precision": "relative",
+       "note": "No year given for the side story."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Korean title 전지적 독자 시점. Official English print by Ize Press/Yen Press from July 22, 2025. A TV anime (Crunchyroll/Aniplex) was announced in 2024 with no date, so it is not included.",
+    "revid": 1384228095,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%27s_Viewpoint&oldid=1384228095"
+   },
+   {
+    "id": "omniscient-readers-viewpoint-webtoon",
+    "title": "Omniscient Reader",
+    "type": "comic",
+    "wiki_article": "Omniscient Reader's Viewpoint",
+    "continuity": "orv-webtoon",
+    "studio_or_developer": "Redice Studio (art: Sleepy-C, adaptation: UMI)",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 311,
+      "release_date": "2020-05-26",
+      "release_end": "2026-05-19",
+      "release_quote": "Season 1 consists of chapters 1 through 311, running from May 26th 2020 to May 19th 2026. [Korean Wikipedia] 2020년 5월 26일, 네이버에서 런칭되었다.",
+      "release_source": [
+       "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443",
+       "https://ko.wikipedia.org/w/index.php?title=%EC%A0%84%EC%A7%80%EC%A0%81_%EB%8F%85%EC%9E%90_%EC%8B%9C%EC%A0%90&oldid=42898812"
+      ],
+      "note": "End date from the ORV Wiki only (Wikipedia does not give it). English on WEBTOON from August 19, 2020.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Start of the scenarios",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443",
+       "precision": "relative",
+       "note": "The webtoon follows the e-book; no source gives an in-story year for it (the wiki's 2018 assumption is about the novel)."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": null,
+      "release_date": "2026-11-24",
+      "release_end": null,
+      "release_quote": "Season 2 began on November 24th 2026.",
+      "release_source": [
+       "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443"
+      ],
+      "note": "Only the ORV Wiki gives this date (Tuesday, matching the weekly Tuesday release); unconfirmed elsewhere. Chapter numbering for season 2 not stated.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After season 1",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443",
+       "precision": "relative",
+       "note": "Continues from season 1."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "omniscient-readers-viewpoint-novel",
+      "kind": "adapts",
+      "note": "follows the revised e-book, not the original web novel"
+     }
+    ],
+    "notes": "Korean title 전지적 독자 시점 on Naver Webtoon (titleId 747269); English title Omniscient Reader on WEBTOON.",
+    "revid": 21443,
+    "wiki_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443"
+   },
+   {
+    "id": "omniscient-reader-the-prophecy",
+    "title": "Omniscient Reader: The Prophecy",
+    "type": "film",
+    "wiki_article": "Omniscient Reader: The Prophecy",
+    "continuity": "orv-film",
+    "studio_or_developer": "Realies Pictures",
+    "publisher": "Lotte Entertainment",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2025-07-23",
+      "release_quote": "The film was released in South Korea on July 23, 2025.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%3A_The_Prophecy&oldid=1386063270",
+       "https://ko.wikipedia.org/w/index.php?title=%EC%A0%84%EC%A7%80%EC%A0%81_%EB%8F%85%EC%9E%90_%EC%8B%9C%EC%A0%90_%28%EC%98%81%ED%99%94%29&oldid=42828495"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Present day (opening scenarios)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%3A_The_Prophecy&oldid=1386063270",
+       "precision": "relative",
+       "note": "The film covers the opening scenarios (subway, Geumho Station, Chungmu-ro, the Fire Dragon); no year is given."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "omniscient-readers-viewpoint-novel",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Korean title 전지적 독자 시점. Stars Ahn Hyo-seop and Lee Min-ho. Released internationally August 1, 2025 (ORV Wiki).",
+    "revid": 1386063270,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Omniscient_Reader%3A_The_Prophecy&oldid=1386063270"
+   }
+  ]
+ },
+ "_ranks": {
+  "omniscient-reader": [
+   "omniscient-readers-viewpoint-novel:main",
+   "omniscient-readers-viewpoint-novel:side",
+   "omniscient-readers-viewpoint-webtoon:s1",
+   "omniscient-readers-viewpoint-webtoon:s2",
+   "omniscient-reader-the-prophecy:film"
+  ]
+ },
+ "_meta": {
+  "omniscient-reader": {
+   "name": "Omniscient Reader's Viewpoint",
+   "short_name": "Omniscient Reader",
+   "description": "sing N song's web novel about Kim Dokja, the only reader of a web novel that becomes real; Redice Studio's Naver webtoon adaptation; and the 2025 live-action film Omniscient Reader: The Prophecy.",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#1B2A49",
+    "#E0B33A"
+   ],
+   "default_continuity": "orv-novel",
+   "why_continuities": "Three continuities. The web novel (main story and side story) is one. The webtoon is separate: the ORV Wiki says it \"is following the events of the physical versions of the Ebook, not the original webnovel\", and the authors call the two versions \"conflicting memories of the same events\". The 2025 film is a separate live-action adaptation. In-world year: the user asked for 2018 with a quote; no source found states it outright. The ORV Wiki assumes it (\"Taking the year that ORV started (2018) to be the same calendar year in-text at the start of the novel\"), so the novel's main story carries 2018 as disputed; everything else is relative."
+  }
+ }
+}

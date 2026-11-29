@@ -1,0 +1,72 @@
+[
+  {
+    "id": "mha-anime",
+    "universe": "my-hero-academia",
+    "name": "My Hero Academia (anime)",
+    "short_name": "My Hero Academia",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The Bones TV anime (8 seasons, 170 episodes), the bonus special \"More\", the four theatrical films (original stories, placed where Wikipedia and the MHA Wiki put them) and the Vigilantes anime, which is a prequel set five years earlier. No calendar years: ordered only. Wikipedia: \"[Vigilantes] It is both a spin-off and a prequel to Kōhei Horikoshi's manga series My Hero Academia. … My Hero Academia: Vigilantes takes place five years before the events of the main series. [Two Heroes] the film's timeline was revealed to be taking place after the Final Exam story arc … It would also tie into the twentieth episode of the television series' third season.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+      "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Two_Heroes&oldid=1384860432",
+      "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia_(TV_series)&oldid=1388628159"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "mha-manga",
+    "universe": "my-hero-academia",
+    "name": "My Hero Academia (manga)",
+    "short_name": "My Hero Academia",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Kōhei Horikoshi's manga (chapters 1-431, 42 volumes) and the prequel spin-off manga Vigilantes. Kept apart from the anime (separate continuities by project rule). Ordered only. Wikipedia: \"The second spin-off manga, My Hero Academia: Vigilantes, is a prequel to the main series written by Hideyuki Furuhashi and illustrated by Betten Court, which ran from August 20, 2016, to May 28, 2022.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia&oldid=1387347793"
+    ],
+    "notes": ""
+  }
+]

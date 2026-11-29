@@ -1,0 +1,786 @@
+{
+  "universe": "omniscient-reader",
+  "schemes": [
+    {
+      "id": "part",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "part-1",
+          "label": "Part 1",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "part-2",
+          "label": "Part 2",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "part-3",
+          "label": "Part 3",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "part-4",
+          "label": "Part 4",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "part-5",
+          "label": "Part 5",
+          "order": 5,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "part",
+      "values": [
+        {
+          "id": "intro",
+          "label": "Intro",
+          "order": 1,
+          "parent": "part-1"
+        },
+        {
+          "id": "geumho-station-and-dark-keeper",
+          "label": "Geumho Station and Dark Keeper",
+          "order": 2,
+          "parent": "part-1"
+        },
+        {
+          "id": "green-zone-and-theatre-dungeon",
+          "label": "Green Zone and Theatre Dungeon",
+          "order": 3,
+          "parent": "part-1"
+        },
+        {
+          "id": "war-of-kings",
+          "label": "War of Kings",
+          "order": 4,
+          "parent": "part-1"
+        },
+        {
+          "id": "disasters",
+          "label": "Disasters",
+          "order": 5,
+          "parent": "part-1"
+        },
+        {
+          "id": "underworld",
+          "label": "Underworld",
+          "order": 6,
+          "parent": "part-1"
+        },
+        {
+          "id": "peace-land",
+          "label": "Peace Land",
+          "order": 7,
+          "parent": "part-1"
+        },
+        {
+          "id": "salvation-church",
+          "label": "Salvation Church",
+          "order": 8,
+          "parent": "part-1"
+        },
+        {
+          "id": "constellation-banquet",
+          "label": "Constellation Banquet",
+          "order": 9,
+          "parent": "part-1"
+        },
+        {
+          "id": "dark-castle",
+          "label": "Dark Castle",
+          "order": 10,
+          "parent": "part-1"
+        },
+        {
+          "id": "demon-world-revolution",
+          "label": "Demon World Revolution",
+          "order": 11,
+          "parent": "part-2"
+        },
+        {
+          "id": "devil-of-lust-and-wrath",
+          "label": "Devil of Lust and Wrath",
+          "order": 12,
+          "parent": "part-2"
+        },
+        {
+          "id": "the-first-murim-and-gourmet-association",
+          "label": "The First Murim and Gourmet Association",
+          "order": 13,
+          "parent": "part-2"
+        },
+        {
+          "id": "demon-king-selection",
+          "label": "Demon King Selection",
+          "order": 14,
+          "parent": "part-2"
+        },
+        {
+          "id": "outer-world-covenant",
+          "label": "Outer World Covenant",
+          "order": 15,
+          "parent": "part-3"
+        },
+        {
+          "id": "proof-of-the-stars",
+          "label": "Proof of the Stars",
+          "order": 16,
+          "parent": "part-3"
+        },
+        {
+          "id": "gigantomachia",
+          "label": "Gigantomachia",
+          "order": 17,
+          "parent": "part-3"
+        },
+        {
+          "id": "the-hardest-choice",
+          "label": "The Hardest Choice",
+          "order": 18,
+          "parent": "part-3"
+        },
+        {
+          "id": "duet-between-good-and-evil",
+          "label": "Duet between Good and Evil",
+          "order": 19,
+          "parent": "part-3"
+        },
+        {
+          "id": "great-war-and-kaizenix-archipelago",
+          "label": "Great War and Kaizenix Archipelago",
+          "order": 20,
+          "parent": "part-4"
+        },
+        {
+          "id": "outer-gods-and-journey-to-the-west",
+          "label": "Outer Gods and Journey to the West",
+          "order": 21,
+          "parent": "part-4"
+        },
+        {
+          "id": "workers-off-day",
+          "label": "Workers' Off-Day",
+          "order": 22,
+          "parent": "part-4"
+        },
+        {
+          "id": "land-of-oz",
+          "label": "Land of Oz",
+          "order": 23,
+          "parent": "part-4"
+        },
+        {
+          "id": "great-apocalypse",
+          "label": "Great Apocalypse",
+          "order": 24,
+          "parent": "part-4"
+        },
+        {
+          "id": "final-scenario",
+          "label": "Final Scenario",
+          "order": 25,
+          "parent": "part-5"
+        },
+        {
+          "id": "epilogues",
+          "label": "Epilogues",
+          "order": 26,
+          "parent": "part-5"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "orv-novel": [
+      "part",
+      "arc"
+    ],
+    "orv-webtoon": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "omniscient-readers-viewpoint-novel-main": [
+      {
+        "label": "Intro",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "intro"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Geumho Station and Dark Keeper",
+        "range": {
+          "kind": "chapter",
+          "from": 16,
+          "to": 27
+        },
+        "groupings": {
+          "arc": "geumho-station-and-dark-keeper"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Green Zone and Theatre Dungeon",
+        "range": {
+          "kind": "chapter",
+          "from": 28,
+          "to": 42
+        },
+        "groupings": {
+          "arc": "green-zone-and-theatre-dungeon"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "War of Kings",
+        "range": {
+          "kind": "chapter",
+          "from": 43,
+          "to": 72
+        },
+        "groupings": {
+          "arc": "war-of-kings"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Disasters",
+        "range": {
+          "kind": "chapter",
+          "from": 73,
+          "to": 110
+        },
+        "groupings": {
+          "arc": "disasters"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Underworld",
+        "range": {
+          "kind": "chapter",
+          "from": 111,
+          "to": 116
+        },
+        "groupings": {
+          "arc": "underworld"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Peace Land",
+        "range": {
+          "kind": "chapter",
+          "from": 117,
+          "to": 133
+        },
+        "groupings": {
+          "arc": "peace-land"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Salvation Church",
+        "range": {
+          "kind": "chapter",
+          "from": 134,
+          "to": 145
+        },
+        "groupings": {
+          "arc": "salvation-church"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Constellation Banquet",
+        "range": {
+          "kind": "chapter",
+          "from": 146,
+          "to": 151
+        },
+        "groupings": {
+          "arc": "constellation-banquet"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Dark Castle",
+        "range": {
+          "kind": "chapter",
+          "from": 152,
+          "to": 189
+        },
+        "groupings": {
+          "arc": "dark-castle"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Demon World Revolution",
+        "range": {
+          "kind": "chapter",
+          "from": 190,
+          "to": 220
+        },
+        "groupings": {
+          "arc": "demon-world-revolution"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Devil of Lust and Wrath",
+        "range": {
+          "kind": "chapter",
+          "from": 221,
+          "to": 229
+        },
+        "groupings": {
+          "arc": "devil-of-lust-and-wrath"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "The First Murim and Gourmet Association",
+        "range": {
+          "kind": "chapter",
+          "from": 230,
+          "to": 250
+        },
+        "groupings": {
+          "arc": "the-first-murim-and-gourmet-association"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Demon King Selection",
+        "range": {
+          "kind": "chapter",
+          "from": 251,
+          "to": 278
+        },
+        "groupings": {
+          "arc": "demon-king-selection"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Outer World Covenant",
+        "range": {
+          "kind": "chapter",
+          "from": 279,
+          "to": 304
+        },
+        "groupings": {
+          "arc": "outer-world-covenant"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Proof of the Stars",
+        "range": {
+          "kind": "chapter",
+          "from": 305,
+          "to": 313
+        },
+        "groupings": {
+          "arc": "proof-of-the-stars"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Gigantomachia",
+        "range": {
+          "kind": "chapter",
+          "from": 314,
+          "to": 339
+        },
+        "groupings": {
+          "arc": "gigantomachia"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "The Hardest Choice",
+        "range": {
+          "kind": "chapter",
+          "from": 340,
+          "to": 345
+        },
+        "groupings": {
+          "arc": "the-hardest-choice"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Duet between Good and Evil",
+        "range": {
+          "kind": "chapter",
+          "from": 346,
+          "to": 355
+        },
+        "groupings": {
+          "arc": "duet-between-good-and-evil"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Great War and Kaizenix Archipelago",
+        "range": {
+          "kind": "chapter",
+          "from": 356,
+          "to": 415
+        },
+        "groupings": {
+          "arc": "great-war-and-kaizenix-archipelago"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Outer Gods and Journey to the West",
+        "range": {
+          "kind": "chapter",
+          "from": 416,
+          "to": 453
+        },
+        "groupings": {
+          "arc": "outer-gods-and-journey-to-the-west"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Workers' Off-Day",
+        "range": {
+          "kind": "chapter",
+          "from": 454,
+          "to": 458
+        },
+        "groupings": {
+          "arc": "workers-off-day"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Land of Oz",
+        "range": {
+          "kind": "chapter",
+          "from": 459,
+          "to": 466
+        },
+        "groupings": {
+          "arc": "land-of-oz"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Great Apocalypse",
+        "range": {
+          "kind": "chapter",
+          "from": 467,
+          "to": 484
+        },
+        "groupings": {
+          "arc": "great-apocalypse"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Final Scenario",
+        "range": {
+          "kind": "chapter",
+          "from": 485,
+          "to": 516
+        },
+        "groupings": {
+          "arc": "final-scenario"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Epilogues",
+        "range": {
+          "kind": "chapter",
+          "from": 517,
+          "to": 551
+        },
+        "groupings": {
+          "arc": "epilogues"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      }
+    ],
+    "omniscient-readers-viewpoint-webtoon-s1": [
+      {
+        "label": "Intro",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "intro"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Geumho Station and Dark Keeper",
+        "range": {
+          "kind": "chapter",
+          "from": 16,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "geumho-station-and-dark-keeper"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Green Zone and Theatre Dungeon",
+        "range": {
+          "kind": "chapter",
+          "from": 27,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "green-zone-and-theatre-dungeon"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "War of Kings",
+        "range": {
+          "kind": "chapter",
+          "from": 44,
+          "to": 66
+        },
+        "groupings": {
+          "arc": "war-of-kings"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Disasters",
+        "range": {
+          "kind": "chapter",
+          "from": 67,
+          "to": 109
+        },
+        "groupings": {
+          "arc": "disasters"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Underworld",
+        "range": {
+          "kind": "chapter",
+          "from": 110,
+          "to": 117
+        },
+        "groupings": {
+          "arc": "underworld"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Peace Land",
+        "range": {
+          "kind": "chapter",
+          "from": 118,
+          "to": 147
+        },
+        "groupings": {
+          "arc": "peace-land"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Salvation Church",
+        "range": {
+          "kind": "chapter",
+          "from": 148,
+          "to": 164
+        },
+        "groupings": {
+          "arc": "salvation-church"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Constellation Banquet",
+        "range": {
+          "kind": "chapter",
+          "from": 165,
+          "to": 172
+        },
+        "groupings": {
+          "arc": "constellation-banquet"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Dark Castle",
+        "range": {
+          "kind": "chapter",
+          "from": 173,
+          "to": 220
+        },
+        "groupings": {
+          "arc": "dark-castle"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Demon World Revolution",
+        "range": {
+          "kind": "chapter",
+          "from": 221,
+          "to": 252
+        },
+        "groupings": {
+          "arc": "demon-world-revolution"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": "Webtoon episodes 221-252: the wiki table links 221-223 and lists 224-252 as plain text in the same cell (total episodes = 32)."
+      },
+      {
+        "label": "Devil of Lust and Wrath",
+        "range": {
+          "kind": "chapter",
+          "from": 253,
+          "to": 262
+        },
+        "groupings": {
+          "arc": "devil-of-lust-and-wrath"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": "Webtoon episodes 253-262: the wiki's arc table lists them as plain text ('Chapter 253 - Asmodeus (1)' to 'Chapter 262 - Sky-Breaking Sword Saint (3)', total episodes = 10) inside a malformed cell. Its part is blank in the table; Part 2 is used because the arcs on both sides are Part 2."
+      },
+      {
+        "label": "The First Murim and Gourmet Association",
+        "range": {
+          "kind": "chapter",
+          "from": 263,
+          "to": 282
+        },
+        "groupings": {
+          "arc": "the-first-murim-and-gourmet-association"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      },
+      {
+        "label": "Demon King Selection",
+        "range": {
+          "kind": "chapter",
+          "from": 283,
+          "to": 311
+        },
+        "groupings": {
+          "arc": "demon-king-selection"
+        },
+        "filler": false,
+        "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
+        "note": ""
+      }
+    ]
+  },
+  "not_found": {
+    "omniscient-readers-viewpoint-novel-side": "The wiki's Story Arcs page covers the main story only.",
+    "omniscient-readers-viewpoint-webtoon-s2": "Started Nov 24, 2026; no arcs listed yet.",
+    "omniscient-reader-the-prophecy": "Single film; no arcs."
+  },
+  "summary": "Omniscient Reader's Viewpoint arcs from the ORV Wiki Story Arcs page, which gives web novel chapters and webtoon episodes per arc. The wiki says \"All arcs' names and their content are unofficial.\" Novel: 26 arcs covering chapters 1-551 with no gaps, grouped into the novel's five parts (the arc table's 'webnovel volumes' field). Webtoon season 1: 14 arcs covering episodes 1-311; two ranges (Demon World Revolution 221-252, Devil of Lust and Wrath 253-262) are read from plain-text rows of a malformed table cell, explained in their notes. The part scheme is applied to the novel only, since the webtoon has no parts."
+}

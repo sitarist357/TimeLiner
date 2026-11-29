@@ -1,0 +1,2566 @@
+{
+ "final-fantasy": {
+  "continuities": [
+   {
+    "id": "ff-i",
+    "name": "Final Fantasy (world of the first game)",
+    "description": "The world of the 1987 original, with its four crystals and the Warriors of Light.",
+    "quote": "''Final Fantasy'' is mostly an [[anthology series]] with primary installments being standalone role-playing games, each with different settings, plots and main characters … Successive games are numbered as volumes rather than sequels; subsequent games have stories unrelated to previous ones.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy&oldid=1388651466",
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_%28video_game%29&oldid=1386679283"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-i-stranger",
+    "name": "Stranger of Paradise (alternate Final Fantasy)",
+    "description": "Team Ninja's dark-fantasy reimagining of the first game's setting. Kept apart because its creators do not tie it to the original.",
+    "quote": "''Stranger of Paradise'' is set in a [[dark fantasy]] interpretation of the setting for the original ''Final Fantasy'' game. … Nomura stated that despite the story using the first Final Fantasy as a basis, it is not necessarily a prequel, sequel, or otherwise directly connected to it. [Final Fantasy (video game):] an alternate universe prequel to the original ''Final Fantasy''",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Stranger_of_Paradise%3A_Final_Fantasy_Origin&oldid=1384348933",
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_%28video_game%29&oldid=1386679283"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-ii",
+    "name": "Final Fantasy II (world of Palamecia)",
+    "description": "The Palamecian Empire and the rebels of Fynn.",
+    "quote": "''Final Fantasy II'' is set in a fantasy world divided between multiple nations, including the Palamecian Empire and the kingdom of Fynn. … resistance within Square to making the game a numbered sequel due to not continuing the original's world and story.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_II&oldid=1386513969"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-iii",
+    "name": "Final Fantasy III (world of the four crystals)",
+    "description": "The unnamed world of the Onion Knights.",
+    "quote": "''Final Fantasy III'' is set in an unnamed fantasy world protected by four elemental crystals.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_III&oldid=1387509678"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-iv",
+    "name": "Final Fantasy IV (the Blue Planet)",
+    "description": "Cecil's world: the original game, Interlude and The After Years.",
+    "quote": "''Final Fantasy IV: The After Years'', the sequel to ''Final Fantasy IV'', is set seventeen years after the events of the original. … a new game, set between the two; ''Final Fantasy IV: Interlude''.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV&oldid=1382444045"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-v",
+    "name": "Final Fantasy V (Planet R)",
+    "description": "Bartz's world, and the 1994 anime set two centuries later.",
+    "quote": "''Legend of the Crystals'' takes place 200 years after the events of ''Final Fantasy V''. … The story takes place in the same world as ''Final Fantasy V'', named Planet R",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_Legend_of_the_Crystals&oldid=1372183537",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_V_timeline?oldid=4051362"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-vi",
+    "name": "Final Fantasy VI (World of Balance and Ruin)",
+    "description": "The world of magic and machinery, a thousand years after the War of the Magi.",
+    "quote": "Set in a world with technology resembling the Second Industrial Revolution … The game alludes to a conflict known as the \"War of the Magi\", which occurred one thousand years prior to the beginning of the game.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VI&oldid=1384474960",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VI_timeline?oldid=4075123"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-vii",
+    "name": "Final Fantasy VII and the Compilation",
+    "description": "The original 1997 game and the Compilation of Final Fantasy VII: Before Crisis, Crisis Core, Last Order, Advent Children and Dirge of Cerberus.",
+    "quote": "A subseries stemming from the main ''Final Fantasy'' franchise, it is a collection of video games, animated features, and short stories set in the world and continuity of ''Final Fantasy VII'' (1997). [FF Wiki:] Dates in the world of ''Final Fantasy VII'' are stylized as either \"[ μ ] – εγλ\" or \"[ ν ] – εγλ\" … The changeover occurs from [ μ ] – εγλ 2000 to [ ν ] – εγλ 0001.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Compilation_of_Final_Fantasy_VII&oldid=1386310386",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593"
+    ],
+    "calendar": {
+     "kind": "ages",
+     "ages": [
+      {
+       "label": "[μ]-εγλ",
+       "name": "μ era",
+       "length": 2000
+      },
+      {
+       "label": "[ν]-εγλ",
+       "name": "ν era (\"new era\")",
+       "length": null
+      }
+     ],
+     "note": "The Planet's two calendar eras. Final Fantasy Wiki: \"The changeover occurs from [ μ ] – εγλ 2000 to [ ν ] – εγλ 0001.\" Years are stored as one running count (μ 2000 = 2000, ν 0007 = 2007)."
+    }
+   },
+   {
+    "id": "ff-vii-remake",
+    "name": "Final Fantasy VII Remake trilogy",
+    "description": "Remake, Rebirth and Revelation: a reimagining of the 1997 story in which fate itself is changed, so it is kept apart from the original continuity.",
+    "quote": "''Remake'' is the first in the ''Final Fantasy VII Remake Series'', encompassing a trilogy of games reimagining the story, world and characters of the original game. [Rebirth:] Back in the original timeline, Cloud and his companions rest in Kalm … Sephiroth explains that the destruction of the Arbiter of Fate created countless alternate worlds [FF Wiki timeline has separate sections \"Original continuity\" and \"Remake continuity\"]",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Remake&oldid=1386877599",
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Rebirth&oldid=1386878402",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593"
+    ],
+    "calendar": {
+     "kind": "ages",
+     "ages": [
+      {
+       "label": "[μ]-εγλ",
+       "name": "μ era",
+       "length": 2000
+      },
+      {
+       "label": "[ν]-εγλ",
+       "name": "ν era (\"new era\")",
+       "length": null
+      }
+     ],
+     "note": "Same calendar as Final Fantasy VII (the Remake shows it on wall calendars). Final Fantasy Wiki: \"This calendar format appears on wall calendars in Final Fantasy VII Remake\". Years are stored as one running count (ν 0007 = 2007)."
+    }
+   },
+   {
+    "id": "ff-viii",
+    "name": "Final Fantasy VIII",
+    "description": "Squall's world of Gardens and sorceresses.",
+    "quote": "Each game in the main series takes place in a different fictional universe rather than serving as direct sequels to prior games",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_Final_Fantasy_video_games&oldid=1386315946",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_timeline?oldid=4020601"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-ix",
+    "name": "Final Fantasy IX (Gaia)",
+    "description": "Zidane's world, set in the year 1800 of Gaia's calendar.",
+    "quote": "The in-game events take place during the year 1800. … The date system is the same as the Gregorian calendar, with 365 days and 12 months in each year.",
+    "source": [
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_timeline?oldid=3918135"
+    ],
+    "calendar": {
+     "kind": "gregorian"
+    }
+   },
+   {
+    "id": "ff-x",
+    "name": "Final Fantasy X and X-2 (Spira)",
+    "description": "Spira: Final Fantasy X and its direct sequel X-2.",
+    "quote": "''Final Fantasy X-2'' takes place two years after ''Final Fantasy X'' and is set in the fictional world of Spira",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X-2&oldid=1380798589",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_timeline?oldid=3908795"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-xi",
+    "name": "Final Fantasy XI (Vana'diel)",
+    "description": "The online world of Vana'diel, with its expansion packs as units.",
+    "quote": "The events of the game are set 20 years after the Crystal War … [FF Wiki:] The event, known as Ragnarok, marked the first year of the the Crystal Era (C.E.).",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI_timeline?oldid=3969669"
+    ],
+    "calendar": {
+     "kind": "era",
+     "before_label": "",
+     "after_label": "C.E.",
+     "has_year_zero": false,
+     "label_position": "after",
+     "pad": 0,
+     "note": "Vana'diel's Crystal Era. Final Fantasy Wiki: Ragnarok \"marked the first year of the the Crystal Era (C.E.)\"; the game starts in 884 C.E."
+    }
+   },
+   {
+    "id": "ff-ivalice",
+    "name": "Ivalice (XII, Tactics, Vagrant Story)",
+    "description": "The shared world of Ivalice: Final Fantasy XII and Revenant Wings in its golden age, Tactics A2, then Final Fantasy Tactics and Vagrant Story after the Cataclysm.",
+    "quote": "Unlike many other ''Final Fantasy'' worlds, most games set in Ivalice happen in the same universe, usually at different periods in time. [Wikipedia:] In the world's fictional chronology, ''Final Fantasy XII'' is the earliest entry … Three titles are stated to directly follow ''Final Fantasy XII'' … Following the era of ''Final Fantasy XII'', an unspecified catastrophe strikes Ivalice … ''Final Fantasy Tactics'' is set within a kingdom called Ivalice … While ''Vagrant Story'' is considered part of the Ivalice setting and placed in some future time after ''Tactics''",
+    "source": [
+     "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899",
+     "https://en.wikipedia.org/w/index.php?title=Ivalice&oldid=1364395345"
+    ],
+    "calendar": {
+     "kind": "era",
+     "before_label": "",
+     "after_label": "Old Valendian",
+     "has_year_zero": false,
+     "label_position": "before",
+     "pad": 0,
+     "note": "Final Fantasy XII uses the Old Valendian calendar (Final Fantasy Wiki: \"Final Fantasy XII uses the Old Valendian Calendar\"). Only XII and Revenant Wings have a year, and it is disputed: a published timeline puts XII in 706, but XII's own Sage Knowledge entries add up differently. Tactics and Vagrant Story have no year on this calendar."
+    }
+   },
+   {
+    "id": "ff-tactics-advance",
+    "name": "Tactics Advance (dream Ivalice)",
+    "description": "The imaginary Ivalice created by Mewt's wish in St. Ivalice. Kept apart from the real Ivalice.",
+    "quote": "An alternate Ivalice, an imaginary world born from emotions, was the main setting of ''Final Fantasy Tactics Advance'' (2003). [FF Wiki:] It is unknown if St. Ivalice in ''Final Fantasy Tactics Advance'' is a location in the same Ivalice as seen in the other games.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Ivalice&oldid=1364395345",
+     "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-xiii",
+    "name": "Final Fantasy XIII trilogy (Cocoon and Gran Pulse)",
+    "description": "XIII, XIII-2 and Lightning Returns.",
+    "quote": "The universes of ''Final Fantasy XIII'', ''Type-0'' and ''Final Fantasy XV'' are unrelated to each other, though common elements and themes are present. [FF Wiki:] the event labeled as the Catastrophe and the start of a new calendar … The \"BF\" stands for \"Before the Fall\" and is not a term presented in-game.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Fabula_Nova_Crystallis_Final_Fantasy&oldid=1387287797",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIII_timeline?oldid=4063455"
+    ],
+    "calendar": {
+     "kind": "era",
+     "before_label": "BF",
+     "after_label": "AF",
+     "has_year_zero": true,
+     "label_position": "after",
+     "pad": 0,
+     "note": "AF (\"After the Fall\") counts from the fall of Cocoon at the end of Final Fantasy XIII, which the Final Fantasy Wiki lists as 0 AF. BF is the wiki's own label for earlier years (\"not a term presented in-game\")."
+    }
+   },
+   {
+    "id": "ff-type-0",
+    "name": "Final Fantasy Type-0 (Orience)",
+    "description": "Orience and Class Zero. Shares Fabula Nova Crystallis myths with XIII and XV but not their world.",
+    "quote": "The universes of ''Final Fantasy XIII'', ''Type-0'' and ''Final Fantasy XV'' are unrelated to each other, though common elements and themes are present.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Fabula_Nova_Crystallis_Final_Fantasy&oldid=1387287797",
+     "https://finalfantasy.fandom.com/wiki/Orience?oldid=3988847"
+    ],
+    "calendar": {
+     "kind": "ordered-only"
+    }
+   },
+   {
+    "id": "ff-xiv",
+    "name": "Final Fantasy XIV (Hydaelyn)",
+    "description": "The online world of Eorzea and beyond: the 2010 original, A Realm Reborn and its expansions as units.",
+    "quote": "''Final Fantasy XIV'' is set in the fantasy region of Eorzea, five years after the devastating Seventh Umbral Calamity which ended the original version. [FF Wiki:] Version 1.0 was set at the end of the Sixth Astral Era. Version 2.0 (''A Realm Reborn'') initially begins in the Seventh Umbral Era.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV&oldid=1386312816",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIV_timeline?oldid=4011904"
+    ],
+    "calendar": {
+     "kind": "ages",
+     "ages": [
+      {
+       "label": "Sixth Astral Era",
+       "name": "Sixth Astral Era",
+       "length": 1572
+      },
+      {
+       "label": "Seventh Umbral Era",
+       "name": "Seventh Umbral Era",
+       "length": null
+      }
+     ],
+     "note": "Eorzean history alternates Astral and Umbral eras. Final Fantasy Wiki: 1.0 is in 1572 of the Sixth Astral Era, and A Realm Reborn in \"Year 5\" of the Seventh Umbral Era, which began with the Calamity of 1572. Later expansions are in the Seventh Astral Era, which has no numbered years (the wiki calls the game's present a \"time bubble\"), so they are ordered only."
+    }
+   },
+   {
+    "id": "ff-xv",
+    "name": "Final Fantasy XV (Eos)",
+    "description": "Noctis's world: the game and its Episodes, Kingsglaive and Brotherhood.",
+    "quote": "It follows the A.E./M.E. dating system: A.E. stands for \"Ancient Era,\" while M.E. stands for \"Modern Era.\" [Wikipedia, Kingsglaive:] ''Kingsglaive'' takes place on the Earth-like world of Eos, running parallel to the opening events of ''Final Fantasy XV''.",
+    "source": [
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_timeline?oldid=4042241",
+     "https://en.wikipedia.org/w/index.php?title=Kingsglaive%3A_Final_Fantasy_XV&oldid=1385749968"
+    ],
+    "calendar": {
+     "kind": "era",
+     "before_label": "",
+     "after_label": "M.E.",
+     "has_year_zero": false,
+     "label_position": "before",
+     "pad": 0,
+     "note": "Eos's Modern Era. Final Fantasy Wiki: \"It follows the A.E./M.E. dating system: A.E. stands for \\\"Ancient Era,\\\" while M.E. stands for \\\"Modern Era.\\\"\" The game starts in M.E. 756 and ends in M.E. 766."
+    }
+   },
+   {
+    "id": "ff-xvi",
+    "name": "Final Fantasy XVI (Valisthea)",
+    "description": "Clive Rosfield's world of Mothercrystals and Eikons, with its two story DLCs.",
+    "quote": "''Final Fantasy XVI'' is set in the fictional world of Valisthea. [FF Wiki:] In the year 860, Clive Rosfield, his younger brother Joshua Rosfield, and ward Jill Warrick reside in the castle of Rosalith",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031",
+     "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XVI?oldid=4035955"
+    ],
+    "calendar": {
+     "kind": "era",
+     "before_label": "",
+     "after_label": "",
+     "has_year_zero": false,
+     "label_position": "after",
+     "pad": 0,
+     "note": "Valisthea's years are given as bare numbers (Final Fantasy Wiki: \"In the year 860 …\"); the calendar has no named era."
+    }
+   },
+   {
+    "id": "ff-spirits-within",
+    "name": "The Spirits Within (Earth, 2065)",
+    "description": "The 2001 CGI film, set on a future Earth unconnected to the games.",
+    "quote": "In 2065, Earth is infested by alien life forms known as Phantoms. … By comparison, ''Final Fantasy'' video games are set in fictional worlds.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_The_Spirits_Within&oldid=1387893902"
+    ],
+    "calendar": {
+     "kind": "gregorian"
+    }
+   }
+  ],
+  "titles": [
+   {
+    "id": "final-fantasy-i",
+    "title": "Final Fantasy",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy (video game)",
+    "continuity": "ff-i",
+    "studio_or_developer": "Square",
+    "publisher": "Square",
+    "platform": "Famicom/NES",
+    "platforms": [
+     "Famicom/NES",
+     "MSX2",
+     "WonderSwan Color",
+     "PlayStation",
+     "Game Boy Advance",
+     "PlayStation Portable",
+     "iOS",
+     "Android",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1987-12-18",
+      "release_quote": "Famicom/NES {{Video game release|JP|December 18, 1987 … |NA|July 1990}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_%28video_game%29&oldid=1386679283",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "The Warriors of Light restore the crystals",
+       "confidence": "inferred",
+       "quote": "''Final Fantasy'' takes place in a fantasy world with three large continents. … Four hundred years prior to the start of the game, the Lefeinish people … watched their country decline as the Wind crystal went dark.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_%28video_game%29&oldid=1386679283",
+       "precision": "relative",
+       "note": "No calendar: the world has no numbered years, so the game is ordered only."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Remakes and ports (Origins, Dawn of Souls, the 20th-anniversary PSP version, Pixel Remaster) are versions of this unit.",
+    "revid": 1386679283,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_%28video_game%29&oldid=1386679283"
+   },
+   {
+    "id": "stranger-of-paradise-ff-origin",
+    "title": "Stranger of Paradise: Final Fantasy Origin",
+    "type": "video-game",
+    "wiki_article": "Stranger of Paradise: Final Fantasy Origin",
+    "continuity": "ff-i-stranger",
+    "studio_or_developer": "Team Ninja (Koei Tecmo)",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 5",
+    "platforms": [
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows",
+     "Xbox One",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2022-03-18",
+      "release_quote": "released = March 18, 2022",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Stranger_of_Paradise%3A_Final_Fantasy_Origin&oldid=1384348933",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Alternate take on the first game's world (origin of Chaos)",
+       "confidence": "disputed",
+       "quote": "When asked … whether or not the story was meant to be a prequel to the first ''Final Fantasy'', Nojima answered that he personally considers the game to be a prequel, but it is ultimately left open to the player's interpretation. In contrast, Nomura stated that despite the story using the first Final Fantasy as a basis, it is not necessarily a prequel, sequel, or otherwise directly connected to it.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Stranger_of_Paradise%3A_Final_Fantasy_Origin&oldid=1384348933",
+       "precision": "relative",
+       "note": "The writers disagree on whether it is a prequel to Final Fantasy (1987), so it gets its own continuity with a link to the original instead of a place in that timeline."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-i",
+      "kind": "reboot-of",
+      "note": "dark-fantasy reinterpretation of the original's setting; called \"an alternate universe prequel\" in the Final Fantasy (video game) article"
+     }
+    ],
+    "notes": "Story DLCs (Trials of the Dragon King, Wanderer of the Rift, Different Future) are not separate units.",
+    "revid": 1384348933,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Stranger_of_Paradise%3A_Final_Fantasy_Origin&oldid=1384348933"
+   },
+   {
+    "id": "final-fantasy-ii",
+    "title": "Final Fantasy II",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy II",
+    "continuity": "ff-ii",
+    "studio_or_developer": "Square",
+    "publisher": "Square",
+    "platform": "Famicom",
+    "platforms": [
+     "Famicom",
+     "WonderSwan Color",
+     "PlayStation",
+     "Game Boy Advance",
+     "PlayStation Portable",
+     "iOS",
+     "Android",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1988-12-17",
+      "release_quote": "Famicom {{vgrelease|JP|December 17, 1988}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_II&oldid=1386513969",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "The rebellion against the Palamecian Empire",
+       "confidence": "inferred",
+       "quote": "''Final Fantasy II'' is set in a fantasy world divided between multiple nations, including the Palamecian Empire and the kingdom of Fynn.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_II&oldid=1386513969",
+       "precision": "relative",
+       "note": "No in-world year is given."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "The Soul of Rebirth epilogue (Dawn of Souls, 2004) is part of later versions of this unit.",
+    "revid": 1386513969,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_II&oldid=1386513969"
+   },
+   {
+    "id": "final-fantasy-iii",
+    "title": "Final Fantasy III",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy III",
+    "continuity": "ff-iii",
+    "studio_or_developer": "Square",
+    "publisher": "Square",
+    "platform": "Famicom",
+    "platforms": [
+     "Famicom",
+     "Nintendo DS",
+     "iOS",
+     "Android",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1990-04-27",
+      "release_quote": "Famicom {{Video game release|JP|April 27, 1990}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_III&oldid=1387509678",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "The Warriors of Light of the four crystals",
+       "confidence": "inferred",
+       "quote": "''Final Fantasy III'' is set in an unnamed fantasy world protected by four elemental crystals.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_III&oldid=1387509678",
+       "precision": "relative",
+       "note": "No in-world year is given."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "The 2006 Nintendo DS 3D remake is a version of this unit.",
+    "revid": 1387509678,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_III&oldid=1387509678"
+   },
+   {
+    "id": "final-fantasy-iv",
+    "title": "Final Fantasy IV",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy IV",
+    "continuity": "ff-iv",
+    "studio_or_developer": "Square",
+    "publisher": "Square",
+    "platform": "Super Famicom/SNES",
+    "platforms": [
+     "Super Famicom/SNES",
+     "PlayStation",
+     "WonderSwan Color",
+     "Game Boy Advance",
+     "Nintendo DS",
+     "PlayStation Portable",
+     "iOS",
+     "Android",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1991-07-19",
+      "release_quote": "Super NES {{Video game release|JP|July 19, 1991|… |NA|November 23, 1991}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV&oldid=1382444045",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Cecil's journey against Golbez and Zemus",
+       "confidence": "inferred",
+       "quote": "Most of ''Final Fantasy IV'' takes place on Earth, also known as the Blue Planet",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV&oldid=1382444045",
+       "precision": "relative",
+       "note": "No in-world year; Interlude (about a year later) and The After Years (17 years later) are placed relative to it."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1382444045,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV&oldid=1382444045"
+   },
+   {
+    "id": "ff-iv-interlude",
+    "title": "Final Fantasy IV: Interlude",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy IV: The Complete Collection",
+    "continuity": "ff-iv",
+    "studio_or_developer": "Square Enix / Bullets",
+    "publisher": "Square Enix",
+    "platform": "PlayStation Portable",
+    "platforms": [
+     "PlayStation Portable"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2011-03-24",
+      "release_quote": "{{vgrelease|JP|March 24, 2011|NA|April 19, 2011|PAL|April 22, 2011}} (The Complete Collection, which introduced Interlude)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV%3A_The_Complete_Collection&oldid=1386312672",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "About one year after Final Fantasy IV",
+       "confidence": "stated",
+       "quote": "a new game titled ''Final Fantasy IV Interlude'', which is set roughly one year after the original game. [FF Wiki:] Approximately one year after the party defeated Zeromus, Cecil dreams of Rydia entering a Crystal Chamber",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV%3A_The_Complete_Collection&oldid=1386312672",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_IV_-Interlude-?oldid=4021608"
+       ],
+       "precision": "relative"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-iv",
+      "kind": "sequel",
+      "note": "set about a year later"
+     },
+     {
+      "to": "ff-iv-the-after-years",
+      "kind": "references",
+      "note": "bridges to The After Years"
+     }
+    ],
+    "notes": "Wikipedia covers Interlude only inside the Complete Collection article (wiki_article).",
+    "revid": 1386312672,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV%3A_The_Complete_Collection&oldid=1386312672"
+   },
+   {
+    "id": "ff-iv-the-after-years",
+    "title": "Final Fantasy IV: The After Years",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy IV: The After Years",
+    "continuity": "ff-iv",
+    "studio_or_developer": "Matrix Software / Square Enix",
+    "publisher": "Square Enix",
+    "platform": "Mobile phones (Japan)",
+    "platforms": [
+     "Mobile phones",
+     "Wii",
+     "PlayStation Portable",
+     "iOS",
+     "Android",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2008-02-18",
+      "release_quote": "FOMA 903i / 703i {{vgrelease|JP|February 18, 2008 – December 24, 2008}} … Wii {{vgrelease|NA|June 1, 2009 – September 7, 2009}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV%3A_The_After_Years&oldid=1386312665",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "17 years after Final Fantasy IV",
+       "confidence": "stated",
+       "quote": "Set 17 years after ''Final Fantasy IV'', ''The After Years'' follows the original cast and their descendants in episodic tales",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV%3A_The_After_Years&oldid=1386312665",
+       "precision": "relative"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-iv",
+      "kind": "sequel",
+      "note": "17 years later"
+     }
+    ],
+    "notes": "Released episodically (Japanese mobile 2008–2009, WiiWare 2009); one unit for the whole game. Release date is the first Japanese mobile episode.",
+    "revid": 1386312665,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IV%3A_The_After_Years&oldid=1386312665"
+   },
+   {
+    "id": "final-fantasy-v",
+    "title": "Final Fantasy V",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy V",
+    "continuity": "ff-v",
+    "studio_or_developer": "Square",
+    "publisher": "Square",
+    "platform": "Super Famicom",
+    "platforms": [
+     "Super Famicom",
+     "PlayStation",
+     "Game Boy Advance",
+     "iOS",
+     "Android",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1992-12-06",
+      "release_quote": "Super Famicom {{Video game release|JP|December 6, 1992}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_V&oldid=1386312721",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Bartz and the Warriors of Dawn's successors",
+       "confidence": "inferred",
+       "quote": "== Year 0 == * Alexander Highwind Tycoon flies off on his wind drake to check the Wind Crystal, setting off the events of Final Fantasy V.",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_V_timeline?oldid=4051362",
+       "precision": "relative",
+       "note": "Final Fantasy Wiki numbers years from the start of the game (\"Year 0\"); that is the wiki's own count, not an in-world calendar, so the year is left null."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1386312721,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_V&oldid=1386312721"
+   },
+   {
+    "id": "ff-legend-of-the-crystals",
+    "title": "Final Fantasy: Legend of the Crystals",
+    "type": "animated-series",
+    "wiki_article": "Final Fantasy: Legend of the Crystals",
+    "continuity": "ff-v",
+    "studio_or_developer": "Madhouse",
+    "publisher": null,
+    "platform": "OVA (VHS)",
+    "platforms": [
+     "OVA"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "OVA",
+      "release_date": "1994-03-21",
+      "release_quote": "| first = March 21, 1994 | last = July 21, 1994 | episodes = 4",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_Legend_of_the_Crystals&oldid=1372183537",
+      "season": 1,
+      "episodes": 4,
+      "release_end": "1994-07-21",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "200 years after Final Fantasy V",
+       "confidence": "stated",
+       "quote": "''Legend of the Crystals'' takes place 200 years after the events of ''Final Fantasy V''. [FF Wiki:] == Year 200 == * The events of Final Fantasy: Legend of the Crystals take place.",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_Legend_of_the_Crystals&oldid=1372183537",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_V_timeline?oldid=4051362"
+       ],
+       "precision": "relative"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-v",
+      "kind": "sequel",
+      "note": "200 years later"
+     }
+    ],
+    "notes": "Released in Japan simply as Final Fantasy. Four 30-minute OVA episodes, one unit.",
+    "revid": 1372183537,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_Legend_of_the_Crystals&oldid=1372183537"
+   },
+   {
+    "id": "final-fantasy-vi",
+    "title": "Final Fantasy VI",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy VI",
+    "continuity": "ff-vi",
+    "studio_or_developer": "Square",
+    "publisher": "Square",
+    "platform": "Super Famicom/SNES",
+    "platforms": [
+     "Super Famicom/SNES",
+     "PlayStation",
+     "Game Boy Advance",
+     "Android",
+     "iOS",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1994-04-02",
+      "release_quote": "Super NES {{Video game release|JP|April 2, 1994|NA|October 11, 1994}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VI&oldid=1384474960",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "1,000 years after the War of the Magi (World of Balance, then a year later the World of Ruin)",
+       "confidence": "inferred",
+       "quote": "The game alludes to a conflict known as the \"War of the Magi\", which occurred one thousand years prior to the beginning of the game. … One year later, Celes awakens on a deserted island.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VI&oldid=1384474960",
+       "precision": "relative",
+       "note": "The Final Fantasy Wiki timeline numbers years relative to the game (\"0\", \"1\", \"-980\"); that is a relative count, not an in-world calendar, so the year is left null."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1384474960,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VI&oldid=1384474960"
+   },
+   {
+    "id": "crisis-core-ff-vii",
+    "title": "Crisis Core: Final Fantasy VII",
+    "type": "video-game",
+    "wiki_article": "Crisis Core: Final Fantasy VII",
+    "continuity": "ff-vii",
+    "studio_or_developer": "Square Enix",
+    "publisher": "Square Enix",
+    "platform": "PlayStation Portable",
+    "platforms": [
+     "PlayStation Portable",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows",
+     "Xbox One",
+     "Xbox Series X/S",
+     "Nintendo Switch 2"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2007-09-13",
+      "release_quote": "PlayStation Portable {{Video game release|JP|September 13, 2007|NA|March 25, 2008|AU|June 19, 2008|EU|June 20, 2008}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Crisis_Core%3A_Final_Fantasy_VII&oldid=1386310547",
+      "in_universe": {
+       "year": 2000,
+       "year_end": 2007,
+       "label": "[μ]-εγλ 2000 – [ν]-εγλ 0007",
+       "confidence": "stated",
+       "quote": "''Crisis Core -Final Fantasy VII-'' lasts from [ μ ] – εγλ 2000 to [ ν ] – εγλ 0007. [Wikipedia:] ''Crisis Core'' begins seven years before the events of ''Final Fantasy VII''",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+        "https://en.wikipedia.org/w/index.php?title=Crisis_Core%3A_Final_Fantasy_VII&oldid=1386310547"
+       ],
+       "precision": "range",
+       "note": "Stored on the running count of the ages calendar (μ 2000 = 2000, ν 0007 = 2007)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-vii",
+      "kind": "spinoff",
+      "note": "prequel"
+     }
+    ],
+    "notes": "Crisis Core Reunion (2022) is a remaster with the same story; Wikipedia: \"While the story remains the same from the original version, Reunion is part of the larger Final Fantasy VII Remake project, being considered a prequel to the three-part remake series.\" It is not a separate unit.",
+    "revid": 1386310547,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Crisis_Core%3A_Final_Fantasy_VII&oldid=1386310547"
+   },
+   {
+    "id": "before-crisis-ff-vii",
+    "title": "Before Crisis: Final Fantasy VII",
+    "type": "video-game",
+    "wiki_article": "Before Crisis: Final Fantasy VII",
+    "continuity": "ff-vii",
+    "studio_or_developer": "Square Enix",
+    "publisher": "Square Enix",
+    "platform": "Mobile phones (Japan)",
+    "platforms": [
+     "Mobile phones"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2004-09-24",
+      "release_quote": "FOMA {{vgrelease|JP|September 24, 2004}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Before_Crisis%3A_Final_Fantasy_VII&oldid=1375199103",
+      "in_universe": {
+       "year": 2001,
+       "year_end": 2007,
+       "label": "[ν]-εγλ 0001 – 0007",
+       "confidence": "stated",
+       "quote": "''Before Crisis -Final Fantasy VII-'' lasts from [ ν ] – εγλ 0001 to [ ν ] – εγλ 0007. [Wikipedia:] It takes place six years prior to the events of ''Final Fantasy VII''",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+        "https://en.wikipedia.org/w/index.php?title=Before_Crisis%3A_Final_Fantasy_VII&oldid=1375199103"
+       ],
+       "precision": "range",
+       "note": "Running count: ν 0001 = 2001, ν 0007 = 2007."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-vii",
+      "kind": "spinoff",
+      "note": "prequel about the Turks"
+     }
+    ],
+    "notes": "Japan-only episodic mobile game (the first Compilation title released); never localised. Kept because it is a core Compilation title, not a gacha.",
+    "revid": 1375199103,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Before_Crisis%3A_Final_Fantasy_VII&oldid=1375199103"
+   },
+   {
+    "id": "last-order-ff-vii",
+    "title": "Last Order: Final Fantasy VII",
+    "type": "special",
+    "wiki_article": "Last Order: Final Fantasy VII",
+    "continuity": "ff-vii",
+    "studio_or_developer": "Madhouse",
+    "publisher": null,
+    "platform": "OVA (DVD, with Advent Pieces)",
+    "platforms": [
+     "OVA"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "OVA",
+      "release_date": "2005-09-14",
+      "release_quote": "released: September 14, 2005",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Last_Order%3A_Final_Fantasy_VII&oldid=1367945550",
+      "in_universe": {
+       "year": 2002,
+       "year_end": 2006,
+       "label": "[ν]-εγλ 0002 – 0006 (Nibelheim incident and the escape)",
+       "confidence": "inferred",
+       "quote": "[ ν ] – εγλ 0002 … '''22''': Lead-up to Nibelheim Incident depicted in multiple media. {{note|… in Last Order -Final Fantasy VII-}} … [ ν ] – εγλ 0006 … '''19''': Events of Cloud and Zack's escape",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+       "precision": "range",
+       "note": "The FF Wiki dates the two events Last Order depicts (the Nibelheim incident, ν 0002, and Cloud and Zack's escape, ν 0006); the OVA's own year range is read off those entries. Running count 2002–2006."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-vii",
+      "kind": "spinoff",
+      "note": "retells the Nibelheim incident"
+     }
+    ],
+    "notes": "",
+    "revid": 1367945550,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Last_Order%3A_Final_Fantasy_VII&oldid=1367945550"
+   },
+   {
+    "id": "final-fantasy-vii",
+    "title": "Final Fantasy VII",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy VII",
+    "continuity": "ff-vii",
+    "studio_or_developer": "Square",
+    "publisher": "Square / Sony Computer Entertainment",
+    "platform": "PlayStation",
+    "platforms": [
+     "PlayStation",
+     "Windows",
+     "iOS",
+     "PlayStation 4",
+     "Android",
+     "Nintendo Switch",
+     "Xbox One"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1997-01-31",
+      "release_quote": "PlayStation {{Vgrelease|JP|January 31, 1997|NA|September 7, 1997|PAL|November 17, 1997}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII&oldid=1386907689",
+      "in_universe": {
+       "year": 2007,
+       "year_end": 2008,
+       "label": "[ν]-εγλ 0007 – 0008",
+       "confidence": "stated",
+       "quote": "''Final Fantasy VII'' begins December [ ν ] – εγλ 0007 and lasts [ ν ] – εγλ 0007 to [ ν ] – εγλ 0008.",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+       "precision": "range",
+       "note": "Running count: ν 0007 = 2007."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1386907689,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII&oldid=1386907689"
+   },
+   {
+    "id": "ff-vii-advent-children",
+    "title": "Final Fantasy VII: Advent Children",
+    "type": "animated-film",
+    "wiki_article": "Final Fantasy VII: Advent Children",
+    "continuity": "ff-vii",
+    "studio_or_developer": "Visual Works / Square Enix",
+    "publisher": "Sony Pictures Releasing (distributor)",
+    "platform": "direct-to-video",
+    "platforms": [
+     "DVD/UMD",
+     "Blu-ray"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2005-09-14",
+      "release_quote": "{{Film date|2005|9|14|Japan|2006|4|24|North America|2006|4|25|Europe}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII%3A_Advent_Children&oldid=1386312747",
+      "in_universe": {
+       "year": 2009,
+       "year_end": null,
+       "label": "[ν]-εγλ 0009",
+       "confidence": "stated",
+       "quote": "''Final Fantasy VII: Advent Children'' takes place in [ ν ] – εγλ 0009. [Wikipedia:] ''Advent Children'' takes place two years after the events of ''Final Fantasy VII''",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII%3A_Advent_Children&oldid=1386312747"
+       ],
+       "precision": "year",
+       "note": "Running count: ν 0009 = 2009."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-vii",
+      "kind": "sequel",
+      "note": "two years later"
+     }
+    ],
+    "notes": "Advent Children Complete (2009) is an extended cut of this unit.",
+    "revid": 1386312747,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII%3A_Advent_Children&oldid=1386312747"
+   },
+   {
+    "id": "dirge-of-cerberus-ff-vii",
+    "title": "Dirge of Cerberus: Final Fantasy VII",
+    "type": "video-game",
+    "wiki_article": "Dirge of Cerberus: Final Fantasy VII",
+    "continuity": "ff-vii",
+    "studio_or_developer": "Square Enix",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2006-01-26",
+      "release_quote": "{{vgrelease|JP|January 26, 2006|NA|August 15, 2006|EU|November 17, 2006}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Dirge_of_Cerberus%3A_Final_Fantasy_VII&oldid=1369265363",
+      "in_universe": {
+       "year": 2010,
+       "year_end": null,
+       "label": "[ν]-εγλ 0010",
+       "confidence": "stated",
+       "quote": "''Dirge of Cerberus -Final Fantasy VII-'' takes place in [ ν ] – εγλ 0010. [Wikipedia:] The game is set three years after the events of the original game",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+        "https://en.wikipedia.org/w/index.php?title=Dirge_of_Cerberus%3A_Final_Fantasy_VII&oldid=1369265363"
+       ],
+       "precision": "year",
+       "note": "Running count: ν 0010 = 2010."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "ff-vii-advent-children",
+      "kind": "sequel",
+      "note": "\"a sequel to Advent Children\" (Compilation article)"
+     }
+    ],
+    "notes": "",
+    "revid": 1369265363,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Dirge_of_Cerberus%3A_Final_Fantasy_VII&oldid=1369265363"
+   },
+   {
+    "id": "ff-vii-remake",
+    "title": "Final Fantasy VII Remake",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy VII Remake",
+    "continuity": "ff-vii-remake",
+    "studio_or_developer": "Square Enix Business Division 1",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 4",
+    "platforms": [
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows",
+     "Nintendo Switch 2",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2020-04-10",
+      "release_quote": "'''PlayStation 4'''|April 10, 2020|'''''Intergrade'''''|'''PlayStation 5'''|June 10, 2021",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Remake&oldid=1386877599",
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "[ν]-εγλ 0007 (Midgar)",
+       "confidence": "stated",
+       "quote": "''Final Fantasy VII Remake'' begins the same year as ''Final Fantasy VII''. [Remake continuity section:] ==== [ ν ] – εγλ 0007 ==== … Events of \"The Destruction of Mako Reactor 1\" …",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+       "precision": "year",
+       "note": "Running count: ν 0007 = 2007."
+      }
+     },
+     {
+      "key": "intermission",
+      "label": "Episode INTERmission",
+      "release_date": "2021-06-10",
+      "release_quote": "''Final Fantasy VII Remake Intergrade'' was released on June 10, 2021 for PlayStation 5, along with a special episode titled ''FF7R EPISODE INTERmission'' featuring Yuffie Kisaragi",
+      "release_source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_Remake?oldid=4063620",
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "[ν]-εγλ 0007, during Remake (after the Reactor 5 bombing)",
+       "confidence": "inferred",
+       "quote": "Shortly after the bombing of Mako Reactor 5, Yuffie Kisaragi … arrives in Midgar … Yuffie escapes Shinra headquarters just in time to see the Sector 7 plate fall.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Remake&oldid=1386877599",
+       "precision": "year",
+       "note": "Happens inside Remake's story, which the FF Wiki dates to ν 0007; the year is carried over from that unit."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-vii",
+      "kind": "remake",
+      "note": "first part of a trilogy \"reimagining the story, world and characters of the original game\""
+     }
+    ],
+    "notes": "Intergrade (2021) is the PS5/PC version; its new story content is the INTERmission unit.",
+    "revid": 1386877599,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Remake&oldid=1386877599"
+   },
+   {
+    "id": "ff-vii-rebirth",
+    "title": "Final Fantasy VII Rebirth",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy VII Rebirth",
+    "continuity": "ff-vii-remake",
+    "studio_or_developer": "Square Enix Creative Business Unit I",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 5",
+    "platforms": [
+     "PlayStation 5",
+     "Windows",
+     "Nintendo Switch 2",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2024-02-29",
+      "release_quote": "'''PlayStation 5'''|February 29, 2024|'''Windows'''|January 23, 2025",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Rebirth&oldid=1386878402",
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "[ν]-εγλ 0007 (from Kalm onward)",
+       "confidence": "inferred",
+       "quote": "As ''Remake'' takes place over the course of a few days, and in the original timeline the entirety of Disc 1 of ''Final Fantasy VII'' takes place in [ ν ] – εγλ 0007, it can be reasoned that ''Final Fantasy VII Rebirth'' starts the same year.",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VII_timeline?oldid=4073593",
+       "precision": "year",
+       "note": "The wiki reasons the year rather than citing it, so this is inferred. Running count 2007."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "ff-vii-remake",
+      "kind": "sequel",
+      "note": ""
+     },
+     {
+      "to": "final-fantasy-vii",
+      "kind": "remake",
+      "note": "second part of the Remake trilogy"
+     }
+    ],
+    "notes": "",
+    "revid": 1386878402,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Rebirth&oldid=1386878402"
+   },
+   {
+    "id": "ff-vii-revelation",
+    "title": "Final Fantasy VII Revelation",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy VII Revelation",
+    "continuity": "ff-vii-remake",
+    "studio_or_developer": "Square Enix Creative Studio I",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 5",
+    "platforms": [
+     "Nintendo Switch 2",
+     "PlayStation 5",
+     "Windows",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2027-04-08",
+      "release_quote": "released = April 8, 2027",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Revelation&oldid=1385947533",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After Rebirth (unreleased)",
+       "confidence": "inferred",
+       "quote": "It is the sequel to ''Final Fantasy VII Rebirth'' (2024) and the final installment of the ''Final Fantasy VII Remake'' trilogy",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Revelation&oldid=1385947533",
+       "precision": "relative",
+       "note": "Unreleased; no in-world date published. Placed after Rebirth."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "ff-vii-rebirth",
+      "kind": "sequel",
+      "note": ""
+     },
+     {
+      "to": "final-fantasy-vii",
+      "kind": "remake",
+      "note": "final part of the Remake trilogy"
+     }
+    ],
+    "notes": "Announced at Summer Game Fest 2026 (List of Final Fantasy video games).",
+    "revid": 1385947533,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VII_Revelation&oldid=1385947533"
+   },
+   {
+    "id": "final-fantasy-viii",
+    "title": "Final Fantasy VIII",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy VIII",
+    "continuity": "ff-viii",
+    "studio_or_developer": "Square",
+    "publisher": "Square / Square Electronic Arts",
+    "platform": "PlayStation",
+    "platforms": [
+     "PlayStation",
+     "Windows",
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Xbox One",
+     "Android",
+     "iOS"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1999-02-11",
+      "release_quote": "PlayStation {{vgrelease|JP|February 11, 1999|NA|September 9, 1999|EU|October 27, 1999|AU|October 29, 1999}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VIII&oldid=1386867278",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Squall and SeeD against Sorceress Ultimecia",
+       "confidence": "inferred",
+       "quote": "===Game events=== [FF Wiki timeline counts years back from the game, e.g. \"===18 years ago===\"]",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_VIII_timeline?oldid=4020601",
+       "precision": "relative",
+       "note": "No in-world calendar year; the wiki only counts years before the game."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1386867278,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_VIII&oldid=1386867278"
+   },
+   {
+    "id": "final-fantasy-ix",
+    "title": "Final Fantasy IX",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy IX",
+    "continuity": "ff-ix",
+    "studio_or_developer": "Square",
+    "publisher": "Square / Square Electronic Arts",
+    "platform": "PlayStation",
+    "platforms": [
+     "PlayStation",
+     "Android",
+     "iOS",
+     "Windows",
+     "PlayStation 4",
+     "Nintendo Switch",
+     "Xbox One"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2000-07-07",
+      "release_quote": "PlayStation {{vgrelease|JP|July 7, 2000|NA|November 14, 2000|EU|February 16, 2001}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IX&oldid=1387336434",
+      "in_universe": {
+       "year": 1800,
+       "year_end": null,
+       "label": "1800",
+       "confidence": "stated",
+       "quote": "The in-game events take place during the year 1800. … == The game begins == === January, 1800 ===",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_IX_timeline?oldid=3918135",
+       "precision": "year",
+       "note": "Year on Gaia's own calendar (\"the same as the Gregorian calendar\", per the wiki, which takes its dates from the Final Fantasy IX Ultimania). The epilogue is \"One year later\" (Wikipedia)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1387336434,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_IX&oldid=1387336434"
+   },
+   {
+    "id": "final-fantasy-x",
+    "title": "Final Fantasy X",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy X",
+    "continuity": "ff-x",
+    "studio_or_developer": "Square Product Development Division 1",
+    "publisher": "Square / Square Electronic Arts / Sony Computer Entertainment",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2",
+     "PlayStation 3",
+     "PlayStation Vita",
+     "PlayStation 4",
+     "Windows",
+     "Nintendo Switch",
+     "Xbox One"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2001-07-19",
+      "release_quote": "{{Video game release|JP|July 19, 2001|NA|December 18, 2001|…}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X&oldid=1386312767",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Yuna's pilgrimage and the Eternal Calm",
+       "confidence": "inferred",
+       "quote": "The game is set in the fantasy world of Spira … ===''Final Fantasy X'' game events=== [FF Wiki dates everything relative to the game: \"===10 years ago/Braska's Calm===\"]",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X&oldid=1386312767",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_timeline?oldid=3908795"
+       ],
+       "precision": "relative",
+       "note": "Spira has no numbered calendar in the sources; ordered only."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Eternal Calm (a 14-minute bridging clip in X International) and the X-2.5 novella and X -Will- audio drama are not units.",
+    "revid": 1386312767,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X&oldid=1386312767"
+   },
+   {
+    "id": "final-fantasy-x-2",
+    "title": "Final Fantasy X-2",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy X-2",
+    "continuity": "ff-x",
+    "studio_or_developer": "Square Product Development Division 1",
+    "publisher": "Square / Square Enix / Electronic Arts",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2",
+     "PlayStation 3",
+     "PlayStation Vita",
+     "PlayStation 4",
+     "Windows",
+     "Nintendo Switch",
+     "Xbox One"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2003-03-13",
+      "release_quote": "{{Video game release|JP|March 13, 2003|NA|November 18, 2003|AU|February 19, 2004|EU|February 20, 2004}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X-2&oldid=1380798589",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Two years after Final Fantasy X",
+       "confidence": "stated",
+       "quote": "''Final Fantasy X-2'' takes place two years after ''Final Fantasy X''",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X-2&oldid=1380798589",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_X_timeline?oldid=3908795"
+       ],
+       "precision": "relative"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-x",
+      "kind": "sequel",
+      "note": "two years later"
+     }
+    ],
+    "notes": "Last Mission (in X-2 International + Last Mission, 2004; three months after X-2 per the FF Wiki) is part of this unit's later version.",
+    "revid": 1380798589,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_X-2&oldid=1380798589"
+   },
+   {
+    "id": "final-fantasy-xi",
+    "title": "Final Fantasy XI Online",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XI",
+    "continuity": "ff-xi",
+    "studio_or_developer": "Square / Square Enix",
+    "publisher": "Square / Sony Computer Entertainment / Square Enix",
+    "platform": "PlayStation 2 / Windows",
+    "platforms": [
+     "PlayStation 2",
+     "Windows",
+     "Xbox 360"
+    ],
+    "units": [
+     {
+      "key": "base",
+      "label": "Final Fantasy XI",
+      "release_date": "2002-05-16",
+      "release_quote": "PlayStation 2 {{vgrelease|JP|May 16, 2002|NA|March 23, 2004}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+      "in_universe": {
+       "year": 884,
+       "year_end": null,
+       "label": "884 C.E.",
+       "confidence": "stated",
+       "quote": "884 C.E. * Twenty years after the end of the Crystal War, a novice Adventurer walks into one of the Three Nations... [Wikipedia:] The events of the game are set 20 years after the Crystal War",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI_timeline?oldid=3969669",
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785"
+       ],
+       "precision": "year"
+      }
+     },
+     {
+      "key": "rise-of-the-zilart",
+      "label": "Rise of the Zilart",
+      "release_date": "2003-04-17",
+      "release_quote": "PlayStation 2 / PC release, first region: 2003-04-17 (FF Wiki infobox)",
+      "release_source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI:_Rise_of_the_Zilart?oldid=3983131",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After the base story (Age of Adventurers)",
+       "confidence": "inferred",
+       "quote": "The expansion ''Rise of the Zilart'' reveals that the Crystal War and the resurrection of the Shadow Lord had been masterminded by the Zilart princes Eald'Narche and Kam'lanaut",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+       "precision": "relative",
+       "note": "No year given; follows the base game's story in release order."
+      }
+     },
+     {
+      "key": "chains-of-promathia",
+      "label": "Chains of Promathia",
+      "release_date": "2004-09-16",
+      "release_quote": "PlayStation 2 / PC release, first region: 2004-09-16 (FF Wiki infobox)",
+      "release_source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI:_Chains_of_Promathia?oldid=3983132",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After Rise of the Zilart",
+       "confidence": "inferred",
+       "quote": "''Chains of Promathia'' revolves around an Elvaan girl named Prishe and the dead Twilight God Promathia",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+       "precision": "relative",
+       "note": "No year given; placed in release order."
+      }
+     },
+     {
+      "key": "treasures-of-aht-urhgan",
+      "label": "Treasures of Aht Urhgan",
+      "release_date": "2006-04-18",
+      "release_quote": "PlayStation 2 / PC release, first region: 2006-04-18 (FF Wiki infobox)",
+      "release_source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI:_Treasures_of_Aht_Urhgan?oldid=3983133",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Aht Urhgan opens to the Middle Lands",
+       "confidence": "inferred",
+       "quote": "''Treasures of Aht Urhgan'' concerns the Empire of Aht Urhgan which opens up to the nations of midlands after years of self-imposed isolation.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+       "precision": "relative",
+       "note": "No year given; placed in release order."
+      }
+     },
+     {
+      "key": "wings-of-the-goddess",
+      "label": "Wings of the Goddess",
+      "release_date": "2007-11-20",
+      "release_quote": "PlayStation 2 / PC release, first region: 2007-11-20 (FF Wiki infobox)",
+      "release_source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI:_Wings_of_the_Goddess?oldid=4063289",
+      "in_universe": {
+       "year": 862,
+       "year_end": 864,
+       "label": "862–864 C.E. (the Crystal War, by time travel)",
+       "confidence": "inferred",
+       "quote": "''Wings of the Goddess'' primarily occurs in the era of the Crystal War, 20 years in the past from the main ''Final Fantasy XI'' setting. [FF Wiki timeline:] 862 C.E. * The Crystal War begins … 864 C.E. … marking the end of the Crystal War.",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI_timeline?oldid=3969669"
+       ],
+       "precision": "range",
+       "note": "The expansion's main story is set in the Crystal War, which the FF Wiki dates 862–864 C.E.; the player travels there from the present (884 C.E.)."
+      }
+     },
+     {
+      "key": "seekers-of-adoulin",
+      "label": "Seekers of Adoulin",
+      "release_date": "2013-03-26",
+      "release_quote": "PlayStation 2 / PC release, first region: 2013-03-26 (FF Wiki infobox)",
+      "release_source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XI:_Seekers_of_Adoulin?oldid=4009291",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Colonisation of Ulbuka",
+       "confidence": "inferred",
+       "quote": "''Seekers of Adoulin'' concerns the western continent archipelago of Adoulin, and the Sacred City of Adoulin.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785",
+       "precision": "relative",
+       "note": "No year given; placed in release order. The FF Wiki puts Ygnas declaring Ulbuka open to colonisation in 880 C.E., which is background, not the expansion's date."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "MMORPG; expansion packs are units (release date = earliest region in each FF Wiki infobox: Zilart JP April 17, 2003; Promathia JP September 16, 2004; Aht Urhgan NA April 18, 2006; Wings of the Goddess NA November 20, 2007; Adoulin NA PC March 26, 2013). Smaller add-on scenarios (Rhapsodies of Vana'diel, the Vana'diel Tales add-ons) are not units.",
+    "revid": 1386312785,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XI&oldid=1386312785"
+   },
+   {
+    "id": "final-fantasy-xii",
+    "title": "Final Fantasy XII",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XII",
+    "continuity": "ff-ivalice",
+    "studio_or_developer": "Square Enix",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2",
+     "PlayStation 4",
+     "Windows",
+     "Nintendo Switch",
+     "Xbox One"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2006-03-16",
+      "release_quote": "'''PlayStation 2'''{{Video game release|JP|March 16, 2006|NA|October 31, 2006|AU|February 22, 2007|EU|February 23, 2007}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XII&oldid=1384558544",
+      "in_universe": {
+       "year": 706,
+       "year_end": null,
+       "label": "c. 706 Old Valendian (disputed)",
+       "confidence": "disputed",
+       "quote": "Circa Old Valendian 706, the Empires of Rozarria and Archadia were at war. {{note|The timeline given in a publication, and the one given in Sage Knowledge in ''Final Fantasy XII'', do not match. The former proposes the calendar started, year 394 the Alliance fell, and 706 was when ''Final Fantasy XII'' took place. The Sage Knowledge in ''Final Fantasy XII'' posits that Raithwall established Galtean Alliance, reigned for 50 years, the Alliance ended after 400 years, and then House Dalmasca ruled for 700 years.}}",
+       "source": "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899",
+       "precision": "year",
+       "note": "Final Fantasy Wiki only; the wiki itself notes the published timeline (706) conflicts with the game's own Sage Knowledge entries. Wikipedia gives no year."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "The Zodiac Age (2017) is a remaster of this unit.",
+    "revid": 1384558544,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XII&oldid=1384558544"
+   },
+   {
+    "id": "ff-xii-revenant-wings",
+    "title": "Final Fantasy XII: Revenant Wings",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XII: Revenant Wings",
+    "continuity": "ff-ivalice",
+    "studio_or_developer": "Think & Feel / Square Enix",
+    "publisher": "Square Enix",
+    "platform": "Nintendo DS",
+    "platforms": [
+     "Nintendo DS"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2007-04-26",
+      "release_quote": "{{vgrelease|JP|April 26, 2007|NA|November 20, 2007|AU|February 14, 2008|EU|February 15, 2008}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XII%3A_Revenant_Wings&oldid=1385610213",
+      "in_universe": {
+       "year": 707,
+       "year_end": null,
+       "label": "c. 707 Old Valendian (one year after XII; disputed)",
+       "confidence": "disputed",
+       "quote": "''Revenant Wings'' is set in the world of Ivalice, taking place a year after the events of ''Final Fantasy XII'' [FF Wiki:] A year later, the Purvama of Lemurés was revealed to Ivalice along with the mysterious aegyl race.",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XII%3A_Revenant_Wings&oldid=1385610213",
+        "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899"
+       ],
+       "precision": "year",
+       "note": "706 + 1 = 707. The \"one year after XII\" is stated, but the 706 anchor is disputed (see Final Fantasy XII), so this is disputed too."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-xii",
+      "kind": "sequel",
+      "note": "one year later"
+     }
+    ],
+    "notes": "",
+    "revid": 1385610213,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XII%3A_Revenant_Wings&oldid=1385610213"
+   },
+   {
+    "id": "ff-tactics-a2",
+    "title": "Final Fantasy Tactics A2: Grimoire of the Rift",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy Tactics A2: Grimoire of the Rift",
+    "continuity": "ff-ivalice",
+    "studio_or_developer": "Square Enix",
+    "publisher": "Square Enix",
+    "platform": "Nintendo DS",
+    "platforms": [
+     "Nintendo DS"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2007-10-25",
+      "release_quote": "{{vgrelease|JP|October 25, 2007|NA|June 24, 2008|PAL|June 27, 2008}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics_A2%3A_Grimoire_of_the_Rift&oldid=1319274505",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Jylland, after Revenant Wings (XII era)",
+       "confidence": "inferred",
+       "quote": "Rather than the dream version featured in ''Tactics Advance'', ''Tactics A2'' takes place in the real world of Ivalice, a setting shared with ''Final Fantasy Tactics'' and ''Final Fantasy XII'' [FF Wiki:] Luso is transported to an Ivalice in the timeline after ''Final Fantasy XII: Revenant Wings'' (when Vaan and Penelo fully become sky pirates …) and before ''Final Fantasy Tactics''",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics_A2%3A_Grimoire_of_the_Rift&oldid=1319274505",
+        "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899"
+       ],
+       "precision": "relative",
+       "note": "Placement is the FF Wiki's reading (Vaan and Penelo as full sky pirates); Wikipedia's Ivalice article only says it is one of three titles that \"directly follow\" XII. The prologue and epilogue are in St. Ivalice (modern day)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "ff-tactics-advance",
+      "kind": "sequel",
+      "note": "sequel to Tactics Advance, but set in the real Ivalice"
+     }
+    ],
+    "notes": "",
+    "revid": 1319274505,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics_A2%3A_Grimoire_of_the_Rift&oldid=1319274505"
+   },
+   {
+    "id": "final-fantasy-tactics",
+    "title": "Final Fantasy Tactics",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy Tactics",
+    "continuity": "ff-ivalice",
+    "studio_or_developer": "Square",
+    "publisher": "Square / Sony Computer Entertainment",
+    "platform": "PlayStation",
+    "platforms": [
+     "PlayStation",
+     "PlayStation Portable",
+     "Nintendo Switch",
+     "Nintendo Switch 2",
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "1997-06-20",
+      "release_quote": "'''Original'''{{vgrelease|JP|June 20, 1997|NA|January 28, 1998}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics&oldid=1381471482",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "The War of the Lions, long after the Cataclysm",
+       "confidence": "inferred",
+       "quote": "Following the era of ''Final Fantasy XII'', an unspecified catastrophe strikes Ivalice … ''Final Fantasy Tactics'' is set within a kingdom called Ivalice, which is in the midst of a war. [FF Wiki:] 1200 years after the sinking of Mullonde, Ivalice was again at war between two men seeking the throne.",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Ivalice&oldid=1364395345",
+        "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899"
+       ],
+       "precision": "relative",
+       "note": "The FF Wiki's \"1200 years\" counts from the sinking of Mullonde, which has no date on the Old Valendian calendar, so no year is given."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "The War of the Lions (PSP, 2007) and The Ivalice Chronicles (2025) are versions of this unit.",
+    "revid": 1381471482,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics&oldid=1381471482"
+   },
+   {
+    "id": "vagrant-story",
+    "title": "Vagrant Story",
+    "type": "video-game",
+    "wiki_article": "Vagrant Story",
+    "continuity": "ff-ivalice",
+    "studio_or_developer": "Square Product Development Division 4",
+    "publisher": "Square / Square Electronic Arts",
+    "platform": "PlayStation",
+    "platforms": [
+     "PlayStation"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2000-02-10",
+      "release_quote": "{{vgrelease|JP|February 10, 2000|NA|May 16, 2000|EU|June 21, 2000}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Vagrant_Story&oldid=1381501223",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Valendia, some time after Tactics",
+       "confidence": "disputed",
+       "quote": "While ''Vagrant Story'' is considered part of the Ivalice setting and placed in some future time after ''Tactics'', it was later revealed that references to the Ivalice setting within the game were originally intended as fan service. [FF Wiki:] ''Vagrant Story'' being set in Ivalice is actually a retcon",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Ivalice&oldid=1364395345",
+        "https://finalfantasy.fandom.com/wiki/Ivalice?oldid=3976899"
+       ],
+       "precision": "relative",
+       "note": "Its link to Ivalice was confirmed later by Matsuno (Wikipedia, Final Fantasy Tactics: \"Matsuno said both titles are set in the same fictional world of Ivalice\"), but both sources call it a retcon/fan service, so the placement is disputed."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Not a Final Fantasy-branded game; included because the sources place it in Ivalice.",
+    "revid": 1381501223,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Vagrant_Story&oldid=1381501223"
+   },
+   {
+    "id": "ff-tactics-advance",
+    "title": "Final Fantasy Tactics Advance",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy Tactics Advance",
+    "continuity": "ff-tactics-advance",
+    "studio_or_developer": "Square",
+    "publisher": "Square / Nintendo",
+    "platform": "Game Boy Advance",
+    "platforms": [
+     "Game Boy Advance"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2003-02-14",
+      "release_quote": "{{vgrelease|JP|February 14, 2003|NA|September 8, 2003|AU|September 19, 2003|EU|October 24, 2003}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics_Advance&oldid=1381629928",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "St. Ivalice and Mewt's dream Ivalice",
+       "confidence": "inferred",
+       "quote": "An alternate Ivalice, an imaginary world born from emotions, was the main setting of ''Final Fantasy Tactics Advance'' (2003).",
+       "source": "https://en.wikipedia.org/w/index.php?title=Ivalice&oldid=1364395345",
+       "precision": "relative",
+       "note": "No year; a dream world entered from a modern town."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-tactics",
+      "kind": "references",
+      "note": "\"advance\" of Tactics' mechanics, not a story sequel"
+     }
+    ],
+    "notes": "",
+    "revid": 1381629928,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Tactics_Advance&oldid=1381629928"
+   },
+   {
+    "id": "final-fantasy-xiii",
+    "title": "Final Fantasy XIII",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XIII",
+    "continuity": "ff-xiii",
+    "studio_or_developer": "Square Enix 1st Production Department",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 3",
+    "platforms": [
+     "PlayStation 3",
+     "Xbox 360",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2009-12-17",
+      "release_quote": "'''PlayStation 3'''{{Video game release|JP|December 17, 2009|WW|March 9, 2010}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIII&oldid=1386864356",
+      "in_universe": {
+       "year": -1,
+       "year_end": 0,
+       "label": "1 BF – 0 AF (ends with the fall of Cocoon)",
+       "confidence": "inferred",
+       "quote": "==1 BF== … After PSICOM discovers Anima within the Vestige, the Sanctum declares a Purge. … ==0 AF== * With Orphan dead, the Cocoon fal'Cie shut down as Cocoon begins to fall from the sky. Fang and Vanille become Ragnarok to erect a crystal pillar … the event labeled as the Catastrophe and the start of a new calendar.",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIII_timeline?oldid=4063455",
+       "precision": "range",
+       "note": "The FF Wiki lists the game's events under \"1 BF\" and its ending under \"0 AF\"; BF is the wiki's own label (\"not a term presented in-game\"). On the era calendar with a year zero, 1 BF = -1."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1386864356,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIII&oldid=1386864356"
+   },
+   {
+    "id": "ff-xiii-2",
+    "title": "Final Fantasy XIII-2",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XIII-2",
+    "continuity": "ff-xiii",
+    "studio_or_developer": "Square Enix 1st Production Department",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 3 / Xbox 360",
+    "platforms": [
+     "PlayStation 3",
+     "Xbox 360",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2011-12-15",
+      "release_quote": "'''PlayStation 3''', '''Xbox 360''' {{Video game release|JP|December 15, 2011|NA|January 31, 2012|AU|February 2, 2012|EU|February 3, 2012}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIII-2&oldid=1381522850",
+      "in_universe": {
+       "year": 3,
+       "year_end": null,
+       "label": "3 AF (time travel reaches as far as 700 AF)",
+       "confidence": "stated",
+       "quote": "''XIII-2'' begins three years after the end of ''XIII''. While much of the story takes place in the year 3 AF, the story of ''XIII-2'' jumps between different time periods, and even parallel versions of different places, accessed via the Historia Crux.",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIII-2&oldid=1381522850",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIII_timeline?oldid=4063455"
+       ],
+       "precision": "year",
+       "note": "The FF Wiki timeline places episodes of the game from 3 AF up to 700 AF (Noel's future)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-xiii",
+      "kind": "sequel",
+      "note": "three years later"
+     }
+    ],
+    "notes": "",
+    "revid": 1381522850,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIII-2&oldid=1381522850"
+   },
+   {
+    "id": "lightning-returns-ff-xiii",
+    "title": "Lightning Returns: Final Fantasy XIII",
+    "type": "video-game",
+    "wiki_article": "Lightning Returns: Final Fantasy XIII",
+    "continuity": "ff-xiii",
+    "studio_or_developer": "Square Enix 1st Production Department",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 3 / Xbox 360",
+    "platforms": [
+     "PlayStation 3",
+     "Xbox 360",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2013-11-21",
+      "release_quote": "{{Video game release|JP|November 21, 2013|NA|February 11, 2014|AU|February 13, 2014|EU|February 14, 2014}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Lightning_Returns%3A_Final_Fantasy_XIII&oldid=1387296259",
+      "in_universe": {
+       "year": 1000,
+       "year_end": null,
+       "label": "1000 AF (the world's final 13 days)",
+       "confidence": "stated",
+       "quote": "==1000 AF== … *The events of ''Lightning Returns: Final Fantasy XIII'' take place. [Wikipedia:] ''Lightning Returns'' is set five hundred years after the ending of ''XIII-2'', during the world's final thirteen days of existence.",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIII_timeline?oldid=4063455",
+        "https://en.wikipedia.org/w/index.php?title=Lightning_Returns%3A_Final_Fantasy_XIII&oldid=1387296259"
+       ],
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "ff-xiii-2",
+      "kind": "sequel",
+      "note": "500 years after XIII-2's ending"
+     }
+    ],
+    "notes": "",
+    "revid": 1387296259,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Lightning_Returns%3A_Final_Fantasy_XIII&oldid=1387296259"
+   },
+   {
+    "id": "ff-type-0",
+    "title": "Final Fantasy Type-0",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy Type-0",
+    "continuity": "ff-type-0",
+    "studio_or_developer": "Square Enix 1st Production Department",
+    "publisher": "Square Enix",
+    "platform": "PlayStation Portable",
+    "platforms": [
+     "PlayStation Portable",
+     "PlayStation 4",
+     "Xbox One",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2011-10-27",
+      "release_quote": "{{Video game release|JP|October 27, 2011}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Type-0&oldid=1386510244",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Class Zero and the war against the Milites Empire",
+       "confidence": "inferred",
+       "quote": "The calendar started from the year the Vermilion Bird Crystal was discovered, dubbed \"Vermilion Dawn\" … As the power of all four Crystals was waning, on Ventusmens IV in the year 359, the four nations ordered a ceasefire",
+       "source": "https://finalfantasy.fandom.com/wiki/Orience?oldid=3988847",
+       "precision": "relative",
+       "note": "Orience has a calendar (from the \"Vermilion Dawn\"), but neither Wikipedia nor the Final Fantasy Wiki pages fetched give the game's own year, so it is ordered only."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Type-0 HD (2015) is a version of this unit. Final Fantasy Agito (mobile, 2014) is left out.",
+    "revid": 1386510244,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_Type-0&oldid=1386510244"
+   },
+   {
+    "id": "final-fantasy-xiv",
+    "title": "Final Fantasy XIV Online",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XIV",
+    "continuity": "ff-xiv",
+    "studio_or_developer": "Square Enix (Creative Studio III)",
+    "publisher": "Square Enix",
+    "platform": "Windows / PlayStation",
+    "platforms": [
+     "Windows",
+     "PlayStation 3",
+     "PlayStation 4",
+     "PlayStation 5",
+     "macOS",
+     "Xbox Series X/S",
+     "Nintendo Switch 2"
+    ],
+    "units": [
+     {
+      "key": "v1",
+      "label": "Final Fantasy XIV (2010 original)",
+      "release_date": "2010-09-30",
+      "release_quote": "released: September 30, 2010",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV_%282010_video_game%29&oldid=1386312831",
+      "in_universe": {
+       "year": 1572,
+       "year_end": null,
+       "label": "1572 of the Sixth Astral Era",
+       "confidence": "stated",
+       "quote": "=== 1572 === :''The events of Version 1.0+ took place in this year.'' … Version 1.0 was set at the end of the Sixth Astral Era.",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIV_timeline?oldid=4011904",
+       "precision": "year",
+       "note": "Stored on the ages calendar's running count (Sixth Astral Era 1572 = 1572)."
+      }
+     },
+     {
+      "key": "arr",
+      "label": "A Realm Reborn",
+      "release_date": "2013-08-27",
+      "release_quote": "'''PlayStation 3''', '''Windows'''|August 27, 2013",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV&oldid=1386312816",
+      "in_universe": {
+       "year": 1577,
+       "year_end": null,
+       "label": "Year 5 of the Seventh Umbral Era",
+       "confidence": "inferred",
+       "quote": "=== Year 5 === :''The events of A Realm Reborn begin here.'' [Wikipedia:] ''Final Fantasy XIV'' is set in the fantasy region of Eorzea, five years after the devastating Seventh Umbral Calamity which ended the original version.",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIV_timeline?oldid=4011904",
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV&oldid=1386312816"
+       ],
+       "precision": "year",
+       "note": "The Seventh Umbral Era starts with the Calamity at the end of 1572 (FF Wiki \"Year 0–5\" follows the 1572 section); 1572 + 5 = 1577 on the running count, shown as Seventh Umbral Era 5. The year is stated, the running-count number is arithmetic. A Realm Reborn ends with the leaders declaring the Seventh Astral Era."
+      }
+     },
+     {
+      "key": "heavensward",
+      "label": "Heavensward",
+      "release_date": "2015-06-23",
+      "release_quote": "released: 2015-06-23",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Heavensward&oldid=1371514358",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Seventh Astral Era: the Dragonsong War",
+       "confidence": "inferred",
+       "quote": "''Heavensward'' takes place on Hydaelyn … focused on the isolationist Holy See of Ishgard [FF Wiki:] The current events of the game take place in a \"time bubble\" … both of these events take place five years after the Seventh Umbral Calamity",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Heavensward&oldid=1371514358",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XIV_timeline?oldid=4011904"
+       ],
+       "precision": "relative",
+       "note": "The Seventh Astral Era has no numbered years in the sources (the wiki's \"time bubble\"), so the expansions are ordered only."
+      }
+     },
+     {
+      "key": "stormblood",
+      "label": "Stormblood",
+      "release_date": "2017-06-20",
+      "release_quote": "released: 2017-06-20",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Stormblood&oldid=1382546043",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Seventh Astral Era: liberation of Ala Mhigo and Doma",
+       "confidence": "inferred",
+       "quote": "Twenty years before Stormblood, the Empire conquered Ala Mhigo in the wake of a popular uprising against the monarchy.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Stormblood&oldid=1382546043",
+       "precision": "relative",
+       "note": "No year; ordered after Heavensward (main scenario order)."
+      }
+     },
+     {
+      "key": "shadowbringers",
+      "label": "Shadowbringers",
+      "release_date": "2019-07-02",
+      "release_quote": "released: 2019-07-02",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Shadowbringers&oldid=1371514395",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Seventh Astral Era: the First",
+       "confidence": "inferred",
+       "quote": "''Shadowbringers'' takes place on the First, a parallel dimension on the brink of collapse",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Shadowbringers&oldid=1371514395",
+       "precision": "relative",
+       "note": "No year; ordered after Stormblood."
+      }
+     },
+     {
+      "key": "endwalker",
+      "label": "Endwalker",
+      "release_date": "2021-12-07",
+      "release_quote": "released: 2021-12-07",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Endwalker&oldid=1367654541",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Seventh Astral Era: the Final Days",
+       "confidence": "inferred",
+       "quote": "It was released on December 7, 2021, over two years after ''Shadowbringers'', the previous expansion",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Endwalker&oldid=1367654541",
+       "precision": "relative",
+       "note": "No year; ordered after Shadowbringers (main scenario order)."
+      }
+     },
+     {
+      "key": "dawntrail",
+      "label": "Dawntrail",
+      "release_date": "2024-07-02",
+      "release_quote": "released: 2024-07-02",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Dawntrail&oldid=1387727111",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Seventh Astral Era: Tural",
+       "confidence": "inferred",
+       "quote": "''Dawntrail'' takes place on Tural, a continent across the sea far to the west.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Dawntrail&oldid=1387727111",
+       "precision": "relative",
+       "note": "No year; ordered after Endwalker."
+      }
+     },
+     {
+      "key": "evercold",
+      "label": "Evercold",
+      "release_date": "2027-02-23",
+      "release_quote": "released: 2027-02-23",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Evercold&oldid=1386979557",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "The Fourth reflection (unreleased)",
+       "confidence": "inferred",
+       "quote": "''Evercold'' takes place on the Fourth of those reflections.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV%3A_Evercold&oldid=1386979557",
+       "precision": "relative",
+       "note": "Unreleased expansion (\"It will be released on February 23, 2027\"); ordered after Dawntrail."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "One title for the MMORPG: the 2010 original (1.0), A Realm Reborn (2.0) and each expansion are units. 1.0 shares a continuity with A Realm Reborn: Wikipedia says the reboot is set \"five years after the devastating Seventh Umbral Calamity which ended the original version\". Release dates: 1.0 from the 2010 article; ARR from the Final Fantasy XIV article; expansions from their own articles.",
+    "revid": 1386312816,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XIV&oldid=1386312816"
+   },
+   {
+    "id": "brotherhood-ff-xv",
+    "title": "Brotherhood: Final Fantasy XV",
+    "type": "animated-series",
+    "wiki_article": "Brotherhood: Final Fantasy XV",
+    "continuity": "ff-xv",
+    "studio_or_developer": "A-1 Pictures",
+    "publisher": null,
+    "platform": "YouTube",
+    "platforms": [
+     "YouTube"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Series",
+      "release_date": "2016-03-30",
+      "release_quote": "''Brotherhood'' was first announced on March 30, 2016 … the first episode aired immediately following the event. Each episode was released online for free through the game's official YouTube channel and concluded with the fifth episode on September 17 the same year.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Brotherhood%3A_Final_Fantasy_XV&oldid=1379112145",
+      "season": 1,
+      "episodes": 5,
+      "release_end": "2016-09-17",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Before and during the start of Noctis's journey (flashbacks)",
+       "confidence": "inferred",
+       "quote": "He also remembers the Daemon attack in his childhood which left him seriously wounded … The first and last episodes tie directly into the events of ''Platinum Demo: Final Fantasy XV''",
+       "source": "https://en.wikipedia.org/w/index.php?title=Brotherhood%3A_Final_Fantasy_XV&oldid=1379112145",
+       "precision": "relative",
+       "note": "The episodes cover the friends' backstories in flashback, framed by the early road trip; no single year, so ordered before Kingsglaive and the game."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-xv",
+      "kind": "spinoff",
+      "note": "prequel anime"
+     }
+    ],
+    "notes": "",
+    "revid": 1379112145,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Brotherhood%3A_Final_Fantasy_XV&oldid=1379112145"
+   },
+   {
+    "id": "kingsglaive-ff-xv",
+    "title": "Kingsglaive: Final Fantasy XV",
+    "type": "animated-film",
+    "wiki_article": "Kingsglaive: Final Fantasy XV",
+    "continuity": "ff-xv",
+    "studio_or_developer": "Visual Works / Digic Pictures / Image Engine / Marza Animation Planet",
+    "publisher": "Aniplex (distributor)",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2016-07-09",
+      "release_quote": "{{Film date|2016|07|09}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Kingsglaive%3A_Final_Fantasy_XV&oldid=1385749968",
+      "in_universe": {
+       "year": 756,
+       "year_end": null,
+       "label": "M.E. 756 (the fall of Insomnia, 16 May)",
+       "confidence": "stated",
+       "quote": "====16th of May==== … *During the treaty-signing ceremony Niflheim invades Insomnia and steals its Crystal, as depicted in ''Kingsglaive: Final Fantasy XV''. [Wikipedia:] ''Kingsglaive'' takes place on the Earth-like world of Eos, running parallel to the opening events of ''Final Fantasy XV''.",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_timeline?oldid=4042241",
+        "https://en.wikipedia.org/w/index.php?title=Kingsglaive%3A_Final_Fantasy_XV&oldid=1385749968"
+       ],
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "final-fantasy-xv",
+      "kind": "spinoff",
+      "note": "runs parallel to the game's opening"
+     }
+    ],
+    "notes": "",
+    "revid": 1385749968,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Kingsglaive%3A_Final_Fantasy_XV&oldid=1385749968"
+   },
+   {
+    "id": "final-fantasy-xv",
+    "title": "Final Fantasy XV",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XV",
+    "continuity": "ff-xv",
+    "studio_or_developer": "Square Enix Business Division 2",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 4 / Xbox One",
+    "platforms": [
+     "PlayStation 4",
+     "Xbox One",
+     "Windows",
+     "Google Stadia"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2016-11-29",
+      "release_quote": "{{Unbulleted list|'''PlayStation 4''', '''Xbox One'''|November 29, 2016|'''Windows'''|March 6, 2018|…}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV&oldid=1387288390",
+      "in_universe": {
+       "year": 756,
+       "year_end": 766,
+       "label": "M.E. 756 – 766",
+       "confidence": "stated",
+       "quote": "====16th of May==== … *Noctis, Gladiolus, Ignis and Prompto depart Insomnia. … ===M.E. 766{{note|The year Noctis goes through the ritual as True King is specified in the ''Episode Ardyn'' intro as being M.E.766. The main game also specified it as \"ten years later\".}}===",
+       "source": "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_timeline?oldid=4042241",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "episode-gladiolus",
+      "label": "Episode Gladiolus",
+      "release_date": "2017-03-28",
+      "release_quote": "''Episode Gladiolus'', released on March 28, …",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+      "in_universe": {
+       "year": 756,
+       "year_end": null,
+       "label": "M.E. 756, during Gladiolus's absence from the party",
+       "confidence": "inferred",
+       "quote": "The main post-launch DLC \"Episodes\" focused on filling in narrative gaps related to the main cast of characters and their experiences during their absence in the main story. … Following his initial confrontation with Ravus, Gladiolus leaves the party to seek guidance from … Cor Leonis",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "precision": "year",
+       "note": "Set inside the main story's first year (M.E. 756 per the FF Wiki); the year is carried over from the game."
+      }
+     },
+     {
+      "key": "episode-prompto",
+      "label": "Episode Prompto",
+      "release_date": "2017-06-27",
+      "release_quote": "''Episode Prompto'', released on June 27, takes place during a late-game narrative gap",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+      "in_universe": {
+       "year": 756,
+       "year_end": null,
+       "label": "M.E. 756, late-game gap",
+       "confidence": "inferred",
+       "quote": "''Episode Prompto'', released on June 27, takes place during a late-game narrative gap",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "precision": "year",
+       "note": "The late game happens before the ten-year gap (FF Wiki lists it under M.E. 756, \"Unspecified time\"); year carried over."
+      }
+     },
+     {
+      "key": "comrades",
+      "label": "Comrades (multiplayer)",
+      "release_date": "2017-11-15",
+      "release_quote": "'''PlayStation Network / Xbox Live'''<br>November 15, 2017 (FF Wiki); Wikipedia: \"released in November 2017\"",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_downloadable_content?oldid=3980146"
+      ],
+      "in_universe": {
+       "year": 756,
+       "year_end": 766,
+       "label": "M.E. 756–766 (the ten-year gap)",
+       "confidence": "inferred",
+       "quote": "Titled ''Comrades'', it takes place during the ten-year gap in the game's narrative",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "precision": "range",
+       "note": "The gap runs from the late game (M.E. 756) to Noctis's return (M.E. 766), both dated by the FF Wiki."
+      }
+     },
+     {
+      "key": "episode-ignis",
+      "label": "Episode Ignis",
+      "release_date": "2017-12-13",
+      "release_quote": "''Episode Ignis'', released on December 13, …",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+      "in_universe": {
+       "year": 756,
+       "year_end": null,
+       "label": "M.E. 756, the assault on Altissia",
+       "confidence": "inferred",
+       "quote": "''Episode Ignis'' follows Ignis during the Imperial assault on Altissia",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "precision": "year",
+       "note": "Altissia falls in the main story's first year (FF Wiki: M.E. 756, \"Unspecified time\"); year carried over."
+      }
+     },
+     {
+      "key": "episode-ardyn",
+      "label": "Episode Ardyn",
+      "release_date": "2019-03-26",
+      "release_quote": "''Episode Ardyn'' was released on March 26, 2019 as the game's final piece of DLC (FF Wiki); Wikipedia: \"released in March 2019\"",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XV_downloadable_content?oldid=3980146"
+      ],
+      "in_universe": {
+       "year": 726,
+       "year_end": null,
+       "label": "c. M.E. 726 (thirty years before the game)",
+       "confidence": "inferred",
+       "quote": "Set thirty years prior to the main game, ''Episode Ardyn'' details how Ardyn was discovered by the Empire of Niflheim and began his plot of revenge against the Lucian bloodline.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV_downloadable_content&oldid=1384049718",
+       "precision": "year",
+       "note": "756 - 30 = 726. Its prologue is 2,000 years earlier and its intro shows M.E. 766 (FF Wiki), but the main story is the one dated here."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Story DLC and the Comrades multiplayer expansion are units of the game. Royal Edition (2018) is a version. Left out: A King's Tale (2016 promo beat-'em-up told as a fairy tale), Pocket Edition, the Episode Ardyn Prologue anime short, and the novel The Dawn of the Future (an alternate ending per the FF Wiki).",
+    "revid": 1387288390,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XV&oldid=1387288390"
+   },
+   {
+    "id": "final-fantasy-xvi",
+    "title": "Final Fantasy XVI",
+    "type": "video-game",
+    "wiki_article": "Final Fantasy XVI",
+    "continuity": "ff-xvi",
+    "studio_or_developer": "Square Enix Creative Business Unit III",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 5",
+    "platforms": [
+     "PlayStation 5",
+     "Windows",
+     "Xbox Series X/S"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2023-06-22",
+      "release_quote": "{{ubl|'''PlayStation 5'''|June 22, 2023|'''Windows'''|September 17, 2024|'''Xbox Series X/S'''|June 8, 2025}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031",
+      "in_universe": {
+       "year": 860,
+       "year_end": 878,
+       "label": "860 – 878",
+       "confidence": "inferred",
+       "quote": "[FF Wiki:] In the year 860, Clive Rosfield, his younger brother Joshua Rosfield, and ward Jill Warrick reside in the castle of Rosalith … Thirteen years later, Clive is marked as a Bearer [Wikipedia:] Thirteen years later, Clive is sent behind enemy lines … Five years later, Clive, now using the title of \"Cid\" …",
+       "source": [
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy_XVI?oldid=4035955",
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031"
+       ],
+       "precision": "range",
+       "note": "860 is stated (FF Wiki). 860 + 13 = 873 and 873 + 5 = 878 are arithmetic from the two time skips Wikipedia gives, so the range end is inferred."
+      }
+     },
+     {
+      "key": "echoes-of-the-fallen",
+      "label": "Echoes of the Fallen",
+      "release_date": "2023-12-07",
+      "release_quote": "The first major DLC episode, ''Echoes of the Fallen'', was released on December 7",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "During the main story (late game)",
+       "confidence": "inferred",
+       "quote": "Post-release downloadable content expansions ''Echoes of the Fallen'' and ''The Rising Tide'', set during the main story",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031",
+       "precision": "relative",
+       "note": "No year; set inside the main story, ordered after the game unit."
+      }
+     },
+     {
+      "key": "the-rising-tide",
+      "label": "The Rising Tide",
+      "release_date": "2024-04-18",
+      "release_quote": "The second, ''The Rising Tide'', was released on April 18, 2024",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "During the main story (late game), in Mysidia",
+       "confidence": "inferred",
+       "quote": "In ''The Rising Tide'', Clive, Jill and Joshua travel to the land of Mysidia with Shula, current leader of the Motes and Famiel's sister.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031",
+       "precision": "relative",
+       "note": "No year; set inside the main story, ordered after Echoes of the Fallen (release order)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1384325031,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy_XVI&oldid=1384325031"
+   },
+   {
+    "id": "ff-the-spirits-within",
+    "title": "Final Fantasy: The Spirits Within",
+    "type": "animated-film",
+    "wiki_article": "Final Fantasy: The Spirits Within",
+    "continuity": "ff-spirits-within",
+    "studio_or_developer": "Columbia Pictures / Square Pictures",
+    "publisher": "Sony Pictures Releasing (US) / Gaga Communications (Japan)",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2001-07-11",
+      "release_quote": "{{Film date|2001|07|02|Mann Bruins Theatre|2001|07|11|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_The_Spirits_Within&oldid=1387893902",
+      "in_universe": {
+       "year": 2065,
+       "year_end": null,
+       "label": "2065",
+       "confidence": "stated",
+       "quote": "In 2065, Earth is infested by alien life forms known as Phantoms. [FF Wiki timeline:] ===2065/Movie events===",
+       "source": [
+        "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_The_Spirits_Within&oldid=1387893902",
+        "https://finalfantasy.fandom.com/wiki/Final_Fantasy:_The_Spirits_Within_timeline?oldid=3800219"
+       ],
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Release date is the US general release; the premiere was July 2, 2001 at the Mann Bruins Theatre.",
+    "revid": 1387893902,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Final_Fantasy%3A_The_Spirits_Within&oldid=1387893902"
+   }
+  ]
+ },
+ "_ranks": {
+  "final-fantasy": [
+   "final-fantasy-i:game",
+   "stranger-of-paradise-ff-origin:game",
+   "final-fantasy-ii:game",
+   "final-fantasy-iii:game",
+   "final-fantasy-iv:game",
+   "ff-iv-interlude:game",
+   "ff-iv-the-after-years:game",
+   "final-fantasy-v:game",
+   "ff-legend-of-the-crystals:s1",
+   "final-fantasy-vi:game",
+   "crisis-core-ff-vii:game",
+   "before-crisis-ff-vii:game",
+   "last-order-ff-vii:game",
+   "final-fantasy-vii:game",
+   "ff-vii-advent-children:film",
+   "dirge-of-cerberus-ff-vii:game",
+   "ff-vii-remake:game",
+   "ff-vii-remake:intermission",
+   "ff-vii-rebirth:game",
+   "ff-vii-revelation:game",
+   "final-fantasy-viii:game",
+   "final-fantasy-ix:game",
+   "final-fantasy-x:game",
+   "final-fantasy-x-2:game",
+   "final-fantasy-xi:wings-of-the-goddess",
+   "final-fantasy-xi:base",
+   "final-fantasy-xi:rise-of-the-zilart",
+   "final-fantasy-xi:chains-of-promathia",
+   "final-fantasy-xi:treasures-of-aht-urhgan",
+   "final-fantasy-xi:seekers-of-adoulin",
+   "final-fantasy-xii:game",
+   "ff-xii-revenant-wings:game",
+   "ff-tactics-a2:game",
+   "final-fantasy-tactics:game",
+   "vagrant-story:game",
+   "ff-tactics-advance:game",
+   "final-fantasy-xiii:game",
+   "ff-xiii-2:game",
+   "lightning-returns-ff-xiii:game",
+   "ff-type-0:game",
+   "final-fantasy-xiv:v1",
+   "final-fantasy-xiv:arr",
+   "final-fantasy-xiv:heavensward",
+   "final-fantasy-xiv:stormblood",
+   "final-fantasy-xiv:shadowbringers",
+   "final-fantasy-xiv:endwalker",
+   "final-fantasy-xiv:dawntrail",
+   "final-fantasy-xiv:evercold",
+   "final-fantasy-xv:episode-ardyn",
+   "brotherhood-ff-xv:s1",
+   "kingsglaive-ff-xv:film",
+   "final-fantasy-xv:game",
+   "final-fantasy-xv:episode-gladiolus",
+   "final-fantasy-xv:episode-ignis",
+   "final-fantasy-xv:episode-prompto",
+   "final-fantasy-xv:comrades",
+   "final-fantasy-xvi:game",
+   "final-fantasy-xvi:echoes-of-the-fallen",
+   "final-fantasy-xvi:the-rising-tide",
+   "ff-the-spirits-within:film"
+  ]
+ },
+ "_meta": {
+  "final-fantasy": {
+   "name": "Final Fantasy",
+   "short_name": "Final Fantasy",
+   "description": "Square Enix's role-playing anthology: each numbered game is its own world, from the 1987 original to XVI, with the VII Compilation and Remake trilogy, Ivalice, the XIII trilogy, the online worlds of XI and XIV, and The Spirits Within.",
+   "category": "Video games",
+   "accent": [
+    "#2B6CB0",
+    "#C9A227"
+   ],
+   "default_continuity": "ff-vii",
+   "why_continuities": "Final Fantasy is an anthology: \"primary installments being standalone role-playing games, each with different settings\" and \"Successive games are numbered as volumes rather than sequels; subsequent games have stories unrelated to previous ones\" (Wikipedia, Final Fantasy). So each numbered world is its own continuity, and its direct sequels, prequels and films join it (IV with Interlude and The After Years; V with the Legend of the Crystals OVA, \"200 years after\"; VII with the Compilation; X with X-2; XIII with XIII-2 and Lightning Returns; XV with Kingsglaive, Brotherhood and the Episodes; XI, XIV and XVI with their expansions as units). XIII, Type-0 and XV share the Fabula Nova Crystallis mythos but not a world: \"The universes of Final Fantasy XIII, Type-0 and Final Fantasy XV are unrelated to each other\" (Wikipedia, Fabula Nova Crystallis). Final Fantasy VII Remake is a separate continuity: Wikipedia calls the trilogy one \"reimagining the story, world and characters of the original game\", Rebirth's plot separates \"the original timeline\" from alternate worlds, and the Final Fantasy Wiki timeline splits ν 0007 into \"Original continuity\" and \"Remake continuity\". The trilogy is linked to Final Fantasy VII with `remake`. Crisis Core stays in the original continuity (Reunion, its 2022 remaster, is \"considered a prequel to the three-part remake series\", but it has the same story and is not a separate unit). Ivalice is one continuity for the real Ivalice: the Final Fantasy Wiki says \"most games set in Ivalice happen in the same universe, usually at different periods in time\" and gives the order XII, Revenant Wings, Tactics A2, Tactics, Vagrant Story; Wikipedia agrees (\"Final Fantasy XII is the earliest entry\", a Cataclysm follows, Tactics, then Vagrant Story \"placed in some future time after Tactics\", though its Ivalice links were \"originally intended as fan service\"). Tactics Advance is apart: \"An alternate Ivalice, an imaginary world born from emotions\" (Wikipedia); its sequel Tactics A2 \"takes place in the real world of Ivalice\" and so is in the Ivalice continuity, linked to Tactics Advance. Stranger of Paradise is its own continuity: Nomura says it \"is not necessarily a prequel, sequel, or otherwise directly connected to\" the first game, while Nojima \"personally considers the game to be a prequel\". The Spirits Within is set on Earth in 2065 and is its own continuity. XIV's 2010 original and A Realm Reborn share one continuity (\"five years after the devastating Seventh Umbral Calamity which ended the original version\"). Calendars (all from the Final Fantasy Wiki unless stated): VII and the Remake use the Planet's two eras ([μ]-εγλ to 2000, then [ν]-εγλ from 0001), stored as an `ages` running count; IX is \"the year 1800\" on a Gregorian-style calendar; XI uses C.E. (Crystal Era); Ivalice uses Old Valendian (XII's 706 is disputed); XIII counts AF from the fall of Cocoon (BF is the wiki's own term); XIV uses Astral/Umbral eras (1.0 in Sixth Astral Era 1572, A Realm Reborn in Seventh Umbral Era year 5); XV uses M.E. (756 to 766); XVI uses bare years (860 onward). All other worlds are ordered only. Left out: mobile/gacha titles, crossovers (Dissidia, Kingdom Hearts, Theatrhythm, World of Final Fantasy), Crystal Chronicles, Mystic Quest and remasters (see not_found).",
+   "not_found": {
+    "Final Fantasy Mystic Quest (1992), Final Fantasy Adventure / Legend (Mana and SaGa rebrands)": "Separate worlds outside the numbered line; left out as minor/rebranded spin-offs (not checked for years).",
+    "Final Fantasy Crystal Chronicles series (2003–2009, Remastered 2020)": "A sub-series with its own world; left out of this pass to keep to the numbered worlds and their direct spin-offs. Could be added as its own continuity.",
+    "Dissidia Final Fantasy series, Theatrhythm, World of Final Fantasy, Kingdom Hearts": "Crossovers that mix characters from many worlds; skipped per the brief (they would break the never-merge rule).",
+    "Mobile/gacha: Record Keeper, Brave Exvius, War of the Visions, Opera Omnia, Mobius, Ever Crisis, The First Soldier, Final Fantasy Agito, Awakening, Dimensions I/II, XIV Mobile (cancelled July 2026)": "Skipped per the brief. Ever Crisis retells the Compilation; The First Soldier is a battle royale set in μ 1989 (FF Wiki).",
+    "Final Fantasy: Unlimited (2001 anime)": "Own world, not tied to any game; skipped as not part of the game continuities (not checked for years).",
+    "Final Fantasy VII: On the Way to a Smile, The Kids Are Alright, Traces of Two Pasts, Dear Destiny (novels), Dirge of Cerberus Lost Episode (mobile)": "Compilation prose and minor mobile tie-ins; not added as units.",
+    "Final Fantasy X-2.5, X -Will-, Eternal Calm": "Novella, audio drama and a 14-minute bonus clip; not added.",
+    "Final Fantasy XV: A King's Tale, Pocket Edition, Episode Ardyn Prologue, The Dawn of the Future": "Promo game, a condensed port, an anime short and an alternate-ending novel; not added.",
+    "Final Fantasy Tactics: The Ivalice Chronicles (2025), Crisis Core Reunion (2022), Remake Intergrade, XII The Zodiac Age, Type-0 HD, Pixel Remasters": "Remasters/versions: noted on the original unit, not separate units.",
+    "Final Fantasy XI add-on scenarios (Rhapsodies of Vana'diel, Vana'diel Tales)": "Smaller story add-ons, not expansion packs; the FF Wiki puts Rhapsodies under 897 C.E., but they were not added as units.",
+    "Final Fantasy XIV: Dad of Light (TV drama), XIV patch stories": "The drama is set in the real world; patch-cycle stories (2.x–7.x) are inside their expansion units.",
+    "In-world years for I, II, III, IV, V, VI, VIII, X, Type-0, Tactics, Vagrant Story, Tactics Advance, Tactics A2": "Wikipedia and the Final Fantasy Wiki timelines only count years relative to each game (\"Year 0\", \"10 years ago\"); no in-world calendar year, so year null with precision relative.",
+    "Final Fantasy XIV expansions after A Realm Reborn": "The Seventh Astral Era has no numbered years in the FF Wiki timeline (the game's \"time bubble\"); ordered only.",
+    "Final Fantasy VII Revelation, Brotherhood, XVI DLCs, XI expansions other than Wings of the Goddess": "No year in the sources; ordered only."
+   }
+  }
+ }
+}

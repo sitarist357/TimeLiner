@@ -1,0 +1,719 @@
+{
+ "slow-horses": {
+  "continuities": [
+   {
+    "id": "slow-horses-tv",
+    "name": "Slow Horses (TV series)",
+    "description": "The Apple TV+ series, each series adapting one or more Slough House novels.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "Slow Horses is a British spy thriller television series based on the Slough House novels by Mick Herron, and adapted for television by the English comedian and writer Will Smith.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842"
+    ]
+   },
+   {
+    "id": "slough-house-books",
+    "name": "Slough House (novels and novellas)",
+    "description": "Mick Herron's Slough House novels and spin-off novellas.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "The Slough House series comprises nine novels and five novellas … Herron has written five spinoff novellas/short stories; The List (2015), The Marylebone Drop (2018), The Catch (2020), The Last Dead Letter (2020) and Standing by the Wall (2022).",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "slow-horses",
+    "title": "Slow Horses",
+    "type": "series",
+    "wiki_article": "Slow Horses",
+    "continuity": "slow-horses-tv",
+    "studio_or_developer": "See-Saw Films / Flying Studio Pictures / Sony Pictures Television Studios (series 1)",
+    "publisher": null,
+    "platform": "apple-tv-plus",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Series 1",
+      "release_date": "2022-04-01",
+      "release_quote": "| link1 = #Series 1 | episodes1 = 6 | start1 = {{Start date|2022|04|01|df=y}} | end1 = {{End date|2022|04|29|df=y}} | infoA1 = Slow Horses",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842",
+      "season": 1,
+      "episodes": 6,
+      "release_end": "2022-04-29",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "series 1",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://slowhorses.fandom.com/wiki/Season_1?oldid=3650",
+       "precision": "relative",
+       "note": "No source gives an in-universe year (checked the Slow Horses article and the Slow Horses Wiki season page). Placed by series order."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Series 2",
+      "release_date": "2022-12-02",
+      "release_quote": "| link2 = #Series 2 | episodes2 = 6 | start2 = {{Start date|2022|12|02|df=y}} | end2 = {{End date|2022|12|30|df=y}} | infoA2 = Dead Lions",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842",
+      "season": 2,
+      "episodes": 6,
+      "release_end": "2022-12-30",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after series 1",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://slowhorses.fandom.com/wiki/Season_2?oldid=3486",
+       "precision": "relative",
+       "note": "No source gives an in-universe year (checked the Slow Horses article and the Slow Horses Wiki season page). Placed by series order."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Series 3",
+      "release_date": "2023-11-29",
+      "release_quote": "| link3 = #Series 3 | episodes3 = 6 | start3 = {{Start date|2023|11|29|df=y}} | end3 = {{End date|2023|12|27|df=y}} | infoA3 = Real Tigers",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842",
+      "season": 3,
+      "episodes": 6,
+      "release_end": "2023-12-27",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after series 2",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://slowhorses.fandom.com/wiki/Season_3?oldid=3487",
+       "precision": "relative",
+       "note": "No source gives an in-universe year (checked the Slow Horses article and the Slow Horses Wiki season page). Placed by series order."
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Series 4",
+      "release_date": "2024-09-04",
+      "release_quote": "| link4 = #Series 4 | episodes4 = 6 | start4 = {{Start date|2024|09|04|df=y}} | end4 = {{End date|2024|10|09|df=y}} | infoA4 = Spook Street",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842",
+      "season": 4,
+      "episodes": 6,
+      "release_end": "2024-10-09",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after series 3",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://slowhorses.fandom.com/wiki/Season_4?oldid=3489",
+       "precision": "relative",
+       "note": "No source gives an in-universe year (checked the Slow Horses article and the Slow Horses Wiki season page). Placed by series order."
+      }
+     },
+     {
+      "key": "s5",
+      "label": "Series 5",
+      "release_date": "2025-09-24",
+      "release_quote": "| link5 = #Series 5 | episodes5 = 6 | start5 = {{Start date|2025|09|24|df=y}} | end5 = {{End date|2025|10|29|df=y}} | infoA5 = London Rules",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842",
+      "season": 5,
+      "episodes": 6,
+      "release_end": "2025-10-29",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after series 4",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://slowhorses.fandom.com/wiki/Season_5?oldid=3502",
+       "precision": "relative",
+       "note": "No source gives an in-universe year (checked the Slow Horses article and the Slow Horses Wiki season page). Placed by series order."
+      }
+     },
+     {
+      "key": "s6",
+      "label": "Series 6",
+      "release_date": "2026-09-16",
+      "release_quote": "| link6 = #Series 6 | episodes6 = 6 | start6 = {{Start date|2026|09|16|df=y}} | end6 = {{End date|2026|10|21|df=y}} | infoA6 = Joe Country and Slough House",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842",
+      "season": 6,
+      "episodes": 6,
+      "release_end": "2026-10-21",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after series 5",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://slowhorses.fandom.com/wiki/Season_6?oldid=3896",
+       "precision": "relative",
+       "note": "No source gives an in-universe year (checked the Slow Horses article and the Slow Horses Wiki season page). Placed by series order."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "slow-horses-novel",
+      "kind": "adapts",
+      "note": "series 1"
+     },
+     {
+      "to": "dead-lions",
+      "kind": "adapts",
+      "note": "series 2"
+     },
+     {
+      "to": "real-tigers",
+      "kind": "adapts",
+      "note": "series 3"
+     },
+     {
+      "to": "spook-street",
+      "kind": "adapts",
+      "note": "series 4"
+     },
+     {
+      "to": "london-rules",
+      "kind": "adapts",
+      "note": "series 5"
+     },
+     {
+      "to": "joe-country",
+      "kind": "adapts",
+      "note": "series 6 (with Slough House)"
+     },
+     {
+      "to": "slough-house-novel",
+      "kind": "adapts",
+      "note": "series 6 (with Joe Country)"
+     }
+    ],
+    "notes": "Six series of six episodes each (Series overview). \"Slow Horses has been renewed for a seventh and eighth series, based on the novels Bad Actors (series 7) and Clown Town (series 8), as well as for a ninth and tenth series\"; no dates, so not included. Network rebranded from Apple TV+ to Apple TV from 2025-10-15.",
+    "revid": 1387390842,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842"
+   },
+   {
+    "id": "slow-horses-novel",
+    "title": "Slow Horses",
+    "type": "novel",
+    "wiki_article": "Slow Horses (novel)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2010-06-01",
+      "release_quote": "| publication_date = 2010-06-01",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slow_Horses_(novel)&oldid=1384860446",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 1",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1384860446,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slow_Horses_(novel)&oldid=1384860446"
+   },
+   {
+    "id": "dead-lions",
+    "title": "Dead Lions",
+    "type": "novel",
+    "wiki_article": "Dead Lions",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2013",
+      "release_quote": "| book_number = 2 | title = Dead Lions | publish_date = 2013 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 2",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "the-list-herron",
+    "title": "The List",
+    "type": "novella",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novella",
+      "release_date": "2015",
+      "release_quote": "| book_number = 2.5 | title = The List | publish_date = 2015 | genre = novella",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 2.5",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Wikipedia: \"Herron has written five spinoff novellas/short stories\"; collected with the others in Standing by the Wall (US, 2022) and Watch the Quiet Snow (UK, 2026).",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "real-tigers",
+    "title": "Real Tigers",
+    "type": "novel",
+    "wiki_article": "Real Tigers",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2016",
+      "release_quote": "| book_number = 3 | title = Real Tigers | publish_date = 2016 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 3",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "spook-street",
+    "title": "Spook Street",
+    "type": "novel",
+    "wiki_article": "Spook Street",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2017",
+      "release_quote": "| book_number = 4 | title = Spook Street | publish_date = 2017 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 4",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "london-rules",
+    "title": "London Rules",
+    "type": "novel",
+    "wiki_article": "London Rules",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2018",
+      "release_quote": "| book_number = 5 | title = London Rules | publish_date = 2018 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 5",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "the-marylebone-drop",
+    "title": "The Marylebone Drop",
+    "type": "novella",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novella",
+      "release_date": "2018",
+      "release_quote": "| book_number = 5.5 | title = The Marylebone Drop | publish_date = 2018 | genre = novella",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 5.5",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Wikipedia: \"Herron has written five spinoff novellas/short stories\"; collected with the others in Standing by the Wall (US, 2022) and Watch the Quiet Snow (UK, 2026).",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "joe-country",
+    "title": "Joe Country",
+    "type": "novel",
+    "wiki_article": "Joe Country",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2019",
+      "release_quote": "| book_number = 6 | title = Joe Country | publish_date = 2019 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 6",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "the-catch-herron",
+    "title": "The Catch",
+    "type": "novella",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novella",
+      "release_date": "2020",
+      "release_quote": "| book_number = 6.3 | title = The Catch | publish_date = 2020 | genre = novella",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 6.3",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Wikipedia: \"Herron has written five spinoff novellas/short stories\"; collected with the others in Standing by the Wall (US, 2022) and Watch the Quiet Snow (UK, 2026).",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "the-last-dead-letter",
+    "title": "The Last Dead Letter",
+    "type": "novella",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novella",
+      "release_date": "2020",
+      "release_quote": "| book_number = 6.7 | title = The Last Dead Letter (Originally collected in Dolphin Junction) | publish_date = 2020 | genre = novella",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 6.7",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Wikipedia: \"Herron has written five spinoff novellas/short stories\"; collected with the others in Standing by the Wall (US, 2022) and Watch the Quiet Snow (UK, 2026).",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "slough-house-novel",
+    "title": "Slough House",
+    "type": "novel",
+    "wiki_article": "Slough House (novel)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2021",
+      "release_quote": "| book_number = 7 | title = Slough House | publish_date = 2021 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 7",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "bad-actors-herron",
+    "title": "Bad Actors",
+    "type": "novel",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2022",
+      "release_quote": "| book_number = 8 | title = Bad Actors | publish_date = 2022 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 8",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "standing-by-the-wall",
+    "title": "Standing by the Wall",
+    "type": "novella",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novella",
+      "release_date": "2022",
+      "release_quote": "| book_number = 8.3 | title = Standing by the Wall | publish_date = 2022 | genre = novella",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 8.3",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Wikipedia: \"Herron has written five spinoff novellas/short stories\"; collected with the others in Standing by the Wall (US, 2022) and Watch the Quiet Snow (UK, 2026).",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   },
+   {
+    "id": "clown-town-herron",
+    "title": "Clown Town",
+    "type": "novel",
+    "wiki_article": "Slough House (novel series)",
+    "continuity": "slough-house-books",
+    "studio_or_developer": "Mick Herron",
+    "publisher": null,
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2025",
+      "release_quote": "| book_number = 9 | title = Clown Town | publish_date = 2025 | genre = novel",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Slough House book 9",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877",
+       "precision": "relative",
+       "note": "No source gives an in-universe year. Placed by the series numbering in the Wikipedia book list (novellas carry half-numbers between the novels)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Wikipedia's Dead Lions, Real Tigers, Spook Street, London Rules and Joe Country titles redirect to the series article; only the year of first publication is given there. Publisher not set per book: the series infobox lists Hachette Book Group; UK editions were Constable then John Murray, US editions Soho Crime.",
+    "revid": 1385890877,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+   }
+  ]
+ },
+ "_ranks": {
+  "slow-horses": [
+   "slow-horses:s1",
+   "slow-horses:s2",
+   "slow-horses:s3",
+   "slow-horses:s4",
+   "slow-horses:s5",
+   "slow-horses:s6",
+   "slow-horses-novel:book",
+   "dead-lions:book",
+   "the-list-herron:book",
+   "real-tigers:book",
+   "spook-street:book",
+   "london-rules:book",
+   "the-marylebone-drop:book",
+   "joe-country:book",
+   "the-catch-herron:book",
+   "the-last-dead-letter:book",
+   "slough-house-novel:book",
+   "bad-actors-herron:book",
+   "standing-by-the-wall:book",
+   "clown-town-herron:book"
+  ]
+ },
+ "_meta": {
+  "slow-horses": {
+   "name": "Slow Horses",
+   "short_name": "Slow Horses",
+   "description": "Will Smith's Apple TV+ spy thriller (2022–present) about the MI5 rejects of Slough House under Jackson Lamb, and Mick Herron's Slough House novels and novellas it adapts.",
+   "category": "Action, spy & adventure",
+   "accent": [
+    "#3F4A3C",
+    "#B5883E"
+   ],
+   "default_continuity": "slow-horses-tv",
+   "why_continuities": "Two continuities: the television series and the books it is \"based on\" (Wikipedia: \"The first six series have adapted the novels Slow Horses, Dead Lions, Real Tigers, Spook Street, London Rules, Joe Country, and Slough House, respectively\"). An adaptation is kept apart from its source, joined by `adapts` links (series 6 adapts two novels). Books: the nine novels and five novellas in Wikipedia's Slough House list. Left out: the collections Standing by the Wall (US, 2022) and Watch the Quiet Snow (UK, 2026), and Herron's related novels Reconstruction, Nobody Walks and The Secret Hours, which Wikipedia says \"take place within the same world … but are not considered part of the main Slough House series\"."
+  }
+ }
+}

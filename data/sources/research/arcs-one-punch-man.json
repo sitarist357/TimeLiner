@@ -1,0 +1,678 @@
+{
+  "universe": "one-punch-man",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Saga",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "introduction-saga",
+          "label": "Introduction Saga",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "hero-association-saga",
+          "label": "Hero Association Saga",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "human-monster-saga",
+          "label": "Human Monster Saga",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "neo-heroes-saga",
+          "label": "Neo Heroes Saga",
+          "order": 4,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "saitama-introduction-arc",
+          "label": "Saitama Introduction Arc",
+          "order": 1,
+          "parent": "introduction-saga"
+        },
+        {
+          "id": "house-of-evolution-arc",
+          "label": "House of Evolution Arc",
+          "order": 2,
+          "parent": "introduction-saga"
+        },
+        {
+          "id": "paradise-group-arc",
+          "label": "Paradise Group Arc",
+          "order": 3,
+          "parent": "introduction-saga"
+        },
+        {
+          "id": "national-superhero-registry-arc",
+          "label": "National Superhero Registry Arc",
+          "order": 4,
+          "parent": "hero-association-saga"
+        },
+        {
+          "id": "rumored-monster-arc",
+          "label": "Rumored Monster Arc",
+          "order": 5,
+          "parent": "hero-association-saga"
+        },
+        {
+          "id": "giant-meteor-arc",
+          "label": "Giant Meteor Arc",
+          "order": 6,
+          "parent": "hero-association-saga"
+        },
+        {
+          "id": "sea-monster-arc",
+          "label": "Sea Monster Arc",
+          "order": 7,
+          "parent": "hero-association-saga"
+        },
+        {
+          "id": "alien-conquerors-arc",
+          "label": "Alien Conquerors Arc",
+          "order": 8,
+          "parent": "hero-association-saga"
+        },
+        {
+          "id": "king-arc",
+          "label": "King Arc",
+          "order": 9,
+          "parent": "hero-association-saga"
+        },
+        {
+          "id": "garou-introduction-arc",
+          "label": "Garou Introduction Arc",
+          "order": 10,
+          "parent": "human-monster-saga"
+        },
+        {
+          "id": "the-blizzard-group-arc",
+          "label": "The Blizzard Group Arc",
+          "order": 11,
+          "parent": "human-monster-saga"
+        },
+        {
+          "id": "hero-hunt-arc",
+          "label": "Hero Hunt Arc",
+          "order": 12,
+          "parent": "human-monster-saga"
+        },
+        {
+          "id": "monster-raid-arc",
+          "label": "Monster Raid Arc",
+          "order": 13,
+          "parent": "human-monster-saga"
+        },
+        {
+          "id": "super-fight-arc",
+          "label": "Super Fight Arc",
+          "order": 14,
+          "parent": "human-monster-saga"
+        },
+        {
+          "id": "monster-association-arc",
+          "label": "Monster Association Arc",
+          "order": 15,
+          "parent": "human-monster-saga"
+        },
+        {
+          "id": "psychic-sisters-arc",
+          "label": "Psychic Sisters Arc",
+          "order": 16,
+          "parent": "neo-heroes-saga"
+        },
+        {
+          "id": "neo-heroes-introduction-arc",
+          "label": "Neo Heroes Introduction Arc",
+          "order": 17,
+          "parent": "neo-heroes-saga"
+        },
+        {
+          "id": "cruel-dragon-arc",
+          "label": "Cruel Dragon Arc",
+          "order": 18,
+          "parent": "neo-heroes-saga"
+        },
+        {
+          "id": "ninjas-arc",
+          "label": "Ninjas Arc",
+          "order": 19,
+          "parent": "neo-heroes-saga"
+        },
+        {
+          "id": "supreme-hero-arc",
+          "label": "Supreme Hero Arc",
+          "order": 20,
+          "parent": "neo-heroes-saga"
+        },
+        {
+          "id": "neo-heroes-uprising-arc",
+          "label": "Neo Heroes Uprising Arc",
+          "order": 21,
+          "parent": "neo-heroes-saga"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "opm-manga": [
+      "saga",
+      "arc"
+    ],
+    "opm-anime": [
+      "saga",
+      "arc"
+    ],
+    "opm-webcomic": [
+      "saga",
+      "arc"
+    ]
+  },
+  "segments": {
+    "opm-manga": [
+      {
+        "label": "Saitama Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "saitama-introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Saitama_Introduction_Arc?oldid=245317",
+        "note": ""
+      },
+      {
+        "label": "House of Evolution Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "house-of-evolution-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/House_of_Evolution_Arc?oldid=231249",
+        "note": ""
+      },
+      {
+        "label": "Paradise Group Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 12,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "paradise-group-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Paradise_Group_Arc?oldid=231808",
+        "note": ""
+      },
+      {
+        "label": "National Superhero Registry Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 16,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "national-superhero-registry-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/National_Superhero_Registry_Arc?oldid=245326",
+        "note": ""
+      },
+      {
+        "label": "Rumored Monster Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 20,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "rumored-monster-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Rumored_Monster_Arc?oldid=231810",
+        "note": ""
+      },
+      {
+        "label": "Giant Meteor Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 21,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "giant-meteor-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Giant_Meteor_Arc?oldid=231822",
+        "note": ""
+      },
+      {
+        "label": "Sea Monster Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "sea-monster-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Sea_Monster_Arc?oldid=231823",
+        "note": ""
+      },
+      {
+        "label": "Alien Conquerors Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 30,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "alien-conquerors-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Alien_Conquerors_Arc?oldid=231824",
+        "note": ""
+      },
+      {
+        "label": "King Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 39
+        },
+        "groupings": {
+          "arc": "king-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/King_Arc?oldid=231825",
+        "note": ""
+      },
+      {
+        "label": "Garou Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 40,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "garou-introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Garou_Introduction_Arc?oldid=231826",
+        "note": ""
+      },
+      {
+        "label": "The Blizzard Group Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 42,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "the-blizzard-group-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/The_Blizzard_Group_Arc?oldid=231827",
+        "note": ""
+      },
+      {
+        "label": "Hero Hunt Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 51
+        },
+        "groupings": {
+          "arc": "hero-hunt-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Hero_Hunt_Arc?oldid=231828",
+        "note": ""
+      },
+      {
+        "label": "Monster Raid Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 52,
+          "to": 65
+        },
+        "groupings": {
+          "arc": "monster-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Monster_Raid_Arc?oldid=233130",
+        "note": ""
+      },
+      {
+        "label": "Super Fight Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 66,
+          "to": 77
+        },
+        "groupings": {
+          "arc": "super-fight-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+        "note": ""
+      },
+      {
+        "label": "Monster Association Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 78,
+          "to": 175
+        },
+        "groupings": {
+          "arc": "monster-association-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+        "note": ""
+      },
+      {
+        "label": "Psychic Sisters Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 176,
+          "to": 188
+        },
+        "groupings": {
+          "arc": "psychic-sisters-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Psychic_Sisters_Arc?oldid=237876",
+        "note": ""
+      },
+      {
+        "label": "Neo Heroes Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 189,
+          "to": 197
+        },
+        "groupings": {
+          "arc": "neo-heroes-introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Neo_Heroes_Introduction_Arc?oldid=242543",
+        "note": "Wiki lists these as online chapters 184–192 (print 189–194 + online 190–192); Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+      },
+      {
+        "label": "Ninjas Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 198,
+          "to": 208
+        },
+        "groupings": {
+          "arc": "ninjas-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Ninjas_Arc?oldid=239804",
+        "note": "Wiki lists these as online chapters 193–203; Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+      },
+      {
+        "label": "Supreme Hero Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 209,
+          "to": 223
+        },
+        "groupings": {
+          "arc": "supreme-hero-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Supreme_Hero_Arc?oldid=239576",
+        "note": "Wiki lists these as online chapters 204–218; Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+      },
+      {
+        "label": "Neo Heroes Uprising Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 224,
+          "to": null
+        },
+        "groupings": {
+          "arc": "neo-heroes-uprising-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Neo_Heroes_Uprising_Arc?oldid=245069",
+        "note": "Wiki lists these as online chapters 219 onward; Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\"). Still running: the wiki infobox gives \"219 (Online) - Ongoing\"."
+      }
+    ],
+    "opm-anime-s1": [
+      {
+        "label": "Saitama Introduction Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 1
+        },
+        "groupings": {
+          "arc": "saitama-introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Saitama_Introduction_Arc?oldid=245317",
+        "note": ""
+      },
+      {
+        "label": "House of Evolution Arc",
+        "range": {
+          "kind": "episode",
+          "from": 2,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "house-of-evolution-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/House_of_Evolution_Arc?oldid=231249",
+        "note": ""
+      },
+      {
+        "label": "Paradise Group Arc",
+        "range": {
+          "kind": "episode",
+          "from": 4,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "paradise-group-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Paradise_Group_Arc?oldid=231808",
+        "note": ""
+      },
+      {
+        "label": "National Superhero Registry Arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "national-superhero-registry-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/National_Superhero_Registry_Arc?oldid=245326",
+        "note": "Episode 6 also covers chapter 20 (Rumored Monster Arc), which has no episode of its own."
+      },
+      {
+        "label": "Giant Meteor Arc",
+        "range": {
+          "kind": "episode",
+          "from": 7,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "giant-meteor-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Giant_Meteor_Arc?oldid=231822",
+        "note": ""
+      },
+      {
+        "label": "Sea Monster Arc",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "sea-monster-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Sea_Monster_Arc?oldid=231823",
+        "note": ""
+      },
+      {
+        "label": "Alien Conquerors Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "alien-conquerors-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Alien_Conquerors_Arc?oldid=231824",
+        "note": ""
+      }
+    ],
+    "opm-anime-s2": [
+      {
+        "label": "King Arc",
+        "range": {
+          "kind": "episode",
+          "from": 13,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "king-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/King_Arc?oldid=231825",
+        "note": "Wiki lists episode 13 for the King, Garou Introduction and Blizzard Group arcs; it is given to King Arc (episode 13 adapts chapters 38–42: two King, two Garou Introduction, one Blizzard; tie goes to the earlier arc)."
+      },
+      {
+        "label": "The Blizzard Group Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "the-blizzard-group-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/The_Blizzard_Group_Arc?oldid=231827",
+        "note": "Episode 14 adapts chapters 41–45, four of them Blizzard Group Arc."
+      },
+      {
+        "label": "Hero Hunt Arc",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "hero-hunt-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Hero_Hunt_Arc?oldid=231828",
+        "note": ""
+      },
+      {
+        "label": "Monster Raid Arc",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "monster-raid-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Monster_Raid_Arc?oldid=233130",
+        "note": ""
+      },
+      {
+        "label": "Super Fight Arc",
+        "range": {
+          "kind": "episode",
+          "from": 19,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "super-fight-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+        "note": "Wiki infobox: episodes 18–21. Episode 18 is mostly Monster Raid (chapters 62–65) so it stays with Monster Raid Arc."
+      },
+      {
+        "label": "Monster Association Arc",
+        "range": {
+          "kind": "episode",
+          "from": 22,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "monster-association-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+        "note": "Wiki infobox: episode 21 onward. Episode 21 is mostly Super Fight (chapters 75–77 vs 78–79), so this arc starts at episode 22. Continues into the season 3 second cours."
+      }
+    ],
+    "opm-anime-s3": [
+      {
+        "label": "Monster Association Arc",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "monster-association-arc"
+        },
+        "filler": false,
+        "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+        "note": "Wiki infobox: episode 21 onward. Episode 21 is mostly Super Fight (chapters 75–77 vs 78–79), so this arc starts at episode 22. Continues into the season 3 second cours."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "not_found": {
+    "cruel-dragon-arc": "One-Punch Man Wiki gives this arc a single chapter (online 193 = Wikipedia 198), which it also lists as the first chapter of the Ninjas Arc; the value is kept but has no segment, so segments do not overlap.",
+    "rumored-monster-arc (anime)": "Its one chapter (20) is inside episode 6, which belongs to the National Superhero Registry Arc.",
+    "garou-introduction-arc (anime)": "Its chapters (40–41) are split across episodes 13 and 14, which go to the King and Blizzard Group arcs.",
+    "opm-webcomic": "No segments: the brief asks for arcs on the manga and the anime only. The wiki table also gives webcomic chapter numbers per arc if wanted later.",
+    "opm-anime-s3-part-2": "Second cours of season 3 has no episodes yet."
+  },
+  "summary": "Four sagas and 21 arcs from the One-Punch Man Wiki's Story Arcs page (the wiki notes the names are fan-made, not official). Manga segments use Wikipedia's chapter numbers, which are five higher than the wiki's 'online' numbers from Neo Heroes onward; Neo Heroes Uprising is still running (to: null). Anime segments: the wiki lists shared episodes for neighbouring arcs, so each shared episode is given to the arc with most chapters in it (by the wiki's per-chapter episode table); Rumored Monster, Garou Introduction and Cruel Dragon have no segment. No filler is marked (the wiki marks none)."
+}

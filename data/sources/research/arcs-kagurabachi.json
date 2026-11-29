@@ -1,0 +1,111 @@
+{
+  "universe": "kagurabachi",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "vs-sojo-arc",
+          "label": "Vs. Sojo Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "rakuzaichi-arc",
+          "label": "Rakuzaichi Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "sword-bearer-assassination-arc",
+          "label": "Sword Bearer Assassination Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "seitei-war-arc",
+          "label": "Seitei War Arc",
+          "order": 4,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "kagurabachi-manga": [
+      "arc"
+    ],
+    "kagurabachi-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "kagurabachi-manga": [
+      {
+        "label": "Vs. Sojo Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "vs-sojo-arc"
+        },
+        "filler": false,
+        "source_url": "https://kagurabachi.fandom.com/wiki/Vs._Sojo_Arc?oldid=32055",
+        "note": ""
+      },
+      {
+        "label": "Rakuzaichi Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 19,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "rakuzaichi-arc"
+        },
+        "filler": false,
+        "source_url": "https://kagurabachi.fandom.com/wiki/Rakuzaichi_Arc?oldid=28594",
+        "note": ""
+      },
+      {
+        "label": "Sword Bearer Assassination Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 45,
+          "to": 112
+        },
+        "groupings": {
+          "arc": "sword-bearer-assassination-arc"
+        },
+        "filler": false,
+        "source_url": "https://kagurabachi.fandom.com/wiki/Sword_Bearer_Assassination_Arc?oldid=31896",
+        "note": ""
+      },
+      {
+        "label": "Seitei War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 113,
+          "to": null
+        },
+        "groupings": {
+          "arc": "seitei-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://kagurabachi.fandom.com/wiki/Seitei_War_Arc?oldid=32776",
+        "note": "Flashback arc set about twenty years before the main story (the Seitei War); still running."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "not_found": {
+    "part": "The Kagurabachi Wiki groups the first three arcs under \"Part 1\", but says the Seitei War Arc \"has not officially been labelled Part 2 thus far in the manga, and is sorted as such based on conjecture\", so no parent scheme was added.",
+    "sub-arcs": "The wiki notes the official website splits the Sword Bearer Assassination Arc into Sword Bearer Assassination (45-60), Kyoto (61-78) and Assault on Kamunabi Headquarters (79-112), but \"No statements in the manga have confirmed or denied this\"; the wiki arc (45-112) is used.",
+    "kagurabachi-anime-s1": "Not aired; no episode ranges."
+  },
+  "summary": "4 manga arcs from the Kagurabachi Wiki arc pages (infobox chapter ranges): Vs. Sojo 1-18, Rakuzaichi 19-44, Sword Bearer Assassination 45-112, Seitei War 113-ongoing. The wiki says all four names are officially confirmed. No parent scheme (Part 2 is conjecture on the wiki). The anime has not aired."
+}

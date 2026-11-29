@@ -1,0 +1,33 @@
+[
+  {
+    "id": "house-main",
+    "universe": "house",
+    "name": "House",
+    "short_name": "House",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Fox series, eight seasons at Princeton-Plainsboro Teaching Hospital in New Jersey. Wikipedia: \"House (also known as House, M.D. and Dr. House in some international markets) is an American medical drama television series created by David Shore for Fox. It aired for eight seasons from November 16, 2004 to May 21, 2012.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=House_(TV_series)&oldid=1388471010"
+    ],
+    "notes": ""
+  }
+]

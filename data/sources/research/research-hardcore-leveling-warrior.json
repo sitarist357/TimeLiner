@@ -1,0 +1,248 @@
+{
+ "hardcore-leveling-warrior": {
+  "continuities": [
+   {
+    "id": "hlw-main",
+    "name": "Hardcore Leveling Warrior (Lucid Adventure)",
+    "description": "Kim Sehoon's Naver webtoon in three seasons (2016–) and its prequel X Ash (2021–), all set in the world of the dream-accessed game Lucid Adventure. No calendar years in any source: ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "It is a prequel series to the Hardcore Leveling Warrior webtoon created by Kim Sehoon. It is set in the world of Lucid Adventure, about a 1000 years in Lucid Adventure's lore before the players from the Harcore Leveling Warrior webtoon first logged in to Lucid Adventure.",
+    "source": [
+     "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash?oldid=72333",
+     "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_(Webtoon)?oldid=77107"
+    ]
+   },
+   {
+    "id": "hlw-tank",
+    "name": "Hardcore Leveling Tank – World of Tanks",
+    "description": "Kim Sehoon's 8-chapter World of Tanks brand webtoon (2020): an alternative story with the Hardcore Leveling Warrior cast that branches off the main story during the Combat Tournament. Ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "The story takes place in a separate universe from the main story, and splits off around Episode 50 diverting from there.",
+    "source": [
+     "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Tank?oldid=68384"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "hardcore-leveling-warrior",
+    "title": "Hardcore Leveling Warrior",
+    "type": "comic",
+    "wiki_article": "Hardcore Leveling Warrior (Webtoon)",
+    "continuity": "hlw-main",
+    "studio_or_developer": "Studio Hohoee",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1: Lucid Adventure",
+      "season": 1,
+      "episodes": 176,
+      "release_date": "2016-01-23",
+      "release_end": "2019-06-01",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=670152): no. 1 '1화' 16.01.23 … no. 176 '176화 - 1부 마지막 화' 19.06.01. Korean Wikipedia: '2016년 1월 23일 첫 연재가 시작되었다.' Hardcore Leveling Warrior Wiki, Episode 176: 'korean = 01 June 2019'. (The wiki's series page says January 24, 2016; Naver's own date is used.)",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=670152",
+       "https://ko.wikipedia.org/w/index.php?title=%EC%97%B4%EB%A0%99%EC%A0%84%EC%82%AC&oldid=41115756",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Episode_176?oldid=28265",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes?oldid=78427"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Lucid Adventure, main story begins",
+       "confidence": "inferred",
+       "quote": "A year before the start of the series, a large-scale war occurred in Lucid Adventure.",
+       "source": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_(Webtoon)?oldid=77107",
+       "precision": "relative",
+       "note": "No source gives a calendar year; the real-world setting is contemporary South Korea but undated. Season 1 (Lucid Adventure). Followed by 7 'AE' (After Episode) chapters, Naver nos. 177–183, 2019-06-08 to 2019-07-20, short stories set before and during the time skip; they are not counted in this unit."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2: Sleepwalker",
+      "season": 2,
+      "episodes": 134,
+      "release_date": "2019-07-27",
+      "release_end": "2022-03-12",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=670152): no. 184 '2부 1화 - 재회 (1)' 19.07.27 … no. 317 '2부 134화 - 열렙전사' 22.03.12 (then '후기' afterword 22.03.19). Wiki: 'The second season … was published on the 27th of July 2019 on Naver Webtoon. The series concluded on March 12th, 2022.'",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=670152",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_(Webtoon)?oldid=77107",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_2?oldid=78430"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Two years after season 1",
+       "confidence": "inferred",
+       "quote": "Two years after the end of last season, a new adventure begins...",
+       "source": "https://hardcorelevelingwarrior.fandom.com/wiki/Season_2_Episode_1?oldid=37920",
+       "precision": "relative",
+       "note": "Hardcore Leveling Warrior Wiki, Season 2 Episode 1: 'There is a two year time skip.' No calendar year."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3: Earth Game",
+      "season": 3,
+      "episodes": 172,
+      "release_date": "2023-09-21",
+      "release_end": null,
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=817032): '열렙전사 3부' no. 1 '프롤로그 - 롤백' and no. 2 '1화 - 내가 돌아왔다' both 23.09.21; 172 entries (prologue + episodes 1–171) as of 2026-11-29, latest free episode no. 168 '167화' 26.11.26, episodes 168–171 are paid previews. Ongoing. Wiki: 'On the 21st of September, 2023, Hardcore Leveling Warrior Season 3, was published on Naver Webtoon. It is serialized as Hardcore Leveling Warrior: Earth Game on WEBTOON.'",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=817032",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_(Webtoon)?oldid=77107",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Episodes/Season_3?oldid=79039"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After season 2's time jump; the real world has become a game",
+       "confidence": "inferred",
+       "quote": "In the final episode of the Hardcore Leveling Warrior webtoon, there was a time jump thousands of years later. This was revealed by the author … to be a teaser for a webtoon he was working on in the same universe as the Hardcore Leveling Warrior webtoon, which he tentatively titled \"Earth Game\".",
+       "source": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_Season_3?oldid=73262",
+       "precision": "relative",
+       "note": "No calendar year. Naver synopsis: '이번엔 현실이다! 게임이 되어버린 세상' (This time it's real! A world that has become a game). Episode count is a running count (ongoing), including the prologue. The Naver listing is separate (titleId 817032, '열렙전사 3부') but it is the same series' Part 3."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "열렙전사 (Yeolleb Jeonsa), written and drawn by Kim Sehoon (김세훈). Naver splits it into 1부/2부/3부 (parts); English WEBTOON calls them seasons. Season 3 is a separate Naver listing, '열렙전사 3부'. The 2016–2022 Naver listing's 319 entries include the 7 AE chapters, an afterword and the season 3 teaser. No anime has aired: the user's '2020 anime' could not be found in any source (the 2020 tie-in was the World of Tanks webtoon). The wiki's anime page only records that on 12 November 2025 Warner Bros. Animation and WEBTOON Entertainment named Hardcore Leveling Warrior in an initial development slate, with no date, so it is not included.",
+    "revid": 77107,
+    "wiki_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_(Webtoon)?oldid=77107"
+   },
+   {
+    "id": "x-ash",
+    "title": "X Ash",
+    "type": "comic",
+    "wiki_article": "X Ash",
+    "continuity": "hlw-main",
+    "studio_or_developer": "Kim Sehoon / Lee Kwang-su",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Part 1",
+      "season": 1,
+      "episodes": 107,
+      "release_date": "2021-10-29",
+      "release_end": "2023-11-24",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=783814): no. 1 '1화' 21.10.29 … no. 107 '107화 (1부 마지막화)' 23.11.24, then '1부 후기' 23.12.08; title marked on break (rest). Wiki: 'The webtoon was first published on October 29, 2021, through NAVER Webtoon'.",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=783814",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash?oldid=72333",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash_Episodes?oldid=76408"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "About 1,000 years before Hardcore Leveling Warrior",
+       "confidence": "inferred",
+       "quote": "It is set in the world of Lucid Adventure, about a 1000 years in Lucid Adventure's lore before the players from the Harcore Leveling Warrior webtoon first logged in to Lucid Adventure.",
+       "source": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash?oldid=72333",
+       "precision": "relative",
+       "note": "Relative only: no calendar year. The wiki's series page also says 'The story is set 1000 years before the main series'. Naver labels this run 1부 (Part 1); no Part 2 has started."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hardcore-leveling-warrior",
+      "kind": "spinoff",
+      "note": "prequel set about 1,000 years earlier in Lucid Adventure's lore; its prologue was added to HLW season 2 episode 119 (Korean release)"
+     }
+    ],
+    "notes": "엑스애쉬, written by Kim Sehoon, art by Lee Kwang-su (Noblesse). English title on WEBTOON: X & Ash (from 11 May 2022).",
+    "revid": 72333,
+    "wiki_url": "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash?oldid=72333"
+   },
+   {
+    "id": "hardcore-leveling-tank",
+    "title": "Hardcore Leveling Tank – World of Tanks",
+    "type": "comic",
+    "wiki_article": "Hardcore Leveling Tank",
+    "continuity": "hlw-tank",
+    "studio_or_developer": "Kim Sehoon",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon"
+    ],
+    "units": [
+     {
+      "key": "webtoon",
+      "label": "Webtoon",
+      "episodes": 8,
+      "release_date": "2020-08-30",
+      "release_end": "2020-10-18",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=753378): '열렙전차', '8화 완결': no. 1 '1화 - 공성전이 아니라고?!' 20.08.30 … no. 8 '8화 - 최후의 승자' 20.10.18. Wiki: 'The series began on 30 August 2020 and concluded October 18, 2020.'",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=753378",
+       "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Tank?oldid=68384"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Alternative Combat Tournament round (branches off around HLW episode 50)",
+       "confidence": "inferred",
+       "quote": "Hardcore Leveling Warrior's team is back in Subjugation Round of the Combat Tournament. Right after the victor is declared, the God of Combat announces a new theme for the upcoming round: Tank Warfare.",
+       "source": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Tank?oldid=68384",
+       "precision": "relative",
+       "note": "Separate continuity: the wiki says it 'takes place in a separate universe from the main story, and splits off around Episode 50'. Chapter count: Naver lists 8; the wiki's Tank page lists only 6 episode pages but its series page says 'a total of 8 chapters'."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hardcore-leveling-warrior",
+      "kind": "spinoff",
+      "note": "World of Tanks brand webtoon: an alternative story that branches off the Combat Tournament (season 1)"
+     }
+    ],
+    "notes": "열렙전차, written and drawn by Kim Sehoon. This is the World of Tanks collaboration the user named. Naver synopsis: '본 컨텐츠는 월드오브탱크의 브랜드 웹툰으로 김세훈 작가가 전하는 열렙전사의 또다른 이야기입니다' (a World of Tanks brand webtoon, another story of Hardcore Leveling Warrior). Not translated into English.",
+    "revid": 68384,
+    "wiki_url": "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Tank?oldid=68384"
+   }
+  ]
+ },
+ "_ranks": {
+  "hardcore-leveling-warrior": [
+   "x-ash:s1",
+   "hardcore-leveling-warrior:s1",
+   "hardcore-leveling-warrior:s2",
+   "hardcore-leveling-warrior:s3",
+   "hardcore-leveling-tank:webtoon"
+  ]
+ },
+ "_meta": {
+  "hardcore-leveling-warrior": {
+   "name": "Hardcore Leveling Warrior",
+   "short_name": "HLW",
+   "description": "Kim Sehoon's Naver webtoon about Gong Won-ho, the top-ranked player of the dream game Lucid Adventure, knocked back to level 1: seasons 1–3 (2016–), the prequel X Ash (2021–) and the 2020 World of Tanks brand webtoon Hardcore Leveling Tank.",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#1E6FD9",
+    "#F2B705"
+   ],
+   "default_continuity": "hlw-main",
+   "why_continuities": "X Ash shares the main continuity because the Hardcore Leveling Warrior Wiki says: \"It is a prequel series to the Hardcore Leveling Warrior webtoon created by Kim Sehoon. It is set in the world of Lucid Adventure, about a 1000 years in Lucid Adventure's lore before the players from the Harcore Leveling Warrior webtoon first logged in to Lucid Adventure\", and \"the backstory connecting X Ash to the main Hardcore Leveling Warrior webtoon was added as a 'Special Edition' to Hardcore Leveling Warrior Season 2 Episode 119\"; Naver's X Ash synopsis bills it as '<노블레스> 이광수 X <열렙전사> 김세훈'. Season 3 is in the same universe: \"a webtoon he was working on in the same universe as the Hardcore Leveling Warrior webtoon, which he tentatively titled 'Earth Game'\". The World of Tanks webtoon (Hardcore Leveling Tank) belongs to the universe because Naver calls it '열렙전사의 또다른 이야기' (another story of Hardcore Leveling Warrior), but it is its own continuity because the wiki says it \"takes place in a separate universe from the main story, and splits off around Episode 50\". No source gives calendar years, so both continuities are ordered only. No Hardcore Leveling Warrior anime exists (the user's '2020 anime' was not found; a Warner Bros. Animation development deal announced in November 2025 has no date)."
+  }
+ }
+}

@@ -1,0 +1,3005 @@
+[
+  {
+    "id": "demon-slayer-tv",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "demon-slayer",
+    "continuity": "ds-anime",
+    "studio_brand": "ufotable",
+    "label": null,
+    "platform_or_network": "tokyo-mx",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Demon Slayer: Kimetsu no Yaiba (TV series)",
+      "wikidata": "Q63350570",
+      "tmdb": "85937",
+      "imdb": "tt9335498"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_(TV_series)",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+    ],
+    "notes": "Units follow the arc names the user asked for (Unwavering Resolve, Mugen Train, Entertainment District, Swordsmith Village, Hashira Training), so unit keys s2–s5 do not match Wikipedia season numbers 2–4. The compilation films To the Swordsmith Village (2023) and To the Hashira Training (2024) and the pre-air screening Sibling's Bond (2019) re-use TV episodes and are not included.",
+    "units": [
+      {
+        "id": "demon-slayer-tv-s1",
+        "label": "Unwavering Resolve Arc",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. Kimetsu no Yaiba Wiki, Episode 1 states the era for the opening of the story. The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-04-06",
+          "end_date": "2019-09-28",
+          "year": 2019,
+          "note": "Wikipedia: | episodes1 = 26 | start1 = April 6, 2019 | end1 = September 28, 2019 (Season 1: Tanjiro Kamado, Unwavering Resolve Arc)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_(TV_series)",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Final Selection Arc",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 5
+            },
+            "groupings": {
+              "arc": "final-selection-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Kidnapper's Bog Arc",
+            "range": {
+              "kind": "episode",
+              "from": 6,
+              "to": 7
+            },
+            "groupings": {
+              "arc": "kidnappers-bog-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Asakusa Arc",
+            "range": {
+              "kind": "episode",
+              "from": 8,
+              "to": 10
+            },
+            "groupings": {
+              "arc": "asakusa-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Tsuzumi Mansion Arc",
+            "range": {
+              "kind": "episode",
+              "from": 11,
+              "to": 14
+            },
+            "groupings": {
+              "arc": "tsuzumi-mansion-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Mount Natagumo Arc",
+            "range": {
+              "kind": "episode",
+              "from": 15,
+              "to": 21
+            },
+            "groupings": {
+              "arc": "mount-natagumo-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Rehabilitation Training Arc",
+            "range": {
+              "kind": "episode",
+              "from": 22,
+              "to": 26
+            },
+            "groupings": {
+              "arc": "rehabilitation-training-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-tv-s2",
+        "label": "Mugen Train Arc",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 7,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. Same era as season 1 (the series is \"set in the Taisho era\"). The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-10-10",
+          "end_date": "2021-11-28",
+          "year": 2021,
+          "note": "Wikipedia: | episodes2A = 7 | start2A = October 10, 2021 | end2A = November 28, 2021 … A second season, with the first part adapting the \"Mugen Train\" story arc, aired for seven episodes from October 10 to November 28, 2021."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_(TV_series)",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Mugen Train Arc",
+            "range": {
+              "kind": "episode",
+              "from": 27,
+              "to": 33
+            },
+            "groupings": {
+              "arc": "mugen-train-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-tv-s3",
+        "label": "Entertainment District Arc",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 11,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. Same era as season 1. The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-12-05",
+          "end_date": "2022-02-13",
+          "year": 2021,
+          "note": "Wikipedia: | episodes2B = 11 | start2B = December 5, 2021 | end2B = February 13, 2022 … The second part of the season, adapting the \"Entertainment District\" story arc, aired for eleven episodes from December 5, 2021, to February 13, 2022."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_(TV_series)",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Entertainment District Arc",
+            "range": {
+              "kind": "episode",
+              "from": 34,
+              "to": 44
+            },
+            "groupings": {
+              "arc": "entertainment-district-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-tv-s4",
+        "label": "Swordsmith Village Arc",
+        "season": 4,
+        "episode_range": null,
+        "episode_count": 11,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. Same era as season 1. The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-04-09",
+          "end_date": "2023-06-18",
+          "year": 2023,
+          "note": "Wikipedia: | episodes3 = 11 | start3 = April 9, 2023 | end3 = June 18, 2023 (Season 3: Swordsmith Village Arc)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_(TV_series)",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Swordsmith Village Arc",
+            "range": {
+              "kind": "episode",
+              "from": 45,
+              "to": 55
+            },
+            "groupings": {
+              "arc": "swordsmith-village-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-tv-s5",
+        "label": "Hashira Training Arc",
+        "season": 5,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. Same era as season 1. The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-05-12",
+          "end_date": "2024-06-30",
+          "year": 2024,
+          "note": "Wikipedia: | episodes4 = 8 | start4 = May 12, 2024 | end4 = June 30, 2024 (Season 4: Hashira Training Arc)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "5"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_(TV_series)",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Hashira Training Arc",
+            "range": {
+              "kind": "episode",
+              "from": 56,
+              "to": 63
+            },
+            "groupings": {
+              "arc": "hashira-training-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "demon-slayer-mugen-train-film",
+    "title": "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "demon-slayer",
+    "continuity": "ds-anime",
+    "studio_brand": "ufotable",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train",
+      "wikidata": "Q96376192",
+      "tmdb": "635302",
+      "imdb": "tt11032374"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+    ],
+    "notes": "The TV Mugen Train Arc is \"mainly being a recompiled cut of the 2020 Mugen Train film\" (Wikipedia, List of episodes), so the film and s2 cover the same events.",
+    "units": [
+      {
+        "id": "demon-slayer-mugen-train-film",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 117,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. It \"is a direct sequel to the first season\". Same era. The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-10-16",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia: | released = October 16, 2020 (Japan) … premiering in Japan on October 16, 2020, by Aniplex and Toho"
+        },
+        "status": "released",
+        "groupings": {
+          "arc": "mugen-train-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Mugen_Train",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "demon-slayer-tv",
+        "kind": "continues",
+        "note": "direct sequel to season 1; the TV Mugen Train Arc (s2) re-tells the same story"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "demon-slayer-infinity-castle",
+    "title": "Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "demon-slayer",
+    "continuity": "ds-anime",
+    "studio_brand": "ufotable",
+    "label": null,
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Demon Slayer: Kimetsu no Yaiba – The Movie: Infinity Castle",
+      "wikidata": "Q126948105",
+      "tmdb": "1311031",
+      "imdb": "tt32820897"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595",
+      "https://en.wikipedia.org/w/index.php?title=Demon_Slayer%3A_Kimetsu_no_Yaiba_%E2%80%93_The_Movie%3A_Infinity_Castle&oldid=1388688305"
+    ],
+    "notes": "Japanese title of Part 1: Infinity Castle Arc – Part 1: Akaza Returns. Parts 2 and 3 are announced without dates (kept as undated units so the trilogy is complete; drop them if undated units are not wanted).",
+    "units": [
+      {
+        "id": "demon-slayer-infinity-castle-part1",
+        "label": "Part 1: Akaza Returns",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926)",
+          "precision": "range",
+          "confidence": "inferred",
+          "note": "[Kimetsu no Yaiba Wiki, Episode 1] It is the Taisho Period (i.e. 1912-1926). [Kimetsu no Yaiba (Anime)] It is the Taisho Period in Japan. A \"direct sequel to the fourth season\". Same era. The Kimetsu no Yaiba Wiki gives only the era (Taishō, 1912–1926), never a single year for any arc, so every unit carries the era range; story order comes from the ranks.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-07-18",
+          "end_date": null,
+          "year": 2025,
+          "note": "Wikipedia: It was released in Japan on July 18, 2025, by Aniplex and Toho. … It is the first film of a trilogy announced in June 2024"
+        },
+        "status": "released",
+        "groupings": {
+          "arc": "infinity-castle-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914",
+          "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Anime)?oldid=199595"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "demon-slayer-infinity-castle-part2",
+        "label": "Part 2",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Part 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Announced as part of the trilogy; no release date or setting given yet.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": null,
+          "end_date": null,
+          "year": null,
+          "note": "Wikipedia: It is the first film of a trilogy announced in June 2024 (no date for the second film on Wikipedia)."
+        },
+        "status": "upcoming",
+        "groupings": {
+          "arc": "infinity-castle-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle",
+          "https://en.wikipedia.org/w/index.php?title=Demon_Slayer%3A_Kimetsu_no_Yaiba_%E2%80%93_The_Movie%3A_Infinity_Castle&oldid=1388688305"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "demon-slayer-infinity-castle-part3",
+        "label": "Part 3",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "after Part 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Announced as part of the trilogy; no release date or setting given yet.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": null,
+          "end_date": null,
+          "year": null,
+          "note": "Wikipedia: It is the first film of a trilogy announced in June 2024 (no date for the third film on Wikipedia)."
+        },
+        "status": "upcoming",
+        "groupings": {
+          "arc": "infinity-castle-arc"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba_%E2%80%93_The_Movie:_Infinity_Castle",
+          "https://en.wikipedia.org/w/index.php?title=Demon_Slayer%3A_Kimetsu_no_Yaiba_%E2%80%93_The_Movie%3A_Infinity_Castle&oldid=1388688305"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "demon-slayer-tv",
+        "kind": "continues",
+        "note": "direct sequel to the Hashira Training Arc"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "demon-slayer-manga",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "demon-slayer",
+    "continuity": "ds-manga",
+    "studio_brand": "koyoharu-gotouge",
+    "label": null,
+    "platform_or_network": "weekly-sho-nen-jump",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Demon Slayer: Kimetsu no Yaiba",
+      "wikidata": "Q24862683",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Demon_Slayer:_Kimetsu_no_Yaiba",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Kimetsu_no_Yaiba_(Manga)?oldid=197991",
+      "https://kimetsu-no-yaiba.fandom.com/wiki/Episode_1?oldid=203914"
+    ],
+    "notes": "Chapters 1–205 in 23 volumes. Spin-offs (Kimetsu Gakuen!, Rengoku Gaiden, Tomioka Gaiden) are not included.",
+    "units": [
+      {
+        "id": "demon-slayer-manga-v001",
+        "label": "Volume 1: Cruelty",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-06-03",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Shueisha). Chapters 1–7."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Final Selection Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 1,
+              "to": 7
+            },
+            "groupings": {
+              "arc": "final-selection-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 1,
+            "title": "Cruelty"
+          },
+          {
+            "n": 2,
+            "title": "The Stranger"
+          },
+          {
+            "n": 3,
+            "title": "To Return by Dawn Without Fail"
+          },
+          {
+            "n": 4,
+            "title": "Tanjiro's Journal, Part 1"
+          },
+          {
+            "n": 5,
+            "title": "Tanjiro's Journal, Part 2"
+          },
+          {
+            "n": 6,
+            "title": "A Mountain of Hands"
+          },
+          {
+            "n": 7,
+            "title": "Spirits of the Deceased"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v002",
+        "label": "Volume 2: It Was You",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-08-04",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Shueisha). Chapters 8–16."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Final Selection Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 8,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "final-selection-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Kidnapper's Bog Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 10,
+              "to": 13
+            },
+            "groupings": {
+              "arc": "kidnappers-bog-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Asakusa Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 14,
+              "to": 16
+            },
+            "groupings": {
+              "arc": "asakusa-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 8,
+            "title": "Big Brother"
+          },
+          {
+            "n": 9,
+            "title": "Welcome Back"
+          },
+          {
+            "n": 10,
+            "title": "Kidnapper's Bog"
+          },
+          {
+            "n": 11,
+            "title": "Suggestion"
+          },
+          {
+            "n": 12,
+            "title": "I Can't Tell You"
+          },
+          {
+            "n": 13,
+            "title": "It Was You"
+          },
+          {
+            "n": 14,
+            "title": "Kibutsuji's Wrath / The Smell of Enchanting Blood"
+          },
+          {
+            "n": 15,
+            "title": "The Doctor's Opinion"
+          },
+          {
+            "n": 16,
+            "title": "Playing Temari"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v003",
+        "label": "Volume 3: Believe in Yourself",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-10-04",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Shueisha). Chapters 17–25."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Asakusa Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 17,
+              "to": 19
+            },
+            "groupings": {
+              "arc": "asakusa-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Tsuzumi Mansion Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 20,
+              "to": 25
+            },
+            "groupings": {
+              "arc": "tsuzumi-mansion-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 17,
+            "title": "Arrow Demon"
+          },
+          {
+            "n": 18,
+            "title": "The Curse"
+          },
+          {
+            "n": 19,
+            "title": "Together Forever"
+          },
+          {
+            "n": 20,
+            "title": "Zenitsu Agatsuma"
+          },
+          {
+            "n": 21,
+            "title": "Tsuzumi Mansion"
+          },
+          {
+            "n": 22,
+            "title": "Rushing Boar"
+          },
+          {
+            "n": 23,
+            "title": "The Boar Bares Its Fangs, Zenitsu Sleeps"
+          },
+          {
+            "n": 24,
+            "title": "Former Member of the Twelve Kizuki"
+          },
+          {
+            "n": 25,
+            "title": "Believe in Yourself"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v004",
+        "label": "Volume 4: Robust Blade",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-12-02",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Shueisha). Chapters 26–34."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Tsuzumi Mansion Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 26,
+              "to": 27
+            },
+            "groupings": {
+              "arc": "tsuzumi-mansion-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Mount Natagumo Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 28,
+              "to": 34
+            },
+            "groupings": {
+              "arc": "mount-natagumo-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 26,
+            "title": "Barehanded Fight"
+          },
+          {
+            "n": 27,
+            "title": "Inosuke Hashibira"
+          },
+          {
+            "n": 28,
+            "title": "Urgent Summons"
+          },
+          {
+            "n": 29,
+            "title": "Mount Natagumo"
+          },
+          {
+            "n": 30,
+            "title": "Marionettes"
+          },
+          {
+            "n": 31,
+            "title": "Letting Someone Else Go First"
+          },
+          {
+            "n": 32,
+            "title": "Pungent Odor"
+          },
+          {
+            "n": 33,
+            "title": "Suffering and Floundering As You Move Forward"
+          },
+          {
+            "n": 34,
+            "title": "Robust Blade"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v005",
+        "label": "Volume 5: To Hell",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-03-03",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 35–43."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Mount Natagumo Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 35,
+              "to": 43
+            },
+            "groupings": {
+              "arc": "mount-natagumo-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 35,
+            "title": "Scattered"
+          },
+          {
+            "n": 36,
+            "title": "This Is Bad!"
+          },
+          {
+            "n": 37,
+            "title": "Broken Blade"
+          },
+          {
+            "n": 38,
+            "title": "Real and Fake"
+          },
+          {
+            "n": 39,
+            "title": "Life Passing Before One's Eyes"
+          },
+          {
+            "n": 40,
+            "title": "Hinokami"
+          },
+          {
+            "n": 41,
+            "title": "Shinobu Kocho"
+          },
+          {
+            "n": 42,
+            "title": "Behind"
+          },
+          {
+            "n": 43,
+            "title": "To Hell"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v006",
+        "label": "Volume 6: The Demon Slayer Corps Gathers",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-05-02",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 44–52."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Mount Natagumo Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 44,
+              "to": 44
+            },
+            "groupings": {
+              "arc": "mount-natagumo-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Rehabilitation Training Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 45,
+              "to": 52
+            },
+            "groupings": {
+              "arc": "rehabilitation-training-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 44,
+            "title": "Against Corps Rules"
+          },
+          {
+            "n": 45,
+            "title": "Trial by Hashira"
+          },
+          {
+            "n": 46,
+            "title": "Master of the Mansion"
+          },
+          {
+            "n": 47,
+            "title": "Hmph!"
+          },
+          {
+            "n": 48,
+            "title": "Butterfly Mansion"
+          },
+          {
+            "n": 49,
+            "title": "Rehabilitation Training, Part 1"
+          },
+          {
+            "n": 50,
+            "title": "Rehabilitation Training, Part 2"
+          },
+          {
+            "n": 51,
+            "title": "The Nichirin Sword Returns"
+          },
+          {
+            "n": 52,
+            "title": "Cruel and Heartless"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v007",
+        "label": "Volume 7: Trading Blows at Close Quarters",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-08-04",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 53–61."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Rehabilitation Training Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 53,
+              "to": 53
+            },
+            "groupings": {
+              "arc": "rehabilitation-training-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Mugen Train Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 54,
+              "to": 61
+            },
+            "groupings": {
+              "arc": "mugen-train-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 53,
+            "title": "You Are"
+          },
+          {
+            "n": 54,
+            "title": "Good Evening, Rengoku"
+          },
+          {
+            "n": 55,
+            "title": "Train of Infinite Dreams"
+          },
+          {
+            "n": 56,
+            "title": "Wake Up"
+          },
+          {
+            "n": 57,
+            "title": "Draw Your Blade"
+          },
+          {
+            "n": 58,
+            "title": "Good Morning"
+          },
+          {
+            "n": 59,
+            "title": "Insult"
+          },
+          {
+            "n": 60,
+            "title": "Defending 200 People"
+          },
+          {
+            "n": 61,
+            "title": "Trading Blows at Close Quarters"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v008",
+        "label": "Volume 8: The Strength of the Hashira",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-10-04",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 62–70."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Mugen Train Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 62,
+              "to": 66
+            },
+            "groupings": {
+              "arc": "mugen-train-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Entertainment District Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 67,
+              "to": 70
+            },
+            "groupings": {
+              "arc": "entertainment-district-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 62,
+            "title": "Ending in a Dream"
+          },
+          {
+            "n": 63,
+            "title": "Akaza"
+          },
+          {
+            "n": 64,
+            "title": "The Strength of the Hashira"
+          },
+          {
+            "n": 65,
+            "title": "Whose Victory?"
+          },
+          {
+            "n": 66,
+            "title": "Scattering Into Dawn"
+          },
+          {
+            "n": 67,
+            "title": "Looking for Something"
+          },
+          {
+            "n": 68,
+            "title": "Wielder"
+          },
+          {
+            "n": 69,
+            "title": "Move Forward—Even If Just a Little"
+          },
+          {
+            "n": 70,
+            "title": "Kidnapper"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v009",
+        "label": "Volume 9: Operation: Entertainment District",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-12-04",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 71–79."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Entertainment District Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 71,
+              "to": 79
+            },
+            "groupings": {
+              "arc": "entertainment-district-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 71,
+            "title": "Operation: Entertainment District"
+          },
+          {
+            "n": 72,
+            "title": "Search for My Wives"
+          },
+          {
+            "n": 73,
+            "title": "The Chase"
+          },
+          {
+            "n": 74,
+            "title": "Daki"
+          },
+          {
+            "n": 75,
+            "title": "Various Feelings"
+          },
+          {
+            "n": 76,
+            "title": "In Various Places"
+          },
+          {
+            "n": 77,
+            "title": "Roar"
+          },
+          {
+            "n": 78,
+            "title": "Wriggly"
+          },
+          {
+            "n": 79,
+            "title": "Air Hole"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v010",
+        "label": "Volume 10: Human and Demon",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-03-02",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 80–88."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Entertainment District Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 80,
+              "to": 88
+            },
+            "groupings": {
+              "arc": "entertainment-district-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 80,
+            "title": "Value"
+          },
+          {
+            "n": 81,
+            "title": "Layered Memories"
+          },
+          {
+            "n": 82,
+            "title": "Human and Demon"
+          },
+          {
+            "n": 83,
+            "title": "Transformation"
+          },
+          {
+            "n": 84,
+            "title": "What Is Important"
+          },
+          {
+            "n": 85,
+            "title": "Weeping"
+          },
+          {
+            "n": 86,
+            "title": "Gyutaro"
+          },
+          {
+            "n": 87,
+            "title": "Gathering"
+          },
+          {
+            "n": 88,
+            "title": "How to Defeat Them"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v011",
+        "label": "Volume 11: A Close Fight",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-06-04",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 89–97."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Entertainment District Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 89,
+              "to": 97
+            },
+            "groupings": {
+              "arc": "entertainment-district-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 89,
+            "title": "A Close Fight"
+          },
+          {
+            "n": 90,
+            "title": "Grateful"
+          },
+          {
+            "n": 91,
+            "title": "A Change of Strategy"
+          },
+          {
+            "n": 92,
+            "title": "Worm, Simpleton, Stupid Coward"
+          },
+          {
+            "n": 93,
+            "title": "Never Give Up"
+          },
+          {
+            "n": 94,
+            "title": "Do Something"
+          },
+          {
+            "n": 95,
+            "title": "Final Moments"
+          },
+          {
+            "n": 96,
+            "title": "No Matter How Many Lives, Part 1"
+          },
+          {
+            "n": 97,
+            "title": "No Matter How Many Lives, Part 2"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v012",
+        "label": "Volume 12: The Upper Ranks Gather",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-08-03",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 98–106."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Swordsmith Village Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 98,
+              "to": 106
+            },
+            "groupings": {
+              "arc": "swordsmith-village-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 98,
+            "title": "The Upper Ranks Gather"
+          },
+          {
+            "n": 99,
+            "title": "Someone's Dream"
+          },
+          {
+            "n": 100,
+            "title": "Go to the Village!"
+          },
+          {
+            "n": 101,
+            "title": "A Secret"
+          },
+          {
+            "n": 102,
+            "title": "Hello, Tokito"
+          },
+          {
+            "n": 103,
+            "title": "Yoriichi Type Zero"
+          },
+          {
+            "n": 104,
+            "title": "Kotetsu"
+          },
+          {
+            "n": 105,
+            "title": "Something Came Out"
+          },
+          {
+            "n": 106,
+            "title": "Enemy Attack"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v013",
+        "label": "Volume 13: Transitions",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-11-02",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 107–115."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Swordsmith Village Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 107,
+              "to": 115
+            },
+            "groupings": {
+              "arc": "swordsmith-village-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 107,
+            "title": "In the Way"
+          },
+          {
+            "n": 108,
+            "title": "Thank You, Tokito"
+          },
+          {
+            "n": 109,
+            "title": "Won't Die"
+          },
+          {
+            "n": 110,
+            "title": "Sneaking Around"
+          },
+          {
+            "n": 111,
+            "title": "Pretentious Artist"
+          },
+          {
+            "n": 112,
+            "title": "Transitions"
+          },
+          {
+            "n": 113,
+            "title": "Bright Red Blade"
+          },
+          {
+            "n": 114,
+            "title": "Wanted: Respect"
+          },
+          {
+            "n": 115,
+            "title": "To Be a Hashira"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v014",
+        "label": "Volume 14: The Mu of Muichiro",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 140,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-01-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 116–124."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Swordsmith Village Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 116,
+              "to": 124
+            },
+            "groupings": {
+              "arc": "swordsmith-village-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 116,
+            "title": "Awful Villain"
+          },
+          {
+            "n": 117,
+            "title": "Swordsmith"
+          },
+          {
+            "n": 118,
+            "title": "The Mu of Muichiro"
+          },
+          {
+            "n": 119,
+            "title": "Coming Back"
+          },
+          {
+            "n": 120,
+            "title": "Trading Insults"
+          },
+          {
+            "n": 121,
+            "title": "Abnormal Situation"
+          },
+          {
+            "n": 122,
+            "title": "A Passing Moment of Excitement"
+          },
+          {
+            "n": 123,
+            "title": "Mitsuri Kanroji's Life Passes Before Her Eyes"
+          },
+          {
+            "n": 124,
+            "title": "Get It Together, Moron!"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v015",
+        "label": "Volume 15: To Become a Marked One",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 150,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-04-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 125–133."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Swordsmith Village Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 125,
+              "to": 127
+            },
+            "groupings": {
+              "arc": "swordsmith-village-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Hashira Training Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 128,
+              "to": 133
+            },
+            "groupings": {
+              "arc": "hashira-training-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 125,
+            "title": "Dawn Approaches"
+          },
+          {
+            "n": 126,
+            "title": "Daybreak and First Light"
+          },
+          {
+            "n": 127,
+            "title": "The Rumble of Victory"
+          },
+          {
+            "n": 128,
+            "title": "A Request for Instruction"
+          },
+          {
+            "n": 129,
+            "title": "To Become a Marked One"
+          },
+          {
+            "n": 130,
+            "title": "A Place to Be"
+          },
+          {
+            "n": 131,
+            "title": "Visitor"
+          },
+          {
+            "n": 132,
+            "title": "Full-Strength Training"
+          },
+          {
+            "n": 133,
+            "title": "Welcome..."
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v016",
+        "label": "Volume 16: Undying",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 160,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-07-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 134–142."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Hashira Training Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 134,
+              "to": 139
+            },
+            "groupings": {
+              "arc": "hashira-training-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Infinity Castle Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 140,
+              "to": 142
+            },
+            "groupings": {
+              "arc": "infinity-castle-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 134,
+            "title": "Repetitive Action"
+          },
+          {
+            "n": 135,
+            "title": "Himejima Hell"
+          },
+          {
+            "n": 136,
+            "title": "Moving"
+          },
+          {
+            "n": 137,
+            "title": "Undying"
+          },
+          {
+            "n": 138,
+            "title": "A Sudden Turn"
+          },
+          {
+            "n": 139,
+            "title": "Falling"
+          },
+          {
+            "n": 140,
+            "title": "The Final Battle Begins"
+          },
+          {
+            "n": 141,
+            "title": "Vengeance"
+          },
+          {
+            "n": 142,
+            "title": "Insect Hashira, Shinobu Kocho"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v017",
+        "label": "Volume 17: Successors",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 170,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-10-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 143–151."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Infinity Castle Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 143,
+              "to": 151
+            },
+            "groupings": {
+              "arc": "infinity-castle-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 143,
+            "title": "Wrath"
+          },
+          {
+            "n": 144,
+            "title": "Successors"
+          },
+          {
+            "n": 145,
+            "title": "Box of Happiness"
+          },
+          {
+            "n": 146,
+            "title": "Pride"
+          },
+          {
+            "n": 147,
+            "title": "Small Cogs"
+          },
+          {
+            "n": 148,
+            "title": "Clashing"
+          },
+          {
+            "n": 149,
+            "title": "Disgust"
+          },
+          {
+            "n": 150,
+            "title": "Noticing"
+          },
+          {
+            "n": 151,
+            "title": "The Sound of Bells on a Snowy Moonlit Night"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v018",
+        "label": "Volume 18: Assaulted by Memories",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 180,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-12-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 152–160."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Infinity Castle Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 152,
+              "to": 160
+            },
+            "groupings": {
+              "arc": "infinity-castle-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 152,
+            "title": "The Transparent World"
+          },
+          {
+            "n": 153,
+            "title": "Pulled"
+          },
+          {
+            "n": 154,
+            "title": "Assaulted by Memories"
+          },
+          {
+            "n": 155,
+            "title": "Useless Komainu"
+          },
+          {
+            "n": 156,
+            "title": "Thank You"
+          },
+          {
+            "n": 157,
+            "title": "Returning Spirit"
+          },
+          {
+            "n": 158,
+            "title": "Chaos"
+          },
+          {
+            "n": 159,
+            "title": "Face"
+          },
+          {
+            "n": 160,
+            "title": "Similar Features, Returning Memories"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v019",
+        "label": "Volume 19: Flapping Butterfly Wings",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 190,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-02-04",
+          "end_date": null,
+          "year": 2020,
+          "note": "Japanese release (Shueisha). Chapters 161–169."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Infinity Castle Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 161,
+              "to": 169
+            },
+            "groupings": {
+              "arc": "infinity-castle-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 161,
+            "title": "Flapping Butterfly Wings"
+          },
+          {
+            "n": 162,
+            "title": "Trio of Victory"
+          },
+          {
+            "n": 163,
+            "title": "Overflowing Heart"
+          },
+          {
+            "n": 164,
+            "title": "Just Overdid It a Little"
+          },
+          {
+            "n": 165,
+            "title": "Stunned and Trembling"
+          },
+          {
+            "n": 166,
+            "title": "True Feelings"
+          },
+          {
+            "n": 167,
+            "title": "A Request"
+          },
+          {
+            "n": 168,
+            "title": "Never Disappear"
+          },
+          {
+            "n": 169,
+            "title": "Rumbling"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v020",
+        "label": "Volume 20: The Path of Opening a Steadfast Heart",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 200,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-05-13",
+          "end_date": null,
+          "year": 2020,
+          "note": "Japanese release (Shueisha). Chapters 170–178."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Infinity Castle Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 170,
+              "to": 178
+            },
+            "groupings": {
+              "arc": "infinity-castle-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 170,
+            "title": "The Immovable Hashira"
+          },
+          {
+            "n": 171,
+            "title": "Transformation"
+          },
+          {
+            "n": 172,
+            "title": "A Weakling's Potential"
+          },
+          {
+            "n": 173,
+            "title": "The Path of Opening a Steadfast Heart"
+          },
+          {
+            "n": 174,
+            "title": "Nightmare on the Night of a Red Moon"
+          },
+          {
+            "n": 175,
+            "title": "Respect for Future Generations"
+          },
+          {
+            "n": 176,
+            "title": "Samurai"
+          },
+          {
+            "n": 177,
+            "title": "Younger Brother"
+          },
+          {
+            "n": 178,
+            "title": "Even If You Reach Out Your Hand"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v021",
+        "label": "Volume 21: Ancient Memories",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 210,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-07-03",
+          "end_date": null,
+          "year": 2020,
+          "note": "Japanese release (Shueisha). Chapters 179–187."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Infinity Castle Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 179,
+              "to": 183
+            },
+            "groupings": {
+              "arc": "infinity-castle-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          },
+          {
+            "label": "Sunrise Countdown Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 184,
+              "to": 187
+            },
+            "groupings": {
+              "arc": "sunrise-countdown-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 179,
+            "title": "Feelings for Elder Brother, Feelings for Younger Brother"
+          },
+          {
+            "n": 180,
+            "title": "Recovery"
+          },
+          {
+            "n": 181,
+            "title": "Disaster"
+          },
+          {
+            "n": 182,
+            "title": "Rage"
+          },
+          {
+            "n": 183,
+            "title": "A Clash of Wills"
+          },
+          {
+            "n": 184,
+            "title": "Leaving the Warfront"
+          },
+          {
+            "n": 185,
+            "title": "A World Without Smell"
+          },
+          {
+            "n": 186,
+            "title": "Ancient Memories"
+          },
+          {
+            "n": 187,
+            "title": "Innocent Person"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v022",
+        "label": "Volume 22: The Wheel of Fate",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 220,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-10-02",
+          "end_date": null,
+          "year": 2020,
+          "note": "Japanese release (Shueisha). Chapters 188–196."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Sunrise Countdown Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 188,
+              "to": 196
+            },
+            "groupings": {
+              "arc": "sunrise-countdown-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 188,
+            "title": "Sorrowful Love"
+          },
+          {
+            "n": 189,
+            "title": "Reassuring Comrades"
+          },
+          {
+            "n": 190,
+            "title": "One After Another"
+          },
+          {
+            "n": 191,
+            "title": "Which One of Us is the Demon"
+          },
+          {
+            "n": 192,
+            "title": "The Wheel of Fate"
+          },
+          {
+            "n": 193,
+            "title": "A Difficult Door Begins to Open"
+          },
+          {
+            "n": 194,
+            "title": "Burn Scars"
+          },
+          {
+            "n": 195,
+            "title": "Bewilderment"
+          },
+          {
+            "n": 196,
+            "title": "I Am"
+          }
+        ]
+      },
+      {
+        "id": "demon-slayer-manga-v023",
+        "label": "Volume 23: Life Shining Across the Years",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1912
+          },
+          "end": {
+            "y": 1926
+          },
+          "label": "Taishō era (1912–1926); modern-day epilogue",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "[Kimetsu no Yaiba Wiki, Kimetsu no Yaiba (Manga)] Kimetsu no Yaiba is set in the Taisho era, Japan. [Episode 1] It is the Taisho Period (i.e. 1912-1926). The wiki states the era, not a year. Chapter 205 (the last) \"depicts the reincarnation of many characters and their descendants, living in modern-day Japan\" (no year given). (The whole run's dates; volumes are not dated one by one.)",
+          "order_index": 230,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-12-04",
+          "end_date": null,
+          "year": 2020,
+          "note": "Japanese release (Shueisha). Chapters 197–205."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Demon_Slayer%3A_Kimetsu_no_Yaiba_chapters&oldid=1386296360"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Sunrise Countdown Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 197,
+              "to": 205
+            },
+            "groupings": {
+              "arc": "sunrise-countdown-arc"
+            },
+            "filler": false,
+            "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 197,
+            "title": "Tenacity"
+          },
+          {
+            "n": 198,
+            "title": "The Next Thing We Knew..."
+          },
+          {
+            "n": 199,
+            "title": "Millennial Dawn"
+          },
+          {
+            "n": 200,
+            "title": "The Price of Victory"
+          },
+          {
+            "n": 201,
+            "title": "The King of Demons"
+          },
+          {
+            "n": 202,
+            "title": "Let's Go Home"
+          },
+          {
+            "n": 203,
+            "title": "Voices of Encouragement"
+          },
+          {
+            "n": 204,
+            "title": "A World Without Demons"
+          },
+          {
+            "n": 205,
+            "title": "Life Shining Across the Years"
+          }
+        ]
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  }
+]

@@ -1,0 +1,141 @@
+{
+ "teenage-mercenary": {
+  "continuities": [
+   {
+    "id": "tm-webtoon",
+    "name": "Teenage Mercenary (webtoon)",
+    "description": "YC and Rakhyeon's Naver webtoon (2020–). No calendar years: ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "Teenage Mercenary … is a South Korean manhwa released as a webtoon written by YC and illustrated by Rakyeon. It has been serialized on Naver Corporation's webtoon platform Naver Webtoon since November 2020.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534"
+    ]
+   },
+   {
+    "id": "tm-anime",
+    "name": "Teenage Mercenary (anime)",
+    "description": "J.C.Staff TV anime announced for 2027. Ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "An anime television series adaptation produced by J.C.Staff is set to premiere in 2027.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "teenage-mercenary",
+    "title": "Teenage Mercenary",
+    "type": "comic",
+    "wiki_article": "Teenage Mercenary",
+    "continuity": "tm-webtoon",
+    "studio_or_developer": "YC / Rakhyeon",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "webtoon",
+      "label": "Webtoon",
+      "episodes": 281,
+      "release_date": "2020-11-07",
+      "release_end": null,
+      "release_quote": "Wikipedia: 'Teenage Mercenary began serialization on Naver Webtoon on November 7, 2020.' Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=758150): no. 1 '프롤로그' and no. 2 '1화' both 20.11.07 … no. 281 '280화' 26.04.11; 281 entries (prologue + 280 episodes); title marked on break (rest), not finished.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534",
+       "https://comic.naver.com/webtoon/list?titleId=758150"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Ijin's return to Korea, ten years after the crash",
+       "confidence": "inferred",
+       "quote": "After surviving a plane crash and suffering from amnesia, child Ijin Yu is forced to become a mercenary to survive in a war zone. After ten years, his memory returns, and he decides to return to Korea to live an ordinary life and enroll in high school with his sister.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534",
+       "precision": "relative",
+       "note": "No calendar year in any source. Ongoing (on break since April 2026); Naver does not split it into seasons (no 시즌/부 labels in the episode list), so it is one unit."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "입학용병 (Iphak Yongbyeong; Naver credit 'YC / 락현'). English on WEBTOON from 2021 (the WEBTOON Wiki gives June 29, 2021). It is an original webtoon: no web novel was found (no source mentions one, and Naver's tags do not include 소설원작 'based on a novel', which A Man's Man has).",
+    "revid": 1379338534,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534"
+   },
+   {
+    "id": "teenage-mercenary-anime",
+    "title": "Teenage Mercenary",
+    "type": "animated-series",
+    "wiki_article": "Teenage Mercenary",
+    "continuity": "tm-anime",
+    "studio_or_developer": "J.C.Staff / Hayate Inc.",
+    "publisher": null,
+    "platform": "crunchyroll",
+    "platforms": [
+     "crunchyroll"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": null,
+      "release_date": "2027",
+      "release_end": null,
+      "release_quote": "It is set to premiere in 2027. … Crunchyroll will stream the series. (infobox: first = 2027, last = scheduled)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Adapts the webtoon",
+       "confidence": "inferred",
+       "quote": "An anime television series adaptation was announced on June 19, 2025. The series will be produced by J.C.Staff with Hayate Inc. handling general production and directed and written by Manabu Ono",
+       "source": "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534",
+       "precision": "relative",
+       "note": "Upcoming; only the year 2027 is announced. Episode count not announced. No in-universe calendar year."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "teenage-mercenary",
+      "kind": "adapts",
+      "note": "anime adaptation of the webtoon"
+     }
+    ],
+    "notes": "Directed and written by Manabu Ono; characters by Koji Haneda; music by Hiroyuki Sawano. Japanese title 入学傭兵 (Nyūgaku Yōhei). Japanese broadcaster not yet stated.",
+    "revid": 1379338534,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Teenage_Mercenary&oldid=1379338534"
+   }
+  ]
+ },
+ "_ranks": {
+  "teenage-mercenary": [
+   "teenage-mercenary:webtoon",
+   "teenage-mercenary-anime:s1"
+  ]
+ },
+ "_meta": {
+  "teenage-mercenary": {
+   "name": "Teenage Mercenary",
+   "short_name": "Teenage Mercenary",
+   "description": "YC and Rakhyeon's Naver webtoon about Ijin Yu, a former child mercenary who returns to Korea to finish high school, and its J.C.Staff anime announced for 2027.",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#2F3B2F",
+    "#C8102E"
+   ],
+   "default_continuity": "tm-webtoon",
+   "why_continuities": "Webtoon and anime are separate continuities (project rule: adaptations are never merged). No web novel exists: the webtoon is an original, credited to writer YC and artist Rakhyeon, and Wikipedia, the WEBTOON Wiki and Naver credit no novel. The webtoon has no platform seasons, so it is one unit. No calendar years in any source."
+  }
+ }
+}

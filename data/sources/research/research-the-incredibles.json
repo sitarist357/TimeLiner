@@ -1,0 +1,478 @@
+{
+ "the-incredibles": {
+  "continuities": [
+   {
+    "id": "incredibles-films",
+    "name": "The Incredibles (Pixar films and shorts)",
+    "description": "The Pixar films and the home-video shorts that show events around them.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "Set in a retro-futuristic version of the 1960s … [franchise] In a similar manner to Jack-Jack Attack, the short follows Edna during the events of Incredibles 2. … Chronological order of the The Incredibles franchise history: # Mr. Incredible and Pals (2005) # The Incredibles (2004) # Jack-Jack Attack (2005) # Incredibles 2 (2018) # Auntie Edna (2018)",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Incredibles&oldid=1388605706",
+     "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28franchise%29&oldid=1387133744"
+    ]
+   },
+   {
+    "id": "incredibles-thq-games",
+    "name": "The Incredibles (THQ video games)",
+    "description": "The 2004 THQ/Heavy Iron game of the first film and its 2005 sequel, Rise of the Underminer, which Incredibles 2 later made non-canon.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "Following the release of Incredibles 2 (2018), the events of this video game became non-canon. … Rise of the Underminer serves as an alternative sequel to the first game and film",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Incredibles%3A_Rise_of_the_Underminer&oldid=1387960294",
+     "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28video_game%29&oldid=1388100954"
+    ]
+   },
+   {
+    "id": "incredibles-lego",
+    "name": "Lego The Incredibles",
+    "description": "The 2018 Lego game, which retells both films with changes.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "The game's story closely follows the plot of both of the franchise's films, though with numerous humorous deviations. … There are also several major changes to both films' storylines",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Lego_The_Incredibles&oldid=1382730214"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "mr-incredible-and-pals",
+    "title": "Mr. Incredible and Pals",
+    "type": "special",
+    "wiki_article": "Mr. Incredible and Pals",
+    "continuity": "incredibles-films",
+    "studio_or_developer": "Pixar Animation Studios",
+    "publisher": "Walt Disney Home Entertainment",
+    "platform": "home video",
+    "platforms": [
+     "DVD"
+    ],
+    "units": [
+     {
+      "key": "short",
+      "label": "Short",
+      "release_date": "2005-03-15",
+      "release_quote": "{{Film date|2005|03|15|[[The Incredibles]] DVD}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Mr._Incredible_and_Pals&oldid=1374890526",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "before the Super ban (in-universe pilot)",
+       "confidence": "inferred",
+       "quote": "The in-universe background behind Mr. Incredible and Pals stated that several years before the Supers were banned, Mr. Incredible and Frozone licensed their names and images to a television animation company, and this was the pilot episode for an animated television series that never aired due to the Super ban.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Mr._Incredible_and_Pals&oldid=1374890526",
+       "precision": "relative",
+       "note": "No year. The cartoon itself is an in-universe pilot made \"several years before the Supers were banned\" (the ban is the first film's prologue, 15 years before its main story); the DVD commentary frame is set \"several years after it was produced\". Placed first because the franchise article's chronology lists it first."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-incredibles-2004",
+      "kind": "references",
+      "note": "DVD short presented as a pre-ban cartoon pilot"
+     }
+    ],
+    "notes": "Directed by Roger L. Gould; released on the first film's DVD.",
+    "revid": 1374890526,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Mr._Incredible_and_Pals&oldid=1374890526"
+   },
+   {
+    "id": "the-incredibles-2004",
+    "title": "The Incredibles",
+    "type": "animated-film",
+    "wiki_article": "The Incredibles",
+    "continuity": "incredibles-films",
+    "studio_or_developer": "Pixar Animation Studios",
+    "publisher": "Buena Vista Pictures Distribution",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2004-11-05",
+      "release_quote": "{{Film date|2004|10|24|[[El Capitan Theatre]]|2004|11|5|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Incredibles&oldid=1388605706",
+      "in_universe": {
+       "year": 1962,
+       "year_end": null,
+       "label": "1962 (prologue 15 years earlier)",
+       "confidence": "stated",
+       "quote": "[Pixar Wiki, 1962] Most of The Incredibles takes place in this year, according to the date on a newspaper Bob Parr reads about Gazerbeam's disappearance (May 16). … [Pixar Wiki, Metroville] The newspaper Metroville Tribune confirms the year in which the majority of the film takes place, after the \"15 years later\" segment: 1962.",
+       "source": "https://pixar.fandom.com/wiki/1962?oldid=285307",
+       "precision": "year",
+       "note": "Stated by the Pixar Wiki from an on-screen newspaper date (May 16, 1962); no official statement quoted. Wikipedia only says \"Set in a retro-futuristic version of the 1960s\" and the main story is \"Fifteen years later\" than the prologue (so the prologue is c. 1947, inferred: 1962 − 15)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Premiered October 24, 2004 at the El Capitan Theatre; US release November 5, 2004.",
+    "revid": 1388605706,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Incredibles&oldid=1388605706"
+   },
+   {
+    "id": "jack-jack-attack",
+    "title": "Jack-Jack Attack",
+    "type": "special",
+    "wiki_article": "Jack-Jack Attack",
+    "continuity": "incredibles-films",
+    "studio_or_developer": "Pixar Animation Studios",
+    "publisher": "Walt Disney Home Entertainment",
+    "platform": "home video",
+    "platforms": [
+     "DVD"
+    ],
+    "units": [
+     {
+      "key": "short",
+      "label": "Short",
+      "release_date": "2005-03-15",
+      "release_quote": "{{Film date|2005|3|15|with ''[[The Incredibles]]''  DVD}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Jack-Jack_Attack&oldid=1376832477",
+      "in_universe": {
+       "year": 1962,
+       "year_end": null,
+       "label": "1962 (during The Incredibles)",
+       "confidence": "inferred",
+       "quote": "The short revolves around the situations between Jack-Jack and his babysitter Kari McKeen (who was hired by Violet and Dash to watch Jack-Jack) during the events of the main film.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Jack-Jack_Attack&oldid=1376832477",
+       "precision": "year",
+       "note": "Set during the main film, which the Pixar Wiki dates to 1962 (see The Incredibles), so 1962."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-incredibles-2004",
+      "kind": "spinoff",
+      "note": "happens off-screen during the film"
+     }
+    ],
+    "notes": "Directed by Brad Bird.",
+    "revid": 1376832477,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Jack-Jack_Attack&oldid=1376832477"
+   },
+   {
+    "id": "incredibles-2",
+    "title": "Incredibles 2",
+    "type": "animated-film",
+    "wiki_article": "Incredibles 2",
+    "continuity": "incredibles-films",
+    "studio_or_developer": "Pixar Animation Studios",
+    "publisher": "Walt Disney Studios Motion Pictures",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2018-06-15",
+      "release_quote": "{{Film date|2018|6|5|[[Los Angeles]]|2018|6|15|United States}} … theatrically released in the United States on June 15, 2018.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Incredibles_2&oldid=1388439043",
+      "in_universe": {
+       "year": 1962,
+       "year_end": null,
+       "label": "1962 (possibly 1963)",
+       "confidence": "disputed",
+       "quote": "[Pixar Wiki, Incredibles 2 Trivia] Along with The Incredibles, this film takes place in 1962 … A newspaper in the movie lists the date as Friday the 25th of October. Although the year is not mentioned, this date is consistent with the 1963 calendar. However, this conflicts with a newspaper in the first Incredibles dated May 16, 1962, as the time between that date and the appearance of the Underminer is only five months.",
+       "source": "https://pixar.fandom.com/wiki/Incredibles_2_Trivia?oldid=290051",
+       "precision": "year",
+       "note": "Fan wiki only, and it conflicts with itself: 1962 is stated, but an on-screen \"Friday the 25th of October\" fits 1963. Wikipedia: \"Following Syndrome's death, The Parrs … battle The Underminer\", i.e. it continues straight on from the first film's ending."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-incredibles-2004",
+      "kind": "sequel",
+      "note": "picks up at the first film's ending"
+     }
+    ],
+    "notes": "Premiered June 5, 2018 in Los Angeles.",
+    "revid": 1388439043,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Incredibles_2&oldid=1388439043"
+   },
+   {
+    "id": "auntie-edna",
+    "title": "Auntie Edna",
+    "type": "special",
+    "wiki_article": "Incredibles 2",
+    "continuity": "incredibles-films",
+    "studio_or_developer": "Pixar Animation Studios",
+    "publisher": "Walt Disney Home Entertainment",
+    "platform": "home video",
+    "platforms": [
+     "digital",
+     "Blu-ray"
+    ],
+    "units": [
+     {
+      "key": "short",
+      "label": "Short",
+      "release_date": "2018-10-23",
+      "release_quote": "[Pixar Wiki] release = October 23, 2018 (Digital) November 6, 2018 (4k UHD & Blu ray) … [Wikipedia franchise] A short film entitled Auntie Edna was released in Autumn 2018 with the film's digital, DVD and Blu-ray release of Incredibles 2.",
+      "release_source": [
+       "https://pixar.fandom.com/wiki/Auntie_Edna?oldid=311629",
+       "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28franchise%29&oldid=1387133744"
+      ],
+      "in_universe": {
+       "year": 1962,
+       "year_end": null,
+       "label": "1962 (during Incredibles 2)",
+       "confidence": "disputed",
+       "quote": "In a similar manner to Jack-Jack Attack, the short follows Edna during the events of Incredibles 2 as she babysits Jack-Jack while coping with his newly discovered powers.",
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28franchise%29&oldid=1387133744",
+       "precision": "year",
+       "note": "Set during Incredibles 2, so it takes that film's disputed year (1962 per the Pixar Wiki, possibly 1963)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "incredibles-2",
+      "kind": "spinoff",
+      "note": "happens off-screen during the film"
+     }
+    ],
+    "notes": "No Wikipedia article (redirect); described in the franchise article. Directed by Ted Mathot. Release date from the Pixar Wiki; Wikipedia only says \"Autumn 2018\".",
+    "revid": 311629,
+    "wiki_url": "https://pixar.fandom.com/wiki/Auntie_Edna?oldid=311629"
+   },
+   {
+    "id": "incredibles-3",
+    "title": "Incredibles 3",
+    "type": "animated-film",
+    "wiki_article": "The Incredibles (franchise)",
+    "continuity": "incredibles-films",
+    "studio_or_developer": "Pixar Animation Studios",
+    "publisher": "Walt Disney Studios Motion Pictures",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2028-06-16",
+      "release_quote": "A sequel, Incredibles 3, is scheduled to be released on June 16, 2028.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Incredibles_2&oldid=1388439043",
+       "https://pixar.fandom.com/wiki/Incredibles_3?oldid=315827"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after Incredibles 2",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://pixar.fandom.com/wiki/Incredibles_3?oldid=315827",
+       "precision": "relative",
+       "note": "Upcoming; no setting announced. Placed after Incredibles 2 as its sequel."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "incredibles-2",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Upcoming. Directed by Peter Sohn, written by Brad Bird (Pixar Wiki). Not yet a standalone Wikipedia article; \"Incredibles 3\" redirects to the franchise article.",
+    "revid": 1387133744,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28franchise%29&oldid=1387133744#Incredibles_3"
+   },
+   {
+    "id": "the-incredibles-video-game",
+    "title": "The Incredibles",
+    "type": "video-game",
+    "wiki_article": "The Incredibles (video game)",
+    "continuity": "incredibles-thq-games",
+    "studio_or_developer": "Heavy Iron Studios",
+    "publisher": "THQ",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2",
+     "GameCube",
+     "Xbox",
+     "Windows",
+     "Mac OS X",
+     "Game Boy Advance"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2004-11-01",
+      "release_quote": "{{Video game release|NA|November 1, 2004|EU|November 5, 2004|AUS|November 16, …",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28video_game%29&oldid=1388100954",
+      "note": "The franchise article says \"published by THQ on October 31, 2004\"; the game article's infobox (used) says NA November 1, 2004.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "retells the first film",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28video_game%29&oldid=1388100954",
+       "precision": "relative",
+       "note": "A game of the first film; no in-universe year is given for the game continuity."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-incredibles-2004",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "GBA version by Helixe; Mac/Windows ports by Beenox. The separate PC minigame collection \"When Danger Calls\" (2004) is not included.",
+    "revid": 1388100954,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Incredibles_%28video_game%29&oldid=1388100954"
+   },
+   {
+    "id": "the-incredibles-rise-of-the-underminer",
+    "title": "The Incredibles: Rise of the Underminer",
+    "type": "video-game",
+    "wiki_article": "The Incredibles: Rise of the Underminer",
+    "continuity": "incredibles-thq-games",
+    "studio_or_developer": "Heavy Iron Studios",
+    "publisher": "THQ",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "Windows",
+     "Mac OS X",
+     "Game Boy Advance",
+     "PlayStation 2",
+     "Xbox",
+     "GameCube",
+     "Nintendo DS"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2005-10-24",
+      "release_quote": "{{Video game release|NA|October 24, 2005 (PC, Mac)|NA|November 1, 2005|EU|November 11, 2005 …",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Incredibles%3A_Rise_of_the_Underminer&oldid=1387960294",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "straight after the first film",
+       "confidence": "inferred",
+       "quote": "The game picks up directly where the movie ended, as The Underminer drills out of the ground and declares his intentions",
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Incredibles%3A_Rise_of_the_Underminer&oldid=1387960294",
+       "precision": "relative",
+       "note": "No year. Follows on from the film/2004 game ending; non-canon to the films since Incredibles 2."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-incredibles-video-game",
+      "kind": "sequel",
+      "note": "alternative sequel"
+     },
+     {
+      "to": "incredibles-2",
+      "kind": "ignores",
+      "note": "Incredibles 2 retells the Underminer fight differently"
+     }
+    ],
+    "notes": "",
+    "revid": 1387960294,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Incredibles%3A_Rise_of_the_Underminer&oldid=1387960294"
+   },
+   {
+    "id": "lego-the-incredibles",
+    "title": "Lego The Incredibles",
+    "type": "video-game",
+    "wiki_article": "Lego The Incredibles",
+    "continuity": "incredibles-lego",
+    "studio_or_developer": "TT Fusion",
+    "publisher": "Warner Bros. Interactive Entertainment",
+    "platform": "PlayStation 4",
+    "platforms": [
+     "Nintendo Switch",
+     "PlayStation 4",
+     "Windows",
+     "Xbox One",
+     "macOS"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2018-06-15",
+      "release_quote": "'''Nintendo Switch, PlayStation 4, Windows, Xbox One'''{{Video game release|NA|15 June 2018|…",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Lego_The_Incredibles&oldid=1382730214",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "retells both films",
+       "confidence": "inferred",
+       "quote": "The game begins with the events of the second film, which the player must complete before gaining access to that of the first.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Lego_The_Incredibles&oldid=1382730214",
+       "precision": "relative",
+       "note": "Retelling of both films with deviations; no year."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-incredibles-2004",
+      "kind": "adapts",
+      "note": ""
+     },
+     {
+      "to": "incredibles-2",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "macOS version by Feral Interactive.",
+    "revid": 1382730214,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Lego_The_Incredibles&oldid=1382730214"
+   }
+  ]
+ },
+ "_ranks": {
+  "the-incredibles": [
+   "mr-incredible-and-pals:short",
+   "the-incredibles-2004:film",
+   "jack-jack-attack:short",
+   "incredibles-2:film",
+   "auntie-edna:short",
+   "incredibles-3:film",
+   "the-incredibles-video-game:game",
+   "the-incredibles-rise-of-the-underminer:game",
+   "lego-the-incredibles:game"
+  ]
+ },
+ "_meta": {
+  "the-incredibles": {
+   "name": "The Incredibles",
+   "short_name": "Incredibles",
+   "description": "Pixar's superhero family in a retro-futuristic 1960s: the films, the home-video shorts and the video games.",
+   "category": "Superheroes",
+   "accent": [
+    "#D7262E",
+    "#F2A900"
+   ],
+   "default_continuity": "incredibles-films",
+   "why_continuities": "The films and the shorts that show off-screen moments from them (Jack-Jack Attack, Auntie Edna) and the in-universe cartoon Mr. Incredible and Pals form one continuity; the franchise article gives their \"Chronological order\": \"Mr. Incredible and Pals (2005) # The Incredibles (2004) # Jack-Jack Attack (2005) # Incredibles 2 (2018) # Auntie Edna (2018)\". The THQ games are separate: Rise of the Underminer \"serves as an alternative sequel to the first game and film\" and \"Following the release of Incredibles 2 (2018), the events of this video game became non-canon.\" Lego The Incredibles retells both films \"with numerous humorous deviations\", so it is its own continuity. Years: Wikipedia only says \"a retro-futuristic version of the 1960s\"; the Pixar Wiki gives 1962 from an on-screen newspaper (first film) and notes a 1963 conflict for Incredibles 2. Not included: the Pixar Popcorn shorts (Chore Day, Cookie Num Num, 2021), Pizza Night (Lego Pixar: Bricktoons, 2024), When Danger Calls (PC minigames), Disney Infinity/Kinect Rush crossovers."
+  }
+ }
+}

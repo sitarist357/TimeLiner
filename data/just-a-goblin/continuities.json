@@ -1,0 +1,66 @@
+[
+  {
+    "id": "just-a-goblin",
+    "universe": "just-a-goblin",
+    "name": "Just a Goblin",
+    "short_name": "Just a Goblin",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The main WEBTOON Original series following the goblin inventor Nog. Wikipedia: \"Just a Goblin is an ongoing action fantasy Webtoon Original series written by Brandon Chen and JKSManga, and illustrated by Inuupen.\"",
+    "source_urls": [
+      "https://justagoblin.fandom.com/wiki/Just_a_Goblin?oldid=3037"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "blood-system",
+    "universe": "just-a-goblin",
+    "name": "Blood System",
+    "short_name": "Blood System",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Spin-off set in the same world as Just a Goblin, at an unknown point in its timeline. Wikipedia: \"Blood System is an ongoing action fantasy Webtoon Original spin-off series … set in the same world as Just a Goblin. Although the story of Blood System takes place in the same world as Just a Goblin, where in the timeline is currently not known.\"",
+    "source_urls": [
+      "https://justagoblin.fandom.com/wiki/Blood_System?oldid=2987"
+    ],
+    "notes": ""
+  }
+]

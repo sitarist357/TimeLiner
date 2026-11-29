@@ -1,0 +1,403 @@
+{
+ "the-fable": {
+  "continuities": [
+   {
+    "id": "fable-manga",
+    "name": "The Fable (manga)",
+    "description": "Katsuhisa Minami's manga in three series: The Fable (2014-2019), The Second Contact (2021-2023) and The Third Secret (2025-).",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Wikipedia] A sequel series, titled The Fable: The Second Contact, ran in Weekly Young Magazine from July 2021 to July 2023. A third series, titled The Fable: The Third Secret, began serialization in March 2025.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+    ]
+   },
+   {
+    "id": "fable-zafaburu",
+    "name": "The Fable (hiragana spin-off)",
+    "description": "The hiragana-titled spin-off published on Comic Days (2018-2019).",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Wikipedia] A spin-off, also titled The Fable, but written in hiragana (ざ・ふぁぶる) instead of katakana, was published on Comic Days online platform from March 6, 2018, to February 26, 2019.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+    ]
+   },
+   {
+    "id": "fable-films",
+    "name": "The Fable (live-action films)",
+    "description": "The two Kan Eguchi films starring Junichi Okada (2019, 2021).",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Wikipedia] A live-action film adaptation directed by Kan Eguchi premiered in Japan on June 21, 2019. … A sequel film, titled The Fable: The Killer Who Doesn't Kill … premiered on June 18 of that same year.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+     "https://en.wikipedia.org/w/index.php?title=The_Fable:_The_Killer_Who_Doesn%27t_Kill&oldid=1376812506"
+    ]
+   },
+   {
+    "id": "fable-anime",
+    "name": "The Fable (anime)",
+    "description": "The Tezuka Productions TV anime (2024-).",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Wikipedia] An anime television series adaptation produced by Tezuka Productions aired from April to September 2024. A second season is set to premiere in January 2027.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "the-fable-manga",
+    "title": "The Fable",
+    "type": "comic",
+    "wiki_article": "The Fable",
+    "continuity": "fable-manga",
+    "studio_or_developer": "Katsuhisa Minami",
+    "publisher": "Kodansha",
+    "platform": "print-magazine-serial",
+    "platforms": [
+     "Weekly Young Magazine"
+    ],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (240 chapters, 22 volumes)",
+      "release_date": "2014-11-01",
+      "release_end": "2019-11-18",
+      "release_quote": "Written and illustrated by Katsuhisa Minami, The Fable was serialized in Kodansha's seinen manga magazine Weekly Young Magazine from November 1, 2014, to November 18, 2019.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Akira's year in Osaka",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "No source gives an in-world year; the story is set in contemporary Osaka. Plot: \"his boss orders him to … lead the life of an ordinary citizen … He is also banned from killing anyone for an entire year.\""
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1388264149,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+   },
+   {
+    "id": "the-fable-the-second-contact",
+    "title": "The Fable: The Second Contact",
+    "type": "comic",
+    "wiki_article": "The Fable",
+    "continuity": "fable-manga",
+    "studio_or_developer": "Katsuhisa Minami",
+    "publisher": "Kodansha",
+    "platform": "print-magazine-serial",
+    "platforms": [
+     "Weekly Young Magazine"
+    ],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (86 chapters, 9 volumes)",
+      "release_date": "2021-07-19",
+      "release_end": "2023-07-10",
+      "release_quote": "A sequel, titled The Fable: The Second Contact, ran in Weekly Young Magazine from July 19, 2021, to July 10, 2023.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after The Fable",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "No source gives an in-world year; the story is set in contemporary Osaka. Ordered after part 1 because it is \"A sequel\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-fable-manga",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Chapter numbering restarts at 1.",
+    "revid": 1388264149,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+   },
+   {
+    "id": "the-fable-the-third-secret",
+    "title": "The Fable: The Third Secret",
+    "type": "comic",
+    "wiki_article": "The Fable",
+    "continuity": "fable-manga",
+    "studio_or_developer": "Katsuhisa Minami",
+    "publisher": "Kodansha",
+    "platform": "print-magazine-serial",
+    "platforms": [
+     "Weekly Young Magazine"
+    ],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (ongoing)",
+      "release_date": "2025-03-17",
+      "release_quote": "A third series, titled The Fable: The Third Secret, began serialization in Weekly Young Magazine on March 17, 2025.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after The Second Contact",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "No source gives an in-world year; the story is set in contemporary Osaka. Ordered after The Second Contact as the third series."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-fable-the-second-contact",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Ongoing: 6 volumes (chapters 1-57) to November 6, 2026, plus chapters 58-59 uncollected.",
+    "revid": 1388264149,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+   },
+   {
+    "id": "the-fable-zafaburu",
+    "title": "The Fable (ざ・ふぁぶる)",
+    "type": "comic",
+    "wiki_article": "The Fable",
+    "continuity": "fable-zafaburu",
+    "studio_or_developer": "Katsuhisa Minami",
+    "publisher": "Kodansha",
+    "platform": "comic-days",
+    "platforms": [
+     "Comic Days"
+    ],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Web manga (1 volume)",
+      "release_date": "2018-03-06",
+      "release_end": "2019-02-26",
+      "release_quote": "A spin-off, also titled The Fable, but written in hiragana (ざ・ふぁぶる) instead of katakana, was published on Comic Days online platform from March 6, 2018, to February 26, 2019. A collected tankōbon, which also includes other stories by Minami, was published on June 5, 2020.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "no placement",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "Spin-off; no source places it in the story."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-fable-manga",
+      "kind": "spinoff",
+      "note": ""
+     }
+    ],
+    "notes": "Kept as its own continuity: no source says how it relates to the main story.",
+    "revid": 1388264149,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+   },
+   {
+    "id": "the-fable-2019-film",
+    "title": "The Fable",
+    "type": "film",
+    "wiki_article": "The Fable",
+    "continuity": "fable-films",
+    "studio_or_developer": "Geek Pictures / Shochiku",
+    "publisher": null,
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2019-06-21",
+      "release_quote": "A live-action film adaptation directed by Kan Eguchi premiered in Japan on June 21, 2019. The film stars Junichi Okada as Fable.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Akira's year in Osaka",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "No source gives an in-world year; the story is set in contemporary Osaka."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-fable-manga",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "No article of its own (the film sequel article links \"The Fable (2019 film)\", which does not exist); dates from the franchise article.",
+    "revid": 1388264149,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+   },
+   {
+    "id": "the-fable-the-killer-who-doesnt-kill",
+    "title": "The Fable: The Killer Who Doesn't Kill",
+    "type": "film",
+    "wiki_article": "The Fable: The Killer Who Doesn't Kill",
+    "continuity": "fable-films",
+    "studio_or_developer": "Shogakukan / TV Asahi / Shochiku / Geek Pictures",
+    "publisher": null,
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2021-06-18",
+      "release_quote": "It was released theatrically in Japan on June 18, 2021, by Shochiku.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable:_The_Killer_Who_Doesn%27t_Kill&oldid=1376812506",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after the 2019 film",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable:_The_Killer_Who_Doesn%27t_Kill&oldid=1376812506",
+       "precision": "relative",
+       "note": "No source gives an in-world year; the story is set in contemporary Osaka. \"serving as the sequel to The Fable (2019)\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-fable-2019-film",
+      "kind": "sequel",
+      "note": ""
+     },
+     {
+      "to": "the-fable-manga",
+      "kind": "adapts",
+      "note": "Based on the second half of Katsuhisa Minami's manga series"
+     }
+    ],
+    "notes": "Release first set for February 5, 2021 and postponed for COVID-19. The article carries an \"AI-generated\" cleanup tag (July 2026); its release date matches the franchise article.",
+    "revid": 1376812506,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable:_The_Killer_Who_Doesn%27t_Kill&oldid=1376812506"
+   },
+   {
+    "id": "the-fable-anime",
+    "title": "The Fable",
+    "type": "animated-series",
+    "wiki_article": "The Fable",
+    "continuity": "fable-anime",
+    "studio_or_developer": "Tezuka Productions",
+    "publisher": null,
+    "platform": "nippon-tv",
+    "platforms": [
+     "nippon-tv",
+     "disney-plus",
+     "hulu"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 25,
+      "release_date": "2024-04-07",
+      "release_end": "2024-09-29",
+      "release_quote": "The series aired from April 7 to September 29, 2024, on Nippon TV and its affiliates. … | episodes = 25",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "note": "Nippon TV listed the premiere as April 6 at 24:55, i.e. April 7 at 00:55 JST.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Akira's year in Osaka",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "No source gives an in-world year; the story is set in contemporary Osaka."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "release_date": "2027-01-09",
+      "release_quote": "A second season of the anime series was announced on April 2, 2026. … The season is set to premiere on January 9, 2027.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 1",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149",
+       "precision": "relative",
+       "note": "Not yet aired; no setting stated."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-fable-manga",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Streams on Disney+ worldwide and Hulu in the US.",
+    "revid": 1388264149,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Fable&oldid=1388264149"
+   }
+  ]
+ },
+ "_ranks": {
+  "the-fable": [
+   "the-fable-manga:manga",
+   "the-fable-the-second-contact:manga",
+   "the-fable-the-third-secret:manga",
+   "the-fable-zafaburu:manga",
+   "the-fable-2019-film:film",
+   "the-fable-the-killer-who-doesnt-kill:film",
+   "the-fable-anime:s1",
+   "the-fable-anime:s2"
+  ]
+ },
+ "_meta": {
+  "the-fable": {
+   "name": "The Fable",
+   "short_name": "The Fable",
+   "description": "Katsuhisa Minami's manga about a legendary hitman ordered to live a year as an ordinary man in Osaka without killing anyone, its two sequel series, the live-action films and the anime.",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#1f1f1f",
+    "#c8a03c"
+   ],
+   "default_continuity": "fable-manga",
+   "why_continuities": "The three manga series are one continuity: \"A sequel series, titled The Fable: The Second Contact … A third series, titled The Fable: The Third Secret\". The live-action films (\"A live-action film adaptation … and a sequel premiered in June 2021\") and the anime (\"An anime television series adaptation\") are adaptations, each its own continuity. The hiragana spin-off is kept apart because no source says how it fits. No source gives an in-world year for any part, so every continuity is ordered-only."
+  }
+ }
+}

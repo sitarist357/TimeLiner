@@ -1,0 +1,312 @@
+{
+  "universe": "jujutsu-kaisen",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "cursed-child-arc",
+          "label": "Cursed Child Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "fearsome-womb-arc",
+          "label": "Fearsome Womb Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "vs-mahito-arc",
+          "label": "Vs. Mahito Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "kyoto-goodwill-event-arc",
+          "label": "Kyoto Goodwill Event Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "death-painting-arc",
+          "label": "Death Painting Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "gojos-past-arc",
+          "label": "Gojo's Past Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "shibuya-incident-arc",
+          "label": "Shibuya Incident Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "culling-game-arc",
+          "label": "Culling Game Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "shinjuku-showdown-arc",
+          "label": "Shinjuku Showdown Arc",
+          "order": 9,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "jjk-anime": [
+      "arc"
+    ],
+    "jjk-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "jujutsu-kaisen-tv-s1": [
+      {
+        "label": "Fearsome Womb Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "fearsome-womb-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Vs. Mahito Arc",
+        "range": {
+          "kind": "episode",
+          "from": 9,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "vs-mahito-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Kyoto Goodwill Event Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "kyoto-goodwill-event-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Death Painting Arc",
+        "range": {
+          "kind": "episode",
+          "from": 22,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "death-painting-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      }
+    ],
+    "jujutsu-kaisen-tv-s2": [
+      {
+        "label": "Gojo's Past Arc",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "gojos-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": "Called Hidden Inventory / Premature Death in the anime."
+      },
+      {
+        "label": "Shibuya Incident Arc",
+        "range": {
+          "kind": "episode",
+          "from": 30,
+          "to": 47
+        },
+        "groupings": {
+          "arc": "shibuya-incident-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Episode_30?oldid=77634",
+        "note": "Episode 30 is split on the wiki: \"Death Painting Arc (1st Half) / Shibuya Incident Arc (2nd Half)\" (it adapts chapter 64 and chapters 79-80). It is put here with Shibuya so the Death Painting segment does not jump across Gojo's Past."
+      }
+    ],
+    "jujutsu-kaisen-tv-s3": [
+      {
+        "label": "Culling Game Arc",
+        "range": {
+          "kind": "episode",
+          "from": 48,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "culling-game-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": "Season 3 (The Culling Game: Part 1). The arc continues in the announced fourth season."
+      }
+    ],
+    "jujutsu-kaisen-manga": [
+      {
+        "label": "Fearsome Womb Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "fearsome-womb-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Vs. Mahito Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 19,
+          "to": 31
+        },
+        "groupings": {
+          "arc": "vs-mahito-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Kyoto Goodwill Event Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 32,
+          "to": 54
+        },
+        "groupings": {
+          "arc": "kyoto-goodwill-event-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Death Painting Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 55,
+          "to": 64
+        },
+        "groupings": {
+          "arc": "death-painting-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Gojo's Past Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 65,
+          "to": 78
+        },
+        "groupings": {
+          "arc": "gojos-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": "The wiki lists chapter 79 under both Gojo's Past and Shibuya Incident; it is given to Shibuya (episode 30 adapts it as Shibuya)."
+      },
+      {
+        "label": "Shibuya Incident Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 79,
+          "to": 137
+        },
+        "groupings": {
+          "arc": "shibuya-incident-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Culling Game Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 138,
+          "to": 221
+        },
+        "groupings": {
+          "arc": "culling-game-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      },
+      {
+        "label": "Shinjuku Showdown Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 222,
+          "to": 271
+        },
+        "groupings": {
+          "arc": "shinjuku-showdown-arc"
+        },
+        "filler": false,
+        "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {
+    "jujutsu-kaisen-0-film": {
+      "arc": "cursed-child-arc"
+    },
+    "jujutsu-kaisen-0-manga": {
+      "arc": "cursed-child-arc"
+    }
+  },
+  "replace_unit_groupings": [
+    "arc"
+  ],
+  "not_found": {
+    "jujutsu-kaisen-modulo": "The Jujutsu Kaisen Wiki Story Arcs page (rev 82539) lists no arcs for Modulo, so it has no segments.",
+    "jujutsu-kaisen-0 chapters": "Jujutsu Kaisen 0 chapters are numbered 0-1 to 0-4 on the wiki (not integers), so the whole Jujutsu Kaisen 0 manga and film get unit_groupings arc = Cursed Child Arc instead of segments.",
+    "saga/part scheme": "The wiki has no grouping above arcs, so there is no parent scheme.",
+    "filler": "The wiki marks no Jujutsu Kaisen arc or episode as filler."
+  },
+  "summary": "Arc scheme only (9 arcs from the Jujutsu Kaisen Wiki Story Arcs page). Anime: 3 season units, episodes 1-59 fully covered (24 + 23 + 12, matching Wikipedia counts). Manga: chapters 1-271 fully covered. Judgement calls: episode 30 and chapter 79 are each listed under two arcs on the wiki and are given to Shibuya Incident; Gojo's Past Arc (anime name Hidden Inventory / Premature Death) keeps its wiki name. Jujutsu Kaisen 0 (film and manga) are tagged whole-unit as Cursed Child Arc. Modulo has no arcs on the wiki."
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "arcane-main",
+    "universe": "arcane",
+    "name": "Arcane",
+    "short_name": "Arcane",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Riot Games and Fortiche's animated Netflix series (2021–2024), set in Piltover and Zaun. Wikipedia: \"[Wikipedia] Set in Riot's League of Legends universe … [League of Legends Wiki] Arcane is a series of alternate universe skins in League of Legends that tells the story of Arcane.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091",
+      "https://leagueoflegends.fandom.com/wiki/Arcane_(Universe)?oldid=3748902",
+      "https://leagueoflegends.fandom.com/wiki/Canonical_inconsistencies?oldid=3749279"
+    ],
+    "notes": ""
+  }
+]

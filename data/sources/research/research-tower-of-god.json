@@ -1,0 +1,287 @@
+{
+ "tower-of-god": {
+  "continuities": [
+   {
+    "id": "tog-webtoon",
+    "name": "Tower of God (webtoon)",
+    "description": "S.I.U.'s Naver webtoon in three seasons (Parts I-III) and the 2025 spin-off webtoon Tower of God: Urek Mazino, which tells Urek's earlier climb.",
+    "calendar": {
+     "kind": "era",
+     "before_label": "BB",
+     "after_label": "AB",
+     "has_year_zero": true,
+     "label_position": "after",
+     "pad": 0,
+     "note": "Years counted from Bam's entry into the Tower (year 0). This reckoning is the Tower of God Wiki's own convention, not an in-story calendar: \"The reference timeline is 0, when Baam entered the Tower. The time before this will be notated with BB (before Baam) and after will be AB (after Baam).\" (Tower of God Wiki, Timeline). The offsets it uses come from the story."
+    },
+    "quote": "[series] Tower of God has been running weekly on Naver since 2010 and is currently comprised of three seasons, Part I, Part II and Part III. … Tower of God gained its first spin-off in 2025, after the conclusion of the third season. It tells the journey of Urek Mazino before and during his climb of the Tower.",
+    "source": [
+     "https://towerofgod.fandom.com/wiki/Tower_of_God_(series)?oldid=179445",
+     "https://towerofgod.fandom.com/wiki/Urek_Mazino_(spin-off)?oldid=182550",
+     "https://en.wikipedia.org/w/index.php?title=Tower_of_God&oldid=1378030268"
+    ]
+   },
+   {
+    "id": "tog-anime",
+    "name": "Tower of God (anime)",
+    "description": "The Crunchyroll co-produced TV anime: season 1 (Telecom Animation Film, 2020) adapting Part I, and season 2 (The Answer Studio, 2024) in two cours, Return of the Prince and Workshop Battle.",
+    "calendar": {
+     "kind": "era",
+     "before_label": "BB",
+     "after_label": "AB",
+     "has_year_zero": true,
+     "label_position": "after",
+     "pad": 0,
+     "note": "Years counted from Bam's entry into the Tower (year 0). This reckoning is the Tower of God Wiki's own convention, not an in-story calendar: \"The reference timeline is 0, when Baam entered the Tower. The time before this will be notated with BB (before Baam) and after will be AB (after Baam).\" (Tower of God Wiki, Timeline). The offsets it uses come from the story."
+    },
+    "quote": "Tower of God got adapted into an anime series that ran from April 1, 2020 to June 24, 2020. Its first season contains 13 episodes and adapted Tower of God: Part 1. The second season ran from July 7th, 2024 to December 29th, 2024 and contains 26 episodes, adapting Tower of God: Part 2 - The Prince of Zahard and Tower of God: Part 2 - The Workshop Battle.",
+    "source": [
+     "https://towerofgod.fandom.com/wiki/Tower_of_God_(series)?oldid=179445",
+     "https://en.wikipedia.org/w/index.php?title=List_of_Tower_of_God_episodes&oldid=1373944665"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "tower-of-god-webtoon",
+    "title": "Tower of God",
+    "type": "comic",
+    "wiki_article": "Tower of God",
+    "continuity": "tog-webtoon",
+    "studio_or_developer": "S.I.U.",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1 (Part I: The Irregular)",
+      "season": 1,
+      "episodes": 80,
+      "release_date": "2010-06-30",
+      "release_end": "2012-01-09",
+      "release_quote": "Part 1 of Tower of God began on June 30, 2010 and ended January 9, 2012 on Naver. It contains 80 chapters (including the preview and review), 78 of which are split into 11 Arcs and an epilogue.",
+      "release_source": [
+       "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
+       "https://towerofgod.fandom.com/wiki/Ch.00:_Preview?oldid=163596",
+       "https://towerofgod.fandom.com/wiki/Ch.79:_Part_1_Review?oldid=163177",
+       "https://en.wikipedia.org/w/index.php?title=Tower_of_God&oldid=1378030268"
+      ],
+      "note": "English Wikipedia agrees on the start: \"launched Tower of God in Naver's webtoon platform Naver Webtoon on June 30, 2010.\" Chapter count includes the preview (Ch.0) and the review (Ch.79).",
+      "in_universe": {
+       "year": 0,
+       "year_end": null,
+       "label": "Year 0 (Bam enters the Tower)",
+       "confidence": "disputed",
+       "quote": "0 AB | Baam enters the Tower. … | 1 month AB | Position Test ends.",
+       "source": "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150",
+       "precision": "year",
+       "note": "Tower of God Wiki Timeline places Season 1 at 0 AB to about 1 month AB. The AB count is a fan-wiki convention (see continuity calendar), so the number is marked disputed although the wiki states it outright."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2 (Part II: The Return of the Prince)",
+      "season": 2,
+      "episodes": 338,
+      "release_date": "2012-01-30",
+      "release_end": "2019-01-20",
+      "release_quote": "Vol.2 Ch.00 (Season 2 Prologue): |Release Date = January 30, 2012 … Vol.2 Ch.337: 44F - The Last Station: New Wave (2): |Release Date = January 20, 2019. Part 2: \"Its preview is the 80th chapter and the story is covered from the 81st chapter to the 417th chapter.\"",
+      "release_source": [
+       "https://towerofgod.fandom.com/wiki/Vol.2_Ch.00:_%E2%80%93_Volume_2_Prologue?oldid=177479",
+       "https://towerofgod.fandom.com/wiki/Vol.2_Ch.337:_44F_-_The_Last_Station:_New_Wave_(2)?oldid=178318",
+       "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_2_-_The_Return_of_the_Prince?oldid=182990"
+      ],
+      "note": "Season 2 = Vol.2 Ch.0-337 (338 chapters). The fan wiki splits it into four acts: The Prince of Zahard, The Workshop Battle, The Hell Train, The Last Station.",
+      "in_universe": {
+       "year": 5,
+       "year_end": 10,
+       "label": "5-10 AB (prologue 5 years after Part I; main story from 6 AB)",
+       "confidence": "disputed",
+       "quote": "[Part 2] While the preview chapter takes place 5 years after the end of Tower of God: Part 1, the main story begins 6 years afterwards. … [Timeline] 6 years AB … 8 years AB - 8 years 2 months AB … 9 years 2 months AB - 9 years 11 months AB … [Part 3] The main story is taking place 2 years later after the events at the Last Station",
+       "source": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_2_-_The_Return_of_the_Prince?oldid=182990",
+       "precision": "range",
+       "note": "Start: prologue 5 AB, main story 6 AB (Part 2 page; Timeline rows 6 AB, 8 AB, 9y2m-9y11m AB). End: Part 3 begins at 11 years 11 months AB, \"2 years later after the events at the Last Station\", so Season 2 ends about 9-10 AB (11y11m - 2y = 9y11m). The AB count is the fan wiki's convention, so marked disputed."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3 (Part III)",
+      "season": 3,
+      "episodes": 235,
+      "release_date": "2019-03-10",
+      "release_end": "2025-02-02",
+      "release_quote": "Part 3 of Tower of God began on March 10, 2019 and ended February 2, 2025 on Naver. It contains 235 chapters.",
+      "release_source": [
+       "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
+       "https://towerofgod.fandom.com/wiki/Vol.3_Ch.01:_52F_-_Deng_Deng_(0)?oldid=178317",
+       "https://towerofgod.fandom.com/wiki/Vol.3_Ch.235:_The_Growing_Rift_2?oldid=183571"
+      ],
+      "in_universe": {
+       "year": 11,
+       "year_end": 12,
+       "label": "11 years 11 months - 12 years 1 month AB",
+       "confidence": "disputed",
+       "quote": "[Timeline, Season 3] 11 years 11 months AB - 12 years 1 month AB | Shibisu's team wakes up Khun. … [Part 3] The main story is taking place 2 years later after the events at the Last Station",
+       "source": "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150",
+       "precision": "range",
+       "note": "Fan-wiki AB reckoning (see continuity calendar)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Korean title 신의 탑. Seasons are the platform's own split (\"Season 3 finale\" in the WEBTOON URL; Korean Wikipedia: \"화수 = 3부 214화\" is stale). English on LINE Webtoon from July 2014. Print volumes by Young Com (20 as of Jan 2026). As of Nov 2026 no Season 4 date is announced (the webtoon is on hiatus since the Season 3 finale).",
+    "revid": 1378030268,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Tower_of_God&oldid=1378030268"
+   },
+   {
+    "id": "tower-of-god-urek-mazino",
+    "title": "Tower of God: Urek Mazino",
+    "type": "comic",
+    "wiki_article": null,
+    "continuity": "tog-webtoon",
+    "studio_or_developer": "S.I.U.",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "series",
+      "label": "Webtoon",
+      "episodes": null,
+      "release_date": "2025-04-28",
+      "release_end": null,
+      "release_quote": "Tower of God: Urek Mazino began on April 28, 2025 and is still ongoing.",
+      "release_source": [
+       "https://towerofgod.fandom.com/wiki/Tower_of_God:_Urek_Mazino?oldid=182986",
+       "https://towerofgod.fandom.com/wiki/Urek_Mazino_(spin-off)?oldid=182550"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Before Part I (Urek's own climb)",
+       "confidence": "inferred",
+       "quote": "The story tells the journey of Urek Mazino before and during his climb of the Tower.",
+       "source": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Urek_Mazino?oldid=182986",
+       "precision": "relative",
+       "note": "A prequel: Urek is already a Ranker when Bam meets him in Season 2. No source gives how many years before Bam's entry it is set, so no year."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "tower-of-god-webtoon",
+      "kind": "spinoff",
+      "note": "first Tower of God spin-off, started after the Season 3 finale"
+     }
+    ],
+    "notes": "This is the user's \"Urek's Ascent\": a spin-off WEBTOON, not an anime. The official English WEBTOON title is \"Tower of God: Urek Mazino\" (webtoons.com title_no=8136, cited on the fan wiki); \"Urek's Ascent\" appears only as an alternate title on aggregator listings. SIU wrote in the Season 3 finale that \"he would like to make some changes to the production and art style and would use the spin-off for that.\" Released Mondays on Naver. No Wikipedia article.",
+    "revid": 182986,
+    "wiki_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Urek_Mazino?oldid=182986"
+   },
+   {
+    "id": "tower-of-god-anime",
+    "title": "Tower of God",
+    "type": "animated-series",
+    "wiki_article": "List of Tower of God episodes",
+    "continuity": "tog-anime",
+    "studio_or_developer": "Telecom Animation Film (S1) / The Answer Studio (S2)",
+    "publisher": "Crunchyroll",
+    "platform": "tokyo-mx",
+    "platforms": [
+     "tokyo-mx",
+     "crunchyroll"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 13,
+      "release_date": "2020-04-01",
+      "release_end": "2020-06-24",
+      "release_quote": "The series premiered on April 1, 2020, on South Korea's Naver Series On and television network Aniplus, and in Japan from April 2 to June 24, 2020, on Tokyo MX and other networks.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Tower_of_God_season_1&oldid=1373945327",
+       "https://en.wikipedia.org/w/index.php?title=List_of_Tower_of_God_episodes&oldid=1373944665"
+      ],
+      "in_universe": {
+       "year": 0,
+       "year_end": null,
+       "label": "Year 0 (Bam enters the Tower)",
+       "confidence": "disputed",
+       "quote": "[Timeline, Season 1] 0 AB … Episodes: 1. BALL 2. 3/400 …",
+       "source": "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150",
+       "precision": "year",
+       "note": "The Tower of God Wiki Timeline lists anime episodes 1-13 against 0 AB to about 1 month AB. AB is the wiki's own count (see continuity calendar)."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2 (Return of the Prince / Workshop Battle)",
+      "season": 2,
+      "episodes": 26,
+      "release_date": "2024-07-07",
+      "release_end": "2024-12-29",
+      "release_quote": "It premiered on July 7, 2024, and aired in two consecutive story arc cours on Tokyo MX and other networks. The first part, titled Tower of God: Return of the Prince aired from July 7, 2024 to September 29, 2024. The second part, titled Tower of God: Workshop Battle aired from October 6, 2024 to December 29, 2024.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=Tower_of_God_season_2&oldid=1373945362",
+       "https://en.wikipedia.org/w/index.php?title=List_of_Tower_of_God_episodes&oldid=1373944665"
+      ],
+      "note": "One season in two titled cours (13 + 13 episodes). Overall episode numbers 14-39 (Tower of God Wiki episode list).",
+      "in_universe": {
+       "year": 6,
+       "year_end": 8,
+       "label": "6-8 AB (six years after season 1)",
+       "confidence": "disputed",
+       "quote": "[Wikipedia] The second season is set six years after the events of the first, on the 20th floor … [Timeline] 6 years AB … 14. Last Chance … 8 years AB - 8 years 2 months AB … 21. Her Name is Emily",
+       "source": "https://en.wikipedia.org/w/index.php?title=Tower_of_God_season_2&oldid=1373945362",
+       "precision": "range",
+       "note": "Wikipedia states the six-year gap outright; the year numbers 6 and 8 use the fan wiki's AB count (Timeline: episodes 14-20 at 6 AB, Workshop Battle episodes from 21 at 8 AB)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "tower-of-god-webtoon",
+      "kind": "adapts",
+      "note": "season 1 adapts Part I; season 2 adapts Season 2 up to Vol.2 Ch.110"
+     }
+    ],
+    "notes": "Japanese title 神之塔 -Tower of God-. A Crunchyroll Original. No season 3 has been announced as of Nov 2026.",
+    "revid": 1373944665,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_Tower_of_God_episodes&oldid=1373944665"
+   }
+  ]
+ },
+ "_ranks": {
+  "tower-of-god": [
+   "tower-of-god-urek-mazino:series",
+   "tower-of-god-webtoon:s1",
+   "tower-of-god-webtoon:s2",
+   "tower-of-god-webtoon:s3",
+   "tower-of-god-anime:s1",
+   "tower-of-god-anime:s2"
+  ]
+ },
+ "_meta": {
+  "tower-of-god": {
+   "name": "Tower of God",
+   "short_name": "Tower of God",
+   "description": "S.I.U.'s Naver webtoon about Twenty-Fifth Bam climbing the Tower (three seasons, 2010-2025), its 2025 spin-off Tower of God: Urek Mazino, and the Crunchyroll anime (2020, 2024).",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#8B0000",
+    "#2F1487"
+   ],
+   "default_continuity": "tog-webtoon",
+   "why_continuities": "Webtoon and anime are separate continuities (screen adaptation of the comic). The spin-off shares the webtoon's continuity because the Tower of God Wiki calls it a spin-off that \"tells the journey of Urek Mazino before and during his climb of the Tower\" by the same author. The user's \"Urek's Ascent\" is this spin-off webtoon (official English title Tower of God: Urek Mazino), not an anime. In-universe years use the Tower of God Wiki's AB count (years after Bam entered the Tower); the offsets come from the story (Part 2 \"main story begins 6 years afterwards\"; Wikipedia: season 2 \"set six years after the events of the first\"), but the numbering is the wiki's, so those years are marked disputed."
+  }
+ }
+}

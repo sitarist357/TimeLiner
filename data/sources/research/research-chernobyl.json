@@ -1,0 +1,76 @@
+{
+ "chernobyl": {
+  "continuities": [
+   {
+    "id": "chernobyl-main",
+    "name": "Chernobyl (HBO miniseries)",
+    "description": "The 2019 HBO / Sky miniseries about the 1986 disaster and its aftermath.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "Chernobyl is a 2019 historical drama television miniseries that revolves around the Chernobyl disaster of 1986 and the cleanup efforts that followed.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Chernobyl_(miniseries)&oldid=1387198696"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "chernobyl-miniseries",
+    "title": "Chernobyl",
+    "type": "series",
+    "wiki_article": "Chernobyl (miniseries)",
+    "continuity": "chernobyl-main",
+    "studio_or_developer": "HBO / Sky UK / Sister Pictures / The Mighty Mint / Word Games",
+    "publisher": null,
+    "platform": "hbo",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Miniseries",
+      "release_date": "2019-05-06",
+      "release_quote": "| first_aired = {{Start date|2019|5|6}} | last_aired = {{End date|2019|6|3}} | num_episodes = 5 | network = HBO (US), Sky Atlantic (UK)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Chernobyl_(miniseries)&oldid=1387198696",
+      "season": 1,
+      "episodes": 5,
+      "release_end": "2019-06-03",
+      "in_universe": {
+       "year": 1986,
+       "year_end": 1987,
+       "label": "26 April 1986 – 1987 trial (frame: 26 April 1988)",
+       "confidence": "inferred",
+       "quote": "[Wikipedia, Chernobyl (miniseries)] At 1:23:45 am on April 26, 1986, Reactor No. 4 explodes at the Chernobyl Nuclear Power Plant … At the trial, Legasov explains how Bryukhanov, Fomin and Dyatlov's mismanagement of the safety test pushed the reactor to the brink of meltdown. [Wikipedia, Anatoly Dyatlov] The trial began on 6 July 1987 at the Palace of Culture in Chernobyl. [Wikipedia, 1:23:45] On April 26, 1988, Valery Legasov records tapes revealing the truth",
+       "source": "https://en.wikipedia.org/w/index.php?title=Chernobyl_(miniseries)&oldid=1387198696",
+       "precision": "range",
+       "note": "26 April 1986 is stated in the series article. No page about the series gives the trial's year; 1987 comes from the real trial date in the Dyatlov article (the series dramatizes that trial), so the end year is inferred. The framing scenes (Legasov's tapes and suicide) are stated as April 26, 1988 in the episode 1 article; not used for the range."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Created and written by Craig Mazin, directed by Johan Renck. One five-episode season; listed as season 1 so it fits the series model. UK broadcaster Sky Atlantic is not in the platforms registry, so only HBO is set.",
+    "revid": 1387198696,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Chernobyl_(miniseries)&oldid=1387198696"
+   }
+  ]
+ },
+ "_ranks": {
+  "chernobyl": [
+   "chernobyl-miniseries:s1"
+  ]
+ },
+ "_meta": {
+  "chernobyl": {
+   "name": "Chernobyl",
+   "short_name": "Chernobyl",
+   "description": "Craig Mazin's 2019 HBO and Sky miniseries on the April 1986 Chernobyl nuclear disaster, the cleanup and the trial that followed.",
+   "category": "TV drama & procedurals",
+   "accent": [
+    "#4B5D3A",
+    "#C9A227"
+   ],
+   "default_continuity": "chernobyl-main",
+   "why_continuities": "One continuity: a single five-episode miniseries with no sequels or spin-offs."
+  }
+ }
+}

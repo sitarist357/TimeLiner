@@ -1,0 +1,995 @@
+{
+  "universe": "bleach",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "agent-of-the-shinigami-arc",
+          "label": "Agent of the Shinigami arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "soul-society-the-sneak-entry-arc",
+          "label": "Soul Society: The Sneak Entry arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "soul-society-the-rescue-arc",
+          "label": "Soul Society: The Rescue arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "the-bount-arc",
+          "label": "The Bount arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "the-bount-assault-on-soul-society-arc",
+          "label": "The Bount: Assault on Soul Society arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "arrancar-the-arrival-arc",
+          "label": "Arrancar: The Arrival arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "arrancar-the-hueco-mundo-sneak-entry-arc",
+          "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "arrancar-the-fierce-fight-arc",
+          "label": "Arrancar: The Fierce Fight arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "the-new-captain-shusuke-amagai-arc",
+          "label": "The New Captain Shūsuke Amagai arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "arrancar-vs-shinigami-arc",
+          "label": "Arrancar vs. Shinigami arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "the-past-arc",
+          "label": "The Past arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "arrancar-decisive-battle-of-karakura-arc",
+          "label": "Arrancar: Decisive Battle of Karakura arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "zanpakuto-unknown-tales-arc",
+          "label": "Zanpakutō Unknown Tales arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "beast-swords-arc",
+          "label": "Beast Swords arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "arrancar-downfall-arc",
+          "label": "Arrancar: Downfall arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "gotei-13-invading-army-arc",
+          "label": "Gotei 13 Invading Army arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "the-lost-substitute-shinigami-arc",
+          "label": "The Lost Substitute Shinigami arc",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "thousand-year-blood-war-the-blood-warfare-arc",
+          "label": "Thousand-Year Blood War: The Blood Warfare arc",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "thousand-year-blood-war-the-separation-arc",
+          "label": "Thousand-Year Blood War: The Separation arc",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "thousand-year-blood-war-the-conflict-arc",
+          "label": "Thousand-Year Blood War: The Conflict arc",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "thousand-year-blood-war-the-calamity-arc",
+          "label": "Thousand-Year Blood War: The Calamity arc",
+          "order": 21,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "bleach-anime": [
+      "arc"
+    ],
+    "bleach-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "bleach-tv-s1": [
+      {
+        "label": "Agent of the Shinigami arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "agent-of-the-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tv-s2": [
+      {
+        "label": "Soul Society: The Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 21,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "soul-society-the-sneak-entry-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Soul Society: The Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 33,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "soul-society-the-sneak-entry-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episode 33 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Soul Society: The Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 34,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "soul-society-the-sneak-entry-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tv-s3": [
+      {
+        "label": "Soul Society: The Rescue arc",
+        "range": {
+          "kind": "episode",
+          "from": 42,
+          "to": 49
+        },
+        "groupings": {
+          "arc": "soul-society-the-rescue-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Soul Society: The Rescue arc",
+        "range": {
+          "kind": "episode",
+          "from": 50,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "soul-society-the-rescue-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episode 50 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Soul Society: The Rescue arc",
+        "range": {
+          "kind": "episode",
+          "from": 51,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "soul-society-the-rescue-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tv-s4": [
+      {
+        "label": "The Bount arc",
+        "range": {
+          "kind": "episode",
+          "from": 64,
+          "to": 91
+        },
+        "groupings": {
+          "arc": "the-bount-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Anime-only arc. Bleach Wiki Episodes intro: \"With the exception of the five arcs focusing on the Bount, New Captain Shūsuke Amagai, Zanpakutō Unknown Tales, Beast Swords and Gotei 13 Invading Army, each arc is an adaptation of the original Bleach manga\""
+      }
+    ],
+    "bleach-tv-s5": [
+      {
+        "label": "The Bount: Assault on Soul Society arc",
+        "range": {
+          "kind": "episode",
+          "from": 92,
+          "to": 109
+        },
+        "groupings": {
+          "arc": "the-bount-assault-on-soul-society-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Anime-only arc. Bleach Wiki Episodes intro: \"With the exception of the five arcs focusing on the Bount, New Captain Shūsuke Amagai, Zanpakutō Unknown Tales, Beast Swords and Gotei 13 Invading Army, each arc is an adaptation of the original Bleach manga\""
+      }
+    ],
+    "bleach-tv-s6": [
+      {
+        "label": "Arrancar: The Arrival arc",
+        "range": {
+          "kind": "episode",
+          "from": 110,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "arrancar-the-arrival-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: The Arrival arc",
+        "range": {
+          "kind": "episode",
+          "from": 128,
+          "to": 131
+        },
+        "groupings": {
+          "arc": "arrancar-the-arrival-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 128–131 as \"Filler\" (\"entirely original to the anime\")."
+      }
+    ],
+    "bleach-tv-s7": [
+      {
+        "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 132,
+          "to": 137
+        },
+        "groupings": {
+          "arc": "arrancar-the-hueco-mundo-sneak-entry-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 132–137 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 138,
+          "to": 146
+        },
+        "groupings": {
+          "arc": "arrancar-the-hueco-mundo-sneak-entry-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 147,
+          "to": 149
+        },
+        "groupings": {
+          "arc": "arrancar-the-hueco-mundo-sneak-entry-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 147–149 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+        "range": {
+          "kind": "episode",
+          "from": 150,
+          "to": 151
+        },
+        "groupings": {
+          "arc": "arrancar-the-hueco-mundo-sneak-entry-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tv-s8": [
+      {
+        "label": "Arrancar: The Fierce Fight arc",
+        "range": {
+          "kind": "episode",
+          "from": 152,
+          "to": 167
+        },
+        "groupings": {
+          "arc": "arrancar-the-fierce-fight-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tv-s9": [
+      {
+        "label": "The New Captain Shūsuke Amagai arc",
+        "range": {
+          "kind": "episode",
+          "from": 168,
+          "to": 189
+        },
+        "groupings": {
+          "arc": "the-new-captain-shusuke-amagai-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Anime-only arc. Bleach Wiki Episodes intro: \"With the exception of the five arcs focusing on the Bount, New Captain Shūsuke Amagai, Zanpakutō Unknown Tales, Beast Swords and Gotei 13 Invading Army, each arc is an adaptation of the original Bleach manga\""
+      }
+    ],
+    "bleach-tv-s10": [
+      {
+        "label": "Arrancar vs. Shinigami arc",
+        "range": {
+          "kind": "episode",
+          "from": 190,
+          "to": 203
+        },
+        "groupings": {
+          "arc": "arrancar-vs-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar vs. Shinigami arc",
+        "range": {
+          "kind": "episode",
+          "from": 204,
+          "to": 205
+        },
+        "groupings": {
+          "arc": "arrancar-vs-shinigami-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 204–205 as \"Filler\" (\"entirely original to the anime\")."
+      }
+    ],
+    "bleach-tv-s11": [
+      {
+        "label": "The Past arc",
+        "range": {
+          "kind": "episode",
+          "from": 206,
+          "to": 212
+        },
+        "groupings": {
+          "arc": "the-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tv-s12": [
+      {
+        "label": "Arrancar: Decisive Battle of Karakura arc",
+        "range": {
+          "kind": "episode",
+          "from": 213,
+          "to": 214
+        },
+        "groupings": {
+          "arc": "arrancar-decisive-battle-of-karakura-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 213–214 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: Decisive Battle of Karakura arc",
+        "range": {
+          "kind": "episode",
+          "from": 215,
+          "to": 227
+        },
+        "groupings": {
+          "arc": "arrancar-decisive-battle-of-karakura-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: Decisive Battle of Karakura arc",
+        "range": {
+          "kind": "episode",
+          "from": 228,
+          "to": 229
+        },
+        "groupings": {
+          "arc": "arrancar-decisive-battle-of-karakura-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 228–229 as \"Filler\" (\"entirely original to the anime\")."
+      }
+    ],
+    "bleach-tv-s13": [
+      {
+        "label": "Zanpakutō Unknown Tales arc",
+        "range": {
+          "kind": "episode",
+          "from": 230,
+          "to": 255
+        },
+        "groupings": {
+          "arc": "zanpakuto-unknown-tales-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Anime-only arc. Bleach Wiki Episodes intro: \"With the exception of the five arcs focusing on the Bount, New Captain Shūsuke Amagai, Zanpakutō Unknown Tales, Beast Swords and Gotei 13 Invading Army, each arc is an adaptation of the original Bleach manga\""
+      },
+      {
+        "label": "Beast Swords arc",
+        "range": {
+          "kind": "episode",
+          "from": 256,
+          "to": 265
+        },
+        "groupings": {
+          "arc": "beast-swords-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Anime-only arc. Bleach Wiki Episodes intro: \"With the exception of the five arcs focusing on the Bount, New Captain Shūsuke Amagai, Zanpakutō Unknown Tales, Beast Swords and Gotei 13 Invading Army, each arc is an adaptation of the original Bleach manga\""
+      }
+    ],
+    "bleach-tv-s14": [
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 266,
+          "to": 266
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episode 266 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 267,
+          "to": 286
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 287,
+          "to": 287
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episode 287 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 288,
+          "to": 297
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 298,
+          "to": 299
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 298–299 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 300,
+          "to": 302
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 303,
+          "to": 305
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 303–305 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 306,
+          "to": 310
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "episode",
+          "from": 311,
+          "to": 316
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episodes 311–316 as \"Filler\" (\"entirely original to the anime\")."
+      }
+    ],
+    "bleach-tv-s15": [
+      {
+        "label": "Gotei 13 Invading Army arc",
+        "range": {
+          "kind": "episode",
+          "from": 317,
+          "to": 342
+        },
+        "groupings": {
+          "arc": "gotei-13-invading-army-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Anime-only arc. Bleach Wiki Episodes intro: \"With the exception of the five arcs focusing on the Bount, New Captain Shūsuke Amagai, Zanpakutō Unknown Tales, Beast Swords and Gotei 13 Invading Army, each arc is an adaptation of the original Bleach manga\""
+      }
+    ],
+    "bleach-tv-s16": [
+      {
+        "label": "The Lost Substitute Shinigami arc",
+        "range": {
+          "kind": "episode",
+          "from": 343,
+          "to": 354
+        },
+        "groupings": {
+          "arc": "the-lost-substitute-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      },
+      {
+        "label": "The Lost Substitute Shinigami arc",
+        "range": {
+          "kind": "episode",
+          "from": 355,
+          "to": 355
+        },
+        "groupings": {
+          "arc": "the-lost-substitute-shinigami-arc"
+        },
+        "filler": true,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes table marks episode 355 as \"Filler\" (\"entirely original to the anime\")."
+      },
+      {
+        "label": "The Lost Substitute Shinigami arc",
+        "range": {
+          "kind": "episode",
+          "from": 356,
+          "to": 366
+        },
+        "groupings": {
+          "arc": "the-lost-substitute-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": ""
+      }
+    ],
+    "bleach-tybw-s1": [
+      {
+        "label": "Thousand-Year Blood War: The Blood Warfare arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-blood-warfare-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki numbers these episodes 367–379 (continuing the 2004 series); here they are numbered within Thousand-Year Blood War."
+      }
+    ],
+    "bleach-tybw-s2": [
+      {
+        "label": "Thousand-Year Blood War: The Separation arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-separation-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki numbers these episodes 380–392 (continuing the 2004 series); here they are numbered within Thousand-Year Blood War."
+      }
+    ],
+    "bleach-tybw-s3": [
+      {
+        "label": "Thousand-Year Blood War: The Conflict arc",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 40
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-conflict-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki numbers these episodes 393–406 (continuing the 2004 series); here they are numbered within Thousand-Year Blood War."
+      }
+    ],
+    "bleach-tybw-s4": [
+      {
+        "label": "Thousand-Year Blood War: The Calamity arc",
+        "range": {
+          "kind": "episode",
+          "from": 41,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-calamity-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki numbers these episodes 407–416 (continuing the 2004 series); here they are numbered within Thousand-Year Blood War."
+      }
+    ],
+    "bleach-manga": [
+      {
+        "label": "Agent of the Shinigami arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "agent-of-the-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"Also known by its English adaptation title, \"The Substitute\" arc, the first Bleach story arc is twenty episodes in length and covers manga chapters 1 through 70.\""
+      },
+      {
+        "label": "Soul Society: The Sneak Entry arc",
+        "range": {
+          "kind": "chapter",
+          "from": 71,
+          "to": 117
+        },
+        "groupings": {
+          "arc": "soul-society-the-sneak-entry-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"This story arc is twenty-one episodes long and covers chapters 71 through 117.\""
+      },
+      {
+        "label": "Soul Society: The Rescue arc",
+        "range": {
+          "kind": "chapter",
+          "from": 118,
+          "to": 183
+        },
+        "groupings": {
+          "arc": "soul-society-the-rescue-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The third Bleach story arc is presented in a series of twenty-two episodes and covers chapters 118 through 183.\""
+      },
+      {
+        "label": "Arrancar: The Arrival arc",
+        "range": {
+          "kind": "chapter",
+          "from": 184,
+          "to": 229
+        },
+        "groupings": {
+          "arc": "arrancar-the-arrival-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"This 22 episode arc returns mostly to the plot of the manga, covering chapters 183 through 229.\" Chapter 183 is also given as the last chapter of the previous arc; it stays there so segments do not overlap, and this arc starts at 184."
+      },
+      {
+        "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+        "range": {
+          "kind": "chapter",
+          "from": 230,
+          "to": 251
+        },
+        "groupings": {
+          "arc": "arrancar-the-hueco-mundo-sneak-entry-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The twenty episodes featured in the season cover chapters 229 through 251 of the manga series.\" Chapter 229 is also given as the last chapter of the previous arc; it stays there so segments do not overlap, and this arc starts at 230."
+      },
+      {
+        "label": "Arrancar: The Fierce Fight arc",
+        "range": {
+          "kind": "chapter",
+          "from": 252,
+          "to": 286
+        },
+        "groupings": {
+          "arc": "arrancar-the-fierce-fight-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"This story arc is sixteen episodes long and covers manga chapters 252 through 286.\""
+      },
+      {
+        "label": "Arrancar vs. Shinigami arc",
+        "range": {
+          "kind": "chapter",
+          "from": 287,
+          "to": 315
+        },
+        "groupings": {
+          "arc": "arrancar-vs-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"Part 2 of the Hueco Mundo arc is the tenth season of the Bleach anime series, covering chapters 286 through 315.\" Chapter 286 is also given as the last chapter of the previous arc; it stays there so segments do not overlap, and this arc starts at 287."
+      },
+      {
+        "label": "The Past arc",
+        "range": {
+          "kind": "chapter",
+          "from": -108,
+          "to": -97
+        },
+        "groupings": {
+          "arc": "the-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The episodes of the eleventh season of the Bleach anime series cover chapters -108 through -97.\" Negative chapter numbers (\"Turn Back the Pendulum\"), published in volumes 36–37 between chapters 315 and 316; placed here in publication order."
+      },
+      {
+        "label": "Arrancar: Decisive Battle of Karakura arc",
+        "range": {
+          "kind": "chapter",
+          "from": 316,
+          "to": 340
+        },
+        "groupings": {
+          "arc": "arrancar-decisive-battle-of-karakura-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The 17-episode season covers chapters 316 through 340 of the manga.\""
+      },
+      {
+        "label": "Arrancar: Downfall arc",
+        "range": {
+          "kind": "chapter",
+          "from": 341,
+          "to": 423
+        },
+        "groupings": {
+          "arc": "arrancar-downfall-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The fourteenth season of the Bleach, this arc covers manga chapters 340 to 423.\" Chapter 340 is also given as the last chapter of the previous arc; it stays there so segments do not overlap, and this arc starts at 341."
+      },
+      {
+        "label": "The Lost Substitute Shinigami arc",
+        "range": {
+          "kind": "chapter",
+          "from": 424,
+          "to": 479
+        },
+        "groupings": {
+          "arc": "the-lost-substitute-shinigami-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The sixteenth season of the ''Bleach'' anime covers manga chapters 424 to 479.\""
+      },
+      {
+        "label": "Thousand-Year Blood War: The Blood Warfare arc",
+        "range": {
+          "kind": "chapter",
+          "from": 480,
+          "to": 542
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-blood-warfare-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes says TYBW covers \"the final arc of the manga from chapters 480 to 686\" and \"The Separation covers from chapters 543 to 609\", so The Blood Warfare is 480–542 (inferred)."
+      },
+      {
+        "label": "Thousand-Year Blood War: The Separation arc",
+        "range": {
+          "kind": "chapter",
+          "from": 543,
+          "to": 609
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-separation-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The Separation covers from chapters 543 to 609.\""
+      },
+      {
+        "label": "Thousand-Year Blood War: The Conflict arc",
+        "range": {
+          "kind": "chapter",
+          "from": 610,
+          "to": 661
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-conflict-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The Conflict covers from chapters 610 to 661.\""
+      },
+      {
+        "label": "Thousand-Year Blood War: The Calamity arc",
+        "range": {
+          "kind": "chapter",
+          "from": 662,
+          "to": 686
+        },
+        "groupings": {
+          "arc": "thousand-year-blood-war-the-calamity-arc"
+        },
+        "filler": false,
+        "source_url": "https://bleach.fandom.com/wiki/Episodes?oldid=618080",
+        "note": "Bleach Wiki Episodes: \"The Calamity covers from chapters 661 to 686.\" Chapter 661 is also given as the last chapter of the previous arc; it stays there so segments do not overlap, and this arc starts at 662."
+      }
+    ]
+  },
+  "not_found": {
+    "parent scheme": "The Bleach Wiki has no saga/part level above these arcs (its Template:Story navbox lists 'Manga Arcs' such as Ryoka Invasion and Arrancar Invasion, but these overlap and run concurrently, e.g. Invasion of Hueco Mundo and White Invasion, so they cannot nest the anime arcs). Only the 'arc' scheme is given.",
+    "manga arc names": "The manga segments reuse the arc names of the Bleach Wiki Episodes page, which states the chapters each arc covers; the wiki has no separate per-chapter manga arc list.",
+    "special chapters": "Side chapters 88.5, 0.8, -17, -12.5, 0 (two), -16, 520.5 and the unnumbered 'Bleach on the Beach' are not in any arc range.",
+    "Jump Festa specials": "Memories in the Rain and The Sealed Sword Frenzy are not units, so they have no segments."
+  },
+  "summary": "One 'arc' scheme with the 21 arcs of the Bleach Wiki Episodes page (episodes 1–416); the six anime-only arcs are filler, and episodes the wiki's table marks 'Filler' inside canon arcs are their own filler segments. TYBW segments are numbered 1–50 within that title (the wiki's 367–416). Manga segments use the chapter ranges the same page gives per arc; where two arcs share a boundary chapter (183, 229, 286, 340, 661) it stays with the earlier arc, The Blood Warfare (480–542) is derived from the TYBW and Separation ranges, and The Past arc (chapters -108 to -97) sits between 315 and 316 in publication order. Expansion episodes are not marked filler."
+}

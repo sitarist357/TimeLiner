@@ -1,0 +1,639 @@
+{
+ "hitman": {
+  "continuities": [
+   {
+    "id": "hitman-games",
+    "name": "Hitman (games, novels and comic)",
+    "description": "Agent 47's career in the IO Interactive games, from the 1999 escape to the World of Assassination trilogy, with the two novels and the Birth of the Hitman comic.",
+    "quote": "The series of games by developer Io-Interactive, as well as the books and comics, are taken into account. The two films are exempted from this timeline.",
+    "source": [
+     "https://hitman.fandom.com/wiki/Hitman_Timeline?oldid=180283"
+    ]
+   },
+   {
+    "id": "hitman-2007-film",
+    "name": "Hitman (2007 film)",
+    "description": "The 2007 Timothy Olyphant film, set apart from the games.",
+    "quote": "The film, titled Hitman, is set in a separate continuity from the game series, directed by Xavier Gens and starring Timothy Olyphant as Agent 47.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Hitman_%28franchise%29&oldid=1387316760"
+    ]
+   },
+   {
+    "id": "hitman-agent-47-film",
+    "name": "Hitman: Agent 47 (2015 film)",
+    "description": "The 2015 Rupert Friend film, a reboot of the 2007 film.",
+    "quote": "It is a reboot of the 2007 film Hitman",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Agent_47&oldid=1381668688"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "agent-47-birth-of-the-hitman",
+    "title": "Agent 47: Birth of the Hitman",
+    "type": "comic",
+    "wiki_article": "Hitman (franchise)",
+    "continuity": "hitman-games",
+    "studio_or_developer": "Dynamite Entertainment",
+    "publisher": "Dynamite Entertainment",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "series",
+      "label": "Miniseries (#1–6)",
+      "release_end": "2018-06",
+      "issues": 6,
+      "release_date": "2017-11",
+      "release_quote": "a six-issue comic book miniseries that ran from November 2017 to June 2018, and was later released as a graphic novel in 2019.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_%28franchise%29&oldid=1387316760",
+      "in_universe": {
+       "year": 1989,
+       "year_end": 1999,
+       "label": "1989–1999",
+       "confidence": "stated",
+       "quote": "The comic skips to 1994, and 47 is assigned to kill a target in London, England … One year later, 1999, Diana is on a coffee run",
+       "source": "https://hitman.fandom.com/wiki/Agent_47:_Birth_of_the_Hitman?oldid=160674",
+       "precision": "range",
+       "note": "Hitman Wiki. The start year is from the Hitman Wiki timeline, which puts the comic's opening events in 1989 (\"Diana Burnwood's parents are killed with a car bomb by #47 and #6 (Lucas Grey)\", https://hitman.fandom.com/wiki/Hitman_Timeline?oldid=180283). Not dated in Wikipedia."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-codename-47",
+      "kind": "references",
+      "note": "origin story leading into the first game"
+     }
+    ],
+    "notes": "Written by Christopher Sebela. Hitman Wiki gives November 1, 2017 for the first issue.",
+    "revid": 1387316760,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_%28franchise%29&oldid=1387316760"
+   },
+   {
+    "id": "hitman-codename-47",
+    "title": "Hitman: Codename 47",
+    "type": "video-game",
+    "wiki_article": "Hitman: Codename 47",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Eidos Interactive",
+    "platform": "Windows",
+    "platforms": [
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2000-11-19",
+      "release_quote": "{{Video game release|NA|19 November 2000|EU|1 December 2000}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Codename_47&oldid=1384072851",
+      "in_universe": {
+       "year": 1999,
+       "year_end": 2000,
+       "label": "1999–2000",
+       "confidence": "stated",
+       "quote": "A year later, 47 has joined the International Contract Agency (ICA) … Category:Video games set in 1999 … Category:Video games set in 2000",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Codename_47&oldid=1384072851",
+       "precision": "range",
+       "note": "The years come from the article's \"Video games set in …\" categories. The Hitman Wiki timeline agrees: 47 joins the Agency in 1999 and the contracts (Lee Hong, Ort-Meyer) fall in 2000."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1384072851,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Codename_47&oldid=1384072851"
+   },
+   {
+    "id": "hitman-2-silent-assassin",
+    "title": "Hitman 2: Silent Assassin",
+    "type": "video-game",
+    "wiki_article": "Hitman 2: Silent Assassin",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Eidos Interactive",
+    "platform": "PlayStation 2 / Windows / Xbox",
+    "platforms": [
+     "PlayStation 2",
+     "Windows",
+     "Xbox",
+     "GameCube",
+     "PlayStation 3",
+     "Xbox 360"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2002-10-01",
+      "release_quote": "{{Video game release|NA|1 October 2002|EU|4 October 2002|AU|18 October 2002}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_2%3A_Silent_Assassin&oldid=1359268065",
+      "in_universe": {
+       "year": 2002,
+       "year_end": 2003,
+       "label": "2002–2003",
+       "confidence": "inferred",
+       "quote": "Category:Video games set in 2002 … Category:Video games set in 2003",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman_2%3A_Silent_Assassin&oldid=1359268065",
+       "precision": "range",
+       "note": "The years come from the article's \"Video games set in …\" categories. The Hitman Wiki timeline puts the whole story in 2002 (\"Father Emilio Vittorio is kidnapped. Agent 47 comes out of retirement.\"). The only source is a Wikipedia category (\"Video games set in <year>\"), so this is inferred rather than stated."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-codename-47",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1359268065,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_2%3A_Silent_Assassin&oldid=1359268065"
+   },
+   {
+    "id": "hitman-enemy-within",
+    "title": "Hitman: Enemy Within",
+    "type": "novel",
+    "wiki_article": "Hitman (franchise)",
+    "continuity": "hitman-games",
+    "studio_or_developer": "William C. Dietz",
+    "publisher": "Del Rey Books",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2007-08-28",
+      "release_quote": "August 28<sup>th</sup>, 2007",
+      "release_source": "https://hitman.fandom.com/wiki/Hitman:_Enemy_Within?oldid=138377",
+      "in_universe": {
+       "year": 2003,
+       "year_end": null,
+       "label": "2003",
+       "confidence": "disputed",
+       "quote": "The assassination of Aristotle Thorakis.",
+       "source": "https://hitman.fandom.com/wiki/Hitman_Timeline?oldid=180283",
+       "precision": "year",
+       "note": "Hitman Wiki only: its timeline lists this event (Thorakis is the ICA traitor whose deal drives the novel's plot) under 2003. The novel page and Wikipedia give no year."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "First Hitman novel. Release date from the Hitman Wiki infobox.",
+    "revid": 1387316760,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_%28franchise%29&oldid=1387316760"
+   },
+   {
+    "id": "hitman-contracts",
+    "title": "Hitman: Contracts",
+    "type": "video-game",
+    "wiki_article": "Hitman: Contracts",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Eidos Interactive",
+    "platform": "PlayStation 2 / Windows / Xbox",
+    "platforms": [
+     "PlayStation 2",
+     "Windows",
+     "Xbox",
+     "PlayStation 3",
+     "Xbox 360"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2004-04-20",
+      "release_quote": "{{Video game release|NA|20 April 2004|EU|30 April 2004|AU|13 May 2004}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Contracts&oldid=1374655109",
+      "in_universe": {
+       "year": 2004,
+       "year_end": null,
+       "label": "2004 (flashbacks to 2000 and 2003)",
+       "confidence": "stated",
+       "quote": "On 17 March 2004, around two years after the events of Silent Assassin, Agent 47 is shot and critically wounded while carrying out a mission in Paris",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Contracts&oldid=1374655109",
+       "precision": "year",
+       "note": "Most missions are fever-dream flashbacks (remakes of Codename 47 levels). Hitman Wiki: \"Canonically Hitman: Contracts plot occurs within that of Hitman: Blood Money.\""
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-2-silent-assassin",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1374655109,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Contracts&oldid=1374655109"
+   },
+   {
+    "id": "hitman-blood-money",
+    "title": "Hitman: Blood Money",
+    "type": "video-game",
+    "wiki_article": "Hitman: Blood Money",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Eidos Interactive",
+    "platform": "PlayStation 2 / Xbox / Xbox 360 / Windows",
+    "platforms": [
+     "PlayStation 2",
+     "Xbox",
+     "Xbox 360",
+     "Windows",
+     "PlayStation 3"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2006-05-26",
+      "release_quote": "{{Video game release|EU|26 May 2006|NA|30 May 2006|AU|1 June 2006}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Blood_Money&oldid=1384072605",
+      "in_universe": {
+       "year": 2004,
+       "year_end": 2005,
+       "label": "2004–2005",
+       "confidence": "inferred",
+       "quote": "Category:Video games set in 2004 … Category:Video games set in 2005",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Blood_Money&oldid=1384072605",
+       "precision": "range",
+       "note": "The years come from the article's \"Video games set in …\" categories. Hitman Wiki (https://hitman.fandom.com/wiki/Hitman:_Blood_Money?oldid=177080): \"On February 29, 2004, 47 is sent by the Agency to assassinate Don Fernando Delgado\". Blood Money's 2004 contracts bracket Contracts (17 March 2004), so it is ranked after Contracts. The only source is a Wikipedia category (\"Video games set in <year>\"), so this is inferred rather than stated."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-contracts",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "The 2024 mobile/Switch version \"Blood Money – Reprisal\" is the same story (not a separate title).",
+    "revid": 1384072605,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Blood_Money&oldid=1384072605"
+   },
+   {
+    "id": "hitman-damnation",
+    "title": "Hitman: Damnation",
+    "type": "novel",
+    "wiki_article": "Hitman (franchise)",
+    "continuity": "hitman-games",
+    "studio_or_developer": "Raymond Benson",
+    "publisher": "Del Rey Books",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2012-10-30",
+      "release_quote": "The second novel in the Hitman book series, Hitman: Damnation, was written by Raymond Benson and was published on October 30, 2012.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_%28franchise%29&oldid=1387316760",
+      "in_universe": {
+       "year": 2011,
+       "year_end": 2012,
+       "label": "2011–2012",
+       "confidence": "stated",
+       "quote": "In September 2011, 47 is on assignment on Mt … On November 1, 2012, Wilkins is preparing to give a speech at the Washington Mall",
+       "source": "https://hitman.fandom.com/wiki/Hitman:_Damnation?oldid=168240",
+       "precision": "range",
+       "note": "Hitman Wiki plot summary (not in Wikipedia). Billed as \"THE OFFICIAL, ALL-ORIGINAL, ALL-OUT THRILLING PREQUEL TO THE MUCH-ANTICIPATED NEW GAME HITMAN: ABSOLUTION\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-absolution",
+      "kind": "references",
+      "note": "prequel"
+     }
+    ],
+    "notes": "",
+    "revid": 1387316760,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_%28franchise%29&oldid=1387316760"
+   },
+   {
+    "id": "hitman-absolution",
+    "title": "Hitman: Absolution",
+    "type": "video-game",
+    "wiki_article": "Hitman: Absolution",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Square Enix Europe",
+    "platform": "PlayStation 3 / Windows / Xbox 360",
+    "platforms": [
+     "PlayStation 3",
+     "Windows",
+     "Xbox 360",
+     "macOS",
+     "PlayStation 4",
+     "Xbox One",
+     "iOS",
+     "Android",
+     "Nintendo Switch",
+     "Nintendo Switch 2"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2012-11-20",
+      "release_quote": "'''PlayStation 3''', '''Windows''', '''Xbox 360'''|20 November 2012",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Absolution&oldid=1386314353",
+      "in_universe": {
+       "year": 2013,
+       "year_end": null,
+       "label": "2013",
+       "confidence": "inferred",
+       "quote": "Category:Video games set in 2013",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Absolution&oldid=1386314353",
+       "precision": "year",
+       "note": "The years come from the article's \"Video games set in …\" categories. The Hitman Wiki timeline also dates the story to 2013. The only source is a Wikipedia category (\"Video games set in <year>\"), so this is inferred rather than stated."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-blood-money",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1386314353,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Absolution&oldid=1386314353"
+   },
+   {
+    "id": "hitman-2016",
+    "title": "Hitman",
+    "type": "video-game",
+    "wiki_article": "Hitman (2016 video game)",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Square Enix",
+    "platform": "PlayStation 4 / Windows / Xbox One",
+    "platforms": [
+     "PlayStation 4",
+     "Windows",
+     "Xbox One",
+     "Linux",
+     "macOS"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_end": "2016-10-31",
+      "release_date": "2016-03-11",
+      "release_quote": "{{nobold|11 March 2016}} … Episode 6 | 31 October 2016",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_%282016_video_game%29&oldid=1386337846",
+      "in_universe": {
+       "year": 2019,
+       "year_end": null,
+       "label": "2019 (prologue 1999)",
+       "confidence": "stated",
+       "quote": "Twenty years later, 47 completes a series of contracts provided by Diana … Category:Video games set in 1999 … Category:Video games set in 2019",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman_%282016_video_game%29&oldid=1386337846",
+       "precision": "year",
+       "note": "Hitman Wiki (https://hitman.fandom.com/wiki/HITMAN_%282016%29?oldid=170672): \"The game's prologue takes place twenty years before the events of the game, in 1999.\" and \"the game starts in the year 2019\". Wikipedia calls the game \"a \"soft reboot\" and a \"reimagining\"\", but it continues the same characters (Diana, the ICA) and the Hitman Wiki keeps one timeline, so it stays in this continuity."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-absolution",
+      "kind": "sequel",
+      "note": "soft reboot, same characters"
+     }
+    ],
+    "notes": "Episodic: six episodes, 11 March to 31 October 2016. First part of the World of Assassination trilogy.",
+    "revid": 1386337846,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_%282016_video_game%29&oldid=1386337846"
+   },
+   {
+    "id": "hitman-2-2018",
+    "title": "Hitman 2",
+    "type": "video-game",
+    "wiki_article": "Hitman 2 (2018 video game)",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "Warner Bros. Interactive Entertainment",
+    "platform": "PlayStation 4 / Windows / Xbox One",
+    "platforms": [
+     "PlayStation 4",
+     "Windows",
+     "Xbox One",
+     "Stadia"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2018-11-13",
+      "release_quote": "'''PS4''', '''Win''', '''XONE'''<br>13 November 2018",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_2_%282018_video_game%29&oldid=1384328790",
+      "in_universe": {
+       "year": 2019,
+       "year_end": 2020,
+       "label": "2019–2020",
+       "confidence": "inferred",
+       "quote": "Category:Video games set in 2019 … Category:Video games set in 2020",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman_2_%282018_video_game%29&oldid=1384328790",
+       "precision": "range",
+       "note": "The years come from the article's \"Video games set in …\" categories. The only source is a Wikipedia category (\"Video games set in <year>\"), so this is inferred rather than stated."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-2016",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Second part of the World of Assassination trilogy.",
+    "revid": 1384328790,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_2_%282018_video_game%29&oldid=1384328790"
+   },
+   {
+    "id": "hitman-3",
+    "title": "Hitman 3",
+    "type": "video-game",
+    "wiki_article": "Hitman 3",
+    "continuity": "hitman-games",
+    "studio_or_developer": "IO Interactive",
+    "publisher": "IO Interactive",
+    "platform": "PlayStation 4 / PlayStation 5 / Windows / Xbox One / Xbox Series X/S / Switch / Stadia",
+    "platforms": [
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows",
+     "Xbox One",
+     "Xbox Series X/S",
+     "Nintendo Switch",
+     "Stadia"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2021-01-20",
+      "release_quote": "{{nobold|20 January 2021}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_3&oldid=1387482118",
+      "in_universe": {
+       "year": 2021,
+       "year_end": 2022,
+       "label": "2021 (epilogue 2022)",
+       "confidence": "stated",
+       "quote": "A year later, 47 reconnects with Diana and the pair return to their former roles as assassin and handler … Category:Video games set in 2021 … Category:Video games set in 2022",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman_3&oldid=1387482118",
+       "precision": "range",
+       "note": "The years come from the article's \"Video games set in …\" categories."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-2-2018",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Final part of the World of Assassination trilogy (renamed Hitman: World of Assassination in January 2023). The 2023 Freelancer mode is not a separate story title.",
+    "revid": 1387482118,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_3&oldid=1387482118"
+   },
+   {
+    "id": "hitman-2007",
+    "title": "Hitman",
+    "type": "film",
+    "wiki_article": "Hitman (2007 film)",
+    "continuity": "hitman-2007-film",
+    "studio_or_developer": "20th Century Fox",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2007-11-21",
+      "release_quote": "{{Film date|2007|11|21|United States",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman_%282007_film%29&oldid=1387068702",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Present day (no year given)",
+       "confidence": "inferred",
+       "quote": "In the present day, Interpol agent Mike Whittier arrives home and is met at gunpoint by Agent 47.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman_%282007_film%29&oldid=1387068702",
+       "precision": "relative",
+       "note": "The cited plot gives no in-universe year; the only unit in its continuity."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-codename-47",
+      "kind": "adapts",
+      "note": "loose adaptation of the games"
+     }
+    ],
+    "notes": "Directed by Xavier Gens, starring Timothy Olyphant.",
+    "revid": 1387068702,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman_%282007_film%29&oldid=1387068702"
+   },
+   {
+    "id": "hitman-agent-47",
+    "title": "Hitman: Agent 47",
+    "type": "film",
+    "wiki_article": "Hitman: Agent 47",
+    "continuity": "hitman-agent-47-film",
+    "studio_or_developer": "20th Century Fox",
+    "publisher": "20th Century Fox",
+    "platform": "theatrical",
+    "platforms": [
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "note": "US release August 21, 2015; it premiered in New York City on August 13, 2015.",
+      "release_date": "2015-08-21",
+      "release_quote": "{{Film date|2015|8|13|New York City|2015|08|21|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Agent_47&oldid=1381668688",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "No year given",
+       "confidence": "inferred",
+       "quote": "47 works as a hitman for the ICA (International Contracts Agency) and has spent the last few years tracking down Litvenko's daughter, Katia",
+       "source": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Agent_47&oldid=1381668688",
+       "precision": "relative",
+       "note": "The cited plot gives no in-universe year; the only unit in its continuity."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "hitman-2007",
+      "kind": "reboot-of",
+      "note": ""
+     }
+    ],
+    "notes": "Directed by Aleksander Bach, starring Rupert Friend.",
+    "revid": 1381668688,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Hitman%3A_Agent_47&oldid=1381668688"
+   }
+  ]
+ },
+ "_ranks": {
+  "hitman": [
+   "agent-47-birth-of-the-hitman:series",
+   "hitman-codename-47:game",
+   "hitman-2-silent-assassin:game",
+   "hitman-enemy-within:book",
+   "hitman-contracts:game",
+   "hitman-blood-money:game",
+   "hitman-damnation:book",
+   "hitman-absolution:game",
+   "hitman-2016:game",
+   "hitman-2-2018:game",
+   "hitman-3:game",
+   "hitman-2007:film",
+   "hitman-agent-47:film"
+  ]
+ },
+ "_meta": {
+  "hitman": {
+   "name": "Hitman",
+   "short_name": "Hitman",
+   "description": "IO Interactive's stealth-assassination series following Agent 47 from his 1999 escape to the World of Assassination trilogy, with tie-in novels and a comic, plus two separate films.",
+   "category": "Video games",
+   "accent": [
+    "#C8102E",
+    "#1A1A1A"
+   ],
+   "default_continuity": "hitman-games",
+   "why_continuities": "The games, novels and comic share one continuity: the Hitman Wiki timeline says \"The series of games by developer Io-Interactive, as well as the books and comics, are taken into account. The two films are exempted from this timeline.\" (https://hitman.fandom.com/wiki/Hitman_Timeline?oldid=180283). Hitman (2016) is called a \"soft reboot\" by Wikipedia but continues the same characters and the wiki keeps one timeline, so it is not split off. Each film is its own continuity: Wikipedia (franchise) says the 2007 film \"is set in a separate continuity from the game series\", and Hitman: Agent 47 \"is a reboot of the 2007 film\". Many game years come from Wikipedia's \"Video games set in <year>\" categories (quoted as such), and Contracts gives an exact date (17 March 2004). Left out: Hitman: Sniper (2015) and Hitman Sniper: The Shadows (2022), because neither Wikipedia article has a plot and the Hitman Wiki says \"the game doesn't give much indication of when it takes place\"; Hitman Go and Sniper Challenge (no story); the Freelancer mode, Blood Money – Reprisal and the Classic Trilogy Remastered (modes and re-releases); and the scrapped Hulu series."
+  }
+ }
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "chief-of-war-main",
+    "universe": "chief-of-war",
+    "name": "Chief of War",
+    "short_name": "Chief of War",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Apple TV+ series about Kaʻiana and the unification of the Hawaiian Islands. Wikipedia: \"Based on true events, the story begins at the end of the 18th century when the four major kingdoms of the Hawaiian Islands (Hawaiʻi, Maui, Oʻahu, and Kauaʻi) are in a state of war.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Chief_of_War&oldid=1387638896"
+    ],
+    "notes": ""
+  }
+]

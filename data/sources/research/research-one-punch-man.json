@@ -1,0 +1,386 @@
+{
+ "one-punch-man": {
+  "continuities": [
+   {
+    "id": "opm-webcomic",
+    "name": "One-Punch Man (ONE's webcomic)",
+    "description": "ONE's original self-published webcomic (2009–), the source the remake follows; it runs ahead of the remake and differs from it in many chapters.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Wikipedia] One-Punch Man is a Japanese manga series created by One, originally released as a webcomic in early 2009. … A digital manga remake, illustrated by Yusuke Murata, began publication on Shueisha's Tonari no Young Jump website in June 2012. [One-Punch Man Wiki, Story Arcs] Murata has stated … that ONE still does all of the storyboard and the editor work for chapters that were not in the original webcomic. For example: the extension of the Hero Hunt Arc and the inclusion of the Super Fight Arc.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451",
+     "https://onepunchman.fandom.com/wiki/Story_Arcs?oldid=245180"
+    ]
+   },
+   {
+    "id": "opm-manga",
+    "name": "One-Punch Man (Murata's manga remake)",
+    "description": "Yusuke Murata's redrawn and expanded remake, serialised on Tonari no Young Jump since June 2012.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "A digital manga remake, illustrated by Yusuke Murata, began publication on Shueisha's Tonari no Young Jump website in June 2012.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451",
+     "https://onepunchman.fandom.com/wiki/Story_Arcs?oldid=245180"
+    ]
+   },
+   {
+    "id": "opm-anime",
+    "name": "One-Punch Man (anime)",
+    "description": "The TV anime (Madhouse season 1, J.C.Staff seasons 2–3) with its OAD and OVAs.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "One-Punch Man is a Japanese anime television series based on the webcomic of the same name written by One and its subsequent manga remake illustrated by Yusuke Murata.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "opm-webcomic",
+    "title": "One-Punch Man (webcomic)",
+    "type": "comic",
+    "wiki_article": "One-Punch Man",
+    "continuity": "opm-webcomic",
+    "studio_or_developer": "One",
+    "publisher": "Self-published",
+    "platform": "web",
+    "platforms": [
+     "Nitosha.net"
+    ],
+    "units": [
+     {
+      "key": "comic",
+      "label": "Webcomic",
+      "release_date": "2009",
+      "release_precision": "year",
+      "release_quote": "[Wikipedia] originally released as a webcomic in early 2009 … The webcomic version of One-Punch Man was created and released by One in 2009. He self-published the series on the Japanese manga website Nitosha.net. As of July 2025, the webcomic has 155 chapters.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451",
+       "https://onepunchman.fandom.com/wiki/One-Punch_Man_(webcomic)/Release_Timeline?oldid=243916"
+      ],
+      "note": "Month conflict: Wikipedia says \"early 2009\"; the One-Punch Man Wiki release timeline (citing a 2012 ONE interview) lists chapter 1 as \"Jul ?? 2009\". Only the year is kept. Chapter count: Wikipedia 155 (as of July 2025), the wiki 160.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Story order only",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Ongoing; ONE took a two-year break after chapter 109 (January 2017 to April 2019) per Wikipedia.",
+    "revid": 1388343451,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451"
+   },
+   {
+    "id": "opm-manga",
+    "title": "One-Punch Man (manga)",
+    "type": "comic",
+    "wiki_article": "List of One-Punch Man chapters",
+    "continuity": "opm-manga",
+    "studio_or_developer": "Yusuke Murata (art), One (story)",
+    "publisher": "Shueisha",
+    "platform": "Tonari no Young Jump",
+    "platforms": [],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga",
+      "release_date": "2012-06-14",
+      "release_quote": "It has been published on Shueisha's Tonari no Young Jump website since June 14, 2012. … As of July 3, 2026, 37 volumes have been published.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451",
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Story order only",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "opm-webcomic",
+      "kind": "adapts",
+      "note": "Murata's remake redraws and expands ONE's webcomic."
+     }
+    ],
+    "notes": "Ongoing: 248 chapters as of November 2026 (Wikipedia), 37 volumes; volume 38 is dated December 4, 2026. Chapters after the print chapter 194 are numbered the way Wikipedia numbers them (the One-Punch Man Wiki numbers them as 'online' chapters 190 onward, five lower).",
+    "revid": 1385844789,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+   },
+   {
+    "id": "opm-anime",
+    "title": "One-Punch Man (TV series)",
+    "type": "animated-series",
+    "wiki_article": "List of One-Punch Man episodes",
+    "continuity": "opm-anime",
+    "studio_or_developer": "Madhouse (season 1), J.C.Staff (seasons 2–3)",
+    "publisher": null,
+    "platform": "tv-tokyo",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 12,
+      "release_date": "2015-10-05",
+      "release_end": "2015-12-21",
+      "release_quote": "The first season aired in Japan on TV Tokyo and other networks from October 5 to December 21, 2015",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505",
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man_season_1&oldid=1376949985"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Story order only",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 12,
+      "release_date": "2019-04-10",
+      "release_end": "2019-07-03",
+      "release_quote": "The season aired from April 10 to July 3, 2019, with a recap special covering the first season having aired a week before broadcast on April 3, 2019",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505",
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man_season_2&oldid=1373082914"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Story order only",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3 (first cours)",
+      "season": 3,
+      "episodes": 12,
+      "release_date": "2025-10-12",
+      "release_end": "2025-12-29",
+      "release_quote": "The season's first cours aired from October 12 to December 29, 2025, with a recap special covering the second season airing a week before broadcast on October 5.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man_season_3&oldid=1384446682",
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+      ],
+      "note": "The main One-Punch Man article says the season aired \"from October 12 to December 28, 2025\"; the season article's episode table explains that episode 36 was delayed to 1:00 a.m. JST, i.e. December 29. The season article's date is used. The second cours is a separate unit because its episode count is not known yet.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Story order only",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs."
+      }
+     },
+     {
+      "key": "s3-part-2",
+      "label": "Season 3 (second cours)",
+      "season": 3,
+      "episodes": null,
+      "release_date": "2027-01",
+      "release_precision": "month",
+      "release_quote": "A second cours was announced immediately following the conclusion of the first and is set to premiere in January 2027.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man_season_3&oldid=1384446682"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After season 3, first cours",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "opm-manga",
+      "kind": "adapts",
+      "note": "Based on the webcomic and its manga remake."
+     }
+    ],
+    "notes": "Season 1 by Madhouse; seasons 2–3 by J.C.Staff. Recap specials (April 3, 2019; October 5, 2025) are left out.",
+    "revid": 1379605505,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+   },
+   {
+    "id": "opm-road-to-hero",
+    "title": "One-Punch Man: Road to Hero",
+    "type": "special",
+    "wiki_article": "List of One-Punch Man episodes",
+    "continuity": "opm-anime",
+    "studio_or_developer": "Madhouse",
+    "publisher": null,
+    "platform": "home-media",
+    "platforms": [],
+    "units": [
+     {
+      "key": "special",
+      "label": "OAD",
+      "episodes": 1,
+      "release_date": "2015-12-04",
+      "release_quote": "An original animation DVD (OAD) was bundled and released with the special edition 10th manga volume on December 4, 2015.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505",
+       "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Flashback to before season 1",
+       "confidence": "inferred",
+       "quote": "A story about Saitama when he still had hair and his costume was a tracksuit. … Saitama finishing his story to Genos",
+       "source": "https://onepunchman.fandom.com/wiki/OVA_0?oldid=239127",
+       "precision": "relative",
+       "note": "One-Punch Man Wiki (OVA 0): the story is a flashback to Saitama's early hero career, told to Genos. No year. Ranked before season 1 because almost all of it is the flashback."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1379605505,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+   },
+   {
+    "id": "opm-season-1-ovas",
+    "title": "One-Punch Man season 1 OVAs",
+    "type": "special",
+    "wiki_article": "List of One-Punch Man episodes",
+    "continuity": "opm-anime",
+    "studio_or_developer": "Madhouse",
+    "publisher": null,
+    "platform": "home-media",
+    "platforms": [],
+    "units": [
+     {
+      "key": "special",
+      "label": "OVAs 1–6",
+      "episodes": 6,
+      "release_date": "2015-12-24",
+      "release_end": "2016-05-31",
+      "release_quote": "Additional original video animations (OVAs) are included in Blu-ray and DVD volumes of the series, which began releasing from December 24, 2015. (Episode table: OVA 1 December 24, 2015 … OVA 6 May 31, 2016.)",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Side stories during season 1",
+       "confidence": "inferred",
+       "quote": "A story about the time between Mosquito Girl's defeat and Genos showing up in Saitama's Apartment.",
+       "source": "https://onepunchman.fandom.com/wiki/OVA_1?oldid=239128",
+       "precision": "relative",
+       "note": "One-Punch Man Wiki (OVA 1) sets the first OVA during the season 1 story; the others are standalone side stories. Ranked after season 1, the season they were bundled with."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1379605505,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+   },
+   {
+    "id": "opm-season-2-ovas",
+    "title": "One-Punch Man season 2 OVAs",
+    "type": "special",
+    "wiki_article": "List of One-Punch Man episodes",
+    "continuity": "opm-anime",
+    "studio_or_developer": "J.C.Staff",
+    "publisher": null,
+    "platform": "home-media",
+    "platforms": [],
+    "units": [
+     {
+      "key": "special",
+      "label": "OVAs 1–6",
+      "episodes": 6,
+      "release_date": "2019-10-25",
+      "release_end": "2020-03-27",
+      "release_quote": "A 10-minute OVA was bundled with the second season's first Blu-ray & DVD volume on October 25, 2019. (Episode table: OVA 1 October 25, 2019 … OVA 6 March 27, 2020.)",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Side stories around season 2",
+       "confidence": "inferred",
+       "quote": null,
+       "source": null,
+       "precision": "relative",
+       "note": "Standalone comedy shorts bundled with the season 2 Blu-rays; no source places them more exactly. Ranked after season 2."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1379605505,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+   }
+  ]
+ },
+ "_ranks": {
+  "one-punch-man": [
+   "opm-webcomic:comic",
+   "opm-manga:manga",
+   "opm-road-to-hero:special",
+   "opm-anime:s1",
+   "opm-season-1-ovas:special",
+   "opm-anime:s2",
+   "opm-season-2-ovas:special",
+   "opm-anime:s3",
+   "opm-anime:s3-part-2"
+  ]
+ },
+ "_meta": {
+  "one-punch-man": {
+   "name": "One-Punch Man",
+   "short_name": "One-Punch Man",
+   "description": "ONE's superhero parody about Saitama, the hero who wins every fight with one punch: the original webcomic, Yusuke Murata's manga remake, and the anime with its OAD and OVAs.",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#F2C200",
+    "#C8102E"
+   ],
+   "default_continuity": "opm-manga",
+   "why_continuities": "Three continuities. ONE's webcomic and Murata's remake are kept apart because the remake adds and changes material: the One-Punch Man Wiki's Story Arcs table lists remake chapters with \"Webcomic Chapter: None\" (e.g. the whole Super Fight Arc) and quotes Murata that ONE storyboards \"chapters that were not in the original webcomic. For example: the extension of the Hero Hunt Arc and the inclusion of the Super Fight Arc.\" The anime is its own continuity (Wikipedia: \"based on the webcomic of the same name written by One and its subsequent manga remake\"); its OAD and OVAs sit in the anime continuity. No source gives a calendar year for any story, so all three continuities are ordered-only. The video games and the announced Sony live-action film (no date) are left out."
+  }
+ }
+}

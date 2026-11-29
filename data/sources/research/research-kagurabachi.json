@@ -1,0 +1,137 @@
+{
+ "kagurabachi": {
+  "continuities": [
+   {
+    "id": "kagurabachi-manga",
+    "name": "Kagurabachi (manga)",
+    "description": "Takeru Hokazono's ongoing manga in Weekly Shōnen Jump. No calendar years: ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "It has been serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump since September 2023",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945"
+    ]
+   },
+   {
+    "id": "kagurabachi-anime",
+    "name": "Kagurabachi (anime)",
+    "description": "The Cypic TV anime, set to premiere in April 2027. Ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "An anime television series adaptation produced by Cypic is set to premiere in April 2027.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "kagurabachi-manga",
+    "title": "Kagurabachi",
+    "type": "comic",
+    "wiki_article": "Kagurabachi",
+    "continuity": "kagurabachi-manga",
+    "studio_or_developer": "Shueisha",
+    "publisher": "Shueisha",
+    "platform": "print-magazine-serial",
+    "platforms": [
+     "Weekly Shōnen Jump"
+    ],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga",
+      "release_date": "2023-09-19",
+      "release_end": null,
+      "release_quote": "Written and illustrated by Takeru Hokazono, Kagurabachi began serialization in Shueisha's shōnen manga magazine Weekly Shōnen Jump on September 19, 2023.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Present-day Japan (Seitei War flashback about twenty years earlier)",
+       "confidence": "inferred",
+       "quote": "[Vs. Sojo Arc] Three years ago, famous master swordsmith Kunishige Rokuhira was murdered in his workshop … [Seitei War Arc] 22 years ago, on the 18th of February, a large island emerged from the waters southeast of Japan.",
+       "source": "https://kagurabachi.fandom.com/wiki/Seitei_War_Arc?oldid=32776",
+       "precision": "relative",
+       "note": "The Kagurabachi Wiki (Vs. Sojo Arc, Seitei War Arc) and Wikipedia (volume 12 summary: \"About twenty years ago, prior to the Seitei War\") give only relative years; no calendar year. Ongoing (chapter 140 on November 23, 2026 per the Kagurabachi Wiki)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Written and illustrated by Takeru Hokazono. English: Viz Media (print from November 5, 2024). Ongoing; 12 volumes as of September 2026.",
+    "revid": 1387512945,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945"
+   },
+   {
+    "id": "kagurabachi-anime",
+    "title": "Kagurabachi",
+    "type": "animated-series",
+    "wiki_article": "Kagurabachi",
+    "continuity": "kagurabachi-anime",
+    "studio_or_developer": "Cypic",
+    "publisher": null,
+    "platform": "tv-japan",
+    "platforms": [
+     "crunchyroll"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": null,
+      "release_date": "2027-04",
+      "release_end": null,
+      "release_quote": "It was later announced in April 2026 to be a television series, and will be directed by Tetsuya Takeuchi, with Keigo Sasaki handling character designs. The series is set to premiere in April 2027. Crunchyroll will stream the series worldwide, except in Japan, mainland China, North Korea, and South Korea.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945",
+      "note": "Month-precision date: no day announced. Japanese network not announced (infobox network empty).",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "from the start of the story",
+       "confidence": "inferred",
+       "quote": "Chihiro Rokuhira is a boy who aspires to become a swordsmith … Chihiro takes up Enten, the seventh Enchanted Blade left behind by his father, and sets out on a blood-soaked path of revenge.",
+       "source": "https://kagurabachi.fandom.com/wiki/Kagurabachi_(anime)?oldid=32545",
+       "precision": "relative",
+       "note": "Upcoming; episode count and arcs covered not announced."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "kagurabachi-manga",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Produced by Cypic (formerly CygamesPictures) as a CyberAgent / Shochiku joint production; Muse Communication licensed it for South and Southeast Asia.",
+    "revid": 1387512945,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945"
+   }
+  ]
+ },
+ "_ranks": {
+  "kagurabachi": [
+   "kagurabachi-anime:s1",
+   "kagurabachi-manga:manga"
+  ]
+ },
+ "_meta": {
+  "kagurabachi": {
+   "name": "Kagurabachi",
+   "short_name": "Kagurabachi",
+   "description": "Takeru Hokazono's dark-fantasy manga about Chihiro Rokuhira hunting the Enchanted Blades stolen from his murdered swordsmith father, and its upcoming TV anime.",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#B23A26",
+    "#1C1C22"
+   ],
+   "default_continuity": "kagurabachi-manga",
+   "why_continuities": "Manga and anime are separate continuities (project rule). No source gives calendar years: the Kagurabachi Wiki timeline counts only relative years (\"Over 18 years ago\", \"22 years ago\"), so both are ordered only."
+  }
+ }
+}

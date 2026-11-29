@@ -1,0 +1,34 @@
+[
+  {
+    "id": "severance-main",
+    "universe": "severance",
+    "name": "Severance",
+    "short_name": "Severance",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Apple TV series (2022–) and its canon tie-in e-book, The Lexington Letter. Wikipedia: \"[Severance Wiki] The Lexington Letter is a free ebook by the creators of Severance, supplementing and fleshing out the world of the show. Considered canonical, it offers many clues to in-universe mysteries\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Severance_(TV_series)&oldid=1387249381",
+      "https://severance-tv.fandom.com/wiki/The_Lexington_Letter?oldid=3238"
+    ],
+    "notes": ""
+  }
+]

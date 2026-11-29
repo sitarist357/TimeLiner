@@ -1,0 +1,482 @@
+{
+  "universe": "demon-slayer",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Saga",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "unwavering-resolve-arc-saga",
+          "label": "Unwavering Resolve Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "mugen-train-arc-saga",
+          "label": "Mugen Train Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "entertainment-district-arc-saga",
+          "label": "Entertainment District Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "swordsmith-village-arc-saga",
+          "label": "Swordsmith Village Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "hashira-training-arc-saga",
+          "label": "Hashira Training Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "final-battle-arc-saga",
+          "label": "Final Battle Arc",
+          "order": 6,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "final-selection-arc",
+          "label": "Final Selection Arc",
+          "order": 1,
+          "parent": "unwavering-resolve-arc-saga"
+        },
+        {
+          "id": "kidnappers-bog-arc",
+          "label": "Kidnapper's Bog Arc",
+          "order": 2,
+          "parent": "unwavering-resolve-arc-saga"
+        },
+        {
+          "id": "asakusa-arc",
+          "label": "Asakusa Arc",
+          "order": 3,
+          "parent": "unwavering-resolve-arc-saga"
+        },
+        {
+          "id": "tsuzumi-mansion-arc",
+          "label": "Tsuzumi Mansion Arc",
+          "order": 4,
+          "parent": "unwavering-resolve-arc-saga"
+        },
+        {
+          "id": "mount-natagumo-arc",
+          "label": "Mount Natagumo Arc",
+          "order": 5,
+          "parent": "unwavering-resolve-arc-saga"
+        },
+        {
+          "id": "rehabilitation-training-arc",
+          "label": "Rehabilitation Training Arc",
+          "order": 6,
+          "parent": "unwavering-resolve-arc-saga"
+        },
+        {
+          "id": "mugen-train-arc",
+          "label": "Mugen Train Arc",
+          "order": 7,
+          "parent": "mugen-train-arc-saga"
+        },
+        {
+          "id": "entertainment-district-arc",
+          "label": "Entertainment District Arc",
+          "order": 8,
+          "parent": "entertainment-district-arc-saga"
+        },
+        {
+          "id": "swordsmith-village-arc",
+          "label": "Swordsmith Village Arc",
+          "order": 9,
+          "parent": "swordsmith-village-arc-saga"
+        },
+        {
+          "id": "hashira-training-arc",
+          "label": "Hashira Training Arc",
+          "order": 10,
+          "parent": "hashira-training-arc-saga"
+        },
+        {
+          "id": "infinity-castle-arc",
+          "label": "Infinity Castle Arc",
+          "order": 11,
+          "parent": "final-battle-arc-saga"
+        },
+        {
+          "id": "sunrise-countdown-arc",
+          "label": "Sunrise Countdown Arc",
+          "order": 12,
+          "parent": "final-battle-arc-saga"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "ds-anime": [
+      "saga",
+      "arc"
+    ],
+    "ds-manga": [
+      "saga",
+      "arc"
+    ]
+  },
+  "segments": {
+    "demon-slayer-tv-s1": [
+      {
+        "label": "Final Selection Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "final-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Kidnapper's Bog Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "kidnappers-bog-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Asakusa Arc",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "asakusa-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Tsuzumi Mansion Arc",
+        "range": {
+          "kind": "episode",
+          "from": 11,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "tsuzumi-mansion-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Mount Natagumo Arc",
+        "range": {
+          "kind": "episode",
+          "from": 15,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "mount-natagumo-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Rehabilitation Training Arc",
+        "range": {
+          "kind": "episode",
+          "from": 22,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "rehabilitation-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      }
+    ],
+    "demon-slayer-tv-s2": [
+      {
+        "label": "Mugen Train Arc",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "mugen-train-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      }
+    ],
+    "demon-slayer-tv-s3": [
+      {
+        "label": "Entertainment District Arc",
+        "range": {
+          "kind": "episode",
+          "from": 34,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "entertainment-district-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      }
+    ],
+    "demon-slayer-tv-s4": [
+      {
+        "label": "Swordsmith Village Arc",
+        "range": {
+          "kind": "episode",
+          "from": 45,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "swordsmith-village-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      }
+    ],
+    "demon-slayer-tv-s5": [
+      {
+        "label": "Hashira Training Arc",
+        "range": {
+          "kind": "episode",
+          "from": 56,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "hashira-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      }
+    ],
+    "demon-slayer-manga": [
+      {
+        "label": "Final Selection Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "final-selection-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Kidnapper's Bog Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 10,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "kidnappers-bog-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Asakusa Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 14,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "asakusa-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Tsuzumi Mansion Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 20,
+          "to": 27
+        },
+        "groupings": {
+          "arc": "tsuzumi-mansion-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Mount Natagumo Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 28,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "mount-natagumo-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Rehabilitation Training Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 45,
+          "to": 53
+        },
+        "groupings": {
+          "arc": "rehabilitation-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Mugen Train Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 54,
+          "to": 66
+        },
+        "groupings": {
+          "arc": "mugen-train-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Entertainment District Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 67,
+          "to": 97
+        },
+        "groupings": {
+          "arc": "entertainment-district-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Swordsmith Village Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 98,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "swordsmith-village-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Hashira Training Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 128,
+          "to": 139
+        },
+        "groupings": {
+          "arc": "hashira-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Infinity Castle Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 140,
+          "to": 183
+        },
+        "groupings": {
+          "arc": "infinity-castle-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      },
+      {
+        "label": "Sunrise Countdown Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 184,
+          "to": 205
+        },
+        "groupings": {
+          "arc": "sunrise-countdown-arc"
+        },
+        "filler": false,
+        "source_url": "https://kimetsu-no-yaiba.fandom.com/wiki/Story_Arcs?oldid=198664",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {
+    "demon-slayer-mugen-train-film": {
+      "arc": "mugen-train-arc"
+    },
+    "demon-slayer-infinity-castle-part1": {
+      "arc": "infinity-castle-arc"
+    },
+    "demon-slayer-infinity-castle-part2": {
+      "arc": "infinity-castle-arc"
+    },
+    "demon-slayer-infinity-castle-part3": {
+      "arc": "infinity-castle-arc"
+    }
+  },
+  "replace_unit_groupings": [
+    "arc"
+  ],
+  "not_found": {
+    "filler": "The Kimetsu no Yaiba Wiki Story Arcs page marks nothing as filler. (The first TV Mugen Train episode is anime-original per general knowledge, but no fetched page says so, so it is not flagged.)",
+    "infinity castle films parts 2-3": "Tagged Infinity Castle Arc as whole units; which chapters each film covers is not given by any fetched page.",
+    "sunrise countdown anime": "Not yet animated (presumably in the later Infinity Castle films); no anime segment."
+  },
+  "summary": "Two schemes from the Kimetsu no Yaiba Wiki Story Arcs page: \"saga\" (the page's top headings: Unwavering Resolve, Mugen Train, Entertainment District, Swordsmith Village, Hashira Training, Final Battle) and \"arc\" (12 arcs; the four single-arc sagas have an arc of the same name). Anime: 5 units, episodes 1-63 fully covered (26+7+11+11+8). Manga: chapters 1-205 fully covered. Films get whole-unit arc values (Mugen Train film -> Mugen Train Arc; Infinity Castle parts -> Infinity Castle Arc). No filler flags."
+}

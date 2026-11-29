@@ -1,0 +1,169 @@
+{
+  "universe": "just-a-goblin",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "introduction-arc",
+          "label": "Introduction Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "guardian-of-the-forest-arc",
+          "label": "Guardian of the Forest Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "lord-of-the-mountains-arc",
+          "label": "Lord of the Mountains Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "great-orc-war-arc",
+          "label": "Great Orc War Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "post-orc-war-arc",
+          "label": "Post Orc War Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "infinity-prison-arc",
+          "label": "Infinity Prison Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "monster-haven-arc",
+          "label": "Monster Haven Arc",
+          "order": 7,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "just-a-goblin": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "just-a-goblin-webtoon-s1": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 11
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": "The wiki marks this name with * (\"fan made names and not considered canon\")."
+      },
+      {
+        "label": "Guardian of the Forest Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 12,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "guardian-of-the-forest-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": ""
+      },
+      {
+        "label": "Lord of the Mountains Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 17,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "lord-of-the-mountains-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": "The wiki marks this name with * (\"fan made names and not considered canon\")."
+      },
+      {
+        "label": "Great Orc War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "great-orc-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": "The wiki says \"Total Episodes = 20\" but lists episodes 23-43 (21)."
+      },
+      {
+        "label": "Post Orc War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 44,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "post-orc-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": "The wiki marks this name with * (\"fan made names and not considered canon\")."
+      }
+    ],
+    "just-a-goblin-webtoon-s2": [
+      {
+        "label": "Infinity Prison Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 56,
+          "to": 108
+        },
+        "groupings": {
+          "arc": "infinity-prison-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": ""
+      }
+    ],
+    "just-a-goblin-webtoon-s3": [
+      {
+        "label": "Monster Haven Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 109,
+          "to": null
+        },
+        "groupings": {
+          "arc": "monster-haven-arc"
+        },
+        "filler": false,
+        "source_url": "https://justagoblin.fandom.com/wiki/Just_a_Goblin/Story_Arcs?oldid=3030",
+        "note": "Arc still running (wiki lists episodes to 139, including early-access ones)."
+      }
+    ]
+  },
+  "not_found": {
+    "blood-system-webtoon": "The Just a Goblin Wiki has a Blood System season page but no arc list for it."
+  },
+  "summary": "7 arcs from the Just a Goblin Wiki \"Story Arcs\" page, by WEBTOON episode number; season boundaries (55/56, 108/109) match arc boundaries. Three arc names (Introduction, Lord of the Mountains, Post Orc War) are marked by the wiki as fan-made. Monster Haven Arc is still running (to: null). No arcs for Blood System."
+}

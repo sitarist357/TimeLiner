@@ -1,0 +1,415 @@
+{
+  "universe": "akane-banashi",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "intro-arc",
+          "label": "Intro Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "kyoji-mentor-arc",
+          "label": "Kyoji Mentor Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "karaku-cup-arc",
+          "label": "Karaku Cup Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "zenza-training-arc",
+          "label": "Zenza Training Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "fetching-tea-arc",
+          "label": "Fetching Tea Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "zenza-renseikai-arc",
+          "label": "Zenza Renseikai Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "changing-time-arc",
+          "label": "Changing Time Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "shikisai-festival-arc",
+          "label": "Shikisai Festival Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "chocho-arc",
+          "label": "Chocho Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "four-person-event-arc",
+          "label": "Four-Person Event Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "futatsume-debut-event-arc",
+          "label": "Futatsume Debut Event Arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "maikerus-shinuchi-promotion-test-arc",
+          "label": "Maikeru's Shin'uchi Promotion Test Arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "shiguma-solo-event-arc",
+          "label": "Shiguma Solo Event Arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "arakawa-school-past-arc",
+          "label": "Arakawa School Past Arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "futatsume-arc",
+          "label": "Futatsume Arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "zuiun-prize-arc",
+          "label": "Zuiun Prize Arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "isshokai-arc",
+          "label": "Isshokai Arc",
+          "order": 17,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "akane-banashi-manga": [
+      "arc"
+    ],
+    "akane-banashi-anime": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "akane-banashi-manga": [
+      {
+        "label": "Intro Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "intro-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Kyoji Mentor Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 6,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "kyoji-mentor-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Karaku Cup Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "karaku-cup-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Zenza Training Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 31,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "zenza-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Fetching Tea Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 38,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "fetching-tea-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Zenza Renseikai Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 51,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "zenza-renseikai-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Changing Time Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 73
+        },
+        "groupings": {
+          "arc": "changing-time-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Shikisai Festival Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 74,
+          "to": 77
+        },
+        "groupings": {
+          "arc": "shikisai-festival-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Chocho Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 78,
+          "to": 83
+        },
+        "groupings": {
+          "arc": "chocho-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Four-Person Event Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 84,
+          "to": 88
+        },
+        "groupings": {
+          "arc": "four-person-event-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Futatsume Debut Event Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 89,
+          "to": 107
+        },
+        "groupings": {
+          "arc": "futatsume-debut-event-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Maikeru's Shin'uchi Promotion Test Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 108,
+          "to": 117
+        },
+        "groupings": {
+          "arc": "maikerus-shinuchi-promotion-test-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Shiguma Solo Event Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 118,
+          "to": 129
+        },
+        "groupings": {
+          "arc": "shiguma-solo-event-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Arakawa School Past Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 130,
+          "to": 141
+        },
+        "groupings": {
+          "arc": "arakawa-school-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Futatsume Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 142,
+          "to": 153
+        },
+        "groupings": {
+          "arc": "futatsume-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Zuiun Prize Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 154,
+          "to": 180
+        },
+        "groupings": {
+          "arc": "zuiun-prize-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Isshokai Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 181,
+          "to": 226
+        },
+        "groupings": {
+          "arc": "isshokai-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      }
+    ],
+    "akane-banashi-anime-s1": [
+      {
+        "label": "Intro Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "intro-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": "The wiki lists episodes 1-3 under Intro Arc and 3-5 under Kyoji Mentor Arc; episode 3 (\"Senior Apprentices\", matching the chapter \"Senior Pupils\" that opens the Kyoji Mentor Arc) is put in the Kyoji Mentor Arc."
+      },
+      {
+        "label": "Kyoji Mentor Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "kyoji-mentor-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": ""
+      },
+      {
+        "label": "Karaku Cup Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "karaku-cup-arc"
+        },
+        "filler": false,
+        "source_url": "https://akane-banashi.fandom.com/wiki/Story_Arcs?oldid=12248",
+        "note": "The wiki also lists episode 12 as the start of the Zenza Training Arc (\"1+\" episodes); it stays in the Karaku Cup Arc, which the wiki lists as episodes 6-12."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "not_found": {
+    "akane-banashi-manga": "Chapters 227-231 (to November 2026) sit under an unnamed \"Current Arc\" on the Akane Banashi Wiki; left out until it is named. The wiki says the Intro Arc and Kyoji Mentor Arc names are not official.",
+    "akane-banashi-anime-s2": "Not aired; no episode ranges yet.",
+    "saga/part": "The wiki has no parent grouping above arcs."
+  },
+  "summary": "17 manga arcs (chapters 1-226, contiguous) and 3 anime season-1 arcs (episodes 1-12) from the Akane Banashi Wiki Story Arcs page. The wiki lists episode 3 in two arcs and episode 12 in two arcs; each was put in one arc (see segment notes). The running arc from chapter 227 has no name yet and is left out. The wiki notes the Intro Arc and Kyoji Mentor Arc names are not official."
+}

@@ -1,0 +1,76 @@
+{
+ "chief-of-war": {
+  "continuities": [
+   {
+    "id": "chief-of-war-main",
+    "name": "Chief of War",
+    "description": "The Apple TV+ series about Kaʻiana and the unification of the Hawaiian Islands.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "Based on true events, the story begins at the end of the 18th century when the four major kingdoms of the Hawaiian Islands (Hawaiʻi, Maui, Oʻahu, and Kauaʻi) are in a state of war.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Chief_of_War&oldid=1387638896"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "chief-of-war",
+    "title": "Chief of War",
+    "type": "series",
+    "wiki_article": "Chief of War",
+    "continuity": "chief-of-war-main",
+    "studio_or_developer": "On the Roam / Hard J Productions / about:blank / Fifth Season / Chernin Entertainment",
+    "publisher": null,
+    "platform": "apple-tv-plus",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": "2025-08-01",
+      "release_quote": "| num_episodes = 9 | network = Apple TV+ | first_aired = {{Start date|2025|08|01}} | last_aired = {{End date|2025|09|19}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Chief_of_War&oldid=1387638896",
+      "season": 1,
+      "episodes": 9,
+      "release_end": "2025-09-19",
+      "in_universe": {
+       "year": 1780,
+       "year_end": 1799,
+       "label": "end of the 18th century",
+       "confidence": "inferred",
+       "quote": "Based on true events, the story begins at the end of the 18th century when the four major kingdoms of the Hawaiian Islands … are in a state of war. … [Category:Television series set in the 1790s] … another historical figure of the same name, the father of Kamehameha I, who died c. the 1750s–1760s, two to three decades prior to when this series is set.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Chief_of_War&oldid=1387638896",
+       "precision": "range",
+       "note": "Wikipedia gives only \"the end of the 18th century\" (and the category \"set in the 1790s\"); no episode is given a year, and the Chief of War fan wiki is a stub with no dates. The episodes dramatize events that history dates 1782 (death of Kalaniʻōpuʻu) to 1790 (Olowalu massacre), compressed, so the broad range 1780–1799 is used rather than a single year."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Created by Thomas Paʻa Sibbett and Jason Momoa (who plays Kaʻiana). Ordered as an eight-episode limited series in April 2022, released as nine episodes; \"Momoa and Sibbett stated in July 2025 that a second and third season could possibly be greenlit\" (no renewal recorded in this revision).",
+    "revid": 1387638896,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Chief_of_War&oldid=1387638896"
+   }
+  ]
+ },
+ "_ranks": {
+  "chief-of-war": [
+   "chief-of-war:s1"
+  ]
+ },
+ "_meta": {
+  "chief-of-war": {
+   "name": "Chief of War",
+   "short_name": "Chief of War",
+   "description": "Jason Momoa and Thomas Paʻa Sibbett's Apple TV+ historical drama (2025) about the war chief Kaʻiana and the wars to unify the Hawaiian Islands at the end of the 18th century.",
+   "category": "TV drama & procedurals",
+   "accent": [
+    "#8B2E16",
+    "#D9A441"
+   ],
+   "default_continuity": "chief-of-war-main",
+   "why_continuities": "One continuity: a single nine-episode season with no sequels or spin-offs."
+  }
+ }
+}

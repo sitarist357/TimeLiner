@@ -1,0 +1,106 @@
+[
+  {
+    "id": "opm-webcomic",
+    "universe": "one-punch-man",
+    "name": "One-Punch Man (ONE's webcomic)",
+    "short_name": "One-Punch Man",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "ONE's original self-published webcomic (2009–), the source the remake follows; it runs ahead of the remake and differs from it in many chapters. Wikipedia: \"[Wikipedia] One-Punch Man is a Japanese manga series created by One, originally released as a webcomic in early 2009. … A digital manga remake, illustrated by Yusuke Murata, began publication on Shueisha's Tonari no Young Jump website in June 2012. [One-Punch Man Wiki, Story Arcs] Murata has stated … that ONE still does all of the storyboard and the editor work for chapters that were not in the or\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451",
+      "https://onepunchman.fandom.com/wiki/Story_Arcs?oldid=245180"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "opm-manga",
+    "universe": "one-punch-man",
+    "name": "One-Punch Man (Murata's manga remake)",
+    "short_name": "One-Punch Man",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Yusuke Murata's redrawn and expanded remake, serialised on Tonari no Young Jump since June 2012. Wikipedia: \"A digital manga remake, illustrated by Yusuke Murata, began publication on Shueisha's Tonari no Young Jump website in June 2012.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=One-Punch_Man&oldid=1388343451",
+      "https://onepunchman.fandom.com/wiki/Story_Arcs?oldid=245180"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "opm-anime",
+    "universe": "one-punch-man",
+    "name": "One-Punch Man (anime)",
+    "short_name": "One-Punch Man",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "saga",
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The TV anime (Madhouse season 1, J.C.Staff seasons 2–3) with its OAD and OVAs. Wikipedia: \"One-Punch Man is a Japanese anime television series based on the webcomic of the same name written by One and its subsequent manga remake illustrated by Yusuke Murata.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_episodes&oldid=1379605505"
+    ],
+    "notes": ""
+  }
+]

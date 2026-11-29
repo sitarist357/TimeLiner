@@ -1,0 +1,743 @@
+{
+  "universe": "spy-x-family",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "introduction-arc",
+          "label": "Introduction Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "admissions-interview-arc",
+          "label": "Admissions Interview Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "eden-beginnings-arc",
+          "label": "Eden Beginnings Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "secret-police-arc",
+          "label": "Secret Police Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "stella-star-arc",
+          "label": "Stella Star Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "doggy-crisis-arc",
+          "label": "Doggy Crisis Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "midterm-exams-arc",
+          "label": "Midterm Exams Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "campbelldon-tennis-arc",
+          "label": "Campbelldon Tennis Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "imperial-scholars-mixer-arc",
+          "label": "Imperial Scholars Mixer Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "cruise-adventure-arc",
+          "label": "Cruise Adventure Arc",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "loids-past-arc",
+          "label": "Loid's Past Arc",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "friendship-schemes-arc",
+          "label": "Friendship Schemes Arc",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "bus-hijacking-arc",
+          "label": "Bus Hijacking Arc",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "wheeler-arc",
+          "label": "Wheeler Arc",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "term-finals-arc",
+          "label": "Term Finals Arc",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "love-and-war-arc",
+          "label": "Love and War Arc",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "term-break-arc",
+          "label": "Term Break Arc",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "new-term-arc",
+          "label": "New Term Arc",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "poacher-hunting-arc",
+          "label": "Poacher Hunting Arc",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "eden-scandal-arc",
+          "label": "Eden Scandal Arc",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "tv-island-arc",
+          "label": "TV Island Arc",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "sss-gathering-arc",
+          "label": "SSS Gathering Arc",
+          "order": 22,
+          "parent": null
+        },
+        {
+          "id": "hospital-investigation-arc",
+          "label": "Hospital Investigation Arc",
+          "order": 23,
+          "parent": null
+        },
+        {
+          "id": "current-arc",
+          "label": "Current Arc",
+          "order": 24,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "spy-x-family-anime": [
+      "arc"
+    ],
+    "spy-x-family-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "spy-x-family-anime-s1": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Admissions Interview Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "admissions-interview-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Eden Beginnings Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 7
+        },
+        "groupings": {
+          "arc": "eden-beginnings-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Secret Police Arc",
+        "range": {
+          "kind": "episode",
+          "from": 8,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "secret-police-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Stella Star Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "stella-star-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki notes episodes 10 and 12 adapt chapters from other arcs but keep this arc in anime continuity."
+      },
+      {
+        "label": "Doggy Crisis Arc",
+        "range": {
+          "kind": "episode",
+          "from": 13,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "doggy-crisis-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Midterm Exams Arc",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "midterm-exams-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Campbelldon Tennis Arc",
+        "range": {
+          "kind": "episode",
+          "from": 20,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "campbelldon-tennis-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Imperial Scholars Mixer Arc",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "imperial-scholars-mixer-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki lists episode 24 under both this arc and the Campbelldon Tennis Arc; it is kept with the earlier arc so segments do not overlap."
+      }
+    ],
+    "spy-x-family-anime-s2": [
+      {
+        "label": "Imperial Scholars Mixer Arc",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "imperial-scholars-mixer-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki lists episode 24 under both this arc and the Campbelldon Tennis Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Cruise Adventure Arc",
+        "range": {
+          "kind": "episode",
+          "from": 30,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "cruise-adventure-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki lists episode 29 under both this arc and the Imperial Scholars Mixer Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Loid's Past Arc",
+        "range": {
+          "kind": "episode",
+          "from": 36,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "loids-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      }
+    ],
+    "spy-x-family-anime-s3": [
+      {
+        "label": "Loid's Past Arc",
+        "range": {
+          "kind": "episode",
+          "from": 38,
+          "to": 41
+        },
+        "groupings": {
+          "arc": "loids-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Friendship Schemes Arc",
+        "range": {
+          "kind": "episode",
+          "from": 42,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "friendship-schemes-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki lists episode 41 under both this arc and the Loid's Past Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Bus Hijacking Arc",
+        "range": {
+          "kind": "episode",
+          "from": 44,
+          "to": 47
+        },
+        "groupings": {
+          "arc": "bus-hijacking-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki lists episode 43 under both this arc and the Friendship Schemes Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Wheeler Arc",
+        "range": {
+          "kind": "episode",
+          "from": 48,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "wheeler-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "The wiki lists episode 47 under both this arc and the Bus Hijacking Arc; it is kept with the earlier arc so segments do not overlap. The wiki shows \"4+\" episodes (47-50) at this revision; season 3 ended with episode 50."
+      }
+    ],
+    "spy-x-family-manga": [
+      {
+        "label": "Introduction Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "introduction-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Admissions Interview Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 3,
+          "to": 6
+        },
+        "groupings": {
+          "arc": "admissions-interview-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Eden Beginnings Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 7,
+          "to": 10
+        },
+        "groupings": {
+          "arc": "eden-beginnings-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Secret Police Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 11,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "secret-police-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Stella Star Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 15,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "stella-star-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Doggy Crisis Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 18,
+          "to": 23
+        },
+        "groupings": {
+          "arc": "doggy-crisis-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Midterm Exams Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 24,
+          "to": 28
+        },
+        "groupings": {
+          "arc": "midterm-exams-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Campbelldon Tennis Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 29,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "campbelldon-tennis-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Imperial Scholars Mixer Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 36,
+          "to": 42
+        },
+        "groupings": {
+          "arc": "imperial-scholars-mixer-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Cruise Adventure Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 43,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "cruise-adventure-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Loid's Past Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 58,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "loids-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Friendship Schemes Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 64,
+          "to": 68
+        },
+        "groupings": {
+          "arc": "friendship-schemes-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Bus Hijacking Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 69,
+          "to": 78
+        },
+        "groupings": {
+          "arc": "bus-hijacking-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Wheeler Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 79,
+          "to": 89
+        },
+        "groupings": {
+          "arc": "wheeler-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Term Finals Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 90,
+          "to": 96
+        },
+        "groupings": {
+          "arc": "term-finals-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Love and War Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 97,
+          "to": 102
+        },
+        "groupings": {
+          "arc": "love-and-war-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Term Break Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 103,
+          "to": 111
+        },
+        "groupings": {
+          "arc": "term-break-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "New Term Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 112,
+          "to": 113
+        },
+        "groupings": {
+          "arc": "new-term-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Poacher Hunting Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 114,
+          "to": 120
+        },
+        "groupings": {
+          "arc": "poacher-hunting-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Eden Scandal Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 121,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "eden-scandal-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "TV Island Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 128,
+          "to": 132
+        },
+        "groupings": {
+          "arc": "tv-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "SSS Gathering Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 133,
+          "to": 136
+        },
+        "groupings": {
+          "arc": "sss-gathering-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Hospital Investigation Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 137,
+          "to": 141
+        },
+        "groupings": {
+          "arc": "hospital-investigation-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": ""
+      },
+      {
+        "label": "Current Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 142,
+          "to": null
+        },
+        "groupings": {
+          "arc": "current-arc"
+        },
+        "filler": false,
+        "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
+        "note": "Still running; \"Current Arc\" is the wiki's placeholder name (chapters 142-144 listed at this revision)."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "not_found": {
+    "saga": "The Spy x Family Wiki has no saga or part level above arcs.",
+    "extra chapters": "Extra Missions, Short Missions and volume bonuses are not numbered chapters; the wiki assigns some of them to arcs and leaves the rest as \"Independent Chapters\". They are not represented as segments.",
+    "Independent Chapters (anime)": "The wiki lists episodes 16, 17, 21, 26, 28 and 47 under \"Independent Chapters\" because they also adapt stand-alone chapters. Those episodes stay in the arc segments that contain them.",
+    "spy-x-family-code-white": "Anime-original film; the wiki gives it no arc.",
+    "spy-x-family-anime-s4": "Announced for 2027; no episodes yet."
+  },
+  "summary": "24 arcs from the Spy x Family Wiki Story Arcs page (most names are fan-made per the wiki; Doggy Crisis, Cruise Adventure, Loid's Past, Bus Hijacking, Wheeler and TV Island are official). Manga segments are contiguous over chapters 1-144 with the Current Arc open-ended. Anime segments use overall episode numbers checked against Wikipedia season counts 25/12/13; where the wiki lists one episode under two arcs it stays with the earlier arc. No filler flags: the wiki marks reordered or unadapted chapters, not filler episodes."
+}

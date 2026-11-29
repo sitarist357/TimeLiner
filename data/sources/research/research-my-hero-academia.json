@@ -1,0 +1,599 @@
+{
+ "my-hero-academia": {
+  "continuities": [
+   {
+    "id": "mha-anime",
+    "name": "My Hero Academia (anime)",
+    "description": "The Bones TV anime (8 seasons, 170 episodes), the bonus special \"More\", the four theatrical films (original stories, placed where Wikipedia and the MHA Wiki put them) and the Vigilantes anime, which is a prequel set five years earlier. No calendar years: ordered only.",
+    "ordered_only": true,
+    "quote": "[Vigilantes] It is both a spin-off and a prequel to Kōhei Horikoshi's manga series My Hero Academia. … My Hero Academia: Vigilantes takes place five years before the events of the main series. [Two Heroes] the film's timeline was revealed to be taking place after the Final Exam story arc … It would also tie into the twentieth episode of the television series' third season.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+     "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Two_Heroes&oldid=1384860432",
+     "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia_(TV_series)&oldid=1388628159"
+    ]
+   },
+   {
+    "id": "mha-manga",
+    "name": "My Hero Academia (manga)",
+    "description": "Kōhei Horikoshi's manga (chapters 1-431, 42 volumes) and the prequel spin-off manga Vigilantes. Kept apart from the anime (separate continuities by project rule). Ordered only.",
+    "ordered_only": true,
+    "quote": "The second spin-off manga, My Hero Academia: Vigilantes, is a prequel to the main series written by Hideyuki Furuhashi and illustrated by Betten Court, which ran from August 20, 2016, to May 28, 2022.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia&oldid=1387347793"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "publisher": null,
+    "platforms": [
+     "MBS/TBS (JNN, season 1)",
+     "ytv/Nippon TV (NNS, seasons 2-8)"
+    ],
+    "links": [
+     {
+      "to": "mha-manga",
+      "kind": "adapts",
+      "note": "TV adaptation of the manga (separate continuity)"
+     }
+    ],
+    "notes": "170 episodes. Season 7 was preceded by four \"Memories\" recap specials (April 2024), not counted. OVAs/ONAs (Save! Rescue Training!, Training of the Dead, All Might: Rising, Make It! Do-or-Die Survival Training, HLB, Laugh! As If You Are in Hell, UA Heroes Battle, I Am a Hero Too, etc.) are not included.",
+    "id": "mha-anime",
+    "title": "My Hero Academia",
+    "type": "animated-series",
+    "wiki_article": "My Hero Academia (TV series)",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones",
+    "platform": "tv-japan",
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 13,
+      "release_date": "2016-04-03",
+      "release_end": "2016-06-26",
+      "release_quote": "The first season aired from April 3 to June 26, 2016, on all JNN affiliate stations, including TBS Television and Mainichi Broadcasting System. (Series overview: episodes1 = 13)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Entrance Exam Arc to U.S.J. Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 1-13): Entrance Exam Arc, Quirk Apprehension Test Arc, Battle Trial Arc, U.S.J. Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 25,
+      "release_date": "2017-04-01",
+      "release_end": "2017-09-30",
+      "release_quote": "The second season aired from April 1 to September 30, 2017, on all NNS affiliate stations going forward, including Yomiuri TV and Nippon TV (Series overview: episodes2 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "U.A. Sports Festival Arc to Final Exams Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 14-38): U.A. Sports Festival Arc, Vs. Hero Killer Arc, Final Exams Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "season": 3,
+      "episodes": 25,
+      "release_date": "2018-04-07",
+      "release_end": "2018-09-29",
+      "release_quote": "The third season aired from April 7 to September 29, 2018. (Series overview: episodes3 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Forest Training Camp Arc to Shie Hassaikai Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 39-63): Forest Training Camp Arc, Hideout Raid Arc, Provisional Hero License Exam Arc, Shie Hassaikai Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Season 4",
+      "season": 4,
+      "episodes": 25,
+      "release_date": "2019-10-12",
+      "release_end": "2020-04-04",
+      "release_quote": "The fourth season aired from October 12, 2019, to April 4, 2020. (Series overview: episodes4 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Shie Hassaikai Arc to Pro Hero Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 64-88): Shie Hassaikai Arc, Remedial Course Arc, U.A. School Festival Arc, Pro Hero Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s5",
+      "label": "Season 5",
+      "season": 5,
+      "episodes": 25,
+      "release_date": "2021-03-27",
+      "release_end": "2021-09-25",
+      "release_quote": "The fifth season aired from March 27 to September 25, 2021. (Series overview: episodes5 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Pro Hero Arc to Meta Liberation Army Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 89-113): Pro Hero Arc, Joint Training Arc, Endeavor Agency Arc, Paranormal Liberation War Arc, Meta Liberation Army Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s6",
+      "label": "Season 6",
+      "season": 6,
+      "episodes": 25,
+      "release_date": "2022-10-01",
+      "release_end": "2023-03-25",
+      "release_quote": "The sixth season aired from October 1, 2022, to March 25, 2023. (Series overview: episodes6 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Paranormal Liberation War Arc to Dark Hero Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 114-138): Paranormal Liberation War Arc, Meta Liberation Army Arc, Dark Hero Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s7",
+      "label": "Season 7",
+      "season": 7,
+      "episodes": 21,
+      "release_date": "2024-05-04",
+      "release_end": "2024-10-12",
+      "release_quote": "The seventh season aired from May 4 to October 12, 2024, with 4 \"Memories\" recap specials having aired in the preceding month of April. (Series overview: episodes7 = 21)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Star and Stripe Arc to Final War Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 139-159): Star and Stripe Arc, U.A. Traitor Arc, Final War Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     },
+     {
+      "key": "s8",
+      "label": "Season 8",
+      "season": 8,
+      "episodes": 11,
+      "release_date": "2025-10-04",
+      "release_end": "2025-12-13",
+      "release_quote": "The eighth and final season aired from October 4 to December 13, 2025. (Series overview: episodes8 = 11)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Final War Arc and Epilogue Arc",
+       "confidence": "inferred",
+       "quote": "Story arcs covered (episodes 160-170): Final War Arc, Epilogue Arc.",
+       "source": "https://myheroacademia.fandom.com/wiki/Story_Arcs?oldid=495580",
+       "precision": "relative",
+       "note": "No calendar years in any source; the story has no dated calendar. Order follows the anime (story order = airing order). Arc names are the My Hero Academia Wiki's; the wiki says most are fan-made."
+      }
+     }
+    ],
+    "revid": 1385113241,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241"
+   },
+   {
+    "publisher": null,
+    "platforms": [],
+    "links": [
+     {
+      "to": "mha-anime",
+      "kind": "continues",
+      "note": "bonus episode after season 8 (episode 170+1)"
+     }
+    ],
+    "notes": "Single bonus episode titled \"More\"; Wikipedia lists it as \"Bonus special (2026)\" in the episode list, with no standalone article.",
+    "id": "mha-more",
+    "title": "My Hero Academia: More",
+    "type": "special",
+    "wiki_article": "List of My Hero Academia episodes",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones",
+    "platform": "tv-japan",
+    "units": [
+     {
+      "key": "special",
+      "label": "Bonus special",
+      "release_date": "2026-05-02",
+      "release_quote": "A bonus television special that adapts chapter 431, which was bundled with the 42nd and final volume of the manga, premiered on May 2, 2026. | EpisodeNumber = 170+1 | Title = More",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after the series finale",
+       "confidence": "inferred",
+       "quote": "[My Hero Academia] the final volume includes 38 pages of new content that take place after the original ending. … [episodes] A bonus television special that adapts chapter 431",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia&oldid=1387347793",
+       "precision": "relative",
+       "note": "Adapts the epilogue chapter 431, set after the ending of chapter 430 / season 8."
+      }
+     }
+    ],
+    "revid": 1385113241,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=List_of_My_Hero_Academia_episodes&oldid=1385113241"
+   },
+   {
+    "publisher": "Toho",
+    "platforms": [],
+    "links": [
+     {
+      "to": "mha-anime",
+      "kind": "references",
+      "note": "set between seasons 2 and 3; episode 58 is its prologue"
+     }
+    ],
+    "notes": "Original story; Horikoshi supervised and designed characters. Not described as manga canon by Wikipedia.",
+    "id": "mha-two-heroes",
+    "title": "My Hero Academia: Two Heroes",
+    "type": "animated-film",
+    "wiki_article": "My Hero Academia: Two Heroes",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones",
+    "platform": "theatrical",
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2018-08-03",
+      "release_quote": "My Hero Academia: Two Heroes premiered in Los Angeles on July 5, 2018, and was released in Japan on August 3 (infobox: Film date 2018-07-05 Los Angeles Convention Center; 2018-08-03 Japan). Japanese release used.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Two_Heroes&oldid=1384860432",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "summer of the first year, after the Final Exams arc (between seasons 2 and 3)",
+       "confidence": "inferred",
+       "quote": "the film's timeline was revealed to be taking place after the Final Exam story arc and during \"another summer\" in the Forest Training story arc at an artificial island called I-Island. It would also tie into the twentieth episode of the television series' third season.",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Two_Heroes&oldid=1384860432",
+       "precision": "relative",
+       "note": "MHA Wiki (Heroes: Rising page) adds: \"the chronology of the first film lined up with the events of the anime, taking place between Seasons 2 and 3\". Anime-original episode 58 is its prologue. Original story supervised by Horikoshi; sources do not call it canon to the manga, so it sits only in the anime continuity."
+      }
+     }
+    ],
+    "revid": 1384860432,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Two_Heroes&oldid=1384860432"
+   },
+   {
+    "publisher": "Toho",
+    "platforms": [],
+    "links": [
+     {
+      "to": "mha-two-heroes",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Horikoshi was chief supervisor and character designer. Not described as manga canon.",
+    "id": "mha-heroes-rising",
+    "title": "My Hero Academia: Heroes Rising",
+    "type": "animated-film",
+    "wiki_article": "My Hero Academia: Heroes Rising",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones",
+    "platform": "theatrical",
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2019-12-20",
+      "release_quote": "released          = {{Film date|2019|12|20}}; \"A second film, titled My Hero Academia: Heroes Rising, released in Japan on December 20, 2019\"",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Heroes_Rising&oldid=1359142398",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after the Meta Liberation Army arc",
+       "confidence": "inferred",
+       "quote": "The film takes place after the manga's \"Meta Liberation Army\" arc. It contains story elements that were once going to be used by Kōhei Horikoshi in the series finale.",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia_(TV_series)&oldid=1388628159",
+       "precision": "relative",
+       "note": "MHA Wiki: \"Heroes: Rising diverges by having the film's events line up relatively to the then current events of the manga, right after the Meta Liberation Army Arc, while the anime was airing Season 4\" (https://myheroacademia.fandom.com/wiki/My_Hero_Academia:_Heroes:_Rising?oldid=491853). The anime airs that arc in season 5 (eps 108-112), so it is ranked after season 5. Anime News Network criticised \"the film's position in the My Hero Academia timeline\" as confusing."
+      }
+     }
+    ],
+    "revid": 1359142398,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Heroes_Rising&oldid=1359142398"
+   },
+   {
+    "publisher": "Toho",
+    "platforms": [],
+    "links": [
+     {
+      "to": "mha-heroes-rising",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Original story. Not described as manga canon.",
+    "id": "mha-world-heroes-mission",
+    "title": "My Hero Academia: World Heroes' Mission",
+    "type": "animated-film",
+    "wiki_article": "My Hero Academia: World Heroes' Mission",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones",
+    "platform": "theatrical",
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2021-08-06",
+      "release_quote": "The film premiered in Japan on August 6, 2021, and was released in the United States and Canada on October 29.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_World_Heroes'_Mission&oldid=1386790746",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "during the Endeavor Agency arc",
+       "confidence": "inferred",
+       "quote": "In the film, taking place during the Endeavor Agency arc of the manga, Izuku Midoriya and his classmates join the Pro-Heroes around the world for a mission to stop a terrorist plan",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_World_Heroes'_Mission&oldid=1386790746",
+       "precision": "relative",
+       "note": "The anime airs the Endeavor Agency arc in season 5 (eps 101-106), with anime-original episode 104 as the film's prologue (MHA Wiki). Ranked after season 5 and after Heroes Rising (manga order: Meta Liberation Army ch. 218-240, then Endeavor Agency ch. 241-252)."
+      }
+     }
+    ],
+    "revid": 1386790746,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_World_Heroes'_Mission&oldid=1386790746"
+   },
+   {
+    "publisher": "Toho",
+    "platforms": [],
+    "links": [
+     {
+      "to": "mha-world-heroes-mission",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Original story. Not described as manga canon.",
+    "id": "mha-youre-next",
+    "title": "My Hero Academia: You're Next",
+    "type": "animated-film",
+    "wiki_article": "My Hero Academia: You're Next",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones",
+    "platform": "theatrical",
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2024-08-02",
+      "release_quote": "My Hero Academia: You're Next premiered in theaters in Japan on August 2, 2024, and was released in the United States on October 11, 2024.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_You're_Next&oldid=1379267914",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after the U.A. Traitor arc, during season 7",
+       "confidence": "inferred",
+       "quote": "Taking place after the U.A. Traitor arc of the manga and during the seventh season of the show, the film follows Izuku Midoriya as he faces off against Dark Might",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_You're_Next&oldid=1379267914",
+       "precision": "relative",
+       "note": "MHA Wiki: \"The film takes place between chapters 342 and 343 (during Episode 143), in-between the U.A. Traitor Arc and Final War Arc\" (https://myheroacademia.fandom.com/wiki/My_Hero_Academia:_You're_Next?oldid=494965). Episode 143 is the fifth of season 7's 21 episodes, so the film is ranked just before season 7 (most of the season comes after it)."
+      }
+     }
+    ],
+    "revid": 1379267914,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_You're_Next&oldid=1379267914"
+   },
+   {
+    "publisher": null,
+    "platforms": [
+     "Tokyo MX",
+     "BS NTV",
+     "ytv"
+    ],
+    "links": [
+     {
+      "to": "mha-anime",
+      "kind": "spinoff",
+      "note": "prequel spin-off; \"both a spin-off and a prequel\""
+     },
+     {
+      "to": "mha-vigilantes-manga",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Episode numbering 1-26 across two seasons (infobox episodes = 26). Same writer (Yōsuke Kuroda) and parent studio as the main anime.",
+    "id": "mha-vigilantes-anime",
+    "title": "My Hero Academia: Vigilantes",
+    "type": "animated-series",
+    "wiki_article": "My Hero Academia: Vigilantes",
+    "continuity": "mha-anime",
+    "studio_or_developer": "Bones Film",
+    "platform": "tv-japan",
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 13,
+      "release_date": "2025-04-07",
+      "release_end": "2025-06-30",
+      "release_quote": "The series aired from April 7 to June 30, 2025, on Tokyo MX and other networks. (13 episodes, April 7 - June 30, 2025)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "five years before the main series",
+       "confidence": "inferred",
+       "quote": "My Hero Academia: Vigilantes takes place five years before the events of the main series.",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+       "precision": "relative",
+       "note": "Relative only: the main series has no calendar years. Vigilantes arcs per the MHA Wiki: Vigilantes Beginnings Arc, Stendhal Arc, Senpai Arc, Vs. Queen Bee Arc."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 13,
+      "release_date": "2026-01-05",
+      "release_end": "2026-03-30",
+      "release_quote": "Following the first season's final episode, a second season was announced and aired January 5 to March 30, 2026. (episodes 14-26)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "five years before the main series",
+       "confidence": "inferred",
+       "quote": "My Hero Academia: Vigilantes takes place five years before the events of the main series.",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+       "precision": "relative",
+       "note": "Continues season 1. Arcs per the MHA Wiki: Osaka Incident Arc, Team Ups Arc, School Days Arc, Sky Egg Arc (the anime airs School Days before Sky Egg)."
+      }
+     }
+    ],
+    "revid": 1387477476,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476"
+   },
+   {
+    "publisher": "Shueisha",
+    "platforms": [],
+    "links": [],
+    "notes": "Serialization ended at chapter 430; chapter 431 (\"More\") was new in volume 42.",
+    "id": "mha-manga",
+    "title": "My Hero Academia",
+    "type": "comic",
+    "wiki_article": "My Hero Academia",
+    "continuity": "mha-manga",
+    "studio_or_developer": "Kōhei Horikoshi",
+    "platform": "Weekly Shōnen Jump",
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga",
+      "release_date": "2014-07-07",
+      "release_end": "2024-08-05",
+      "release_quote": "My Hero Academia began its serialization in Shueisha's shōnen manga magazine Weekly Shōnen Jump on July 7, 2014. The series ended after a ten-year run on August 5, 2024. Its chapters were collected and published by Shueisha into 42 individual tankōbon volumes, released from November 4, 2014, to December 4, 2024; the final volume includes 38 pages of new content that take place after the original ending.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia&oldid=1387347793",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Izuku from age 14 through U.A. and the Final War, plus epilogue",
+       "confidence": "inferred",
+       "quote": "Izuku is a 14-year-old boy who dreams of becoming a Pro Hero … (Epilogue Arc) Several months pass following the Final War",
+       "source": "https://myheroacademia.fandom.com/wiki/Entrance_Exam_Arc?oldid=491284",
+       "precision": "relative",
+       "note": "No calendar years in any source. Chapters 1-430 serialized; chapter 431 is the volume-42 bonus. Split into 42 volumes from volumes-my-hero-academia.json."
+      }
+     }
+    ],
+    "revid": 1387347793,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia&oldid=1387347793"
+   },
+   {
+    "publisher": "Shueisha",
+    "platforms": [],
+    "links": [
+     {
+      "to": "mha-manga",
+      "kind": "spinoff",
+      "note": "prequel spin-off manga"
+     }
+    ],
+    "notes": "A \"special arc\" one-shot (April 15, 2025) is not included. Not split into volumes (no volumes file requested).",
+    "id": "mha-vigilantes-manga",
+    "title": "My Hero Academia: Vigilantes",
+    "type": "comic",
+    "wiki_article": "My Hero Academia: Vigilantes",
+    "continuity": "mha-manga",
+    "studio_or_developer": "Hideyuki Furuhashi / Betten Court",
+    "platform": "Jump Giga / Shōnen Jump+",
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga",
+      "release_date": "2016-08-20",
+      "release_end": "2022-05-28",
+      "release_quote": "Written by Hideyuki Furuhashi and illustrated by Betten Court, My Hero Academia: Vigilantes started in Shueisha's Jump Giga magazine on August 20, 2016, and was transferred to Shōnen Jump+ in October of that year. The series ended on May 28, 2022.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "five years before the main series",
+       "confidence": "inferred",
+       "quote": "My Hero Academia: Vigilantes takes place five years before the events of the main series.",
+       "source": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476",
+       "precision": "relative",
+       "note": "Relative only. 126 chapters in 15 volumes; the wiki's Final Performance Arc opens \"three years since Koichi became The Crawler\", so the manga runs past the start of the main series in its last arcs, but no source gives a calendar year."
+      }
+     }
+    ],
+    "revid": 1387477476,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=My_Hero_Academia:_Vigilantes&oldid=1387477476"
+   }
+  ]
+ },
+ "_ranks": {
+  "my-hero-academia": [
+   "mha-vigilantes-anime:s1",
+   "mha-vigilantes-anime:s2",
+   "mha-anime:s1",
+   "mha-anime:s2",
+   "mha-two-heroes:film",
+   "mha-anime:s3",
+   "mha-anime:s4",
+   "mha-anime:s5",
+   "mha-heroes-rising:film",
+   "mha-world-heroes-mission:film",
+   "mha-anime:s6",
+   "mha-youre-next:film",
+   "mha-anime:s7",
+   "mha-anime:s8",
+   "mha-more:special",
+   "mha-vigilantes-manga:manga",
+   "mha-manga:manga"
+  ]
+ },
+ "_meta": {
+  "my-hero-academia": {
+   "name": "My Hero Academia",
+   "short_name": "My Hero Academia",
+   "description": "Kōhei Horikoshi's superhero-school manga (2014-2024) and Bones' anime (2016-2025) with its bonus special, four original-story films and the prequel spin-off Vigilantes (manga and anime).",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#1E8C4E",
+    "#E8B828"
+   ],
+   "default_continuity": "mha-anime",
+   "why_continuities": "Anime and manga are separate continuities (project rule: never merge anime and manga). Vigilantes shares each side's continuity because Wikipedia calls it \"both a spin-off and a prequel\" that \"takes place five years before the events of the main series\"; its anime (Bones Film, written by Yōsuke Kuroda like the main anime) sits in the anime continuity and its manga in the manga continuity. The four films are original stories supervised by Horikoshi; Wikipedia never calls them canon but places each in the anime/manga timeline (Two Heroes \"after the Final Exam story arc\"; Heroes Rising \"after the manga's \\\"Meta Liberation Army\\\" arc\"; World Heroes' Mission \"during the Endeavor Agency arc\"; You're Next \"after the U.A. Traitor arc of the manga and during the seventh season\"), so they are kept in the anime continuity, as the One Piece films are. No source gives calendar years, so both continuities are ordered only. The live-action film (Legendary/Netflix) has no date and is left out, as are OVAs, recap specials, Smash!! and Team-Up Missions."
+  }
+ }
+}

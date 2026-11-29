@@ -1,0 +1,68 @@
+[
+  {
+    "id": "kagurabachi-manga",
+    "universe": "kagurabachi",
+    "name": "Kagurabachi (manga)",
+    "short_name": "Kagurabachi",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Takeru Hokazono's ongoing manga in Weekly Shōnen Jump. No calendar years: ordered only. Wikipedia: \"It has been serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump since September 2023\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "kagurabachi-anime",
+    "universe": "kagurabachi",
+    "name": "Kagurabachi (anime)",
+    "short_name": "Kagurabachi",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The Cypic TV anime, set to premiere in April 2027. Ordered only. Wikipedia: \"An anime television series adaptation produced by Cypic is set to premiere in April 2027.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kagurabachi&oldid=1387512945"
+    ],
+    "notes": ""
+  }
+]

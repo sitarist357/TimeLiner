@@ -1,0 +1,907 @@
+{
+ "god-of-war": {
+  "continuities": [
+   {
+    "id": "god-of-war-main",
+    "name": "God of War (games and comics)",
+    "description": "Kratos's story from his Spartan youth through the Greek era to the Norse era, in the games and the tie-in comics. There are no calendar years; order is relative.",
+    "quote": "While the first seven games were loosely based on Greek mythology, this installment is loosely inspired by Norse mythology, taking place at least 150 years after God of War III (2010).",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+     "https://godofwar.fandom.com/wiki/God_of_War_%28series%29?oldid=194519"
+    ]
+   },
+   {
+    "id": "god-of-war-novels",
+    "name": "God of War novelizations",
+    "description": "The three official novelizations, kept apart from the games they retell and linked to them with adapts.",
+    "quote": "The God of War novels recount the events of the games and offer deeper insights into their stories.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "god-of-war-sons-of-sparta",
+    "title": "God of War Sons of Sparta",
+    "type": "video-game",
+    "wiki_article": "God of War Sons of Sparta",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Mega Cat Studios / Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "platform": "PlayStation 5",
+    "platforms": [
+     "PlayStation 5",
+     "PlayStation 4"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2026-02-12",
+      "release_quote": "'''PlayStation 5'''|February 12, 2026|'''PlayStation 4'''|November 16, 2026",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Sons_of_Sparta&oldid=1386193407",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Kratos's youth at the Agoge (first chronologically)",
+       "confidence": "inferred",
+       "quote": "The 10th installment in the God of War franchise and the first chronologically, it is a prequel to the entire series, set before God of War: Ascension (2013) and the flashback sequences in God of War: Ghost of Sparta (2010).",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Sons_of_Sparta&oldid=1386193407",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Franchise article: \"the game follows a 13-year-old Kratos as he trains at the Agoge in Sparta with his 11-year-old brother Deimos\"; the frame story is narrated by adult Kratos while still a Spartan captain."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-ascension",
+      "kind": "references",
+      "note": "prequel to the entire series, set before Ascension"
+     }
+    ],
+    "notes": "PS5 first (February 12, 2026); PS4 version November 16, 2026.",
+    "revid": 1386193407,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_Sons_of_Sparta&oldid=1386193407"
+   },
+   {
+    "id": "god-of-war-rise-of-the-warrior",
+    "title": "God of War: Rise of the Warrior",
+    "type": "graphic-novel",
+    "wiki_article": "God of War: Ascension#Rise of the Warrior",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "web",
+    "platforms": [
+     "web"
+    ],
+    "units": [
+     {
+      "key": "book",
+      "label": "Graphic novel",
+      "release_end": "2013-03",
+      "release_date": "2012-10",
+      "release_quote": "it was a prequel story that tied into Ascension's single-player and multiplayer modes, and had 20 chapters that were released from October 2012 to March 2013.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ascension&oldid=1387802137",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Before Ascension",
+       "confidence": "inferred",
+       "quote": "Rise of the Warrior is a digital graphic novel set as a prequel to God of War: Ascension",
+       "source": "https://godofwar.fandom.com/wiki/Rise_of_the_Warrior?oldid=178443",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Placed before Ascension and after Sons of Sparta by the God of War Wiki timeline. It follows the multiplayer \"Warrior\", not Kratos."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-ascension",
+      "kind": "references",
+      "note": "prequel tie-in to Ascension multiplayer"
+     }
+    ],
+    "notes": "A 20-chapter online social-experience graphic novel (October 2012 to March 2013); the day is not given, so the release is month precision.",
+    "revid": 1387802137,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ascension&oldid=1387802137"
+   },
+   {
+    "id": "god-of-war-ascension",
+    "title": "God of War: Ascension",
+    "type": "video-game",
+    "wiki_article": "God of War: Ascension",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "PlayStation 3",
+    "platforms": [
+     "PlayStation 3"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2013-03-12",
+      "release_quote": "{{Video game release|NA|March 12, 2013|EU|March 13, 2013|AU|March 14, 2013|UK|March 15, 2013}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ascension&oldid=1387802137",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Six months after Kratos killed his family",
+       "confidence": "inferred",
+       "quote": "Game events are set sometime between Sons of Sparta (2026) and Chains of Olympus (2008), taking place six months after Kratos killed his family",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ascension&oldid=1387802137",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. The same sentence continues \"10 years before the original God of War (2005)\"."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1387802137,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ascension&oldid=1387802137"
+   },
+   {
+    "id": "god-of-war-chains-of-olympus",
+    "title": "God of War: Chains of Olympus",
+    "type": "video-game",
+    "wiki_article": "God of War: Chains of Olympus",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Ready at Dawn",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "PlayStation Portable",
+    "platforms": [
+     "PlayStation Portable"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2008-03-04",
+      "release_quote": "{{Video game release|NA|March 4, 2008|AUS|March 27, 2008|EU|March 28, 2008}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Chains_of_Olympus&oldid=1386313594",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "During Kratos's ten years serving the gods",
+       "confidence": "inferred",
+       "quote": "The game is the fourth installment in the God of War series, the third chronologically, and a prequel to the original God of War.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Chains_of_Olympus&oldid=1386313594",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Franchise article: \"Its narrative takes place sometime between Ascension and God of War during Kratos' 10 years of service to the gods.\" God of War Wiki: \"Set five years into Kratos' days as a loyal servant of the Gods\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2005",
+      "kind": "references",
+      "note": "prequel"
+     }
+    ],
+    "notes": "",
+    "revid": 1386313594,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Chains_of_Olympus&oldid=1386313594"
+   },
+   {
+    "id": "god-of-war-2005",
+    "title": "God of War",
+    "type": "video-game",
+    "wiki_article": "God of War (2005 video game)",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2005-03-22",
+      "release_quote": "{{Video game release|NA|March 22, 2005|EU|July 8, 2005}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282005_video_game%29&oldid=1386313568",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "After ten years serving the gods",
+       "confidence": "inferred",
+       "quote": "After 10 years in the service of the Olympian gods, Spartan soldier Kratos is tasked by Athena to find Pandora's box, the key to defeating Ares",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Ascension is \"10 years before the original God of War (2005)\"."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Same-name title as the 2018 game; years in square brackets disambiguate them in the app.",
+    "revid": 1386313568,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282005_video_game%29&oldid=1386313568"
+   },
+   {
+    "id": "god-of-war-dc-comics",
+    "title": "God of War (DC Comics)",
+    "type": "comic",
+    "wiki_article": "God of War (DC Comics)",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "WildStorm",
+    "publisher": "WildStorm / DC Comics",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "series",
+      "label": "Miniseries (#1–6)",
+      "release_end": "2011-01",
+      "issues": 6,
+      "note": "Release window conflict: Wikipedia says March 2010 to January 2011; the God of War Wiki says \"first released in May 2010, with its final issue released March 2011\". Wikipedia used.",
+      "release_date": "2010-03",
+      "release_quote": "The series was published on a bi-monthly schedule between March 2010 and January 2011.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28DC_Comics%29&oldid=1358043015",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Just after God of War (flashbacks before Ascension)",
+       "confidence": "inferred",
+       "quote": "Set after God of War and before Ghost of Sparta, (with flashbacks set between Rise of the Warrior and Ascension)",
+       "source": "https://godofwar.fandom.com/wiki/God_of_War_%28DC%2FWildstorm_comic_series%29?oldid=187750",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. God of War Wiki. Wikipedia: \"The two narratives are told simultaneously; Kratos first attempts to save his dying daughter, Calliope, and years later, he is seeking to destroy the Ambrosia to prevent the resurrection of the former God of War, Ares.\" Ranked by its present-day story."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2005",
+      "kind": "references",
+      "note": "present-day story follows the first game"
+     }
+    ],
+    "notes": "Written by Marv Wolfman, art by Andrea Sorrentino; issues 1–5 by WildStorm, #6 by DC after WildStorm closed. Collected March 2011.",
+    "revid": 1358043015,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28DC_Comics%29&oldid=1358043015"
+   },
+   {
+    "id": "god-of-war-ghost-of-sparta",
+    "title": "God of War: Ghost of Sparta",
+    "type": "video-game",
+    "wiki_article": "God of War: Ghost of Sparta",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Ready at Dawn",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "PlayStation Portable",
+    "platforms": [
+     "PlayStation Portable"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2010-11-02",
+      "release_quote": "{{Video game release|NA|November 2, 2010|EU|November 3, 2010|AU|November 4, 2010|UK|November 5, 2010}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ghost_of_Sparta&oldid=1386313621",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Between God of War and Betrayal",
+       "confidence": "inferred",
+       "quote": "Set between the events of God of War and Betrayal, the God of War Kratos is still haunted by visions of his mortal past",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. "
+      }
+     }
+    ],
+    "links": [],
+    "notes": "",
+    "revid": 1386313621,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Ghost_of_Sparta&oldid=1386313621"
+   },
+   {
+    "id": "god-of-war-betrayal",
+    "title": "God of War: Betrayal",
+    "type": "video-game",
+    "wiki_article": "God of War: Betrayal",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Javaground / SOE Los Angeles",
+    "publisher": "Sony Pictures Digital",
+    "platform": "mobile",
+    "platforms": [
+     "Java ME"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2007-06-20",
+      "release_quote": "June 20, 2007",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Betrayal&oldid=1386313587",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Between Ghost of Sparta and God of War II",
+       "confidence": "inferred",
+       "quote": "The narrative of the game takes place between the events of Ghost of Sparta and God of War II.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. "
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Java ME mobile game; never released on PlayStation.",
+    "revid": 1386313587,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War%3A_Betrayal&oldid=1386313587"
+   },
+   {
+    "id": "god-of-war-ii",
+    "title": "God of War II",
+    "type": "video-game",
+    "wiki_article": "God of War II",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "PlayStation 2",
+    "platforms": [
+     "PlayStation 2"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2007-03-13",
+      "release_quote": "{{Video game release|NA|March 13, 2007|EU|April 27, 2007|AU|May 3, 2007}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_II&oldid=1386313631",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Seventh chronologically",
+       "confidence": "inferred",
+       "quote": "the game is the second installment in the God of War series, the seventh chronologically, and the sequel to 2005's God of War.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_II&oldid=1386313631",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. God of War Wiki (God of War II, https://godofwar.fandom.com/wiki/God_of_War_II?oldid=194051): \"takes place shortly after the events of God of War: Ghost of Sparta, but over 13 years after the events of God of War\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2005",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1386313631,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_II&oldid=1386313631"
+   },
+   {
+    "id": "god-of-war-iii",
+    "title": "God of War III",
+    "type": "video-game",
+    "wiki_article": "God of War III",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Computer Entertainment",
+    "platform": "PlayStation 3",
+    "platforms": [
+     "PlayStation 3",
+     "PlayStation 4"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2010-03-16",
+      "release_quote": "{{Video game release|NA|March 16, 2010|AUS|March 18, 2010|EU|March 19, 2010}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_III&oldid=1386313639",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Eighth chronologically; end of the Greek era",
+       "confidence": "inferred",
+       "quote": "it is the fifth installment in the God of War series, the eighth chronologically, the sequel to 2007's God of War II",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_III&oldid=1386313639",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. God of War Wiki: \"Picking up where God of War II left off\"."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-ii",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Remastered for PS4 in 2015 (same unit).",
+    "revid": 1386313639,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_III&oldid=1386313639"
+   },
+   {
+    "id": "god-of-war-fallen-god",
+    "title": "God of War: Fallen God",
+    "type": "comic",
+    "wiki_article": "God of War (Dark Horse Comics)",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Dark Horse Comics",
+    "publisher": "Dark Horse Comics",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "series",
+      "label": "Miniseries (#1–4)",
+      "release_end": "2021-06-09",
+      "issues": 4,
+      "release_date": "2021-03-10",
+      "release_quote": "the first issue was published on March 10, 2021, with the fourth and final issue published on June 9, 2021.",
+      "release_source": "https://godofwar.fandom.com/wiki/God_of_War:_Fallen_God?oldid=194505",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Between God of War III and the Norse era",
+       "confidence": "inferred",
+       "quote": "Taking place before the first series, Fallen God covers the timespan from God of War III to the beginning of the first comic series.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Kratos travels from Greece to Egypt and on to Scandinavia (franchise article)."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-dark-horse-comics",
+      "kind": "references",
+      "note": "prequel to the 2018 Dark Horse series"
+     }
+    ],
+    "notes": "Written by Chris Roberson, art by Tony Parker. Wikipedia redirects \"God of War (Dark Horse Comics)\" to the 2018 game article, which covers both series.",
+    "revid": 1385829487,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487"
+   },
+   {
+    "id": "god-of-war-dark-horse-comics",
+    "title": "God of War (Dark Horse Comics)",
+    "type": "comic",
+    "wiki_article": "God of War (Dark Horse Comics)",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Dark Horse Comics",
+    "publisher": "Dark Horse Comics",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "series",
+      "label": "Miniseries (#1–4)",
+      "release_end": "2019-02",
+      "issues": 4,
+      "release_date": "2018-11",
+      "release_quote": "A four-issue comic series titled God of War was published monthly from November 2018 to February 2019 by Dark Horse Comics.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Shortly before God of War (2018)",
+       "confidence": "inferred",
+       "quote": "Written by Chris Roberson with art by Tony Parker, the miniseries takes place shortly before the events of the game.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Issue #0 was bundled digitally with special editions of the 2018 game."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2018",
+      "kind": "references",
+      "note": "direct prequel"
+     }
+    ],
+    "notes": "Day of the first issue not given in the cited revisions (month precision).",
+    "revid": 1385829487,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487"
+   },
+   {
+    "id": "god-of-war-a-call-from-the-wilds",
+    "title": "God of War: A Call from the Wilds",
+    "type": "video-game",
+    "wiki_article": "God of War (2018 video game)#God of War: A Call from the Wilds",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "platform": "facebook-messenger",
+    "platforms": [
+     "Facebook Messenger"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2018-02-01",
+      "release_quote": "To help further promote God of War, Sony partnered with Facebook to develop the play-by-web game, which released on February 1, 2018.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Atreus's first adventure (prelude to God of War)",
+       "confidence": "inferred",
+       "quote": "It served as a prelude story to 2018's God of War, and followed Atreus on his first adventure in the Norse wilds.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Ranked after the Dark Horse comic, following the God of War Wiki timeline order."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2018",
+      "kind": "references",
+      "note": "prelude"
+     }
+    ],
+    "notes": "Text-based Facebook Messenger game, available for a limited time only.",
+    "revid": 1385829487,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487"
+   },
+   {
+    "id": "god-of-war-2018",
+    "title": "God of War",
+    "type": "video-game",
+    "wiki_article": "God of War (2018 video game)",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "platform": "PlayStation 4",
+    "platforms": [
+     "PlayStation 4",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2018-04-20",
+      "release_quote": "'''PlayStation 4'''|April 20, 2018|'''Windows'''|January 14, 2022",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "At least 150 years after God of War III",
+       "confidence": "inferred",
+       "quote": "this installment is loosely inspired by Norse mythology, taking place at least 150 years after God of War III (2010).",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. "
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-iii",
+      "kind": "sequel",
+      "note": "start of the Norse era"
+     }
+    ],
+    "notes": "Same-name title as the 2005 game.",
+    "revid": 1385829487,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487"
+   },
+   {
+    "id": "god-of-war-laufey",
+    "title": "God of War Laufey",
+    "type": "video-game",
+    "wiki_article": "God of War Laufey",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "platform": "PlayStation 5",
+    "platforms": [
+     "PlayStation 5"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2027-05-20",
+      "release_quote": "May 20, 2027",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Laufey&oldid=1387393087",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Alongside God of War (2018) and Ragnarök",
+       "confidence": "disputed",
+       "quote": "God of War Laufey will take place simultaneously with the events of God of War (2018) and Ragnarök.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Laufey&oldid=1387393087",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. Faye wakes in the Everywhen \"just after her husband Kratos and their son Atreus cremate her corpse\" (the opening of the 2018 game), so it is ranked after God of War (2018) and before Ragnarök. The God of War Wiki timeline lists it last, after Valhalla (\"taking place parallel to God of War (2018) and God of War Ragnarök\", https://godofwar.fandom.com/wiki/God_of_War_Laufey?oldid=195494). Upcoming: delayed from February 16 to May 20, 2027."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2018",
+      "kind": "references",
+      "note": "runs alongside"
+     },
+     {
+      "to": "god-of-war-ragnarok",
+      "kind": "references",
+      "note": "runs alongside"
+     }
+    ],
+    "notes": "Upcoming; announced June 2, 2026. First game without Kratos as the lead.",
+    "revid": 1387393087,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_Laufey&oldid=1387393087"
+   },
+   {
+    "id": "god-of-war-ragnarok",
+    "title": "God of War Ragnarök",
+    "type": "video-game",
+    "wiki_article": "God of War Ragnarök",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "platform": "PlayStation 4 / PlayStation 5",
+    "platforms": [
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Game",
+      "release_date": "2022-11-09",
+      "release_quote": "'''PS4''', '''PS5'''|November 9, 2022|'''Windows'''|September 19, 2024",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Ragnar%C3%B6k&oldid=1386929151",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Three years after God of War (2018)",
+       "confidence": "inferred",
+       "quote": "Ragnarök is set in the world of Norse mythology, taking place three years after the previous game.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Ragnar%C3%B6k&oldid=1386929151",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. "
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2018",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1386929151,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_Ragnar%C3%B6k&oldid=1386929151"
+   },
+   {
+    "id": "god-of-war-ragnarok-valhalla",
+    "title": "God of War Ragnarök: Valhalla",
+    "type": "expansion",
+    "wiki_article": "God of War Ragnarök#Valhalla",
+    "continuity": "god-of-war-main",
+    "studio_or_developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "platform": "PlayStation 4 / PlayStation 5",
+    "platforms": [
+     "PlayStation 4",
+     "PlayStation 5",
+     "Windows"
+    ],
+    "units": [
+     {
+      "key": "game",
+      "label": "Expansion",
+      "note": "The Ragnarök lead says \"released on December 15, 2023\"; the body and the franchise article say December 12, 2023. December 12 used.",
+      "release_date": "2023-12-12",
+      "release_quote": "a free DLC pack titled God of War Ragnarök: Valhalla was announced and released on December 12, 2023, as an epilogue to Ragnarök.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Ragnar%C3%B6k&oldid=1386929151",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Epilogue to Ragnarök",
+       "confidence": "inferred",
+       "quote": "serving as an epilogue to Ragnarök, it follows Kratos as he participates in a series of trials within Valhalla",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_Ragnar%C3%B6k&oldid=1386929151",
+       "precision": "relative",
+       "note": "No calendar years exist in this setting; the position comes from the source's explicit placement. "
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-ragnarok",
+      "kind": "continues",
+      "note": "epilogue"
+     }
+    ],
+    "notes": "Free DLC; redirect \"God of War Ragnarök: Valhalla\" → Ragnarök article.",
+    "revid": 1386929151,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_Ragnar%C3%B6k&oldid=1386929151"
+   },
+   {
+    "id": "god-of-war-novel",
+    "title": "God of War",
+    "type": "novel",
+    "wiki_article": "God of War (2005 video game)#Novel",
+    "continuity": "god-of-war-novels",
+    "studio_or_developer": "Matthew Stover and Robert E. Vardeman",
+    "publisher": "Del Rey Books",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2010-05-25",
+      "release_quote": "It was published on May 25, 2010, by Del Rey Books.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Retells God of War (2005)",
+       "confidence": "inferred",
+       "quote": "The God of War novels recount the events of the games and offer deeper insights into their stories.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+       "precision": "relative",
+       "note": "Novelization of the first game; ordered by the game it adapts."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2005",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "Official novelization.",
+    "revid": 1386313568,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282005_video_game%29&oldid=1386313568"
+   },
+   {
+    "id": "god-of-war-ii-novel",
+    "title": "God of War II",
+    "type": "novel",
+    "wiki_article": "God of War II#Novel",
+    "continuity": "god-of-war-novels",
+    "studio_or_developer": "Robert E. Vardeman",
+    "publisher": "Del Rey Books",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2013-02-12",
+      "release_quote": "God of War II, the second novelization of the series, was written by Vardeman alone and was published by Del Rey Books on February 12, 2013.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Retells God of War II",
+       "confidence": "inferred",
+       "quote": "The God of War novels recount the events of the games and offer deeper insights into their stories.",
+       "source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%28franchise%29&oldid=1386313611",
+       "precision": "relative",
+       "note": "Novelization of God of War II; ordered by the game it adapts."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-ii",
+      "kind": "adapts",
+      "note": ""
+     },
+     {
+      "to": "god-of-war-novel",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "No God of War III novelization was published.",
+    "revid": 1386313631,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_II&oldid=1386313631"
+   },
+   {
+    "id": "god-of-war-official-novelization",
+    "title": "God of War – The Official Novelization",
+    "type": "novel",
+    "wiki_article": "God of War (2018 video game)#God of War – The Official Novelization",
+    "continuity": "god-of-war-novels",
+    "studio_or_developer": "James M. Barlog",
+    "publisher": "Titan Books",
+    "platform": "print",
+    "platforms": [
+     "print"
+    ],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "2018-08-28",
+      "release_quote": "An official novelization, written by Cory Barlog's father, James M. Barlog, was released on August 28, 2018, by Titan Books.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Retells God of War (2018)",
+       "confidence": "inferred",
+       "quote": "The novel begins after Kratos and Atreus had cremated Faye's body.",
+       "source": "https://godofwar.fandom.com/wiki/God_of_War_%282018%29_Novel?oldid=192757",
+       "precision": "relative",
+       "note": "Novelization of the 2018 game (God of War Wiki lists its differences from the game); ordered by the game it adapts."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "god-of-war-2018",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "No Ragnarök novelization appears in the cited franchise article or wiki list.",
+    "revid": 1385829487,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=God_of_War_%282018_video_game%29&oldid=1385829487"
+   }
+  ]
+ },
+ "_ranks": {
+  "god-of-war": [
+   "god-of-war-sons-of-sparta:game",
+   "god-of-war-rise-of-the-warrior:book",
+   "god-of-war-ascension:game",
+   "god-of-war-chains-of-olympus:game",
+   "god-of-war-2005:game",
+   "god-of-war-dc-comics:series",
+   "god-of-war-ghost-of-sparta:game",
+   "god-of-war-betrayal:game",
+   "god-of-war-ii:game",
+   "god-of-war-iii:game",
+   "god-of-war-fallen-god:series",
+   "god-of-war-dark-horse-comics:series",
+   "god-of-war-a-call-from-the-wilds:game",
+   "god-of-war-2018:game",
+   "god-of-war-laufey:game",
+   "god-of-war-ragnarok:game",
+   "god-of-war-ragnarok-valhalla:game",
+   "god-of-war-novel:book",
+   "god-of-war-ii-novel:book",
+   "god-of-war-official-novelization:book"
+  ]
+ },
+ "_meta": {
+  "god-of-war": {
+   "name": "God of War",
+   "short_name": "God of War",
+   "description": "Santa Monica Studio's mythological action saga: Kratos from his Spartan youth and the Greek gods to the Norse realms, with Faye's story in Laufey, plus tie-in comics and novelizations.",
+   "category": "Video games",
+   "accent": [
+    "#FF7207",
+    "#4D86BB"
+   ],
+   "default_continuity": "god-of-war-main",
+   "why_continuities": "One continuity for the games and the tie-in comics, because they tell one life of Kratos: the 2018 game article says the Norse game takes place \"at least 150 years after God of War III (2010)\", and Fallen God \"covers the timespan from God of War III to the beginning of the first comic series\". The God of War Wiki timeline interleaves the games and comics in one order (https://godofwar.fandom.com/wiki/God_of_War_%28series%29?oldid=194519). The three novelizations are a separate continuity, following the project rule that books and the screen works they adapt stay apart (\"The God of War novels recount the events of the games\"). There are no calendar years, so every unit has year null and precision relative; ranks follow the explicit \"between X and Y\" placements in Wikipedia and the God of War Wiki timeline. Left out: the God of War Trilogy Remake and the untitled Kratos game (no release dates), the Amazon Prime Video series (in production, no date; it adapts the Norse era), collections and remasters, the Mimir's Vision companion app, the cancelled film, and reference books (Lore and Legends, art books)."
+  }
+ }
+}

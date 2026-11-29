@@ -1,0 +1,64 @@
+[
+  {
+    "id": "slow-horses-tv",
+    "universe": "slow-horses",
+    "name": "Slow Horses (TV series)",
+    "short_name": "Slow Horses",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Apple TV+ series, each series adapting one or more Slough House novels. Wikipedia: \"Slow Horses is a British spy thriller television series based on the Slough House novels by Mick Herron, and adapted for television by the English comedian and writer Will Smith.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Slow_Horses&oldid=1387390842"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "slough-house-books",
+    "universe": "slow-horses",
+    "name": "Slough House (novels and novellas)",
+    "short_name": "Slough House",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Mick Herron's Slough House novels and spin-off novellas. Wikipedia: \"The Slough House series comprises nine novels and five novellas … Herron has written five spinoff novellas/short stories; The List (2015), The Marylebone Drop (2018), The Catch (2020), The Last Dead Letter (2020) and Standing by the Wall (2022).\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Slough_House_(novel_series)&oldid=1385890877"
+    ],
+    "notes": ""
+  }
+]

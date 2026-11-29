@@ -1,0 +1,67 @@
+[
+  {
+    "id": "hlw-main",
+    "universe": "hardcore-leveling-warrior",
+    "name": "Hardcore Leveling Warrior (Lucid Adventure)",
+    "short_name": "Hardcore Leveling Warrior",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Kim Sehoon's Naver webtoon in three seasons (2016–) and its prequel X Ash (2021–), all set in the world of the dream-accessed game Lucid Adventure. No calendar years in any source: ordered only. Wikipedia: \"It is a prequel series to the Hardcore Leveling Warrior webtoon created by Kim Sehoon. It is set in the world of Lucid Adventure, about a 1000 years in Lucid Adventure's lore before the players from the Harcore Leveling Warrior webtoon first logged in to Lucid Adventure.\"",
+    "source_urls": [
+      "https://hardcorelevelingwarrior.fandom.com/wiki/X_Ash?oldid=72333",
+      "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Warrior_(Webtoon)?oldid=77107"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "hlw-tank",
+    "universe": "hardcore-leveling-warrior",
+    "name": "Hardcore Leveling Tank – World of Tanks",
+    "short_name": "Hardcore Leveling Tank – World of Tanks",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Kim Sehoon's 8-chapter World of Tanks brand webtoon (2020): an alternative story with the Hardcore Leveling Warrior cast that branches off the main story during the Combat Tournament. Ordered only. Wikipedia: \"The story takes place in a separate universe from the main story, and splits off around Episode 50 diverting from there.\"",
+    "source_urls": [
+      "https://hardcorelevelingwarrior.fandom.com/wiki/Hardcore_Leveling_Tank?oldid=68384"
+    ],
+    "notes": ""
+  }
+]

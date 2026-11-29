@@ -1,0 +1,99 @@
+{
+ "arcane": {
+  "continuities": [
+   {
+    "id": "arcane-main",
+    "name": "Arcane",
+    "description": "Riot Games and Fortiche's animated Netflix series (2021–2024), set in Piltover and Zaun.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[Wikipedia] Set in Riot's League of Legends universe … [League of Legends Wiki] Arcane is a series of alternate universe skins in League of Legends that tells the story of Arcane.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091",
+     "https://leagueoflegends.fandom.com/wiki/Arcane_(Universe)?oldid=3748902",
+     "https://leagueoflegends.fandom.com/wiki/Canonical_inconsistencies?oldid=3749279"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "arcane",
+    "title": "Arcane",
+    "type": "animated-series",
+    "wiki_article": "Arcane (TV series)",
+    "continuity": "arcane-main",
+    "studio_or_developer": "Fortiche (under the supervision of Riot Games)",
+    "publisher": "Netflix",
+    "platform": "netflix",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 9,
+      "release_date": "2021-11-06",
+      "release_end": "2021-11-20",
+      "release_quote": "{{Series overview}} episodes1 = 9, start1 = {{Start date|2021|11|6}}, end1 = {{End date|2021|11|20}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Vi and Powder's childhood, then \"several years later\"",
+       "confidence": "inferred",
+       "quote": "[Wikipedia, ep. 4] Several years later, Piltover prospers with Jayce's Hextech technology and celebrates its 200th anniversary on Progress Day. [Arcane Wiki, Timeline] Keep in mind that some dates are taken from writer statements and are not directly stated in the show.",
+       "source": "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091",
+       "precision": "relative",
+       "note": "Runeterra has no real-world calendar. The Arcane Wiki gives in-world years (Act 1 in 982; Piltover founded in 789, which would put the 200th Progress Day in 989), but it says some come from writer statements \"not directly stated in the show\". Left relative. Arcane Wiki: https://arcane.fandom.com/wiki/Timeline?oldid=10131"
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 9,
+      "release_date": "2024-11-09",
+      "release_end": "2024-11-23",
+      "release_quote": "{{Series overview}} episodes2 = 9, start2 = {{Start date|2024|11|9}}, end2 = {{End date|2024|11|23}} … a second and final season was released in November 2024.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "directly after season 1",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091",
+       "precision": "relative",
+       "note": "Continues season 1. Wikipedia gives no in-world year."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Created by Christian Linke and Alex Yee. Each season was released on Netflix in three weekly \"acts\" of three episodes. The infobox has no company field; the lead says it was \"produced by the French animation studio Fortiche, under the supervision of Riot Games, and distributed by Netflix\".",
+    "revid": 1387190091,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Arcane_(TV_series)&oldid=1387190091"
+   }
+  ]
+ },
+ "_ranks": {
+  "arcane": [
+   "arcane:s1",
+   "arcane:s2"
+  ]
+ },
+ "_meta": {
+  "arcane": {
+   "name": "Arcane",
+   "short_name": "Arcane",
+   "description": "Riot Games and Fortiche's animated Netflix series about the sisters Vi and Jinx, caught between the cities of Piltover and Zaun.",
+   "category": "Animation & toys",
+   "accent": [
+    "#5BC0EB",
+    "#E6458B"
+   ],
+   "default_continuity": "arcane-main",
+   "why_continuities": "One continuity: the two seasons of Arcane. The series is \"set in Riot's League of Legends universe\", but the League of Legends Wiki treats it as a universe of its own (\"Arcane is a series of alternate universe skins … that tells the story of Arcane\"), separate from the game's main \"Runeterra Prime\" setting. It lists differences such as \"The origins of Hextech currently differ between what was established in universe and in Arcane\". Caveat: the same wiki reports a 2023 Riot dev update saying \"The Arcane and Runeterra Prime universes will be one shared canon moving forward\" and that \"Arcane's origin of Hextech will be the origin in the unified canon\". The game League of Legends is not a title here; if its lore were ever added, it would be a separate continuity. The Arcane Wiki's in-world years (e.g. 982 for Act 1) come partly from writer statements, so the calendar is ordered-only. Announced follow-up series set in the Arcane world have no dates and are left out."
+  }
+ }
+}

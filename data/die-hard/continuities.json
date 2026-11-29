@@ -1,0 +1,66 @@
+[
+  {
+    "id": "die-hard-films",
+    "universe": "die-hard",
+    "name": "Die Hard (films)",
+    "short_name": "Die Hard",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The five John McClane films (1988–2013). Real-world calendar. Wikipedia: \"[Die Hard Wiki, Die Hard] On Christmas Eve of 1988, John McClane sits on a flight headed towards Los Angeles … [Die Hard 2] The story begins on Christmas Eve 1990, two years after the Nakatomi Plaza incident.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Die_Hard_(franchise)&oldid=1387500141",
+      "https://diehard.fandom.com/wiki/Die_Hard?oldid=26676",
+      "https://diehard.fandom.com/wiki/Die_Hard_2?oldid=26677"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "die-hard-novel",
+    "universe": "die-hard",
+    "name": "Nothing Lasts Forever (novel)",
+    "short_name": "Nothing Lasts Forever",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Roderick Thorp's 1979 novel, the basis for Die Hard. Different hero (retired detective Joe Leland), building and ending, and a sequel to Thorp's The Detective (1966), so it is kept apart. Wikipedia: \"Nothing Lasts Forever is a 1979 action thriller novel by American author Roderick Thorp, a sequel to his 1966 novel The Detective. It continues the story of detective Joseph Leland … The novel is mostly known through its 1988 film adaptation Die Hard\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Nothing_Lasts_Forever_(Thorp_novel)&oldid=1388274107"
+    ],
+    "notes": ""
+  }
+]

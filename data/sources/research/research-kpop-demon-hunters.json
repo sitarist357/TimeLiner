@@ -1,0 +1,124 @@
+{
+ "kpop-demon-hunters": {
+  "continuities": [
+   {
+    "id": "kpdh-main",
+    "name": "KPop Demon Hunters (films)",
+    "description": "The 2025 Sony Pictures Animation / Netflix film and its announced sequel. No calendar year is given for the present-day story: ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "On November 5, 2025, it was announced that a sequel was planned for release in 2029. … In March 2026, Kang and Appelhans were announced to be returning to write and direct.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "kpop-demon-hunters",
+    "title": "KPop Demon Hunters",
+    "type": "animated-film",
+    "wiki_article": "KPop Demon Hunters",
+    "continuity": "kpdh-main",
+    "studio_or_developer": "Sony Pictures Animation",
+    "publisher": "Netflix",
+    "platform": "netflix",
+    "platforms": [
+     "netflix"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2025-06-20",
+      "release_quote": "The film began streaming on Netflix on June 20, 2025. … A sing-along version had limited theatrical releases on August 23–24 and October 31 – November 2.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Present day, Seoul",
+       "confidence": "inferred",
+       "quote": "In the present, the K-pop girl group Huntrix—Rumi, Mira, and Zoey—are the latest demon-hunting trio.",
+       "source": "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610",
+       "precision": "relative",
+       "note": "No calendar year in Wikipedia or the KPop Demon Hunters Wiki (its Timeline page, https://kpop-demon-hunters.fandom.com/wiki/Timeline?oldid=13067, lists only \"Present\", \"5 years ago\" and decades for earlier hunter generations)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Directed by Maggie Kang and Chris Appelhans. Won the Academy Award for Best Animated Feature.",
+    "revid": 1387822610,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610"
+   },
+   {
+    "id": "kpop-demon-hunters-2",
+    "title": "KPop Demon Hunters sequel (untitled)",
+    "type": "animated-film",
+    "wiki_article": "KPop Demon Hunters",
+    "continuity": "kpdh-main",
+    "studio_or_developer": "Sony Pictures Animation",
+    "publisher": "Netflix",
+    "platform": "netflix",
+    "platforms": [
+     "netflix",
+     "theatrical"
+    ],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2029",
+      "release_quote": "On November 5, 2025, it was announced that a sequel was planned for release in 2029. However, in February 2026, Sony Pictures Animation president Kristine Belson suggested that the sequel would likely not be finished by 2029. … [List of Sony Pictures Animation productions] Untitled KPop Demon Hunters sequel | 2029 | … | Netflix | Sony Pictures Imageworks | In development",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610",
+       "https://en.wikipedia.org/w/index.php?title=List_of_Sony_Pictures_Animation_productions&oldid=1387218842"
+      ],
+      "note": "Year-only target date, and shaky: Sony Pictures Animation's president said it would likely not be ready by 2029. In September 2026 Netflix co-CEO Ted Sarandos \"confirmed that the film would receive a broad theatrical release\".",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after KPop Demon Hunters",
+       "confidence": "inferred",
+       "quote": "Kang stated that the sequel is planned to be larger in scale and more eventful than its predecessor",
+       "source": "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610",
+       "precision": "relative",
+       "note": "Announced sequel; no plot or setting published. Placed after the first film."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "kpop-demon-hunters",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Kang and Appelhans return to write and direct (announced March 2026). Netflix officially greenlit it on March 12, 2026 (Wikipedia, 2026 in animation).",
+    "revid": 1387822610,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=KPop_Demon_Hunters&oldid=1387822610"
+   }
+  ]
+ },
+ "_ranks": {
+  "kpop-demon-hunters": [
+   "kpop-demon-hunters:film",
+   "kpop-demon-hunters-2:film"
+  ]
+ },
+ "_meta": {
+  "kpop-demon-hunters": {
+   "name": "KPop Demon Hunters",
+   "short_name": "KPop Demon Hunters",
+   "description": "Sony Pictures Animation's Netflix musical about Huntrix, a K-pop girl group who secretly hunt demons, and the rival demon boy band the Saja Boys; plus the announced sequel.",
+   "category": "Animation & toys",
+   "accent": [
+    "#E5368F",
+    "#3A2A8C"
+   ],
+   "default_continuity": "kpdh-main",
+   "why_continuities": "One continuity: the sequel continues the film (Netflix's Dan Lin: \"excited to explore what could be the next adventure for Huntrix\"). Not included: the short film Debut: A KPop Demon Hunters Story (release date TBA in Wikipedia's List of Sony Pictures Animation productions), the graphic-novel adaptation (\"scheduled for release in March 2026\", with no day or publisher in Wikipedia; it would be a separate book continuity) and the announced manhwa (no date). No calendar year is given for the story."
+  }
+ }
+}

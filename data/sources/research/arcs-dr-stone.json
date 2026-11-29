@@ -1,0 +1,592 @@
+{
+  "universe": "dr-stone",
+  "schemes": [
+    {
+      "id": "saga",
+      "label": "Saga",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "prologue-saga",
+          "label": "Prologue Saga",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "ishigami-village-saga",
+          "label": "Ishigami Village Saga",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "stone-wars-saga",
+          "label": "Stone Wars Saga",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "source-of-the-petrification-saga",
+          "label": "Source of the Petrification Saga",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "the-truth-of-the-petrification-saga",
+          "label": "The Truth of the Petrification Saga",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "stone-to-space-saga",
+          "label": "Stone to Space Saga",
+          "order": 6,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "saga",
+      "values": [
+        {
+          "id": "stone-formula-arc",
+          "label": "Stone Formula Arc",
+          "order": 1,
+          "parent": "prologue-saga"
+        },
+        {
+          "id": "vs-tsukasa-arc",
+          "label": "Vs. Tsukasa Arc",
+          "order": 2,
+          "parent": "prologue-saga"
+        },
+        {
+          "id": "kingdom-of-science-arc",
+          "label": "Kingdom of Science Arc",
+          "order": 3,
+          "parent": "ishigami-village-saga"
+        },
+        {
+          "id": "village-games-arc",
+          "label": "Village Games Arc",
+          "order": 4,
+          "parent": "ishigami-village-saga"
+        },
+        {
+          "id": "village-origins-arc",
+          "label": "Village Origins Arc",
+          "order": 5,
+          "parent": "ishigami-village-saga"
+        },
+        {
+          "id": "vs-hyoga-arc",
+          "label": "Vs. Hyoga Arc",
+          "order": 6,
+          "parent": "stone-wars-saga"
+        },
+        {
+          "id": "communications-arc",
+          "label": "Communications Arc",
+          "order": 7,
+          "parent": "stone-wars-saga"
+        },
+        {
+          "id": "age-of-exploration-arc",
+          "label": "Age of Exploration Arc",
+          "order": 8,
+          "parent": "source-of-the-petrification-saga"
+        },
+        {
+          "id": "treasure-island-arc",
+          "label": "Treasure Island Arc",
+          "order": 9,
+          "parent": "source-of-the-petrification-saga"
+        },
+        {
+          "id": "new-america-city-arc",
+          "label": "New America City Arc",
+          "order": 10,
+          "parent": "the-truth-of-the-petrification-saga"
+        },
+        {
+          "id": "south-america-arc",
+          "label": "South America Arc",
+          "order": 11,
+          "parent": "the-truth-of-the-petrification-saga"
+        },
+        {
+          "id": "new-stone-world-arc",
+          "label": "New Stone World Arc",
+          "order": 12,
+          "parent": "the-truth-of-the-petrification-saga"
+        },
+        {
+          "id": "globetrotting-arc",
+          "label": "Globetrotting Arc",
+          "order": 13,
+          "parent": "the-truth-of-the-petrification-saga"
+        },
+        {
+          "id": "moon-mission-arc",
+          "label": "Moon Mission Arc",
+          "order": 14,
+          "parent": "stone-to-space-saga"
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "dr-stone-anime": [
+      "saga",
+      "arc"
+    ],
+    "dr-stone-manga": [
+      "saga",
+      "arc"
+    ]
+  },
+  "segments": {
+    "dr-stone-anime-s1": [
+      {
+        "label": "Stone Formula Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "stone-formula-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Vs. Tsukasa Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "vs-tsukasa-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Kingdom of Science Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "kingdom-of-science-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 5 under both this arc and the Vs. Tsukasa Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Village Games Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "village-games-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 13 under both this arc and the Kingdom of Science Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Village Origins Arc",
+        "range": {
+          "kind": "episode",
+          "from": 16,
+          "to": 17
+        },
+        "groupings": {
+          "arc": "village-origins-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 15 under both this arc and the Village Games Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Vs. Hyoga Arc",
+        "range": {
+          "kind": "episode",
+          "from": 18,
+          "to": 19
+        },
+        "groupings": {
+          "arc": "vs-hyoga-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Communications Arc",
+        "range": {
+          "kind": "episode",
+          "from": 20,
+          "to": 24
+        },
+        "groupings": {
+          "arc": "communications-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      }
+    ],
+    "dr-stone-anime-s2": [
+      {
+        "label": "Communications Arc",
+        "range": {
+          "kind": "episode",
+          "from": 25,
+          "to": 35
+        },
+        "groupings": {
+          "arc": "communications-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      }
+    ],
+    "dr-stone-anime-s3": [
+      {
+        "label": "Age of Exploration Arc",
+        "range": {
+          "kind": "episode",
+          "from": 36,
+          "to": 40
+        },
+        "groupings": {
+          "arc": "age-of-exploration-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 35 under both this arc and the Communications Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Treasure Island Arc",
+        "range": {
+          "kind": "episode",
+          "from": 41,
+          "to": 55
+        },
+        "groupings": {
+          "arc": "treasure-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "New America City Arc",
+        "range": {
+          "kind": "episode",
+          "from": 56,
+          "to": 57
+        },
+        "groupings": {
+          "arc": "new-america-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 55 under both this arc and the Treasure Island Arc; it is kept with the earlier arc so segments do not overlap."
+      }
+    ],
+    "dr-stone-anime-s4": [
+      {
+        "label": "New America City Arc",
+        "range": {
+          "kind": "episode",
+          "from": 58,
+          "to": 69
+        },
+        "groupings": {
+          "arc": "new-america-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 55 under both this arc and the Treasure Island Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "South America Arc",
+        "range": {
+          "kind": "episode",
+          "from": 70,
+          "to": 79
+        },
+        "groupings": {
+          "arc": "south-america-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "New Stone World Arc",
+        "range": {
+          "kind": "episode",
+          "from": 80,
+          "to": 82
+        },
+        "groupings": {
+          "arc": "new-stone-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": "The wiki lists episode 79 under both this arc and the South America Arc; it is kept with the earlier arc so segments do not overlap."
+      },
+      {
+        "label": "Globetrotting Arc",
+        "range": {
+          "kind": "episode",
+          "from": 83,
+          "to": 87
+        },
+        "groupings": {
+          "arc": "globetrotting-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Moon Mission Arc",
+        "range": {
+          "kind": "episode",
+          "from": 88,
+          "to": 94
+        },
+        "groupings": {
+          "arc": "moon-mission-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      }
+    ],
+    "dr-stone-manga": [
+      {
+        "label": "Stone Formula Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "stone-formula-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Vs. Tsukasa Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 12
+        },
+        "groupings": {
+          "arc": "vs-tsukasa-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Kingdom of Science Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 13,
+          "to": 33
+        },
+        "groupings": {
+          "arc": "kingdom-of-science-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Village Games Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 34,
+          "to": 40
+        },
+        "groupings": {
+          "arc": "village-games-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Village Origins Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 41,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "village-origins-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Vs. Hyoga Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "vs-hyoga-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Communications Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 51,
+          "to": 82
+        },
+        "groupings": {
+          "arc": "communications-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Age of Exploration Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 83,
+          "to": 100
+        },
+        "groupings": {
+          "arc": "age-of-exploration-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Treasure Island Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 101,
+          "to": 138
+        },
+        "groupings": {
+          "arc": "treasure-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "New America City Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 139,
+          "to": 169
+        },
+        "groupings": {
+          "arc": "new-america-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "South America Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 170,
+          "to": 193
+        },
+        "groupings": {
+          "arc": "south-america-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "New Stone World Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 194,
+          "to": 200
+        },
+        "groupings": {
+          "arc": "new-stone-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Globetrotting Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 201,
+          "to": 212
+        },
+        "groupings": {
+          "arc": "globetrotting-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      },
+      {
+        "label": "Moon Mission Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 213,
+          "to": 232
+        },
+        "groupings": {
+          "arc": "moon-mission-arc"
+        },
+        "filler": false,
+        "source_url": "https://dr-stone.fandom.com/wiki/Story_Arcs?oldid=57730",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {
+    "dr-stone-ryusui": {
+      "arc": "age-of-exploration-arc"
+    }
+  },
+  "not_found": {
+    "filler": "The Dr. Stone Wiki Story Arcs page flags no anime-original arcs or episodes.",
+    "volume 27 extras": "\"Terraforming\" and the three \"4D Science\" chapters (volume 27) are not in any wiki arc.",
+    "dr-stone-ryusui": "The TV special has no episode number in the overall count (Wikipedia numbers it 35.5); the wiki lists \"Dr. Stone Ryusui\" under the Age of Exploration Arc, so it gets that arc as a whole-unit grouping. Its own wiki page gives \"Chapter 84 - Chapter 89\"."
+  },
+  "summary": "6 sagas and 14 arcs from the Dr. Stone Wiki Story Arcs page, which says the sagas are official (\"defined by certain chapter titles\") and the arcs fan-defined. Manga segments are contiguous over chapters 1-232. Anime segments use overall episode numbers 1-94, matching Wikipedia season counts 24/11/22/37 (the Ryusui special is 35.5 and outside the count); where the wiki lists one episode under two arcs it stays with the earlier arc."
+}

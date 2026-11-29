@@ -1,0 +1,196 @@
+{
+ "the-expendables": {
+  "continuities": [
+   {
+    "id": "expendables-films",
+    "name": "The Expendables (films)",
+    "description": "The four ensemble mercenary films (2010–2023). Contemporary settings; no source gives in-universe years, so the order is by sequel.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "The series consists of the films The Expendables (2010), The Expendables 2 (2012), The Expendables 3 (2014), Expend4bles (2023), and the addition of the comic series The Expendables Go to Hell (2021).",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=The_Expendables_(franchise)&oldid=1388484786"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "the-expendables-2010",
+    "title": "The Expendables",
+    "type": "film",
+    "wiki_article": "The Expendables (2010 film)",
+    "continuity": "expendables-films",
+    "studio_or_developer": "Millennium Films / Nu Image",
+    "publisher": "Lionsgate",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2010-08-13",
+      "release_quote": "{{Film date|2010|8|3|Los Angeles|2010|8|13|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Expendables_(2010_film)&oldid=1388598232",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "contemporary (no year stated)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Expendables_(2010_film)&oldid=1388598232",
+       "precision": "relative",
+       "note": "No year in Wikipedia (categories give places only) or the Expendables Wiki film page."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Premiered in Los Angeles August 3, 2010; US release August 13, 2010.",
+    "revid": 1388598232,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Expendables_(2010_film)&oldid=1388598232"
+   },
+   {
+    "id": "the-expendables-2",
+    "title": "The Expendables 2",
+    "type": "film",
+    "wiki_article": "The Expendables 2",
+    "continuity": "expendables-films",
+    "studio_or_developer": "Millennium Films / Nu Image",
+    "publisher": "Lionsgate",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2012-08-17",
+      "release_quote": "{{Film date|2012|08|13|London|2012|08|17|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Expendables_2&oldid=1388437012",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after The Expendables (no year stated)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Expendables_2&oldid=1388437012",
+       "precision": "relative",
+       "note": "No year in Wikipedia or the Expendables Wiki. Ordered as the sequel."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-expendables-2010",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Premiered in London August 13, 2012; US release August 17, 2012.",
+    "revid": 1388437012,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Expendables_2&oldid=1388437012"
+   },
+   {
+    "id": "the-expendables-3",
+    "title": "The Expendables 3",
+    "type": "film",
+    "wiki_article": "The Expendables 3",
+    "continuity": "expendables-films",
+    "studio_or_developer": "Millennium Films / Nu Image",
+    "publisher": "Lionsgate",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2014-08-15",
+      "release_quote": "{{Film date|2014|08|04|London|2014|08|15|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=The_Expendables_3&oldid=1386051854",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after The Expendables 2 (no year stated)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=The_Expendables_3&oldid=1386051854",
+       "precision": "relative",
+       "note": "No year in Wikipedia or the Expendables Wiki. Ordered as the sequel."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-expendables-2",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Premiered in London August 4, 2014; US release August 15, 2014.",
+    "revid": 1386051854,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Expendables_3&oldid=1386051854"
+   },
+   {
+    "id": "expend4bles",
+    "title": "Expend4bles",
+    "type": "film",
+    "wiki_article": "Expend4bles",
+    "continuity": "expendables-films",
+    "studio_or_developer": "Millennium Media / Templeton Media / Grobman Films",
+    "publisher": "Lionsgate",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2023-09-22",
+      "release_quote": "{{Film date|2023|9|15|Mainland China|2023|9|22|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Expend4bles&oldid=1388678114",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after The Expendables 3 (no year stated)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Expend4bles&oldid=1388678114",
+       "precision": "relative",
+       "note": "No year in Wikipedia or the Expendables Wiki (its page is a stub under \"The Expendables 4\"). Ordered as the sequel."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "the-expendables-3",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Also styled The Expendables 4. Released in mainland China September 15, 2023; US release September 22, 2023.",
+    "revid": 1388678114,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Expend4bles&oldid=1388678114"
+   }
+  ]
+ },
+ "_ranks": {
+  "the-expendables": [
+   "the-expendables-2010:film",
+   "the-expendables-2:film",
+   "the-expendables-3:film",
+   "expend4bles:film"
+  ]
+ },
+ "_meta": {
+  "the-expendables": {
+   "name": "The Expendables",
+   "short_name": "Expendables",
+   "description": "Sylvester Stallone's ensemble mercenary films, a tribute to 1980s and 1990s action cinema: four films (2010–2023).",
+   "category": "Action, spy & adventure",
+   "accent": [
+    "#7A5C3A",
+    "#2B2B2B"
+   ],
+   "default_continuity": "expendables-films",
+   "why_continuities": "One continuity: four direct sequels (franchise article: \"The series consists of the films The Expendables (2010), The Expendables 2 (2012), The Expendables 3 (2014), Expend4bles (2023)\"). The comic The Expendables Go to Hell (2021) and the unmade Expendabelles spin-off and TV series are not included. No in-universe years in Wikipedia or the Expendables Wiki, so the films are ordered only."
+  }
+ }
+}

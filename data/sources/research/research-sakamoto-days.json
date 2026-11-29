@@ -1,0 +1,199 @@
+{
+ "sakamoto-days": {
+  "continuities": [
+   {
+    "id": "sd-anime",
+    "name": "Sakamoto Days anime",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "description": "TMS Entertainment's TV series (Netflix worldwide).",
+    "quote": "An anime television series adaptation produced by TMS Entertainment aired from January to March 2025, with a second cours aired from July to September of the same year. A second season is set to premiere in January 2027.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+    ]
+   },
+   {
+    "id": "sd-manga",
+    "name": "Sakamoto Days manga",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "description": "Yuto Suzuki's manga (Weekly Shōnen Jump, 2020–2026).",
+    "quote": "It was serialized in Shueisha's shōnen manga magazine Weekly Shōnen Jump from November 2020 to November 2026, with its chapters collected in 29 tankōbon volumes as of November 2026.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+    ]
+   },
+   {
+    "id": "sd-live-action",
+    "name": "Sakamoto Days live-action film",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "description": "Yūichi Fukuda's 2026 live-action film adaptation.",
+    "quote": "A live-action film adaptation premiered in Japan in April 2026.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "sakamoto-days-tv",
+    "title": "Sakamoto Days",
+    "type": "animated-series",
+    "wiki_article": "Sakamoto Days (TV series)",
+    "continuity": "sd-anime",
+    "studio_or_developer": "TMS Entertainment",
+    "publisher": null,
+    "platform": "TV Tokyo / Netflix",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 22,
+      "release_date": "2025-01-11",
+      "release_end": "2025-09-23",
+      "release_quote": "| episodes1 = 22 | episodes1A = 11 | start1A = {{Start date|2025|1|11}} | end1A = {{End date|2025|3|22}} | episodes1B = 11 | start1B = {{Start date|2025|7|15}} | end1B = {{End date|2025|9|23}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Amusement Park Arc to JCC Transfer Exams Arc",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726",
+       "precision": "relative",
+       "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story."
+      },
+      "note": "Two split cours (January–March and July–September 2025)."
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": null,
+      "release_date": "2027-01-19",
+      "release_end": null,
+      "release_quote": "| start2 = {{Start date|2027|1|19}} … It is set to premiere on January 19, 2027.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 1",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726",
+       "precision": "relative",
+       "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story. Announced; episode count not yet given."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Episode count of season 2 not yet given.",
+    "revid": 1388634726,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726"
+   },
+   {
+    "id": "sakamoto-days-manga",
+    "title": "Sakamoto Days",
+    "type": "comic",
+    "wiki_article": "Sakamoto Days",
+    "continuity": "sd-manga",
+    "studio_or_developer": "Yuto Suzuki",
+    "publisher": "Shueisha",
+    "platform": "Weekly Shōnen Jump",
+    "platforms": [],
+    "units": [
+     {
+      "key": "manga",
+      "label": "Manga (29 volumes so far)",
+      "release_date": "2020-11-21",
+      "release_quote": "| first = November 21, 2020 | last = November 24, 2026 | volumes = 29",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "present day (no year given)",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753",
+       "precision": "relative",
+       "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story."
+      },
+      "release_end": "2026-11-24"
+     }
+    ],
+    "links": [],
+    "notes": "Ended November 24, 2026 with chapter 284; chapters 265–284 are not yet in a volume (List of Sakamoto Days chapters). The spin-off Sakamoto Holidays and the novel are not included.",
+    "revid": 1387371753,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+   },
+   {
+    "id": "sakamoto-days-live-action-film",
+    "title": "Sakamoto Days (live-action film)",
+    "type": "film",
+    "wiki_article": "Sakamoto Days",
+    "continuity": "sd-live-action",
+    "studio_or_developer": "Credeus / Avex Pictures",
+    "publisher": "Toho",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2026-04-29",
+      "release_quote": "| type = live film … | released = {{Start date|2026|04|29}} … It premiered in Japan on April 29, 2026. … The film is set to premiere worldwide on Amazon Prime Video on October 30, 2026.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "no year given",
+       "confidence": "inferred",
+       "quote": null,
+       "source": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753",
+       "precision": "relative",
+       "note": "No in-universe year: the Sakamoto Days Wikipedia article and the Sakamoto Days Wiki give no calendar dates for the story."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "sakamoto-days-manga",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "notes": "No standalone Wikipedia article (\"Sakamoto Days (film)\" does not exist); cited from the Live-action film section of the manga article. Written and directed by Yūichi Fukuda, starring Ren Meguro.",
+    "revid": 1387371753,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days&oldid=1387371753"
+   }
+  ]
+ },
+ "_ranks": {
+  "sakamoto-days": [
+   "sakamoto-days-tv:s1",
+   "sakamoto-days-tv:s2",
+   "sakamoto-days-manga:manga",
+   "sakamoto-days-live-action-film:film"
+  ]
+ },
+ "_meta": {
+  "sakamoto-days": {
+   "name": "Sakamoto Days",
+   "short_name": "Sakamoto Days",
+   "description": "Yuto Suzuki's action-comedy manga about a retired legendary hitman turned convenience-store owner, with TMS Entertainment's anime and a 2026 live-action film.",
+   "category": "Anime & tokusatsu",
+   "accent": [
+    "#C10107",
+    "#F2C94C"
+   ],
+   "default_continuity": "sd-anime",
+   "why_continuities": "Anime, manga and the live-action film are three separate continuities (adaptations in different media; Wikipedia lists the anime as a \"television series adaptation\" and the film as a \"live-action film adaptation\"). No source gives in-universe years, so all three are ordered-only."
+  }
+ }
+}

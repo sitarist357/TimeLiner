@@ -1,0 +1,76 @@
+{
+ "pluribus": {
+  "continuities": [
+   {
+    "id": "pluribus-main",
+    "name": "Pluribus",
+    "description": "Vince Gilligan's Apple TV series (2025–). On screen, time is given only as a countdown from the Joining.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "Pluribus follows Albuquerque author Carol Sturka, who is one of only 13 people in the world immune to the effects of the \"Joining\", an event in which an extraterrestrial virus transformed the rest of humanity into a peaceful and content hive mind known as the \"Others\".",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Pluribus_(TV_series)&oldid=1387244244"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "pluribus",
+    "title": "Pluribus",
+    "type": "series",
+    "wiki_article": "Pluribus (TV series)",
+    "continuity": "pluribus-main",
+    "studio_or_developer": "High Bridge Productions / Bristol Circle Entertainment / Sony Pictures Television",
+    "publisher": null,
+    "platform": "apple-tv",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 9,
+      "release_date": "2025-11-07",
+      "release_end": "2025-12-24",
+      "release_quote": "The series premiered on Apple TV on November 7, 2025. [Episode table: episodes 1–2 {{Start date|2025|11|7}} … episode 9 {{Start date|2025|12|24}}] … the season finale was also released two days early, due to the Christmas holiday.",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Pluribus_(TV_series)&oldid=1387244244",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Joining Day to about 74 days after",
+       "confidence": "inferred",
+       "quote": "[Pluribus Wiki, The Joining] Dates and times in Pluribus are denoted by a countdown clock showing the days, hours, minutes, and seconds before or after the start of the Joining. [Pluribus Wiki, Timeline] 0 Days … Helen, and over 886 millon other people die. … 74 days … Carol returns to Her House where she again meets Manousos Oviedo",
+       "source": "https://pluribus.fandom.com/wiki/Timeline?oldid=2304",
+       "precision": "relative",
+       "note": "The show never gives a calendar year. Time is counted from the Joining, with flashbacks back to 2617 days before it. Pluribus Wiki, The Joining: https://pluribus.fandom.com/wiki/The_Joining?oldid=1835"
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Created by Vince Gilligan. Infobox: 1 season, 9 episodes; network Apple TV. Apple gave the show a two-season order. Wikipedia says \"A second season has been ordered\" and \"Filming for season two began on October 31, 2026\", but gives no release date, so season 2 is not included (the brief admits announced titles only when they have a date).",
+    "revid": 1387244244,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Pluribus_(TV_series)&oldid=1387244244"
+   }
+  ]
+ },
+ "_ranks": {
+  "pluribus": [
+   "pluribus:s1"
+  ]
+ },
+ "_meta": {
+  "pluribus": {
+   "name": "Pluribus",
+   "short_name": "Pluribus",
+   "description": "Vince Gilligan's Apple TV series about Carol Sturka, one of thirteen people left immune after an alien virus joins the rest of humanity into a happy hive mind.",
+   "category": "Science fiction",
+   "accent": [
+    "#F2D21B",
+    "#1C2A4A"
+   ],
+   "default_continuity": "pluribus-main",
+   "why_continuities": "One continuity: a single original series with no tie-ins. The show dates events only by a countdown from the Joining (Pluribus Wiki: \"Dates and times in Pluribus are denoted by a countdown clock showing the days … before or after the start of the Joining\"), so the calendar is ordered-only."
+  }
+ }
+}

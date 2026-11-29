@@ -1,0 +1,1130 @@
+{
+  "universe": "one-second",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "fire-academy-training-arc",
+          "label": "Fire Academy Training",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "fire-academy-backup-arc",
+          "label": "Fire Academy Backup",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "fire-academy-physical-fitness-test-arc",
+          "label": "Fire Academy Physical Fitness Test",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "first-call-arc",
+          "label": "First Call",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "self-reflection-arc",
+          "label": "Self- Reflection",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "emergency-rescue-dispatch-arc",
+          "label": "Emergency Rescue Dispatch",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "trauma-of-byeong-gi-jang-arc",
+          "label": "Trauma of Byeong-gi Jang",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "ptsd-jongtan-baek-arc",
+          "label": "PTSD: Jongtan Baek",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "firefighter-engineer-jintae-gu-arc",
+          "label": "Firefighter Engineer Jintae Gu",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "mt-jakdo-wildfire-arc",
+          "label": "Mt. Jakdo Wildfire",
+          "order": 10,
+          "parent": null
+        },
+        {
+          "id": "special-episode-yeongjin-kim-arc",
+          "label": "Special Episode: Yeongjin Kim",
+          "order": 11,
+          "parent": null
+        },
+        {
+          "id": "special-episode-hosu-arc",
+          "label": "Special Episode: Hosu",
+          "order": 12,
+          "parent": null
+        },
+        {
+          "id": "metallic-fire-arc",
+          "label": "Metallic Fire",
+          "order": 13,
+          "parent": null
+        },
+        {
+          "id": "disciplinary-committee-arc",
+          "label": "Disciplinary Committee",
+          "order": 14,
+          "parent": null
+        },
+        {
+          "id": "new-transfers-and-missing-person-search-arc",
+          "label": "New Transfers & Missing Person Search",
+          "order": 15,
+          "parent": null
+        },
+        {
+          "id": "the-rescue-of-sigwang-hrs-arc",
+          "label": "The Rescue of Sigwang HRS",
+          "order": 16,
+          "parent": null
+        },
+        {
+          "id": "coronavirus-non-canon-spin-off-arc",
+          "label": "Coronavirus",
+          "order": 17,
+          "parent": null
+        },
+        {
+          "id": "state-of-hyperstress-disconnect-arc",
+          "label": "State of Hyperstress, Disconnect",
+          "order": 18,
+          "parent": null
+        },
+        {
+          "id": "meeting-dojin-choi-arc",
+          "label": "Meeting Dojin Choi",
+          "order": 19,
+          "parent": null
+        },
+        {
+          "id": "sigwang-physical-fitness-test-arc",
+          "label": "Sigwang Physical Fitness Test",
+          "order": 20,
+          "parent": null
+        },
+        {
+          "id": "anaphylactic-shock-arc",
+          "label": "Anaphylactic Shock",
+          "order": 21,
+          "parent": null
+        },
+        {
+          "id": "a-special-proposal-arc",
+          "label": "A Special Proposal",
+          "order": 22,
+          "parent": null
+        },
+        {
+          "id": "flood-arc",
+          "label": "Flood",
+          "order": 23,
+          "parent": null
+        },
+        {
+          "id": "leave-of-absence-arc",
+          "label": "Leave of Absence",
+          "order": 24,
+          "parent": null
+        },
+        {
+          "id": "first-week-of-hrs-main-exam-arc",
+          "label": "First week of HRS Main Exam",
+          "order": 25,
+          "parent": null
+        },
+        {
+          "id": "team-rescue-operation-competition-arc",
+          "label": "Team Rescue Operation Competition",
+          "order": 26,
+          "parent": null
+        },
+        {
+          "id": "gut-feeling-vs-extrasensory-perception-arc",
+          "label": "Gut Feeling vs Extrasensory Perception",
+          "order": 27,
+          "parent": null
+        },
+        {
+          "id": "joint-underwater-search-and-rescue-arc",
+          "label": "Joint Underwater Search & Rescue",
+          "order": 28,
+          "parent": null
+        },
+        {
+          "id": "the-final-test-arc",
+          "label": "The Final Test",
+          "order": 29,
+          "parent": null
+        },
+        {
+          "id": "the-case-of-the-jakdo-serial-arson-arc",
+          "label": "The Case Of the Jakdo Serial Arson",
+          "order": 30,
+          "parent": null
+        },
+        {
+          "id": "finale-arc",
+          "label": "Finale",
+          "order": 31,
+          "parent": null
+        },
+        {
+          "id": "parting-ways-arc",
+          "label": "Parting Ways",
+          "order": 32,
+          "parent": null
+        },
+        {
+          "id": "sigwang-special-rescue-and-ambulance-services-arc",
+          "label": "Sigwang Special Rescue and Ambulance Services",
+          "order": 33,
+          "parent": null
+        },
+        {
+          "id": "amusement-park-arc",
+          "label": "Amusement Park",
+          "order": 34,
+          "parent": null
+        },
+        {
+          "id": "gwangyeol-heo-and-yerin-kang-arc",
+          "label": "Gwangyeol Heo & Yerin Kang",
+          "order": 35,
+          "parent": null
+        },
+        {
+          "id": "the-mystery-of-mt-jinduk-arc",
+          "label": "The Mystery of Mt. Jinduk",
+          "order": 36,
+          "parent": null
+        },
+        {
+          "id": "a-bad-name-and-good-omen-arc",
+          "label": "A Bad Name & Good omen",
+          "order": 37,
+          "parent": null
+        },
+        {
+          "id": "nightmare-anew-arc",
+          "label": "Nightmare Anew",
+          "order": 38,
+          "parent": null
+        },
+        {
+          "id": "workshop-arc",
+          "label": "Workshop",
+          "order": 39,
+          "parent": null
+        },
+        {
+          "id": "the-day-in-question-arc",
+          "label": "The Day in Question",
+          "order": 40,
+          "parent": null
+        },
+        {
+          "id": "whistleblower-arc",
+          "label": "Whistleblower",
+          "order": 41,
+          "parent": null
+        },
+        {
+          "id": "opening-show-arc",
+          "label": "Opening Show",
+          "order": 42,
+          "parent": null
+        },
+        {
+          "id": "what-yeongjin-values-arc",
+          "label": "What Yeongjin Values",
+          "order": 43,
+          "parent": null
+        },
+        {
+          "id": "derailment-arc",
+          "label": "Derailment",
+          "order": 44,
+          "parent": null
+        },
+        {
+          "id": "street-racing-arc",
+          "label": "Street Racing",
+          "order": 45,
+          "parent": null
+        },
+        {
+          "id": "guardian-of-the-mountain-arc",
+          "label": "Guardian of The Mountain",
+          "order": 46,
+          "parent": null
+        },
+        {
+          "id": "confirmation-of-sigwang-joint-tournament-arc",
+          "label": "Confirmation of Sigwang Joint Tournament",
+          "order": 47,
+          "parent": null
+        },
+        {
+          "id": "mabongsan-wildfire-arc",
+          "label": "Mabongsan Wildfire",
+          "order": 48,
+          "parent": null
+        },
+        {
+          "id": "the-outcast-arc",
+          "label": "The Outcast",
+          "order": 49,
+          "parent": null
+        },
+        {
+          "id": "sigwang-special-rescue-services-preliminary-tournament-arc",
+          "label": "Sigwang Special Rescue Services Preliminary Tournament",
+          "order": 50,
+          "parent": null
+        },
+        {
+          "id": "extreme-weather-arc",
+          "label": "Extreme Weather",
+          "order": 51,
+          "parent": null
+        },
+        {
+          "id": "before-the-storm-arc",
+          "label": "Before The Storm",
+          "order": 52,
+          "parent": null
+        },
+        {
+          "id": "pushing-the-limits-arc",
+          "label": "Pushing the Limits",
+          "order": 53,
+          "parent": null
+        },
+        {
+          "id": "from-the-sky-arc",
+          "label": "From the sky",
+          "order": 54,
+          "parent": null
+        },
+        {
+          "id": "aura-of-a-higher-calling-arc",
+          "label": "Aura of a Higher Calling",
+          "order": 55,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "one-second-webtoon": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "one-second-webtoon-s1": [
+      {
+        "label": "Fire Academy Training",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "fire-academy-training-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Fire_Academy_Training?oldid=1974",
+        "note": ""
+      },
+      {
+        "label": "Fire Academy Backup",
+        "range": {
+          "kind": "chapter",
+          "from": 9,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "fire-academy-backup-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Fire_Academy_Backup?oldid=968",
+        "note": ""
+      },
+      {
+        "label": "Fire Academy Physical Fitness Test",
+        "range": {
+          "kind": "chapter",
+          "from": 16,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "fire-academy-physical-fitness-test-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Fire_Academy_Physical_Fitness_Test?oldid=1954",
+        "note": ""
+      },
+      {
+        "label": "First Call",
+        "range": {
+          "kind": "chapter",
+          "from": 23,
+          "to": 29
+        },
+        "groupings": {
+          "arc": "first-call-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/First_Call?oldid=972",
+        "note": ""
+      },
+      {
+        "label": "Self- Reflection",
+        "range": {
+          "kind": "chapter",
+          "from": 30,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "self-reflection-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Self-_Reflection?oldid=975",
+        "note": ""
+      },
+      {
+        "label": "Emergency Rescue Dispatch",
+        "range": {
+          "kind": "chapter",
+          "from": 39,
+          "to": 42
+        },
+        "groupings": {
+          "arc": "emergency-rescue-dispatch-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Emergency_Rescue_Dispatch?oldid=977",
+        "note": ""
+      },
+      {
+        "label": "Trauma of Byeong-gi Jang",
+        "range": {
+          "kind": "chapter",
+          "from": 43,
+          "to": 45
+        },
+        "groupings": {
+          "arc": "trauma-of-byeong-gi-jang-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Trauma_of_Byeong-gi_Jang?oldid=979",
+        "note": ""
+      },
+      {
+        "label": "PTSD: Jongtan Baek",
+        "range": {
+          "kind": "chapter",
+          "from": 46,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "ptsd-jongtan-baek-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/PTSD:_Jongtan_Baek?oldid=981",
+        "note": ""
+      },
+      {
+        "label": "Firefighter Engineer Jintae Gu",
+        "range": {
+          "kind": "chapter",
+          "from": 51,
+          "to": 53
+        },
+        "groupings": {
+          "arc": "firefighter-engineer-jintae-gu-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Firefighter_Engineer_Jintae_Gu?oldid=983",
+        "note": ""
+      },
+      {
+        "label": "Mt. Jakdo Wildfire",
+        "range": {
+          "kind": "chapter",
+          "from": 54,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "mt-jakdo-wildfire-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Mt._Jakdo_Wildfire?oldid=985",
+        "note": ""
+      },
+      {
+        "label": "Special Episode: Yeongjin Kim",
+        "range": {
+          "kind": "chapter",
+          "from": 60,
+          "to": 61
+        },
+        "groupings": {
+          "arc": "special-episode-yeongjin-kim-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Special_Episode:_Yeongjin_Kim?oldid=987",
+        "note": ""
+      },
+      {
+        "label": "Special Episode: Hosu",
+        "range": {
+          "kind": "chapter",
+          "from": 62,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "special-episode-hosu-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Special_Episode:_Hosu?oldid=990",
+        "note": ""
+      },
+      {
+        "label": "Metallic Fire",
+        "range": {
+          "kind": "chapter",
+          "from": 64,
+          "to": 68
+        },
+        "groupings": {
+          "arc": "metallic-fire-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Metallic_Fire?oldid=992",
+        "note": ""
+      },
+      {
+        "label": "Disciplinary Committee",
+        "range": {
+          "kind": "chapter",
+          "from": 69,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "disciplinary-committee-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Disciplinary_Committee?oldid=994",
+        "note": ""
+      },
+      {
+        "label": "New Transfers & Missing Person Search",
+        "range": {
+          "kind": "chapter",
+          "from": 76,
+          "to": 85
+        },
+        "groupings": {
+          "arc": "new-transfers-and-missing-person-search-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/New_Transfers_&_Missing_Person_Search?oldid=996",
+        "note": ""
+      },
+      {
+        "label": "The Rescue of Sigwang HRS",
+        "range": {
+          "kind": "chapter",
+          "from": 86,
+          "to": 99
+        },
+        "groupings": {
+          "arc": "the-rescue-of-sigwang-hrs-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/The_Rescue_of_Sigwang_HRS?oldid=998",
+        "note": ""
+      },
+      {
+        "label": "Coronavirus",
+        "range": {
+          "kind": "chapter",
+          "from": 100,
+          "to": 103
+        },
+        "groupings": {
+          "arc": "coronavirus-non-canon-spin-off-arc"
+        },
+        "filler": true,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Coronavirus_(Non_canon_Spin-Off)?oldid=1000",
+        "note": "The wiki calls this arc a \"Non canon Spin-Off\" (COVID-19 special chapters)."
+      },
+      {
+        "label": "State of Hyperstress, Disconnect",
+        "range": {
+          "kind": "chapter",
+          "from": 104,
+          "to": 112
+        },
+        "groupings": {
+          "arc": "state-of-hyperstress-disconnect-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/State_of_Hyperstress,_Disconnect?oldid=1002",
+        "note": ""
+      },
+      {
+        "label": "Meeting Dojin Choi",
+        "range": {
+          "kind": "chapter",
+          "from": 113,
+          "to": 118
+        },
+        "groupings": {
+          "arc": "meeting-dojin-choi-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Meeting_Dojin_Choi?oldid=1005",
+        "note": ""
+      },
+      {
+        "label": "Sigwang Physical Fitness Test",
+        "range": {
+          "kind": "chapter",
+          "from": 119,
+          "to": 127
+        },
+        "groupings": {
+          "arc": "sigwang-physical-fitness-test-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Sigwang_Physical_Fitness_Test?oldid=1008",
+        "note": ""
+      },
+      {
+        "label": "Anaphylactic Shock",
+        "range": {
+          "kind": "chapter",
+          "from": 128,
+          "to": 131
+        },
+        "groupings": {
+          "arc": "anaphylactic-shock-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Anaphylactic_Shock?oldid=1010",
+        "note": ""
+      },
+      {
+        "label": "A Special Proposal",
+        "range": {
+          "kind": "chapter",
+          "from": 132,
+          "to": 135
+        },
+        "groupings": {
+          "arc": "a-special-proposal-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/A_Special_Proposal?oldid=1012",
+        "note": ""
+      },
+      {
+        "label": "Flood",
+        "range": {
+          "kind": "chapter",
+          "from": 136,
+          "to": 143
+        },
+        "groupings": {
+          "arc": "flood-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Flood?oldid=1015",
+        "note": ""
+      },
+      {
+        "label": "Leave of Absence",
+        "range": {
+          "kind": "chapter",
+          "from": 144,
+          "to": 147
+        },
+        "groupings": {
+          "arc": "leave-of-absence-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Leave_of_Absence?oldid=1017",
+        "note": ""
+      },
+      {
+        "label": "First week of HRS Main Exam",
+        "range": {
+          "kind": "chapter",
+          "from": 148,
+          "to": 154
+        },
+        "groupings": {
+          "arc": "first-week-of-hrs-main-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/First_week_of_HRS_Main_Exam?oldid=1019",
+        "note": ""
+      },
+      {
+        "label": "Team Rescue Operation Competition",
+        "range": {
+          "kind": "chapter",
+          "from": 155,
+          "to": 159
+        },
+        "groupings": {
+          "arc": "team-rescue-operation-competition-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Team_Rescue_Operation_Competition?oldid=1021",
+        "note": ""
+      },
+      {
+        "label": "Gut Feeling vs Extrasensory Perception",
+        "range": {
+          "kind": "chapter",
+          "from": 160,
+          "to": 162
+        },
+        "groupings": {
+          "arc": "gut-feeling-vs-extrasensory-perception-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Gut_Feeling_vs_Extrasensory_Perception?oldid=1023",
+        "note": ""
+      },
+      {
+        "label": "Joint Underwater Search & Rescue",
+        "range": {
+          "kind": "chapter",
+          "from": 163,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "joint-underwater-search-and-rescue-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Joint_Underwater_Search_&_Rescue?oldid=1025",
+        "note": ""
+      },
+      {
+        "label": "The Final Test",
+        "range": {
+          "kind": "chapter",
+          "from": 169,
+          "to": 178
+        },
+        "groupings": {
+          "arc": "the-final-test-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/The_Final_Test?oldid=1027",
+        "note": ""
+      }
+    ],
+    "one-second-webtoon-s2": [
+      {
+        "label": "The Case Of the Jakdo Serial Arson",
+        "range": {
+          "kind": "chapter",
+          "from": 179,
+          "to": 187
+        },
+        "groupings": {
+          "arc": "the-case-of-the-jakdo-serial-arson-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/The_Case_Of_the_Jakdo_Serial_Arson?oldid=1029",
+        "note": ""
+      },
+      {
+        "label": "Finale",
+        "range": {
+          "kind": "chapter",
+          "from": 188,
+          "to": 198
+        },
+        "groupings": {
+          "arc": "finale-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Finale?oldid=1031",
+        "note": ""
+      },
+      {
+        "label": "Parting Ways",
+        "range": {
+          "kind": "chapter",
+          "from": 199,
+          "to": 205
+        },
+        "groupings": {
+          "arc": "parting-ways-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Parting_Ways?oldid=1033",
+        "note": ""
+      },
+      {
+        "label": "Sigwang Special Rescue and Ambulance Services",
+        "range": {
+          "kind": "chapter",
+          "from": 206,
+          "to": 210
+        },
+        "groupings": {
+          "arc": "sigwang-special-rescue-and-ambulance-services-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Sigwang_Special_Rescue_and_Ambulance_Services?oldid=1035",
+        "note": ""
+      },
+      {
+        "label": "Amusement Park",
+        "range": {
+          "kind": "chapter",
+          "from": 211,
+          "to": 220
+        },
+        "groupings": {
+          "arc": "amusement-park-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Amusement_Park?oldid=1037",
+        "note": ""
+      },
+      {
+        "label": "Gwangyeol Heo & Yerin Kang",
+        "range": {
+          "kind": "chapter",
+          "from": 221,
+          "to": 222
+        },
+        "groupings": {
+          "arc": "gwangyeol-heo-and-yerin-kang-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Gwangyeol_Heo_&_Yerin_Kang?oldid=1039",
+        "note": ""
+      },
+      {
+        "label": "The Mystery of Mt. Jinduk",
+        "range": {
+          "kind": "chapter",
+          "from": 223,
+          "to": 230
+        },
+        "groupings": {
+          "arc": "the-mystery-of-mt-jinduk-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/The_Mystery_of_Mt._Jinduk?oldid=1041",
+        "note": ""
+      },
+      {
+        "label": "A Bad Name & Good omen",
+        "range": {
+          "kind": "chapter",
+          "from": 231,
+          "to": 244
+        },
+        "groupings": {
+          "arc": "a-bad-name-and-good-omen-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/A_Bad_Name_&_Good_omen?oldid=1043",
+        "note": ""
+      },
+      {
+        "label": "Nightmare Anew",
+        "range": {
+          "kind": "chapter",
+          "from": 245,
+          "to": 251
+        },
+        "groupings": {
+          "arc": "nightmare-anew-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Nightmare_Anew?oldid=1045",
+        "note": ""
+      },
+      {
+        "label": "Workshop",
+        "range": {
+          "kind": "chapter",
+          "from": 252,
+          "to": 257
+        },
+        "groupings": {
+          "arc": "workshop-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Workshop?oldid=1047",
+        "note": "The wiki lists chapter 251 on both this arc and the previous one; it is kept on the previous arc."
+      },
+      {
+        "label": "The Day in Question",
+        "range": {
+          "kind": "chapter",
+          "from": 258,
+          "to": 265
+        },
+        "groupings": {
+          "arc": "the-day-in-question-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/The_Day_in_Question?oldid=1049",
+        "note": ""
+      },
+      {
+        "label": "Whistleblower",
+        "range": {
+          "kind": "chapter",
+          "from": 266,
+          "to": 271
+        },
+        "groupings": {
+          "arc": "whistleblower-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Whistleblower?oldid=1054",
+        "note": ""
+      }
+    ],
+    "one-second-webtoon-s3": [
+      {
+        "label": "Opening Show",
+        "range": {
+          "kind": "chapter",
+          "from": 272,
+          "to": 273
+        },
+        "groupings": {
+          "arc": "opening-show-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Opening_Show?oldid=1053",
+        "note": ""
+      },
+      {
+        "label": "What Yeongjin Values",
+        "range": {
+          "kind": "chapter",
+          "from": 274,
+          "to": 277
+        },
+        "groupings": {
+          "arc": "what-yeongjin-values-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/What_Yeongjin_Values?oldid=1056",
+        "note": ""
+      },
+      {
+        "label": "Derailment",
+        "range": {
+          "kind": "chapter",
+          "from": 278,
+          "to": 281
+        },
+        "groupings": {
+          "arc": "derailment-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Derailment?oldid=1058",
+        "note": ""
+      },
+      {
+        "label": "Street Racing",
+        "range": {
+          "kind": "chapter",
+          "from": 282,
+          "to": 283
+        },
+        "groupings": {
+          "arc": "street-racing-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Street_Racing?oldid=1060",
+        "note": ""
+      },
+      {
+        "label": "Guardian of The Mountain",
+        "range": {
+          "kind": "chapter",
+          "from": 284,
+          "to": 288
+        },
+        "groupings": {
+          "arc": "guardian-of-the-mountain-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Guardian_of_The_Mountain?oldid=1062",
+        "note": ""
+      },
+      {
+        "label": "Confirmation of Sigwang Joint Tournament",
+        "range": {
+          "kind": "chapter",
+          "from": 289,
+          "to": 290
+        },
+        "groupings": {
+          "arc": "confirmation-of-sigwang-joint-tournament-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Confirmation_of_Sigwang_Joint_Tournament?oldid=1064",
+        "note": ""
+      },
+      {
+        "label": "Mabongsan Wildfire",
+        "range": {
+          "kind": "chapter",
+          "from": 291,
+          "to": 299
+        },
+        "groupings": {
+          "arc": "mabongsan-wildfire-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Mabongsan_Wildfire?oldid=1066",
+        "note": ""
+      },
+      {
+        "label": "The Outcast",
+        "range": {
+          "kind": "chapter",
+          "from": 300,
+          "to": 301
+        },
+        "groupings": {
+          "arc": "the-outcast-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/The_Outcast?oldid=1069",
+        "note": ""
+      },
+      {
+        "label": "Sigwang Special Rescue Services Preliminary Tournament",
+        "range": {
+          "kind": "chapter",
+          "from": 302,
+          "to": 309
+        },
+        "groupings": {
+          "arc": "sigwang-special-rescue-services-preliminary-tournament-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Sigwang_Special_Rescue_Services_Preliminary_Tournament?oldid=1071",
+        "note": ""
+      },
+      {
+        "label": "Extreme Weather",
+        "range": {
+          "kind": "chapter",
+          "from": 310,
+          "to": 312
+        },
+        "groupings": {
+          "arc": "extreme-weather-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Extreme_Weather?oldid=1073",
+        "note": ""
+      },
+      {
+        "label": "Before The Storm",
+        "range": {
+          "kind": "chapter",
+          "from": 313,
+          "to": 315
+        },
+        "groupings": {
+          "arc": "before-the-storm-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Before_The_Storm?oldid=1075",
+        "note": ""
+      },
+      {
+        "label": "Pushing the Limits",
+        "range": {
+          "kind": "chapter",
+          "from": 316,
+          "to": 323
+        },
+        "groupings": {
+          "arc": "pushing-the-limits-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Pushing_the_Limits?oldid=1077",
+        "note": ""
+      },
+      {
+        "label": "From the sky",
+        "range": {
+          "kind": "chapter",
+          "from": 324,
+          "to": 333
+        },
+        "groupings": {
+          "arc": "from-the-sky-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/From_the_sky?oldid=1079",
+        "note": ""
+      },
+      {
+        "label": "Aura of a Higher Calling",
+        "range": {
+          "kind": "chapter",
+          "from": 334,
+          "to": 341
+        },
+        "groupings": {
+          "arc": "aura-of-a-higher-calling-arc"
+        },
+        "filler": false,
+        "source_url": "https://1second-manhwa.fandom.com/wiki/Aura_of_a_Higher_Calling?oldid=1081",
+        "note": ""
+      }
+    ]
+  },
+  "not_found": {
+    "one-second-webtoon-s3": "1 Second Wiki \"Story Arcs- Season 3\" (https://1second-manhwa.fandom.com/wiki/Story_Arcs-_Season_3?oldid=1971) lists arcs only up to chapter 341 (Aura of a Higher Calling); chapters 342-374 (to the 2026-10-29 finale) have no arc yet.",
+    "one-second-animated-series": "No arc list for the 7-episode animated series."
+  },
+  "summary": "55 arcs from the 1 Second Wiki story-arc pages (season 1: 29, season 2: 12, season 3: 14), by Naver list number (\"Chapter N\" on the wiki = entry N of the Naver list, prologue = 1). The wiki says \"The following naming are not official\": arc names are fan names. Chapter 251 appears on two arcs and is kept on Nightmare Anew. The COVID-19 special (chapters 100-103) is marked filler because the wiki calls it a \"Non canon Spin-Off\". Season 3 chapters 342-374 are not covered."
+}

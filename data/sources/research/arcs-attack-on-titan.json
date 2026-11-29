@@ -1,0 +1,710 @@
+{
+  "universe": "attack-on-titan",
+  "schemes": [
+    {
+      "id": "part",
+      "label": "Part",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "walls",
+          "label": "Walls",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "marley",
+          "label": "Marley",
+          "order": 2,
+          "parent": null
+        }
+      ]
+    },
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": "part",
+      "values": [
+        {
+          "id": "the-titans-son-arc",
+          "label": "The Titan's Son Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "shiganshina-arc",
+          "label": "Shiganshina Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "visit-to-the-industrial-city-arc",
+          "label": "Visit to the Industrial City Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "dissidence-movement-arc",
+          "label": "Dissidence Movement Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "underground-city-arc",
+          "label": "Underground City Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "restoration-of-the-survey-corps-arc",
+          "label": "Restoration of the Survey Corps Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "survival-expedition-arc",
+          "label": "Survival Expedition Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "no-regrets-arc",
+          "label": "No Regrets Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "prologue-arc",
+          "label": "Prologue Arc",
+          "order": 9,
+          "parent": "walls"
+        },
+        {
+          "id": "the-fall-of-shiganshina-arc",
+          "label": "The Fall of Shiganshina Arc",
+          "order": 10,
+          "parent": "walls"
+        },
+        {
+          "id": "humanitys-comeback-arc",
+          "label": "Humanity's Comeback Arc",
+          "order": 11,
+          "parent": "walls"
+        },
+        {
+          "id": "wall-sealing-arc",
+          "label": "Wall Sealing Arc",
+          "order": 12,
+          "parent": "walls"
+        },
+        {
+          "id": "the-struggle-for-trost-arc",
+          "label": "The Struggle for Trost Arc",
+          "order": 13,
+          "parent": "walls"
+        },
+        {
+          "id": "104th-training-corps-arc",
+          "label": "104th Training Corps Arc",
+          "order": 14,
+          "parent": "walls"
+        },
+        {
+          "id": "the-female-titan-arc",
+          "label": "The Female Titan Arc",
+          "order": 15,
+          "parent": "walls"
+        },
+        {
+          "id": "eve-of-the-counterattack-arc",
+          "label": "Eve of the Counterattack Arc",
+          "order": 16,
+          "parent": "walls"
+        },
+        {
+          "id": "the-57th-exterior-scouting-mission-arc",
+          "label": "The 57th Exterior Scouting Mission Arc",
+          "order": 17,
+          "parent": "walls"
+        },
+        {
+          "id": "assault-on-stohess-arc",
+          "label": "Assault on Stohess Arc",
+          "order": 18,
+          "parent": "walls"
+        },
+        {
+          "id": "clash-of-the-titans-arc",
+          "label": "Clash of the Titans Arc",
+          "order": 19,
+          "parent": "walls"
+        },
+        {
+          "id": "royal-government-arc",
+          "label": "Royal Government Arc",
+          "order": 20,
+          "parent": "walls"
+        },
+        {
+          "id": "return-to-shiganshina-arc",
+          "label": "Return to Shiganshina Arc",
+          "order": 21,
+          "parent": "walls"
+        },
+        {
+          "id": "marley-arc",
+          "label": "Marley Arc",
+          "order": 22,
+          "parent": "marley"
+        },
+        {
+          "id": "war-for-paradis-arc",
+          "label": "War for Paradis Arc",
+          "order": 23,
+          "parent": "marley"
+        },
+        {
+          "id": "wall-sina-goodbye-arc",
+          "label": "Wall Sina, Goodbye Arc",
+          "order": 24,
+          "parent": null
+        },
+        {
+          "id": "lost-in-the-cruel-world-arc",
+          "label": "Lost in the Cruel World Arc",
+          "order": 25,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "aot-manga": [
+      "part",
+      "arc"
+    ],
+    "aot-anime": [
+      "part",
+      "arc"
+    ],
+    "aot-btf-manga": [
+      "arc"
+    ],
+    "aot-no-regrets-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "attack-on-titan-manga": [
+      {
+        "label": "Prologue Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "prologue-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Wall Sealing Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 3,
+          "to": 14
+        },
+        "groupings": {
+          "arc": "wall-sealing-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": "Wiki: 12 chapters + 1 side story (Captain Levi, unnumbered, in volume 3)."
+      },
+      {
+        "label": "104th Training Corps Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 15,
+          "to": 18
+        },
+        "groupings": {
+          "arc": "104th-training-corps-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "The Female Titan Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 19,
+          "to": 34
+        },
+        "groupings": {
+          "arc": "the-female-titan-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Clash of the Titans Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 35,
+          "to": 50
+        },
+        "groupings": {
+          "arc": "clash-of-the-titans-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Royal Government Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 51,
+          "to": 70
+        },
+        "groupings": {
+          "arc": "royal-government-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Return to Shiganshina Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 71,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "return-to-shiganshina-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Marley Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 91,
+          "to": 106
+        },
+        "groupings": {
+          "arc": "marley-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "War for Paradis Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 107,
+          "to": 139
+        },
+        "groupings": {
+          "arc": "war-for-paradis-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s1": [
+      {
+        "label": "The Fall of Shiganshina Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "the-fall-of-shiganshina-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": "Overall episode numbers from the Wikipedia season articles, matched by the episode titles the wiki lists."
+      },
+      {
+        "label": "Humanity's Comeback Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "humanitys-comeback-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "The Struggle for Trost Arc",
+        "range": {
+          "kind": "episode",
+          "from": 5,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "the-struggle-for-trost-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Eve of the Counterattack Arc",
+        "range": {
+          "kind": "episode",
+          "from": 14,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "eve-of-the-counterattack-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "The 57th Exterior Scouting Mission Arc",
+        "range": {
+          "kind": "episode",
+          "from": 17,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "the-57th-exterior-scouting-mission-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Assault on Stohess Arc",
+        "range": {
+          "kind": "episode",
+          "from": 23,
+          "to": 25
+        },
+        "groupings": {
+          "arc": "assault-on-stohess-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s2": [
+      {
+        "label": "Clash of the Titans Arc",
+        "range": {
+          "kind": "episode",
+          "from": 26,
+          "to": 37
+        },
+        "groupings": {
+          "arc": "clash-of-the-titans-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s3a": [
+      {
+        "label": "Royal Government Arc",
+        "range": {
+          "kind": "episode",
+          "from": 38,
+          "to": 49
+        },
+        "groupings": {
+          "arc": "royal-government-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s3b": [
+      {
+        "label": "Return to Shiganshina Arc",
+        "range": {
+          "kind": "episode",
+          "from": 50,
+          "to": 59
+        },
+        "groupings": {
+          "arc": "return-to-shiganshina-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s4a": [
+      {
+        "label": "Marley Arc",
+        "range": {
+          "kind": "episode",
+          "from": 60,
+          "to": 68
+        },
+        "groupings": {
+          "arc": "marley-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "War for Paradis Arc",
+        "range": {
+          "kind": "episode",
+          "from": 69,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "war-for-paradis-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s4b": [
+      {
+        "label": "War for Paradis Arc",
+        "range": {
+          "kind": "episode",
+          "from": 76,
+          "to": 87
+        },
+        "groupings": {
+          "arc": "war-for-paradis-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-anime-s4c": [
+      {
+        "label": "War for Paradis Arc",
+        "range": {
+          "kind": "episode",
+          "from": 88,
+          "to": 90
+        },
+        "groupings": {
+          "arc": "war-for-paradis-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": "The wiki lists THE FINAL CHAPTERS Special 1 as episodes \"The Rumbling\", \"The Wings of Freedom\", \"In the Depths of Despair\" = Wikipedia episodes 88-90."
+      }
+    ],
+    "attack-on-titan-anime-s4d": [
+      {
+        "label": "War for Paradis Arc",
+        "range": {
+          "kind": "episode",
+          "from": 91,
+          "to": 94
+        },
+        "groupings": {
+          "arc": "war-for-paradis-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": "Special 2 = Wikipedia episodes 91-94."
+      }
+    ],
+    "attack-on-titan-before-the-fall-manga": [
+      {
+        "label": "The Titan's Son Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 4
+        },
+        "groupings": {
+          "arc": "the-titans-son-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Shiganshina Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 5,
+          "to": 13
+        },
+        "groupings": {
+          "arc": "shiganshina-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Visit to the Industrial City Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 14,
+          "to": 20
+        },
+        "groupings": {
+          "arc": "visit-to-the-industrial-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Dissidence Movement Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 21,
+          "to": 32
+        },
+        "groupings": {
+          "arc": "dissidence-movement-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Underground City Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 33,
+          "to": 40
+        },
+        "groupings": {
+          "arc": "underground-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Restoration of the Survey Corps Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 41,
+          "to": 56
+        },
+        "groupings": {
+          "arc": "restoration-of-the-survey-corps-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Survival Expedition Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 57,
+          "to": 64
+        },
+        "groupings": {
+          "arc": "survival-expedition-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": "Wiki counts 9 chapters including \"To a New Age\", which Wikipedia lists unnumbered after chapter 64 in volume 17."
+      }
+    ],
+    "attack-on-titan-no-regrets-manga": [
+      {
+        "label": "No Regrets Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "no-regrets-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": "Chapter numbers from the Wikipedia volume list (8 numbered chapters; the prologue is unnumbered)."
+      }
+    ],
+    "attack-on-titan-no-regrets-oad": [
+      {
+        "label": "No Regrets Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "no-regrets-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ],
+    "attack-on-titan-lost-girls-oad": [
+      {
+        "label": "Wall Sina, Goodbye Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 2
+        },
+        "groupings": {
+          "arc": "wall-sina-goodbye-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      },
+      {
+        "label": "Lost in the Cruel World Arc",
+        "range": {
+          "kind": "episode",
+          "from": 3,
+          "to": 3
+        },
+        "groupings": {
+          "arc": "lost-in-the-cruel-world-arc"
+        },
+        "filler": false,
+        "source_url": "https://attackontitan.fandom.com/wiki/Story_Arcs?oldid=349608",
+        "note": ""
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [],
+  "not_found": {
+    "attack-on-titan-lost-girls-manga": "The wiki lists the arcs (Wall Sheena, Goodbye: 5 chapters; Lost in the Cruel World: 4 chapters), but Wikipedia restarts chapter numbering in volume 2, so there are no unambiguous chapter numbers. Not segmented.",
+    "attack-on-titan-oads": "Story Arcs page has no arcs for the three main-series OADs.",
+    "spin-off novels / Junior High / live action": "No arcs listed on the wiki Story Arcs page.",
+    "filler": "The wiki flags no arc as filler or anime-original."
+  },
+  "summary": "Arcs from the AoT Wiki Story Arcs page. The manga uses the manga arc names (9 arcs, chapters 1-139); the anime uses the anime arc names where they differ (season 1 splits Prologue / Wall Sealing / Female Titan into The Fall of Shiganshina, Humanity's Comeback, The Struggle for Trost, Eve of the Counterattack, The 57th Exterior Scouting Mission and Assault on Stohess). Parent scheme \"part\" (Walls / Marley) comes from the same page: \"The Attack on Titan manga's story is split into two \"series:\" Walls consists of the story from the Prologue arc to the Return to Shiganshina arc; Marley consists of the Marley arc and the War for Paradis arc\" (citing the official portal); it is applied to the anime too, since the wiki pairs each manga arc with its anime arc. War for Paradis crosses four anime units (69-75, 76-87, 88-90, 91-94). Before the Fall manga (7 arcs) and No Regrets (manga and OAD) and Lost Girls OAD arcs are included with parent null. Chapter boundaries were checked against the Wikipedia chapter list (arc chapter counts and first-chapter titles match)."
+}

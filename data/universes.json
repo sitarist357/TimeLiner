@@ -2550,7 +2550,8 @@
         "url": "https://onepieceworldmap.com/index.html",
         "by": "Library of Ohara",
         "note": "A detailed fan-made map with island maps and lore, made by the Library of Ohara. Shown here from their site with credit; nothing from it is copied into TimeLiner.",
-        "embed": true
+        "embed": true,
+        "open_first": true
       }
     ]
   },
@@ -3808,5 +3809,5620 @@
     "category": "Science fiction",
     "description": "The Duffer Brothers' Netflix series set in 1980s Hawkins, Indiana, with the animated Tales from '85, the canon stage prequel The First Shadow (1959), an announced 1950s prequel series, and tie-in novels and comics.",
     "last_verified": "2026-11-28"
+  },
+  {
+    "id": "pirates-of-the-caribbean",
+    "name": "Pirates of the Caribbean",
+    "short_name": "Pirates",
+    "order": 96,
+    "enabled": true,
+    "accent": {
+      "primary": "#8C6A2F",
+      "secondary": "#1F3A4D"
+    },
+    "default_continuity": "potc-films",
+    "grouping_schemes": [],
+    "data_dir": "pirates-of-the-caribbean",
+    "category": "Action, spy & adventure",
+    "description": "Disney and Jerry Bruckheimer's swashbuckling fantasy films following Captain Jack Sparrow, based on the Disneyland theme-park ride (opened 1967).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "rambo",
+    "name": "Rambo",
+    "short_name": "Rambo",
+    "order": 97,
+    "enabled": true,
+    "accent": {
+      "primary": "#5B6B2E",
+      "secondary": "#8B1E1E"
+    },
+    "default_continuity": "rambo-films",
+    "grouping_schemes": [],
+    "data_dir": "rambo",
+    "category": "Action, spy & adventure",
+    "description": "Sylvester Stallone's Vietnam-veteran action films, from First Blood (1982) to Last Blood (2019) and the 2027 prequel, plus David Morrell's 1972 source novel and the 1986 cartoon.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "die-hard",
+    "name": "Die Hard",
+    "short_name": "Die Hard",
+    "order": 98,
+    "enabled": true,
+    "accent": {
+      "primary": "#C1440E",
+      "secondary": "#1C1C1C"
+    },
+    "default_continuity": "die-hard-films",
+    "grouping_schemes": [],
+    "data_dir": "die-hard",
+    "category": "Action, spy & adventure",
+    "description": "NYPD detective John McClane against terrorists and thieves in five films (1988–2013), plus Roderick Thorp's 1979 source novel Nothing Lasts Forever.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-equalizer",
+    "name": "The Equalizer",
+    "short_name": "Equalizer",
+    "order": 99,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E3A46",
+      "secondary": "#B08D57"
+    },
+    "default_continuity": "equalizer-films",
+    "grouping_schemes": [],
+    "data_dir": "the-equalizer",
+    "category": "Action, spy & adventure",
+    "description": "A former intelligence agent who helps people with nowhere else to turn: the 1985 Edward Woodward series, the Denzel Washington films and the 2021 Queen Latifah series.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-expendables",
+    "name": "The Expendables",
+    "short_name": "Expendables",
+    "order": 100,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A5C3A",
+      "secondary": "#2B2B2B"
+    },
+    "default_continuity": "expendables-films",
+    "grouping_schemes": [],
+    "data_dir": "the-expendables",
+    "category": "Action, spy & adventure",
+    "description": "Sylvester Stallone's ensemble mercenary films, a tribute to 1980s and 1990s action cinema: four films (2010–2023).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "zelda",
+    "name": "The Legend of Zelda",
+    "short_name": "Zelda",
+    "order": 101,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F7A3A",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "zelda-main",
+    "grouping_schemes": [],
+    "data_dir": "zelda",
+    "category": "Video games",
+    "description": "Nintendo's action-adventure series in the order of its official timeline (Hyrule Historia and the Encyclopedia), with the Downfall, Child and Adult branches after Ocarina of Time, plus the Hyrule Warriors spin-offs, the CD-i games, the 1989 cartoon and the live-action film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-incredibles",
+    "name": "The Incredibles",
+    "short_name": "Incredibles",
+    "order": 102,
+    "enabled": true,
+    "accent": {
+      "primary": "#D7262E",
+      "secondary": "#F2A900"
+    },
+    "default_continuity": "incredibles-films",
+    "grouping_schemes": [],
+    "data_dir": "the-incredibles",
+    "category": "Superheroes",
+    "description": "Pixar's superhero family in a retro-futuristic 1960s: the films, the home-video shorts and the video games.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "subnautica",
+    "name": "Subnautica",
+    "short_name": "Subnautica",
+    "order": 103,
+    "enabled": true,
+    "accent": {
+      "primary": "#1BA3C6",
+      "secondary": "#F2A33A"
+    },
+    "default_continuity": "subnautica-main",
+    "grouping_schemes": [],
+    "data_dir": "subnautica",
+    "category": "Video games",
+    "description": "Unknown Worlds' underwater survival games: stranded on the alien ocean planet 4546B, and later on the ocean moon Proteus.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "team-fortress",
+    "name": "Team Fortress",
+    "short_name": "Team Fortress",
+    "order": 104,
+    "enabled": true,
+    "accent": {
+      "primary": "#B8383B",
+      "secondary": "#5885A2"
+    },
+    "default_continuity": "team-fortress-main",
+    "grouping_schemes": [],
+    "data_dir": "team-fortress",
+    "category": "Video games",
+    "description": "Valve's RED vs. BLU mercenary shooters and the webcomics behind them, from Zepheniah Mann's 1850 will to the end of the Australium hunt in 1972.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "uncharted",
+    "name": "Uncharted",
+    "short_name": "Uncharted",
+    "order": 105,
+    "enabled": true,
+    "accent": {
+      "primary": "#C9A227",
+      "secondary": "#7A4B2A"
+    },
+    "default_continuity": "uncharted-main",
+    "grouping_schemes": [],
+    "data_dir": "uncharted",
+    "category": "Video games",
+    "description": "Naughty Dog's treasure-hunting adventures with Nathan Drake and Chloe Frazer, plus the Vita spin-offs, tie-in comics and novel, and the 2022 film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "call-of-duty",
+    "name": "Call of Duty",
+    "short_name": "Call of Duty",
+    "order": 106,
+    "enabled": true,
+    "accent": {
+      "primary": "#C9A227",
+      "secondary": "#4B5320"
+    },
+    "default_continuity": "cod-black-ops",
+    "grouping_schemes": [],
+    "data_dir": "call-of-duty",
+    "category": "Video games",
+    "description": "Activision's first-person shooter series: World War II campaigns, the Modern Warfare and Black Ops sagas, and the stand-alone future wars of Ghosts, Advanced Warfare and Infinite Warfare.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "final-fantasy",
+    "name": "Final Fantasy",
+    "short_name": "Final Fantasy",
+    "order": 107,
+    "enabled": true,
+    "accent": {
+      "primary": "#2B6CB0",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "ff-vii",
+    "grouping_schemes": [],
+    "data_dir": "final-fantasy",
+    "category": "Video games",
+    "description": "Square Enix's role-playing anthology: each numbered game is its own world, from the 1987 original to XVI, with the VII Compilation and Remake trilogy, Ivalice, the XIII trilogy, the online worlds of XI and XIV, and The Spirits Within.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "god-of-war",
+    "name": "God of War",
+    "short_name": "God of War",
+    "order": 108,
+    "enabled": true,
+    "accent": {
+      "primary": "#FF7207",
+      "secondary": "#4D86BB"
+    },
+    "default_continuity": "god-of-war-main",
+    "grouping_schemes": [],
+    "data_dir": "god-of-war",
+    "category": "Video games",
+    "description": "Santa Monica Studio's mythological action saga: Kratos from his Spartan youth and the Greek gods to the Norse realms, with Faye's story in Laufey, plus tie-in comics and novelizations.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "splinter-cell",
+    "name": "Tom Clancy's Splinter Cell",
+    "short_name": "Splinter Cell",
+    "order": 109,
+    "enabled": true,
+    "accent": {
+      "primary": "#7BC043",
+      "secondary": "#1F2A1F"
+    },
+    "default_continuity": "splinter-cell-main",
+    "grouping_schemes": [],
+    "data_dir": "splinter-cell",
+    "category": "Video games",
+    "description": "Ubisoft's stealth-espionage series: Sam Fisher of the NSA's Third Echelon, and later Fourth Echelon, from 2004 to the 2025 Netflix series Deathwatch, with the tie-in novels.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "hitman",
+    "name": "Hitman",
+    "short_name": "Hitman",
+    "order": 110,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "hitman-games",
+    "grouping_schemes": [],
+    "data_dir": "hitman",
+    "category": "Video games",
+    "description": "IO Interactive's stealth-assassination series following Agent 47 from his 1999 escape to the World of Assassination trilogy, with tie-in novels and a comic, plus two separate films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "bleach",
+    "name": "Bleach",
+    "short_name": "Bleach",
+    "order": 111,
+    "enabled": true,
+    "accent": {
+      "primary": "#F47B20",
+      "secondary": "#1C1C1C"
+    },
+    "default_continuity": "bleach-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "agent-of-the-shinigami-arc",
+            "label": "Agent of the Shinigami arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "soul-society-the-sneak-entry-arc",
+            "label": "Soul Society: The Sneak Entry arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "soul-society-the-rescue-arc",
+            "label": "Soul Society: The Rescue arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "the-bount-arc",
+            "label": "The Bount arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "the-bount-assault-on-soul-society-arc",
+            "label": "The Bount: Assault on Soul Society arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "arrancar-the-arrival-arc",
+            "label": "Arrancar: The Arrival arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "arrancar-the-hueco-mundo-sneak-entry-arc",
+            "label": "Arrancar: The Hueco Mundo Sneak Entry arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "arrancar-the-fierce-fight-arc",
+            "label": "Arrancar: The Fierce Fight arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "the-new-captain-shusuke-amagai-arc",
+            "label": "The New Captain Shūsuke Amagai arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "arrancar-vs-shinigami-arc",
+            "label": "Arrancar vs. Shinigami arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "the-past-arc",
+            "label": "The Past arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "arrancar-decisive-battle-of-karakura-arc",
+            "label": "Arrancar: Decisive Battle of Karakura arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "zanpakuto-unknown-tales-arc",
+            "label": "Zanpakutō Unknown Tales arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "beast-swords-arc",
+            "label": "Beast Swords arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "arrancar-downfall-arc",
+            "label": "Arrancar: Downfall arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "gotei-13-invading-army-arc",
+            "label": "Gotei 13 Invading Army arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "the-lost-substitute-shinigami-arc",
+            "label": "The Lost Substitute Shinigami arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "thousand-year-blood-war-the-blood-warfare-arc",
+            "label": "Thousand-Year Blood War: The Blood Warfare arc",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "thousand-year-blood-war-the-separation-arc",
+            "label": "Thousand-Year Blood War: The Separation arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "thousand-year-blood-war-the-conflict-arc",
+            "label": "Thousand-Year Blood War: The Conflict arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "thousand-year-blood-war-the-calamity-arc",
+            "label": "Thousand-Year Blood War: The Calamity arc",
+            "order": 21,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "bleach",
+    "category": "Anime & tokusatsu",
+    "description": "Tite Kubo's manga about Soul Reaper Ichigo Kurosaki, its 2004 anime and the Thousand-Year Blood War sequel, four non-canon animated films and a 2018 live-action film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "hunter-x-hunter",
+    "name": "Hunter × Hunter",
+    "short_name": "Hunter × Hunter",
+    "order": 112,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E8B57",
+      "secondary": "#F2C14E"
+    },
+    "default_continuity": "hxh-anime-2011",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "hunter-exam-arc",
+            "label": "Hunter Exam arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "heavens-arena-arc",
+            "label": "Heavens Arena arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "yorknew-city-arc",
+            "label": "Yorknew City arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "greed-island-arc",
+            "label": "Greed Island arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "chimera-ant-arc",
+            "label": "Chimera Ant arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "13th-hunter-chairman-election-arc",
+            "label": "13th Hunter Chairman Election arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "succession-contest-arc",
+            "label": "Succession Contest arc",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "hunter-x-hunter",
+    "category": "Anime & tokusatsu",
+    "description": "Yoshihiro Togashi's manga about Gon Freecss's search for his Hunter father, the 1999 anime with its OVAs, the 2011 Madhouse reboot and two 2013 films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "my-hero-academia",
+    "name": "My Hero Academia",
+    "short_name": "My Hero Academia",
+    "order": 113,
+    "enabled": true,
+    "accent": {
+      "primary": "#1E8C4E",
+      "secondary": "#E8B828"
+    },
+    "default_continuity": "mha-anime",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Saga",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "ua-beginnings-saga",
+            "label": "U.A. Beginnings Saga",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "rise-of-villains-saga",
+            "label": "Rise of Villains Saga",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "final-act-saga",
+            "label": "Final Act Saga",
+            "order": 3,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "entrance-exam-arc",
+            "label": "Entrance Exam Arc",
+            "order": 1,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "quirk-apprehension-test-arc",
+            "label": "Quirk Apprehension Test Arc",
+            "order": 2,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "battle-trial-arc",
+            "label": "Battle Trial Arc",
+            "order": 3,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "usj-arc",
+            "label": "U.S.J. Arc",
+            "order": 4,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "ua-sports-festival-arc",
+            "label": "U.A. Sports Festival Arc",
+            "order": 5,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "vs-hero-killer-arc",
+            "label": "Vs. Hero Killer Arc",
+            "order": 6,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "final-exams-arc",
+            "label": "Final Exams Arc",
+            "order": 7,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "forest-training-camp-arc",
+            "label": "Forest Training Camp Arc",
+            "order": 8,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "hideout-raid-arc",
+            "label": "Hideout Raid Arc",
+            "order": 9,
+            "parent": "ua-beginnings-saga"
+          },
+          {
+            "id": "provisional-hero-license-exam-arc",
+            "label": "Provisional Hero License Exam Arc",
+            "order": 10,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "shie-hassaikai-arc",
+            "label": "Shie Hassaikai Arc",
+            "order": 11,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "remedial-course-arc",
+            "label": "Remedial Course Arc",
+            "order": 12,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "ua-school-festival-arc",
+            "label": "U.A. School Festival Arc",
+            "order": 13,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "pro-hero-arc",
+            "label": "Pro Hero Arc",
+            "order": 14,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "joint-training-arc",
+            "label": "Joint Training Arc",
+            "order": 15,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "meta-liberation-army-arc",
+            "label": "Meta Liberation Army Arc",
+            "order": 16,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "endeavor-agency-arc",
+            "label": "Endeavor Agency Arc",
+            "order": 17,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "paranormal-liberation-war-arc",
+            "label": "Paranormal Liberation War Arc",
+            "order": 18,
+            "parent": "rise-of-villains-saga"
+          },
+          {
+            "id": "dark-hero-arc",
+            "label": "Dark Hero Arc",
+            "order": 19,
+            "parent": "final-act-saga"
+          },
+          {
+            "id": "star-and-stripe-arc",
+            "label": "Star and Stripe Arc",
+            "order": 20,
+            "parent": "final-act-saga"
+          },
+          {
+            "id": "ua-traitor-arc",
+            "label": "U.A. Traitor Arc",
+            "order": 21,
+            "parent": "final-act-saga"
+          },
+          {
+            "id": "final-war-arc",
+            "label": "Final War Arc",
+            "order": 22,
+            "parent": "final-act-saga"
+          },
+          {
+            "id": "epilogue-arc",
+            "label": "Epilogue Arc",
+            "order": 23,
+            "parent": "final-act-saga"
+          },
+          {
+            "id": "vigilantes-beginnings-arc",
+            "label": "Vigilantes Beginnings Arc",
+            "order": 101,
+            "parent": null
+          },
+          {
+            "id": "stendhal-arc",
+            "label": "Stendhal Arc",
+            "order": 102,
+            "parent": null
+          },
+          {
+            "id": "senpai-arc",
+            "label": "Senpai Arc",
+            "order": 103,
+            "parent": null
+          },
+          {
+            "id": "vs-queen-bee-arc",
+            "label": "Vs. Queen Bee Arc",
+            "order": 104,
+            "parent": null
+          },
+          {
+            "id": "osaka-incident-arc",
+            "label": "Osaka Incident Arc",
+            "order": 105,
+            "parent": null
+          },
+          {
+            "id": "team-ups-arc",
+            "label": "Team Ups Arc",
+            "order": 106,
+            "parent": null
+          },
+          {
+            "id": "sky-egg-arc",
+            "label": "Sky Egg Arc",
+            "order": 107,
+            "parent": null
+          },
+          {
+            "id": "school-days-arc",
+            "label": "School Days Arc",
+            "order": 108,
+            "parent": null
+          },
+          {
+            "id": "final-performance-arc",
+            "label": "Final Performance Arc",
+            "order": 109,
+            "parent": null
+          },
+          {
+            "id": "underground-masquerade-arc",
+            "label": "Underground Masquerade Arc",
+            "order": 110,
+            "parent": null
+          },
+          {
+            "id": "naruhata-lockdown-arc",
+            "label": "Naruhata Lockdown Arc",
+            "order": 111,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "my-hero-academia",
+    "category": "Anime & tokusatsu",
+    "description": "Kōhei Horikoshi's superhero-school manga (2014-2024) and Bones' anime (2016-2025) with its bonus special, four original-story films and the prequel spin-off Vigilantes (manga and anime).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "spy-x-family",
+    "name": "Spy × Family",
+    "short_name": "Spy × Family",
+    "order": 114,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8463D",
+      "secondary": "#2F3E55"
+    },
+    "default_continuity": "spy-x-family-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "introduction-arc",
+            "label": "Introduction Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "admissions-interview-arc",
+            "label": "Admissions Interview Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "eden-beginnings-arc",
+            "label": "Eden Beginnings Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "secret-police-arc",
+            "label": "Secret Police Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "stella-star-arc",
+            "label": "Stella Star Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "doggy-crisis-arc",
+            "label": "Doggy Crisis Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "midterm-exams-arc",
+            "label": "Midterm Exams Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "campbelldon-tennis-arc",
+            "label": "Campbelldon Tennis Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "imperial-scholars-mixer-arc",
+            "label": "Imperial Scholars Mixer Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "cruise-adventure-arc",
+            "label": "Cruise Adventure Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "loids-past-arc",
+            "label": "Loid's Past Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "friendship-schemes-arc",
+            "label": "Friendship Schemes Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "bus-hijacking-arc",
+            "label": "Bus Hijacking Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "wheeler-arc",
+            "label": "Wheeler Arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "term-finals-arc",
+            "label": "Term Finals Arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "love-and-war-arc",
+            "label": "Love and War Arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "term-break-arc",
+            "label": "Term Break Arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "new-term-arc",
+            "label": "New Term Arc",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "poacher-hunting-arc",
+            "label": "Poacher Hunting Arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "eden-scandal-arc",
+            "label": "Eden Scandal Arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "tv-island-arc",
+            "label": "TV Island Arc",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "sss-gathering-arc",
+            "label": "SSS Gathering Arc",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "hospital-investigation-arc",
+            "label": "Hospital Investigation Arc",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "current-arc",
+            "label": "Current Arc",
+            "order": 24,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "spy-x-family",
+    "category": "Anime & tokusatsu",
+    "description": "Tatsuya Endo's spy-comedy manga about a fake family of a spy, an assassin and a telepath, its anime and the film Code: White.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dr-stone",
+    "name": "Dr. Stone",
+    "short_name": "Dr. Stone",
+    "order": 115,
+    "enabled": true,
+    "accent": {
+      "primary": "#3E9B4F",
+      "secondary": "#E7B92F"
+    },
+    "default_continuity": "dr-stone-anime",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Saga",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "prologue-saga",
+            "label": "Prologue Saga",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "ishigami-village-saga",
+            "label": "Ishigami Village Saga",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "stone-wars-saga",
+            "label": "Stone Wars Saga",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "source-of-the-petrification-saga",
+            "label": "Source of the Petrification Saga",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "the-truth-of-the-petrification-saga",
+            "label": "The Truth of the Petrification Saga",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "stone-to-space-saga",
+            "label": "Stone to Space Saga",
+            "order": 6,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "stone-formula-arc",
+            "label": "Stone Formula Arc",
+            "order": 1,
+            "parent": "prologue-saga"
+          },
+          {
+            "id": "vs-tsukasa-arc",
+            "label": "Vs. Tsukasa Arc",
+            "order": 2,
+            "parent": "prologue-saga"
+          },
+          {
+            "id": "kingdom-of-science-arc",
+            "label": "Kingdom of Science Arc",
+            "order": 3,
+            "parent": "ishigami-village-saga"
+          },
+          {
+            "id": "village-games-arc",
+            "label": "Village Games Arc",
+            "order": 4,
+            "parent": "ishigami-village-saga"
+          },
+          {
+            "id": "village-origins-arc",
+            "label": "Village Origins Arc",
+            "order": 5,
+            "parent": "ishigami-village-saga"
+          },
+          {
+            "id": "vs-hyoga-arc",
+            "label": "Vs. Hyoga Arc",
+            "order": 6,
+            "parent": "stone-wars-saga"
+          },
+          {
+            "id": "communications-arc",
+            "label": "Communications Arc",
+            "order": 7,
+            "parent": "stone-wars-saga"
+          },
+          {
+            "id": "age-of-exploration-arc",
+            "label": "Age of Exploration Arc",
+            "order": 8,
+            "parent": "source-of-the-petrification-saga"
+          },
+          {
+            "id": "treasure-island-arc",
+            "label": "Treasure Island Arc",
+            "order": 9,
+            "parent": "source-of-the-petrification-saga"
+          },
+          {
+            "id": "new-america-city-arc",
+            "label": "New America City Arc",
+            "order": 10,
+            "parent": "the-truth-of-the-petrification-saga"
+          },
+          {
+            "id": "south-america-arc",
+            "label": "South America Arc",
+            "order": 11,
+            "parent": "the-truth-of-the-petrification-saga"
+          },
+          {
+            "id": "new-stone-world-arc",
+            "label": "New Stone World Arc",
+            "order": 12,
+            "parent": "the-truth-of-the-petrification-saga"
+          },
+          {
+            "id": "globetrotting-arc",
+            "label": "Globetrotting Arc",
+            "order": 13,
+            "parent": "the-truth-of-the-petrification-saga"
+          },
+          {
+            "id": "moon-mission-arc",
+            "label": "Moon Mission Arc",
+            "order": 14,
+            "parent": "stone-to-space-saga"
+          }
+        ]
+      }
+    ],
+    "data_dir": "dr-stone",
+    "category": "Anime & tokusatsu",
+    "description": "Riichiro Inagaki and Boichi's science-adventure manga, in which humanity is petrified in 2019 and Senku Ishigami rebuilds civilisation from 5738, and its TMS anime with the Ryusui special.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "akane-banashi",
+    "name": "Akane-banashi",
+    "short_name": "Akane-banashi",
+    "order": 116,
+    "enabled": true,
+    "accent": {
+      "primary": "#E0457B",
+      "secondary": "#2B2A4C"
+    },
+    "default_continuity": "akane-banashi-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "intro-arc",
+            "label": "Intro Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "kyoji-mentor-arc",
+            "label": "Kyoji Mentor Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "karaku-cup-arc",
+            "label": "Karaku Cup Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "zenza-training-arc",
+            "label": "Zenza Training Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "fetching-tea-arc",
+            "label": "Fetching Tea Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "zenza-renseikai-arc",
+            "label": "Zenza Renseikai Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "changing-time-arc",
+            "label": "Changing Time Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "shikisai-festival-arc",
+            "label": "Shikisai Festival Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "chocho-arc",
+            "label": "Chocho Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "four-person-event-arc",
+            "label": "Four-Person Event Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "futatsume-debut-event-arc",
+            "label": "Futatsume Debut Event Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "maikerus-shinuchi-promotion-test-arc",
+            "label": "Maikeru's Shin'uchi Promotion Test Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "shiguma-solo-event-arc",
+            "label": "Shiguma Solo Event Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "arakawa-school-past-arc",
+            "label": "Arakawa School Past Arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "futatsume-arc",
+            "label": "Futatsume Arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "zuiun-prize-arc",
+            "label": "Zuiun Prize Arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "isshokai-arc",
+            "label": "Isshokai Arc",
+            "order": 17,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "akane-banashi",
+    "category": "Anime & tokusatsu",
+    "description": "Yuki Suenaga and Takamasa Moue's manga about Akane Osaki's climb through the ranks of rakugo storytelling to vindicate her expelled father, and its TV anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kagurabachi",
+    "name": "Kagurabachi",
+    "short_name": "Kagurabachi",
+    "order": 117,
+    "enabled": true,
+    "accent": {
+      "primary": "#B23A26",
+      "secondary": "#1C1C22"
+    },
+    "default_continuity": "kagurabachi-manga",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "vs-sojo-arc",
+            "label": "Vs. Sojo Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "rakuzaichi-arc",
+            "label": "Rakuzaichi Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "sword-bearer-assassination-arc",
+            "label": "Sword Bearer Assassination Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "seitei-war-arc",
+            "label": "Seitei War Arc",
+            "order": 4,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "kagurabachi",
+    "category": "Anime & tokusatsu",
+    "description": "Takeru Hokazono's dark-fantasy manga about Chihiro Rokuhira hunting the Enchanted Blades stolen from his murdered swordsmith father, and its upcoming TV anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "kpop-demon-hunters",
+    "name": "KPop Demon Hunters",
+    "short_name": "KPop Demon Hunters",
+    "order": 118,
+    "enabled": true,
+    "accent": {
+      "primary": "#E5368F",
+      "secondary": "#3A2A8C"
+    },
+    "default_continuity": "kpdh-main",
+    "grouping_schemes": [],
+    "data_dir": "kpop-demon-hunters",
+    "category": "Animation & toys",
+    "description": "Sony Pictures Animation's Netflix musical about Huntrix, a K-pop girl group who secretly hunt demons, and the rival demon boy band the Saja Boys; plus the announced sequel.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "attack-on-titan",
+    "name": "Attack on Titan",
+    "short_name": "AoT",
+    "order": 119,
+    "enabled": true,
+    "accent": {
+      "primary": "#7a2e1f",
+      "secondary": "#3f5a3a"
+    },
+    "default_continuity": "aot-anime",
+    "grouping_schemes": [
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "walls",
+            "label": "Walls",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "marley",
+            "label": "Marley",
+            "order": 2,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "part",
+        "values": [
+          {
+            "id": "the-titans-son-arc",
+            "label": "The Titan's Son Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "shiganshina-arc",
+            "label": "Shiganshina Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "visit-to-the-industrial-city-arc",
+            "label": "Visit to the Industrial City Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "dissidence-movement-arc",
+            "label": "Dissidence Movement Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "underground-city-arc",
+            "label": "Underground City Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "restoration-of-the-survey-corps-arc",
+            "label": "Restoration of the Survey Corps Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "survival-expedition-arc",
+            "label": "Survival Expedition Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "no-regrets-arc",
+            "label": "No Regrets Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "prologue-arc",
+            "label": "Prologue Arc",
+            "order": 9,
+            "parent": "walls"
+          },
+          {
+            "id": "the-fall-of-shiganshina-arc",
+            "label": "The Fall of Shiganshina Arc",
+            "order": 10,
+            "parent": "walls"
+          },
+          {
+            "id": "humanitys-comeback-arc",
+            "label": "Humanity's Comeback Arc",
+            "order": 11,
+            "parent": "walls"
+          },
+          {
+            "id": "wall-sealing-arc",
+            "label": "Wall Sealing Arc",
+            "order": 12,
+            "parent": "walls"
+          },
+          {
+            "id": "the-struggle-for-trost-arc",
+            "label": "The Struggle for Trost Arc",
+            "order": 13,
+            "parent": "walls"
+          },
+          {
+            "id": "104th-training-corps-arc",
+            "label": "104th Training Corps Arc",
+            "order": 14,
+            "parent": "walls"
+          },
+          {
+            "id": "the-female-titan-arc",
+            "label": "The Female Titan Arc",
+            "order": 15,
+            "parent": "walls"
+          },
+          {
+            "id": "eve-of-the-counterattack-arc",
+            "label": "Eve of the Counterattack Arc",
+            "order": 16,
+            "parent": "walls"
+          },
+          {
+            "id": "the-57th-exterior-scouting-mission-arc",
+            "label": "The 57th Exterior Scouting Mission Arc",
+            "order": 17,
+            "parent": "walls"
+          },
+          {
+            "id": "assault-on-stohess-arc",
+            "label": "Assault on Stohess Arc",
+            "order": 18,
+            "parent": "walls"
+          },
+          {
+            "id": "clash-of-the-titans-arc",
+            "label": "Clash of the Titans Arc",
+            "order": 19,
+            "parent": "walls"
+          },
+          {
+            "id": "royal-government-arc",
+            "label": "Royal Government Arc",
+            "order": 20,
+            "parent": "walls"
+          },
+          {
+            "id": "return-to-shiganshina-arc",
+            "label": "Return to Shiganshina Arc",
+            "order": 21,
+            "parent": "walls"
+          },
+          {
+            "id": "marley-arc",
+            "label": "Marley Arc",
+            "order": 22,
+            "parent": "marley"
+          },
+          {
+            "id": "war-for-paradis-arc",
+            "label": "War for Paradis Arc",
+            "order": 23,
+            "parent": "marley"
+          },
+          {
+            "id": "wall-sina-goodbye-arc",
+            "label": "Wall Sina, Goodbye Arc",
+            "order": 24,
+            "parent": null
+          },
+          {
+            "id": "lost-in-the-cruel-world-arc",
+            "label": "Lost in the Cruel World Arc",
+            "order": 25,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "attack-on-titan",
+    "category": "Anime & tokusatsu",
+    "description": "Hajime Isayama's manga about the walled island of Paradis and the Titans, its four-season anime, OADs and finale film, the Before the Fall, No Regrets and Lost Girls spin-offs, the Junior High parody and the 2015 live-action films.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-fable",
+    "name": "The Fable",
+    "short_name": "The Fable",
+    "order": 120,
+    "enabled": true,
+    "accent": {
+      "primary": "#1f1f1f",
+      "secondary": "#c8a03c"
+    },
+    "default_continuity": "fable-manga",
+    "grouping_schemes": [],
+    "data_dir": "the-fable",
+    "category": "Anime & tokusatsu",
+    "description": "Katsuhisa Minami's manga about a legendary hitman ordered to live a year as an ordinary man in Osaka without killing anyone, its two sequel series, the live-action films and the anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "jujutsu-kaisen",
+    "name": "Jujutsu Kaisen",
+    "short_name": "Jujutsu Kaisen",
+    "order": 121,
+    "enabled": true,
+    "accent": {
+      "primary": "#5B2A86",
+      "secondary": "#1F2937"
+    },
+    "default_continuity": "jjk-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "cursed-child-arc",
+            "label": "Cursed Child Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "fearsome-womb-arc",
+            "label": "Fearsome Womb Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "vs-mahito-arc",
+            "label": "Vs. Mahito Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "kyoto-goodwill-event-arc",
+            "label": "Kyoto Goodwill Event Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "death-painting-arc",
+            "label": "Death Painting Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "gojos-past-arc",
+            "label": "Gojo's Past Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "shibuya-incident-arc",
+            "label": "Shibuya Incident Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "culling-game-arc",
+            "label": "Culling Game Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "shinjuku-showdown-arc",
+            "label": "Shinjuku Showdown Arc",
+            "order": 9,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "jujutsu-kaisen",
+    "category": "Anime & tokusatsu",
+    "description": "Gege Akutami's dark-fantasy manga about Yuji Itadori and the sorcerers of Jujutsu High: the prologue Jujutsu Kaisen 0, the main series, the 2086 sequel Modulo, and MAPPA's anime series and film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "demon-slayer",
+    "name": "Demon Slayer: Kimetsu no Yaiba",
+    "short_name": "Demon Slayer",
+    "order": 122,
+    "enabled": true,
+    "accent": {
+      "primary": "#0E7C66",
+      "secondary": "#B91C1C"
+    },
+    "default_continuity": "ds-anime",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Saga",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "unwavering-resolve-arc-saga",
+            "label": "Unwavering Resolve Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "mugen-train-arc-saga",
+            "label": "Mugen Train Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "entertainment-district-arc-saga",
+            "label": "Entertainment District Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "swordsmith-village-arc-saga",
+            "label": "Swordsmith Village Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "hashira-training-arc-saga",
+            "label": "Hashira Training Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "final-battle-arc-saga",
+            "label": "Final Battle Arc",
+            "order": 6,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "final-selection-arc",
+            "label": "Final Selection Arc",
+            "order": 1,
+            "parent": "unwavering-resolve-arc-saga"
+          },
+          {
+            "id": "kidnappers-bog-arc",
+            "label": "Kidnapper's Bog Arc",
+            "order": 2,
+            "parent": "unwavering-resolve-arc-saga"
+          },
+          {
+            "id": "asakusa-arc",
+            "label": "Asakusa Arc",
+            "order": 3,
+            "parent": "unwavering-resolve-arc-saga"
+          },
+          {
+            "id": "tsuzumi-mansion-arc",
+            "label": "Tsuzumi Mansion Arc",
+            "order": 4,
+            "parent": "unwavering-resolve-arc-saga"
+          },
+          {
+            "id": "mount-natagumo-arc",
+            "label": "Mount Natagumo Arc",
+            "order": 5,
+            "parent": "unwavering-resolve-arc-saga"
+          },
+          {
+            "id": "rehabilitation-training-arc",
+            "label": "Rehabilitation Training Arc",
+            "order": 6,
+            "parent": "unwavering-resolve-arc-saga"
+          },
+          {
+            "id": "mugen-train-arc",
+            "label": "Mugen Train Arc",
+            "order": 7,
+            "parent": "mugen-train-arc-saga"
+          },
+          {
+            "id": "entertainment-district-arc",
+            "label": "Entertainment District Arc",
+            "order": 8,
+            "parent": "entertainment-district-arc-saga"
+          },
+          {
+            "id": "swordsmith-village-arc",
+            "label": "Swordsmith Village Arc",
+            "order": 9,
+            "parent": "swordsmith-village-arc-saga"
+          },
+          {
+            "id": "hashira-training-arc",
+            "label": "Hashira Training Arc",
+            "order": 10,
+            "parent": "hashira-training-arc-saga"
+          },
+          {
+            "id": "infinity-castle-arc",
+            "label": "Infinity Castle Arc",
+            "order": 11,
+            "parent": "final-battle-arc-saga"
+          },
+          {
+            "id": "sunrise-countdown-arc",
+            "label": "Sunrise Countdown Arc",
+            "order": 12,
+            "parent": "final-battle-arc-saga"
+          }
+        ]
+      }
+    ],
+    "data_dir": "demon-slayer",
+    "category": "Anime & tokusatsu",
+    "description": "Koyoharu Gotouge's Taishō-era manga about Tanjiro Kamado and the Demon Slayer Corps, and Ufotable's anime: five TV arcs, Mugen Train and the Infinity Castle film trilogy.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "sakamoto-days",
+    "name": "Sakamoto Days",
+    "short_name": "Sakamoto Days",
+    "order": 123,
+    "enabled": true,
+    "accent": {
+      "primary": "#C10107",
+      "secondary": "#F2C94C"
+    },
+    "default_continuity": "sd-anime",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "amusement-park-arc",
+            "label": "Amusement Park Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "lab-arc",
+            "label": "Lab Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "death-row-prisoners-arc",
+            "label": "Death Row Prisoners Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "jcc-transfer-exams-arc",
+            "label": "JCC Transfer Exams Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "jcc-infiltration-arc",
+            "label": "JCC Infiltration Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "taro-sakamotos-past-arc",
+            "label": "Taro Sakamoto's Past Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "bangkok-arc",
+            "label": "Bangkok Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "assassin-exhibition-of-the-century-arc",
+            "label": "Assassin Exhibition of the Century Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "jaa-jail-arc",
+            "label": "JAA Jail Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "new-jaa-arc",
+            "label": "New JAA Arc",
+            "order": 10,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "sakamoto-days",
+    "category": "Anime & tokusatsu",
+    "description": "Yuto Suzuki's action-comedy manga about a retired legendary hitman turned convenience-store owner, with TMS Entertainment's anime and a 2026 live-action film.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "hardcore-leveling-warrior",
+    "name": "Hardcore Leveling Warrior",
+    "short_name": "HLW",
+    "order": 124,
+    "enabled": true,
+    "accent": {
+      "primary": "#1E6FD9",
+      "secondary": "#F2B705"
+    },
+    "default_continuity": "hlw-main",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "ryus-candidates-arc",
+            "label": "Ryu's Candidates Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "the-path-of-trials-arc",
+            "label": "The Path of Trials Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "mind-exam-arc",
+            "label": "Mind Exam Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "ensemble-exam-arc",
+            "label": "Ensemble Exam Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "knight-errantry-arc",
+            "label": "Knight Errantry Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "yuseong-invasion-arc",
+            "label": "Yuseong Invasion Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "treasure-arena-arc",
+            "label": "Treasure Arena Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "loop-dungeon-arc",
+            "label": "Loop Dungeon Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "demon-war-arc",
+            "label": "Demon War Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "cheongsan-arc",
+            "label": "Cheongsan Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "the-reset-arc",
+            "label": "The Reset Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "dungeon-of-black-magic-arc",
+            "label": "Dungeon of Black Magic Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "leaf-dungeon-arc",
+            "label": "Leaf Dungeon Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "personal-attribute-arc",
+            "label": "Personal Attribute Arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "combat-tournament-prelude-arc",
+            "label": "Combat Tournament Prelude Arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "preliminary-round-arc",
+            "label": "Preliminary Round Arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "subjugation-round-arc",
+            "label": "Subjugation Round Arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "zara-guild-arc",
+            "label": "Zara Guild Arc",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "the-hohoian-arc",
+            "label": "The Hohoian Arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "the-undead-in-cobalt-castle-arc",
+            "label": "The Undead in Cobalt Castle Arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "siege-round-prelude-arc",
+            "label": "Siege Round Prelude Arc",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "genesis-arc",
+            "label": "Genesis Arc",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "siege-round-arc",
+            "label": "Siege Round Arc",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "pooh-upooh-retrieval-arc",
+            "label": "Pooh Upooh Retrieval Arc",
+            "order": 24,
+            "parent": null
+          },
+          {
+            "id": "darks-birthday-arc",
+            "label": "Dark's Birthday Arc",
+            "order": 25,
+            "parent": null
+          },
+          {
+            "id": "post-darks-birthday-arc",
+            "label": "Post-Dark's Birthday Arc",
+            "order": 26,
+            "parent": null
+          },
+          {
+            "id": "martial-arts-combat-round-prelude-arc",
+            "label": "Martial Arts Combat Round Prelude Arc",
+            "order": 27,
+            "parent": null
+          },
+          {
+            "id": "martial-arts-combat-round-quarterfinals-arc",
+            "label": "Martial Arts Combat Round Quarterfinals Arc",
+            "order": 28,
+            "parent": null
+          },
+          {
+            "id": "the-trial-of-a-dragon-arc",
+            "label": "The Trial of a Dragon Arc",
+            "order": 29,
+            "parent": null
+          },
+          {
+            "id": "martial-arts-combat-round-semifinals-arc",
+            "label": "Martial Arts Combat Round Semifinals Arc",
+            "order": 30,
+            "parent": null
+          },
+          {
+            "id": "escape-from-seoul-arc",
+            "label": "Escape From Seoul Arc",
+            "order": 31,
+            "parent": null
+          },
+          {
+            "id": "martial-arts-combat-round-final-arc",
+            "label": "Martial Arts Combat Round Final Arc",
+            "order": 32,
+            "parent": null
+          },
+          {
+            "id": "ragnarok-arc",
+            "label": "Ragnarök Arc",
+            "order": 33,
+            "parent": null
+          },
+          {
+            "id": "exodus-arc",
+            "label": "Exodus Arc",
+            "order": 34,
+            "parent": null
+          },
+          {
+            "id": "reunion-arc",
+            "label": "Reunion Arc",
+            "order": 35,
+            "parent": null
+          },
+          {
+            "id": "sleepwalking-arc",
+            "label": "Sleepwalking Arc",
+            "order": 36,
+            "parent": null
+          },
+          {
+            "id": "lucid-adventure-arc",
+            "label": "Lucid Adventure Arc",
+            "order": 37,
+            "parent": null
+          },
+          {
+            "id": "dark-arc",
+            "label": "Dark Arc",
+            "order": 38,
+            "parent": null
+          },
+          {
+            "id": "finding-lucky-coin-pieces-arc",
+            "label": "Finding Lucky Coin Pieces Arc",
+            "order": 39,
+            "parent": null
+          },
+          {
+            "id": "summit-arc",
+            "label": "Summit Arc",
+            "order": 40,
+            "parent": null
+          },
+          {
+            "id": "the-great-war-begins-arc",
+            "label": "The Great War Begins Arc",
+            "order": 41,
+            "parent": null
+          },
+          {
+            "id": "beyond-the-boundary-arc",
+            "label": "Beyond the Boundary Arc",
+            "order": 42,
+            "parent": null
+          },
+          {
+            "id": "demon-world-arc",
+            "label": "Demon World Arc",
+            "order": 43,
+            "parent": null
+          },
+          {
+            "id": "advent-of-the-demon-king-arc",
+            "label": "Advent of the Demon King Arc",
+            "order": 44,
+            "parent": null
+          },
+          {
+            "id": "retribution-arc",
+            "label": "Retribution Arc",
+            "order": 45,
+            "parent": null
+          },
+          {
+            "id": "fight-your-nightmare-arc",
+            "label": "Fight Your Nightmare Arc",
+            "order": 46,
+            "parent": null
+          },
+          {
+            "id": "hardcore-leveling-warrior-retrieval-arc",
+            "label": "Hardcore Leveling Warrior Retrieval Arc",
+            "order": 47,
+            "parent": null
+          },
+          {
+            "id": "grass-roots-guild-arc",
+            "label": "Grass Roots Guild Arc",
+            "order": 48,
+            "parent": null
+          },
+          {
+            "id": "advent-of-the-dragons-arc",
+            "label": "Advent of the Dragons Arc",
+            "order": 49,
+            "parent": null
+          },
+          {
+            "id": "the-road-to-divinity-arc",
+            "label": "The Road to Divinity Arc",
+            "order": 50,
+            "parent": null
+          },
+          {
+            "id": "the-absolute-quest-arc",
+            "label": "The Absolute Quest Arc",
+            "order": 51,
+            "parent": null
+          },
+          {
+            "id": "the-final-gamble-arc",
+            "label": "The Final Gamble Arc",
+            "order": 52,
+            "parent": null
+          },
+          {
+            "id": "epilogue-arc",
+            "label": "Epilogue Arc",
+            "order": 53,
+            "parent": null
+          },
+          {
+            "id": "the-resurgence-arc",
+            "label": "The Resurgence Arc",
+            "order": 54,
+            "parent": null
+          },
+          {
+            "id": "deep-sea-dungeon-arc",
+            "label": "Deep Sea Dungeon Arc",
+            "order": 55,
+            "parent": null
+          },
+          {
+            "id": "a-new-world-arc",
+            "label": "A New World Arc",
+            "order": 56,
+            "parent": null
+          },
+          {
+            "id": "doppelganger-dungeon-arc",
+            "label": "Doppelganger Dungeon Arc",
+            "order": 57,
+            "parent": null
+          },
+          {
+            "id": "god-of-dungeons-arc",
+            "label": "God of Dungeons Arc",
+            "order": 58,
+            "parent": null
+          },
+          {
+            "id": "republic-of-korea-representive-guild-selection-tournament-arc",
+            "label": "Republic of Korea Representive Guild Selection Tournament Arc",
+            "order": 59,
+            "parent": null
+          },
+          {
+            "id": "world-summit-arc",
+            "label": "World Summit Arc",
+            "order": 60,
+            "parent": null
+          },
+          {
+            "id": "korea-invasion-arc",
+            "label": "Korea Invasion Arc",
+            "order": 61,
+            "parent": null
+          },
+          {
+            "id": "underground-palace-arc",
+            "label": "Underground Palace Arc",
+            "order": 62,
+            "parent": null
+          },
+          {
+            "id": "memorial-dungeon-arc",
+            "label": "Memorial Dungeon Arc",
+            "order": 63,
+            "parent": null
+          },
+          {
+            "id": "guild-war-arc",
+            "label": "Guild War Arc",
+            "order": 64,
+            "parent": null
+          },
+          {
+            "id": "hardcore-leveling-arc",
+            "label": "Hardcore Leveling Arc",
+            "order": 65,
+            "parent": null
+          },
+          {
+            "id": "combat-tournament-arc",
+            "label": "Combat Tournament Arc",
+            "order": 66,
+            "parent": null
+          },
+          {
+            "id": "defence-game-arc",
+            "label": "Defence Game Arc",
+            "order": 67,
+            "parent": null
+          },
+          {
+            "id": "operation-babel-arc",
+            "label": "Operation Babel Arc",
+            "order": 68,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "hardcore-leveling-warrior",
+    "category": "Webtoons & web novels",
+    "description": "Kim Sehoon's Naver webtoon about Gong Won-ho, the top-ranked player of the dream game Lucid Adventure, knocked back to level 1: seasons 1–3 (2016–), the prequel X Ash (2021–) and the 2020 World of Tanks brand webtoon Hardcore Leveling Tank.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "teenage-mercenary",
+    "name": "Teenage Mercenary",
+    "short_name": "Teenage Mercenary",
+    "order": 125,
+    "enabled": true,
+    "accent": {
+      "primary": "#2F3B2F",
+      "secondary": "#C8102E"
+    },
+    "default_continuity": "tm-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "teenage-mercenary",
+    "category": "Webtoons & web novels",
+    "description": "YC and Rakhyeon's Naver webtoon about Ijin Yu, a former child mercenary who returns to Korea to finish high school, and its J.C.Staff anime announced for 2027.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "doom-breaker",
+    "name": "Doom Breaker",
+    "short_name": "Doom Breaker",
+    "order": 126,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A0E0E",
+      "secondary": "#D4A017"
+    },
+    "default_continuity": "doom-breaker-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "doom-breaker",
+    "category": "Webtoons & web novels",
+    "description": "Blue-Deep's Naver webtoon (투신전생기) about Zephyr, the last human, sent ten years back in time to fight the demon god Tartarus again: seasons 1–2 and a third season announced for December 2026.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "a-mans-man",
+    "name": "A Man's Man",
+    "short_name": "A Man's Man",
+    "order": 127,
+    "enabled": true,
+    "accent": {
+      "primary": "#1C2541",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "amm-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "a-mans-man",
+    "category": "Webtoons & web novels",
+    "description": "Kim Taegung's Naver Series web novel 상남자 (2019–2021) about Han Yuhyeon, a CEO who wakes up 20 years younger as a new employee, and its Naver webtoon adaptation (2020–).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "leviathan",
+    "name": "Leviathan",
+    "short_name": "Leviathan",
+    "order": 128,
+    "enabled": true,
+    "accent": {
+      "primary": "#0E5A73",
+      "secondary": "#0A1A2A"
+    },
+    "default_continuity": "leviathan-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "leviathan",
+    "category": "Webtoons & web novels",
+    "description": "Lee Gyuntak and Noh Miyoung's post-apocalyptic webtoon (심해수): after seventy years of rain drown the Earth, survivors live on the sea among mutated sea creatures called leviathans.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "ordeal",
+    "name": "Ordeal",
+    "short_name": "Ordeal",
+    "order": 129,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2A007",
+      "secondary": "#7A1E12"
+    },
+    "default_continuity": "ordeal-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "ordeal",
+    "category": "Webtoons & web novels",
+    "description": "Brent Bristol's WEBTOON Original: Che, a human in a world of superpowered \"Kimyos\", inherits the sun-fire Talent Ilios after his mentor's murder.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "gul",
+    "name": "GUL",
+    "short_name": "GUL",
+    "order": 130,
+    "enabled": true,
+    "accent": {
+      "primary": "#5B8C2A",
+      "secondary": "#2E1F3B"
+    },
+    "default_continuity": "gul-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "gul",
+    "category": "Webtoons & web novels",
+    "description": "WEBTOON Original action fantasy by Atenmaru and NicolieDC: Gul, an orc who is best at running away, is sent on a mission after meeting the dark elf Wran.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "one-second",
+    "name": "1 Second",
+    "short_name": "1 Second",
+    "order": 131,
+    "enabled": true,
+    "accent": {
+      "primary": "#E2452B",
+      "secondary": "#1F3A5F"
+    },
+    "default_continuity": "one-second-webtoon",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "fire-academy-training-arc",
+            "label": "Fire Academy Training",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "fire-academy-backup-arc",
+            "label": "Fire Academy Backup",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "fire-academy-physical-fitness-test-arc",
+            "label": "Fire Academy Physical Fitness Test",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "first-call-arc",
+            "label": "First Call",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "self-reflection-arc",
+            "label": "Self- Reflection",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "emergency-rescue-dispatch-arc",
+            "label": "Emergency Rescue Dispatch",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "trauma-of-byeong-gi-jang-arc",
+            "label": "Trauma of Byeong-gi Jang",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "ptsd-jongtan-baek-arc",
+            "label": "PTSD: Jongtan Baek",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "firefighter-engineer-jintae-gu-arc",
+            "label": "Firefighter Engineer Jintae Gu",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "mt-jakdo-wildfire-arc",
+            "label": "Mt. Jakdo Wildfire",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "special-episode-yeongjin-kim-arc",
+            "label": "Special Episode: Yeongjin Kim",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "special-episode-hosu-arc",
+            "label": "Special Episode: Hosu",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "metallic-fire-arc",
+            "label": "Metallic Fire",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "disciplinary-committee-arc",
+            "label": "Disciplinary Committee",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "new-transfers-and-missing-person-search-arc",
+            "label": "New Transfers & Missing Person Search",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "the-rescue-of-sigwang-hrs-arc",
+            "label": "The Rescue of Sigwang HRS",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "coronavirus-non-canon-spin-off-arc",
+            "label": "Coronavirus",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "state-of-hyperstress-disconnect-arc",
+            "label": "State of Hyperstress, Disconnect",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "meeting-dojin-choi-arc",
+            "label": "Meeting Dojin Choi",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "sigwang-physical-fitness-test-arc",
+            "label": "Sigwang Physical Fitness Test",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "anaphylactic-shock-arc",
+            "label": "Anaphylactic Shock",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "a-special-proposal-arc",
+            "label": "A Special Proposal",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "flood-arc",
+            "label": "Flood",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "leave-of-absence-arc",
+            "label": "Leave of Absence",
+            "order": 24,
+            "parent": null
+          },
+          {
+            "id": "first-week-of-hrs-main-exam-arc",
+            "label": "First week of HRS Main Exam",
+            "order": 25,
+            "parent": null
+          },
+          {
+            "id": "team-rescue-operation-competition-arc",
+            "label": "Team Rescue Operation Competition",
+            "order": 26,
+            "parent": null
+          },
+          {
+            "id": "gut-feeling-vs-extrasensory-perception-arc",
+            "label": "Gut Feeling vs Extrasensory Perception",
+            "order": 27,
+            "parent": null
+          },
+          {
+            "id": "joint-underwater-search-and-rescue-arc",
+            "label": "Joint Underwater Search & Rescue",
+            "order": 28,
+            "parent": null
+          },
+          {
+            "id": "the-final-test-arc",
+            "label": "The Final Test",
+            "order": 29,
+            "parent": null
+          },
+          {
+            "id": "the-case-of-the-jakdo-serial-arson-arc",
+            "label": "The Case Of the Jakdo Serial Arson",
+            "order": 30,
+            "parent": null
+          },
+          {
+            "id": "finale-arc",
+            "label": "Finale",
+            "order": 31,
+            "parent": null
+          },
+          {
+            "id": "parting-ways-arc",
+            "label": "Parting Ways",
+            "order": 32,
+            "parent": null
+          },
+          {
+            "id": "sigwang-special-rescue-and-ambulance-services-arc",
+            "label": "Sigwang Special Rescue and Ambulance Services",
+            "order": 33,
+            "parent": null
+          },
+          {
+            "id": "amusement-park-arc",
+            "label": "Amusement Park",
+            "order": 34,
+            "parent": null
+          },
+          {
+            "id": "gwangyeol-heo-and-yerin-kang-arc",
+            "label": "Gwangyeol Heo & Yerin Kang",
+            "order": 35,
+            "parent": null
+          },
+          {
+            "id": "the-mystery-of-mt-jinduk-arc",
+            "label": "The Mystery of Mt. Jinduk",
+            "order": 36,
+            "parent": null
+          },
+          {
+            "id": "a-bad-name-and-good-omen-arc",
+            "label": "A Bad Name & Good omen",
+            "order": 37,
+            "parent": null
+          },
+          {
+            "id": "nightmare-anew-arc",
+            "label": "Nightmare Anew",
+            "order": 38,
+            "parent": null
+          },
+          {
+            "id": "workshop-arc",
+            "label": "Workshop",
+            "order": 39,
+            "parent": null
+          },
+          {
+            "id": "the-day-in-question-arc",
+            "label": "The Day in Question",
+            "order": 40,
+            "parent": null
+          },
+          {
+            "id": "whistleblower-arc",
+            "label": "Whistleblower",
+            "order": 41,
+            "parent": null
+          },
+          {
+            "id": "opening-show-arc",
+            "label": "Opening Show",
+            "order": 42,
+            "parent": null
+          },
+          {
+            "id": "what-yeongjin-values-arc",
+            "label": "What Yeongjin Values",
+            "order": 43,
+            "parent": null
+          },
+          {
+            "id": "derailment-arc",
+            "label": "Derailment",
+            "order": 44,
+            "parent": null
+          },
+          {
+            "id": "street-racing-arc",
+            "label": "Street Racing",
+            "order": 45,
+            "parent": null
+          },
+          {
+            "id": "guardian-of-the-mountain-arc",
+            "label": "Guardian of The Mountain",
+            "order": 46,
+            "parent": null
+          },
+          {
+            "id": "confirmation-of-sigwang-joint-tournament-arc",
+            "label": "Confirmation of Sigwang Joint Tournament",
+            "order": 47,
+            "parent": null
+          },
+          {
+            "id": "mabongsan-wildfire-arc",
+            "label": "Mabongsan Wildfire",
+            "order": 48,
+            "parent": null
+          },
+          {
+            "id": "the-outcast-arc",
+            "label": "The Outcast",
+            "order": 49,
+            "parent": null
+          },
+          {
+            "id": "sigwang-special-rescue-services-preliminary-tournament-arc",
+            "label": "Sigwang Special Rescue Services Preliminary Tournament",
+            "order": 50,
+            "parent": null
+          },
+          {
+            "id": "extreme-weather-arc",
+            "label": "Extreme Weather",
+            "order": 51,
+            "parent": null
+          },
+          {
+            "id": "before-the-storm-arc",
+            "label": "Before The Storm",
+            "order": 52,
+            "parent": null
+          },
+          {
+            "id": "pushing-the-limits-arc",
+            "label": "Pushing the Limits",
+            "order": 53,
+            "parent": null
+          },
+          {
+            "id": "from-the-sky-arc",
+            "label": "From the sky",
+            "order": 54,
+            "parent": null
+          },
+          {
+            "id": "aura-of-a-higher-calling-arc",
+            "label": "Aura of a Higher Calling",
+            "order": 55,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "one-second",
+    "category": "Webtoons & web novels",
+    "description": "Sini and Kwang Woon's Naver webtoon about Hosu, a firefighter who glimpses the future under extreme stress, with its EBS1 animated adaptation.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "just-a-goblin",
+    "name": "Just a Goblin",
+    "short_name": "Just a Goblin",
+    "order": 132,
+    "enabled": true,
+    "accent": {
+      "primary": "#3FA34D",
+      "secondary": "#B5292E"
+    },
+    "default_continuity": "just-a-goblin",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "introduction-arc",
+            "label": "Introduction Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "guardian-of-the-forest-arc",
+            "label": "Guardian of the Forest Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "lord-of-the-mountains-arc",
+            "label": "Lord of the Mountains Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "great-orc-war-arc",
+            "label": "Great Orc War Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "post-orc-war-arc",
+            "label": "Post Orc War Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "infinity-prison-arc",
+            "label": "Infinity Prison Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "monster-haven-arc",
+            "label": "Monster Haven Arc",
+            "order": 7,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "just-a-goblin",
+    "category": "Webtoons & web novels",
+    "description": "WEBTOON Original fantasy by Brandon Chen, JKSManga and Inuupen: the goblin inventor Nog levels up and sets out to learn why adventurers hunt goblins. Includes the spin-off Blood System.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "tower-of-god",
+    "name": "Tower of God",
+    "short_name": "Tower of God",
+    "order": 133,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B0000",
+      "secondary": "#2F1487"
+    },
+    "default_continuity": "tog-webtoon",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Story part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-i",
+            "label": "Part I: The Irregular",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "the-prince-of-zahard",
+            "label": "Part II, Act 1: The Prince of Zahard",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "extra-floor",
+            "label": "Part II: Extra Floor",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "the-workshop-battle",
+            "label": "Part II, Act 2: The Workshop Battle",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "the-hell-train",
+            "label": "Part II, Act 3: The Hell Train",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "the-last-station",
+            "label": "Part II, Act 4: The Last Station",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "part-iii",
+            "label": "Part III",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "the-battle-between-the-family-leaders",
+            "label": "Part III: The Battle Between the Family Leaders",
+            "order": 8,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "headons-floor",
+            "label": "Headon's Floor",
+            "order": 1,
+            "parent": "part-i"
+          },
+          {
+            "id": "evankhells-hell",
+            "label": "Evankhell's Hell",
+            "order": 2,
+            "parent": "part-i"
+          },
+          {
+            "id": "lero-ros-test",
+            "label": "Lero-Ro's Test",
+            "order": 3,
+            "parent": "part-i"
+          },
+          {
+            "id": "yu-han-sungs-examination",
+            "label": "Yu Han Sung's Examination",
+            "order": 4,
+            "parent": "part-i"
+          },
+          {
+            "id": "crown-game",
+            "label": "Crown Game",
+            "order": 5,
+            "parent": "part-i"
+          },
+          {
+            "id": "rest",
+            "label": "Rest",
+            "order": 6,
+            "parent": "part-i"
+          },
+          {
+            "id": "position-test",
+            "label": "Position Test",
+            "order": 7,
+            "parent": "part-i"
+          },
+          {
+            "id": "zahards-princess",
+            "label": "Zahard's Princess",
+            "order": 8,
+            "parent": "part-i"
+          },
+          {
+            "id": "hide-and-seek",
+            "label": "Hide-and-Seek",
+            "order": 9,
+            "parent": "part-i"
+          },
+          {
+            "id": "submerged-fish",
+            "label": "Submerged Fish",
+            "order": 10,
+            "parent": "part-i"
+          },
+          {
+            "id": "last-examination",
+            "label": "Last Examination",
+            "order": 11,
+            "parent": "part-i"
+          },
+          {
+            "id": "epilogue-rachel",
+            "label": "Epilogue - Rachel",
+            "order": 12,
+            "parent": "part-i"
+          },
+          {
+            "id": "last-chance",
+            "label": "Last Chance",
+            "order": 13,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "the-strongest-regular",
+            "label": "The Strongest Regular",
+            "order": 14,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "bath",
+            "label": "Bath",
+            "order": 15,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "the-untrustworthy-room",
+            "label": "The Untrustworthy Room",
+            "order": 16,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "the-preys",
+            "label": "The Preys",
+            "order": 17,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "epilogue-20f",
+            "label": "Epilogue (20F)",
+            "order": 18,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "the-wools-knot",
+            "label": "The Wool's Knot",
+            "order": 19,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "fug",
+            "label": "FUG",
+            "order": 20,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "zygaenas-flower",
+            "label": "Zygaena's Flower",
+            "order": 21,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "epilogue-path",
+            "label": "Epilogue, Path",
+            "order": 22,
+            "parent": "the-prince-of-zahard"
+          },
+          {
+            "id": "extra-floor",
+            "label": "Extra Floor",
+            "order": 23,
+            "parent": "extra-floor"
+          },
+          {
+            "id": "workshop-battle-prologue-emile",
+            "label": "Workshop Battle - Prologue: Emile",
+            "order": 24,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "connection",
+            "label": "Connection",
+            "order": 25,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "devil-of-the-right-arm",
+            "label": "Devil of the Right Arm",
+            "order": 26,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "bet",
+            "label": "Bet",
+            "order": 27,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "workshop-battle",
+            "label": "Workshop Battle",
+            "order": 28,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "one-shot-one-opportunity",
+            "label": "One Shot, One Opportunity",
+            "order": 29,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "archimedes",
+            "label": "Archimedes",
+            "order": 30,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "battle-x-gamble",
+            "label": "Battle x Gamble",
+            "order": 31,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "the-truth",
+            "label": "The Truth",
+            "order": 32,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "tournament",
+            "label": "Tournament",
+            "order": 33,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "thorn",
+            "label": "Thorn",
+            "order": 34,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "the-summoning",
+            "label": "The Summoning",
+            "order": 35,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "closure",
+            "label": "Closure",
+            "order": 36,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "workshop-battle-epilogue",
+            "label": "Workshop Battle: Epilogue",
+            "order": 37,
+            "parent": "the-workshop-battle"
+          },
+          {
+            "id": "hell-train-prologue",
+            "label": "Hell Train: Prologue",
+            "order": 38,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "revolution-road",
+            "label": "Revolution Road",
+            "order": 39,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "hoaqin",
+            "label": "Hoaqin",
+            "order": 40,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "wooden-horse",
+            "label": "Wooden Horse",
+            "order": 41,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "a-month",
+            "label": "A Month",
+            "order": 42,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-dallar-show",
+            "label": "The Dallar Show",
+            "order": 43,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "yuri-zahard",
+            "label": "Yuri Zahard",
+            "order": 44,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-name-hunt-station",
+            "label": "The 'Name Hunt' Station",
+            "order": 45,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "wangnan",
+            "label": "Wangnan",
+            "order": 46,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-floor-of-death",
+            "label": "The Floor of Death",
+            "order": 47,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "new-power",
+            "label": "New Power",
+            "order": 48,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-hidden-floor",
+            "label": "The Hidden Floor",
+            "order": 49,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-hidden-hidden-floor",
+            "label": "The Hidden Hidden Floor",
+            "order": 50,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "khun-eduan",
+            "label": "Khun Eduan",
+            "order": 51,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "zahards-data",
+            "label": "Zahard's Data",
+            "order": 52,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "training",
+            "label": "Training",
+            "order": 53,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "tomorrow",
+            "label": "Tomorrow",
+            "order": 54,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "power",
+            "label": "Power",
+            "order": 55,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-advent",
+            "label": "The Advent",
+            "order": 56,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "three-orders",
+            "label": "Three Orders",
+            "order": 57,
+            "parent": "the-hell-train"
+          },
+          {
+            "id": "the-last-station",
+            "label": "The Last Station",
+            "order": 58,
+            "parent": "the-last-station"
+          },
+          {
+            "id": "evankhell",
+            "label": "Evankhell",
+            "order": 59,
+            "parent": "the-last-station"
+          },
+          {
+            "id": "kallavan",
+            "label": "Kallavan",
+            "order": 60,
+            "parent": "the-last-station"
+          },
+          {
+            "id": "new-wave",
+            "label": "New Wave",
+            "order": 61,
+            "parent": "the-last-station"
+          },
+          {
+            "id": "deng-deng",
+            "label": "Deng Deng",
+            "order": 62,
+            "parent": "part-iii"
+          },
+          {
+            "id": "baylord-yama",
+            "label": "Baylord Yama",
+            "order": 63,
+            "parent": "part-iii"
+          },
+          {
+            "id": "stealing-the-fang",
+            "label": "Stealing the Fang",
+            "order": 64,
+            "parent": "part-iii"
+          },
+          {
+            "id": "heart",
+            "label": "Heart",
+            "order": 65,
+            "parent": "part-iii"
+          },
+          {
+            "id": "baylord-doom",
+            "label": "Baylord Doom",
+            "order": 66,
+            "parent": "part-iii"
+          },
+          {
+            "id": "stealing-the-fang-2",
+            "label": "Stealing the Fang 2",
+            "order": 67,
+            "parent": "part-iii"
+          },
+          {
+            "id": "king-of-the-dogs",
+            "label": "King of the Dogs",
+            "order": 68,
+            "parent": "part-iii"
+          },
+          {
+            "id": "khel-hellam",
+            "label": "Khel Hellam",
+            "order": 69,
+            "parent": "part-iii"
+          },
+          {
+            "id": "transformation",
+            "label": "Transformation",
+            "order": 70,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-wall-of-peaceful-coexistence",
+            "label": "The Wall of Peaceful Coexistence",
+            "order": 71,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-wall-with-a-sleeping-forget-me-not",
+            "label": "The Wall with a Sleeping Forget-Me-Not",
+            "order": 72,
+            "parent": "part-iii"
+          },
+          {
+            "id": "kallavan-vs-white",
+            "label": "Kallavan vs White",
+            "order": 73,
+            "parent": "part-iii"
+          },
+          {
+            "id": "dowon",
+            "label": "Dowon",
+            "order": 74,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-nest",
+            "label": "The Nest",
+            "order": 75,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-intrusion",
+            "label": "The Intrusion",
+            "order": 76,
+            "parent": "part-iii"
+          },
+          {
+            "id": "a-rough-war",
+            "label": "A Rough War",
+            "order": 77,
+            "parent": "part-iii"
+          },
+          {
+            "id": "vs-kallavan",
+            "label": "VS. Kallavan",
+            "order": 78,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-second-defensive-wall",
+            "label": "The Second Defensive Wall",
+            "order": 79,
+            "parent": "part-iii"
+          },
+          {
+            "id": "gakjadosaeng",
+            "label": "Gakjadosaeng",
+            "order": 80,
+            "parent": "part-iii"
+          },
+          {
+            "id": "battle-royale",
+            "label": "Battle Royale",
+            "order": 81,
+            "parent": "part-iii"
+          },
+          {
+            "id": "a-dark-twist",
+            "label": "A Dark Twist",
+            "order": 82,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-one-high-above",
+            "label": "The One High Above",
+            "order": 83,
+            "parent": "part-iii"
+          },
+          {
+            "id": "warp-gate",
+            "label": "Warp Gate",
+            "order": 84,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-descent",
+            "label": "The Descent",
+            "order": 85,
+            "parent": "part-iii"
+          },
+          {
+            "id": "a-dog-and-a-cat",
+            "label": "A Dog And A Cat",
+            "order": 86,
+            "parent": "part-iii"
+          },
+          {
+            "id": "defensive-battle",
+            "label": "Defensive Battle",
+            "order": 87,
+            "parent": "part-iii"
+          },
+          {
+            "id": "turning-the-tide",
+            "label": "Turning The Tide",
+            "order": 88,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-offer",
+            "label": "The Offer",
+            "order": 89,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-ten-great-family-leaders-calamity",
+            "label": "The Ten Great Family Leaders (Calamity)",
+            "order": 90,
+            "parent": "part-iii"
+          },
+          {
+            "id": "warp",
+            "label": "Warp",
+            "order": 91,
+            "parent": "part-iii"
+          },
+          {
+            "id": "lilial-jahad",
+            "label": "Lilial Jahad",
+            "order": 92,
+            "parent": "part-iii"
+          },
+          {
+            "id": "declaration-of-war",
+            "label": "Declaration Of War",
+            "order": 93,
+            "parent": "part-iii"
+          },
+          {
+            "id": "lo-po-bia-ren",
+            "label": "Lo Po Bia Ren",
+            "order": 94,
+            "parent": "part-iii"
+          },
+          {
+            "id": "yuri-military-conscription",
+            "label": "Yuri (Military Conscription)",
+            "order": 95,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-serpent-master",
+            "label": "The Serpent Master",
+            "order": 96,
+            "parent": "part-iii"
+          },
+          {
+            "id": "showdown-with-ren",
+            "label": "Showdown with Ren",
+            "order": 97,
+            "parent": "part-iii"
+          },
+          {
+            "id": "new-participant",
+            "label": "New Participant",
+            "order": 98,
+            "parent": "part-iii"
+          },
+          {
+            "id": "daughter-of-snakes",
+            "label": "Daughter of Snakes",
+            "order": 99,
+            "parent": "part-iii"
+          },
+          {
+            "id": "showdown",
+            "label": "Showdown",
+            "order": 100,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-deal",
+            "label": "The Deal",
+            "order": 101,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-escape",
+            "label": "The Escape",
+            "order": 102,
+            "parent": "part-iii"
+          },
+          {
+            "id": "conflict",
+            "label": "Conflict",
+            "order": 103,
+            "parent": "part-iii"
+          },
+          {
+            "id": "gustangs-library",
+            "label": "Gustang's Library",
+            "order": 104,
+            "parent": "part-iii"
+          },
+          {
+            "id": "jinsung-vs-dumas",
+            "label": "Jinsung VS Dumas",
+            "order": 105,
+            "parent": "part-iii"
+          },
+          {
+            "id": "grace",
+            "label": "Grace",
+            "order": 106,
+            "parent": "part-iii"
+          },
+          {
+            "id": "lo-po-bias-split",
+            "label": "Lo Po Bia's Split",
+            "order": 107,
+            "parent": "part-iii"
+          },
+          {
+            "id": "heading-for-the-arena",
+            "label": "Heading for the Arena",
+            "order": 108,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-unauthorized-one",
+            "label": "The Unauthorized One",
+            "order": 109,
+            "parent": "part-iii"
+          },
+          {
+            "id": "enkidu",
+            "label": "Enkidu",
+            "order": 110,
+            "parent": "part-iii"
+          },
+          {
+            "id": "slay-the-chess-pieces",
+            "label": "Slay the Chess Pieces",
+            "order": 111,
+            "parent": "part-iii"
+          },
+          {
+            "id": "bam-vs-dumas",
+            "label": "Bam VS Dumas",
+            "order": 112,
+            "parent": "part-iii"
+          },
+          {
+            "id": "tiaras-battle",
+            "label": "Tiara's Battle",
+            "order": 113,
+            "parent": "part-iii"
+          },
+          {
+            "id": "traumereis-past",
+            "label": "Traumerei's Past",
+            "order": 114,
+            "parent": "part-iii"
+          },
+          {
+            "id": "the-decision-to-kill",
+            "label": "The Decision to Kill",
+            "order": 115,
+            "parent": "part-iii"
+          },
+          {
+            "id": "reunion",
+            "label": "Reunion",
+            "order": 116,
+            "parent": "part-iii"
+          },
+          {
+            "id": "battle-in-the-heart-chamber",
+            "label": "Battle in the Heart Chamber",
+            "order": 117,
+            "parent": "part-iii"
+          },
+          {
+            "id": "traumerei-vs-gustang",
+            "label": "Traumerei VS Gustang",
+            "order": 118,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "traumereis-memory-fragment",
+            "label": "Traumerei's Memory Fragment",
+            "order": 119,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "po-bidau-gustangs-memory-fragment",
+            "label": "Po Bidau Gustang's Memory Fragment",
+            "order": 120,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "the-promised-one",
+            "label": "The Promised One",
+            "order": 121,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "the-promised-path",
+            "label": "The Promised Path",
+            "order": 122,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "intruders",
+            "label": "Intruders",
+            "order": 123,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "hidden-memory-fragments-of-that-day",
+            "label": "Hidden Memory Fragments of that Day",
+            "order": 124,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "v",
+            "label": "V",
+            "order": 125,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "the-game",
+            "label": "The Game",
+            "order": 126,
+            "parent": "the-battle-between-the-family-leaders"
+          },
+          {
+            "id": "the-growing-rift",
+            "label": "The Growing Rift",
+            "order": 127,
+            "parent": "part-iii"
+          }
+        ]
+      }
+    ],
+    "data_dir": "tower-of-god",
+    "category": "Webtoons & web novels",
+    "description": "S.I.U.'s Naver webtoon about Twenty-Fifth Bam climbing the Tower (three seasons, 2010-2025), its 2025 spin-off Tower of God: Urek Mazino, and the Crunchyroll anime (2020, 2024).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "solo-leveling",
+    "name": "Solo Leveling",
+    "short_name": "Solo Leveling",
+    "order": 134,
+    "enabled": true,
+    "accent": {
+      "primary": "#191970",
+      "secondary": "#7D2AC0"
+    },
+    "default_continuity": "sl-webtoon",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "d-rank-dungeon-arc",
+            "label": "D-Rank Dungeon Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "reawakening-arc",
+            "label": "Reawakening Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "instant-dungeon-arc",
+            "label": "Instant Dungeon Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "dungeon-and-lizards-arc",
+            "label": "Dungeon & Lizards Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "dungeon-and-prisoners-arc",
+            "label": "Dungeon & Prisoners Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "yoo-jinho-raid-party-arc",
+            "label": "Yoo Jinho Raid Party Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "job-change-arc",
+            "label": "Job Change Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "red-gate-arc",
+            "label": "Red Gate Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "demon-castle-arc",
+            "label": "Demon Castle Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "retesting-rank-arc",
+            "label": "Retesting Rank Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "hunters-guild-gate-arc",
+            "label": "Hunters Guild Gate Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "return-to-demon-castle-arc",
+            "label": "Return to Demon Castle Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "jeju-island-arc",
+            "label": "Jeju Island Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "recruitment-arc",
+            "label": "Recruitment Arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "ahjin-guild-arc",
+            "label": "Ahjin Guild Arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "double-dungeon-arc",
+            "label": "Double Dungeon Arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "japan-crisis-arc",
+            "label": "Japan Crisis Arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "international-guild-conference-arc",
+            "label": "International Guild Conference Arc",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "monarchs-war-arc",
+            "label": "Monarchs War Arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "final-battle-arc",
+            "label": "Final Battle Arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "epilogue",
+            "label": "Epilogue",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "academy-arc",
+            "label": "Academy Arc",
+            "order": 22,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "solo-leveling",
+    "category": "Webtoons & web novels",
+    "description": "Chugong's KakaoPage web novel about E-rank hunter Sung Jin-woo, Redice Studio's webtoon, the sequel Solo Leveling: Ragnarok (novel and webtoon), A-1 Pictures' anime with the ReAwakening compilation film, and Netmarble's game Solo Leveling: Arise.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "omniscient-reader",
+    "name": "Omniscient Reader's Viewpoint",
+    "short_name": "Omniscient Reader",
+    "order": 135,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B2A49",
+      "secondary": "#E0B33A"
+    },
+    "default_continuity": "orv-novel",
+    "grouping_schemes": [
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "part-1",
+            "label": "Part 1",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "part-2",
+            "label": "Part 2",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "part-3",
+            "label": "Part 3",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "part-4",
+            "label": "Part 4",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "part-5",
+            "label": "Part 5",
+            "order": 5,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "part",
+        "values": [
+          {
+            "id": "intro",
+            "label": "Intro",
+            "order": 1,
+            "parent": "part-1"
+          },
+          {
+            "id": "geumho-station-and-dark-keeper",
+            "label": "Geumho Station and Dark Keeper",
+            "order": 2,
+            "parent": "part-1"
+          },
+          {
+            "id": "green-zone-and-theatre-dungeon",
+            "label": "Green Zone and Theatre Dungeon",
+            "order": 3,
+            "parent": "part-1"
+          },
+          {
+            "id": "war-of-kings",
+            "label": "War of Kings",
+            "order": 4,
+            "parent": "part-1"
+          },
+          {
+            "id": "disasters",
+            "label": "Disasters",
+            "order": 5,
+            "parent": "part-1"
+          },
+          {
+            "id": "underworld",
+            "label": "Underworld",
+            "order": 6,
+            "parent": "part-1"
+          },
+          {
+            "id": "peace-land",
+            "label": "Peace Land",
+            "order": 7,
+            "parent": "part-1"
+          },
+          {
+            "id": "salvation-church",
+            "label": "Salvation Church",
+            "order": 8,
+            "parent": "part-1"
+          },
+          {
+            "id": "constellation-banquet",
+            "label": "Constellation Banquet",
+            "order": 9,
+            "parent": "part-1"
+          },
+          {
+            "id": "dark-castle",
+            "label": "Dark Castle",
+            "order": 10,
+            "parent": "part-1"
+          },
+          {
+            "id": "demon-world-revolution",
+            "label": "Demon World Revolution",
+            "order": 11,
+            "parent": "part-2"
+          },
+          {
+            "id": "devil-of-lust-and-wrath",
+            "label": "Devil of Lust and Wrath",
+            "order": 12,
+            "parent": "part-2"
+          },
+          {
+            "id": "the-first-murim-and-gourmet-association",
+            "label": "The First Murim and Gourmet Association",
+            "order": 13,
+            "parent": "part-2"
+          },
+          {
+            "id": "demon-king-selection",
+            "label": "Demon King Selection",
+            "order": 14,
+            "parent": "part-2"
+          },
+          {
+            "id": "outer-world-covenant",
+            "label": "Outer World Covenant",
+            "order": 15,
+            "parent": "part-3"
+          },
+          {
+            "id": "proof-of-the-stars",
+            "label": "Proof of the Stars",
+            "order": 16,
+            "parent": "part-3"
+          },
+          {
+            "id": "gigantomachia",
+            "label": "Gigantomachia",
+            "order": 17,
+            "parent": "part-3"
+          },
+          {
+            "id": "the-hardest-choice",
+            "label": "The Hardest Choice",
+            "order": 18,
+            "parent": "part-3"
+          },
+          {
+            "id": "duet-between-good-and-evil",
+            "label": "Duet between Good and Evil",
+            "order": 19,
+            "parent": "part-3"
+          },
+          {
+            "id": "great-war-and-kaizenix-archipelago",
+            "label": "Great War and Kaizenix Archipelago",
+            "order": 20,
+            "parent": "part-4"
+          },
+          {
+            "id": "outer-gods-and-journey-to-the-west",
+            "label": "Outer Gods and Journey to the West",
+            "order": 21,
+            "parent": "part-4"
+          },
+          {
+            "id": "workers-off-day",
+            "label": "Workers' Off-Day",
+            "order": 22,
+            "parent": "part-4"
+          },
+          {
+            "id": "land-of-oz",
+            "label": "Land of Oz",
+            "order": 23,
+            "parent": "part-4"
+          },
+          {
+            "id": "great-apocalypse",
+            "label": "Great Apocalypse",
+            "order": 24,
+            "parent": "part-4"
+          },
+          {
+            "id": "final-scenario",
+            "label": "Final Scenario",
+            "order": 25,
+            "parent": "part-5"
+          },
+          {
+            "id": "epilogues",
+            "label": "Epilogues",
+            "order": 26,
+            "parent": "part-5"
+          }
+        ]
+      }
+    ],
+    "data_dir": "omniscient-reader",
+    "category": "Webtoons & web novels",
+    "description": "sing N song's web novel about Kim Dokja, the only reader of a web novel that becomes real; Redice Studio's Naver webtoon adaptation; and the 2025 live-action film Omniscient Reader: The Prophecy.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-beginning-after-the-end",
+    "name": "The Beginning After the End",
+    "short_name": "TBATE",
+    "order": 136,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F3AAD",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "tbate-novel",
+    "grouping_schemes": [],
+    "data_dir": "the-beginning-after-the-end",
+    "category": "Webtoons & web novels",
+    "description": "TurtleMe's web novel about King Grey, reborn as Arthur Leywin in the magical continent of Dicathen, with its Tapas webtoon and the 2025 Studio A-Cat anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "the-world-after-the-fall",
+    "name": "The World After the Fall",
+    "short_name": "World After the Fall",
+    "order": 137,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B1E1E",
+      "secondary": "#1A1A1A"
+    },
+    "default_continuity": "twaf-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "the-world-after-the-fall",
+    "category": "Webtoons & web novels",
+    "description": "Sing-Shong's Korean web novel 멸망 이후의 세계 (The World After the Fall), about Jaehwan, who refuses to regress after clearing the Tower of Nightmares, and its Redice Studio webtoon on Naver Webtoon.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "overgeared",
+    "name": "Overgeared",
+    "short_name": "Overgeared",
+    "order": 138,
+    "enabled": true,
+    "accent": {
+      "primary": "#B03A2E",
+      "secondary": "#D4AF37"
+    },
+    "default_continuity": "overgeared-novel",
+    "grouping_schemes": [],
+    "data_dir": "overgeared",
+    "category": "Webtoons & web novels",
+    "description": "Park Saenal's Korean web novel 템빨 (Overgeared), about Grid, an unlucky player of the VR game Satisfy who becomes Pagma's Successor, with its two webtoons (2017 and 2020) and the 2026 J.C.Staff anime.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "legend-of-the-northern-blade",
+    "name": "Legend of the Northern Blade",
+    "short_name": "Northern Blade",
+    "order": 139,
+    "enabled": true,
+    "accent": {
+      "primary": "#6C3FA0",
+      "secondary": "#2C3E50"
+    },
+    "default_continuity": "northern-blade-webtoon",
+    "grouping_schemes": [],
+    "data_dir": "legend-of-the-northern-blade",
+    "category": "Webtoons & web novels",
+    "description": "Woo-Gak's murim web novel 북검전기 (Legend of the Northern Blade), about Jin Mu-Won, son of the betrayed leader of the Northern Heavenly Sect, and Hae-Min's KakaoPage webtoon.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "greatest-estate-developer",
+    "name": "The Greatest Estate Developer",
+    "short_name": "Estate Developer",
+    "order": 140,
+    "enabled": true,
+    "accent": {
+      "primary": "#00DC64",
+      "secondary": "#504D49"
+    },
+    "default_continuity": "bk-moon-webtoons",
+    "grouping_schemes": [],
+    "data_dir": "greatest-estate-developer",
+    "category": "Webtoons & web novels",
+    "description": "BK_Moon's shared fantasy world on Naver: The Greatest Estate Developer, the earlier What a Bountiful Harvest, Demon Lord! and I Became the Dragon King's Chef, and the later The Apothecary Prince, as web novels and Naver Webtoon adaptations.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "dr-baek-universe",
+    "name": "Dr. Baek universe (Trauma Center)",
+    "short_name": "Dr. Baek",
+    "order": 141,
+    "enabled": true,
+    "accent": {
+      "primary": "#0F2434",
+      "secondary": "#D7263D"
+    },
+    "default_continuity": "trauma-center-webtoons",
+    "grouping_schemes": [],
+    "data_dir": "dr-baek-universe",
+    "category": "Webtoons & web novels",
+    "description": "Medical web novels by Hansanleega (Lee Nak-jun) on Naver: Trauma Center: Golden Hour, its prequel (webtoon title Trauma Center: Dr. Baek), A.I. Doctor, which crosses over with Baek Kang-hyuk, the Netflix drama The Trauma Code, and the author's separate Dr. Kim of London and Doctor, Go to Joseon.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "reborn-rich",
+    "name": "Reborn Rich",
+    "short_name": "Reborn Rich",
+    "order": 142,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F2A44",
+      "secondary": "#C8A55A"
+    },
+    "default_continuity": "reborn-rich-drama",
+    "grouping_schemes": [],
+    "data_dir": "reborn-rich",
+    "category": "Webtoons & web novels",
+    "description": "San-gyeong's web novel The Youngest Son of a Chaebol Family (재벌집 막내아들): a Soonyang Group fixer, murdered by his employers, wakes in 1987 as the chairman's youngest grandson. With its prequel, the Naver webtoon, the 2022 JTBC drama Reborn Rich and the drama's shared-world follow-up Reborn Rookie (2026).",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "one-punch-man",
+    "name": "One-Punch Man",
+    "short_name": "One-Punch Man",
+    "order": 143,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2C200",
+      "secondary": "#C8102E"
+    },
+    "default_continuity": "opm-manga",
+    "grouping_schemes": [
+      {
+        "id": "saga",
+        "label": "Saga",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "introduction-saga",
+            "label": "Introduction Saga",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "hero-association-saga",
+            "label": "Hero Association Saga",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "human-monster-saga",
+            "label": "Human Monster Saga",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "neo-heroes-saga",
+            "label": "Neo Heroes Saga",
+            "order": 4,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "saga",
+        "values": [
+          {
+            "id": "saitama-introduction-arc",
+            "label": "Saitama Introduction Arc",
+            "order": 1,
+            "parent": "introduction-saga"
+          },
+          {
+            "id": "house-of-evolution-arc",
+            "label": "House of Evolution Arc",
+            "order": 2,
+            "parent": "introduction-saga"
+          },
+          {
+            "id": "paradise-group-arc",
+            "label": "Paradise Group Arc",
+            "order": 3,
+            "parent": "introduction-saga"
+          },
+          {
+            "id": "national-superhero-registry-arc",
+            "label": "National Superhero Registry Arc",
+            "order": 4,
+            "parent": "hero-association-saga"
+          },
+          {
+            "id": "rumored-monster-arc",
+            "label": "Rumored Monster Arc",
+            "order": 5,
+            "parent": "hero-association-saga"
+          },
+          {
+            "id": "giant-meteor-arc",
+            "label": "Giant Meteor Arc",
+            "order": 6,
+            "parent": "hero-association-saga"
+          },
+          {
+            "id": "sea-monster-arc",
+            "label": "Sea Monster Arc",
+            "order": 7,
+            "parent": "hero-association-saga"
+          },
+          {
+            "id": "alien-conquerors-arc",
+            "label": "Alien Conquerors Arc",
+            "order": 8,
+            "parent": "hero-association-saga"
+          },
+          {
+            "id": "king-arc",
+            "label": "King Arc",
+            "order": 9,
+            "parent": "hero-association-saga"
+          },
+          {
+            "id": "garou-introduction-arc",
+            "label": "Garou Introduction Arc",
+            "order": 10,
+            "parent": "human-monster-saga"
+          },
+          {
+            "id": "the-blizzard-group-arc",
+            "label": "The Blizzard Group Arc",
+            "order": 11,
+            "parent": "human-monster-saga"
+          },
+          {
+            "id": "hero-hunt-arc",
+            "label": "Hero Hunt Arc",
+            "order": 12,
+            "parent": "human-monster-saga"
+          },
+          {
+            "id": "monster-raid-arc",
+            "label": "Monster Raid Arc",
+            "order": 13,
+            "parent": "human-monster-saga"
+          },
+          {
+            "id": "super-fight-arc",
+            "label": "Super Fight Arc",
+            "order": 14,
+            "parent": "human-monster-saga"
+          },
+          {
+            "id": "monster-association-arc",
+            "label": "Monster Association Arc",
+            "order": 15,
+            "parent": "human-monster-saga"
+          },
+          {
+            "id": "psychic-sisters-arc",
+            "label": "Psychic Sisters Arc",
+            "order": 16,
+            "parent": "neo-heroes-saga"
+          },
+          {
+            "id": "neo-heroes-introduction-arc",
+            "label": "Neo Heroes Introduction Arc",
+            "order": 17,
+            "parent": "neo-heroes-saga"
+          },
+          {
+            "id": "cruel-dragon-arc",
+            "label": "Cruel Dragon Arc",
+            "order": 18,
+            "parent": "neo-heroes-saga"
+          },
+          {
+            "id": "ninjas-arc",
+            "label": "Ninjas Arc",
+            "order": 19,
+            "parent": "neo-heroes-saga"
+          },
+          {
+            "id": "supreme-hero-arc",
+            "label": "Supreme Hero Arc",
+            "order": 20,
+            "parent": "neo-heroes-saga"
+          },
+          {
+            "id": "neo-heroes-uprising-arc",
+            "label": "Neo Heroes Uprising Arc",
+            "order": 21,
+            "parent": "neo-heroes-saga"
+          }
+        ]
+      }
+    ],
+    "data_dir": "one-punch-man",
+    "category": "Anime & tokusatsu",
+    "description": "ONE's superhero parody about Saitama, the hero who wins every fight with one punch: the original webcomic, Yusuke Murata's manga remake, and the anime with its OAD and OVAs.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "jojo",
+    "name": "JoJo's Bizarre Adventure",
+    "short_name": "JoJo",
+    "order": 144,
+    "enabled": true,
+    "accent": {
+      "primary": "#6B2C91",
+      "secondary": "#E8B923"
+    },
+    "default_continuity": "jojo-manga-original",
+    "grouping_schemes": [
+      {
+        "id": "part",
+        "label": "Part",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "phantom-blood",
+            "label": "Part 1: Phantom Blood",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "battle-tendency",
+            "label": "Part 2: Battle Tendency",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "stardust-crusaders",
+            "label": "Part 3: Stardust Crusaders",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "diamond-is-unbreakable",
+            "label": "Part 4: Diamond Is Unbreakable",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "golden-wind",
+            "label": "Part 5: Golden Wind",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "stone-ocean",
+            "label": "Part 6: Stone Ocean",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "steel-ball-run",
+            "label": "Part 7: Steel Ball Run",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "jojolion",
+            "label": "Part 8: JoJolion",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "the-jojolands",
+            "label": "Part 9: The JoJoLands",
+            "order": 9,
+            "parent": null
+          }
+        ]
+      },
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": "part",
+        "values": [
+          {
+            "id": "dio-brando-the-invader-arc",
+            "label": "Dio Brando the Invader",
+            "order": 1,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "a-letter-from-the-past-arc",
+            "label": "A Letter from the Past",
+            "order": 2,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "the-stone-mask-arc",
+            "label": "The Stone Mask",
+            "order": 3,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "youth-with-dio-arc",
+            "label": "Youth with Dio",
+            "order": 4,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "jack-the-ripper-and-zeppeli-the-strange-arc",
+            "label": "Jack the Ripper and Zeppeli the Strange",
+            "order": 5,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "ripple-overdrive-arc",
+            "label": "Ripple Overdrive",
+            "order": 6,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "tarkus-and-the-dark-knight-bruford-arc",
+            "label": "Tarkus and the Dark Knight Bruford",
+            "order": 7,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "pluck-for-tomorrow-and-the-successor-arc",
+            "label": "Pluck for Tomorrow and the Successor",
+            "order": 8,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "the-three-from-a-faraway-land-arc",
+            "label": "The Three from a Faraway Land",
+            "order": 9,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "fire-and-ice-jonathan-and-dio-arc",
+            "label": "Fire and Ice, Jonathan and Dio",
+            "order": 10,
+            "parent": "phantom-blood"
+          },
+          {
+            "id": "joseph-joestar-of-new-york-arc",
+            "label": "Joseph Joestar of New York",
+            "order": 11,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "straizo-vs-joseph-arc",
+            "label": "Straizo vs. Joseph",
+            "order": 12,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "the-pillar-man-santana-arc",
+            "label": "The Pillar Man, Santana",
+            "order": 13,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "ultimate-warriors-from-ancient-times-arc",
+            "label": "Ultimate Warriors from Ancient Times",
+            "order": 14,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "ripple-teacher-lisa-lisa-arc",
+            "label": "Ripple Teacher Lisa Lisa",
+            "order": 15,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "flame-mode-esidisi-arc",
+            "label": "Flame Mode Esidisi",
+            "order": 16,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "the-remains-lurk-arc",
+            "label": "The Remains Lurk",
+            "order": 17,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "stroheims-unit-strikes-back-arc",
+            "label": "Stroheim's Unit Strikes Back",
+            "order": 18,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "light-mode-kars-arc",
+            "label": "Light Mode Kars",
+            "order": 19,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "caesar-a-lonely-youth-arc",
+            "label": "Caesar: A Lonely Youth",
+            "order": 20,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "the-wind-the-chariot-and-wamuu-arc",
+            "label": "The Wind, the Chariot, and Wamuu",
+            "order": 21,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "the-bond-that-binds-lisa-lisa-and-jojo-arc",
+            "label": "The Bond That Binds Lisa Lisa and JoJo",
+            "order": 22,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "jojo-the-final-ripple-arc",
+            "label": "JoJo: The Final Ripple",
+            "order": 23,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "kars-the-superbeing-is-born-arc",
+            "label": "Kars the Superbeing is Born",
+            "order": 24,
+            "parent": "battle-tendency"
+          },
+          {
+            "id": "jotaro-kujo-arc",
+            "label": "Jotaro Kujo",
+            "order": 25,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "noriaki-kakyoin-arc",
+            "label": "Noriaki Kakyoin",
+            "order": 26,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "tower-of-gray-arc",
+            "label": "Tower of Gray",
+            "order": 27,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "silver-chariot-arc",
+            "label": "Silver Chariot",
+            "order": 28,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "dark-blue-moon-arc",
+            "label": "Dark Blue Moon",
+            "order": 29,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "strength-arc",
+            "label": "Strength",
+            "order": 30,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "devil-arc",
+            "label": "Devil",
+            "order": 31,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "yellow-temperance-arc",
+            "label": "Yellow Temperance",
+            "order": 32,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "emperor-and-hanged-man-arc",
+            "label": "Emperor and Hanged Man",
+            "order": 33,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "empress-arc",
+            "label": "Empress",
+            "order": 34,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "wheel-of-fortune-arc",
+            "label": "Wheel of Fortune",
+            "order": 35,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "justice-arc",
+            "label": "Justice",
+            "order": 36,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "lovers-arc",
+            "label": "Lovers",
+            "order": 37,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "sun-arc",
+            "label": "Sun",
+            "order": 38,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "death-thirteen-arc",
+            "label": "Death Thirteen",
+            "order": 39,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "judgement-arc",
+            "label": "Judgement",
+            "order": 40,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "high-priestess-arc",
+            "label": "High Priestess",
+            "order": 41,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "the-fool-iggy-and-geb-ndoul-arc",
+            "label": "\"The Fool\" Iggy and \"Geb\" N'Doul",
+            "order": 42,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "khnum-oingo-and-tohth-boingo-arc",
+            "label": "\"Khnum\" Oingo and \"Tohth\" Boingo",
+            "order": 43,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "anubis-arc",
+            "label": "Anubis",
+            "order": 44,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "bastet-mariah-arc",
+            "label": "\"Bastet\" Mariah",
+            "order": 45,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "sethan-alessi-arc",
+            "label": "\"Sethan\" Alessi",
+            "order": 46,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "darby-the-gambler-arc",
+            "label": "D'Arby the Gambler",
+            "order": 47,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "hol-horse-and-boingo-arc",
+            "label": "Hol Horse and Boingo",
+            "order": 48,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "the-gatekeeper-of-hell-pet-shop-arc",
+            "label": "The Gatekeeper of Hell, Pet Shop",
+            "order": 49,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "darby-the-player-arc",
+            "label": "D'Arby the Player",
+            "order": 50,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "the-miasma-of-the-void-vanilla-ice-arc",
+            "label": "The Miasma of the Void, Vanilla Ice",
+            "order": 51,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "dios-world-arc",
+            "label": "DIO's World",
+            "order": 52,
+            "parent": "stardust-crusaders"
+          },
+          {
+            "id": "jotaro-kujo-meets-josuke-higashikata-arc",
+            "label": "Jotaro Kujo! Meets Josuke Higashikata",
+            "order": 53,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "josuke-higashikata-meets-angelo-arc",
+            "label": "Josuke Higashikata! Meets Angelo",
+            "order": 54,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "the-nijimura-brothers-arc",
+            "label": "The Nijimura Brothers",
+            "order": 55,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "koichi-hirose-echoes-arc",
+            "label": "Koichi Hirose (Echoes)",
+            "order": 56,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "toshikazu-hazamada-surface-arc",
+            "label": "Toshikazu Hazamada (Surface)",
+            "order": 57,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "yukako-yamagishi-falls-in-love-arc",
+            "label": "Yukako Yamagishi Falls in Love",
+            "order": 58,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "lets-go-eat-some-italian-food-arc",
+            "label": "Let's Go Eat Some Italian Food",
+            "order": 59,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "red-hot-chili-pepper-arc",
+            "label": "Red Hot Chili Pepper",
+            "order": 60,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "we-picked-up-something-crazy-arc",
+            "label": "We Picked Up Something Crazy!",
+            "order": 61,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "lets-go-to-the-manga-artists-house-arc",
+            "label": "Let's Go to the Manga Artist's House",
+            "order": 62,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "lets-go-hunting-arc",
+            "label": "Let's Go Hunting!",
+            "order": 63,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "rohan-kishibes-adventure-arc",
+            "label": "Rohan Kishibe's Adventure",
+            "order": 64,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "shigechis-harvest-arc",
+            "label": "Shigechi's Harvest",
+            "order": 65,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "yoshikage-kira-just-wants-to-live-quietly-arc",
+            "label": "Yoshikage Kira Just Wants to Live Quietly",
+            "order": 66,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "yukako-yamagishi-dreams-of-cinderella-arc",
+            "label": "Yukako Yamagishi Dreams of Cinderella",
+            "order": 67,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "sheer-heart-attack-arc",
+            "label": "Sheer Heart Attack",
+            "order": 68,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "atom-heart-father-arc",
+            "label": "Atom Heart Father",
+            "order": 69,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "yoshikage-kiras-new-situation-arc",
+            "label": "Yoshikage Kira's New Situation",
+            "order": 70,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "rock-paper-scissors-kid-is-coming-arc",
+            "label": "Rock-Paper-Scissors Kid is Coming!",
+            "order": 71,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "im-an-alien-arc",
+            "label": "I'm an Alien",
+            "order": 72,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "highway-star-arc",
+            "label": "Highway Star",
+            "order": 73,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "cats-love-yoshikage-kira-arc",
+            "label": "Cats Love Yoshikage Kira",
+            "order": 74,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "lets-live-on-a-transmission-tower-arc",
+            "label": "Let's Live on a Transmission Tower",
+            "order": 75,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "enigma-boy-arc",
+            "label": "Enigma Boy",
+            "order": 76,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "my-dad-is-not-my-dad-arc",
+            "label": "My Dad is Not My Dad",
+            "order": 77,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "cheap-trick-arc",
+            "label": "Cheap Trick",
+            "order": 78,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "another-one-bites-the-dust-arc",
+            "label": "Another One Bites the Dust",
+            "order": 79,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "crazy-diamond-is-unbreakable-arc",
+            "label": "Crazy Diamond is Unbreakable",
+            "order": 80,
+            "parent": "diamond-is-unbreakable"
+          },
+          {
+            "id": "gold-experience-arc",
+            "label": "Gold Experience",
+            "order": 81,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "bucciarati-is-coming-arc",
+            "label": "Bucciarati is Coming",
+            "order": 82,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "meet-the-gangster-behind-the-wall-arc",
+            "label": "Meet the Gangster Behind the Wall",
+            "order": 83,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "joining-the-gang-arc",
+            "label": "Joining the Gang",
+            "order": 84,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "the-mystery-of-soft-machine-arc",
+            "label": "The Mystery of Soft Machine",
+            "order": 85,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "moody-blues-strikes-back-arc",
+            "label": "Moody Blues Strikes Back",
+            "order": 86,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "sex-pistols-appears-arc",
+            "label": "Sex Pistols Appears",
+            "order": 87,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "narancias-aerosmith-arc",
+            "label": "Narancia's Aerosmith",
+            "order": 88,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "man-in-the-mirror-and-purple-haze-arc",
+            "label": "Man in the Mirror and Purple Haze",
+            "order": 89,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "express-train-to-florence-arc",
+            "label": "Express Train to Florence",
+            "order": 90,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "the-grateful-dead-arc",
+            "label": "The Grateful Dead",
+            "order": 91,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "baby-face-arc",
+            "label": "Baby Face",
+            "order": 92,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "white-album-arc",
+            "label": "White Album",
+            "order": 93,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "the-mystery-of-king-crimson-arc",
+            "label": "The Mystery of King Crimson",
+            "order": 94,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "clash-and-talking-head-arc",
+            "label": "Clash and Talking Head",
+            "order": 95,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "notorious-big-arc",
+            "label": "Notorious B.I.G",
+            "order": 96,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "spice-girl-arc",
+            "label": "Spice Girl",
+            "order": 97,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "my-name-is-doppio-arc",
+            "label": "My Name is Doppio",
+            "order": 98,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "king-crimson-vs-metallica-arc",
+            "label": "King Crimson vs. Metallica",
+            "order": 99,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "pronto-on-the-line-arc",
+            "label": "Pronto! On the Line",
+            "order": 100,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "green-day-and-oasis-arc",
+            "label": "\"Green Day\" and \"Oasis\"",
+            "order": 101,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "his-name-is-diavolo-arc",
+            "label": "His Name is Diavolo",
+            "order": 102,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "the-requiem-quietly-plays-arc",
+            "label": "The Requiem Quietly Plays",
+            "order": 103,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "diavolo-surfaces-arc",
+            "label": "Diavolo Surfaces",
+            "order": 104,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "gold-experience-requiem-arc",
+            "label": "Gold Experience Requiem",
+            "order": 105,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "sleeping-slaves-arc",
+            "label": "Sleeping Slaves",
+            "order": 106,
+            "parent": "golden-wind"
+          },
+          {
+            "id": "stone-ocean-arc",
+            "label": "Stone Ocean",
+            "order": 107,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "prisoner-fe40536-jolyne-cujoh-arc",
+            "label": "Prisoner FE40536: Jolyne Cujoh",
+            "order": 108,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "stone-free-arc",
+            "label": "Stone Free",
+            "order": 109,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "the-visitor-arc",
+            "label": "The Visitor",
+            "order": 110,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "ermess-stickers-arc",
+            "label": "Ermes's Stickers",
+            "order": 111,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "theres-six-of-us-arc",
+            "label": "There's Six of Us!",
+            "order": 112,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "foo-fighters-arc",
+            "label": "Foo Fighters",
+            "order": 113,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "debt-collector-marilyn-manson-arc",
+            "label": "Debt Collector Marilyn Manson",
+            "order": 114,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "operation-savage-garden-arc",
+            "label": "Operation Savage Garden",
+            "order": 115,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "torrential-downpour-warning-arc",
+            "label": "Torrential Downpour Warning",
+            "order": 116,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "kiss-of-love-and-revenge-arc",
+            "label": "Kiss of Love and Revenge",
+            "order": 117,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "the-secret-of-guard-westwood-arc",
+            "label": "The Secret of Guard Westwood",
+            "order": 118,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "enter-the-dragons-dream-arc",
+            "label": "Enter the Dragon's Dream",
+            "order": 119,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "birth-of-the-green-arc",
+            "label": "Birth of the \"Green\"",
+            "order": 120,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "yo-yo-ma-is-coming-arc",
+            "label": "Yo-Yo Ma is Coming!",
+            "order": 121,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "ff-the-witness-arc",
+            "label": "F.F. - The Witness",
+            "order": 122,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "awaken-arc",
+            "label": "Awaken",
+            "order": 123,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "whitesnake-the-pursuer-arc",
+            "label": "Whitesnake - The Pursuer",
+            "order": 124,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "jail-house-lock-arc",
+            "label": "Jail House Lock!",
+            "order": 125,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "bohemian-rhapsody-arc",
+            "label": "Bohemian Rhapsody",
+            "order": 126,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "sky-high-arc",
+            "label": "Sky High",
+            "order": 127,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "under-world-arc",
+            "label": "Under World",
+            "order": 128,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "heavy-weather-arc",
+            "label": "Heavy Weather",
+            "order": 129,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "gravity-of-the-new-moon-arc",
+            "label": "Gravity of the New Moon",
+            "order": 130,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "c-moon-arc",
+            "label": "C-MOON",
+            "order": 131,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "made-in-heaven-arc",
+            "label": "Made in Heaven",
+            "order": 132,
+            "parent": "stone-ocean"
+          },
+          {
+            "id": "san-diego-beach-arc",
+            "label": "San Diego Beach",
+            "order": 133,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "1st-stage-arc",
+            "label": "1st Stage",
+            "order": 134,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "across-the-arizona-desert-arc",
+            "label": "Across the Arizona Desert",
+            "order": 135,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-desert-born-outlaws-arc",
+            "label": "The Desert-Born Outlaws",
+            "order": 136,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-devils-palm-arc",
+            "label": "The Devil's Palm",
+            "order": 137,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "gyro-zeppelis-destiny-arc",
+            "label": "Gyro Zeppeli's Destiny",
+            "order": 138,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-terrorist-from-a-faraway-country-arc",
+            "label": "The Terrorist from a Faraway Country",
+            "order": 139,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "tusk-arc",
+            "label": "Tusk",
+            "order": 140,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "scary-monsters-arc",
+            "label": "Scary Monsters",
+            "order": 141,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-world-of-man-arc",
+            "label": "The World of Man",
+            "order": 142,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-green-tomb-arc",
+            "label": "The Green Tomb",
+            "order": 143,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "catch-the-rainbow-on-a-stormy-night-arc",
+            "label": "Catch the Rainbow (On a Stormy Night...)",
+            "order": 144,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "silent-way-arc",
+            "label": "Silent Way",
+            "order": 145,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-promised-land-sugar-mountain-arc",
+            "label": "The Promised Land: Sugar Mountain",
+            "order": 146,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "tubular-bells-arc",
+            "label": "Tubular Bells",
+            "order": 147,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "wrecking-ball-arc",
+            "label": "Wrecking Ball",
+            "order": 148,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "civil-war-arc",
+            "label": "Civil War",
+            "order": 149,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "both-sides-now-arc",
+            "label": "Both Sides Now",
+            "order": 150,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "chocolate-disco-arc",
+            "label": "Chocolate Disco",
+            "order": 151,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "d4c-arc",
+            "label": "D4C",
+            "order": 152,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "ticket-to-ride-arc",
+            "label": "Ticket to Ride",
+            "order": 153,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "ball-breaker-arc",
+            "label": "Ball Breaker",
+            "order": 154,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "break-my-heart-break-your-heart-arc",
+            "label": "Break My Heart, Break Your Heart",
+            "order": 155,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "high-voltage-arc",
+            "label": "High Voltage",
+            "order": 156,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "the-world-of-stars-and-stripes-arc",
+            "label": "The World of Stars and Stripes",
+            "order": 157,
+            "parent": "steel-ball-run"
+          },
+          {
+            "id": "soft-and-wet-arc",
+            "label": "Soft & Wet",
+            "order": 158,
+            "parent": "jojolion"
+          },
+          {
+            "id": "california-king-bed-arc",
+            "label": "California King Bed",
+            "order": 159,
+            "parent": "jojolion"
+          },
+          {
+            "id": "paisley-park-and-born-this-way-arc",
+            "label": "\"Paisley Park\" and \"Born This Way\"",
+            "order": 160,
+            "parent": "jojolion"
+          },
+          {
+            "id": "shakedown-road-arc",
+            "label": "\"Shakedown Road\"",
+            "order": 161,
+            "parent": "jojolion"
+          },
+          {
+            "id": "paper-moon-deception-arc",
+            "label": "Paper Moon Deception",
+            "order": 162,
+            "parent": "jojolion"
+          },
+          {
+            "id": "norisuke-higashikata-tsurugi-higashikata-and-yotsuyu-yagiyama-arc",
+            "label": "Norisuke Higashikata, Tsurugi Higashikata, and Yotsuyu Yagiyama",
+            "order": 163,
+            "parent": "jojolion"
+          },
+          {
+            "id": "i-am-a-rock-arc",
+            "label": "\"I Am a Rock\"",
+            "order": 164,
+            "parent": "jojolion"
+          },
+          {
+            "id": "its-a-summer-vacation-everyday-arc",
+            "label": "It's a Summer Vacation Everyday",
+            "order": 165,
+            "parent": "jojolion"
+          },
+          {
+            "id": "doobie-wah-arc",
+            "label": "Doobie Wah",
+            "order": 166,
+            "parent": "jojolion"
+          },
+          {
+            "id": "love-love-deluxe-arc",
+            "label": "Love Love Deluxe",
+            "order": 167,
+            "parent": "jojolion"
+          },
+          {
+            "id": "hato-brought-her-boyfriend-home-arc",
+            "label": "Hato Brought Her Boyfriend Home",
+            "order": 168,
+            "parent": "jojolion"
+          },
+          {
+            "id": "vitamin-c-and-killer-queen-arc",
+            "label": "Vitamin C and Killer Queen",
+            "order": 169,
+            "parent": "jojolion"
+          },
+          {
+            "id": "walking-heart-arc",
+            "label": "Walking Heart",
+            "order": 170,
+            "parent": "jojolion"
+          },
+          {
+            "id": "milagroman-arc",
+            "label": "Milagroman",
+            "order": 171,
+            "parent": "jojolion"
+          },
+          {
+            "id": "dolomites-blue-lagoon-arc",
+            "label": "Dolomite's Blue Lagoon",
+            "order": 172,
+            "parent": "jojolion"
+          },
+          {
+            "id": "the-plant-appraiser-rai-mamezuku-31-arc",
+            "label": "The Plant Appraiser - Rai Mamezuku (31)",
+            "order": 173,
+            "parent": "jojolion"
+          },
+          {
+            "id": "urban-guerrilla-and-doremifasolati-do-arc",
+            "label": "Urban Guerrilla and Doremifasolati Do",
+            "order": 174,
+            "parent": "jojolion"
+          },
+          {
+            "id": "ozon-babys-pressure-arc",
+            "label": "Ozon Baby's Pressure",
+            "order": 175,
+            "parent": "jojolion"
+          },
+          {
+            "id": "doctor-wu-and-awaking-3-leaves-arc",
+            "label": "Doctor Wu and Awaking 3 Leaves",
+            "order": 176,
+            "parent": "jojolion"
+          },
+          {
+            "id": "the-wonder-of-you-arc",
+            "label": "The Wonder of You",
+            "order": 177,
+            "parent": "jojolion"
+          },
+          {
+            "id": "go-beyond-arc",
+            "label": "Go Beyond",
+            "order": 178,
+            "parent": "jojolion"
+          },
+          {
+            "id": "the-radio-gaga-incident-arc",
+            "label": "The Radio Gaga Incident",
+            "order": 179,
+            "parent": "jojolion"
+          },
+          {
+            "id": "the-villa-on-hawaii-island-arc",
+            "label": "The Villa on Hawaii Island",
+            "order": 180,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "hualalai-cat-size-arc",
+            "label": "Hualalai - Cat Size",
+            "order": 181,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "kailua-kona-flight-waiting-time-arc",
+            "label": "Kailua-Kona - Flight Waiting Time",
+            "order": 182,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "aim-for-that-fifty-billion-dollars-arc",
+            "label": "Aim for That Fifty Billion Dollars",
+            "order": 183,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "lulus-bags-groove-arc",
+            "label": "Lulu's Bags' Groove",
+            "order": 184,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "lulu-and-bobby-jean-arc",
+            "label": "Lulu and Bobby Jean",
+            "order": 185,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "200-balloons-and-lyin-eyes-arc",
+            "label": "200 Balloons and Lyin' Eyes",
+            "order": 186,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "those-who-lurk-in-the-gaps-arc",
+            "label": "Those Who Lurk in the Gaps",
+            "order": 187,
+            "parent": "the-jojolands"
+          },
+          {
+            "id": "point-blank-seal-arc",
+            "label": "Point Blank Seal",
+            "order": 188,
+            "parent": "the-jojolands"
+          }
+        ]
+      }
+    ],
+    "data_dir": "jojo",
+    "category": "Anime & tokusatsu",
+    "description": "Hirohiko Araki's multi-generational saga of the Joestar family: the manga Parts 1–6 (1880s–2011), the rebooted Steel Ball Run universe (Parts 7–9), David Production's TV anime, the A.P.P.P. OVA and film, the 2017 live-action film and the Thus Spoke Rohan Kishibe spin-offs.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "silo",
+    "name": "Silo",
+    "short_name": "Silo",
+    "order": 145,
+    "enabled": true,
+    "accent": {
+      "primary": "#C9A227",
+      "secondary": "#2E3B32"
+    },
+    "default_continuity": "silo-apple-tv",
+    "grouping_schemes": [],
+    "data_dir": "silo",
+    "category": "Science fiction",
+    "description": "Hugh Howey's Silo novels (Wool, Shift, Dust and three short stories) about the last humans living in underground silos, and the Apple TV series adapted from them.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "pluribus",
+    "name": "Pluribus",
+    "short_name": "Pluribus",
+    "order": 146,
+    "enabled": true,
+    "accent": {
+      "primary": "#F2D21B",
+      "secondary": "#1C2A4A"
+    },
+    "default_continuity": "pluribus-main",
+    "grouping_schemes": [],
+    "data_dir": "pluribus",
+    "category": "Science fiction",
+    "description": "Vince Gilligan's Apple TV series about Carol Sturka, one of thirteen people left immune after an alien virus joins the rest of humanity into a happy hive mind.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "westworld",
+    "name": "Westworld",
+    "short_name": "Westworld",
+    "order": 147,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B5A2B",
+      "secondary": "#1E1E1E"
+    },
+    "default_continuity": "westworld-hbo",
+    "grouping_schemes": [],
+    "data_dir": "westworld",
+    "category": "Science fiction",
+    "description": "Michael Crichton's 1973 film about a theme park of androids, its sequels Futureworld and Beyond Westworld, and the HBO series that reimagined it.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "severance",
+    "name": "Severance",
+    "short_name": "Severance",
+    "order": 148,
+    "enabled": true,
+    "accent": {
+      "primary": "#2B6F8A",
+      "secondary": "#D9E4E8"
+    },
+    "default_continuity": "severance-main",
+    "grouping_schemes": [],
+    "data_dir": "severance",
+    "category": "Science fiction",
+    "description": "Dan Erickson's Apple TV series about Lumon Industries workers whose work and home memories are surgically split, with the tie-in e-book The Lexington Letter.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "arcane",
+    "name": "Arcane",
+    "short_name": "Arcane",
+    "order": 149,
+    "enabled": true,
+    "accent": {
+      "primary": "#5BC0EB",
+      "secondary": "#E6458B"
+    },
+    "default_continuity": "arcane-main",
+    "grouping_schemes": [],
+    "data_dir": "arcane",
+    "category": "Animation & toys",
+    "description": "Riot Games and Fortiche's animated Netflix series about the sisters Vi and Jinx, caught between the cities of Piltover and Zaun.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "house",
+    "name": "House",
+    "short_name": "House",
+    "order": 150,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F4E79",
+      "secondary": "#C8102E"
+    },
+    "default_continuity": "house-main",
+    "grouping_schemes": [],
+    "data_dir": "house",
+    "category": "TV drama & procedurals",
+    "description": "David Shore's Fox medical drama (2004–2012): Dr. Gregory House and his diagnostics team at Princeton-Plainsboro Teaching Hospital, over eight seasons.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "greys-anatomy",
+    "name": "Grey's Anatomy",
+    "short_name": "Grey's Anatomy",
+    "order": 151,
+    "enabled": true,
+    "accent": {
+      "primary": "#2A9D8F",
+      "secondary": "#1D3557"
+    },
+    "default_continuity": "greys-main",
+    "grouping_schemes": [],
+    "data_dir": "greys-anatomy",
+    "category": "TV drama & procedurals",
+    "description": "Shonda Rhimes's ABC medical drama at Seattle Grace / Grey Sloan Memorial (2005–present), with its spin-offs Private Practice (Los Angeles) and Station 19 (Seattle Fire), in one shared timeline.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "chernobyl",
+    "name": "Chernobyl",
+    "short_name": "Chernobyl",
+    "order": 152,
+    "enabled": true,
+    "accent": {
+      "primary": "#4B5D3A",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "chernobyl-main",
+    "grouping_schemes": [],
+    "data_dir": "chernobyl",
+    "category": "TV drama & procedurals",
+    "description": "Craig Mazin's 2019 HBO and Sky miniseries on the April 1986 Chernobyl nuclear disaster, the cleanup and the trial that followed.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "chief-of-war",
+    "name": "Chief of War",
+    "short_name": "Chief of War",
+    "order": 153,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B2E16",
+      "secondary": "#D9A441"
+    },
+    "default_continuity": "chief-of-war-main",
+    "grouping_schemes": [],
+    "data_dir": "chief-of-war",
+    "category": "TV drama & procedurals",
+    "description": "Jason Momoa and Thomas Paʻa Sibbett's Apple TV+ historical drama (2025) about the war chief Kaʻiana and the wars to unify the Hawaiian Islands at the end of the 18th century.",
+    "last_verified": "2026-11-29"
+  },
+  {
+    "id": "slow-horses",
+    "name": "Slow Horses",
+    "short_name": "Slow Horses",
+    "order": 154,
+    "enabled": true,
+    "accent": {
+      "primary": "#3F4A3C",
+      "secondary": "#B5883E"
+    },
+    "default_continuity": "slow-horses-tv",
+    "grouping_schemes": [],
+    "data_dir": "slow-horses",
+    "category": "Action, spy & adventure",
+    "description": "Will Smith's Apple TV+ spy thriller (2022–present) about the MI5 rejects of Slough House under Jackson Lamb, and Mick Herron's Slough House novels and novellas it adapts.",
+    "last_verified": "2026-11-29"
   }
 ]

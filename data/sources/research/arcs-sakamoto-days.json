@@ -1,0 +1,307 @@
+{
+  "universe": "sakamoto-days",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "amusement-park-arc",
+          "label": "Amusement Park Arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "lab-arc",
+          "label": "Lab Arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "death-row-prisoners-arc",
+          "label": "Death Row Prisoners Arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "jcc-transfer-exams-arc",
+          "label": "JCC Transfer Exams Arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "jcc-infiltration-arc",
+          "label": "JCC Infiltration Arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "taro-sakamotos-past-arc",
+          "label": "Taro Sakamoto's Past Arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "bangkok-arc",
+          "label": "Bangkok Arc",
+          "order": 7,
+          "parent": null
+        },
+        {
+          "id": "assassin-exhibition-of-the-century-arc",
+          "label": "Assassin Exhibition of the Century Arc",
+          "order": 8,
+          "parent": null
+        },
+        {
+          "id": "jaa-jail-arc",
+          "label": "JAA Jail Arc",
+          "order": 9,
+          "parent": null
+        },
+        {
+          "id": "new-jaa-arc",
+          "label": "New JAA Arc",
+          "order": 10,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "sd-anime": [
+      "arc"
+    ],
+    "sd-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "sakamoto-days-tv-s1": [
+      {
+        "label": "Amusement Park Arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 5
+        },
+        "groupings": {
+          "arc": "amusement-park-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "Lab Arc",
+        "range": {
+          "kind": "episode",
+          "from": 6,
+          "to": 9
+        },
+        "groupings": {
+          "arc": "lab-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "Death Row Prisoners Arc",
+        "range": {
+          "kind": "episode",
+          "from": 10,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "death-row-prisoners-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_16?oldid=13589",
+        "note": "Episode 16 is listed under both Death Row Prisoners and JCC Transfer Exams; it adapts chapters 51-54 (Death Row) and 55 (JCC), so it stays with Death Row Prisoners."
+      },
+      {
+        "label": "JCC Transfer Exams Arc",
+        "range": {
+          "kind": "episode",
+          "from": 17,
+          "to": 21
+        },
+        "groupings": {
+          "arc": "jcc-transfer-exams-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_22?oldid=13948",
+        "note": "The wiki lists episodes 16-22; 16 and 22 are shared with the neighbouring arcs (see notes there)."
+      },
+      {
+        "label": "JCC Infiltration Arc",
+        "range": {
+          "kind": "episode",
+          "from": 22,
+          "to": 22
+        },
+        "groupings": {
+          "arc": "jcc-infiltration-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_22?oldid=13948",
+        "note": "Episode 22 is listed under both JCC Transfer Exams and JCC Infiltration; it adapts chapter 72 (Transfer Exams) and 73-75, 77 (Infiltration), so it goes here. The arc continues in season 2 (not yet aired)."
+      }
+    ],
+    "sakamoto-days-manga": [
+      {
+        "label": "Amusement Park Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 15
+        },
+        "groupings": {
+          "arc": "amusement-park-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "Lab Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 16,
+          "to": 31
+        },
+        "groupings": {
+          "arc": "lab-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "Death Row Prisoners Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 32,
+          "to": 54
+        },
+        "groupings": {
+          "arc": "death-row-prisoners-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "JCC Transfer Exams Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 55,
+          "to": 72
+        },
+        "groupings": {
+          "arc": "jcc-transfer-exams-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "JCC Infiltration Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 73,
+          "to": 104
+        },
+        "groupings": {
+          "arc": "jcc-infiltration-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "Taro Sakamoto's Past Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 105,
+          "to": 120
+        },
+        "groupings": {
+          "arc": "taro-sakamotos-past-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "Bangkok Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 121,
+          "to": 130
+        },
+        "groupings": {
+          "arc": "bangkok-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": "Fan-named arc: the wiki says \"the only unofficially named arcs are the Bangkok Arc and New JAA Arc\"."
+      },
+      {
+        "label": "Assassin Exhibition of the Century Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 131,
+          "to": 168
+        },
+        "groupings": {
+          "arc": "assassin-exhibition-of-the-century-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "JAA Jail Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 169,
+          "to": 207
+        },
+        "groupings": {
+          "arc": "jaa-jail-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": ""
+      },
+      {
+        "label": "New JAA Arc",
+        "range": {
+          "kind": "chapter",
+          "from": 208,
+          "to": 284
+        },
+        "groupings": {
+          "arc": "new-jaa-arc"
+        },
+        "filler": false,
+        "source_url": "https://sakamoto-days.fandom.com/wiki/Story_Arcs?oldid=16413",
+        "note": "Fan-named arc (see Bangkok Arc). Runs to chapter 284, the final chapter (manga ended November 2026)."
+      }
+    ]
+  },
+  "unit_groupings": {},
+  "replace_unit_groupings": [
+    "arc"
+  ],
+  "not_found": {
+    "sakamoto-days-tv-s2": "Season 2 has not aired (premieres January 19, 2027), so it has no segments.",
+    "saga/part scheme": "The Sakamoto Days Wiki has no grouping above arcs.",
+    "filler": "The wiki marks nothing as filler.",
+    "live-action film": "No arc given for the live-action film."
+  },
+  "summary": "Arc scheme only: 10 arcs from the Sakamoto Days Wiki Story Arcs page (rev 16413), two of them fan-named (Bangkok, New JAA) as the page itself says. Anime season 1: episodes 1-22 fully covered; episodes 16 and 22 are shared between arcs on the wiki and are assigned by which chapters they mostly adapt (Episode 16 and Episode 22 pages). Manga: chapters 1-284 fully covered; the last arc ends at 284, the final chapter."
+}

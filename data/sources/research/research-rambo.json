@@ -1,0 +1,388 @@
+{
+ "rambo": {
+  "continuities": [
+   {
+    "id": "rambo-films",
+    "name": "Rambo (films)",
+    "description": "The Sylvester Stallone films (1982–2019) and the announced prequel John Rambo (2027). Real-world calendar. Rambo survives First Blood here, unlike in the novel.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[First Blood (1982)] While an ending in which Rambo dies was originally filmed to match the tragic conclusion of the novel, the decision to implement the backup survival footage was an administrative mandate … [John Rambo] It is a prequel to First Blood (1982) and the sixth installment in the Rambo film series",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=First_Blood&oldid=1387216368",
+     "https://en.wikipedia.org/w/index.php?title=John_Rambo_(film)&oldid=1387381435"
+    ]
+   },
+   {
+    "id": "rambo-novel",
+    "name": "First Blood (novel)",
+    "description": "David Morrell's 1972 novel. Set in Madison, Kentucky; Rambo dies at the end, so the films (where he survives) cannot share its continuity.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[First Blood (novel)] wages a brutal one-man war against local and state police in Kentucky. … Then, he gets shot in the head by Trautman. Rambo dies, satisfied that he has come to a fitting end.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=First_Blood_(novel)&oldid=1384272048"
+    ]
+   },
+   {
+    "id": "rambo-force-of-freedom",
+    "name": "Rambo: The Force of Freedom (animated series)",
+    "description": "The 1986 Ruby-Spears children's cartoon, which Wikipedia says is set in a separate universe.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "The series is set in a separate universe which ignores the events of Rambo III (1988).",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Rambo%3A_The_Force_of_Freedom&oldid=1387612778"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "john-rambo-2027",
+    "title": "John Rambo",
+    "type": "film",
+    "wiki_article": "John Rambo (film)",
+    "continuity": "rambo-films",
+    "studio_or_developer": "Lionsgate / Millennium Media / Templeton Media / AGBO",
+    "publisher": "Lionsgate",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2027-06-04",
+      "release_quote": "{{Film date|2027|6|4}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=John_Rambo_(film)&oldid=1387381435",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Vietnam War, before First Blood",
+       "confidence": "inferred",
+       "quote": "A new film in the Rambo franchise telling the origin story of John Rambo in the Vietnam War before the events of First Blood was first announced at the 2025 Cannes Film Market.",
+       "source": "https://en.wikipedia.org/w/index.php?title=John_Rambo_(film)&oldid=1387381435",
+       "precision": "relative",
+       "note": "Upcoming prequel; no year given. Placed first because it is a prequel set in the Vietnam War. Not to be confused with the 2008 film, which was titled John Rambo in some markets."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "first-blood-1982",
+      "kind": "continues",
+      "note": "prequel"
+     }
+    ],
+    "notes": "Directed by Jalmari Helander; Noah Centineo as Rambo. Scheduled for June 4, 2027.",
+    "revid": 1387381435,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=John_Rambo_(film)&oldid=1387381435"
+   },
+   {
+    "id": "first-blood-1982",
+    "title": "First Blood",
+    "type": "film",
+    "wiki_article": "First Blood",
+    "continuity": "rambo-films",
+    "studio_or_developer": "The Wallis Interactive / Anabasis Investments, N.V. (Carolco)",
+    "publisher": "Orion Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1982-10-22",
+      "release_quote": "{{Film date|1982|10|22}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=First_Blood&oldid=1387216368",
+      "in_universe": {
+       "year": 1981,
+       "year_end": null,
+       "label": "December 1981",
+       "confidence": "stated",
+       "quote": "[Wikipedia plot] In December 1981, United States Army Vietnam War veteran John Rambo visits the home of his army buddy Delmar Barry … he arrives at the town of Hope, Washington. [Rambo Wiki, John Rambo] The film version of First Blood takes place in December of 1981",
+       "source": "https://en.wikipedia.org/w/index.php?title=First_Blood&oldid=1387216368",
+       "precision": "year"
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "first-blood-novel",
+      "kind": "adapts",
+      "note": "loose adaptation; changes the ending (Rambo survives)"
+     }
+    ],
+    "notes": "Infobox studios: The Wallis Interactive and Anabasis Investments, N.V. (linked to Carolco Pictures); distributed by Orion Pictures.",
+    "revid": 1387216368,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=First_Blood&oldid=1387216368"
+   },
+   {
+    "id": "rambo-first-blood-part-ii",
+    "title": "Rambo: First Blood Part II",
+    "type": "film",
+    "wiki_article": "Rambo: First Blood Part II",
+    "continuity": "rambo-films",
+    "studio_or_developer": "Carolco Pictures / Anabasis Investments, N.V. / Estudios Churubusco",
+    "publisher": "Tri-Star Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1985-05-22",
+      "release_quote": "{{Film date|1985|05|22}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_First_Blood_Part_II&oldid=1385881749",
+      "in_universe": {
+       "year": 1985,
+       "year_end": null,
+       "label": "1985",
+       "confidence": "disputed",
+       "quote": "[Rambo Wiki, John Rambo] In 1985, after four years of imprisonment, he was visited by Colonel Samuel Trautman … [Wikipedia] Category:Films set in 1985 … [Wikipedia plot] Three years after the incident in Hope, Washington",
+       "source": "https://rambo.fandom.com/wiki/John_Rambo?oldid=14059",
+       "precision": "year",
+       "note": "Conflict: Wikipedia's plot says \"Three years after\" First Blood (December 1981 + 3 = 1984), while the Wikipedia category and the Rambo Wiki give 1985. 1985 is used."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "first-blood-1982",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1385881749,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_First_Blood_Part_II&oldid=1385881749"
+   },
+   {
+    "id": "rambo-iii",
+    "title": "Rambo III",
+    "type": "film",
+    "wiki_article": "Rambo III",
+    "continuity": "rambo-films",
+    "studio_or_developer": "Carolco Pictures",
+    "publisher": "Tri-Star Pictures",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "1988-05-25",
+      "release_quote": "{{Film date|1988|05|25|United States}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Rambo_III&oldid=1383134232",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after Part II (Soviet–Afghan War)",
+       "confidence": "inferred",
+       "quote": "After being pardoned for saving the POWs in Vietnam, former U.S. Army Green Beret John Rambo has settled in a Thai Buddhist monastery",
+       "source": "https://en.wikipedia.org/w/index.php?title=Rambo_III&oldid=1383134232",
+       "precision": "relative",
+       "note": "No year in Wikipedia (categories give places only) or the Rambo Wiki. Ordered after Part II."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "rambo-first-blood-part-ii",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1383134232,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Rambo_III&oldid=1383134232"
+   },
+   {
+    "id": "rambo-2008",
+    "title": "Rambo",
+    "type": "film",
+    "wiki_article": "Rambo (2008 film)",
+    "continuity": "rambo-films",
+    "studio_or_developer": "Millennium Films / Nu Image / Equity Pictures",
+    "publisher": "Lionsgate / The Weinstein Company",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2008-01-25",
+      "release_quote": "{{Film date|2008|1|25|United States|2008|2|14|Germany}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Rambo_(2008_film)&oldid=1387719242",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "twenty years after Rambo III (Saffron Revolution, Burma)",
+       "confidence": "inferred",
+       "quote": "During the political protests of the Saffron Revolution in Burma … Meanwhile, twenty years after leaving Afghanistan, Vietnam War veteran John Rambo still lives in Thailand",
+       "source": "https://en.wikipedia.org/w/index.php?title=Rambo_(2008_film)&oldid=1387719242",
+       "precision": "relative",
+       "note": "No year is stated. \"Twenty years after\" Rambo III, but Rambo III has no stated year. The real Saffron Revolution was in 2007, but no fetched source dates the film to it (filming ended in May 2007, before the protests), so the year is left null."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "rambo-iii",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "Also released as \"John Rambo\" (director's cut and some international releases).",
+    "revid": 1387719242,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Rambo_(2008_film)&oldid=1387719242"
+   },
+   {
+    "id": "rambo-last-blood",
+    "title": "Rambo: Last Blood",
+    "type": "film",
+    "wiki_article": "Rambo: Last Blood",
+    "continuity": "rambo-films",
+    "studio_or_developer": "Balboa Productions / Dadi Film (HK) / Millennium Media / Templeton Media / Campbell Grobman Films",
+    "publisher": "Lionsgate",
+    "platform": "theatrical",
+    "platforms": [],
+    "units": [
+     {
+      "key": "film",
+      "label": "Film",
+      "release_date": "2019-09-20",
+      "release_quote": "{{Film date|2019|09|20}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_Last_Blood&oldid=1385297635",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "eleven years after Rambo (2008)",
+       "confidence": "inferred",
+       "quote": "Eleven years after returning home from Burma, John Rambo lives in Bowie, Arizona, at his deceased father's horse ranch",
+       "source": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_Last_Blood&oldid=1385297635",
+       "precision": "relative",
+       "note": "No year stated (Wikipedia, Rambo Wiki: \"Eleven years have passed since the events in Burma\"). The 2008 film has no stated year either, so no year is derived."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "rambo-2008",
+      "kind": "sequel",
+      "note": ""
+     }
+    ],
+    "notes": "",
+    "revid": 1385297635,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_Last_Blood&oldid=1385297635"
+   },
+   {
+    "id": "first-blood-novel",
+    "title": "First Blood",
+    "type": "novel",
+    "wiki_article": "First Blood (novel)",
+    "continuity": "rambo-novel",
+    "studio_or_developer": "David Morrell",
+    "publisher": "Rowman & Littlefield",
+    "platform": "print",
+    "platforms": [],
+    "units": [
+     {
+      "key": "book",
+      "label": "Novel",
+      "release_date": "1972",
+      "release_quote": "| publication_date = 1972 … First Blood is a 1972 American action-thriller novel by David Morrell",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=First_Blood_(novel)&oldid=1384272048",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after the Vietnam War (year not stated)",
+       "confidence": "inferred",
+       "quote": "A homeless Vietnam veteran known only by his last name, Rambo, wanders into Madison, a town in Basalt County, Kentucky",
+       "source": "https://en.wikipedia.org/w/index.php?title=First_Blood_(novel)&oldid=1384272048",
+       "precision": "relative",
+       "note": "No year in the article. Single title in its own continuity."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Year-only release date (no day given). Rambo dies at the end, unlike the film.",
+    "revid": 1384272048,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=First_Blood_(novel)&oldid=1384272048"
+   },
+   {
+    "id": "rambo-force-of-freedom",
+    "title": "Rambo: The Force of Freedom",
+    "type": "animated-series",
+    "wiki_article": "Rambo: The Force of Freedom",
+    "continuity": "rambo-force-of-freedom",
+    "studio_or_developer": "Ruby-Spears Enterprises / Carolco Pictures",
+    "publisher": null,
+    "platform": "syndication",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 65,
+      "release_date": "1986-04-14",
+      "release_end": "1986-12-26",
+      "release_quote": "It debuted on April 14, 1986, as a five-part miniseries and was renewed in September as a daily cartoon. … | num_seasons = 1 | num_episodes = 65 | first_aired = {{Start date|1986|09|15}} | last_aired = {{End date|1986|12|26}}",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_The_Force_of_Freedom&oldid=1387612778",
+      "note": "The infobox first-aired date (September 15, 1986) is the start of the daily run; the five-part miniseries premiered April 14, 1986. The earlier date is used as release_date.",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "undated",
+       "confidence": "inferred",
+       "quote": "The series is set in a separate universe which ignores the events of Rambo III (1988).",
+       "source": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_The_Force_of_Freedom&oldid=1387612778",
+       "precision": "relative",
+       "note": "No in-universe year; single-unit continuity."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "first-blood-1982",
+      "kind": "spinoff",
+      "note": "based on the character from the novel and the first two films"
+     }
+    ],
+    "notes": "First-run syndication. 65 episodes, one season.",
+    "revid": 1387612778,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Rambo%3A_The_Force_of_Freedom&oldid=1387612778"
+   }
+  ]
+ },
+ "_ranks": {
+  "rambo": [
+   "john-rambo-2027:film",
+   "first-blood-1982:film",
+   "rambo-first-blood-part-ii:film",
+   "rambo-iii:film",
+   "rambo-2008:film",
+   "rambo-last-blood:film",
+   "first-blood-novel:book",
+   "rambo-force-of-freedom:s1"
+  ]
+ },
+ "_meta": {
+  "rambo": {
+   "name": "Rambo",
+   "short_name": "Rambo",
+   "description": "Sylvester Stallone's Vietnam-veteran action films, from First Blood (1982) to Last Blood (2019) and the 2027 prequel, plus David Morrell's 1972 source novel and the 1986 cartoon.",
+   "category": "Action, spy & adventure",
+   "accent": [
+    "#5B6B2E",
+    "#8B1E1E"
+   ],
+   "default_continuity": "rambo-films",
+   "why_continuities": "Three continuities. (1) Films: direct sequels, plus the announced prequel John Rambo (\"a prequel to First Blood (1982) and the sixth installment in the Rambo film series\"). (2) The 1972 novel is separate because the film changes its ending: \"While an ending in which Rambo dies was originally filmed to match the tragic conclusion of the novel … the producers … ordered the theatrical print re-edited to utilize the survival ending.\" The novel is also set in Kentucky, not Washington. (3) Rambo: The Force of Freedom: \"The series is set in a separate universe which ignores the events of Rambo III (1988).\" Years: only First Blood (December 1981) is stated. Part II is 1985 per the Rambo Wiki and a Wikipedia category, but Wikipedia's plot says \"three years after\", so it is disputed. Rambo III, Rambo (2008) and Last Blood have relative placement only (no source gives a year)."
+  }
+ }
+}

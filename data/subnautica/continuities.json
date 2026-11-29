@@ -1,0 +1,34 @@
+[
+  {
+    "id": "subnautica-main",
+    "universe": "subnautica",
+    "name": "Subnautica",
+    "short_name": "Subnautica",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Subnautica games: Ryley Robinson on planet 4546B, Robin Ayou's return two years later, and the Cicada colonists on the ocean moon Proteus. Wikipedia: \"[Subnautica: Below Zero] Two years after the events of the original game, the Alterra corporation that originally crashed the Aurora on planet 4546B had built several bases on the planet … [Subnautica 2] It is a sequel to Subnautica (2018) and the third game in the series after Subnautica: Below Zero\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Subnautica%3A_Below_Zero&oldid=1381496935",
+      "https://en.wikipedia.org/w/index.php?title=Subnautica_2&oldid=1388690343"
+    ],
+    "notes": ""
+  }
+]

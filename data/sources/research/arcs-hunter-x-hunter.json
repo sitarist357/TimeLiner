@@ -1,0 +1,379 @@
+{
+  "universe": "hunter-x-hunter",
+  "schemes": [
+    {
+      "id": "arc",
+      "label": "Arc",
+      "parent_scheme": null,
+      "values": [
+        {
+          "id": "hunter-exam-arc",
+          "label": "Hunter Exam arc",
+          "order": 1,
+          "parent": null
+        },
+        {
+          "id": "heavens-arena-arc",
+          "label": "Heavens Arena arc",
+          "order": 2,
+          "parent": null
+        },
+        {
+          "id": "yorknew-city-arc",
+          "label": "Yorknew City arc",
+          "order": 3,
+          "parent": null
+        },
+        {
+          "id": "greed-island-arc",
+          "label": "Greed Island arc",
+          "order": 4,
+          "parent": null
+        },
+        {
+          "id": "chimera-ant-arc",
+          "label": "Chimera Ant arc",
+          "order": 5,
+          "parent": null
+        },
+        {
+          "id": "13th-hunter-chairman-election-arc",
+          "label": "13th Hunter Chairman Election arc",
+          "order": 6,
+          "parent": null
+        },
+        {
+          "id": "succession-contest-arc",
+          "label": "Succession Contest arc",
+          "order": 7,
+          "parent": null
+        }
+      ]
+    }
+  ],
+  "continuity_schemes": {
+    "hxh-anime-1999": [
+      "arc"
+    ],
+    "hxh-anime-2011": [
+      "arc"
+    ],
+    "hxh-manga": [
+      "arc"
+    ]
+  },
+  "segments": {
+    "hunter-x-hunter-1999-s1": [
+      {
+        "label": "Hunter Exam arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "hunter-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-1999-s2": [
+      {
+        "label": "Heavens Arena arc",
+        "range": {
+          "kind": "episode",
+          "from": 37,
+          "to": 44
+        },
+        "groupings": {
+          "arc": "heavens-arena-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-1999-s3": [
+      {
+        "label": "Yorknew City arc",
+        "range": {
+          "kind": "episode",
+          "from": 45,
+          "to": 62
+        },
+        "groupings": {
+          "arc": "yorknew-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-ova-s1": [
+      {
+        "label": "Yorknew City arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 8
+        },
+        "groupings": {
+          "arc": "yorknew-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": "Hunterpedia numbers these episodes 63–70 (after the 62 TV episodes); here they are numbered within the OVA title."
+      }
+    ],
+    "hunter-x-hunter-ova-s2": [
+      {
+        "label": "Greed Island arc",
+        "range": {
+          "kind": "episode",
+          "from": 9,
+          "to": 16
+        },
+        "groupings": {
+          "arc": "greed-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": "Hunterpedia numbers these episodes 71–78 (after the 62 TV episodes); here they are numbered within the OVA title."
+      }
+    ],
+    "hunter-x-hunter-ova-s3": [
+      {
+        "label": "Greed Island arc",
+        "range": {
+          "kind": "episode",
+          "from": 17,
+          "to": 30
+        },
+        "groupings": {
+          "arc": "greed-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": "Hunterpedia numbers these episodes 79–92 (after the 62 TV episodes); here they are numbered within the OVA title."
+      }
+    ],
+    "hunter-x-hunter-2011-s1": [
+      {
+        "label": "Hunter Exam arc",
+        "range": {
+          "kind": "episode",
+          "from": 1,
+          "to": 26
+        },
+        "groupings": {
+          "arc": "hunter-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-2011-s2": [
+      {
+        "label": "Heavens Arena arc",
+        "range": {
+          "kind": "episode",
+          "from": 27,
+          "to": 36
+        },
+        "groupings": {
+          "arc": "heavens-arena-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "Yorknew City arc",
+        "range": {
+          "kind": "episode",
+          "from": 37,
+          "to": 38
+        },
+        "groupings": {
+          "arc": "yorknew-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-2011-s3": [
+      {
+        "label": "Yorknew City arc",
+        "range": {
+          "kind": "episode",
+          "from": 39,
+          "to": 58
+        },
+        "groupings": {
+          "arc": "yorknew-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-2011-s4": [
+      {
+        "label": "Greed Island arc",
+        "range": {
+          "kind": "episode",
+          "from": 59,
+          "to": 75
+        },
+        "groupings": {
+          "arc": "greed-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-2011-s5": [
+      {
+        "label": "Chimera Ant arc",
+        "range": {
+          "kind": "episode",
+          "from": 76,
+          "to": 136
+        },
+        "groupings": {
+          "arc": "chimera-ant-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-2011-s6": [
+      {
+        "label": "13th Hunter Chairman Election arc",
+        "range": {
+          "kind": "episode",
+          "from": 137,
+          "to": 148
+        },
+        "groupings": {
+          "arc": "13th-hunter-chairman-election-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      }
+    ],
+    "hunter-x-hunter-manga": [
+      {
+        "label": "Hunter Exam arc",
+        "range": {
+          "kind": "chapter",
+          "from": 1,
+          "to": 43
+        },
+        "groupings": {
+          "arc": "hunter-exam-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "Heavens Arena arc",
+        "range": {
+          "kind": "chapter",
+          "from": 44,
+          "to": 63
+        },
+        "groupings": {
+          "arc": "heavens-arena-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "Yorknew City arc",
+        "range": {
+          "kind": "chapter",
+          "from": 64,
+          "to": 119
+        },
+        "groupings": {
+          "arc": "yorknew-city-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "Greed Island arc",
+        "range": {
+          "kind": "chapter",
+          "from": 120,
+          "to": 185
+        },
+        "groupings": {
+          "arc": "greed-island-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "Chimera Ant arc",
+        "range": {
+          "kind": "chapter",
+          "from": 186,
+          "to": 318
+        },
+        "groupings": {
+          "arc": "chimera-ant-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "13th Hunter Chairman Election arc",
+        "range": {
+          "kind": "chapter",
+          "from": 319,
+          "to": 339
+        },
+        "groupings": {
+          "arc": "13th-hunter-chairman-election-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": ""
+      },
+      {
+        "label": "Succession Contest arc",
+        "range": {
+          "kind": "chapter",
+          "from": 340,
+          "to": null
+        },
+        "groupings": {
+          "arc": "succession-contest-arc"
+        },
+        "filler": false,
+        "source_url": "https://hunterxhunter.fandom.com/wiki/Story_Arcs?oldid=425680",
+        "note": "Still running (Hunterpedia: \"80+ (ongoing)\"); its chapter list currently ends at 420, and the manga is on hiatus."
+      }
+    ]
+  },
+  "not_found": {
+    "parent scheme": "Hunterpedia's Story Arcs page lists seven arcs with no saga level (\"There are currently seven official arcs\").",
+    "filler": "Hunterpedia's arc lists give no filler flags for either anime, so none are marked.",
+    "films": "The two films are single units with no arc segments."
+  },
+  "summary": "Seven arcs from Hunterpedia's Story Arcs page, which lists each arc's chapters and its 1999 and 2011 episodes. 1999 TV episodes 1–62 and OVA episodes (Hunterpedia's 63–92, numbered 1–30 within the OVA title) are split at the TV/OVA unit boundaries. In the 2011 series, Hunterpedia ends Heavens Arena at episode 36 while Wikipedia's arc section runs to 38, so unit s2 holds Heavens Arena 27–36 and Yorknew City 37–38. The Succession Contest arc is still running in the manga (to: null)."
+}

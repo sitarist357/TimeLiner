@@ -1,0 +1,843 @@
+{
+ "greys-anatomy": {
+  "continuities": [
+   {
+    "id": "greys-main",
+    "name": "Grey's Anatomy (with Private Practice and Station 19)",
+    "description": "Grey's Anatomy and its two spin-offs, which share characters and crossover episodes in one timeline.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "[Wikipedia] Grey's Anatomy has two spin-off series: Private Practice (2007–2013) and Station 19 (2018–2024) … [Grey's Anatomy Universe Wiki, Timeline] This page contains timelines from Grey's Anatomy, Private Practice, and Station 19.",
+    "source": [
+     "https://en.wikipedia.org/w/index.php?title=Grey%27s_Anatomy&oldid=1388424506",
+     "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "greys-anatomy",
+    "title": "Grey's Anatomy",
+    "type": "series",
+    "wiki_article": "Grey's Anatomy",
+    "continuity": "greys-main",
+    "studio_or_developer": "Shondaland / Lionsgate Television (The Mark Gordon Company, Entertainment One) / 20th Television (Touchstone Television, ABC Studios) / Trip the Light / MMTV",
+    "publisher": null,
+    "platform": "abc",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": "2005-03-27",
+      "release_quote": "{{Start date|2005|03|27}} … {{End date|2005|05|22}} (Series overview; episodes1 = 9)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 1,
+      "episodes": 9,
+      "release_end": "2005-05-22",
+      "in_universe": {
+       "year": 2004,
+       "year_end": null,
+       "label": "Summer 2004",
+       "confidence": "disputed",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Winning a Battle, Losing the War shows a blood donation sign with the date January 8, 2004. … Chief Webber remarks Stephanie Drake's towel has been in her for five years, from her 1999 operation, putting Shake Your Groove Thing in the year 2004. But paperwork shown during Cristina's research states the surgery occurred in 2000.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "On-screen sign and dialogue arithmetic (1999 + 5) give 2004; on-screen paperwork (2000 + 5) would give 2005; and season 2 (which \"starts minutes after season 1\") ends in May 2006. The wiki marks these as conflicts, so disputed."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "release_date": "2005-09-25",
+      "release_quote": "{{Start date|2005|09|25}} … {{End date|2006|05|15}} (Series overview; episodes2 = 27)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 2,
+      "episodes": 27,
+      "release_end": "2006-05-15",
+      "in_universe": {
+       "year": 2006,
+       "year_end": null,
+       "label": "Fall – May 2006",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Season 2 takes place over Fall and Winter/Spring the following year. … Thanks for the Memories takes place on November 23. … Denny Duquette died on May 14, 2006 at 7:42 PM in Losing My Religion.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "Only the 2006 end is dated; the autumn part would be late 2005 by arithmetic (not used)."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "release_date": "2006-09-21",
+      "release_quote": "{{Start date|2006|09|21}} … {{End date|2007|05|17}} (Series overview; episodes3 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 3,
+      "episodes": 25,
+      "release_end": "2007-05-17",
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "to June 2007",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Callie puts Izzie on \"Georgewatch 2007\" in Great Expectations, indicating the year the episode takes place. … Larry Jennings was admitted to Seattle Grace in Desire, shortly before May 18, 2007. … Testing 1-2-3 takes place approximately two weeks after Desire, so around June 1, 2007.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "The wiki footnotes that 2007 is later contradicted by other dates (Burke's 2008 Harper Avery, Izzie's 2009), but the season's own dates are 2007."
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Season 4",
+      "release_date": "2007-09-27",
+      "release_quote": "{{Start date|2007|09|27}} … {{End date|2008|05|22}} (Series overview; episodes4 = 17)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 4,
+      "episodes": 17,
+      "release_end": "2008-05-22",
+      "in_universe": {
+       "year": 2007,
+       "year_end": 2008,
+       "label": "July 2007 – 2008",
+       "confidence": "inferred",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] There is a 17 day gap between season 3 and 4. A Change is Gonna Come takes place on July 1 (the first day for new interns). … Haunt You Every Day takes place on October 31 … The Becoming takes place in 2008. The Harper Avery Award article states the Preston Burke won the 2008 Harper Avery Award, which is in this episode.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range",
+       "note": "Season 3 ends around June 2007, so the July 1 premiere is July 2007 (inferred); 2008 for \"The Becoming\" is itself worked out from the Harper Avery article."
+      }
+     },
+     {
+      "key": "s5",
+      "label": "Season 5",
+      "release_date": "2008-09-25",
+      "release_quote": "{{Start date|2008|09|25}} … {{End date|2009|05|14}} (Series overview; episodes5 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 5,
+      "episodes": 24,
+      "release_end": "2009-05-14",
+      "in_universe": {
+       "year": 2009,
+       "year_end": null,
+       "label": "October [2008] – June 2009",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] There's No 'I' in Team takes place in October. … thus February 14, 2009. … What a Difference a Day Makes takes place on May 14, 2009. When Izzie wakes up in Now or Never, she claims it is 2009.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "The October episodes would be 2008 by arithmetic; only 2009 is stated."
+      }
+     },
+     {
+      "key": "s6",
+      "label": "Season 6",
+      "release_date": "2009-09-24",
+      "release_quote": "{{Start date|2009|09|24}} … {{End date|2010|05|20}} (Series overview; episodes6 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 6,
+      "episodes": 24,
+      "release_end": "2010-05-20",
+      "in_universe": {
+       "year": 2009,
+       "year_end": 2010,
+       "label": "June 2009 – May 2010",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] The events of Good Mourning and Goodbye take place over forty days … (from Jun 10 or 11 to Jul 20 or 21, 2009). … Holidaze spans five weeks, starting on November 25, 2009 and ending on January 1, 2010. … Valentine's Day Massacre takes place on February 14, 2010.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s7",
+      "label": "Season 7",
+      "release_date": "2010-09-23",
+      "release_quote": "{{Start date|2010|09|23}} … {{End date|2011|05|19}} (Series overview; episodes7 = 22)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 7,
+      "episodes": 22,
+      "release_end": "2011-05-19",
+      "in_universe": {
+       "year": 2010,
+       "year_end": 2011,
+       "label": "September 2010 – mid-2011",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] These Arms of Mine … begins around September 13, 2010 … Adrift and at Peace and Disarm take place around Christmas, thus December 25, 2010. … Song Beneath the Song takes place in May 2011.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s8",
+      "label": "Season 8",
+      "release_date": "2011-09-22",
+      "release_quote": "{{Start date|2011|09|22}} … {{End date|2012|05|17}} (Series overview; episodes8 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 8,
+      "episodes": 24,
+      "release_end": "2012-05-17",
+      "in_universe": {
+       "year": 2011,
+       "year_end": 2012,
+       "label": "July 2011 – May 2012",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Free Falling and She's Gone take place on July 1, 2011 … All You Need is Love takes place on February 14, 2012 … Lexie Grey dies in May 2012.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s9",
+      "label": "Season 9",
+      "release_date": "2012-09-27",
+      "release_quote": "{{Start date|2012|09|27}} … {{End date|2013|05|16}} (Series overview; episodes9 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 9,
+      "episodes": 24,
+      "release_end": "2013-05-16",
+      "in_universe": {
+       "year": 2012,
+       "year_end": 2013,
+       "label": "2012 – May 2013",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Some of Remember the Time takes place on August 1, 2012. … I Was Made for Lovin' You takes place on December 10, 2012. … Do You Believe in Magic takes place on May 1, 2013.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s10",
+      "label": "Season 10",
+      "release_date": "2013-09-26",
+      "release_quote": "{{Start date|2013|09|26}} … {{End date|2014|05|15}} (Series overview; episodes10 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 10,
+      "episodes": 24,
+      "release_end": "2014-05-15",
+      "in_universe": {
+       "year": 2013,
+       "year_end": 2014,
+       "label": "mid-2013 – May 2014",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Thriller takes place on October 31, 2013. … Somebody That I Used To Know takes place … around November 21, 2013 … We Are Never Ever Getting Back Together takes place partially on April 26, 2014 and mainly on May 1, 2014",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s11",
+      "label": "Season 11",
+      "release_date": "2014-09-25",
+      "release_quote": "{{Start date|2014|09|25}} … {{End date|2015|05|14}} (Series overview; episodes11 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 11,
+      "episodes": 25,
+      "release_end": "2015-05-14",
+      "in_universe": {
+       "year": 2014,
+       "year_end": 2016,
+       "label": "November 2014 – July 2016",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Risk takes place on November 13, 2014. … How to Save a Life takes place and Derek dies on March 26, 2015 … She's Leaving Home runs from March or April 2015 to February 2016. … the episode is supposed to take place on July 1, 2016.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range",
+       "note": "\"How to Save a Life\" is dated March 26 or April 23, 2015 by two different props; both are 2015."
+      }
+     },
+     {
+      "key": "s12",
+      "label": "Season 12",
+      "release_date": "2015-09-24",
+      "release_quote": "{{Start date|2015|09|24}} … {{End date|2016|05|19}} (Series overview; episodes12 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 12,
+      "episodes": 24,
+      "release_end": "2016-05-19",
+      "in_universe": {
+       "year": 2016,
+       "year_end": 2017,
+       "label": "October 2016 – mid-2017",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Bailey was named Chief of Surgery in October 2016 … On When It Hurts So Bad, Derek is dead for 2 years, so it takes place at least in March 2017. … Owen and Amelia's wedding takes place in mid-2017.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s13",
+      "label": "Season 13",
+      "release_date": "2016-09-22",
+      "release_quote": "{{Start date|2016|09|22}} … {{End date|2017|05|18}} (Series overview; episodes13 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 13,
+      "episodes": 24,
+      "release_end": "2017-05-18",
+      "in_universe": {
+       "year": 2017,
+       "year_end": null,
+       "label": "mid to late 2017",
+       "confidence": "disputed",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Season 13 takes place mid to late-2017, immediately after the end of Season 12. Both Sides Now supposedly takes place in on October 29, 2016 as seen on a tablet. [footnote] This is incorrect as the season should take place in early 2017 as seasons 12 and 13 together span one year, that starts on July 1, 2016.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "The wiki itself gives three readings (mid–late 2017; October 2016 on a prop; early 2017 by its season-span rule). 2017 is used for placement."
+      }
+     },
+     {
+      "key": "s14",
+      "label": "Season 14",
+      "release_date": "2017-09-28",
+      "release_quote": "{{Start date|2017|09|28}} … {{End date|2018|05|17}} (Series overview; episodes14 = 24)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 14,
+      "episodes": 24,
+      "release_end": "2018-05-17",
+      "in_universe": {
+       "year": 2017,
+       "year_end": 2018,
+       "label": "summer 2017 – June 2018",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] The present time where Danger Zone takes place is summer of 2017. … Cold as Ice takes place in May 2018. Alex and Jo and Matthew Taylor and April got married on Saturday, June 9, 2018.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s15",
+      "label": "Season 15",
+      "release_date": "2018-09-27",
+      "release_quote": "{{Start date|2018|09|27}} … {{End date|2019|05|16}} (Series overview; episodes15 = 25)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 15,
+      "episodes": 25,
+      "release_end": "2019-05-16",
+      "in_universe": {
+       "year": 2018,
+       "year_end": 2019,
+       "label": "June 2018 – May 2019",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Season 15 starts immediately after the end of Season 14, on June 10, 2018. … Flowers Grow Out of My Grave takes place on November 1, 2018. … What I Did for Love takes place on May 3, 2019.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s16",
+      "label": "Season 16",
+      "release_date": "2019-09-26",
+      "release_quote": "{{Start date|2019|09|26}} … {{End date|2020|04|09}} (Series overview; episodes16 = 21)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 16,
+      "episodes": 21,
+      "release_end": "2020-04-09",
+      "in_universe": {
+       "year": 2019,
+       "year_end": 2020,
+       "label": "September 2019 – March 2020",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Back in the Saddle takes place in September 2019. … Whistlin' Past the Graveyard takes place on Halloween, thus October 31, 2019. … Scout Derek Shepherd Lincoln was born around March 2020.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s17",
+      "label": "Season 17",
+      "release_date": "2020-11-12",
+      "release_quote": "{{Start date|2020|11|12}} … {{End date|2021|06|03}} (Series overview; episodes17 = 17)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 17,
+      "episodes": 17,
+      "release_end": "2021-06-03",
+      "in_universe": {
+       "year": 2020,
+       "year_end": 2021,
+       "label": "April 2020 – April 2021 (COVID-19 pandemic)",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] All Tomorrow's Parties and The Center Won't Hold's present storylines take place in April 2020. … Sign O' the Times takes place in late May, 2020. … Someone Saved My Life Tonight spans over eight months, from August 2020 to April 2021. … The staff of Grey Sloan Memorial Hospital got their COVID-19 vaccines' first dose in January 2021.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s18",
+      "label": "Season 18",
+      "release_date": "2021-09-30",
+      "release_quote": "{{Start date|2021|09|30}} … {{End date|2022|05|26}} (Series overview; episodes18 = 20)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 18,
+      "episodes": 20,
+      "release_end": "2022-05-26",
+      "in_universe": {
+       "year": 2021,
+       "year_end": 2022,
+       "label": "after April 2021, before October 2022 (post-COVID)",
+       "confidence": "inferred",
+       "quote": "[Grey's Anatomy Universe Wiki, Season 18] Having survived COVID, Meredith searches for her next big career move … As the city of Seattle revels at the Phoenix Fair celebrating the city's rebirth post-COVID [Timeline] Someone Saved My Life Tonight spans over eight months, from August 2020 to April 2021. … [Season 19] Haunted takes place on Halloween, thus October 31, 2022.",
+       "source": "https://greysanatomy.fandom.com/wiki/Season_18_(Grey%27s_Anatomy)?oldid=430232",
+       "precision": "range",
+       "note": "No date is given for season 18 itself. It follows season 17 (ends April 2021) and precedes season 19 (October 31, 2022), so 2021–2022 by bracketing."
+      }
+     },
+     {
+      "key": "s19",
+      "label": "Season 19",
+      "release_date": "2022-10-06",
+      "release_quote": "{{Start date|2022|10|06}} … {{End date|2023|05|18}} (Series overview; episodes19 = 20)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 19,
+      "episodes": 20,
+      "release_end": "2023-05-18",
+      "in_universe": {
+       "year": 2022,
+       "year_end": null,
+       "label": "October 2022",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Haunted takes place on Halloween, thus October 31, 2022.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s20",
+      "label": "Season 20",
+      "release_date": "2024-03-14",
+      "release_quote": "{{Start date|2024|03|14}} … {{End date|2024|05|30}} (Series overview; episodes20 = 10)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 20,
+      "episodes": 10,
+      "release_end": "2024-05-30",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 19",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "relative",
+       "note": "The Grey's Anatomy Universe Wiki Timeline has a section for this season but no dated entry, and the season page gives none. Placed by season order."
+      }
+     },
+     {
+      "key": "s21",
+      "label": "Season 21",
+      "release_date": "2024-09-26",
+      "release_quote": "{{Start date|2024|09|26}} … {{End date|2025|05|15}} (Series overview; episodes21 = 18)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 21,
+      "episodes": 18,
+      "release_end": "2025-05-15",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 20",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "relative",
+       "note": "The Grey's Anatomy Universe Wiki Timeline has a section for this season but no dated entry, and the season page gives none. Placed by season order."
+      }
+     },
+     {
+      "key": "s22",
+      "label": "Season 22",
+      "release_date": "2025-10-09",
+      "release_quote": "{{Start date|2025|10|09}} … {{End date|2026|05|07}} (Series overview; episodes22 = 18)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 22,
+      "episodes": 18,
+      "release_end": "2026-05-07",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 21",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "relative",
+       "note": "The Grey's Anatomy Universe Wiki Timeline has a section for this season but no dated entry, and the season page gives none. Placed by season order."
+      }
+     },
+     {
+      "key": "s23",
+      "label": "Season 23",
+      "release_date": "2026-10-15",
+      "release_quote": "| start23 = {{Start date|2026|10|15}} | end23 = (blank) … episodes23 = 13 (cited to Disney+ \"Grey Sloan Is Back On Call For Grey's Anatomy Season 23\", October 1, 2026)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Grey%27s_Anatomy_episodes&oldid=1386715754",
+      "season": 23,
+      "episodes": 13,
+      "release_end": null,
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 22",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "relative",
+       "note": "The Grey's Anatomy Universe Wiki Timeline has a section for this season but no dated entry, and the season page gives none. Placed by season order. The season is airing now (premiered October 15, 2026)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "Episode counts and dates from the Series overview of List of Grey's Anatomy episodes. Season 23 is airing now: premiered 2026-10-15, 13 episodes ordered, no end date yet. In-universe dates are from the Grey's Anatomy Universe Wiki Timeline (fan wiki), which dates episodes from on-screen props and dialogue and footnotes its own conflicts. The web series Grey's Anatomy: B-Team is left out.",
+    "revid": 1388424506,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Grey%27s_Anatomy&oldid=1388424506"
+   },
+   {
+    "id": "private-practice",
+    "title": "Private Practice",
+    "type": "series",
+    "wiki_article": "Private Practice (TV series)",
+    "continuity": "greys-main",
+    "studio_or_developer": "Shondaland / The Mark Gordon Company / ABC Studios",
+    "publisher": null,
+    "platform": "abc",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": "2007-09-26",
+      "release_quote": "{{Start date|2007|09|26}} … {{End date|2007|12|05}} (Series overview; episodes1 = 9)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Private_Practice_episodes&oldid=1387230171",
+      "season": 1,
+      "episodes": 9,
+      "release_end": "2007-12-05",
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "after June 2007",
+       "confidence": "inferred",
+       "quote": "[Wikipedia, Grey's Anatomy] Montgomery departs the show in the Season 3 finale, relocating to California, seeking a new life, thus becoming the lead character of the spin-off Private Practice. [Grey's Anatomy Universe Wiki (Timeline)] Didn't We Almost Have It All? takes place one day after Testing 1-2-3, around June 2, 2007.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "Private Practice season 1 begins after Addison leaves Seattle in the Grey's season 3 finale (c. June 2, 2007), so 2007 or later. The wiki's only season 1 year (\"Violet reveals that she has fantasies of Bill Clinton leaving his wife for her in 2010\") is a future fantasy, not a setting."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "release_date": "2008-10-01",
+      "release_quote": "{{Start date|2008|10|01}} … {{End date|2009|04|30}} (Series overview; episodes2 = 22)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Private_Practice_episodes&oldid=1387230171",
+      "season": 2,
+      "episodes": 22,
+      "release_end": "2009-04-30",
+      "in_universe": {
+       "year": 2009,
+       "year_end": null,
+       "label": "c. February 2009 (crossover)",
+       "confidence": "inferred",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] They take place not too long before Valentine's Day, thus February 14, 2009. The Grey's Anatomy episode Beat Your Heart Out runs in parallel with the Private Practice episode Acceptance. It starts off about four days after Stairway to Heaven",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "\"Acceptance\" (Private Practice season 2) runs parallel to Grey's \"Beat Your Heart Out\", about four days after the February 14, 2009 episodes, so February 2009."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "release_date": "2009-10-01",
+      "release_quote": "{{Start date|2009|10|01}} … {{End date|2010|05|13}} (Series overview; episodes3 = 23)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Private_Practice_episodes&oldid=1387230171",
+      "season": 3,
+      "episodes": 23,
+      "release_end": "2010-05-13",
+      "in_universe": {
+       "year": 2009,
+       "year_end": 2010,
+       "label": "2009–2010",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] ==Private Practice Season 3== Heather Parker died in 2009. Dell Parker died in 2010. [Grey's Season 6] Invasion is the first part of Private Practice's Right Here, Right Now.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Season 4",
+      "release_date": "2010-09-23",
+      "release_quote": "{{Start date|2010|09|23}} … {{End date|2011|05|19}} (Series overview; episodes4 = 22)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Private_Practice_episodes&oldid=1387230171",
+      "season": 4,
+      "episodes": 22,
+      "release_end": "2011-05-19",
+      "in_universe": {
+       "year": 2010,
+       "year_end": null,
+       "label": "October 2010 onwards",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Playing God takes place on October 5, 2010, as seen on Charlotte's phone. All in the Family takes place a couple of days before and on Halloween, thus October 31, 2010.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "Private Practice's \"The Hardest Part\" runs parallel to Grey's \"Song Beneath the Song\" (May 2011), so the season reaches 2011 (inferred, not used)."
+      }
+     },
+     {
+      "key": "s5",
+      "label": "Season 5",
+      "release_date": "2011-09-29",
+      "release_quote": "{{Start date|2011|09|29}} … {{End date|2012|05|15}} (Series overview; episodes5 = 22)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Private_Practice_episodes&oldid=1387230171",
+      "season": 5,
+      "episodes": 22,
+      "release_end": "2012-05-15",
+      "in_universe": {
+       "year": 2012,
+       "year_end": null,
+       "label": "early 2012",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Too Much takes place on February 7, 2012. [Grey's Season 8] Have You Seen Me Lately? is part one of Private Practice's You Break My Heart.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "The autumn 2011 episodes are undated; only February 2012 is stated."
+      }
+     },
+     {
+      "key": "s6",
+      "label": "Season 6",
+      "release_date": "2012-09-25",
+      "release_quote": "{{Start date|2012|09|25}} … {{End date|2013|01|22}} (Series overview; episodes6 = 13)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=List_of_Private_Practice_episodes&oldid=1387230171",
+      "season": 6,
+      "episodes": 13,
+      "release_end": "2013-01-22",
+      "in_universe": {
+       "year": 2013,
+       "year_end": null,
+       "label": "to 2013",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Vivian Carlsmith died in 2013 at age 74 in Apron Strings. [Grey's Season 9] Going, Going, Gone runs parallel with Private Practice's Mourning Sickness.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "The season opens in parallel with Grey's season 9's premiere (2012 by the Grey's dates); only 2013 is stated for this season."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "greys-anatomy",
+      "kind": "spinoff",
+      "note": "Addison leaves Seattle for Los Angeles after Grey's season 3; backdoor pilot in Grey's season 3"
+     }
+    ],
+    "notes": "Wikipedia: \"A spin-off of Grey's Anatomy, the series takes place at Seaside Health & Wellness Center (formerly Oceanside Wellness Group)\". The backdoor pilot aired 2007-05-03 inside Grey's Anatomy (\"The Other Side of This Life\") and is not a separate unit.",
+    "revid": 1388433504,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Private_Practice_(TV_series)&oldid=1388433504"
+   },
+   {
+    "id": "station-19",
+    "title": "Station 19",
+    "type": "series",
+    "wiki_article": "Station 19",
+    "continuity": "greys-main",
+    "studio_or_developer": "Shondaland / ABC Signature (ABC Studios) / Trip the Light",
+    "publisher": null,
+    "platform": "abc",
+    "platforms": [],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "release_date": "2018-03-22",
+      "release_quote": "{{Start date|2018|03|22}} … {{End date|2018|05|17}} (Series overview; episodes1 = 10)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 1,
+      "episodes": 10,
+      "release_end": "2018-05-17",
+      "in_universe": {
+       "year": 2017,
+       "year_end": 2018,
+       "label": "during Grey's season 14 (2017–18)",
+       "confidence": "inferred",
+       "quote": "[Wikipedia, Grey's Anatomy] During the fourteenth season, Warren transitions out to become a main character of the series' second spin-off, Station 19 [Grey's Anatomy Universe Wiki (Timeline)] The present time where Danger Zone takes place is summer of 2017. … Cold as Ice takes place in May 2018.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range",
+       "note": "No date for Station 19 season 1 itself; it overlaps Grey's season 14, which the wiki dates summer 2017 – June 2018."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "release_date": "2018-10-04",
+      "release_quote": "{{Start date|2018|10|04}} … {{End date|2019|05|16}} (Series overview; episodes2 = 17)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 2,
+      "episodes": 17,
+      "release_end": "2019-05-16",
+      "in_universe": {
+       "year": 2018,
+       "year_end": 2019,
+       "label": "November 2018 – May 2019",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Do a Little Harm... takes place about a day after Grey's Anatomy's Flowers Grow Out of My Grave. … Always Ready takes place on May 3, 2019. … The funeral is said to take place on Friday, which would logically mean it takes place on May 10, 2019.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range",
+       "note": "\"Flowers Grow Out of My Grave\" is November 1, 2018 in the same timeline, so the November 2018 start is one day of arithmetic from a stated date."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "release_date": "2020-01-23",
+      "release_quote": "{{Start date|2020|01|23}} … {{End date|2020|05|14}} (Series overview; episodes3 = 16)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 3,
+      "episodes": 16,
+      "release_end": "2020-05-14",
+      "in_universe": {
+       "year": 2020,
+       "year_end": null,
+       "label": "early 2020",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Ryan Tanner died in 2020 in Eulogy. … Ice Ice Baby … features the same blizzard as shown in Grey's Anatomy's Snowblind. … Pruitt Herrera died in 2020.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s4",
+      "label": "Season 4",
+      "release_date": "2020-11-12",
+      "release_quote": "{{Start date|2020|11|12}} … {{End date|2021|06|03}} (Series overview; episodes4 = 16)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 4,
+      "episodes": 16,
+      "release_end": "2021-06-03",
+      "in_universe": {
+       "year": 2020,
+       "year_end": null,
+       "label": "April 2020 onwards (COVID-19 pandemic)",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Nothing Seems the Same takes place in April 2020. Here It Comes Again takes place on May 25, 2020.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year",
+       "note": "The season runs alongside Grey's season 17 (to April 2021); only 2020 dates are given for it."
+      }
+     },
+     {
+      "key": "s5",
+      "label": "Season 5",
+      "release_date": "2021-09-30",
+      "release_quote": "{{Start date|2021|09|30}} … {{End date|2022|05|19}} (Series overview; episodes5 = 18)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 5,
+      "episodes": 18,
+      "release_end": "2022-05-19",
+      "in_universe": {
+       "year": 2021,
+       "year_end": 2022,
+       "label": "November 2021 – April 2022",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Dean Miller died in early November 2021. Little Girl Blue takes place on Thanksgiving, thus November 25, 2021. … Alone in the Dark takes place on April 26, 2022.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "range"
+      }
+     },
+     {
+      "key": "s6",
+      "label": "Season 6",
+      "release_date": "2022-10-06",
+      "release_quote": "{{Start date|2022|10|06}} … {{End date|2023|05|18}} (Series overview; episodes6 = 18)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 6,
+      "episodes": 18,
+      "release_end": "2023-05-18",
+      "in_universe": {
+       "year": 2022,
+       "year_end": null,
+       "label": "October 2022",
+       "confidence": "stated",
+       "quote": "[Grey's Anatomy Universe Wiki (Timeline)] Demons takes place on Halloween, thus October 31, 2022.",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "year"
+      }
+     },
+     {
+      "key": "s7",
+      "label": "Season 7",
+      "release_date": "2024-03-14",
+      "release_quote": "{{Start date|2024|03|14}} … {{End date|2024|05|30}} (Series overview; episodes7 = 10)",
+      "release_source": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063",
+      "season": 7,
+      "episodes": 10,
+      "release_end": "2024-05-30",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after season 6",
+       "confidence": "inferred",
+       "quote": "",
+       "source": "https://greysanatomy.fandom.com/wiki/Timeline?oldid=443751",
+       "precision": "relative",
+       "note": "The wiki Timeline section for Station 19 season 7 has no dated entry; the season page gives none. Placed by season order."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "greys-anatomy",
+      "kind": "spinoff",
+      "note": "second spin-off; Ben Warren moves over during Grey's season 14"
+     }
+    ],
+    "notes": "Wikipedia: \"It is the second spin-off of Grey's Anatomy (after Private Practice). Set in Seattle\". Episode counts from the Series overview in the Station 19 article.",
+    "revid": 1387253063,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=Station_19&oldid=1387253063"
+   }
+  ]
+ },
+ "_ranks": {
+  "greys-anatomy": [
+   "greys-anatomy:s1",
+   "greys-anatomy:s2",
+   "greys-anatomy:s3",
+   "private-practice:s1",
+   "greys-anatomy:s4",
+   "greys-anatomy:s5",
+   "private-practice:s2",
+   "greys-anatomy:s6",
+   "private-practice:s3",
+   "greys-anatomy:s7",
+   "private-practice:s4",
+   "greys-anatomy:s8",
+   "private-practice:s5",
+   "greys-anatomy:s9",
+   "private-practice:s6",
+   "greys-anatomy:s10",
+   "greys-anatomy:s11",
+   "greys-anatomy:s12",
+   "greys-anatomy:s13",
+   "greys-anatomy:s14",
+   "station-19:s1",
+   "greys-anatomy:s15",
+   "station-19:s2",
+   "greys-anatomy:s16",
+   "station-19:s3",
+   "greys-anatomy:s17",
+   "station-19:s4",
+   "greys-anatomy:s18",
+   "station-19:s5",
+   "greys-anatomy:s19",
+   "station-19:s6",
+   "greys-anatomy:s20",
+   "station-19:s7",
+   "greys-anatomy:s21",
+   "greys-anatomy:s22",
+   "greys-anatomy:s23"
+  ]
+ },
+ "_meta": {
+  "greys-anatomy": {
+   "name": "Grey's Anatomy",
+   "short_name": "Grey's Anatomy",
+   "description": "Shonda Rhimes's ABC medical drama at Seattle Grace / Grey Sloan Memorial (2005–present), with its spin-offs Private Practice (Los Angeles) and Station 19 (Seattle Fire), in one shared timeline.",
+   "category": "TV drama & procedurals",
+   "accent": [
+    "#2A9D8F",
+    "#1D3557"
+   ],
+   "default_continuity": "greys-main",
+   "why_continuities": "One continuity. Wikipedia calls Private Practice and Station 19 spin-offs of Grey's Anatomy, the shows share characters and crossover episodes (e.g. \"The Grey's Anatomy episode Beat Your Heart Out runs in parallel with the Private Practice episode Acceptance\"), and the Grey's Anatomy Universe Wiki keeps a single Timeline that \"contains timelines from Grey's Anatomy, Private Practice, and Station 19\". Spin-off seasons are interleaved by the wiki's dates; where two seasons overlap (e.g. Grey's 20 and Station 19's 7, both early 2024 on air and undated in-universe) the order is a default."
+  }
+ }
+}

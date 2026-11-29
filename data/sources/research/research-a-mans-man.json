@@ -1,0 +1,161 @@
+{
+ "a-mans-man": {
+  "continuities": [
+   {
+    "id": "amm-novel",
+    "name": "A Man's Man (web novel)",
+    "description": "Kim Taegung's 874-chapter web novel 상남자 on Naver Series (2019–2021). Ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "상남자 [독점] — 874 화 완결, #NOVEL, #현판 … 글 김태궁 출판사 마이더스스토리",
+    "source": [
+     "https://series.naver.com/novel/detail.series?productNo=4166689"
+    ]
+   },
+   {
+    "id": "amm-webtoon",
+    "name": "A Man's Man (webtoon)",
+    "description": "The Naver webtoon adaptation 상남자 (2020–), in seasons.",
+    "calendar": {
+     "kind": "gregorian"
+    },
+    "quote": "A Man's Man (상남자, 上男子, Sangnamja) is a drama Webtoon Original art by Dogado and original work by Lucas … The Webtoon is based on a web novel by the same name created by Lucas.",
+    "source": [
+     "https://webtoon.fandom.com/wiki/A_Man%27s_Man?oldid=38909"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "a-mans-man-novel",
+    "title": "A Man's Man",
+    "type": "novel",
+    "wiki_article": null,
+    "continuity": "amm-novel",
+    "studio_or_developer": "Kim Taegung",
+    "publisher": "Midas Story",
+    "platform": "naver-series",
+    "platforms": [
+     "naver-series"
+    ],
+    "units": [
+     {
+      "key": "novel",
+      "label": "Web novel",
+      "episodes": 874,
+      "release_date": "2019-05-16",
+      "release_end": "2021-02-17",
+      "release_quote": "Naver Series product 4166689 (accessed 2026-11-29): '874 화 완결'; its volume-list API (novel/volumeList.series) gives episode 1 lastVolumeUpdateDate '2019-05-16 00:00:11' and episode 874 '2021-02-17 06:00:06'.",
+      "release_source": "https://series.naver.com/novel/detail.series?productNo=4166689",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Yuhyeon returns to his first years as a new employee",
+       "confidence": "inferred",
+       "quote": "샐러리맨의 꿈인 CEO 드디어 올랐다. 그런데....... 사람이 없다. 함께 부대낄 사람이 없었다.",
+       "source": "https://series.naver.com/novel/detail.series?productNo=4166689",
+       "precision": "relative",
+       "note": "No source gives the novel's in-story years (the webtoon's 2007/2027 comes only from a fan wiki about the webtoon and is not carried over). Release dates: Naver Series shows no explicit start date; the API field is a per-episode upload/update timestamp, so treat both dates as approximate (the cover image path is dated 20190510, consistent with May 2019)."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "상남자 [독점] (Naver Series exclusive), 글 김태궁 (Kim Taegung), publisher 마이더스스토리 (Midas Story), genre 현판 (modern fantasy). Complete. The WEBTOON Wiki credits the original work to 'Lucas' (apparently an English pen name); Naver Series credits 김태궁. No separate side-story (외전) release was found.",
+    "revid": null,
+    "wiki_url": "https://series.naver.com/novel/detail.series?productNo=4166689"
+   },
+   {
+    "id": "a-mans-man",
+    "title": "A Man's Man",
+    "type": "comic",
+    "wiki_article": "A Man's Man",
+    "continuity": "amm-webtoon",
+    "studio_or_developer": "Haneulso / Dogado (original: Kim Taegung)",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 206,
+      "release_date": "2020-07-30",
+      "release_end": "2024-10-10",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=751168): no. 1 '01화' and no. 2 '02화' 20.07.30 … no. 207 '206화 시즌1 완결' 24.10.10, then '시즌1 완결 후기 편' 24.10.17. Entries 1–207 include one '특별편' (special, 22.05.19), so 206 numbered episodes. (The WEBTOON Wiki gives the Korean premiere as July 29, 2020; Naver's own date is used.)",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=751168",
+       "https://webtoon.fandom.com/wiki/A_Man%27s_Man?oldid=38909"
+      ],
+      "in_universe": {
+       "year": 2007,
+       "year_end": null,
+       "label": "2007 (sent back from 2027)",
+       "confidence": "disputed",
+       "quote": "Yuhyeon Han (a.k.a. Steve Han in U.S.): male lead, 40-something CEO of Korean chaebol corporation Hansung in first life, isekai'd in 2027 back to his 20s in 2007.",
+       "source": "https://webtoon.fandom.com/wiki/A_Man%27s_Man?oldid=38909",
+       "precision": "year",
+       "note": "Only the WEBTOON Wiki (fan wiki) character list gives the years; the official synopsis on the same page says only that he wakes up '20 years younger at the beginning of his career'. 2027 − 20 = 2007 is consistent, but with no official source the year is disputed."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 82,
+      "release_date": "2025-05-29",
+      "release_end": null,
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=751168): '시즌2 예고편' (trailer) 25.05.22; no. 210 '시즌2 01화' 25.05.29 … no. 286 '시즌2 77화' 26.11.26; episodes 78–82 are paid previews. Ongoing.",
+      "release_source": "https://comic.naver.com/webtoon/list?titleId=751168",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Continues season 1",
+       "confidence": "inferred",
+       "quote": "시즌2 01화",
+       "source": "https://comic.naver.com/webtoon/list?titleId=751168",
+       "precision": "relative",
+       "note": "No source gives a year for season 2. Episode count is a running count, including 5 paid previews."
+      }
+     }
+    ],
+    "links": [
+     {
+      "to": "a-mans-man-novel",
+      "kind": "adapts",
+      "note": "webtoon adaptation of the web novel"
+     }
+    ],
+    "notes": "상남자 (Sangnamja). Naver credits 하늘소 / 도가도 / 김태궁 and tags it 소설원작 (based on a novel). The WEBTOON Wiki says 'art by Dogado and original work by Lucas'. English title on WEBTOON: A Man's Man (from July 2021). The user's title matches this series (English WEBTOON title 'A Man's Man', Korean 상남자); no other adaptation (drama, film, anime) was found.",
+    "revid": 38909,
+    "wiki_url": "https://webtoon.fandom.com/wiki/A_Man%27s_Man?oldid=38909"
+   }
+  ]
+ },
+ "_ranks": {
+  "a-mans-man": [
+   "a-mans-man-novel:novel",
+   "a-mans-man:s1",
+   "a-mans-man:s2"
+  ]
+ },
+ "_meta": {
+  "a-mans-man": {
+   "name": "A Man's Man",
+   "short_name": "A Man's Man",
+   "description": "Kim Taegung's Naver Series web novel 상남자 (2019–2021) about Han Yuhyeon, a CEO who wakes up 20 years younger as a new employee, and its Naver webtoon adaptation (2020–).",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#1C2541",
+    "#C9A227"
+   ],
+   "default_continuity": "amm-webtoon",
+   "why_continuities": "The webtoon 'A Man's Man' is 상남자 (Sangnamja) on Naver Webtoon; the WEBTOON Wiki says \"The Webtoon is based on a web novel by the same name created by Lucas\", and Naver Series lists the novel 상남자 by 김태궁 (874 chapters, complete). Novel and webtoon are separate continuities (book and adaptation are never merged), linked by 'adapts'. Only the webtoon has years (2027 to 2007), from a fan wiki only, so they are marked disputed; the novel is ordered only."
+  }
+ }
+}

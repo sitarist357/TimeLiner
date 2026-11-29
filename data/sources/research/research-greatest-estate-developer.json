@@ -1,0 +1,623 @@
+{
+ "greatest-estate-developer": {
+  "continuities": [
+   {
+    "id": "bk-moon-novels",
+    "name": "BK_Moon web novels (shared world)",
+    "description": "BK_Moon's four Naver web novels set in one fantasy world: What a Bountiful Harvest, Demon Lord! (earliest), I Became the Dragon King's Chef, The Greatest Estate Developer and The Apothecary Prince (about three centuries later).",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "[I Became the Dragon King's Chef] Both series are written by the same author and take place in the same universe. … [What a Bountiful Harvest, Demon Lord!] Both series are written by the same author and take place in the same universe. … [The Apothecary Prince] This series tells the story roughly three centuries after the events of The Greatest Estate Developer. … [ko.wikipedia, 역대급 영지 설계사] 심청: 용왕님의 셰프가 되었습니다에서 먼저 나왔다. 베르키스: 용왕님의 셰프가 되었습니다에서 먼저 나왔다.",
+    "source": [
+     "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+     "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912",
+     "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828",
+     "https://ko.wikipedia.org/w/index.php?title=%EC%97%AD%EB%8C%80%EA%B8%89_%EC%98%81%EC%A7%80_%EC%84%A4%EA%B3%84%EC%82%AC&oldid=39689441",
+     "https://the-greatest-estate-developer.fandom.com/wiki/Template:Navbox_Series?oldid=15929"
+    ]
+   },
+   {
+    "id": "bk-moon-webtoons",
+    "name": "Naver Webtoon adaptations (shared world)",
+    "description": "The Naver Webtoon adaptations of the four novels. Kept apart from the novels (adaptation, different chapter structure), but the crossovers are shown in the webtoons too.",
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "In the webtoon, Solitas has grown resentful of the dragon king married a human lady and imposed a law called the Dragon Commandments. That dragon king is Verkis and human lady is Cheong Sim. … In both webtoon and webnovel of The Greatest Estate Developer, Marbella Frontera is seen advertising a copy of I Became the Dragon King's Chef as a legendary cookbook",
+    "source": [
+     "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+     "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912",
+     "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "dragon-kings-chef-novel",
+    "title": "I Became the Dragon King's Chef",
+    "type": "novel",
+    "wiki_article": null,
+    "continuity": "bk-moon-novels",
+    "studio_or_developer": "BK_Moon (Moon Baek-kyung)",
+    "publisher": "Moon Baek-kyung (Naver Series listing)",
+    "platform": "naver-series",
+    "platforms": [
+     "naver-series"
+    ],
+    "units": [
+     {
+      "key": "novel",
+      "label": "Web novel (incl. side stories)",
+      "release_date": "2017-01-06",
+      "release_end": "2018-05-29",
+      "release_quote": "[Naver Series episode list] 1 소녀의 특기는 손맛입니다 2017-01-06 … 205 외전 - 실버드래곤 장가 가는 날 2018-05-29. [Fandom] It was serialized on NAVER Series from January 6th, 2017 to May 29th, 2018.",
+      "release_source": [
+       "https://series.naver.com/novel/detail.series?productNo=2588988",
+       "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "before The Greatest Estate Developer (Dragon Commandments era)",
+       "confidence": "inferred",
+       "quote": "After his marriage to Cheong Shim, a human, the dragon king Berkis enacted the Dragon Commandments. These forbid dragons from breaking a contract with a human and from terrorizing other races, among other things. These rules have been shown directly impacting Solitas in his search for love.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+        "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki (The Greatest Estate Developer Wiki): the dragon king Verkis married Cheong Sim and enacted the Dragon Commandments, which already bind dragons in The Greatest Estate Developer, so this story comes first. No source gives the gap in years. Placed after What a Bountiful Harvest, Demon Lord!, which the same wiki calls the farthest point back."
+      },
+      "note": "Naver Series product page and episode list, accessed 2026-11-29. 205 episodes including side stories (외전) released in the same product, so one unit."
+     }
+    ],
+    "links": [],
+    "revid": 15914,
+    "wiki_url": "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+    "notes": "Korean title 용왕님의 셰프가 되었습니다 (romanised Yongwangnim ui syepeu ga doeeotseumnida). No official English release found; English Wikipedia's Sim Cheong article lists it as \"I Become the Dragon King's Chef\" (2017) and the fan wiki as \"I Became the Dragon King's Chef\". Heroine is Cheong Sim of the Korean folk tale."
+   },
+   {
+    "id": "greatest-estate-developer-novel",
+    "title": "The Greatest Estate Developer",
+    "type": "novel",
+    "wiki_article": "The Greatest Estate Developer",
+    "continuity": "bk-moon-novels",
+    "studio_or_developer": "BK_Moon (Moon Baek-kyung)",
+    "publisher": "JB Books (Naver Series listing); English edition Yonder",
+    "platform": "naver-series",
+    "platforms": [
+     "naver-series",
+     "naver-web-novel"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1 (incl. side stories)",
+      "episodes": 408,
+      "release_date": "2019-06-03",
+      "release_end": "2020-11-12",
+      "release_quote": "[English Wikipedia] Written by BK_Moon, the web novel was serialized on Naver Corporation's web novel platform Naver Web Novel from June 3, 2019, to November 12, 2020. [ko.wikipedia] 2019년 6월 3일부터 연재되었다. 2020년 11월 12일 총 408화로 완결되었다.",
+      "release_source": [
+       "https://en.wikipedia.org/w/index.php?title=The_Greatest_Estate_Developer&oldid=1363218205",
+       "https://ko.wikipedia.org/w/index.php?title=%EC%97%AD%EB%8C%80%EA%B8%89_%EC%98%81%EC%A7%80_%EC%84%A4%EA%B3%84%EC%82%AC&oldid=39689441",
+       "https://series.naver.com/novel/detail.series?productNo=4200133"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Years 1 to 5 after Suho Kim's arrival (in-story count)",
+       "confidence": "inferred",
+       "quote": "This period is roughly 14th or 15th century compared to the Earth's time.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626",
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+       ],
+       "precision": "relative",
+       "note": "The fan wiki's Timeline counts \"Year 1\" to \"Year 5\" from Suho Kim's transmigration; the world has no named calendar. \"roughly 14th or 15th century compared to the Earth's time\" is the wiki's analogy, not an in-world year, so year stays null."
+      },
+      "note": "408 episodes; 403-408 are side stories (외전) and the epilogue, released in the same run, so not a separate unit."
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "release_date": "2026-05-28",
+      "release_end": null,
+      "release_quote": "[Naver Series episode list] 409 약속의 날 (1) 2026-05-28 00:00 … 545 천계의 갑질에 대답하는 법 (2) 2026-11-26 (ongoing). [Fandom season list] Season 2 | 409 - Ongoing | 2026.05.27 - present",
+      "release_source": [
+       "https://series.naver.com/novel/detail.series?productNo=4200133",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "after Season 1",
+       "confidence": "inferred",
+       "quote": "The novel is continuing to season 2 after four years as part of Naver Re:Series program.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+       ],
+       "precision": "relative",
+       "note": "Continues the novel after episode 408. No source places it in years; the fan wiki has no timeline for it yet."
+      },
+      "note": "Date conflict: the fan wiki says 2026.05.27; the Naver Series episode list (accessed 2026-11-29) shows episodes 409-415 posted 2026-05-28 00:00 KST. Platform date used. Still running: 137 episodes so far."
+     }
+    ],
+    "links": [
+     {
+      "to": "dragon-kings-chef-novel",
+      "kind": "references",
+      "note": "Cheong Sim and Verkis from Dragon King's Chef appear; Marbella sells a copy of the Dragon King's Chef as a cookbook (novel ch. 121 per fan wiki)"
+     },
+     {
+      "to": "bountiful-harvest-demon-lord-novel",
+      "kind": "references",
+      "note": "Demon lands still honour Credos's teachings; Credos's statue"
+     }
+    ],
+    "revid": 1363218205,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Greatest_Estate_Developer&oldid=1363218205",
+    "notes": "Korean title 역대급 영지 설계사. The fan wiki lists the Season 2 continuation; the Naver Series product is the same (productNo 4200133)."
+   },
+   {
+    "id": "apothecary-prince-novel",
+    "title": "The Apothecary Prince",
+    "type": "novel",
+    "wiki_article": null,
+    "continuity": "bk-moon-novels",
+    "studio_or_developer": "BK_Moon (Moon Baek-kyung)",
+    "publisher": "JB Books (Naver Series listing)",
+    "platform": "naver-series",
+    "platforms": [
+     "naver-series"
+    ],
+    "units": [
+     {
+      "key": "novel",
+      "label": "Web novel (incl. side stories)",
+      "episodes": 614,
+      "release_date": "2021-10-20",
+      "release_end": "2024-02-21",
+      "release_quote": "[Naver Series episode list] 1 내 몸은 내가 챙긴다 2021-10-20 00:00 … 614 Epilogue 2024-02-21. [Fandom] 2021.10.19 - 2024.02.21 (Novel)",
+      "release_source": [
+       "https://series.naver.com/novel/detail.series?productNo=6674628",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "roughly three centuries after The Greatest Estate Developer",
+       "confidence": "inferred",
+       "quote": "This series tells the story roughly three centuries after the events of The Greatest Estate Developer. … The main character is the descendant of Lloyd Frontera and Alicia Termina Magentano",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828",
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki (The Greatest Estate Developer Wiki). The protagonist is a descendant of Lloyd Frontera and Alicia. No in-world year; the Timeline page's \"roughly 17th or 18th century compared to the Earth's time\" (citing webtoon episode 55) is an analogy."
+      },
+      "note": "Start-date conflict: fan wiki 2021.10.19, Naver Series list (accessed 2026-11-29) 2021-10-20 00:00 KST; platform date used. Side stories (외전 611-613, incl. \"용왕비의 초청장\", 'the Dragon Queen's invitation') are in the same run."
+     }
+    ],
+    "links": [
+     {
+      "to": "greatest-estate-developer-novel",
+      "kind": "sequel",
+      "note": "about three centuries later; the hero descends from Lloyd Frontera and Alicia"
+     },
+     {
+      "to": "dragon-kings-chef-novel",
+      "kind": "references",
+      "note": "side story 외전 : 용왕비의 초청장 ('the Dragon Queen's invitation') per the Naver Series episode titles"
+     }
+    ],
+    "revid": 16828,
+    "wiki_url": "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828",
+    "notes": "Korean title 약 파는 황태자 (literally 'The Crown Prince Who Sells Medicine'; the fan wiki also lists \"The Crown Prince That Sells Medicine\"). Official English title on WEBTOON: The Apothecary Prince. No Wikipedia article."
+   },
+   {
+    "id": "bountiful-harvest-demon-lord-novel",
+    "title": "What a Bountiful Harvest, Demon Lord!",
+    "type": "novel",
+    "wiki_article": null,
+    "continuity": "bk-moon-novels",
+    "studio_or_developer": "BK_Moon (Moon Baek-kyung)",
+    "publisher": "JB Books (Naver Series listing)",
+    "platform": "naver-series",
+    "platforms": [
+     "naver-series"
+    ],
+    "units": [
+     {
+      "key": "novel",
+      "label": "Web novel (incl. side stories)",
+      "episodes": 418,
+      "release_date": "2024-09-10",
+      "release_end": "2025-12-31",
+      "release_quote": "[Naver Series episode list] 1 폭군의 출정식 2024-09-10 … 418 [Epilogue] 썸이에요, 마왕님! (2) 2025-12-31. [Fandom] NOVEL: 2024.09.10 - 2025.12.31",
+      "release_source": [
+       "https://series.naver.com/novel/detail.series?productNo=11541990",
+       "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "about 7,000 years before The Greatest Estate Developer",
+       "confidence": "inferred",
+       "quote": "It is stated that Credos was demon lord from seven thousand years before The Greatest Estate Developer timeline. Meaning that What a Bountiful Harvest, Demon Lord! is chronologically the farthest know point back, of all the BK_Moon connected universes.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912",
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki only (The Greatest Estate Developer Wiki). No in-world year exists; the wiki compares the period to \"roughly 5000 BC compared to the Earth's time\" (Timeline page), which is an analogy, not a date. Earliest known point of the shared world."
+      },
+      "note": "Naver Series (accessed 2026-11-29). Side stories (외전, from ep. 411, 2025-12-24) and the epilogue are in the same run."
+     }
+    ],
+    "links": [],
+    "revid": 15912,
+    "wiki_url": "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912",
+    "notes": "Korean title 풍작이에요, 마왕님!. Official English title on WEBTOON: What a Bountiful Harvest, Demon Lord!. No Wikipedia article."
+   },
+   {
+    "id": "dragon-kings-chef-webtoon",
+    "title": "I Became the Dragon King's Chef (webtoon)",
+    "type": "comic",
+    "wiki_article": null,
+    "continuity": "bk-moon-webtoons",
+    "studio_or_developer": "Karakul (art); original by BK_Moon",
+    "publisher": "MSTORYHUB",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon"
+    ],
+    "units": [
+     {
+      "key": "webtoon",
+      "label": "Webtoon",
+      "release_date": "2020-02-24",
+      "release_end": "2023-07-24",
+      "release_quote": "[Fandom] 2020.02.24 - 2023.07.24 (Webtoon) … A manhwa adaptation illustrated by Karakul began on February 24th, 2020 on NAVER Webtoon.",
+      "release_source": "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "before The Greatest Estate Developer (Dragon Commandments era)",
+       "confidence": "inferred",
+       "quote": "After his marriage to Cheong Shim, a human, the dragon king Berkis enacted the Dragon Commandments. These forbid dragons from breaking a contract with a human and from terrorizing other races, among other things. These rules have been shown directly impacting Solitas in his search for love.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+        "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki (The Greatest Estate Developer Wiki): the dragon king Verkis married Cheong Sim and enacted the Dragon Commandments, which already bind dragons in The Greatest Estate Developer, so this story comes first. No source gives the gap in years. Placed after What a Bountiful Harvest, Demon Lord!, which the same wiki calls the farthest point back. Webtoon: the fan wiki cites GED webtoon episode 73 for the Dragon Commandments link."
+      },
+      "note": "Fan wiki only: the Naver Webtoon page linked from the wiki (titleId 741449) returns 404, so the dates could not be checked on the platform. Episode count not found."
+     }
+    ],
+    "links": [
+     {
+      "to": "dragon-kings-chef-novel",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "revid": 15914,
+    "wiki_url": "https://the-greatest-estate-developer.fandom.com/wiki/I_Became_the_Dragon_King%27s_Chef?oldid=15914",
+    "notes": "Korean title 용왕님의 셰프가 되었습니다. Official translations listed by the fan wiki are Indonesian and Thai only."
+   },
+   {
+    "id": "greatest-estate-developer-webtoon",
+    "title": "The Greatest Estate Developer (webtoon)",
+    "type": "comic",
+    "wiki_article": "The Greatest Estate Developer",
+    "continuity": "bk-moon-webtoons",
+    "studio_or_developer": "Lee Hyun-min (adaptation), Kim Hyun-soo (art); original by BK_Moon",
+    "publisher": "JQ Comics / Moon Phase",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1 (ep. 1-104)",
+      "season": 1,
+      "episodes": 104,
+      "release_date": "2021-08-05",
+      "release_end": "2023-07-27",
+      "release_quote": "[Naver Webtoon episode list] 1화 21.08.05 … 104화 23.07.27 (then 휴재 특별편 1-5, hiatus specials). [Fandom season list: Season 1 | 1 - 104 | 05 August 2021 - 27 July 2023. English Wikipedia: began serialization … on Naver Webtoon on August 5, 2021. ko.wikipedia infobox gives 2021년 8월 6일 (conflict; platform and English Wikipedia agree on 5 August).]",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=777767",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Years 1 to 5 after Suho Kim's arrival (in-story count)",
+       "confidence": "inferred",
+       "quote": "This period is roughly 14th or 15th century compared to the Earth's time.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626",
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+       ],
+       "precision": "relative",
+       "note": "The fan wiki's Timeline counts \"Year 1\" to \"Year 5\" from Suho Kim's transmigration; the world has no named calendar. \"roughly 14th or 15th century compared to the Earth's time\" is the wiki's analogy, not an in-world year, so year stays null. Webtoon season 1 (eps 1-104) covers Years 1-4 of the fan wiki Timeline."
+      },
+      "note": "Episode numbers and dates from the Naver Webtoon episode list API (accessed 2026-11-29); season boundaries from the fan wiki's season list."
+     },
+     {
+      "key": "s2",
+      "label": "Season 2 (ep. 105-182)",
+      "season": 2,
+      "episodes": 78,
+      "release_date": "2023-10-12",
+      "release_end": "2025-04-10",
+      "release_quote": "[Naver Webtoon episode list] 105화 23.10.12 … 182화 25.04.10. [Fandom season list: Season 2 | 105 - 182 | 2024]",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=777767",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Years 1 to 5 after Suho Kim's arrival (in-story count)",
+       "confidence": "inferred",
+       "quote": "This period is roughly 14th or 15th century compared to the Earth's time.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626",
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+       ],
+       "precision": "relative",
+       "note": "The fan wiki's Timeline counts \"Year 1\" to \"Year 5\" from Suho Kim's transmigration; the world has no named calendar. \"roughly 14th or 15th century compared to the Earth's time\" is the wiki's analogy, not an in-world year, so year stays null. The fan wiki Timeline stops at episode 104."
+      },
+      "note": "Episode numbers and dates from the Naver Webtoon episode list API (accessed 2026-11-29); season boundaries from the fan wiki's season list."
+     },
+     {
+      "key": "s3",
+      "label": "Season 3 (ep. 183-210)",
+      "season": 3,
+      "episodes": 28,
+      "release_date": "2025-05-29",
+      "release_end": "2025-12-11",
+      "release_quote": "[Naver Webtoon episode list] 183화 25.05.29 … 210화 - 최종화 25.12.11. [Fandom season list: Season 3 | 183 - 210 | 30 May 2025 (platform shows 29 May KST; platform used)]",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=777767",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Years 1 to 5 after Suho Kim's arrival (in-story count)",
+       "confidence": "inferred",
+       "quote": "This period is roughly 14th or 15th century compared to the Earth's time.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626",
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+       ],
+       "precision": "relative",
+       "note": "The fan wiki's Timeline counts \"Year 1\" to \"Year 5\" from Suho Kim's transmigration; the world has no named calendar. \"roughly 14th or 15th century compared to the Earth's time\" is the wiki's analogy, not an in-world year, so year stays null. The fan wiki Timeline stops at episode 104."
+      },
+      "note": "Episode numbers and dates from the Naver Webtoon episode list API (accessed 2026-11-29); season boundaries from the fan wiki's season list."
+     },
+     {
+      "key": "side",
+      "label": "Side story (ep. 211-222)",
+      "episodes": 12,
+      "release_date": "2025-12-18",
+      "release_end": "2026-03-05",
+      "release_quote": "[Naver Webtoon episode list] 211화 - 많을수록 좋은것 25.12.18 … 222화 - 하비엘과 로이드下 - 완 26.03.05 (후기 26.03.12). [Fandom season list: Side story | 211 - 222]",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=777767",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Years 1 to 5 after Suho Kim's arrival (in-story count)",
+       "confidence": "inferred",
+       "quote": "This period is roughly 14th or 15th century compared to the Earth's time.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626",
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Greatest_Estate_Developer?oldid=16629"
+       ],
+       "precision": "relative",
+       "note": "The fan wiki's Timeline counts \"Year 1\" to \"Year 5\" from Suho Kim's transmigration; the world has no named calendar. \"roughly 14th or 15th century compared to the Earth's time\" is the wiki's analogy, not an in-world year, so year stays null. The fan wiki Timeline stops at episode 104."
+      },
+      "note": "Episode numbers and dates from the Naver Webtoon episode list API (accessed 2026-11-29); season boundaries from the fan wiki's season list."
+     }
+    ],
+    "links": [
+     {
+      "to": "greatest-estate-developer-novel",
+      "kind": "adapts",
+      "note": "webtoon eps 1-222 adapt novel eps 1-408 (fan wiki season table)"
+     },
+     {
+      "to": "dragon-kings-chef-webtoon",
+      "kind": "references",
+      "note": "Marbella advertises the Dragon King's Chef cookbook (webtoon ep. 58); Solitas and the Dragon Commandments (ep. 73)"
+     },
+     {
+      "to": "bountiful-harvest-demon-lord-webtoon",
+      "kind": "references",
+      "note": "Credos's statue and demon castle"
+     }
+    ],
+    "revid": 1363218205,
+    "wiki_url": "https://en.wikipedia.org/w/index.php?title=The_Greatest_Estate_Developer&oldid=1363218205",
+    "notes": "English release on WEBTOON (LINE Webtoon) 2021-11-21 to 2026-04-08 per the fan wiki. Kim Hyun-soo (김현수) is the webtoon artist, not the author: the story is BK_Moon's. Platform finished: true."
+   },
+   {
+    "id": "apothecary-prince-webtoon",
+    "title": "The Apothecary Prince (webtoon)",
+    "type": "comic",
+    "wiki_article": null,
+    "continuity": "bk-moon-webtoons",
+    "studio_or_developer": "PASS / Ha Kang-ho (writer), Dadang / His (art); original by BK_Moon",
+    "publisher": "People&Story",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1 (ep. 1-74)",
+      "season": 1,
+      "episodes": 74,
+      "release_date": "2023-12-04",
+      "release_end": "2025-05-05",
+      "release_quote": "[Naver Webtoon episode list] 1화 23.12.04 … 74화(시즌1 완결) 25.05.05; 시즌1 후기 25.05.12. [Fandom] Season 1 | 1 - 74",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=818969",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "roughly three centuries after The Greatest Estate Developer",
+       "confidence": "inferred",
+       "quote": "This series tells the story roughly three centuries after the events of The Greatest Estate Developer. … The main character is the descendant of Lloyd Frontera and Alicia Termina Magentano",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828",
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki (The Greatest Estate Developer Wiki). The protagonist is a descendant of Lloyd Frontera and Alicia. No in-world year; the Timeline page's \"roughly 17th or 18th century compared to the Earth's time\" (citing webtoon episode 55) is an analogy. Webtoon: the Timeline cites episode 55 for the 17th-18th-century analogy."
+      },
+      "note": "Naver Webtoon episode list API, accessed 2026-11-29."
+     },
+     {
+      "key": "s2",
+      "label": "Season 2 (ep. 75-130)",
+      "season": 2,
+      "episodes": 56,
+      "release_date": "2025-09-22",
+      "release_end": "2026-10-12",
+      "release_quote": "[Naver Webtoon episode list] 75화 25.09.22 … 130화(시즌2 완결) 26.10.12. [Fandom] Season 2 | 75 - 130 | 2025 - 2026 … Season 3 | TBA",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=818969",
+       "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "roughly three centuries after The Greatest Estate Developer",
+       "confidence": "inferred",
+       "quote": "This series tells the story roughly three centuries after the events of The Greatest Estate Developer. … The main character is the descendant of Lloyd Frontera and Alicia Termina Magentano",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828",
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki (The Greatest Estate Developer Wiki). The protagonist is a descendant of Lloyd Frontera and Alicia. No in-world year; the Timeline page's \"roughly 17th or 18th century compared to the Earth's time\" (citing webtoon episode 55) is an analogy."
+      },
+      "note": "Naver Webtoon episode list API, accessed 2026-11-29. Season 3 is listed as TBA with no date, so it is not included."
+     }
+    ],
+    "links": [
+     {
+      "to": "apothecary-prince-novel",
+      "kind": "adapts",
+      "note": ""
+     },
+     {
+      "to": "greatest-estate-developer-webtoon",
+      "kind": "sequel",
+      "note": "about three centuries later"
+     }
+    ],
+    "revid": 16828,
+    "wiki_url": "https://the-greatest-estate-developer.fandom.com/wiki/The_Apothecary_Prince?oldid=16828",
+    "notes": "English title on WEBTOON: The Apothecary Prince (from 2024-05-17 per fan wiki). Naver credits 하강호 (writer), 히스 (art), 문백경 (original); the fan wiki credits PASS and Dadang. Both recorded."
+   },
+   {
+    "id": "bountiful-harvest-demon-lord-webtoon",
+    "title": "What a Bountiful Harvest, Demon Lord! (webtoon)",
+    "type": "comic",
+    "wiki_article": null,
+    "continuity": "bk-moon-webtoons",
+    "studio_or_developer": "Lee Hyun-min (adaptation), Yeo Gang-hyeon (art); original by BK_Moon",
+    "publisher": null,
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "webtoon",
+      "label": "Webtoon (ongoing)",
+      "release_date": "2025-03-26",
+      "release_end": null,
+      "release_quote": "[Naver Webtoon episode list] 1화 25.03.26 … 88화 26.11.25 (episodes 89-94 are paid previews). [Fandom] WEBTOON: 2025.03.26 - present",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=837486",
+       "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "about 7,000 years before The Greatest Estate Developer",
+       "confidence": "inferred",
+       "quote": "It is stated that Credos was demon lord from seven thousand years before The Greatest Estate Developer timeline. Meaning that What a Bountiful Harvest, Demon Lord! is chronologically the farthest know point back, of all the BK_Moon connected universes.",
+       "source": [
+        "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912",
+        "https://the-greatest-estate-developer.fandom.com/wiki/Timeline?oldid=13626"
+       ],
+       "precision": "relative",
+       "note": "Fan wiki only (The Greatest Estate Developer Wiki). No in-world year exists; the wiki compares the period to \"roughly 5000 BC compared to the Earth's time\" (Timeline page), which is an analogy, not a date. Earliest known point of the shared world."
+      },
+      "note": "Naver Webtoon episode list API, accessed 2026-11-29; no season split on the platform. Still running (not finished)."
+     }
+    ],
+    "links": [
+     {
+      "to": "bountiful-harvest-demon-lord-novel",
+      "kind": "adapts",
+      "note": ""
+     }
+    ],
+    "revid": 15912,
+    "wiki_url": "https://the-greatest-estate-developer.fandom.com/wiki/What_a_Bountiful_Harvest,_Demon_Lord!?oldid=15912",
+    "notes": "Webtoon adapted by Lee Hyun-min, who also adapts The Greatest Estate Developer webtoon (fan wiki). English release on WEBTOON from 2025-05-25."
+   }
+  ]
+ },
+ "_ranks": {
+  "greatest-estate-developer": [
+   "bountiful-harvest-demon-lord-novel:novel",
+   "dragon-kings-chef-novel:novel",
+   "greatest-estate-developer-novel:s1",
+   "greatest-estate-developer-novel:s2",
+   "apothecary-prince-novel:novel",
+   "bountiful-harvest-demon-lord-webtoon:webtoon",
+   "dragon-kings-chef-webtoon:webtoon",
+   "greatest-estate-developer-webtoon:s1",
+   "greatest-estate-developer-webtoon:s2",
+   "greatest-estate-developer-webtoon:s3",
+   "greatest-estate-developer-webtoon:side",
+   "apothecary-prince-webtoon:s1",
+   "apothecary-prince-webtoon:s2"
+  ]
+ },
+ "_meta": {
+  "greatest-estate-developer": {
+   "name": "The Greatest Estate Developer",
+   "short_name": "Estate Developer",
+   "description": "BK_Moon's shared fantasy world on Naver: The Greatest Estate Developer, the earlier What a Bountiful Harvest, Demon Lord! and I Became the Dragon King's Chef, and the later The Apothecary Prince, as web novels and Naver Webtoon adaptations.",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#00DC64",
+    "#504D49"
+   ],
+   "default_continuity": "bk-moon-webtoons",
+   "why_continuities": "One shared world, confirmed by in-story crossovers that sources describe; split by medium only (novels vs webtoon adaptations, as with manga vs anime elsewhere). The fan wiki (The Greatest Estate Developer Wiki) says of I Became the Dragon King's Chef: \"Both series are written by the same author and take place in the same universe … the lasting effects of I Became the Dragon King's Chef have been occasionally seen within The Greatest Estate Developer\", and gives the Dragon Commandments and the cookbook Easter egg \"in both webtoon and webnovel\". Of What a Bountiful Harvest, Demon Lord!: \"Both series are written by the same author and take place in the same universe\" and \"Credos was demon lord from seven thousand years before The Greatest Estate Developer timeline\". Of The Apothecary Prince: \"This series tells the story roughly three centuries after the events of The Greatest Estate Developer\" and its hero \"is the descendant of Lloyd Frontera and Alicia Termina Magentano\". Korean Wikipedia (역대급 영지 설계사) independently notes that Cheong Sim and Verkis \"용왕님의 셰프가 되었습니다에서 먼저 나왔다\" (first appeared in Dragon King's Chef). The fan wiki's own series navbox groups exactly these four titles. The common author is BK_Moon (문백경); Kim Hyun-soo (김현수) is only the artist of the GED webtoon. No statement from the author or Naver was found; the evidence is the crossovers. The world has no calendar, so all in-universe placements are relative.",
+   "summary": "The user's claim holds: all four titles are BK_Moon's and sources describe one shared world through explicit crossovers (fan wiki pages, plus Korean Wikipedia for the Cheong Sim/Verkis cameo). Exact English titles: What a Bountiful Harvest, Demon Lord! (WEBTOON), The Apothecary Prince (WEBTOON; Korean title literally 'The Crown Prince Who Sells Medicine'), and I Became the Dragon King's Chef (fan-wiki English; no official English release found). Release dates come from the Naver Series and Naver Webtoon episode lists (checked against the fan wiki and Wikipedia; small one-day conflicts noted). No in-world years exist: order is BHDL, then Dragon King's Chef, then GED, then The Apothecary Prince, all relative. Left out: the mobile game Greatest Estate Developer: Squad TD (2026, no story placement), the novels' English editions, and the Apothecary Prince webtoon season 3 (TBA). No arcs file: the fan wiki has no arc list with chapter ranges."
+  }
+ }
+}

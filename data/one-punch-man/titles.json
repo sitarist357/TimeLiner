@@ -1,0 +1,3968 @@
+[
+  {
+    "id": "opm-webcomic",
+    "title": "One-Punch Man (webcomic)",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "one-punch-man",
+    "continuity": "opm-webcomic",
+    "studio_brand": "one",
+    "label": null,
+    "platform_or_network": "web",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "One-Punch Man",
+      "wikidata": "Q5102879",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/One-Punch_Man"
+    ],
+    "notes": "Ongoing; ONE took a two-year break after chapter 109 (January 2017 to April 2019) per Wikipedia.",
+    "units": [
+      {
+        "id": "opm-webcomic",
+        "label": "Webcomic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009",
+          "end_date": null,
+          "year": 2009,
+          "note": "Wikipedia: [Wikipedia] originally released as a webcomic in early 2009 … The webcomic version of One-Punch Man was created and released by One in 2009. He self-published the series on the Japanese manga website Nitosha.net. As of July 2025, the webcomic has 155 chapters."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/One-Punch_Man"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "opm-manga",
+    "title": "One-Punch Man (manga)",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "one-punch-man",
+    "continuity": "opm-manga",
+    "studio_brand": "yusuke-murata",
+    "label": null,
+    "platform_or_network": "tonari-no-young-jump",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "List of One-Punch Man chapters",
+      "wikidata": "Q21068806",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_chapters"
+    ],
+    "notes": "Ongoing: 248 chapters as of November 2026 (Wikipedia), 37 volumes; volume 38 is dated December 4, 2026. Chapters after the print chapter 194 are numbered the way Wikipedia numbers them (the One-Punch Man Wiki numbers them as 'online' chapters 190 onward, five lower).",
+    "units": [
+      {
+        "id": "opm-manga-v001",
+        "label": "Volume 1: One Punch",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-12-04",
+          "end_date": null,
+          "year": 2012,
+          "note": "Japanese release (Shueisha). Chapters 1–8."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Saitama Introduction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 1,
+              "to": 4
+            },
+            "groupings": {
+              "arc": "saitama-introduction-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Saitama_Introduction_Arc?oldid=245317",
+            "note": ""
+          },
+          {
+            "label": "House of Evolution Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 5,
+              "to": 8
+            },
+            "groupings": {
+              "arc": "house-of-evolution-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/House_of_Evolution_Arc?oldid=231249",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 1,
+            "title": "One Punch"
+          },
+          {
+            "n": 2,
+            "title": "Crab and Job Hunting"
+          },
+          {
+            "n": 3,
+            "title": "Walking Disaster"
+          },
+          {
+            "n": 4,
+            "title": "Subterraneans of Darkness"
+          },
+          {
+            "n": 5,
+            "title": "Itch Explosion"
+          },
+          {
+            "n": 6,
+            "title": "Saitama"
+          },
+          {
+            "n": 7,
+            "title": "A Mysterious Attack"
+          },
+          {
+            "n": 8,
+            "title": "This Guy?"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v002",
+        "label": "Volume 2: The Secret to Strength",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-12-04",
+          "end_date": null,
+          "year": 2012,
+          "note": "Japanese release (Shueisha). Chapters 9–15."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "House of Evolution Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 9,
+              "to": 11
+            },
+            "groupings": {
+              "arc": "house-of-evolution-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/House_of_Evolution_Arc?oldid=231249",
+            "note": ""
+          },
+          {
+            "label": "Paradise Group Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 12,
+              "to": 15
+            },
+            "groupings": {
+              "arc": "paradise-group-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Paradise_Group_Arc?oldid=231808",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 9,
+            "title": "House of Evolution"
+          },
+          {
+            "n": 10,
+            "title": "Modern Art"
+          },
+          {
+            "n": 11,
+            "title": "The Secret to Strength"
+          },
+          {
+            "n": 12,
+            "title": "The Paradisers"
+          },
+          {
+            "n": 13,
+            "title": "Speed"
+          },
+          {
+            "n": 14,
+            "title": "I Don't Know You"
+          },
+          {
+            "n": 15,
+            "title": "Fun and Work"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v003",
+        "label": "Volume 3: The Rumor",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-04-04",
+          "end_date": null,
+          "year": 2013,
+          "note": "Japanese release (Shueisha). Chapters 16–20."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "National Superhero Registry Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 16,
+              "to": 19
+            },
+            "groupings": {
+              "arc": "national-superhero-registry-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/National_Superhero_Registry_Arc?oldid=245326",
+            "note": ""
+          },
+          {
+            "label": "Rumored Monster Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 20,
+              "to": 20
+            },
+            "groupings": {
+              "arc": "rumored-monster-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Rumored_Monster_Arc?oldid=231810",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 16,
+            "title": "I Passed"
+          },
+          {
+            "n": 17,
+            "title": "Sparring"
+          },
+          {
+            "n": 18,
+            "title": "Pounding the Pavement"
+          },
+          {
+            "n": 19,
+            "title": "No Time for This"
+          },
+          {
+            "n": 20,
+            "title": "The Rumor"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v004",
+        "label": "Volume 4: Giant Meteor",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-08-02",
+          "end_date": null,
+          "year": 2013,
+          "note": "Japanese release (Shueisha). Chapters 21–24."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Giant Meteor Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 21,
+              "to": 22
+            },
+            "groupings": {
+              "arc": "giant-meteor-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Giant_Meteor_Arc?oldid=231822",
+            "note": ""
+          },
+          {
+            "label": "Sea Monster Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 23,
+              "to": 24
+            },
+            "groupings": {
+              "arc": "sea-monster-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Sea_Monster_Arc?oldid=231823",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 21,
+            "title": "Giant Meteor"
+          },
+          {
+            "n": 22,
+            "title": "Voice"
+          },
+          {
+            "n": 23,
+            "title": "Threat from the Sea"
+          },
+          {
+            "n": 24,
+            "title": "Deep Sea King"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v005",
+        "label": "Volume 5: Shining in Tatters",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-12-04",
+          "end_date": null,
+          "year": 2013,
+          "note": "Japanese release (Shueisha). Chapters 25–29."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Sea Monster Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 25,
+              "to": 29
+            },
+            "groupings": {
+              "arc": "sea-monster-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Sea_Monster_Arc?oldid=231823",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 25,
+            "title": "Deep Sea King・2"
+          },
+          {
+            "n": 26,
+            "title": "Unstable Hope"
+          },
+          {
+            "n": 27,
+            "title": "Shining in Tatters"
+          },
+          {
+            "n": 28,
+            "title": "It's Raining, So"
+          },
+          {
+            "n": 29,
+            "title": "Class B"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v006",
+        "label": "Volume 6: The Big Prediction",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-05-02",
+          "end_date": null,
+          "year": 2014,
+          "note": "Japanese release (Shueisha). Chapters 30–34."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Alien Conquerors Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 30,
+              "to": 34
+            },
+            "groupings": {
+              "arc": "alien-conquerors-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Alien_Conquerors_Arc?oldid=231824",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 30,
+            "title": "Class S"
+          },
+          {
+            "n": 31,
+            "title": "The Big Prediction"
+          },
+          {
+            "n": 32,
+            "title": "From Outer Space"
+          },
+          {
+            "n": 33,
+            "title": "Men Who Don't Listen"
+          },
+          {
+            "n": 34,
+            "title": "Are You Stupid?"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v007",
+        "label": "Volume 7: The Fight",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-12-04",
+          "end_date": null,
+          "year": 2014,
+          "note": "Japanese release (Shueisha). Chapters 35–37."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Alien Conquerors Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 35,
+              "to": 37
+            },
+            "groupings": {
+              "arc": "alien-conquerors-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Alien_Conquerors_Arc?oldid=231824",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 35,
+            "title": "The Fight"
+          },
+          {
+            "n": 36,
+            "title": "Boros's True Strength"
+          },
+          {
+            "n": 37,
+            "title": "Crash"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v008",
+        "label": "Volume 8: That Man",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-04-03",
+          "end_date": null,
+          "year": 2015,
+          "note": "Japanese release (Shueisha). Chapters 38–40."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "King Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 38,
+              "to": 39
+            },
+            "groupings": {
+              "arc": "king-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/King_Arc?oldid=231825",
+            "note": ""
+          },
+          {
+            "label": "Garou Introduction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 40,
+              "to": 40
+            },
+            "groupings": {
+              "arc": "garou-introduction-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Garou_Introduction_Arc?oldid=231826",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 38,
+            "title": "King"
+          },
+          {
+            "n": 39,
+            "title": "That Man"
+          },
+          {
+            "n": 40,
+            "title": "Outlaw"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v009",
+        "label": "Volume 9: Don't Dis Heroes!",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-08-04",
+          "end_date": null,
+          "year": 2015,
+          "note": "Japanese release (Shueisha). Chapters 41–47."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Garou Introduction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 41,
+              "to": 41
+            },
+            "groupings": {
+              "arc": "garou-introduction-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Garou_Introduction_Arc?oldid=231826",
+            "note": ""
+          },
+          {
+            "label": "The Blizzard Group Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 42,
+              "to": 45
+            },
+            "groupings": {
+              "arc": "the-blizzard-group-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/The_Blizzard_Group_Arc?oldid=231827",
+            "note": ""
+          },
+          {
+            "label": "Hero Hunt Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 46,
+              "to": 47
+            },
+            "groupings": {
+              "arc": "hero-hunt-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Hero_Hunt_Arc?oldid=231828",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 41,
+            "title": "The Man Who Wanted to Be a Villain"
+          },
+          {
+            "n": 42,
+            "title": "The Blizzard Bunch"
+          },
+          {
+            "n": 43,
+            "title": "Don't Dis Heroes!"
+          },
+          {
+            "n": 44,
+            "title": "Accelerate"
+          },
+          {
+            "n": 45,
+            "title": "Hero Name"
+          },
+          {
+            "n": 46,
+            "title": "Hero Hunting"
+          },
+          {
+            "n": 47,
+            "title": "Technique"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v010",
+        "label": "Volume 10: Pumped Up",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-12-04",
+          "end_date": null,
+          "year": 2015,
+          "note": "Japanese release (Shueisha). Chapters 48–55."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Hero Hunt Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 48,
+              "to": 51
+            },
+            "groupings": {
+              "arc": "hero-hunt-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Hero_Hunt_Arc?oldid=231828",
+            "note": ""
+          },
+          {
+            "label": "Monster Raid Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 52,
+              "to": 55
+            },
+            "groupings": {
+              "arc": "monster-raid-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Raid_Arc?oldid=233130",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 48,
+            "title": "Bananas"
+          },
+          {
+            "n": 49,
+            "title": "I've Got Free Time, So..."
+          },
+          {
+            "n": 50,
+            "title": "Getting Cocky"
+          },
+          {
+            "n": 51,
+            "title": "Headgear"
+          },
+          {
+            "n": 52,
+            "title": "No Putting Back"
+          },
+          {
+            "n": 53,
+            "title": "Waiting Room"
+          },
+          {
+            "n": 54,
+            "title": "Centipede"
+          },
+          {
+            "n": 55,
+            "title": "Pumped Up"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v011",
+        "label": "Volume 11: Giant Insect",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-06-03",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Shueisha). Chapters 56–61."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Raid Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 56,
+              "to": 61
+            },
+            "groupings": {
+              "arc": "monster-raid-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Raid_Arc?oldid=233130",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 56,
+            "title": "Head-On"
+          },
+          {
+            "n": 57,
+            "title": "Interruption"
+          },
+          {
+            "n": 58,
+            "title": "Giant Insect"
+          },
+          {
+            "n": 59,
+            "title": "Only You"
+          },
+          {
+            "n": 60,
+            "title": "Entering the Stadium"
+          },
+          {
+            "n": 61,
+            "title": "Dark Horse"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v012",
+        "label": "Volume 12: The Strong Ones",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-12-02",
+          "end_date": null,
+          "year": 2016,
+          "note": "Japanese release (Shueisha). Chapters 62–67."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Raid Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 62,
+              "to": 65
+            },
+            "groupings": {
+              "arc": "monster-raid-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Raid_Arc?oldid=233130",
+            "note": ""
+          },
+          {
+            "label": "Super Fight Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 66,
+              "to": 67
+            },
+            "groupings": {
+              "arc": "super-fight-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 62,
+            "title": "A Reason for Seeking"
+          },
+          {
+            "n": 63,
+            "title": "Games and Combat"
+          },
+          {
+            "n": 64,
+            "title": "Limit"
+          },
+          {
+            "n": 65,
+            "title": "Sisters"
+          },
+          {
+            "n": 66,
+            "title": "The Strong Ones"
+          },
+          {
+            "n": 67,
+            "title": "Extraordinary"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v013",
+        "label": "Volume 13: Monster Cells",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-04-04",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 68–71."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Super Fight Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 68,
+              "to": 71
+            },
+            "groupings": {
+              "arc": "super-fight-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 68,
+            "title": "A Great Force"
+          },
+          {
+            "n": 69,
+            "title": "Monster Cells"
+          },
+          {
+            "n": 70,
+            "title": "Strength Is Fun"
+          },
+          {
+            "n": 71,
+            "title": "Martial Arts Is...!"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v014",
+        "label": "Volume 14: The Depths of Despair",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 140,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-08-04",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 72–75."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Super Fight Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 72,
+              "to": 75
+            },
+            "groupings": {
+              "arc": "super-fight-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 72,
+            "title": "Monsterization"
+          },
+          {
+            "n": 73,
+            "title": "Strong Guys Fight Back"
+          },
+          {
+            "n": 74,
+            "title": "The Depths of Despair"
+          },
+          {
+            "n": 75,
+            "title": "Against the Rules"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v015",
+        "label": "Volume 15: Pulling the Strings",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 150,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-12-04",
+          "end_date": null,
+          "year": 2017,
+          "note": "Japanese release (Shueisha). Chapters 76–80."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Super Fight Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 76,
+              "to": 77
+            },
+            "groupings": {
+              "arc": "super-fight-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+            "note": ""
+          },
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 78,
+              "to": 80
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 76,
+            "title": "Bored Like Usual"
+          },
+          {
+            "n": 77,
+            "title": "Stagnation and Growth"
+          },
+          {
+            "n": 78,
+            "title": "Pulling the Strings"
+          },
+          {
+            "n": 79,
+            "title": "Cheapo Trick"
+          },
+          {
+            "n": 80,
+            "title": "Surrounded"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v016",
+        "label": "Volume 16: Depleted",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 160,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-04-04",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 81–84."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 81,
+              "to": 84
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 81,
+            "title": "Tenacity"
+          },
+          {
+            "n": 82,
+            "title": "Depleted"
+          },
+          {
+            "n": 83,
+            "title": "Cruel Steps"
+          },
+          {
+            "n": 84,
+            "title": "Escalation"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v017",
+        "label": "Volume 17: Because I'm the Bald Cape?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 170,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-08-03",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 85–87."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 85,
+              "to": 87
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 85,
+            "title": "Power"
+          },
+          {
+            "n": 86,
+            "title": "Because I'm the Bald Cape?"
+          },
+          {
+            "n": 87,
+            "title": "Hideout"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v018",
+        "label": "Volume 18: Limiter",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 180,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-12-04",
+          "end_date": null,
+          "year": 2018,
+          "note": "Japanese release (Shueisha). Chapters 88–90."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 88,
+              "to": 90
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 88,
+            "title": "Monster Nature"
+          },
+          {
+            "n": 89,
+            "title": "Limiter"
+          },
+          {
+            "n": 90,
+            "title": "Hot Pot"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v019",
+        "label": "Volume 19: All My Cabbage",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 190,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-04-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 91–94."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 91,
+              "to": 94
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 91,
+            "title": "All My Cabbage"
+          },
+          {
+            "n": 92,
+            "title": "Because I'm a Monster"
+          },
+          {
+            "n": 93,
+            "title": "Pochi"
+          },
+          {
+            "n": 94,
+            "title": "Manhole"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v020",
+        "label": "Volume 20: Let's Go!",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 200,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-07-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 95–96."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 95,
+              "to": 96
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 95,
+            "title": "Let's Go!"
+          },
+          {
+            "n": 96,
+            "title": "Waste Ya!"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v021",
+        "label": "Volume 21: In an Instant",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 210,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-12-04",
+          "end_date": null,
+          "year": 2019,
+          "note": "Japanese release (Shueisha). Chapters 97–101."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 97,
+              "to": 101
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 97,
+            "title": "The Decision Is?"
+          },
+          {
+            "n": 98,
+            "title": "Fast Guy"
+          },
+          {
+            "n": 99,
+            "title": "In an Instant"
+          },
+          {
+            "n": 100,
+            "title": "Backpack"
+          },
+          {
+            "n": 101,
+            "title": "Tears of Regret"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v022",
+        "label": "Volume 22: Light",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 220,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-09-04",
+          "end_date": null,
+          "year": 2020,
+          "note": "Japanese release (Shueisha). Chapters 102–106."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 102,
+              "to": 106
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 102,
+            "title": "Boy Hero"
+          },
+          {
+            "n": 103,
+            "title": "Light"
+          },
+          {
+            "n": 104,
+            "title": "Undying Dirty Fight"
+          },
+          {
+            "n": 105,
+            "title": "Amai Mask"
+          },
+          {
+            "n": 106,
+            "title": "Viewer Discretion Advised"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v023",
+        "label": "Volume 23: Authenticity",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 230,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-01-04",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Shueisha). Chapters 107–112."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 107,
+              "to": 112
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 107,
+            "title": "Back"
+          },
+          {
+            "n": 108,
+            "title": "Authenticity"
+          },
+          {
+            "n": 109,
+            "title": "A Dangerous Multiplying Monster"
+          },
+          {
+            "n": 110,
+            "title": "Love Evolution"
+          },
+          {
+            "n": 111,
+            "title": "Gluttony"
+          },
+          {
+            "n": 112,
+            "title": "Superalloy Blackluster"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v024",
+        "label": "Volume 24: Sacrifice",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 240,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-12-03",
+          "end_date": null,
+          "year": 2021,
+          "note": "Japanese release (Shueisha). Chapters 113–118."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 113,
+              "to": 118
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 113,
+            "title": "Great Misfortune"
+          },
+          {
+            "n": 114,
+            "title": "Strong Opponent"
+          },
+          {
+            "n": 115,
+            "title": "Sacrifice"
+          },
+          {
+            "n": 116,
+            "title": "Fake"
+          },
+          {
+            "n": 117,
+            "title": "Rematch"
+          },
+          {
+            "n": 118,
+            "title": "Mirror"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v025",
+        "label": "Volume 25: Drive Knight",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 250,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-05-02",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 119–125."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 119,
+              "to": 125
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 119,
+            "title": "Encounter"
+          },
+          {
+            "n": 120,
+            "title": "Play"
+          },
+          {
+            "n": 121,
+            "title": "Cornered"
+          },
+          {
+            "n": 122,
+            "title": "Drive Knight"
+          },
+          {
+            "n": 123,
+            "title": "Intimations of Intrigue"
+          },
+          {
+            "n": 124,
+            "title": "Only Strength Is Necessary"
+          },
+          {
+            "n": 125,
+            "title": "Broken"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v026",
+        "label": "Volume 26: Unfathomable",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 260,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-06-04",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 126–131."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 126,
+              "to": 131
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 126,
+            "title": "Unfathomable"
+          },
+          {
+            "n": 127,
+            "title": "The New Blizzard Bunch"
+          },
+          {
+            "n": 128,
+            "title": "Sit"
+          },
+          {
+            "n": 129,
+            "title": "Psychos"
+          },
+          {
+            "n": 130,
+            "title": "Monster Tag"
+          },
+          {
+            "n": 131,
+            "title": "Monster Fusion!"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v027",
+        "label": "Volume 27: Tornado Full Blast",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 270,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-11-04",
+          "end_date": null,
+          "year": 2022,
+          "note": "Japanese release (Shueisha). Chapters 132–137."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 132,
+              "to": 137
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 132,
+            "title": "Eating Away"
+          },
+          {
+            "n": 133,
+            "title": "Bowled Over!"
+          },
+          {
+            "n": 134,
+            "title": "Tornado Full Blast"
+          },
+          {
+            "n": 135,
+            "title": "Heroes Don't Lose!"
+          },
+          {
+            "n": 136,
+            "title": "A Great Something"
+          },
+          {
+            "n": 137,
+            "title": "The Ultimate Mind"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v028",
+        "label": "Volume 28: Into the Abyss",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 280,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-06-02",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 138–143."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 138,
+              "to": 143
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 138,
+            "title": "The Wringer"
+          },
+          {
+            "n": 139,
+            "title": "Giant Barrier"
+          },
+          {
+            "n": 140,
+            "title": "Disgrace and Foundation"
+          },
+          {
+            "n": 141,
+            "title": "Unconquerable"
+          },
+          {
+            "n": 142,
+            "title": "Resonance"
+          },
+          {
+            "n": 143,
+            "title": "Into the Abyss"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v029",
+        "label": "Volume 29: Renewed Effort",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 290,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-11-02",
+          "end_date": null,
+          "year": 2023,
+          "note": "Japanese release (Shueisha). Chapters 144–150."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 144,
+              "to": 150
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 144,
+            "title": "Abyss"
+          },
+          {
+            "n": 145,
+            "title": "Rocks and Diamonds"
+          },
+          {
+            "n": 146,
+            "title": "Renewed Effort"
+          },
+          {
+            "n": 147,
+            "title": "The Right Attitude"
+          },
+          {
+            "n": 148,
+            "title": "Jupiter, the Bringer of Jollity"
+          },
+          {
+            "n": 149,
+            "title": "Silverfang"
+          },
+          {
+            "n": 150,
+            "title": "The Black Shine"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v030",
+        "label": "Volume 30: The Greatest Obstacle",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 300,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-03-04",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 151–156."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 151,
+              "to": 156
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 151,
+            "title": "Backup"
+          },
+          {
+            "n": 152,
+            "title": "Deleterious Substance"
+          },
+          {
+            "n": 153,
+            "title": "Crossing the Line"
+          },
+          {
+            "n": 154,
+            "title": "Ambush"
+          },
+          {
+            "n": 155,
+            "title": "Master and Pupil"
+          },
+          {
+            "n": 156,
+            "title": "The Greatest Obstacle"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v031",
+        "label": "Volume 31: Supreme Purgatorial Explosive Heat Wave-Motion Gun",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 310,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-07-04",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 157–161."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 157,
+              "to": 161
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 157,
+            "title": "Check"
+          },
+          {
+            "n": 158,
+            "title": "Confiscation"
+          },
+          {
+            "n": 159,
+            "title": "Supreme Purgatorial Explosive Heat Wave-Motion Gun"
+          },
+          {
+            "n": 160,
+            "title": "Results"
+          },
+          {
+            "n": 161,
+            "title": "Divine Punishment"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v032",
+        "label": "Volume 32: Blessing",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 320,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-11-01",
+          "end_date": null,
+          "year": 2024,
+          "note": "Japanese release (Shueisha). Chapters 162–167."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 162,
+              "to": 167
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 162,
+            "title": "Bad Boys"
+          },
+          {
+            "n": 163,
+            "title": "2Bad"
+          },
+          {
+            "n": 164,
+            "title": "Blessing"
+          },
+          {
+            "n": 165,
+            "title": "Watershed"
+          },
+          {
+            "n": 166,
+            "title": "Source of Anxiety"
+          },
+          {
+            "n": 167,
+            "title": "The Coolest Hero"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v033",
+        "label": "Volume 33: Power Squared",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 330,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-04-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 168–171."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 168,
+              "to": 171
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 168,
+            "title": "Stronger Than a Mountain"
+          },
+          {
+            "n": 169,
+            "title": "Hateful Fists That Wrong the Gods"
+          },
+          {
+            "n": 170,
+            "title": "Absolute Evil"
+          },
+          {
+            "n": 171,
+            "title": "Power Squared"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v034",
+        "label": "Volume 34: Dawn",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 340,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-08-04",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 172–175."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 172,
+              "to": 175
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 172,
+            "title": "I.O."
+          },
+          {
+            "n": 173,
+            "title": "The Awakening of the Gods"
+          },
+          {
+            "n": 174,
+            "title": "Dawn"
+          },
+          {
+            "n": 175,
+            "title": "Gains"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v035",
+        "label": "Volume 35: The Worst Guy I Could Run Into",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 350,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-10-03",
+          "end_date": null,
+          "year": 2025,
+          "note": "Japanese release (Shueisha). Chapters 176–181."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Psychic Sisters Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 176,
+              "to": 181
+            },
+            "groupings": {
+              "arc": "psychic-sisters-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Psychic_Sisters_Arc?oldid=237876",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 176,
+            "title": "The Worst Guy I Could Run Into"
+          },
+          {
+            "n": 177,
+            "title": "New Crib"
+          },
+          {
+            "n": 178,
+            "title": "Secret Info"
+          },
+          {
+            "n": 179,
+            "title": "Special Something"
+          },
+          {
+            "n": 180,
+            "title": "Visitor"
+          },
+          {
+            "n": 181,
+            "title": "Epicenter"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v036",
+        "label": "Volume 36: Unknown Quantity",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 360,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-03-04",
+          "end_date": null,
+          "year": 2026,
+          "note": "Japanese release (Shueisha). Chapters 182–188."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Psychic Sisters Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 182,
+              "to": 188
+            },
+            "groupings": {
+              "arc": "psychic-sisters-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Psychic_Sisters_Arc?oldid=237876",
+            "note": ""
+          }
+        ],
+        "chapters": [
+          {
+            "n": 182,
+            "title": "Paranormal Phenomena and Risk"
+          },
+          {
+            "n": 183,
+            "title": "Take it Outside!"
+          },
+          {
+            "n": 184,
+            "title": "Eye Witnesses"
+          },
+          {
+            "n": 185,
+            "title": "Busy"
+          },
+          {
+            "n": 186,
+            "title": "Scalp Friction"
+          },
+          {
+            "n": 187,
+            "title": "Unknown Quantity"
+          },
+          {
+            "n": 188,
+            "title": "Transactions"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-v037",
+        "label": "Volume 37: Turning Point",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 370,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-07-03",
+          "end_date": null,
+          "year": 2026,
+          "note": "Japanese release (Shueisha). Chapters 189–194."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Neo Heroes Introduction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 189,
+              "to": 194
+            },
+            "groupings": {
+              "arc": "neo-heroes-introduction-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Neo_Heroes_Introduction_Arc?oldid=242543",
+            "note": "Wiki lists these as online chapters 184–192 (print 189–194 + online 190–192); Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 189,
+            "title": "Scout"
+          },
+          {
+            "n": 190,
+            "title": "Updates"
+          },
+          {
+            "n": 191,
+            "title": "Turning Point"
+          },
+          {
+            "n": 192,
+            "title": "Butterfly Stands Firm"
+          },
+          {
+            "n": 193,
+            "title": "Worth"
+          },
+          {
+            "n": 194,
+            "title": "Test Slash"
+          }
+        ]
+      },
+      {
+        "id": "opm-manga-uncollected",
+        "label": "Chapters 195–248 (not yet in a volume)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 380,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-08",
+          "end_date": "2026-11",
+          "year": 2023,
+          "note": "Wikipedia: \"As of November 2026, the manga remake has released 248 chapters.\" Wikipedia does not date the uncollected chapters; the months come from the One-Punch Man Wiki: Chapter 190 (Online) (= Wikipedia 195) \"release date = August 10, 2023\" (https://onepunchman.fandom.com/wiki/Chapter_190_(Online)?oldid=236605) and Chapter 243 (Online) (= Wikipedia 248) \"release date = November 5, 2026\" (https://onepunchman.fandom.com/wiki/Chapter_243_(Online)?oldid=245274)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_One-Punch_Man_chapters&oldid=1385844789"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Neo Heroes Introduction Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 195,
+              "to": 197
+            },
+            "groupings": {
+              "arc": "neo-heroes-introduction-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Neo_Heroes_Introduction_Arc?oldid=242543",
+            "note": "Wiki lists these as online chapters 184–192 (print 189–194 + online 190–192); Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+          },
+          {
+            "label": "Ninjas Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 198,
+              "to": 208
+            },
+            "groupings": {
+              "arc": "ninjas-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Ninjas_Arc?oldid=239804",
+            "note": "Wiki lists these as online chapters 193–203; Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+          },
+          {
+            "label": "Supreme Hero Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 209,
+              "to": 223
+            },
+            "groupings": {
+              "arc": "supreme-hero-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Supreme_Hero_Arc?oldid=239576",
+            "note": "Wiki lists these as online chapters 204–218; Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\")."
+          },
+          {
+            "label": "Neo Heroes Uprising Arc",
+            "range": {
+              "kind": "chapter",
+              "from": 224,
+              "to": null
+            },
+            "groupings": {
+              "arc": "neo-heroes-uprising-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Neo_Heroes_Uprising_Arc?oldid=245069",
+            "note": "Wiki lists these as online chapters 219 onward; Wikipedia numbers them five higher (online 190 \"Scheme\" = Wikipedia 195 \"Schemes\"). Still running: the wiki infobox gives \"219 (Online) - Ongoing\"."
+          }
+        ],
+        "chapters": [
+          {
+            "n": 195,
+            "title": "Schemes"
+          },
+          {
+            "n": 196,
+            "title": "Heroes"
+          },
+          {
+            "n": 197,
+            "title": "Level Up"
+          },
+          {
+            "n": 198,
+            "title": "A Completely Unknown World"
+          },
+          {
+            "n": 199,
+            "title": "Fast Attacks"
+          },
+          {
+            "n": 200,
+            "title": "The Great One"
+          },
+          {
+            "n": 201,
+            "title": "Ninja Village"
+          },
+          {
+            "n": 202,
+            "title": "Karma"
+          },
+          {
+            "n": 203,
+            "title": "The Way You Are Now"
+          },
+          {
+            "n": 204,
+            "title": "Saving Life"
+          },
+          {
+            "n": 205,
+            "title": "Where?"
+          },
+          {
+            "n": 206,
+            "title": "No Longer Kicking"
+          },
+          {
+            "n": 207,
+            "title": "Divine Beast"
+          },
+          {
+            "n": 208,
+            "title": "Fever"
+          },
+          {
+            "n": 209,
+            "title": "Fully Recovered"
+          },
+          {
+            "n": 210,
+            "title": "Neo Leaders"
+          },
+          {
+            "n": 211,
+            "title": "The Fierce Ones"
+          },
+          {
+            "n": 212,
+            "title": "Aura"
+          },
+          {
+            "n": 213,
+            "title": "Special"
+          },
+          {
+            "n": 214,
+            "title": "Shopping"
+          },
+          {
+            "n": 215,
+            "title": "Training Camp"
+          },
+          {
+            "n": 216,
+            "title": "Handsome Kamen a.k.a. Amai Mask"
+          },
+          {
+            "n": 217,
+            "title": "Because We're Human"
+          },
+          {
+            "n": 218,
+            "title": "The Public Eye"
+          },
+          {
+            "n": 219,
+            "title": "Fanatic"
+          },
+          {
+            "n": 220,
+            "title": "Who You Are"
+          },
+          {
+            "n": 221,
+            "title": "Freak"
+          },
+          {
+            "n": 222,
+            "title": "Rock"
+          },
+          {
+            "n": 223,
+            "title": "Just Gettin' Started"
+          },
+          {
+            "n": 224,
+            "title": "New..."
+          },
+          {
+            "n": 225,
+            "title": "Great Contributions"
+          },
+          {
+            "n": 226,
+            "title": "A New Force"
+          },
+          {
+            "n": 227,
+            "title": "Webigather"
+          },
+          {
+            "n": 228,
+            "title": "New Blood"
+          },
+          {
+            "n": 229,
+            "title": "New Blood, Part 2"
+          },
+          {
+            "n": 230,
+            "title": "New Blood, Part 3"
+          },
+          {
+            "n": 231,
+            "title": "Ferocity..."
+          },
+          {
+            "n": 232,
+            "title": "Existential Threat"
+          },
+          {
+            "n": 233,
+            "title": "Existential Threat, Part 2"
+          },
+          {
+            "n": 234,
+            "title": "Interception"
+          },
+          {
+            "n": 235,
+            "title": "Drunken Tiger"
+          },
+          {
+            "n": 236,
+            "title": "Assistance"
+          },
+          {
+            "n": 237,
+            "title": "Protection"
+          },
+          {
+            "n": 238,
+            "title": "Contribution"
+          },
+          {
+            "n": 239,
+            "title": "Guardianship"
+          },
+          {
+            "n": 240,
+            "title": "The Part-Timer"
+          },
+          {
+            "n": 241,
+            "title": "Return The Favor"
+          },
+          {
+            "n": 242,
+            "title": "Traces"
+          },
+          {
+            "n": 243,
+            "title": "Young Fellers"
+          },
+          {
+            "n": 244,
+            "title": "Developments"
+          },
+          {
+            "n": 245,
+            "title": "Surprises"
+          },
+          {
+            "n": 246,
+            "title": "It'll All Work Out"
+          },
+          {
+            "n": 247,
+            "title": "Diabolical Child"
+          },
+          {
+            "n": 248,
+            "title": "Shadow Versus Darkness"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "opm-webcomic",
+        "kind": "adapts",
+        "note": "Murata's remake redraws and expands ONE's webcomic."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "opm-anime",
+    "title": "One-Punch Man (TV series)",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "one-punch-man",
+    "continuity": "opm-anime",
+    "studio_brand": "madhouse",
+    "label": null,
+    "platform_or_network": "tv-tokyo",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "List of One-Punch Man episodes",
+      "wikidata": "Q25036805",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+    ],
+    "notes": "Season 1 by Madhouse; seasons 2–3 by J.C.Staff. Recap specials (April 3, 2019; October 5, 2025) are left out.",
+    "units": [
+      {
+        "id": "opm-anime-s1",
+        "label": "Season 1",
+        "season": 1,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-10-05",
+          "end_date": "2015-12-21",
+          "year": 2015,
+          "note": "Wikipedia: The first season aired in Japan on TV Tokyo and other networks from October 5 to December 21, 2015"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Saitama Introduction Arc",
+            "range": {
+              "kind": "episode",
+              "from": 1,
+              "to": 1
+            },
+            "groupings": {
+              "arc": "saitama-introduction-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Saitama_Introduction_Arc?oldid=245317",
+            "note": ""
+          },
+          {
+            "label": "House of Evolution Arc",
+            "range": {
+              "kind": "episode",
+              "from": 2,
+              "to": 3
+            },
+            "groupings": {
+              "arc": "house-of-evolution-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/House_of_Evolution_Arc?oldid=231249",
+            "note": ""
+          },
+          {
+            "label": "Paradise Group Arc",
+            "range": {
+              "kind": "episode",
+              "from": 4,
+              "to": 4
+            },
+            "groupings": {
+              "arc": "paradise-group-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Paradise_Group_Arc?oldid=231808",
+            "note": ""
+          },
+          {
+            "label": "National Superhero Registry Arc",
+            "range": {
+              "kind": "episode",
+              "from": 5,
+              "to": 6
+            },
+            "groupings": {
+              "arc": "national-superhero-registry-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/National_Superhero_Registry_Arc?oldid=245326",
+            "note": "Episode 6 also covers chapter 20 (Rumored Monster Arc), which has no episode of its own."
+          },
+          {
+            "label": "Giant Meteor Arc",
+            "range": {
+              "kind": "episode",
+              "from": 7,
+              "to": 7
+            },
+            "groupings": {
+              "arc": "giant-meteor-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Giant_Meteor_Arc?oldid=231822",
+            "note": ""
+          },
+          {
+            "label": "Sea Monster Arc",
+            "range": {
+              "kind": "episode",
+              "from": 8,
+              "to": 9
+            },
+            "groupings": {
+              "arc": "sea-monster-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Sea_Monster_Arc?oldid=231823",
+            "note": ""
+          },
+          {
+            "label": "Alien Conquerors Arc",
+            "range": {
+              "kind": "episode",
+              "from": 10,
+              "to": 12
+            },
+            "groupings": {
+              "arc": "alien-conquerors-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Alien_Conquerors_Arc?oldid=231824",
+            "note": ""
+          }
+        ]
+      },
+      {
+        "id": "opm-anime-s2",
+        "label": "Season 2",
+        "season": 2,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-04-10",
+          "end_date": "2019-07-03",
+          "year": 2019,
+          "note": "Wikipedia: The season aired from April 10 to July 3, 2019, with a recap special covering the first season having aired a week before broadcast on April 3, 2019"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "King Arc",
+            "range": {
+              "kind": "episode",
+              "from": 13,
+              "to": 13
+            },
+            "groupings": {
+              "arc": "king-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/King_Arc?oldid=231825",
+            "note": "Wiki lists episode 13 for the King, Garou Introduction and Blizzard Group arcs; it is given to King Arc (episode 13 adapts chapters 38–42: two King, two Garou Introduction, one Blizzard; tie goes to the earlier arc)."
+          },
+          {
+            "label": "The Blizzard Group Arc",
+            "range": {
+              "kind": "episode",
+              "from": 14,
+              "to": 14
+            },
+            "groupings": {
+              "arc": "the-blizzard-group-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/The_Blizzard_Group_Arc?oldid=231827",
+            "note": "Episode 14 adapts chapters 41–45, four of them Blizzard Group Arc."
+          },
+          {
+            "label": "Hero Hunt Arc",
+            "range": {
+              "kind": "episode",
+              "from": 15,
+              "to": 15
+            },
+            "groupings": {
+              "arc": "hero-hunt-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Hero_Hunt_Arc?oldid=231828",
+            "note": ""
+          },
+          {
+            "label": "Monster Raid Arc",
+            "range": {
+              "kind": "episode",
+              "from": 16,
+              "to": 18
+            },
+            "groupings": {
+              "arc": "monster-raid-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Raid_Arc?oldid=233130",
+            "note": ""
+          },
+          {
+            "label": "Super Fight Arc",
+            "range": {
+              "kind": "episode",
+              "from": 19,
+              "to": 21
+            },
+            "groupings": {
+              "arc": "super-fight-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Super_Fight_Arc?oldid=231830",
+            "note": "Wiki infobox: episodes 18–21. Episode 18 is mostly Monster Raid (chapters 62–65) so it stays with Monster Raid Arc."
+          },
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "episode",
+              "from": 22,
+              "to": 24
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": "Wiki infobox: episode 21 onward. Episode 21 is mostly Super Fight (chapters 75–77 vs 78–79), so this arc starts at episode 22. Continues into the season 3 second cours."
+          }
+        ]
+      },
+      {
+        "id": "opm-anime-s3",
+        "label": "Season 3 (first cours)",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Story order only",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-10-12",
+          "end_date": "2025-12-29",
+          "year": 2025,
+          "note": "Wikipedia: The season's first cours aired from October 12 to December 29, 2025, with a recap special covering the second season airing a week before broadcast on October 5."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "opm-anime-s3b",
+        "label": "Season 3 (second cours)",
+        "season": 3,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After season 3, first cours",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No calendar year is given for any One-Punch Man story; the order comes from the story arcs.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2027-01",
+          "end_date": null,
+          "year": 2027,
+          "note": "Wikipedia: A second cours was announced immediately following the conclusion of the first and is set to premiere in January 2027."
+        },
+        "status": "upcoming",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+        ],
+        "notes": "",
+        "segments": [
+          {
+            "label": "Monster Association Arc",
+            "range": {
+              "kind": "episode",
+              "from": 25,
+              "to": 36
+            },
+            "groupings": {
+              "arc": "monster-association-arc"
+            },
+            "filler": false,
+            "source_url": "https://onepunchman.fandom.com/wiki/Monster_Association_Arc?oldid=234306",
+            "note": "Wiki infobox: episode 21 onward. Episode 21 is mostly Super Fight (chapters 75–77 vs 78–79), so this arc starts at episode 22. Continues into the season 3 second cours."
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "to": "opm-manga",
+        "kind": "adapts",
+        "note": "Based on the webcomic and its manga remake."
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "opm-road-to-hero",
+    "title": "One-Punch Man: Road to Hero",
+    "sort_title": null,
+    "type": "special",
+    "universe": "one-punch-man",
+    "continuity": "opm-anime",
+    "studio_brand": "madhouse",
+    "label": null,
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "List of One-Punch Man episodes",
+      "wikidata": "Q25036805",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes",
+      "https://onepunchman.fandom.com/wiki/OVA_0?oldid=239127"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "opm-road-to-hero",
+        "label": "OAD",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 1,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Flashback to before season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "A story about Saitama when he still had hair and his costume was a tracksuit. … Saitama finishing his story to Genos One-Punch Man Wiki (OVA 0): the story is a flashback to Saitama's early hero career, told to Genos. No year. Ranked before season 1 because almost all of it is the flashback.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-12-04",
+          "end_date": null,
+          "year": 2015,
+          "note": "Wikipedia: An original animation DVD (OAD) was bundled and released with the special edition 10th manga volume on December 4, 2015."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes",
+          "https://onepunchman.fandom.com/wiki/OVA_0?oldid=239127"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "opm-season-1-ovas",
+    "title": "One-Punch Man season 1 OVAs",
+    "sort_title": null,
+    "type": "special",
+    "universe": "one-punch-man",
+    "continuity": "opm-anime",
+    "studio_brand": "madhouse",
+    "label": null,
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "List of One-Punch Man episodes",
+      "wikidata": "Q25036805",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes",
+      "https://onepunchman.fandom.com/wiki/OVA_1?oldid=239128"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "opm-season-1-ovas",
+        "label": "OVAs 1–6",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Side stories during season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "A story about the time between Mosquito Girl's defeat and Genos showing up in Saitama's Apartment. One-Punch Man Wiki (OVA 1) sets the first OVA during the season 1 story; the others are standalone side stories. Ranked after season 1, the season they were bundled with.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-12-24",
+          "end_date": "2016-05-31",
+          "year": 2015,
+          "note": "Wikipedia: Additional original video animations (OVAs) are included in Blu-ray and DVD volumes of the series, which began releasing from December 24, 2015. (Episode table: OVA 1 December 24, 2015 … OVA 6 May 31, 2016.)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes",
+          "https://onepunchman.fandom.com/wiki/OVA_1?oldid=239128"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "opm-season-2-ovas",
+    "title": "One-Punch Man season 2 OVAs",
+    "sort_title": null,
+    "type": "special",
+    "universe": "one-punch-man",
+    "continuity": "opm-anime",
+    "studio_brand": "jcstaff",
+    "label": null,
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "List of One-Punch Man episodes",
+      "wikidata": "Q25036805",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+    ],
+    "notes": "",
+    "units": [
+      {
+        "id": "opm-season-2-ovas",
+        "label": "OVAs 1–6",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Side stories around season 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Standalone comedy shorts bundled with the season 2 Blu-rays; no source places them more exactly. Ranked after season 2.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-10-25",
+          "end_date": "2020-03-27",
+          "year": 2019,
+          "note": "Wikipedia: A 10-minute OVA was bundled with the second season's first Blu-ray & DVD volume on October 25, 2019. (Episode table: OVA 1 October 25, 2019 … OVA 6 March 27, 2020.)"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_One-Punch_Man_episodes"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  }
+]

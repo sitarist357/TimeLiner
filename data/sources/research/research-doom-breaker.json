@@ -1,0 +1,128 @@
+{
+ "doom-breaker": {
+  "continuities": [
+   {
+    "id": "doom-breaker-webtoon",
+    "name": "Doom Breaker (webtoon)",
+    "description": "Blue-Deep's (청담) Naver webtoon, in seasons (2021–). Invented fantasy world, no calendar: ordered only.",
+    "ordered_only": true,
+    "calendar": {
+     "kind": "ordered-only"
+    },
+    "quote": "Doom Breaker (투신전생기, 鬪神傳生記, Tusinjeonsaeng-gi) is an action Webtoon Original created by Blue-Deep … The original Korean Webtoon premiered on Naver.",
+    "source": [
+     "https://webtoon.fandom.com/wiki/Doom_Breaker?oldid=43839"
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "id": "doom-breaker",
+    "title": "Doom Breaker",
+    "type": "comic",
+    "wiki_article": "Doom Breaker",
+    "continuity": "doom-breaker-webtoon",
+    "studio_or_developer": "Blue-Deep (Cheongdam Studio)",
+    "publisher": "Naver Webtoon",
+    "platform": "naver-webtoon",
+    "platforms": [
+     "naver-webtoon",
+     "webtoon"
+    ],
+    "units": [
+     {
+      "key": "s1",
+      "label": "Season 1",
+      "season": 1,
+      "episodes": 60,
+      "release_date": "2021-06-26",
+      "release_end": "2022-08-20",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=774044): no. 1 '1화' 21.06.26 … no. 60 '60화 (시즌1 마지막화)' 22.08.20. (The WEBTOON Wiki gives the Korean premiere as June 25, 2021; Naver's own date is used.)",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=774044",
+       "https://webtoon.fandom.com/wiki/Doom_Breaker?oldid=43839"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Zephyr's second life, ten years before humanity's fall",
+       "confidence": "inferred",
+       "quote": "When he is killed in battle by Tartarus, the god of destruction, all hope for humanity seems lost. But Zephyr's fate is not sealed -- the gods who find his battles entertaining have gifted him a second chance at life, as he is sent ten years into the past",
+       "source": "https://webtoon.fandom.com/wiki/Doom_Breaker?oldid=43839",
+       "precision": "relative",
+       "note": "Invented world; no calendar year in any source."
+      }
+     },
+     {
+      "key": "s2",
+      "label": "Season 2",
+      "season": 2,
+      "episodes": 41,
+      "release_date": "2023-02-25",
+      "release_end": "2023-12-30",
+      "release_quote": "Naver Webtoon episode list (accessed 2026-11-29, via comic.naver.com/api/article/list?titleId=774044): no. 61 '61화' 23.02.25 … no. 101 '101화 (시즌2 마지막화)' 23.12.30; title marked on break (rest). MangaUpdates: 'S2: 41 Chapters (61-101)'.",
+      "release_source": [
+       "https://comic.naver.com/webtoon/list?titleId=774044",
+       "https://www.mangaupdates.com/series/1qs65a6"
+      ],
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Continues season 1",
+       "confidence": "inferred",
+       "quote": "S1: 60 Chapters (1-60) / S2: 41 Chapters (61-101)",
+       "source": "https://www.mangaupdates.com/series/1qs65a6",
+       "precision": "relative",
+       "note": "Story continues directly; no calendar year."
+      }
+     },
+     {
+      "key": "s3",
+      "label": "Season 3",
+      "season": 3,
+      "episodes": null,
+      "release_date": "2026-12-12",
+      "release_end": null,
+      "release_quote": "MangaUpdates, Status in Country of Origin (accessed 2026-11-29): 'S3: Returning December 12, 2026, updating every pther [sic] week'.",
+      "release_source": "https://www.mangaupdates.com/series/1qs65a6",
+      "in_universe": {
+       "year": null,
+       "year_end": null,
+       "label": "Continues season 2",
+       "confidence": "disputed",
+       "quote": "S3: Returning December 12, 2026",
+       "source": "https://www.mangaupdates.com/series/1qs65a6",
+       "precision": "relative",
+       "note": "Announced only. The release date comes from MangaUpdates (user-edited); Naver still shows the title on break and was not seen to confirm the date. No calendar year in-universe."
+      }
+     }
+    ],
+    "links": [],
+    "notes": "투신전생기 (Tusin Jeonsaenggi), story and art by Blue-Deep (Naver credit 청담). English on WEBTOON from August 2021; print by WEBTOON Unscrolled. No web novel exists in the sources checked: the WEBTOON Wiki calls it a 'Webtoon Original created by Blue-Deep', MangaUpdates lists no related novel (Related Series: N/A) and credits Blue-Deep as sole author and artist, and Naver's tags do not include 소설원작 (based on a novel). The user's 'web novel' is therefore not included.",
+    "revid": 43839,
+    "wiki_url": "https://webtoon.fandom.com/wiki/Doom_Breaker?oldid=43839"
+   }
+  ]
+ },
+ "_ranks": {
+  "doom-breaker": [
+   "doom-breaker:s1",
+   "doom-breaker:s2",
+   "doom-breaker:s3"
+  ]
+ },
+ "_meta": {
+  "doom-breaker": {
+   "name": "Doom Breaker",
+   "short_name": "Doom Breaker",
+   "description": "Blue-Deep's Naver webtoon (투신전생기) about Zephyr, the last human, sent ten years back in time to fight the demon god Tartarus again: seasons 1–2 and a third season announced for December 2026.",
+   "category": "Webtoons & web novels",
+   "accent": [
+    "#7A0E0E",
+    "#D4A017"
+   ],
+   "default_continuity": "doom-breaker-webtoon",
+   "why_continuities": "One continuity: the webtoon. The user asked for a web novel and the webtoon, but no Doom Breaker web novel exists in any source checked: the WEBTOON Wiki calls it \"an action Webtoon Original created by Blue-Deep\", MangaUpdates lists Blue-Deep as sole author and artist with no related novel, and Naver does not tag it 소설원작 (based on a novel). The setting is an invented world, so it is ordered only."
+  }
+ }
+}
