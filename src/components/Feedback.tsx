@@ -91,7 +91,7 @@ export function FeedbackDialog() {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="max-h-[90dvh] gap-0 overflow-y-auto p-0 sm:max-w-xl" data-testid="feedback-dialog">
+      <DialogContent className="max-h-[90dvh] gap-0 overflow-y-auto p-0 sm:top-[10vh] sm:left-[10vw] sm:h-[80vh] sm:max-h-none sm:w-[80vw] sm:max-w-none sm:translate-x-0 sm:translate-y-0 sm:content-start" data-testid="feedback-dialog">
         <DialogHeader className="border-b border-border px-5 py-4">
           <DialogTitle className="font-heading text-lg">Feedback and suggestions</DialogTitle>
           <DialogDescription className="text-sm">Ideas, missing franchises, wrong dates, bugs: all welcome.</DialogDescription>
@@ -104,10 +104,10 @@ export function FeedbackDialog() {
             <Button variant="outline" onClick={() => setOpen(false)}>Close</Button>
           </div>
         ) : (
-          <form className="space-y-4 px-5 py-4 text-sm" onSubmit={(e) => { e.preventDefault(); void send(); }}>
+          <form className="grid gap-x-8 gap-y-4 px-5 py-4 text-sm lg:grid-cols-[minmax(16rem,1fr)_2fr]" onSubmit={(e) => { e.preventDefault(); void send(); }}>
             <fieldset>
               <legend className="mb-2 font-medium">What is it about?</legend>
-              <div className="grid gap-1.5 sm:grid-cols-2" role="radiogroup" aria-label="Kind of feedback">
+              <div className="grid gap-1.5 sm:grid-cols-2 lg:grid-cols-1" role="radiogroup" aria-label="Kind of feedback">
                 {KINDS.map((k) => (
                   <button key={k.id} type="button" role="radio" aria-checked={kind === k.id} onClick={() => setKind(k.id)}
                     className={cn('border px-3 py-2 text-left transition-colors', kind === k.id ? 'border-[var(--u-primary)] bg-accent' : 'border-border hover:bg-accent/50')}>
@@ -117,6 +117,7 @@ export function FeedbackDialog() {
                 ))}
               </div>
             </fieldset>
+            <div className="min-w-0 space-y-4">
             <div className="space-y-1.5">
               <Label htmlFor={`${uid}-title`}>{kind === 'universe' ? 'Franchise or universe' : 'Short summary'}</Label>
               <Input id={`${uid}-title`} value={title} onChange={(e) => setTitle(e.target.value)} placeholder={def.titleHint} maxLength={140} />
@@ -126,7 +127,7 @@ export function FeedbackDialog() {
                 <Label htmlFor={`${uid}-${f.id}`}>{f.label}{f.required && <span aria-hidden className="text-muted-foreground"> *</span>}</Label>
                 {f.hint && <p id={`${uid}-${f.id}-hint`} className="text-xs text-muted-foreground">{f.hint}</p>}
                 {f.long
-                  ? <Textarea id={`${uid}-${f.id}`} rows={3} required={f.required} aria-describedby={f.hint ? `${uid}-${f.id}-hint` : undefined} value={fields[f.id] ?? ''} onChange={(e) => setFields({ ...fields, [f.id]: e.target.value })} maxLength={4000} />
+                  ? <Textarea id={`${uid}-${f.id}`} rows={4} required={f.required} aria-describedby={f.hint ? `${uid}-${f.id}-hint` : undefined} value={fields[f.id] ?? ''} onChange={(e) => setFields({ ...fields, [f.id]: e.target.value })} maxLength={4000} />
                   : <Input id={`${uid}-${f.id}`} required={f.required} aria-describedby={f.hint ? `${uid}-${f.id}-hint` : undefined} value={fields[f.id] ?? ''} onChange={(e) => setFields({ ...fields, [f.id]: e.target.value })} maxLength={500} />}
               </div>
             ))}
@@ -148,8 +149,9 @@ export function FeedbackDialog() {
                 </p>
               </div>
             </div>
-            {status.s === 'error' && <p role="alert" className="text-sm text-destructive">{status.msg} You can still post it on GitHub.</p>}
-            <DialogFooter className="flex-col gap-2 border-t border-border pt-4 sm:flex-row sm:items-center sm:justify-between">
+            </div>
+            {status.s === 'error' && <p role="alert" className="text-sm text-destructive lg:col-span-2">{status.msg} You can still post it on GitHub.</p>}
+            <DialogFooter className="lg:col-span-2 flex-col gap-2 border-t border-border pt-4 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-xs text-muted-foreground">{FORM_ID ? 'Send needs no account. GitHub posts it publicly, so others can follow and upvote it.' : 'Posted publicly on GitHub (free account needed), so others can follow and upvote it.'}</p>
               <div className="flex shrink-0 flex-wrap gap-2">
                 <Button asChild variant={FORM_ID ? 'outline' : 'default'} aria-disabled={!complete} className={cn(!complete && 'pointer-events-none opacity-50')}>
