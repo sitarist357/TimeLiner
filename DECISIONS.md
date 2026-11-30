@@ -8,6 +8,7 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | # | Question | Default being used |
 |---|---|---|
+| D-88 | Wikipedia also lists the whole "DC Universe Animated Original Movies" line (2007–) under DC Elseworlds, without naming films. A title has one label: should those 54 films carry DC Elseworlds instead of their own line's label? | No: they carry the "DC Universe Animated Original Movies" label (the line's own article lists each film). Merry Little Batman and Bat-Fam (marked "better source needed") stay unlabelled. |
 
 ## Resolved
 

@@ -1004,3 +1004,16 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
 - Notable calls: Devil May Cry order 3-1-2-4-5 (the DMC5 retcon); Total Dhamaal stays in the main Dhamaal line (Dhamaal 4 is the standalone); Steins;Gate 0, Fate routes, Code Geass recap films and the Insomniac-style splits follow each source's "alternate world/route" wording; Twilight excludes The Host (no source ties it); Frieren and Berserk have no calendar.
 - Every data file carries the fields the schema would default (production does not apply defaults): `npm run verify` now fails on a missing field (raw-missing-field), after a missing `constituents` blanked the app on 2026-11-29.
 
+
+## Labels (2026-11-30)
+- Marvel's Special Presentations (Marvel Studios, 2022–): Werewolf by Night and The Guardians of the Galaxy Holiday Special, from Wikipedia ("would be released as 'Marvel Studios Special Presentations'"). The Punisher: One Last Kill is also "released as a Marvel Television Special Presentation", but a title has one label, so it keeps the Marvel Television banner.
+- DC Elseworlds (DC Studios, announced January 2023, applied to earlier titles too): only titles Wikipedia names in its list of titles "confirmed as part of the 'DC Elseworlds' label": Joker and Joker: Folie à Deux; The Batman, The Batman: Part II and The Penguin; Superman & Lois (still in the Arrowverse continuity, since a label is not a continuity); Teen Titans Go! and its films; Harley Quinn and its special. Not applied to the DC Universe Animated Original Movies line, whose films carry that line's own label instead (D-88), and Merry Little Batman and Bat-Fam (marked "better source needed"). Starfire!, My Adventures with Green Lantern and DC Super Powers are not in the dataset yet.
+- Label and studio audit (2026-12-01; script `scripts/migrations/2026-12-01-labels-studios-audit.ts`). Each value matches the current Wikipedia wikitext: the infobox studio/company/publisher line, or the label article's film list.
+  - New labels:
+    - DC Universe Animated Original Movies (54 films named in its article).
+    - Universal 1440 Entertainment (Curse of Chucky, Cult of Chucky).
+    - Dimension Extreme (Hellraiser: Revelations).
+    - Paramount Players (Paranormal Activity: Next of Kin).
+  - Studio filled in where it was "not stated" (36 titles), including Katherine Tegen Books, the HarperCollins imprint for the Divergent books.
+  - Left as "not stated": titles whose infobox names only a distributor (The Return of Swamp Thing, Adventures of Captain Marvel, Spy Smasher), and titles with several production companies that weren't resolved yet.
+  - Not used as labels: Adult Swim (a programming block) and Lucasfilm Games (a licensing credit).
