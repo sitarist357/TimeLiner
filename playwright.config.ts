@@ -2,6 +2,8 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: 'e2e',
+  // Split by test, not by file, so CI shards (--shard=i/n) stay even: one file holds the per-universe layout checks.
+  fullyParallel: true,
   timeout: 30_000,
   retries: process.env.CI ? 1 : 0,
   use: { baseURL: 'http://localhost:4199', trace: 'retain-on-failure' },
