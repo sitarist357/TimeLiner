@@ -35,6 +35,7 @@ export interface FilterState {
   lanes: boolean; // release view: lanes per universe
   ess: boolean; // alternate order: essentials only (hide the order's optional units)
   unit: string | null; // open detail drawer
+  full: boolean | null; // detail panel expanded to the full window (null: the viewer's saved preference)
 }
 
 /** Empty = every tier (user decision R-13: every title, incl. non-placeable and adjacent, is visible by default). */
@@ -44,7 +45,7 @@ export function defaultState(u: string, c: string | null): FilterState {
   return {
     u, c, view: 'spine', sort: 'in-universe', alt: null, quick: 'all', q: '',
     types: [], tiers: [...DEFAULT_TIERS], platforms: [], studios: [], groupings: [], status: [],
-    tags: [], people: [], xu: [], chars: [], conf: [], branches: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null,
+    tags: [], people: [], xu: [], chars: [], conf: [], branches: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null, full: null,
   };
 }
 
@@ -74,6 +75,7 @@ export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): stri
   if (s.lanes) p.set('lanes', '1');
   if (s.ess) p.set('ess', '1');
   if (s.unit) p.set('unit', s.unit);
+  if (s.unit && s.full !== null) p.set('full', s.full ? '1' : '0');
   return p.toString();
 }
 
@@ -111,6 +113,8 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
   s.lanes = p.get('lanes') === '1';
   s.ess = p.get('ess') === '1';
   s.unit = p.get('unit');
+  const full = p.get('full');
+  s.full = s.unit && (full === '1' || full === '0') ? full === '1' : null;
   // A story-order sort only exists in continuity views; elsewhere fall back to release order.
   if (!CONTINUITY_VIEWS.includes(s.view) && (s.sort === 'in-universe' || s.sort === 'alt')) { s.sort = 'release'; s.alt = null; }
   return s;

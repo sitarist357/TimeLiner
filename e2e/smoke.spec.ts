@@ -52,9 +52,52 @@ test.describe('TimeLiner smoke', () => {
   test('shared link opens the detail drawer', async ({ page }) => {
     await page.goto('/?u=marvel&c=mcu&unit=iron-man');
     const drawer = page.getByRole('dialog');
-    await expect(drawer.getByRole('heading', { name: 'Iron Man' })).toBeVisible();
+    await expect(drawer.getByRole('heading', { name: 'Iron Man', exact: true })).toBeVisible();
     await expect(drawer.getByText('Disputed')).toBeVisible();
     await expect(drawer.getByText(/Official Timeline/)).toBeVisible();
+  });
+
+  test('details expand to the full window and back; shortcuts work and are listed', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'phones have no keyboard shortcuts and the panel is already full width');
+    await page.goto('/?u=marvel&c=mcu&unit=iron-man');
+    const drawer = page.locator('[data-detail-panel]');
+    await expect(drawer.getByRole('heading', { name: 'Iron Man', exact: true })).toBeVisible();
+    const narrow = (await drawer.boundingBox())!.width;
+    await page.getByTestId('detail-expand').click();
+    await expect(page).toHaveURL(/full=1/);
+    await expect.poll(async () => (await drawer.boundingBox())!.width).toBeGreaterThan(narrow + 200);
+    await page.keyboard.press('f'); // back to the side panel
+    await expect(page).toHaveURL(/full=0/);
+    await page.keyboard.press('j'); // next entry
+    await expect(drawer.getByRole('heading', { name: 'Iron Man', exact: true })).toHaveCount(0);
+    await page.keyboard.press('k');
+    await expect(drawer.getByRole('heading', { name: 'Iron Man', exact: true })).toBeVisible();
+    await page.keyboard.press('d');
+    await expect(drawer.getByRole('button', { name: 'Watched' })).toHaveAttribute('aria-pressed', 'true');
+    await page.keyboard.press('Escape');
+    await expect(drawer).toHaveCount(0);
+    await expect(page).not.toHaveURL(/unit=|full=/);
+    await page.keyboard.press('n'); // what's next; the side panel was the last choice, so it opens as a side panel
+    await expect(drawer).toBeVisible();
+    await expect(drawer).not.toHaveAttribute('data-full', /.*/);
+    await page.keyboard.press('Escape');
+    await page.keyboard.press('2'); // second view: release order
+    await expect(page).toHaveURL(/view=release/);
+    await page.keyboard.press('/');
+    await expect(page.locator('#filter-box')).toBeFocused();
+    await page.keyboard.press('Escape');
+    await page.locator('body').click({ position: { x: 5, y: 300 } });
+    await page.keyboard.press('?');
+    const dlg = page.getByTestId('shortcuts-dialog');
+    await expect(dlg.getByRole('heading', { name: 'Keyboard shortcuts' })).toBeVisible();
+    const box = (await dlg.boundingBox())!;
+    const vp = page.viewportSize()!;
+    expect(Math.abs(box.x - vp.width * 0.1)).toBeLessThan(2);
+    expect(Math.abs(box.width - vp.width * 0.8)).toBeLessThan(2);
+    expect(Math.abs(box.height - vp.height * 0.8)).toBeLessThan(2);
+    await page.keyboard.press('Escape');
+    await page.getByTestId('shortcuts-button').click();
+    await expect(dlg).toBeVisible();
   });
 
   test('watched state persists across reloads and drives "what\'s next"', async ({ page }) => {

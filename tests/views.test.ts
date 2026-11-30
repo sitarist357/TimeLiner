@@ -28,6 +28,15 @@ describe('URL state', () => {
     const s = { ...defaultState('marvel', 'mcu'), tiers: [] };
     expect(fromQuery(toQuery(s), 'marvel', 'mcu').tiers).toEqual([]);
   });
+  it('keeps the full-window flag only while a detail panel is open', () => {
+    const open = { ...defaultState('marvel', 'mcu'), unit: 'iron-man', full: true };
+    expect(toQuery(open)).toContain('full=1');
+    expect(fromQuery(toQuery(open), 'marvel', 'mcu').full).toBe(true);
+    expect(fromQuery('u=marvel&unit=iron-man&full=0', 'marvel', 'mcu').full).toBe(false);
+    expect(fromQuery('u=marvel&unit=iron-man', 'marvel', 'mcu').full).toBeNull(); // the viewer's saved preference
+    expect(toQuery({ ...open, unit: null })).not.toContain('full');
+    expect(fromQuery('u=marvel&full=1', 'marvel', 'mcu').full).toBeNull();
+  });
   it('ignores unknown views', () => {
     expect(fromQuery('u=marvel&view=bogus', 'marvel', 'mcu').view).toBe('spine');
   });

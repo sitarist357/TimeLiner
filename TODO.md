@@ -156,5 +156,6 @@
 - [ ] More island maps of our own need a licence (ask the Library of Ohara, or find free ones)
 - [ ] Volumes + events for other manga (Naruto, Dragon Ball has no manga units yet)
 - [x] Wave 11 universes: all suggestions added (305 universes in total)
+- [x] Details panel: full-window mode and keyboard shortcuts with a shortcuts dialog (R-82)
 - [ ] Cast & crew (npm run credits) for the wave 10/11 universes
 - [ ] Volumes + events for more manga; arcs where fan wikis add ranges

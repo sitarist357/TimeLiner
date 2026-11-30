@@ -2,12 +2,14 @@ import { useEffect, useMemo } from 'react';
 import { useApp } from '@/app/context';
 import { formatRelease } from '@/domain/dates';
 import { connectionsFor, describeConnection, readingMinutes } from '@/domain/views';
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet';
+import { Sheet, SheetClose, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 import { Badge } from '@/components/ui/badge';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
-import { ChevronLeft, ChevronRight, ExternalLink, Check, SkipForward, Link2 } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ExternalLink, Check, SkipForward, Link2, Maximize2, Minimize2, X } from 'lucide-react';
+import { cn } from '@/lib/utils';
+import { isTyping } from '@/app/Shortcuts';
 import { ConfidenceBadge } from './Badges';
 import { RowMarker, markerMeaning } from './Marker';
 import { SpoilerText } from './SpoilerText';
@@ -98,21 +100,36 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 }
 
 export function DetailDrawer() {
-  const { rows, state, update, watched, label, ds, ordered } = useApp();
+  const { rows, state, update, watched, label, ds, ordered, detailFull, setDetailFull } = useApp();
   const row = state.unit ? rows.find((r) => r.key === state.unit) : undefined;
   const open = Boolean(row);
   const idx = row ? ordered.findIndex((r) => r.key === row.key) : -1;
   const prev = idx > 0 ? ordered[idx - 1] : undefined;
   const next = idx >= 0 && idx < ordered.length - 1 ? ordered[idx + 1] : undefined;
   const go = (key?: string) => { if (key) update({ unit: key }); };
+  // Full window or side panel: an explicit choice in the URL wins, else the viewer's saved preference.
+  const full = state.full ?? detailFull;
+  const setFull = (v: boolean) => { setDetailFull(v); update({ full: v }); };
+  const isWatched = row ? watched.set.has(row.key) : false;
 
-  // Alt+← / Alt+→ step through the current order while the panel is open
+  // Panel shortcuts (listed in the shortcuts dialog): Alt+←/→ or k/j step through the order, f expands,
+  // d marks done, Shift+D marks done and moves on.
   useEffect(() => {
-    if (!open) return;
+    if (!open || !row) return;
     const onKey = (e: KeyboardEvent) => {
-      if (!e.altKey) return;
-      if (e.key === 'ArrowLeft' && prev) { e.preventDefault(); go(prev.key); }
-      if (e.key === 'ArrowRight' && next) { e.preventDefault(); go(next.key); }
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey) return;
+      if (e.altKey) {
+        if (e.key === 'ArrowLeft' && prev) { e.preventDefault(); go(prev.key); }
+        if (e.key === 'ArrowRight' && next) { e.preventDefault(); go(next.key); }
+        return;
+      }
+      if (isTyping(e) || document.querySelector('[data-slot="dialog-content"]')) return;
+      const k = e.key;
+      if (k === 'j' && next) { e.preventDefault(); go(next.key); }
+      else if (k === 'k' && prev) { e.preventDefault(); go(prev.key); }
+      else if (k === 'f' || k === 'F') { if (window.matchMedia('(min-width: 640px)').matches) { e.preventDefault(); setFull(!full); } }
+      else if (k === 'd') { e.preventDefault(); watched.toggle(row.key); }
+      else if (k === 'D' && next) { e.preventDefault(); if (!isWatched) watched.toggle(row.key, true); go(next.key); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -123,7 +140,6 @@ export function DetailDrawer() {
   const lbl = row?.label ? ds.studios.find((s) => s.id === row.label) : undefined;
   const iu = row?.unit.in_universe;
   const siblings = row ? row.title.units.filter((u) => u.id !== row.key) : [];
-  const isWatched = row ? watched.set.has(row.key) : false;
   const verb = row ? doneVerb(row.type) : 'watched';
   const Verb = verb[0]!.toUpperCase() + verb.slice(1);
   const isPrint = row?.medium === 'print';
@@ -136,45 +152,64 @@ export function DetailDrawer() {
   };
 
   return (
-    <Sheet open={open} onOpenChange={(o) => { if (!o) update({ unit: null }); }}>
+    <Sheet open={open} onOpenChange={(o) => { if (!o) update({ unit: null, full: null }); }}>
       {/* Focus the panel itself on open, not the first button: focusing "Previous" popped its tooltip open unasked. */}
-      <SheetContent side="right" className="w-full gap-0 overflow-y-auto sm:max-w-xl"
+      <SheetContent side="right" showCloseButton={false} data-detail-panel data-full={full || undefined}
+        className={cn('gap-0 overflow-y-auto transition-[max-width] data-[side=right]:w-full', full ? 'text-sm data-[side=right]:sm:max-w-none' : 'data-[side=right]:sm:max-w-xl')}
         onOpenAutoFocus={(e) => { e.preventDefault(); (e.currentTarget as HTMLElement | null)?.focus?.(); }}>
         {row && iu && (
           <>
-            <SheetHeader className="border-b border-border">
-              <div className="flex items-center gap-1 pr-8 text-xs text-muted-foreground">
+            <SheetHeader className={cn('relative border-b border-border', full && 'sticky top-0 z-10 bg-popover')}>
+              <div className={cn('w-full space-y-1', full && 'mx-auto max-w-6xl')}>
+              {/* Expand / collapse, left of the close button (sm and up: phones already get the whole width). */}
+              <Tooltip>
+                <TooltipTrigger asChild>
+                  <Button variant="ghost" size="icon-sm" className="absolute top-3 right-11 max-sm:hidden" onClick={() => setFull(!full)}
+                    aria-label={full ? 'Back to side panel' : 'Expand to full window'} aria-pressed={full} aria-keyshortcuts="F" data-testid="detail-expand">
+                    {full ? <Minimize2 aria-hidden /> : <Maximize2 aria-hidden />}
+                  </Button>
+                </TooltipTrigger>
+                <TooltipContent>{full ? 'Back to side panel (F)' : 'Expand to full window (F)'}</TooltipContent>
+              </Tooltip>
+              {/* Close lives in the header so it stays in reach when the full-window header is pinned. */}
+              <SheetClose asChild>
+                <Button variant="ghost" size="icon-sm" className="absolute top-3 right-3" aria-keyshortcuts="Escape"><X aria-hidden /><span className="sr-only">Close</span></Button>
+              </SheetClose>
+              <div className="flex items-center gap-1 pr-16 text-xs text-muted-foreground">
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Button variant="ghost" size="icon" disabled={!prev} onClick={() => go(prev?.key)} aria-label={prev ? `Previous: ${prev.name}` : 'No previous entry'} aria-keyshortcuts="Alt+ArrowLeft"><ChevronLeft className="size-4" /></Button>
+                    <Button variant="ghost" size="icon" disabled={!prev} onClick={() => go(prev?.key)} aria-label={prev ? `Previous: ${prev.name}` : 'No previous entry'} aria-keyshortcuts="Alt+ArrowLeft K"><ChevronLeft className="size-4" /></Button>
                   </TooltipTrigger>
-                  <TooltipContent>{prev ? `Previous: ${prev.name} (Alt+←)` : 'Start of this order'}</TooltipContent>
+                  <TooltipContent>{prev ? `Previous: ${prev.name} (Alt+← or K)` : 'Start of this order'}</TooltipContent>
                 </Tooltip>
                 <span className="tabular-nums">{idx >= 0 ? `${idx + 1} of ${ordered.length} in this view` : 'Not in the current filtered view'}</span>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Button variant="ghost" size="icon" disabled={!next} onClick={() => go(next?.key)} aria-label={next ? `Next: ${next.name}` : 'No next entry'} aria-keyshortcuts="Alt+ArrowRight"><ChevronRight className="size-4" /></Button>
+                    <Button variant="ghost" size="icon" disabled={!next} onClick={() => go(next?.key)} aria-label={next ? `Next: ${next.name}` : 'No next entry'} aria-keyshortcuts="Alt+ArrowRight J"><ChevronRight className="size-4" /></Button>
                   </TooltipTrigger>
-                  <TooltipContent>{next ? `Next: ${next.name} (Alt+→)` : 'End of this order'}</TooltipContent>
+                  <TooltipContent>{next ? `Next: ${next.name} (Alt+→ or J)` : 'End of this order'}</TooltipContent>
                 </Tooltip>
               </div>
-              <SheetTitle className="font-heading text-xl" style={{ color: 'var(--u-primary)' }}>{row.name}</SheetTitle>
+              <SheetTitle className={cn('font-heading', full ? 'text-2xl' : 'text-xl')} style={{ color: 'var(--u-primary)' }}>{row.name}</SheetTitle>
               <SheetDescription className="flex flex-wrap items-center gap-2">
                 <RowMarker row={row} /> <span>{markerMeaning(row)}</span>
                 <span aria-hidden>·</span> <span>{row.continuity.name}</span>
               </SheetDescription>
               <div className="flex flex-wrap gap-2 pt-2">
-                <Button variant={isWatched ? 'secondary' : 'default'} onClick={() => watched.toggle(row.key)} aria-pressed={isWatched}>
+                <Button variant={isWatched ? 'secondary' : 'default'} onClick={() => watched.toggle(row.key)} aria-pressed={isWatched} aria-keyshortcuts="D">
                   <Check className="size-4" aria-hidden />{isWatched ? Verb : `Mark as ${verb}`}
                 </Button>
                 {next && !isWatched && (
-                  <Button variant="outline" onClick={() => { watched.toggle(row.key, true); go(next.key); }}>
+                  <Button variant="outline" onClick={() => { watched.toggle(row.key, true); go(next.key); }} aria-keyshortcuts="Shift+D">
                     <SkipForward className="size-4" aria-hidden />{Verb}, go to next
                   </Button>
                 )}
               </div>
+              </div>
             </SheetHeader>
-            <div className="px-4 pb-8 pt-3">
+            {/* Full window: two columns on wide screens (facts left, longer reading right), lines kept readable. */}
+            <div className={cn('px-4 pb-8 pt-3', full && 'mx-auto grid w-full max-w-6xl gap-x-12 lg:grid-cols-2')}>
+              <div className="min-w-0">
               <dl>
                 <Field k="In-universe">
                   <div className="flex flex-wrap items-center gap-2">
@@ -202,34 +237,6 @@ export function DetailDrawer() {
               </dl>
               <PlatformReleases releases={row.unit.platform_releases ?? []} cite={cite} />
               <Viewership unit={row.unit} unitKey={row.key} cite={cite} />
-              <Segments row={row} cite={cite} />
-              {row.unit.chapters?.length ? (
-                <Section title={`Chapters (${row.unit.chapters.length})`}>
-                  <ol className="space-y-0.5 text-sm">
-                    {row.unit.chapters.map((c) => (
-                      <li key={c.n} className="flex gap-2"><span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{c.n}</span><span>{c.title}</span></li>
-                    ))}
-                  </ol>
-                </Section>
-              ) : null}
-
-              {row.title.constituents.length > 0 && (
-                <Section title={`Episodes in this crossover (${row.title.constituents.length})`}>
-                  <ol className="list-decimal space-y-1 pl-5 text-sm">
-                    {row.title.constituents.map((ref) => {
-                      const [uid, ep] = ref.split('#e');
-                      const part = rows.find((r) => r.key === uid);
-                      return (
-                        <li key={ref}>
-                          {part ? <button type="button" className="underline" onClick={() => go(part.key)}>{part.name}</button> : uid}
-                          {ep && <span className="text-muted-foreground">, episode {ep}</span>}
-                        </li>
-                      );
-                    })}
-                  </ol>
-                </Section>
-              )}
-
               {conns.length > 0 && (
                 <Section title={`Connections (${conns.length})`}>
                   <ul className="space-y-1.5 text-sm">
@@ -280,6 +287,36 @@ export function DetailDrawer() {
                 </Section>
               )}
 
+              </div>
+              <div className={cn('min-w-0', full && 'lg:[&>section:first-child>[data-slot=separator]]:hidden')}>
+              <Segments row={row} cite={cite} />
+              {row.unit.chapters?.length ? (
+                <Section title={`Chapters (${row.unit.chapters.length})`}>
+                  <ol className="space-y-0.5 text-sm">
+                    {row.unit.chapters.map((c) => (
+                      <li key={c.n} className="flex gap-2"><span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{c.n}</span><span>{c.title}</span></li>
+                    ))}
+                  </ol>
+                </Section>
+              ) : null}
+
+              {row.title.constituents.length > 0 && (
+                <Section title={`Episodes in this crossover (${row.title.constituents.length})`}>
+                  <ol className="list-decimal space-y-1 pl-5 text-sm">
+                    {row.title.constituents.map((ref) => {
+                      const [uid, ep] = ref.split('#e');
+                      const part = rows.find((r) => r.key === uid);
+                      return (
+                        <li key={ref}>
+                          {part ? <button type="button" className="underline" onClick={() => go(part.key)}>{part.name}</button> : uid}
+                          {ep && <span className="text-muted-foreground">, episode {ep}</span>}
+                        </li>
+                      );
+                    })}
+                  </ol>
+                </Section>
+              )}
+
               {siblings.length > 0 && (
                 <Section title={`Other parts of ${row.titleName}`}>
                   <ul className="space-y-1 text-sm">
@@ -312,6 +349,7 @@ export function DetailDrawer() {
                   )}
                 </ol>
               </Section>
+              </div>
             </div>
           </>
         )}

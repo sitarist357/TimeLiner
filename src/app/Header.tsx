@@ -14,6 +14,7 @@ import { toast } from 'sonner';
 import { Search, ListChecks, EyeOff, Eye, Map as MapIcon } from 'lucide-react';
 import { RowMarker } from '@/components/Marker';
 import { Tip } from '@/components/Tip';
+import { ShortcutsButton } from './Shortcuts';
 
 /** Top bar: brand, universe + continuity pickers, filter-by-text, search palette, watched menu. */
 export function HeaderBar() {
@@ -38,6 +39,7 @@ export function HeaderBar() {
         <SearchPalette />
         <SpoilerToggle />
         <WatchedMenu />
+        <ShortcutsButton />
       </div>
     </div>
   );
@@ -48,7 +50,7 @@ function SpoilerToggle() {
   return (
     <Tooltip>
       <TooltipTrigger asChild>
-        <Button variant={spoilerSafe ? 'default' : 'outline'} size="icon" aria-pressed={spoilerSafe} aria-label="Spoiler-safe mode" onClick={() => setSpoilerSafe(!spoilerSafe)}>
+        <Button variant={spoilerSafe ? 'default' : 'outline'} size="icon" aria-pressed={spoilerSafe} aria-label="Spoiler-safe mode" aria-keyshortcuts="S" onClick={() => setSpoilerSafe(!spoilerSafe)}>
           {spoilerSafe ? <EyeOff className="size-4" aria-hidden /> : <Eye className="size-4" aria-hidden />}
         </Button>
       </TooltipTrigger>
@@ -67,7 +69,7 @@ function FilterBox() {
     <div className="relative min-w-0 flex-1 basis-28 sm:flex-none">
       <Search aria-hidden className="pointer-events-none absolute left-2 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
       <Input
-        type="search" value={text} placeholder="Filter titles…" aria-label="Filter by title, character or person"
+        id="filter-box" type="search" value={text} placeholder="Filter titles…" aria-label="Filter by title, character or person" aria-keyshortcuts="/"
         className="w-full pl-8 sm:w-52"
         onChange={(e) => { const v = e.target.value; setText(v); window.clearTimeout(t.current); t.current = window.setTimeout(() => update({ q: v }), 200); }}
       />

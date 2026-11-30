@@ -15,6 +15,7 @@ import { Legend } from './Legend';
 import { FilterPanel } from '@/components/FilterPanel';
 import { ActiveFilters, UniverseChips } from '@/components/ActiveFilters';
 import { DetailDrawer } from '@/components/DetailDrawer';
+import { Shortcuts } from './Shortcuts';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Toaster } from '@/components/ui/sonner';
 import { TooltipProvider } from '@/components/ui/tooltip';
@@ -132,7 +133,7 @@ export function App() {
   if (error) return <main className="p-8 text-destructive">Failed to load data: {error}</main>;
   if (!ds) return <main className="p-8 text-muted-foreground" aria-busy="true">Loading timeline…</main>;
 
-  const ctx: AppCtx = { ds, rows, state, update, watched, label, altOrder, alt, ordered, multiUniverse: new Set(filtered.map((r) => r.universe.id)).size > 1, spoilerSafe: prefs.spoilerSafe, setSpoilerSafe: (v) => setPrefs({ spoilerSafe: v }) };
+  const ctx: AppCtx = { ds, rows, state, update, watched, label, altOrder, alt, ordered, multiUniverse: new Set(filtered.map((r) => r.universe.id)).size > 1, spoilerSafe: prefs.spoilerSafe, setSpoilerSafe: (v) => setPrefs({ spoilerSafe: v }), detailFull: prefs.detailFull, setDetailFull: (v) => setPrefs({ detailFull: v }), next };
   const sortOptions: { id: SortId; label: string; alt?: string }[] = [
     ...(CONTINUITY_SCOPED.includes(state.view) ? [{ id: 'in-universe' as SortId, label: 'In-universe order' }] : []),
     ...(state.view === 'spine' ? (continuity?.alt_orders ?? []).map((a) => ({ id: 'alt' as SortId, label: a.label, alt: a.id })) : []),
@@ -216,6 +217,7 @@ export function App() {
         </Tabs>
         <Footer />
         <DetailDrawer />
+        <Shortcuts views={views} labels={VIEW_LABELS} changeView={changeView} />
         <Toaster position="bottom-center" />
       </TooltipProvider>
     </Ctx.Provider>

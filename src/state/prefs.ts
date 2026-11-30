@@ -2,8 +2,8 @@
 import { useCallback, useState } from 'react';
 
 const KEY = 'timeliner.prefs.v1';
-interface Prefs { spoilerSafe: boolean }
-const DEFAULTS: Prefs = { spoilerSafe: false };
+interface Prefs { spoilerSafe: boolean; detailFull: boolean }
+const DEFAULTS: Prefs = { spoilerSafe: false, detailFull: false };
 
 function load(): Prefs {
   try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) ?? '{}') }; } catch { return DEFAULTS; }

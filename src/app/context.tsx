@@ -29,6 +29,11 @@ export interface AppCtx {
   /** Spoiler-safe mode: hide notes for anything not yet marked done. */
   spoilerSafe: boolean;
   setSpoilerSafe: (v: boolean) => void;
+  /** The viewer's saved choice for the detail panel: full window or side panel. */
+  detailFull: boolean;
+  setDetailFull: (v: boolean) => void;
+  /** What's next in the current order (the "n" shortcut). */
+  next: Row | null;
 }
 
 export const Ctx = createContext<AppCtx | null>(null);
