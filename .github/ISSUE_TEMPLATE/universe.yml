@@ -1,0 +1,24 @@
+name: Request a franchise or universe
+description: A franchise, series or universe to add.
+labels: [universe-request]
+body:
+  - type: input
+    id: media
+    attributes:
+      label: What does it include?
+      description: Films, TV, books, games, anime, comics…
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where is its timeline documented?
+      description: Links to Wikipedia, a fan wiki or an official timeline, if you know one.
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else?
+  - type: textarea
+    id: context
+    attributes:
+      label: Where you were
+      description: Filled in by TimeLiner when you use its Feedback button. Nothing personal is included.
+      render: text

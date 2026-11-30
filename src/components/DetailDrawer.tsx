@@ -10,6 +10,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip
 import { ChevronLeft, ChevronRight, ExternalLink, Check, SkipForward, Link2, Maximize2, Minimize2, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { isTyping } from '@/app/Shortcuts';
+import { openFeedback } from './Feedback';
 import { ConfidenceBadge } from './Badges';
 import { RowMarker, markerMeaning } from './Marker';
 import { SpoilerText } from './SpoilerText';
@@ -348,6 +349,7 @@ export function DetailDrawer() {
                     <li><a className="underline" href={`https://www.wikidata.org/wiki/${row.title.external_ids.wikidata}`} target="_blank" rel="noreferrer noopener">Wikidata {row.title.external_ids.wikidata}</a></li>
                   )}
                 </ol>
+                <Button variant="link" className="h-auto p-0 text-xs" onClick={() => openFeedback({ kind: 'data', entryKey: row.key })} data-testid="report-entry">Report a problem with this entry</Button>
               </Section>
               </div>
             </div>

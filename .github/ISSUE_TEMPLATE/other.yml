@@ -1,0 +1,16 @@
+name: Something else
+description: Questions, praise, anything.
+labels: [feedback]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Your message
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Where you were
+      description: Filled in by TimeLiner when you use its Feedback button. Nothing personal is included.
+      render: text

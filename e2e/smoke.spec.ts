@@ -100,6 +100,38 @@ test.describe('TimeLiner smoke', () => {
     await expect(dlg).toBeVisible();
   });
 
+  test('feedback: from an entry, pre-filled data report opens a GitHub issue form', async ({ page }) => {
+    await page.goto('/?u=marvel&c=mcu&unit=iron-man');
+    const drawer = page.locator('[data-detail-panel]');
+    await drawer.getByTestId('report-entry').click();
+    const dlg = page.getByTestId('feedback-dialog');
+    await expect(dlg.getByRole('radio', { name: /Report a data problem/ })).toHaveAttribute('aria-checked', 'true');
+    await expect(dlg.getByText(/the entry “Iron Man”/)).toBeVisible();
+    const gh = dlg.getByTestId('feedback-github');
+    await expect(gh).toHaveAttribute('aria-disabled', 'true'); // "What is wrong?" is required
+    await dlg.getByLabel('What is wrong?').fill('The year looks off');
+    await expect(gh).toHaveAttribute('href', /issues\/new\?template=data\.yml/);
+    const href = decodeURIComponent((await gh.getAttribute('href'))!.replace(/\+/g, ' '));
+    expect(href).toContain('problem=The year looks off');
+    expect(href).toContain('Entry: Iron Man');
+    await page.keyboard.press('Escape');
+    await expect(dlg).toHaveCount(0);
+    await expect(drawer).toBeVisible(); // closing feedback returns to the entry
+  });
+
+  test('feedback: header button opens the dialog with every kind', async ({ page }) => {
+    test.setTimeout(120_000); // axe on a full universe page
+    await page.goto('/?u=marvel&c=mcu');
+    await page.getByTestId('feedback-button').click();
+    const dlg = page.getByTestId('feedback-dialog');
+    await expect(dlg.getByRole('radio')).toHaveCount(5);
+    await dlg.getByRole('radio', { name: /Request a franchise/ }).click();
+    await expect(dlg.getByLabel('Franchise or universe')).toBeVisible();
+    await expect(dlg.getByTestId('feedback-github')).not.toHaveAttribute('aria-disabled', 'true'); // nothing required
+    const a11y = await new AxeBuilder({ page }).include('[data-testid="feedback-dialog"]').withTags(['wcag2a', 'wcag2aa']).analyze();
+    expect(a11y.violations.map((v) => v.id)).toEqual([]);
+  });
+
   test('watched state persists across reloads and drives "what\'s next"', async ({ page }) => {
     await page.goto('/?u=marvel&c=mcu');
     await expect(page.getByTestId('next-up')).toHaveText(/Eyes of Wakanda — Ep\. 1/);

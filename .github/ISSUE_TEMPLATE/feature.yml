@@ -1,0 +1,16 @@
+name: Suggest a feature
+description: Something TimeLiner could do, or do better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: What would you like, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Where you were
+      description: Filled in by TimeLiner when you use its Feedback button. Nothing personal is included.
+      render: text

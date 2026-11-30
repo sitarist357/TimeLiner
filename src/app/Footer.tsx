@@ -1,4 +1,5 @@
 import { useApp } from './context';
+import { openFeedback } from '@/components/Feedback';
 
 export function Footer() {
   const { ds } = useApp();
@@ -23,7 +24,10 @@ export function Footer() {
           <strong className="text-foreground">TimeLiner is an unofficial fan project</strong> and is not affiliated with, endorsed by, or sponsored by Marvel, Disney, DC, or Warner Bros. Discovery.
           All titles and characters are trademarks of their respective owners. No posters, logos or other artwork are used.
         </p>
-        <p><a className="underline" href={repo}>Source code on GitHub</a></p>
+        <p>
+          <a className="underline" href={repo}>Source code on GitHub</a>{' · '}
+          <button type="button" className="underline" onClick={() => openFeedback()}>Send feedback or suggest a franchise</button>
+        </p>
       </div>
     </footer>
   );

@@ -15,6 +15,7 @@ import { Search, ListChecks, EyeOff, Eye, Map as MapIcon } from 'lucide-react';
 import { RowMarker } from '@/components/Marker';
 import { Tip } from '@/components/Tip';
 import { ShortcutsButton } from './Shortcuts';
+import { FeedbackButton } from '@/components/Feedback';
 
 /** Top bar: brand, universe + continuity pickers, filter-by-text, search palette, watched menu. */
 export function HeaderBar() {
@@ -39,6 +40,7 @@ export function HeaderBar() {
         <SearchPalette />
         <SpoilerToggle />
         <WatchedMenu />
+        <FeedbackButton />
         <ShortcutsButton />
       </div>
     </div>

@@ -1,0 +1,25 @@
+name: Report a data problem
+description: A wrong date, order, title or missing entry.
+labels: [data]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it be?
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: Needed for any date or order change. Every date on TimeLiner comes from a cited source.
+  - type: textarea
+    id: context
+    attributes:
+      label: Where you were
+      description: Filled in by TimeLiner when you use its Feedback button. Nothing personal is included.
+      render: text

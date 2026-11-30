@@ -16,6 +16,7 @@ import { FilterPanel } from '@/components/FilterPanel';
 import { ActiveFilters, UniverseChips } from '@/components/ActiveFilters';
 import { DetailDrawer } from '@/components/DetailDrawer';
 import { Shortcuts } from './Shortcuts';
+import { FeedbackDialog } from '@/components/Feedback';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Toaster } from '@/components/ui/sonner';
 import { TooltipProvider } from '@/components/ui/tooltip';
@@ -217,6 +218,7 @@ export function App() {
         </Tabs>
         <Footer />
         <DetailDrawer />
+        <FeedbackDialog />
         <Shortcuts views={views} labels={VIEW_LABELS} changeView={changeView} />
         <Toaster position="bottom-center" />
       </TooltipProvider>
