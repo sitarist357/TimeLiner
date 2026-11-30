@@ -11,6 +11,8 @@ export default defineConfig({
   webServer: { command: 'npx vite build && npx vite preview --port 4199 --strictPort', port: 4199, reuseExistingServer: false, timeout: 300_000 },
   projects: [
     { name: 'desktop', use: { ...devices['Desktop Chrome'] } },
-    { name: 'mobile', use: { ...devices['Pixel 7'] } },
+    // The layout checks set their own viewport sizes (phone included), so they run once, under desktop. Not even
+    // creating them here keeps CI shards even: skipped tests count toward a shard's share but take no time.
+    { name: 'mobile', use: { ...devices['Pixel 7'] }, testIgnore: /layout\.spec\.ts/ },
   ],
 });

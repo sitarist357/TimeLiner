@@ -71,7 +71,6 @@ for (const vp of VIEWPORTS) {
     for (const u of UNIVERSES.filter((x, i) => i < 3 || vp.name === 'phone' || vp.name === 'ultrawide')) {
       test(`${u}: every view fits, nothing clipped, nothing leaked`, async ({ page }) => {
         test.setTimeout(180_000);
-        test.skip(test.info().project.name !== 'desktop', 'viewport set explicitly; run once');
         const problems: string[] = [];
         // the Maps view exists only for universes with data/<universe>/maps.json
         for (const v of existsSync(`data/${u}/maps.json`) ? [...VIEWS, 'maps'] : VIEWS) {
