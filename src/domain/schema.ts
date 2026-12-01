@@ -53,7 +53,9 @@ export const Calendar = z.discriminatedUnion('kind', [
     /** Plain-language explanation shown in the Key (e.g. how the epoch and year 0 work, and the source). */
     note: z.string().default(''),
   }),
-  z.object({ kind: z.literal('ordered-only') }),
+  /** No in-universe calendar. Optional: `headings` names a grouping scheme whose values head the story-order timeline
+   *  (e.g. comics eras), and `note` explains how time works there (e.g. a sliding timescale), shown above the timeline. */
+  z.object({ kind: z.literal('ordered-only'), headings: slug.optional(), note: z.string().optional() }),
   /** Successive ages (e.g. Tolkien's First/Second/Third/Fourth Age). Years are stored as one running count
    *  (age 1 year 1 = 1) so they sort; they are always shown as "<age label> <year in that age>". */
   z.object({

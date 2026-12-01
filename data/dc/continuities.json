@@ -3918,7 +3918,9 @@
     "order": 98,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "headings": "comics-era",
+      "note": "DC comics have no in-universe calendar: a sliding timescale applies, so events can only be dated as some years before the current present (DC Database). Story order therefore follows publication, headed by DC's eras, which follow its line-wide reboots. The few fixed intervals: after Infinite Crisis the line skipped one year (One Year Later), and the weekly series 52 tells that missing year; the New 52 began \"five years\" after its heroes first appeared (Justice League #1, 2011); Rebirth (2016) revealed that ten years had been taken from the timeline."
     },
     "branches": [
       {
@@ -3939,7 +3941,12 @@
     "alt_orders": [],
     "description": "The main DC Universe line across its reboots (Golden Age to All In; see the Comics era filter): line-wide events and the flagship series, in publication order (comics run on a sliding timescale).",
     "source_urls": [
-      "https://en.wikipedia.org/wiki/DC_Universe"
+      "https://en.wikipedia.org/wiki/DC_Universe",
+      "https://dc.fandom.com/wiki/New_Earth",
+      "https://dc.fandom.com/wiki/Prime_Earth",
+      "https://dc.fandom.com/wiki/Infinite_Crisis",
+      "https://dc.fandom.com/wiki/Justice_League_Vol_2_1",
+      "https://en.wikipedia.org/wiki/Floating_timeline"
     ],
     "notes": ""
   },
@@ -3951,7 +3958,8 @@
     "order": 99,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
     },
     "branches": [
       {
@@ -3982,7 +3990,8 @@
     "order": 100,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
     },
     "branches": [
       {
@@ -4013,7 +4022,8 @@
     "order": 101,
     "kind": "standalone-collection",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "note": "Separate stories, each standing alone, listed in publication order."
     },
     "branches": [
       {

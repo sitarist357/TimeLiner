@@ -29,6 +29,27 @@ describe('Godzilla & Kong', () => {
   });
 });
 
+describe('Comics timelines (sliding timescale)', () => {
+  it('Marvel 616 comics are headed by publication age, not one flat block', () => {
+    const labels = spine(scoped('marvel', 'marvel-616-comics'), 'in-universe').sections.map((s) => s.label);
+    expect(labels).toEqual(['Golden Age', 'Silver Age', 'Bronze Age', 'Modern Age'].filter((l) => labels.includes(l)));
+    expect(labels).toContain('Modern Age');
+    expect(labels.length).toBeGreaterThan(1);
+  });
+  it('DC main-line comics are headed by era, in era order', () => {
+    const labels = spine(scoped('dc', 'dc-comics-main'), 'in-universe').sections.map((s) => s.label);
+    expect(labels).toContain('New 52');
+    expect(labels.indexOf('Post-Crisis')).toBeLessThan(labels.indexOf('New 52'));
+    expect(labels).not.toContain('Other');
+  });
+  it('comics show sourced Marvel Time years where a chronology gives them, never a calendar date', () => {
+    const cw = rows.find((r) => r.key === 'civil-war-event')!;
+    expect(cw.unit.in_universe.label).toBe('Marvel Time, Years 23–24');
+    expect(cw.unit.in_universe.start).toBeNull();
+    expect(cw.unit.in_universe.confidence).toBe('inferred');
+  });
+});
+
 describe('A Song of Ice and Fire (books pilot)', () => {
   it('formats the AC/BC calendar', () => {
     const cal = ds.continuities.find((c) => c.id === 'asoiaf-books')!.calendar;

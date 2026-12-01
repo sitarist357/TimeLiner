@@ -97,6 +97,11 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
     }
     // order_index unique per continuity
     const idx = new Map<number, string>();
+    if (c.calendar.kind === 'ordered-only' && c.calendar.headings) {
+      const scheme = c.calendar.headings;
+      if (!universes.get(c.universe)?.grouping_schemes.some((s) => s.id === scheme)) err('calendar-headings', c.id, `headings scheme "${scheme}" not in universe ${c.universe}`);
+      else if (!c.grouping_schemes.includes(scheme)) warn('calendar-headings', c.id, `headings scheme "${scheme}" not listed in the continuity's grouping_schemes`);
+    }
     for (const x of allUnits.filter((x) => x.t.continuity === c.id)) {
       const oi = x.u.in_universe.order_index;
       if (idx.has(oi)) err('dup-order-index', x.u.id, `order_index ${oi} also used by ${idx.get(oi)}`);

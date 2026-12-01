@@ -50,6 +50,15 @@ export function onSpine(r: Row): boolean {
   return r.continuity.calendar.kind === 'ordered-only' || r.unit.in_universe.relative_to !== null;
 }
 
+/** Heading for an entry of an ordered-only continuity whose calendar names a grouping scheme for headings (e.g. comics
+ *  eras): that scheme's value label, or null when the continuity has none (the entry's own label is used then). */
+export function orderedHeading(r: Row): string | null {
+  const cal = r.continuity.calendar;
+  if (cal.kind !== 'ordered-only' || !cal.headings) return null;
+  const v = r.unit.groupings[cal.headings];
+  return r.universe.grouping_schemes.find((s) => s.id === cal.headings)?.values.find((x) => x.id === v)?.label ?? 'Other';
+}
+
 export function spine(rows: Row[], sort: SortId, opts: { altOrder?: string[]; watched?: Set<string>; alt?: AltSpineOpts } = {}): SpineResult {
   if (sort === 'alt' && opts.altOrder) return altSpine(rows, opts.altOrder, opts.alt);
   const placed = rows.filter(onSpine);
@@ -60,7 +69,7 @@ export function spine(rows: Row[], sort: SortId, opts: { altOrder?: string[]; wa
       // Undated entries (ordered-only continuities, relative placements) are headed by their own in-universe
       // label ("Season 1", "Autumn between X and Y") so every timeline has markers, not one unnamed block.
       const own = r.unit.in_universe.label.replace(/\s*\(.*\)$/, '').trim();
-      const label = r.placed ? own : own || (r.continuity.calendar.kind === 'ordered-only' ? '' : 'No year given');
+      const label = r.placed ? own : orderedHeading(r) ?? (own || (r.continuity.calendar.kind === 'ordered-only' ? '' : 'No year given'));
       const last = sections.at(-1);
       if (last && last.label === label) last.rows.push(r);
       else sections.push({ id: `s${sections.length}`, label, startY: r.unit.in_universe.start?.y ?? null, rows: [r] });

@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "fetched": "2026-12-01/02",
+    "method": "MediaWiki parse API (Wikipedia /w/api.php, marvel.fandom.com, dc.fandom.com), plus direct reads of chronologyproject.com and tombrevoort.substack.com. User-Agent 'TimeLiner-audit/0.1 (static timeline project)', 1.5 s spacing. Quotes are verbatim from the fetched wikitext/HTML (wiki markup stripped). Nothing in the repo was edited.",
+    "caveat": "Every source here is a fan wiki, a fan chronology or an editor's informal remark. None is an official dated chronology, so everything is 'inferred' at best (project rule: fandom = inferred). The Marvel Chronology Project calendar years are the chronologists' own estimate, and they themselves say the numbering is rough."
+  },
+  "rules": [
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "Marvel Database: the sliding timescale compresses everything since Fantastic Four #1 into a window of about 15 years in 2025. The FF origin always happened about 15 years before the present. The window is a fixed number that Marvel re-sets from time to time, not a ratio that grows each year.",
+      "quote": "As of 2025, the sliding timescale corresponds to roughly 15 years. ... This means that, at any given time that is the present, the space flight that gave birth to the Fantastic Four always happened about 15 years ago. In 2025, the space flight happened about 2010.",
+      "url": "https://marvel.fandom.com/wiki/Glossary:Sliding_Timescale",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "Tom Brevoort (Marvel editor), January 2025: no formula exists; FF origin is treated as about 15 years ago and everything since is compressed into that.",
+      "quote": "We have a general guideline in that we approach the passage of time in the Marvel Universe based on the earliest sliding event, Glenn, which is the birth of the Fantastic Four. At the moment, and for the past decade or two, we've operated under the broad belief that this event happened around 15 years ago, and so everything that's happened since continually gets compressed into that time period ... But there isn't a formula for it, nor can there be, as the starting point is continually shifting",
+      "url": "https://tombrevoort.substack.com/p/145-superman-is-my-religion",
+      "confidence": "stated"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "Official Handbook of the Marvel Universe A to Z (2008) set the window at roughly 13 years; the sliding-timescale idea was first officially referenced in OHOTMU Alternate Universes 2005; John Byrne said in the 1980s Marvel used a period of seven years.",
+      "quote": "In 2008, Official Handbook of the Marvel Universe A to Z Vol 1 2 set the period as roughly 13 years. ... John Byrne revealed in ... Comics Interview #25 that Marvel had set a period of seven years between Fantastic Four Vol 1 1 and the new stories being released at the then-present day.",
+      "url": "https://marvel.fandom.com/wiki/Glossary:Sliding_Timescale",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "Marvel Database 'Modern Age' / 'Age of Heroes' / 'Heroic Age' glossary: the Modern Age starts at Fantastic Four #1 and runs to the present; window of 13 years per OHOTMU A-Z 2008 (so 2008 -> about 1995). Real-world historical dates (e.g. 9/11 in 2001) do not slide; S.H.I.E.L.D.'s formation is an exception left behind.",
+      "quote": "All events from that issue onwards and into the present are compressed in a window of time of roughly 13 years, per 2008's Official Handbook of the Marvel Universe A to Z Vol 1 2. ... In 2008, that would be around 1995.",
+      "url": "https://marvel.fandom.com/wiki/Glossary:Modern_Age",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "Wikipedia 'Floating timeline' (alias 'sliding timescale'): Marvel events drift to stay about 15 years before the floating present.",
+      "quote": "In the Marvel Universe, certain events drift through time to remain about 15 years before the \"floating present\".",
+      "url": "https://en.wikipedia.org/wiki/Floating_timeline",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "Marvel Chronology Project calendar numbers Marvel Time as 'Year N' counted from Fantastic Four #1 = Year 1. It is a rough estimate that omits real years on purpose. Its Year 24 is Dec 2007, so it conflicts with the 13-year official window: it is a count of Marvel-time years the chronologists infer from in-story clues (seasons, 'a year ago' lines), not a published rule.",
+      "quote": "The calendar omits references to specific years intentionally. For the sake of having some kind of number to keep track of things across years, let's refer to the year of Maximum Security as Year 20, the year of the Kang War as Year 21, etc. These numbers reflect a rough estimate of how much time has passed since FF 1 (Year 1).",
+      "url": "https://www.chronologyproject.com/calendar.php",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "The MCP author says the calendar is one contributor's unofficial effort (Jan 2008 edition).",
+      "quote": "Russ has been gracious enough to post this calendar, but it's not really \"official\" - at least not yet. This is one contributor's effort at opening a dialog that will help us establish recent MCP listings.",
+      "url": "https://www.chronologyproject.com/calendar.php",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "dc-comics-main",
+      "statement": "DC Database (New Earth page) states a sliding timescale applies to DC: major-character events can only be dated as 'N years before the current date'. It says Zero Hour gave some dates that One Year Later and 52 later pushed back.",
+      "quote": "Note also that a sliding timescale applies to DC Comics, so that events involving their major characters can only be determined as having happened a certain number of years before whatever the current date is. For example, Zero Hour described some event dates, which were later pushed back with One Year Later and 52.",
+      "url": "https://dc.fandom.com/wiki/New_Earth",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "dc-comics-main",
+      "statement": "Post-Zero Hour DC timeline: DC Database embeds the Zero Hour timeline graphics (file names 'Zero Hour Timeline New Heroic Age.png', caption 'Zero Hour Minus 10', and 'Zero Hour Timeline.jpg'). The Zero Hour #0 foldout timeline places the heroic age about 10 years before the then-present. I only saw the image captions and file names, not the foldout itself or its 'Year 1..10' labels, so those labels are UNVERIFIED.",
+      "quote": "{{Image|Zero Hour Timeline New Heroic Age.png|right|250px|Zero Hour Minus 10}}",
+      "url": "https://dc.fandom.com/wiki/New_Earth",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "dc-comics-main",
+      "statement": "New 52 (Prime Earth) reboot: Justice League (vol. 2) #1 opens with an in-story caption placing the first Batman/Darkseid-parademon scene 'five years ago'. DC Database's Zero Year page records the same estimate for Batman's career at the start of the New 52.",
+      "quote": "Five years ago: Batman is pursuing one of Darkseid's Parademons across the rooftops of Gotham City ...",
+      "url": "https://dc.fandom.com/wiki/Justice_League_Vol_2_1",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "dc-comics-main",
+      "statement": "Zero Year note (DC Database): by Batman vol. 2 #1 Batman has been active about five years. After Rebirth, Year One was reinstated and Zero Year kept as co-existing.",
+      "quote": "By the time of Batman Vol 2 1, Batman would have been active for an estimated five years.",
+      "url": "https://dc.fandom.com/wiki/Zero_Year",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "dc-comics-main",
+      "statement": "Prime Earth (post-Flashpoint/Rebirth): Doctor Manhattan removed 10 years from the continuity, which is why everyone is 10 years younger than pre-Flashpoint. I found no Rebirth / Infinite Frontier statement of 'N years since heroes debuted' in the sources checked.",
+      "quote": "Doctor Manhattan had used the cosmic upheaval to remove 10 years from the continuity",
+      "url": "https://dc.fandom.com/wiki/Prime_Earth",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "dc-comics-main",
+      "statement": "Infinite Crisis / 52 / One Year Later: the DC universe skipped one year, and 52 covers the missing year. This is the only hard in-universe interval inside the Infinite Crisis era.",
+      "quote": "Its conclusion was followed by the crossover event One Year Later, which skipped ahead one full year in the timeline, while said missing year was explored in the crossover event 52.",
+      "url": "https://dc.fandom.com/wiki/Infinite_Crisis",
+      "confidence": "inferred"
+    },
+    {
+      "continuity": "marvel-616-comics",
+      "statement": "History of the Marvel Universe vol. 2 (Mark Waid, 2019, 6 issues) is an in-universe prose chronology, but the fandom entries for it hold only solicits and issue-level scope. #2 runs 'from the dawn of the 20th century to the first meeting of Mr. Fantastic and Doctor Doom', #3 'from the Fantastic Four to the Death of Phoenix', #5 includes Secret Invasion, #6 'the stories of today'. It gives an ordering by era, not years, and I could not read the text itself.",
+      "quote": "From the Fantastic Four to the Death of Phoenix, witness the awe and majesty of the beginnings of the Modern Marvel Universe!",
+      "url": "https://marvel.fandom.com/wiki/History_of_the_Marvel_Universe_Vol_2_3",
+      "confidence": "inferred"
+    }
+  ],
+  "chronologies": [
+    {
+      "name": "Marvel Chronology Project (MCP) character chronologies",
+      "url": "https://www.chronologyproject.com/",
+      "kind": "in-universe-year",
+      "coverage": "Per-character issue lists in in-universe order (A-Z character pages), Earth-616 plus 2099, MC2, Ultimate Universe, Marvel Zombies, Noir, Mangaverse, Punisher Max and more. Gives order only, with no year numbers on the character pages. Per-character, so merging into one event timeline would need a scrape of many pages.",
+      "licence_or_terms_note": "robots.txt only disallows /autocomplete/. Site says content is Marvel's IP 'used without permission'. FAQ: reposting a chronology is OK if the MCP is told, credited and linked ('Provide credit to the Marvel Chronology Project'). Treat as citation-only; do not bulk-copy."
+    },
+    {
+      "name": "MCP 'Marvel Calendar' (Paul Bourcier), Jan 2008 edition",
+      "url": "https://www.chronologyproject.com/calendar.php (half-year pages calendar1.php .. calendar9.php)",
+      "kind": "in-universe-year",
+      "coverage": "Day-by-day issue-segment placement for Marvel Year 20 (Jul) to Year 24 (Dec) only, i.e. comics published about 2000-2007 (Maximum Security to Secret Invasion). Year 1 = FF #1. Day entries have month/day, no real year. Unofficial, and stale after 2008.",
+      "licence_or_terms_note": "Same MCP terms as above: credit the MCP. Cite year headings and event names only."
+    },
+    {
+      "name": "History of the Marvel Universe vol. 2 (Mark Waid, 2019)",
+      "url": "https://marvel.fandom.com/wiki/History_of_the_Marvel_Universe_Vol_2_1",
+      "kind": "in-universe-year",
+      "coverage": "Official in-universe prose chronology (Big Bang to end of universe, with annotations). Fandom pages only hold solicit text, so no per-event years were obtainable here. Also introduced the Siancong War as the sliding-compatible war.",
+      "licence_or_terms_note": "Marvel Database text is CC BY-SA. The comic itself is copyrighted. Cite only the era scope."
+    },
+    {
+      "name": "Official Handbook of the Marvel Universe A to Z (2008) and Alternate Universes 2005",
+      "url": "https://marvel.fandom.com/wiki/Glossary:Sliding_Timescale",
+      "kind": "in-universe-year",
+      "coverage": "Sources of the '13 years' figure and the first official mention. Only reached through Marvel Database citations, not read directly.",
+      "licence_or_terms_note": "Copyrighted print comic. Cite via Marvel Database only."
+    },
+    {
+      "name": "Marvel Database 'Sliding Timescale' / 'Modern Age' glossary",
+      "url": "https://marvel.fandom.com/wiki/Glossary:Sliding_Timescale",
+      "kind": "in-universe-year",
+      "coverage": "Rules only (13 to 15 year window), no per-event placement.",
+      "licence_or_terms_note": "Fandom, CC BY-SA 3.0."
+    },
+    {
+      "name": "DC Database 'New Earth' history timeline",
+      "url": "https://dc.fandom.com/wiki/New_Earth",
+      "kind": "in-universe-year",
+      "coverage": "Single ordered narrative of the post-Crisis DCU from ancient history to Convergence. Modern part is an event sequence without numeric years: Crisis on Infinite Earths, Fallen heroes (Death of Superman, Knightfall, Zero Hour precursors), Zero Hour, Final Night, No Man's Land, Hypertime, Our Worlds at War, Identity Crisis, JLA/Avengers, Green Lantern: Rebirth, Infinite Crisis, 52, World War III, One Year Later, Countdown to Final Crisis, Sinestro Corps War, Trinity, Final Crisis, Battle for the Cowl, Blackest Night, Brightest Day, Flashpoint, Convergence. This is almost the same as publication order, and the page itself says dates are approximate and distorted by Zero Hour/Infinite Crisis/Hypertime.",
+      "licence_or_terms_note": "Fandom, CC BY-SA 3.0."
+    },
+    {
+      "name": "Zero Hour #0 foldout timeline (September 1994)",
+      "url": "https://dc.fandom.com/wiki/Zero_Hour:_Crisis_in_Time_Vol_1_0",
+      "kind": "in-universe-year",
+      "coverage": "Official printed timeline (images 'Zero Hour Timeline.jpg' and 'Zero Hour Timeline New Heroic Age.png', captioned 'Zero Hour Minus 10'). Not machine-readable. Not read by me. Pre-dates Infinite Crisis, so it is superseded by 52/One Year Later per DC Database.",
+      "licence_or_terms_note": "Copyrighted artwork. Cite only."
+    },
+    {
+      "name": "DC Database 'Major Events of the DC Universe'",
+      "url": "https://dc.fandom.com/wiki/Major_Events_of_the_DC_Universe",
+      "kind": "appearance",
+      "coverage": "Events grouped by publication year (2004 Identity Crisis ... 2011). Publication order only, so no in-universe info.",
+      "licence_or_terms_note": "Fandom, CC BY-SA 3.0."
+    },
+    {
+      "name": "Wikipedia 'Floating timeline'",
+      "url": "https://en.wikipedia.org/wiki/Floating_timeline",
+      "kind": "in-universe-year",
+      "coverage": "Concept and the 'about 15 years' Marvel remark only. No DC per-event data.",
+      "licence_or_terms_note": "CC BY-SA 4.0."
+    }
+  ],
+  "placements": [
+    { "universe": "marvel", "title_id": "maximum-security-event", "placement_label": "Marvel Time Year 20 (Jul-Dec)", "relative_year": 20, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 20: July-December [Highlight: Maximum Security]", "url": "https://www.chronologyproject.com/calendar1.php", "confidence": "inferred" },
+    { "universe": "marvel", "title_id": "kang-dynasty-event", "placement_label": "Marvel Time Year 21 (Jan-Jun)", "relative_year": 21, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 21: January-June [Highlight: Kang War]; ... the year of the Kang War as Year 21", "url": "https://www.chronologyproject.com/calendar2.php", "confidence": "inferred", "note": "'Kang War' is the MCP name for the Avengers vol. 3 #41-55 storyline, which this dataset calls Kang Dynasty. Calendar entries for AVENGERS v3 #41 start Sunday, February 24 of Year 21." },
+    { "universe": "marvel", "title_id": "avengers-disassembled-event", "placement_label": "Marvel Time Year 22 (Jul-Dec)", "relative_year": 22, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 22: July-December [Highlights: Reload, Disassembled]", "url": "https://www.chronologyproject.com/calendar5.php", "confidence": "inferred", "note": "Avengers #503 entries start Friday, August 29." },
+    { "universe": "marvel", "title_id": "secret-war-2004-event", "placement_label": "Marvel Time Year 23 (Jan-Jun), early May", "relative_year": 23, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 23: January-June [Highlights: Enemy of the State, Secret War, New Avengers, House of M]", "url": "https://www.chronologyproject.com/calendar6.php", "confidence": "inferred", "note": "SECRET WAR #1 (1-2) is placed Sunday, May 3. Some Secret War flashback segments sit in Year 22 (Apr-May), so only the main-line action is Year 23." },
+    { "universe": "marvel", "title_id": "house-of-m-event", "placement_label": "Marvel Time Year 23 (Jan-Jun), June 28-30", "relative_year": 23, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 23: January-June [Highlights: Enemy of the State, Secret War, New Avengers, House of M]", "url": "https://www.chronologyproject.com/calendar6.php", "confidence": "inferred", "note": "HOUSE OF M #1-8 entries run Jun 28-30." },
+    { "universe": "marvel", "title_id": "decimation-event", "placement_label": "Marvel Time Year 23 (Jun 29 - Jul 1), aftermath of House of M", "relative_year": 23, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "HOUSE OF M: THE DAY AFTER #1 (32-38) | The same day as SSO 5 (20-21) and before NX 22 (6-21), since the news of Dani's firing is spreading.", "url": "https://www.chronologyproject.com/calendar7.php", "confidence": "inferred", "note": "Weak. The calendar never names 'Decimation'. Only the House of M: The Day After lead-in is dated, so the Decimation tie-ins are not individually placed." },
+    { "universe": "marvel", "title_id": "planet-hulk-event", "placement_label": "Marvel Time Year 23 (Jul-Dec), from Sep 12", "relative_year": 23, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "INCREDIBLE HULK v3 #92 (1:2-1:3) | The same day as H3 91 (22:2-22:3). On the monitor, Reed tells the Hulk he's being exiled into space.", "url": "https://www.chronologyproject.com/calendar7.php", "confidence": "inferred", "note": "Day heading 'Saturday, September 12', Year 23 Jul-Dec page. Hulk #92-105 span Sep 12 into Year 24 per entries. Hulk v3 #100-105 entries appear on the Year 24 Jan-Jun page too, so the arc straddles Years 23-24." },
+    { "universe": "marvel", "title_id": "civil-war-event", "placement_label": "Marvel Time Year 23 (Nov 13) to Year 24 (Feb 15)", "relative_year": 23, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 23: July-December [Highlights: The Other, Civil War begins]; Year 24: January-June [Highlights: Civil War ends, Initiative, Silent War, World War Hulk, Atlantis destroyed]", "url": "https://www.chronologyproject.com/calendar.php", "confidence": "inferred", "note": "CIVIL WAR #1 is Friday, November 13 (Y23). CIVIL WAR #7 is Monday, February 15 (Y24)." },
+    { "universe": "marvel", "title_id": "death-of-captain-america-event", "placement_label": "Marvel Time Year 24 (Jan-Jun), March 18", "relative_year": 24, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "FALLEN SON: THE DEATH OF CAPTAIN AMERICA #1 (1-19) | One night. Bucky probably appears here after W:O 15 (21-22).", "url": "https://www.chronologyproject.com/calendar8.php", "confidence": "inferred", "note": "Day heading 'Friday, March 18', Year 24 Jan-Jun page." },
+    { "universe": "marvel", "title_id": "annihilation-event", "placement_label": "Marvel Time Year 24 (Jan-Jun), from Jan 23", "relative_year": 24, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "ANNIHILATION #2 | One day, six (Annihilation) days after ANN 1 (13-31) and \"212\" (Annihilation) days after A:P 1 (2-8).", "url": "https://www.chronologyproject.com/calendar8.php", "confidence": "inferred", "note": "Day heading 'Sunday, February 7'. Annihilation entries run Jan 23 - Mar 10 of Year 24. Annihilation Prologue is dated in the same Year (Annihilation days are counted in-story)." },
+    { "universe": "marvel", "title_id": "world-war-hulk-event", "placement_label": "Marvel Time Year 24 (Jan-Jun), Apr 29-May 3", "relative_year": 24, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "WORLD WAR HULK #1 (1-6:1) | The same day as H3 107 (6-7). The Hulk's stone ship approaches the moon and NORAD detects it.", "url": "https://www.chronologyproject.com/calendar8.php", "confidence": "inferred", "note": "Day heading 'Saturday, April 30'." },
+    { "universe": "marvel", "title_id": "messiah-complex-event", "placement_label": "Marvel Time Year 24 (Jul-Dec), from Aug 13", "relative_year": 24, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 24: July-December [Highlights: Messiah Complex, One More Day, Secret Invasion]", "url": "https://www.chronologyproject.com/calendar9.php", "confidence": "inferred", "note": "X-MEN: MESSIAH COMPLEX #1 is Saturday, August 13." },
+    { "universe": "marvel", "title_id": "secret-invasion-event", "placement_label": "Marvel Time Year 24 (Jul-Dec)", "relative_year": 24, "anchor": "Fantastic Four #1 = Year 1 (MCP convention)", "quote": "Year 24: July-December [Highlights: Messiah Complex, One More Day, Secret Invasion]", "url": "https://www.chronologyproject.com/calendar9.php", "confidence": "inferred", "note": "Edition is Jan 2008, so Secret Invasion placement is 'tentative and subject to change' (the page says Year 24 entries are tentative)." },
+    { "universe": "marvel", "title_id": "spider-man-2099-comic", "unit_id": "spider-man-2099-comic", "placement_label": "Year 2099 (explicit calendar year)", "relative_year": 2099, "anchor": "Gregorian year", "quote": "Marvel 2093 (the date being one hundred years from the year in which the titles launched) before finally being published as Marvel 2099", "url": "https://en.wikipedia.org/wiki/Marvel_2099", "confidence": "stated", "note": "The series name is the in-universe year. The dataset already notes 'Takes place in the year 2099' from Wikipedia. Marvel Database (Earth-928): 'Earth-616 circa 2099' alias." },
+    { "universe": "marvel", "title_id": "spider-girl-comic", "placement_label": "MC2 (Earth-982): Age of Heroes started about 15 years earlier than Earth-616, same present-day tech/society", "relative_year": -15, "anchor": "Earth-616 Age of Heroes start (FF #1)", "quote": "On Earth-982, the Age of Heroes (the boom of superhero activity generally marked by the first appearance of the Fantastic Four) happened about 15 years earlier than on Earth-616.", "url": "https://marvel.fandom.com/wiki/Earth-982", "confidence": "inferred", "note": "Relative to 616's heroic age, not an absolute date; the series is set in a future-ish present of that world." },
+    { "universe": "marvel", "title_id": "ultimate-invasion-event", "placement_label": "Ultimate Universe (Earth-6160): present is 2024; Maker's temporal barrier between 1963 and 2024", "relative_year": 2024, "anchor": "Gregorian year", "quote": "The Maker arrives, erects a temporal barrier between 1963 and 2024, and proceeds to alter history.", "url": "https://marvel.fandom.com/wiki/Earth-6160", "confidence": "inferred", "note": "Also: 'By 2023, the designated \"rogue state\" ... was the Eurasian Republic'. Earth-6160 appears to use literal calendar years, unlike a sliding timescale. Not verified against the issues." },
+    { "universe": "dc", "title_id": "52-event", "placement_label": "The missing year between Infinite Crisis and One Year Later", "relative_year": 1, "anchor": "Infinite Crisis (the year after its end)", "quote": "52 is a 52-issue weekly series chronicling the events that took place between Infinite Crisis and One Year Later.", "url": "https://dc.fandom.com/wiki/52_Vol_1", "confidence": "inferred" },
+    { "universe": "dc", "title_id": "infinite-crisis-event", "placement_label": "Immediately before the 'missing year' covered by 52", "relative_year": 0, "anchor": "Infinite Crisis", "quote": "One Year Later, which skipped ahead one full year in the timeline, while said missing year was explored in the crossover event 52.", "url": "https://dc.fandom.com/wiki/Infinite_Crisis", "confidence": "inferred" },
+    { "universe": "dc", "title_id": "batman-the-long-halloween-event", "placement_label": "A few months after Batman: Year One (early in Batman's career)", "relative_year": null, "anchor": "Batman: Year One (not in the dataset)", "quote": "Set early in Batman's career a few months after the events of Year One", "url": "https://dc.fandom.com/wiki/Batman:_The_Long_Halloween", "confidence": "inferred", "note": "Relative only. No Year One title in the dataset to anchor to, and the Long Halloween may be in a standalone-style continuity. Check which continuity it belongs to." },
+    { "universe": "dc", "title_id": "batman-zero-year-event", "placement_label": "About 5 years before the New 52 present (Batman about 5 years active by Batman vol. 2 #1)", "relative_year": -5, "anchor": "Batman (2011) #1 / New 52 start", "quote": "By the time of Batman Vol 2 1, Batman would have been active for an estimated five years.", "url": "https://dc.fandom.com/wiki/Zero_Year", "confidence": "inferred", "note": "Only the start of Batman's career is ~5 years before; Zero Year itself is the origin year (the beginning of that span)." },
+    { "universe": "dc", "title_id": "dc-one-million-event", "placement_label": "853rd Century (about 85,300 CE) plus present-day framing", "relative_year": null, "anchor": "853rd Century", "quote": "The event is set a million issues in the future - in the 853rd Century - where heroes and villains are as active as ever.", "url": "https://dc.fandom.com/wiki/DC_One_Million", "confidence": "inferred", "note": "The present-day issues are in the main DCU; the future setting is a branch. Do not put the event at 85,300 CE on the main line." }
+  ],
+  "other_continuities": [
+    { "continuity": "marvel-2099-comics", "finding": "Explicit year 2099 (launch title 'Marvel 2099', originally 'Marvel 2093' = 100 years after the 1992 launch). Marvel Database aliases Earth-928 as 'Earth-616 circa 2099' and describes it as a possible future of 616. All Marvel 2099 titles sit in 2099 with no finer per-issue dating found. Sources: https://en.wikipedia.org/wiki/Marvel_2099 and https://marvel.fandom.com/wiki/Earth-928", "confidence": "stated for the year 2099; no finer dating found" },
+    { "continuity": "mc2-comics", "finding": "Earth-982 (MC2/Spider-Girl): 'the Age of Heroes ... happened about 15 years earlier than on Earth-616' with technology and society in step with 616. No in-story year. Treat as 'about 15 years ahead of 616 in heroic-age terms' only. Source: https://marvel.fandom.com/wiki/Earth-982", "confidence": "inferred" },
+    { "continuity": "ultimate-marvel-1610", "finding": "Launched 2000. Earth-1610 histories say the imprint was designed to present modern origins ('adapted to reflect the differences between the present and past continuities'). No sliding-timescale statement or per-event year found. Ultimatum etc. only ordered by publication. Source: https://marvel.fandom.com/wiki/Earth-1610", "confidence": "nothing usable found" },
+    { "continuity": "ultimate-universe-6160", "finding": "Marvel Database says the Maker's temporal barrier runs 'between 1963 and 2024' and mentions 'By 2023' for the Eurasian Republic: Earth-6160 appears to use real calendar years (1963 = heroic age start, 2024 = present). Source: https://marvel.fandom.com/wiki/Earth-6160 . Ultimate Invasion/Endgame placed at 2024-2025 by publication, with no per-issue date.", "confidence": "inferred" },
+    { "continuity": "absolute-universe", "finding": "Wikipedia: 'an all-new continuity separate from the DC Universe' launched 2024 with Absolute Batman/Wonder Woman/Superman. No timeline, no in-universe chronology found. Source: https://en.wikipedia.org/wiki/Absolute_Universe", "confidence": "nothing usable found" },
+    { "continuity": "dc-earth-one", "finding": "Nothing found: no sliding timescale or chronology statement in the DC Database/Wikipedia pages I checked. The page lookups for 'Earth One' returned no match. Also no comic-type titles currently listed in that continuity in the dataset.", "confidence": "nothing usable found" },
+    { "continuity": "dc-comics-standalone", "finding": "Titles: All-Star Superman, The Sandman, Hellblazer. Not examined for in-universe years; standalone or Vertigo continuities have no shared timeline.", "confidence": "not researched" },
+    { "continuity": "marvel-comics-standalone", "finding": "Marvel Zombies, Marvel Noir, Mangaverse, Spider-Gwen, Punisher MAX. The MCP covers these as separate chronologies (Marvel Zombies, Marvel Noir, Mangaverse, Punisher Max pages) with order only. Not read.", "confidence": "not researched" }
+  ],
+  "gaps": {
+    "note": "Ids with no source giving an in-universe placement. All Marvel events before Marvel Time Year 20 and after Year 24, and every long-running series (series units span decades, so one year cannot apply).",
+    "marvel_events_no_placement_found": [
+      "contest-of-champions-1982-event", "secret-wars-1984-event", "secret-wars-ii-event", "mutant-massacre-event", "armor-wars-event", "fall-of-the-mutants-event", "evolutionary-war-event", "inferno-1988-event", "atlantis-attacks-event", "acts-of-vengeance-event", "thanos-quest-event", "x-tinction-agenda-event", "infinity-gauntlet-event", "muir-island-saga-event", "operation-galactic-storm-event", "infinity-war-event", "x-cutioners-song-event", "maximum-carnage-event", "fatal-attractions-event", "infinity-crusade-event", "clone-saga-event", "phalanx-covenant-event", "age-of-apocalypse-event", "heroes-reborn-1996-event", "operation-zero-tolerance-event", "apocalypse-the-twelve-event", "kang-dynasty-event (only via MCP, placed above)", "marvel-zombies-event", "annihilation-conquest-event", "dark-reign-event", "utopia-event", "war-of-kings-event", "messiah-war-event", "necrosha-event", "realm-of-kings-event", "fall-of-the-hulks-event", "siege-event", "second-coming-event", "shadowland-event", "heroic-age-event", "thanos-imperative-event", "chaos-war-event", "age-of-x-event", "fear-itself-event", "spider-island-event", "schism-event", "avengers-vs-x-men-event", "age-of-ultron-event", "infinity-2013-event", "inhumanity-event", "original-sin-event", "death-of-wolverine-event", "axis-event", "spider-verse-event", "secret-wars-2015-event", "avengers-standoff-event", "civil-war-ii-event", "death-of-x-event", "clone-conspiracy-event", "inhumans-vs-x-men-event", "secret-empire-event", "marvel-legacy-event", "infinity-countdown-event", "infinity-wars-event", "hunt-for-wolverine-event", "return-of-wolverine-event", "spider-geddon-event", "war-of-the-realms-event", "absolute-carnage-event", "house-of-x-powers-of-x-event", "dawn-of-x-event", "x-of-swords-event", "empyre-event", "reign-of-x-event", "king-in-black-event", "heroes-reborn-2021-event", "sinister-war-event", "devils-reign-event", "judgment-day-event", "sins-of-sinister-event", "fall-of-x-event", "gang-war-event", "blood-hunt-event", "one-world-under-doom-event", "age-of-revelation-event", "kree-skrull-war-event", "ultimate-galactus-trilogy-event", "ultimate-power-event", "ultimatum-event", "ultimate-comics-armor-wars-event", "ultimate-comics-doomsday-event", "ultimate-fallout-event", "cataclysm-ultimates-last-stand-event", "ultimate-end-event", "ultimate-endgame-event", "marvel-noir-comic", "marvel-mangaverse-comic"
+    ],
+    "marvel_series_no_placement": "All 616 series (amazing-spider-man, fantastic-four, avengers, uncanny-x-men, captain-america, iron-man, thor, incredible-hulk, daredevil, etc.), all Ultimate/6160/standalone series, and spider-man-2099-616-comic. Each unit spans many years of publication, so no single in-universe year applies. Only sub-runs from 2000-2007 could be placed through the MCP calendar issue by issue.",
+    "dc_events_no_placement_found": [
+      "crisis-on-infinite-earths-event", "legends-event", "millennium-event", "invasion-event", "armageddon-2001-event", "eclipso-the-darkness-within-event", "the-death-of-superman-event", "batman-knightfall-event", "bloodlines-event", "zero-hour-event", "underworld-unleashed-event", "the-final-night-event", "batman-contagion-event", "batman-legacy-event", "genesis-event", "batman-cataclysm-event", "day-of-judgment-event", "batman-no-mans-land-event", "superman-emperor-joker-event", "batman-officer-down-event", "our-worlds-at-war-event", "joker-last-laugh-event", "identity-crisis-event", "green-lantern-rebirth-event", "day-of-vengeance-event", "the-omac-project-event", "villains-united-event", "rann-thanagar-war-event", "seven-soldiers-event", "countdown-to-final-crisis-event", "amazons-attack-event", "sinestro-corps-war-event", "salvation-run-event", "final-crisis-event", "blackest-night-event", "justice-league-cry-for-justice-event", "batman-battle-for-the-cowl-event", "brightest-day-event", "batman-the-return-of-bruce-wayne-event", "justice-league-generation-lost-event", "war-of-the-green-lanterns-event", "flashpoint-event", "batman-night-of-the-owls-event", "batman-death-of-the-family-event", "throne-of-atlantis-event", "trinity-war-event", "wrath-of-the-first-lantern-event", "forever-evil-event", "batman-eternal-event", "superman-doomed-event", "batman-endgame-event", "convergence-event", "robin-war-event", "dc-rebirth-event", "the-button-event", "dark-nights-metal-event", "doomsday-clock-event", "heroes-in-crisis-event", "year-of-the-villain-event", "event-leviathan-event", "dark-nights-death-metal-event", "the-joker-war-event", "endless-winter-event", "future-state-event", "infinite-frontier-event", "shadow-war-event", "dark-crisis-on-infinite-earths-event", "lazarus-planet-event", "dawn-of-dc-event", "knight-terrors-event", "gotham-war-event", "titans-beast-world-event", "house-of-brainiac-event", "absolute-power-event", "dc-all-in-event", "we-are-yesterday-event", "the-starbreaker-supremacy-event", "tales-from-the-dark-multiverse-event", "batman-dark-victory-event", "all-star-superman-event"
+    ],
+    "dc_series_no_placement": "All DC series (action-comics, superman, batman, wonder-woman, the-flash, green-lantern, ... and the six Absolute titles, sandman, hellblazer). They span decades or are standalone. No Year-N style statement found."
+  },
+  "bottom_line": {
+    "marvel_616": "Supported model: 'Marvel Time Year N counted from FF #1' (MCP), but only for Years 20-24 (2000-2007 publications), 13 events. Beyond that the only supported statement is a rule, not a placement: FF origin is about 15 years before the present (13 per 2008 Handbook, 7 per Byrne in the 1980s). No source gives year numbers for older or newer events.",
+    "dc": "No official year grid found. The supported structure is ordered eras (Golden Age / Silver Age / Crisis / Zero Hour / Infinite Crisis -> 52 -> One Year Later / Flashpoint / New 52 / Rebirth) with a few relative intervals: Zero Hour 'Minus 10' heroic age, one-year skip at OYL, about five years of Batman at the New 52 start, 10 years removed at Flashpoint/Rebirth.",
+    "other": "Marvel 2099 is the explicit calendar year 2099. Earth-6160 appears to use real years 1963-2024. MC2 is ordinal ('about 15 years earlier'). 1610, Absolute and Earth One have nothing."
+  }
+}

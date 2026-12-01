@@ -57,7 +57,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
       )}
       {calendarless && (
         <p className="border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
-          {cont!.name} has no in-universe calendar in the sources, so entries are shown in story order only.
+          {cont!.calendar.kind === 'ordered-only' && cont!.calendar.note ? cont!.calendar.note : `${cont!.name} has no in-universe calendar in the sources, so entries are shown in story order only.`}
         </p>
       )}
       <ol className="relative ml-2 border-l-2 pl-6" style={{ borderColor: 'var(--u-secondary)' }} aria-label={`${cont?.name ?? 'Timeline'}: in-universe order`}>

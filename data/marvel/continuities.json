@@ -1340,7 +1340,9 @@
     "order": 20,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "headings": "comics-age",
+      "note": "Marvel comics have no in-universe calendar. They run on a sliding timescale: the Fantastic Four's origin always lies about 15 years before the present, and everything since is squeezed into that window (Marvel editor Tom Brevoort, 2025; the window was about 13 years in the 2008 Official Handbook and 7 years in the 1980s, per the Marvel Database). Story order therefore follows publication. Headings are the publication ages of American comics (Wikipedia: Golden Age 1938–1956, Silver Age 1956–1970, Bronze Age 1970–1985, Modern Age 1985 to now). Some 2000s events also show their year of \"Marvel Time\" from the fan-run Marvel Chronology Project, which counts the year of Fantastic Four #1 as Year 1."
     },
     "branches": [
       {
@@ -1355,11 +1357,21 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "comics-age"
+    ],
     "alt_orders": [],
     "description": "The main Marvel Comics line: line-wide events and the flagship series, in publication order (comics run on a sliding timescale).",
     "source_urls": [
-      "https://en.wikipedia.org/wiki/Earth-616"
+      "https://en.wikipedia.org/wiki/Earth-616",
+      "https://tombrevoort.substack.com/p/145-superman-is-my-religion",
+      "https://marvel.fandom.com/wiki/Glossary:Sliding_Timescale",
+      "https://en.wikipedia.org/wiki/Floating_timeline",
+      "https://www.chronologyproject.com/calendar.php",
+      "https://en.wikipedia.org/wiki/Golden_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Silver_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Bronze_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
     ],
     "notes": ""
   },
@@ -1371,7 +1383,9 @@
     "order": 21,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "headings": "comics-age",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication. Headings are the publication ages of American comics (Wikipedia: Golden Age 1938–1956, Silver Age 1956–1970, Bronze Age 1970–1985, Modern Age 1985 to now)."
     },
     "branches": [
       {
@@ -1386,11 +1400,17 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "comics-age"
+    ],
     "alt_orders": [],
     "description": "The Ultimate Marvel imprint's universe, 2000–2015.",
     "source_urls": [
-      "https://en.wikipedia.org/wiki/Ultimate_Marvel"
+      "https://en.wikipedia.org/wiki/Ultimate_Marvel",
+      "https://en.wikipedia.org/wiki/Golden_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Silver_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Bronze_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
     ],
     "notes": ""
   },
@@ -1402,7 +1422,9 @@
     "order": 22,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "headings": "comics-age",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication. Headings are the publication ages of American comics (Wikipedia: Golden Age 1938–1956, Silver Age 1956–1970, Bronze Age 1970–1985, Modern Age 1985 to now)."
     },
     "branches": [
       {
@@ -1417,11 +1439,17 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "comics-age"
+    ],
     "alt_orders": [],
     "description": "The Ultimate Universe line begun in 2023, separate from Earth-1610.",
     "source_urls": [
-      "https://en.wikipedia.org/wiki/Ultimate_Universe_(2023)"
+      "https://en.wikipedia.org/wiki/Ultimate_Universe_(2023)",
+      "https://en.wikipedia.org/wiki/Golden_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Silver_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Bronze_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
     ],
     "notes": ""
   },
@@ -1433,7 +1461,8 @@
     "order": 23,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "note": "The Marvel 2099 line is set in the future year 2099 (Wikipedia: first planned as \"Marvel 2093\", one hundred years after the titles launched, then published as Marvel 2099). No finer in-universe dates are given, so entries follow publication order."
     },
     "branches": [
       {
@@ -1464,7 +1493,9 @@
     "order": 24,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "headings": "comics-age",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication. On Earth-982 the age of heroes began about 15 years earlier than on Earth-616, with the same present day (Marvel Database). Headings are the publication ages of American comics (Wikipedia: Golden Age 1938–1956, Silver Age 1956–1970, Bronze Age 1970–1985, Modern Age 1985 to now)."
     },
     "branches": [
       {
@@ -1479,11 +1510,18 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "comics-age"
+    ],
     "alt_orders": [],
     "description": "The MC2 imprint (Spider-Girl and others).",
     "source_urls": [
-      "https://en.wikipedia.org/wiki/MC2_(comics)"
+      "https://en.wikipedia.org/wiki/MC2_(comics)",
+      "https://marvel.fandom.com/wiki/Earth-982",
+      "https://en.wikipedia.org/wiki/Golden_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Silver_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Bronze_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
     ],
     "notes": ""
   },
@@ -1495,7 +1533,9 @@
     "order": 25,
     "kind": "standalone-collection",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "headings": "comics-age",
+      "note": "Separate stories, each in its own reality, listed in publication order. Headings are the publication ages of American comics (Wikipedia: Golden Age 1938–1956, Silver Age 1956–1970, Bronze Age 1970–1985, Modern Age 1985 to now)."
     },
     "branches": [
       {
@@ -1510,11 +1550,17 @@
         "is_main": true
       }
     ],
-    "grouping_schemes": [],
+    "grouping_schemes": [
+      "comics-age"
+    ],
     "alt_orders": [],
     "description": "Comics outside the main Marvel continuities (Marvel Noir, Marvel Zombies, Mangaverse…). Each stands alone.",
     "source_urls": [
-      "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Comics)"
+      "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Comics)",
+      "https://en.wikipedia.org/wiki/Golden_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Silver_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Bronze_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
     ],
     "notes": ""
   }

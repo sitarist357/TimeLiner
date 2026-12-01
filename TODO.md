@@ -162,5 +162,8 @@
 - [ ] Cast & crew (npm run credits) for the wave 10/11 universes
 - [ ] Volumes + events for more manga; arcs where fan wikis add ranges
 - [x] R-85 Marvel and DC comics: 216 events and 93 flagship series (642 units), imprints as labels
+- [x] R-86 comics: own Comics category; story-order timelines headed by era with the sliding timescale explained; Marvel Chronology Project years for 13 events
+- [ ] Comics for comics-origin universes that have none: Star Wars (Marvel/Dark Horse, canon placed BBY/ABY), Hellboy, Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator, TMNT, The Boys, Invincible, The Walking Dead (one entry each now)
+- [ ] Marvel Time years beyond the MCP 2008 calendar (character chronologies on chronologyproject.com; History of the Marvel Universe 2019)
 - [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
 - [ ] Studios still not stated: about 50 titles (no Wikipedia article, no infobox value, or distributor only)

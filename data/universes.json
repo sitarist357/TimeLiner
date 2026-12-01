@@ -139,6 +139,37 @@
             "parent": null
           }
         ]
+      },
+      {
+        "id": "comics-age",
+        "label": "Comics age",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "golden-age",
+            "label": "Golden Age",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "silver-age",
+            "label": "Silver Age",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "bronze-age",
+            "label": "Bronze Age",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "modern-age",
+            "label": "Modern Age",
+            "order": 4,
+            "parent": null
+          }
+        ]
       }
     ],
     "data_dir": "marvel",

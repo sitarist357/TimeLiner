@@ -1029,10 +1029,24 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - Kingsman: The Secret Service (its list could not be read).
   - Titles with no Wikipedia article or no infobox value.
 
+## Comics timelines (2026-12-02, R-86)
+- Script `scripts/migrations/2026-12-02-comics-timeline.ts`; research in `data/sources/research/comics-chronology-2026-12-02.json`.
+- No in-universe calendar exists for Marvel or DC comics. The sources only give the sliding-timescale rule:
+  - Marvel: the Fantastic Four origin is about 15 years before the present (Tom Brevoort, 2025, "no formula"); 13 years in the 2008 Official Handbook A–Z and 7 years in the 1980s (Marvel Database, Glossary: Sliding Timescale).
+  - DC: a sliding timescale applies (DC Database, New Earth). Fixed intervals only: the one-year skip after Infinite Crisis (told in 52), New 52 "five years ago" (Justice League vol. 2 #1), Rebirth removing ten years (DC Database, Prime Earth).
+- So story order stays publication order, now headed by era (`calendar.headings` names the grouping scheme):
+  - Marvel: new "Comics age" grouping, Golden 1938–1956, Silver 1956–1970, Bronze 1970–1985, Modern 1985– (Wikipedia intros), assigned by the year a volume or event started. A volume spanning ages sits under the age it started in.
+  - DC main line: the existing "Comics era" grouping (reboot eras).
+  - Marvel 2099, Absolute, Earth One and the standalone collections get a note only. 2099 is not given year 2099 per entry, because some volumes are set in the present day.
+- In-universe placements (labels only, all `inferred`, quoted in the unit note):
+  - Marvel Chronology Project calendar (Jan 2008 edition, one contributor, unofficial; counts FF #1 as Year 1): Maximum Security (Year 20) through Secret Invasion (Year 24), 13 events. Its numbering does not match the official 13-year window; it is shown as the fan chronology it is. Only year headings and event names are cited (the site asks for credit when reposting).
+  - DC Database: Infinite Crisis (just before the missing year), 52 (the missing year), Batman: Zero Year (about five years before the New 52 present), The Long Halloween (early in Batman's career), DC One Million (853rd century).
+- Not used: Ultimate Universe 6160 "1963–2024" (unchecked, D-89); MC2 "about 15 years earlier" is in the continuity note only.
+
 ## Marvel and DC comics (2026-12-01, R-85)
 - Script `scripts/migrations/2026-12-01-comics.ts`; research in `data/sources/research/comics-{marvel,dc}-{events,flagship}.json`. Dates are from Wikipedia infobox or list-page lines (quoted in each unit's release note). The script rebuilds the comics continuities from those files each time it runs.
 - Order and dates:
-  - No in-universe years (sliding timescale). Story order is publication order, marked `inferred`.
+  - No in-universe years (sliding timescale). Story order is publication order, marked `inferred`. Era headings and fan-chronology years were added later (see "Comics timelines", R-86).
   - Event dates from story-arc infoboxes span the whole storyline, including tie-ins.
   - Some DC events are year-only, from Wikipedia's crossover table.
   - When the end is given only as the start's year (e.g. "2011" after "May 2011"), it is dropped.
