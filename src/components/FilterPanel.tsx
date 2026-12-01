@@ -80,7 +80,7 @@ export function FilterPanel({ scoped, sortOptions }: { scoped: Row[]; sortOption
     const tiers = count(scoped, (r) => r.tier);
     const types = count(scoped, (r) => r.type);
     const platforms = count(scoped, (r) => r.platform);
-    const studios = count(scoped, (r) => [r.studio, r.label]);
+    const studios = count(scoped, (r) => [r.studio, ...r.labels]);
     const groupVals = count(scoped, (r) => [...unitGroupValues(r.unit, r.universe.grouping_schemes)]);
     const status = count(scoped, (r) => r.unit.status);
     const conf = count(scoped, (r) => r.unit.in_universe.confidence);

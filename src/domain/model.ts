@@ -26,6 +26,8 @@ export interface Row {
   platform: string; // registry id (unit override or title)
   studio: string;
   label: string | null;
+  /** Every label: the main one first, then `also_labels`. */
+  labels: string[];
   /** "Title — Season 1" style display name (uses titleName). */
   name: string;
   /** Title as shown: years in square brackets, same-name titles disambiguated by [first release year]. */
@@ -112,6 +114,7 @@ export function buildRows(ds: Dataset): Row[] {
         platform: unit.platform_or_network ?? t.platform_or_network,
         studio: t.studio_brand,
         label: t.label,
+        labels: [...(t.label ? [t.label] : []), ...t.also_labels],
         name, titleName,
         animated: ANIMATED.includes(t.type),
         medium: mediumOf(t.type),

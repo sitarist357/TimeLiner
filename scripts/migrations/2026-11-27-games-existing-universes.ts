@@ -89,7 +89,7 @@ for (const universe of [...new Set(allGames.map((g) => g.universe))]) {
       status: status(g.release_date ?? null), groupings: Object.fromEntries(cont.grouping_schemes.map((s) => [s, s === 'origin' && g.kind === 'lego' ? 'lego' : null])),
       platform_or_network: null, source_keys: {}, source_urls: src, notes: '',
     };
-    titles.push({ id: g.id, title: g.title, sort_title: null, type: g.type === 'expansion' ? 'expansion' : 'video-game', universe, continuity: c.id, studio_brand: devId, label: null,
+    titles.push({ id: g.id, title: g.title, sort_title: null, type: g.type === 'expansion' ? 'expansion' : 'video-game', universe, continuity: c.id, studio_brand: devId, label: null, also_labels: [],
       platform_or_network: firstPlat, canon_tier: g.kind === 'lego' ? 'adjacent' : 'core', characters: [], franchises: [], status: unit.status,
       external_ids: { enwiki: g.wiki_article, wikidata: null, tmdb: null, imdb: null }, source_urls: src,
       notes: [`Developer: ${g.developer ?? 'not stated'}. Publisher: ${g.publisher ?? 'not stated'}.`, g.platforms?.length ? `Platforms: ${g.platforms.join(', ')}.` : '', g.canon_quote ? `Canon: "${String(g.canon_quote).slice(0, 200)}"` : '', g.notes ?? ''].filter(Boolean).join(' ').slice(0, 1200),

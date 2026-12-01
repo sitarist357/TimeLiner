@@ -138,7 +138,7 @@ export function DetailDrawer() {
 
   const conns = useMemo(() => (row ? connectionsFor(row.title.id, ds) : []), [row, ds]);
   const studio = row ? ds.studios.find((s) => s.id === row.studio) : undefined;
-  const lbl = row?.label ? ds.studios.find((s) => s.id === row.label) : undefined;
+  const lbls = (row?.labels ?? []).map((id) => ds.studios.find((s) => s.id === id)).filter((s) => s !== undefined);
   const iu = row?.unit.in_universe;
   const siblings = row ? row.title.units.filter((u) => u.id !== row.key) : [];
   const verb = row ? doneVerb(row.type) : 'watched';
@@ -227,7 +227,7 @@ export function DetailDrawer() {
                 <Field k={studio?.kind === 'publisher' || studio?.kind === 'imprint' ? 'Publisher' : 'Studio'}>
                   <span className="flex flex-col gap-0.5">
                     <span>{studio?.label ?? row.studio}</span>
-                    {lbl && <span className="text-xs text-muted-foreground">Label / banner: {lbl.label}</span>}
+                    {lbls.length > 0 && <span className="text-xs text-muted-foreground">{lbls.length > 1 ? 'Labels' : 'Label / banner'}: {lbls.map((l) => l.label).join(' · ')}</span>}
                   </span>
                 </Field>
                 <Field k="Continuity">{row.continuity.name} · {row.branch.label}</Field>

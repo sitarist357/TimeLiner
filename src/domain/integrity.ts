@@ -112,11 +112,13 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
     if (!c) { err('ref-continuity', where, `continuity "${t.continuity}" missing`); continue; }
     if (c.universe !== t.universe) err('continuity-universe-mismatch', where, `continuity ${c.id} belongs to ${c.universe}`);
     if (!studios.has(t.studio_brand)) err('ref-studio', where, `studio "${t.studio_brand}" not in registry`);
-    if (t.label) {
-      const l = studios.get(t.label);
-      if (!l) err('ref-label', where, `label "${t.label}" not in registry`);
-      else if (l.kind !== 'label') warn('label-kind', where, `label "${t.label}" is a ${l.kind}`);
+    for (const id of [...(t.label ? [t.label] : []), ...t.also_labels]) {
+      const l = studios.get(id);
+      if (!l) err('ref-label', where, `label "${id}" not in registry`);
+      else if (l.kind !== 'label') warn('label-kind', where, `label "${id}" is a ${l.kind}`);
     }
+    if (t.label && t.also_labels.includes(t.label)) err('label-duplicate', where, `label "${t.label}" repeated in also_labels`);
+    if (!t.label && t.also_labels.length) err('label-main-missing', where, 'also_labels without a main label');
     if (!platforms.has(t.platform_or_network)) err('ref-platform', where, `platform "${t.platform_or_network}" not in registry`);
     const tags = new Map((ds.tags[t.universe] ?? []).map((x) => [x.id, x]));
     for (const ch of t.characters) { const g = tags.get(ch); if (!g) err('ref-character', where, `character "${ch}" unknown`); else if (g.kind !== 'character') err('tag-kind', where, `"${ch}" is a ${g.kind}, not a character`); }

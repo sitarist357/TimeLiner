@@ -89,7 +89,7 @@ const unit = (id: string, label: string, date: string | null, end: string | null
   platform_or_network: null, source_keys: {}, source_urls: src, notes: '', ...extra,
 });
 const title = (id: string, name: string, type: Title['type'], continuity: string, studio: string, platform: string, enwiki: string | null, src: string[], units: Unit[], notes: string, links: Title['links'] = []): Title => ({
-  id, title: name, sort_title: null, type, universe: 'dc', continuity, studio_brand: studio, label: null, platform_or_network: platform,
+  id, title: name, sort_title: null, type, universe: 'dc', continuity, studio_brand: studio, label: null, also_labels: [], platform_or_network: platform,
   canon_tier: 'core', characters: [], franchises: [], status: units.some((u) => u.status === 'released') ? 'released' : 'upcoming',
   external_ids: { enwiki, wikidata: null, tmdb: null, imdb: null }, source_urls: src, notes, units, links, constituents: [], credits: [],
 });

@@ -933,7 +933,7 @@ for (const i of ITEMS) {
   const src = [`https://en.wikipedia.org/w/index.php?oldid=${i.revid}`, W(i.wiki)];
   const t: Title = {
     id: i.id, title: i.title, sort_title: /^(The|A|An)\s/.test(i.title) ? i.title.replace(/^(The|A|An)\s+/, '') : null,
-    type: i.type as Title['type'], universe: 'marvel', continuity: 'marvel-specials', studio_brand: i.studio, label: null,
+    type: i.type as Title['type'], universe: 'marvel', continuity: 'marvel-specials', studio_brand: i.studio, label: null, also_labels: [],
     platform_or_network: i.platform, canon_tier: 'core', characters: [], franchises: [], status: 'released',
     external_ids: { enwiki: i.wiki, wikidata: null, tmdb: null, imdb: null }, source_urls: src,
     notes: `Studio: ${i.studioText ?? 'not stated'}. First release: ${i.platformText}.${i.short ? ' A short.' : ''}`,

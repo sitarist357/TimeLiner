@@ -190,7 +190,7 @@ for (const t of MARVEL_SEED) {
   const title: Title = {
     id: t.id, title: t.title, sort_title: t.title.replace(/^(The|A|An)\s+/i, '') !== t.title ? t.title.replace(/^(The|A|An)\s+/i, '') : null,
     type: t.type, universe: 'marvel', continuity: t.continuity,
-    studio_brand: t.studio, label: t.label ?? null, platform_or_network: t.platform, canon_tier: t.tier,
+    studio_brand: t.studio, label: t.label ?? null, also_labels: [], platform_or_network: t.platform, canon_tier: t.tier,
     characters: (t.chars ?? []).filter((c) => MARVEL_TAGS.some((x) => x.id === c && x.kind === 'character')),
     franchises: (t.teams ?? []),
     status: units.some((u) => u.status === 'released') ? 'released' : first.status,

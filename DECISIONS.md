@@ -8,7 +8,6 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | # | Question | Default being used |
 |---|---|---|
-| D-88 | Wikipedia also lists the whole "DC Universe Animated Original Movies" line (2007–) under DC Elseworlds, without naming films. A title has one label: should those 54 films carry DC Elseworlds instead of their own line's label? | No: they carry the "DC Universe Animated Original Movies" label (the line's own article lists each film). Merry Little Batman and Bat-Fam (marked "better source needed") stay unlabelled. |
 
 ## Resolved
 
@@ -97,3 +96,4 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-81 | data | integrity | Data files must contain every field the schema defaults (production reads the JSON without the schema); verify fails on a missing one. Ids are unique across all universes. |
 | R-82 | UI | details | The details panel can expand to the full window (button, or F), with two columns on wide screens; the choice is in the link (`full=1`/`full=0`) and remembered in this browser. Keyboard shortcuts (? lists them in a dialog with a 10% margin on each side; header button hidden on phones). Shortcuts never fire while typing. |
 | R-83 | UI | feedback | Visitors send feedback from a dialog (header button, footer, and "Report a problem with this entry" in every details panel), in five kinds: feature, franchise/universe request, data problem, bug, other. Two ways out: a pre-filled public GitHub issue form (`.github/ISSUE_TEMPLATE/`, labelled), and, once a Formspree form id is set in `src/domain/feedback.ts` (`FORM_ID`), a no-account Send with an optional email that never goes to GitHub. Formspree rather than Tally because it takes a plain POST, so the form stays native to the app. **Open:** create the Formspree form and supply its id; until then only the GitHub path shows. |
+| R-84 | data | D-88 | Titles carry every label they are released under (`also_labels` after the main `label`). The DC Universe Animated Original Movies are also DC Elseworlds, as are Merry Little Batman and Bat-Fam (the DCU article lists them; its "better source needed" tag is overridden by you). The Punisher: One Last Kill is both a Marvel Television title and a Special Presentation. Filters and the details panel use all labels; lanes group by the main one. |

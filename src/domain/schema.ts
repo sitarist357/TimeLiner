@@ -268,7 +268,8 @@ export const Title = z.object({
   universe: slug,
   continuity: slug,
   studio_brand: slug, // registry: studios
-  label: slug.nullable().default(null), // registry: studios (kind=label), e.g. Marvel Spotlight
+  label: slug.nullable().default(null), // registry: studios (kind=label), e.g. Marvel Spotlight. The main label (lanes group by it).
+  also_labels: z.array(slug).default([]), // further labels the title is released under, e.g. DC Universe Animated Original Movies + DC Elseworlds
   platform_or_network: slug, // registry: platforms (original release)
   canon_tier: CanonTier,
   characters: z.array(slug).default([]),

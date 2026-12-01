@@ -151,7 +151,7 @@ export function applyFilters(rows: Row[], s: FilterState, o: FilterOptions): Row
     if (s.types.length && !s.types.includes(r.type)) return false;
     if (s.tiers.length && !s.tiers.includes(r.tier)) return false;
     if (s.platforms.length && !s.platforms.includes(r.platform)) return false;
-    if (s.studios.length && !s.studios.includes(r.studio) && !(r.label && s.studios.includes(r.label))) return false;
+    if (s.studios.length && !s.studios.includes(r.studio) && !r.labels.some((l) => s.studios.includes(l))) return false;
     if (s.groupings.length) { const g = unitGroupValues(r.unit, r.universe.grouping_schemes); if (!s.groupings.some((v) => g.has(v))) return false; }
     if (s.status.length && !s.status.includes(r.unit.status)) return false;
     if (s.tags.length && !s.tags.some((t) => r.title.characters.includes(t) || r.title.franchises.includes(t))) return false;

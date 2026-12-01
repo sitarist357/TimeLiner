@@ -110,7 +110,7 @@ for (const universe of [...new Set(items.map((t) => t.universe))]) {
       };
     });
     const links: Title['links'] = (cp.links ?? []).flatMap((l: any) => (l.to ?? []).map((to: string) => ({ to, kind: l.kind, note: '' }))).filter((l: any) => titles.some((x) => x.id === l.to) || true);
-    titles.push({ id: t.id, title: t.title, sort_title: null, type: TYPE(t.type), universe, continuity: cid, studio_brand: studioOf(t.studio_or_producer), label: null,
+    titles.push({ id: t.id, title: t.title, sort_title: null, type: TYPE(t.type), universe, continuity: cid, studio_brand: studioOf(t.studio_or_producer), label: null, also_labels: [],
       platform_or_network: platformOf(t.platform_or_venue, t.type), canon_tier: /reference/.test(TYPE(t.type)) || t.id === 'demigods-of-olympus' ? 'adjacent' : 'core', characters: [], franchises: [],
       status: units.some((u) => u.status === 'released') ? 'released' : 'upcoming', external_ids: { enwiki: /^https?:/.test(t.wiki_article) ? null : t.wiki_article, wikidata: null, tmdb: null, imdb: null },
       source_urls: src, notes: [t.notes ?? '', t.platform_or_venue ? `Where: ${t.platform_or_venue}.` : ''].filter(Boolean).join(' ').slice(0, 1200), units, links, constituents: [], credits: [] });

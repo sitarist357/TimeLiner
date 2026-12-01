@@ -1593,7 +1593,7 @@ for (const r of RAW) {
   const src = [...OLD(r.revid), W(r.wiki_article)];
   const mkTitle = (id: string, title: string, type: Title['type'], units: Unit[], extra: Partial<Omit<Title, "credits">> = {}): Title => ({
     id, title, sort_title: /^(The|A|An)\s/.test(title) ? title.replace(/^(The|A|An)\s+/, '') : null, type, universe: 'dc', continuity: cid,
-    studio_brand: r.studio, label: null, platform_or_network: plat(r.platform, 'home-media'),
+    studio_brand: r.studio, label: null, also_labels: [], platform_or_network: plat(r.platform, 'home-media'),
     canon_tier: cid === 'dcau' ? 'adjacent' : 'core', characters: [], franchises: [], status: units.some((u) => u.status === 'released') ? 'released' : 'upcoming',
     external_ids: { enwiki: r.wiki_article, wikidata: null, tmdb: null, imdb: null }, source_urls: src,
     notes: [r.studio_detail ? `Studios: ${r.studio_detail}.` : '', r.continuity_quote ? `Continuity: ${r.continuity_quote}` : '', r.notes ?? ''].filter(Boolean).join(' '),

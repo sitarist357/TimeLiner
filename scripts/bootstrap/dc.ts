@@ -96,7 +96,7 @@ for (const st of DC_SEED) {
   }
   const title: Title = {
     id: st.id, title: st.title, sort_title: /^(The|A|An)\s/.test(st.title) ? st.title.replace(/^(The|A|An)\s+/, '') : null,
-    type: st.type, universe: 'dc', continuity: st.continuity, studio_brand: st.studio, label: st.label ?? null,
+    type: st.type, universe: 'dc', continuity: st.continuity, studio_brand: st.studio, label: st.label ?? null, also_labels: [],
     platform_or_network: st.platform, canon_tier: st.tier ?? 'core',
     characters: (st.chars ?? []), franchises: (st.teams ?? []),
     status: units.some((u) => u.status === 'released') ? 'released' : units[0]!.status,

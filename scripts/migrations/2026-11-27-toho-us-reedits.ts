@@ -135,7 +135,7 @@ ITEMS.forEach((i, idx) => {
   const src = [`https://en.wikipedia.org/w/index.php?oldid=${i.revid}`, W(i.wiki)];
   const t: Title = {
     id: i.id, title: i.title, sort_title: null, type: 're-edit', universe: 'godzilla-kong', continuity: 'toho-us-versions',
-    studio_brand: i.studio, label: null, platform_or_network: 'theatrical', canon_tier: 'adjacent',
+    studio_brand: i.studio, label: null, also_labels: [], platform_or_network: 'theatrical', canon_tier: 'adjacent',
     characters: orig.characters, franchises: orig.franchises, status: 'released',
     external_ids: { enwiki: i.wiki, wikidata: null, tmdb: null, imdb: null }, source_urls: src,
     notes: `Wikipedia: "${i.quote}" US distributor: ${i.distributor}.`,

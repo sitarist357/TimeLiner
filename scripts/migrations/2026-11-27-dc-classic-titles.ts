@@ -124,7 +124,7 @@ for (const t of RAW) {
   const link = LINKS[contOf(t).id] ?? LINKS[t.id];
   titles.push({
     id, title: t.title, sort_title: /^(The|A|An)\s/.test(t.title) ? t.title.replace(/^(The|A|An)\s+/, '') : null, type, universe: 'dc', continuity: cid,
-    studio_brand: studioOf(t), label: null, platform_or_network: platformOf(t.platform), canon_tier: /disputed/.test(t.continuity_confidence ?? '') ? 'adjacent' : 'core',
+    studio_brand: studioOf(t), label: null, also_labels: [], platform_or_network: platformOf(t.platform), canon_tier: /disputed/.test(t.continuity_confidence ?? '') ? 'adjacent' : 'core',
     characters: [], franchises: [], status: units.some((u) => u.status === 'released') ? 'released' : 'upcoming',
     external_ids: { enwiki: t.wiki_article, wikidata: null, tmdb: null, imdb: null }, source_urls: src,
     notes: [t.studio ? `Studios: ${t.studio}.` : '', t.distributor ? `Distributor: ${t.distributor}.` : '', t.notes ?? ''].filter(Boolean).join(' '),

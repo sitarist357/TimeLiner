@@ -116,7 +116,7 @@ for (const st of SEED) {
   for (const c of [...(st.chars ?? []), ...(st.teams ?? [])]) if (!cfg.TAGS.some((g) => g.id === c)) report.push(`WARN unknown tag ${c} on ${st.id}`);
   titles.push({
     id: st.id, title: st.title, sort_title: /^(The|A|An)\s/.test(st.title) ? st.title.replace(/^(The|A|An)\s+/, '') : null,
-    type: st.type, universe: id, continuity: st.continuity, studio_brand: st.studio, label: st.label ?? null,
+    type: st.type, universe: id, continuity: st.continuity, studio_brand: st.studio, label: st.label ?? null, also_labels: [],
     platform_or_network: st.platform, canon_tier: st.tier ?? 'core', characters: st.chars ?? [], franchises: st.teams ?? [],
     status: units.some((u) => u.status === 'released') ? 'released' : units[0]!.status,
     external_ids: { enwiki: st.wiki, wikidata: wd?.qid ?? null, tmdb: wd?.tmdb_movie ?? wd?.tmdb_tv ?? null, imdb: wd?.imdb ?? null },
