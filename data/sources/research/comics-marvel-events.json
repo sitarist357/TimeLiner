@@ -1,0 +1,3103 @@
+{
+ "_meta": {
+  "publisher": "marvel",
+  "part": "events",
+  "fetched": "2026-12-01",
+  "notes": "Dates are from Wikipedia infoboxes. Story-arc infobox fields startmo/startyr/endmo/endyr describe the whole storyline INCLUDING tie-ins, not just the core miniseries; issue counts are given only where the infobox/lead states them (else null). Where an infobox gives only a start, end is null. Events are crossover-event with one vol-1. Branding/relaunch initiatives (Dark Reign, Heroic Age, Marvel Legacy, Dawn/Reign/Fall of X) are included and flagged in notes. Alternate-universe stories published as 616 line events (Age of Apocalypse, Age of X) are filed under 616 and flagged. tie_in_titles and adapted_by left empty (not collected; Wikipedia article text was not mined for adaptation claims). Wikipedia was heavily rate-limited, so only article lead/infobox text was read.",
+  "skipped": [
+   "Onslaught: Wikipedia has no event article (the title is the character page; storyline dates not stated there)",
+   "Inferno (2021), X-Manhunt, Contest of Champions (2015), Thanos Wins, Korvac Saga, Squadron Supreme, Heroes for Hire, Kraven's Last Hunt, Avengers/Defenders War: no fetchable dated event article under the titles tried",
+   "Hellfire Gala: infobox is for an annual one-shot series (issues=12, endyr=2025), not an event; skipped",
+   "Dark Phoenix Saga, Days of Future Past, Marvel Comics Presents, Epic Illustrated, Marvel Knights 4, Dark Avengers, Avengers Forever, Ultimate Spider-Man, Ultimate Fantastic Four, Ultimate Wolverine vs. Hulk: series or arcs inside series, left to the flagship agent",
+   "DC vs. Marvel (Feb–May 1996, 4 issues, DC/Marvel joint): belongs to the DC agent or shared; not listed here",
+   "Monsters Unleashed (2017): fetched page was a combined article with 1973 series; skipped",
+   "Marvel Age (1983–1994) is a promo magazine, not an imprint; omitted from imprints (see Marvel Adventures)",
+   "Marvel Noir imprint: Wikipedia calls it an alternative continuity, not an imprint; listed as a title in standalone",
+   "Death of Spider-Man (Ultimate): only a list article fetched; Secret Wars 2027 film and Production of Avengers: Doomsday pages are not comics"
+  ]
+ },
+ "imprints": [
+  {
+   "id": "marvel-knights",
+   "name": "Marvel Knights",
+   "parent": "marvel-comics",
+   "from": 1998,
+   "to": 2013,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_Knights",
+   "quote": "\"The imprint originated in 1998 when Marvel outsourced four titles ... to Joe Quesada and Jimmy Palmiotti's company Event Comics\"; \"Marvel Knights became dormant after 2013.\" Contained Earth-616 material."
+  },
+  {
+   "id": "marvel-max",
+   "name": "MAX",
+   "parent": "marvel-comics",
+   "from": 2001,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/Max_(comics)",
+   "quote": "\"MAX Comics was an imprint of Marvel Comics ... launched in 2001\"; \"Since 2012, the new works under the MAX imprint have been limited to the Punisher series ... MAX [is now] a rating\"; latest MAX issue Oct 2024 cover date; infobox | founded = 2001."
+  },
+  {
+   "id": "icon",
+   "name": "Icon Comics",
+   "parent": "marvel-comics",
+   "from": 2004,
+   "to": 2017,
+   "source_url": "https://en.wikipedia.org/wiki/Icon_Comics",
+   "quote": "\"Icon Comics was launched in 2004 ...\"; infobox | defunct = 2017; \"Following the move of Brian Michael Bendis ... to DC Comics in 2017, the Icon imprint has been dormant\". Creator-owned titles."
+  },
+  {
+   "id": "epic",
+   "name": "Epic Comics",
+   "parent": "marvel-comics",
+   "from": 1982,
+   "to": 1996,
+   "source_url": "https://en.wikipedia.org/wiki/Epic_Comics",
+   "quote": "\"Epic Comics ... was an imprint of American publishing company Marvel Comics, active from 1982 to 1996.\" Name revived mid-2000s for a short pitch program."
+  },
+  {
+   "id": "ultimate-marvel",
+   "name": "Ultimate Marvel",
+   "parent": "marvel-comics",
+   "from": 2000,
+   "to": 2015,
+   "source_url": "https://en.wikipedia.org/wiki/Ultimate_Marvel",
+   "quote": "Infobox | startyr = 2000 | endyr = 2015; \"The imprint was launched in 2000 with the publication of the series Ultimate Spider-Man\". Earth-1610 line; later called Ultimate Comics."
+  },
+  {
+   "id": "marvel-adventures",
+   "name": "Marvel Adventures (formerly Marvel Age)",
+   "parent": "marvel-comics",
+   "from": 2003,
+   "to": 2012,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_Adventures",
+   "quote": "\"Marvel Adventures, formerly Marvel Age, was an imprint of Marvel Comics intended for younger audiences\"; \"established as the Marvel Age imprint in 2003\"; \"In April 2012 it was replaced by the all new All Ages line\". Distinct from the 1983–1994 Marvel Age promo magazine."
+  },
+  {
+   "id": "marvel-uk",
+   "name": "Marvel UK",
+   "parent": "marvel-comics",
+   "from": 1972,
+   "to": 1995,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_UK",
+   "quote": "\"Marvel UK was an imprint of Marvel Comics formed in 1972 ...\"; \"Panini Comics obtained the license to print Marvel material in 1995 and took over the UK office's remaining titles.\" End year is the Panini takeover, not an explicit dissolution date."
+  },
+  {
+   "id": "star-comics",
+   "name": "Star Comics",
+   "parent": "marvel-comics",
+   "from": 1984,
+   "to": 1988,
+   "source_url": "https://en.wikipedia.org/wiki/Star_Comics",
+   "quote": "\"Star Comics was an imprint of Marvel Comics that began in 1984 ... The last comic published under the imprint featured a May 1988 cover date\"."
+  },
+  {
+   "id": "amalgam",
+   "name": "Amalgam Comics",
+   "parent": "marvel-comics",
+   "from": 1996,
+   "to": 1997,
+   "source_url": "https://en.wikipedia.org/wiki/Amalgam_Comics",
+   "quote": "Joint DC/Marvel imprint: \"12 one-shots ... published in April 1996\"; \"A second set of 12 one-shots followed one year later in June 1997\". Shared with DC; the DC agent may list it too."
+  }
+ ],
+ "titles": [
+  {
+   "id": "contest-of-champions-1982-event",
+   "title": "Marvel Super Hero Contest of Champions",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Marvel Super Hero Contest of Champions",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Often called Contest of Champions.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1982",
+     "issues": null,
+     "issue_count": 3,
+     "start": "1982-06",
+     "end": "1982-08",
+     "status": "released",
+     "date_quote": "| date = June–August 1982 | issues = 3",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Super_Hero_Contest_of_Champions"
+    }
+   ]
+  },
+  {
+   "id": "secret-wars-1984-event",
+   "title": "Secret Wars",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Secret Wars",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Fantastic Four",
+    "X-Men",
+    "Spider-Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Published as Marvel Super Heroes Secret Wars.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1984–1985",
+     "issues": null,
+     "issue_count": 12,
+     "start": "1984-05",
+     "end": "1985-04",
+     "status": "released",
+     "date_quote": "| date = May 1984 – Apr. 1985 | issues = 12",
+     "source_url": "https://en.wikipedia.org/wiki/Secret_Wars"
+    }
+   ]
+  },
+  {
+   "id": "secret-wars-ii-event",
+   "title": "Secret Wars II",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Secret Wars II",
+   "imprint": null,
+   "characters": [
+    "Beyonder"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1985–1986",
+     "issues": null,
+     "issue_count": 9,
+     "start": "1985-07",
+     "end": "1986-03",
+     "status": "released",
+     "date_quote": "| date = July 1985 – March 1986 | issues = 9",
+     "source_url": "https://en.wikipedia.org/wiki/Secret_Wars_II"
+    }
+   ]
+  },
+  {
+   "id": "mutant-massacre-event",
+   "title": "Mutant Massacre",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Mutant Massacre",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "X-Factor"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1986",
+     "issues": null,
+     "issue_count": null,
+     "start": "1986-10",
+     "end": "1986-12",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 1986 | endmo = December | endyr = 1986",
+     "source_url": "https://en.wikipedia.org/wiki/Mutant_Massacre"
+    }
+   ]
+  },
+  {
+   "id": "armor-wars-event",
+   "title": "Armor Wars",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Armor Wars",
+   "imprint": null,
+   "characters": [
+    "Iron Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Storyline in Iron Man #225–232 per infobox.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1987–1988",
+     "issues": null,
+     "issue_count": null,
+     "start": "1987-12",
+     "end": "1988-07",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 1987 | endmo = July | endyr = 1988",
+     "source_url": "https://en.wikipedia.org/wiki/Armor_Wars"
+    }
+   ]
+  },
+  {
+   "id": "fall-of-the-mutants-event",
+   "title": "Fall of the Mutants",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Fall of the Mutants",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1988",
+     "issues": null,
+     "issue_count": null,
+     "start": "1988-01",
+     "end": "1988-03",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 1988 | endmo = March | endyr = 1988",
+     "source_url": "https://en.wikipedia.org/wiki/The_Fall_of_the_Mutants"
+    }
+   ]
+  },
+  {
+   "id": "evolutionary-war-event",
+   "title": "The Evolutionary War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Evolutionary War",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Annual crossover; Wikipedia gives year only (start 1988, no end).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1988",
+     "issues": null,
+     "issue_count": null,
+     "start": "1988",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo =  | startyr = 1988 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/The_Evolutionary_War"
+    }
+   ]
+  },
+  {
+   "id": "inferno-1988-event",
+   "title": "Inferno",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Inferno (Marvel Comics)",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Madelyne Pryor"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1988–1989",
+     "issues": null,
+     "issue_count": null,
+     "start": "1988-10",
+     "end": "1989-08",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 1988 | endmo = August | endyr = 1989",
+     "source_url": "https://en.wikipedia.org/wiki/Inferno_(Marvel_Comics)"
+    }
+   ]
+  },
+  {
+   "id": "atlantis-attacks-event",
+   "title": "Atlantis Attacks",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Atlantis Attacks",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Annual crossover; Wikipedia gives year only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1989",
+     "issues": null,
+     "issue_count": null,
+     "start": "1989",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo =  | startyr = 1989 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/Atlantis_Attacks"
+    }
+   ]
+  },
+  {
+   "id": "acts-of-vengeance-event",
+   "title": "Acts of Vengeance",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Acts of Vengeance",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1989–1990",
+     "issues": null,
+     "issue_count": null,
+     "start": "1989-12",
+     "end": "1990-02",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 1989 | endmo = February | endyr = 1990",
+     "source_url": "https://en.wikipedia.org/wiki/Acts_of_Vengeance"
+    }
+   ]
+  },
+  {
+   "id": "thanos-quest-event",
+   "title": "The Thanos Quest",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Thanos Quest",
+   "imprint": null,
+   "characters": [
+    "Thanos"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Prologue to the Infinity saga.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1990",
+     "issues": null,
+     "issue_count": 2,
+     "start": "1990-09",
+     "end": "1990-10",
+     "status": "released",
+     "date_quote": "| date = September–October 1990 | issues = 2",
+     "source_url": "https://en.wikipedia.org/wiki/The_Thanos_Quest"
+    }
+   ]
+  },
+  {
+   "id": "x-tinction-agenda-event",
+   "title": "X-Tinction Agenda",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Tinction Agenda",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "New Mutants",
+    "X-Factor"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1990–1991",
+     "issues": null,
+     "issue_count": null,
+     "start": "1990-11",
+     "end": "1991-01",
+     "status": "released",
+     "date_quote": "| startmo = November | startyr = 1990 | endmo = January | endyr = 1991",
+     "source_url": "https://en.wikipedia.org/wiki/X-Tinction_Agenda"
+    }
+   ]
+  },
+  {
+   "id": "infinity-gauntlet-event",
+   "title": "The Infinity Gauntlet",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Infinity Gauntlet",
+   "imprint": null,
+   "characters": [
+    "Thanos",
+    "Adam Warlock"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia article title: The Infinity Gauntlet.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1991",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1991-07",
+     "end": "1991-12",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 1991 | endmo = December | endyr = 1991 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/The_Infinity_Gauntlet"
+    }
+   ]
+  },
+  {
+   "id": "muir-island-saga-event",
+   "title": "Muir Island Saga",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Muir Island Saga",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1991",
+     "issues": null,
+     "issue_count": null,
+     "start": "1991-07",
+     "end": "1991-09",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 1991 | endmo = September | endyr = 1991",
+     "source_url": "https://en.wikipedia.org/wiki/Muir_Island_Saga"
+    }
+   ]
+  },
+  {
+   "id": "operation-galactic-storm-event",
+   "title": "Operation: Galactic Storm",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Operation: Galactic Storm",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1992",
+     "issues": null,
+     "issue_count": null,
+     "start": "1992-03",
+     "end": "1992-05",
+     "status": "released",
+     "date_quote": "| startmo = March | startyr = 1992 | endmo = May | endyr = 1992",
+     "source_url": "https://en.wikipedia.org/wiki/Operation:_Galactic_Storm"
+    }
+   ]
+  },
+  {
+   "id": "infinity-war-event",
+   "title": "The Infinity War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Infinity War",
+   "imprint": null,
+   "characters": [
+    "Thanos",
+    "Adam Warlock"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Lead: \"a six-issue comic book limited series published by Marvel Comics in 1992\".",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1992",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1992-06",
+     "end": "1992-11",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 1992 | endmo = November | endyr = 1992",
+     "source_url": "https://en.wikipedia.org/wiki/The_Infinity_War"
+    }
+   ]
+  },
+  {
+   "id": "x-cutioners-song-event",
+   "title": "X-Cutioner's Song",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Cutioner's Song",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "X-Factor"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1992–1993",
+     "issues": null,
+     "issue_count": null,
+     "start": "1992-11",
+     "end": "1993-02",
+     "status": "released",
+     "date_quote": "| startmo = November | startyr = 1992 | endmo = February | endyr = 1993",
+     "source_url": "https://en.wikipedia.org/wiki/X-Cutioner's_Song"
+    }
+   ]
+  },
+  {
+   "id": "maximum-carnage-event",
+   "title": "Maximum Carnage",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Maximum Carnage",
+   "imprint": null,
+   "characters": [
+    "Spider-Man",
+    "Carnage"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1993",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993-05",
+     "end": "1993-08",
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 1993 | endmo = August | endyr = 1993",
+     "source_url": "https://en.wikipedia.org/wiki/Maximum_Carnage"
+    }
+   ]
+  },
+  {
+   "id": "fatal-attractions-event",
+   "title": "Fatal Attractions",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Fatal Attractions (comics)",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Magneto"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1993",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993-07",
+     "end": "1993-11",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 1993 | endmo = November | endyr = 1993",
+     "source_url": "https://en.wikipedia.org/wiki/Fatal_Attractions_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "infinity-crusade-event",
+   "title": "The Infinity Crusade",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Infinity Crusade",
+   "imprint": null,
+   "characters": [
+    "Adam Warlock"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Lead: \"a six-issue comic book limited series published by Marvel Comics in 1993\".",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1993",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1993-06",
+     "end": "1993-11",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 1993 | endmo = November | endyr = 1993",
+     "source_url": "https://en.wikipedia.org/wiki/The_Infinity_Crusade"
+    }
+   ]
+  },
+  {
+   "id": "clone-saga-event",
+   "title": "The Clone Saga",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Clone Saga",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Spider-Man books storyline.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1994–1996",
+     "issues": null,
+     "issue_count": null,
+     "start": "1994-10",
+     "end": "1996-12",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 1994 | endmo = December | endyr = 1996",
+     "source_url": "https://en.wikipedia.org/wiki/Clone_Saga"
+    }
+   ]
+  },
+  {
+   "id": "phalanx-covenant-event",
+   "title": "The Phalanx Covenant",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Phalanx Covenant",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1994",
+     "issues": null,
+     "issue_count": null,
+     "start": "1994-09",
+     "end": "1994-10",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 1994 | endmo = October | endyr = 1994",
+     "source_url": "https://en.wikipedia.org/wiki/Phalanx_Covenant"
+    }
+   ]
+  },
+  {
+   "id": "age-of-apocalypse-event",
+   "title": "Age of Apocalypse",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Age of Apocalypse",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Magneto"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Replaced the regular X-Men books with Earth-295 miniseries. Filed under 616 because it was a publishing event of that line; the story setting is an alternate universe (Earth-295) and is not merged into 616 ordering.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1995–1996",
+     "issues": null,
+     "issue_count": null,
+     "start": "1995",
+     "end": "1996",
+     "status": "released",
+     "date_quote": "| startmo =  | startyr = 1995 | endmo =  | endyr = 1996",
+     "source_url": "https://en.wikipedia.org/wiki/Age_of_Apocalypse"
+    }
+   ]
+  },
+  {
+   "id": "heroes-reborn-1996-event",
+   "title": "Heroes Reborn",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Heroes Reborn (1996 comic)",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Fantastic Four"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia lead: a 1996–97 crossover story arc.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1996–1997",
+     "issues": null,
+     "issue_count": null,
+     "start": "1996",
+     "end": "1997",
+     "status": "released",
+     "date_quote": "| startmo =  | startyr = 1996 | endmo =  | endyr = 1997",
+     "source_url": "https://en.wikipedia.org/wiki/Heroes_Reborn_(1996_comic)"
+    }
+   ]
+  },
+  {
+   "id": "operation-zero-tolerance-event",
+   "title": "Operation: Zero Tolerance",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Operation: Zero Tolerance",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1997",
+     "issues": null,
+     "issue_count": null,
+     "start": "1997-05",
+     "end": "1997-11",
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 1997 | endmo = November | endyr = 1997",
+     "source_url": "https://en.wikipedia.org/wiki/Operation:_Zero_Tolerance"
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-the-twelve-event",
+   "title": "Apocalypse: The Twelve",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Apocalypse: The Twelve",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Apocalypse"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2000",
+     "issues": null,
+     "issue_count": null,
+     "start": "2000-01",
+     "end": "2000-02",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 2000 | endmo = February | endyr = 2000",
+     "source_url": "https://en.wikipedia.org/wiki/Apocalypse:_The_Twelve"
+    }
+   ]
+  },
+  {
+   "id": "maximum-security-event",
+   "title": "Maximum Security",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Maximum Security (comics)",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2000–2001",
+     "issues": null,
+     "issue_count": null,
+     "start": "2000-12",
+     "end": "2001-01",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2000 | endmo = January | endyr = 2001",
+     "source_url": "https://en.wikipedia.org/wiki/Maximum_Security_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "kang-dynasty-event",
+   "title": "Kang Dynasty",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Kang Dynasty",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Kang"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Avengers storyline (comics), distinct from the unproduced film.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2001–2002",
+     "issues": null,
+     "issue_count": null,
+     "start": "2001-06",
+     "end": "2002-08",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 2001 | endmo = August | endyr = 2002",
+     "source_url": "https://en.wikipedia.org/wiki/Kang_Dynasty"
+    }
+   ]
+  },
+  {
+   "id": "secret-war-2004-event",
+   "title": "Secret War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Secret War (comics)",
+   "imprint": null,
+   "characters": [
+    "Nick Fury"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2004–2005",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2004-02",
+     "end": "2005-12",
+     "status": "released",
+     "date_quote": "| date = February 2004 – December 2005 | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Secret_War_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "avengers-disassembled-event",
+   "title": "Avengers Disassembled",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Avengers Disassembled",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2004–2005",
+     "issues": null,
+     "issue_count": null,
+     "start": "2004-08",
+     "end": "2005-01",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2004 | endmo = January | endyr = 2005",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_Disassembled"
+    }
+   ]
+  },
+  {
+   "id": "house-of-m-event",
+   "title": "House of M",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "House of M",
+   "imprint": null,
+   "characters": [
+    "Scarlet Witch",
+    "X-Men",
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2005",
+     "issues": null,
+     "issue_count": null,
+     "start": "2005-06",
+     "end": "2005-11",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 2005 | endmo = November | endyr = 2005",
+     "source_url": "https://en.wikipedia.org/wiki/House_of_M"
+    }
+   ]
+  },
+  {
+   "id": "annihilation-event",
+   "title": "Annihilation",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Annihilation (comics)",
+   "imprint": null,
+   "characters": [
+    "Nova",
+    "Annihilus",
+    "Silver Surfer"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2005–2007",
+     "issues": null,
+     "issue_count": null,
+     "start": "2005-11",
+     "end": "2007-05",
+     "status": "released",
+     "date_quote": "| startmo = November | startyr = 2005 | endmo = May | endyr = 2007",
+     "source_url": "https://en.wikipedia.org/wiki/Annihilation_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "decimation-event",
+   "title": "Decimation",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Decimation (comics)",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2006",
+     "issues": null,
+     "issue_count": null,
+     "start": "2006-01",
+     "end": "2006-08",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 2006 | endmo = August | endyr = 2006",
+     "source_url": "https://en.wikipedia.org/wiki/Decimation_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "marvel-zombies-event",
+   "title": "Marvel Zombies",
+   "type": "crossover-event",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Marvel Zombies",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Alternate-universe series, filed under standalone. Infobox end year reads 2007 (includes sequels); the lead gives the core limited series dates, used here.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2005–2006",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2005-12",
+     "end": "2006-04",
+     "status": "released",
+     "date_quote": "Lead: \"a five-issue limited series published from December 2005 to April 2006\" | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Zombies"
+    }
+   ]
+  },
+  {
+   "id": "planet-hulk-event",
+   "title": "Planet Hulk",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Planet Hulk",
+   "imprint": null,
+   "characters": [
+    "Hulk"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2006–2007",
+     "issues": null,
+     "issue_count": null,
+     "start": "2006-04",
+     "end": "2007-06",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2006 | endmo = June | endyr = 2007",
+     "source_url": "https://en.wikipedia.org/wiki/Planet_Hulk"
+    }
+   ]
+  },
+  {
+   "id": "civil-war-event",
+   "title": "Civil War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Civil War (comics)",
+   "imprint": null,
+   "characters": [
+    "Captain America",
+    "Iron Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2006–2007",
+     "issues": null,
+     "issue_count": null,
+     "start": "2006-07",
+     "end": "2007-02",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2006 | endmo = February | endyr = 2007",
+     "source_url": "https://en.wikipedia.org/wiki/Civil_War_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "death-of-captain-america-event",
+   "title": "The Death of Captain America",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Death of Captain America",
+   "imprint": null,
+   "characters": [
+    "Captain America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2007–2008",
+     "issues": null,
+     "issue_count": null,
+     "start": "2007-04",
+     "end": "2008-11",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2007 | endmo = November | endyr = 2008",
+     "source_url": "https://en.wikipedia.org/wiki/The_Death_of_Captain_America"
+    }
+   ]
+  },
+  {
+   "id": "world-war-hulk-event",
+   "title": "World War Hulk",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "World War Hulk",
+   "imprint": null,
+   "characters": [
+    "Hulk"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2007",
+     "issues": null,
+     "issue_count": null,
+     "start": "2007-05",
+     "end": "2007-11",
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 2007 | endmo = November | endyr = 2007",
+     "source_url": "https://en.wikipedia.org/wiki/World_War_Hulk"
+    }
+   ]
+  },
+  {
+   "id": "annihilation-conquest-event",
+   "title": "Annihilation: Conquest",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Annihilation: Conquest",
+   "imprint": null,
+   "characters": [
+    "Star-Lord",
+    "Nova"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2007–2008",
+     "issues": null,
+     "issue_count": null,
+     "start": "2007-08",
+     "end": "2008-06",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2007 | endmo = June | endyr = 2008",
+     "source_url": "https://en.wikipedia.org/wiki/Annihilation:_Conquest"
+    }
+   ]
+  },
+  {
+   "id": "messiah-complex-event",
+   "title": "Messiah Complex",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Men: Messiah Complex",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "X-Factor"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2007–2008",
+     "issues": null,
+     "issue_count": null,
+     "start": "2007-10",
+     "end": "2008-01",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2007 | endmo = January | endyr = 2008",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men:_Messiah_Complex"
+    }
+   ]
+  },
+  {
+   "id": "secret-invasion-event",
+   "title": "Secret Invasion",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Secret Invasion",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Skrulls"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox end month is abbreviated \"Jan.\"",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2008–2009",
+     "issues": null,
+     "issue_count": null,
+     "start": "2008-06",
+     "end": "2009-01",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 2008 | endmo = Jan. | endyr = 2009",
+     "source_url": "https://en.wikipedia.org/wiki/Secret_Invasion"
+    }
+   ]
+  },
+  {
+   "id": "dark-reign-event",
+   "title": "Dark Reign",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Dark Reign (comics)",
+   "imprint": null,
+   "characters": [
+    "Norman Osborn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Line-wide branding/initiative.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2008–2009",
+     "issues": null,
+     "issue_count": null,
+     "start": "2008",
+     "end": "2009",
+     "status": "released",
+     "date_quote": "Lead: \"Dark Reign is a 2008 to 2009 comic book branding used by Marvel Comics\" (infobox: startmo = February, startyr = 2009)",
+     "source_url": "https://en.wikipedia.org/wiki/Dark_Reign_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "utopia-event",
+   "title": "Utopia",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Utopia (comics)",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Dark Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-06",
+     "end": "2009-09",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 2009 | endmo = September | endyr = 2009",
+     "source_url": "https://en.wikipedia.org/wiki/Utopia_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "war-of-kings-event",
+   "title": "War of Kings",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "War of Kings",
+   "imprint": null,
+   "characters": [
+    "Inhumans",
+    "Shi'ar"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-03",
+     "end": "2009-08",
+     "status": "released",
+     "date_quote": "| startmo = March | startyr = 2009 | endmo = August | endyr = 2009",
+     "source_url": "https://en.wikipedia.org/wiki/War_of_Kings"
+    }
+   ]
+  },
+  {
+   "id": "messiah-war-event",
+   "title": "Messiah War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Messiah War",
+   "imprint": null,
+   "characters": [
+    "X-Force",
+    "Cable"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-05",
+     "end": "2009-07",
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 2009 | endmo = July | endyr = 2009",
+     "source_url": "https://en.wikipedia.org/wiki/Messiah_War"
+    }
+   ]
+  },
+  {
+   "id": "necrosha-event",
+   "title": "Necrosha",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Necrosha",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009–2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-10",
+     "end": "2010-03",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2009 | endmo = March | endyr = 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Necrosha"
+    }
+   ]
+  },
+  {
+   "id": "realm-of-kings-event",
+   "title": "Realm of Kings",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Realm of Kings",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009–2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-11",
+     "end": "2010-03",
+     "status": "released",
+     "date_quote": "| startmo = November | startyr = 2009 | endmo = March | endyr = 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Realm_of_Kings"
+    }
+   ]
+  },
+  {
+   "id": "fall-of-the-hulks-event",
+   "title": "Fall of the Hulks",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Fall of the Hulks",
+   "imprint": null,
+   "characters": [
+    "Hulk"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009–2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-12",
+     "end": "2010-04",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2009 | endmo = April | endyr = 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Fall_of_the_Hulks"
+    }
+   ]
+  },
+  {
+   "id": "siege-event",
+   "title": "Siege",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Siege (comics)",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Norman Osborn",
+    "Asgard"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox span includes prologue tie-ins; lead says the main series ran January to May 2010.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009–2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009-12",
+     "end": "2010-05",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2009 | endmo = May | endyr = 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Siege_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "second-coming-event",
+   "title": "X-Men: Second Coming",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Second Coming (comics)",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-03",
+     "end": "2010-07",
+     "status": "released",
+     "date_quote": "| startmo = March | startyr = 2010 | endmo = July | endyr = 2010",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men:_Second_Coming"
+    }
+   ]
+  },
+  {
+   "id": "shadowland-event",
+   "title": "Shadowland",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Shadowland (comics)",
+   "imprint": null,
+   "characters": [
+    "Daredevil"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-09",
+     "end": "2010-12",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2010 | endmo = December | endyr = 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Shadowland_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "heroic-age-event",
+   "title": "The Heroic Age",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Heroic Age (comics)",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Line-wide branding/initiative after Siege.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2010–2012",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-04",
+     "end": "2012-04",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2010 | endmo = April | endyr = 2012",
+     "source_url": "https://en.wikipedia.org/wiki/Heroic_Age_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "thanos-imperative-event",
+   "title": "The Thanos Imperative",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Thanos Imperative",
+   "imprint": null,
+   "characters": [
+    "Thanos"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2010",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-05",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 2010 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/The_Thanos_Imperative"
+    }
+   ]
+  },
+  {
+   "id": "chaos-war-event",
+   "title": "Chaos War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Chaos War",
+   "imprint": null,
+   "characters": [
+    "Hercules"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2010–2011",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-12",
+     "end": "2011-03",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2010 | endmo = March | endyr = 2011",
+     "source_url": "https://en.wikipedia.org/wiki/Chaos_War"
+    }
+   ]
+  },
+  {
+   "id": "age-of-x-event",
+   "title": "Age of X",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Age of X",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Story set in an alternate reality within the X-Men books; filed under 616 as a publishing event.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2011",
+     "issues": null,
+     "issue_count": null,
+     "start": "2011-01",
+     "end": "2011-05",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 2011 | endmo = May | endyr = 2011",
+     "source_url": "https://en.wikipedia.org/wiki/Age_of_X"
+    }
+   ]
+  },
+  {
+   "id": "fear-itself-event",
+   "title": "Fear Itself",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Fear Itself (comics)",
+   "imprint": null,
+   "characters": [
+    "Thor",
+    "Captain America",
+    "Iron Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2011",
+     "issues": null,
+     "issue_count": null,
+     "start": "2011-04",
+     "end": "2011-10",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2011 | endmo = October | endyr = 2011",
+     "source_url": "https://en.wikipedia.org/wiki/Fear_Itself_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "spider-island-event",
+   "title": "Spider-Island",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Spider-Island",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2011",
+     "issues": null,
+     "issue_count": null,
+     "start": "2011-08",
+     "end": "2011-11",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2011 | endmo = November | endyr = 2011",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Island"
+    }
+   ]
+  },
+  {
+   "id": "schism-event",
+   "title": "X-Men: Schism",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Men: Schism",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox: issues = 1-5; end month not given.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2011",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2011-07",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2011 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men:_Schism"
+    }
+   ]
+  },
+  {
+   "id": "avengers-vs-x-men-event",
+   "title": "Avengers vs. X-Men",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Avengers vs. X-Men",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "X-Men",
+    "Phoenix Force"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "End date not stated in the lead text fetched.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2012",
+     "issues": null,
+     "issue_count": 12,
+     "start": "2012-04",
+     "end": null,
+     "status": "released",
+     "date_quote": "Lead: \"The 12-issue twice-monthly series was first published in April 2012\"",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_vs._X-Men"
+    }
+   ]
+  },
+  {
+   "id": "age-of-ultron-event",
+   "title": "Age of Ultron",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Age of Ultron",
+   "imprint": null,
+   "characters": [
+    "Ultron",
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2013",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2013-03",
+     "end": "2013-06",
+     "status": "released",
+     "date_quote": "| startmo = March | startyr = 2013 | endmo = June | endyr = 2013 | issues = 10",
+     "source_url": "https://en.wikipedia.org/wiki/Age_of_Ultron"
+    }
+   ]
+  },
+  {
+   "id": "infinity-2013-event",
+   "title": "Infinity",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Infinity (comic book)",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Thanos"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia article title: Infinity (comic book).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2013",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2013-08",
+     "end": "2013-11",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2013 | endmo = November | endyr = 2013 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/Infinity_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "inhumanity-event",
+   "title": "Inhumanity",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Inhumanity (comics)",
+   "imprint": null,
+   "characters": [
+    "Inhumans"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2013",
+     "issues": null,
+     "issue_count": null,
+     "start": "2013-12",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2013 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/Inhumanity_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "original-sin-event",
+   "title": "Original Sin",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Original Sin (comics)",
+   "imprint": null,
+   "characters": [
+    "Nick Fury",
+    "Watcher"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2014",
+     "issues": null,
+     "issue_count": null,
+     "start": "2014-04",
+     "end": "2014-09",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2014 | endmo = September | endyr = 2014",
+     "source_url": "https://en.wikipedia.org/wiki/Original_Sin_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "death-of-wolverine-event",
+   "title": "Death of Wolverine",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Death of Wolverine",
+   "imprint": null,
+   "characters": [
+    "Wolverine"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2014",
+     "issues": null,
+     "issue_count": null,
+     "start": "2014-09",
+     "end": "2014-10",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2014 | endmo = October | endyr = 2014",
+     "source_url": "https://en.wikipedia.org/wiki/Death_of_Wolverine"
+    }
+   ]
+  },
+  {
+   "id": "axis-event",
+   "title": "AXIS",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "AXIS (comics)",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2014",
+     "issues": null,
+     "issue_count": null,
+     "start": "2014-10",
+     "end": "2014-12",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2014 | endmo = December | endyr = 2014",
+     "source_url": "https://en.wikipedia.org/wiki/AXIS_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "spider-verse-event",
+   "title": "Spider-Verse",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Spider-Verse",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2014–2015",
+     "issues": null,
+     "issue_count": null,
+     "start": "2014-11",
+     "end": "2015-02",
+     "status": "released",
+     "date_quote": "| startmo = November | startyr = 2014 | endmo = February | endyr = 2015",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Verse"
+    }
+   ]
+  },
+  {
+   "id": "secret-wars-2015-event",
+   "title": "Secret Wars",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Secret Wars (2015 comic book)",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Doctor Doom",
+    "Fantastic Four"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Distinct from the 1984 Secret Wars. Month of the end is not given in the lead.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2015–2016",
+     "issues": null,
+     "issue_count": null,
+     "start": "2015-05",
+     "end": "2016",
+     "status": "released",
+     "date_quote": "Lead: \"a 2015 to 2016 American comic book crossover storyline\"; \"Released on May 6, 2015\"",
+     "source_url": "https://en.wikipedia.org/wiki/Secret_Wars_(2015_comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "avengers-standoff-event",
+   "title": "Avengers: Standoff!",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Avengers: Standoff!",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "S.H.I.E.L.D."
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2016",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016-03",
+     "end": "2016-04",
+     "status": "released",
+     "date_quote": "| startmo = March | startyr = 2016 | endmo = April | endyr = 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers:_Standoff!"
+    }
+   ]
+  },
+  {
+   "id": "civil-war-ii-event",
+   "title": "Civil War II",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Civil War II",
+   "imprint": null,
+   "characters": [
+    "Captain Marvel",
+    "Iron Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox issues = 8; lead says nine including #0. End not given in fetched text.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2016",
+     "issues": null,
+     "issue_count": 8,
+     "start": "2016-06",
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = 8 ; Lead: \"Debuting in June of that year\"",
+     "source_url": "https://en.wikipedia.org/wiki/Civil_War_II"
+    }
+   ]
+  },
+  {
+   "id": "death-of-x-event",
+   "title": "Death of X",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Death of X",
+   "imprint": null,
+   "characters": [
+    "Cyclops",
+    "Inhumans"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2016",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016-10",
+     "end": "2016-11",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2016 | endmo = November | endyr = 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Death_of_X"
+    }
+   ]
+  },
+  {
+   "id": "clone-conspiracy-event",
+   "title": "The Clone Conspiracy",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Clone Conspiracy",
+   "imprint": null,
+   "characters": [
+    "Spider-Man",
+    "Jackal"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia article title: Dead No More: The Clone Conspiracy.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2016–2017",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016-10",
+     "end": "2017-05",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2016 | endmo = May | endyr = 2017",
+     "source_url": "https://en.wikipedia.org/wiki/Dead_No_More:_The_Clone_Conspiracy"
+    }
+   ]
+  },
+  {
+   "id": "inhumans-vs-x-men-event",
+   "title": "Inhumans vs. X-Men",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Inhumans vs. X-Men",
+   "imprint": null,
+   "characters": [
+    "Inhumans",
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox issues = 6; lead says seven issues including #0.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2016–2017",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2016-11",
+     "end": "2017-03",
+     "status": "released",
+     "date_quote": "Lead: \"beginning with a prologue issue #0 in November 2016 ... ending in March 2017\" | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/Inhumans_vs._X-Men"
+    }
+   ]
+  },
+  {
+   "id": "secret-empire-event",
+   "title": "Secret Empire",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Secret Empire (2017 comic)",
+   "imprint": null,
+   "characters": [
+    "Captain America",
+    "Hydra"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2017",
+     "issues": null,
+     "issue_count": null,
+     "start": "2017-04",
+     "end": "2017-08",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2017 | endmo = August | endyr = 2017",
+     "source_url": "https://en.wikipedia.org/wiki/Secret_Empire_(2017_comic)"
+    }
+   ]
+  },
+  {
+   "id": "marvel-legacy-event",
+   "title": "Marvel Legacy",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Marvel Legacy",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Line-wide relaunch initiative, not a single story.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2017–2018",
+     "issues": null,
+     "issue_count": null,
+     "start": "2017-09",
+     "end": "2018-06",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2017 | endmo = June | endyr = 2018",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Legacy"
+    }
+   ]
+  },
+  {
+   "id": "infinity-countdown-event",
+   "title": "Infinity Countdown",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Infinity Countdown",
+   "imprint": null,
+   "characters": [
+    "Infinity Stones"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2018",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-02",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = February | startyr = 2018 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/Infinity_Countdown"
+    }
+   ]
+  },
+  {
+   "id": "infinity-wars-event",
+   "title": "Infinity Wars",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Infinity Wars",
+   "imprint": null,
+   "characters": [
+    "Infinity Stones"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2018",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-07",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2018 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/Infinity_Wars"
+    }
+   ]
+  },
+  {
+   "id": "hunt-for-wolverine-event",
+   "title": "Hunt for Wolverine",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Hunt for Wolverine",
+   "imprint": null,
+   "characters": [
+    "Wolverine"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2018",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-06",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 2018 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/Hunt_for_Wolverine"
+    }
+   ]
+  },
+  {
+   "id": "return-of-wolverine-event",
+   "title": "Return of Wolverine",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Return of Wolverine",
+   "imprint": null,
+   "characters": [
+    "Wolverine"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2018–2019",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-09",
+     "end": "2019-02",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2018 | endmo = February | endyr = 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Return_of_Wolverine"
+    }
+   ]
+  },
+  {
+   "id": "spider-geddon-event",
+   "title": "Spider-Geddon",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Spider-Geddon",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2018",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2018-10",
+     "end": "2018-12",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2018 | endmo = December | endyr = 2018 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Geddon"
+    }
+   ]
+  },
+  {
+   "id": "war-of-the-realms-event",
+   "title": "War of the Realms",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The War of the Realms",
+   "imprint": null,
+   "characters": [
+    "Thor",
+    "Malekith"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2019",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-04",
+     "end": "2019-07",
+     "status": "released",
+     "date_quote": "| startmo = April | startyr = 2019 | endmo = July | endyr = 2019",
+     "source_url": "https://en.wikipedia.org/wiki/The_War_of_the_Realms"
+    }
+   ]
+  },
+  {
+   "id": "absolute-carnage-event",
+   "title": "Absolute Carnage",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Absolute Carnage",
+   "imprint": null,
+   "characters": [
+    "Venom",
+    "Carnage"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2019",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-08",
+     "end": "2019-11",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2019 | endmo = November | endyr = 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Carnage"
+    }
+   ]
+  },
+  {
+   "id": "house-of-x-powers-of-x-event",
+   "title": "House of X / Powers of X",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "House of X and Powers of X",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Two interlocking limited series; counted together.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2019",
+     "issues": "HoX #1–6; PoX #1–6",
+     "issue_count": 12,
+     "start": "2019-07",
+     "end": "2019-10",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2019 | endmo = October | endyr = 2019 | issues = 6 (House of X) ; | issues = 6 (Powers of X)",
+     "source_url": "https://en.wikipedia.org/wiki/House_of_X_and_Powers_of_X"
+    }
+   ]
+  },
+  {
+   "id": "dawn-of-x-event",
+   "title": "Dawn of X",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Dawn of X",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "X-Men line relaunch initiative (first phase of the Krakoan Age).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2019–2020",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-10",
+     "end": "2020-11",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2019 | endmo = November | endyr = 2020",
+     "source_url": "https://en.wikipedia.org/wiki/Dawn_of_X"
+    }
+   ]
+  },
+  {
+   "id": "x-of-swords-event",
+   "title": "X of Swords",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X of Swords",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2020",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-09",
+     "end": "2020-11",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2020 | endmo = November | endyr = 2020",
+     "source_url": "https://en.wikipedia.org/wiki/X_of_Swords"
+    }
+   ]
+  },
+  {
+   "id": "empyre-event",
+   "title": "Empyre",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Empyre",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Fantastic Four"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only; lead says published in July 2020.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2020",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-07",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2020 | endmo =  | endyr = ",
+     "source_url": "https://en.wikipedia.org/wiki/Empyre"
+    }
+   ]
+  },
+  {
+   "id": "reign-of-x-event",
+   "title": "Reign of X",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Reign of X",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "X-Men line relaunch initiative (second phase of the Krakoan Age).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2020–2022",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-12",
+     "end": "2022-03",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2020 | endmo = March | endyr = 2022",
+     "source_url": "https://en.wikipedia.org/wiki/Reign_of_X"
+    }
+   ]
+  },
+  {
+   "id": "king-in-black-event",
+   "title": "King in Black",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "King in Black",
+   "imprint": null,
+   "characters": [
+    "Venom",
+    "Knull"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2020–2021",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-12",
+     "end": "2021-04",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2020 | endmo = April | endyr = 2021",
+     "source_url": "https://en.wikipedia.org/wiki/King_in_Black"
+    }
+   ]
+  },
+  {
+   "id": "heroes-reborn-2021-event",
+   "title": "Heroes Reborn",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Heroes Reborn (2021 comic)",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Distinct from the 1996 Heroes Reborn.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2021",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-05",
+     "end": "2021-06",
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 2021 | endmo = June | endyr = 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Heroes_Reborn_(2021_comic)"
+    }
+   ]
+  },
+  {
+   "id": "sinister-war-event",
+   "title": "Sinister War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Sinister War",
+   "imprint": null,
+   "characters": [
+    "Spider-Man",
+    "Kindred"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2021",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-07",
+     "end": "2021-09",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2021 | endmo = September | endyr = 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Sinister_War"
+    }
+   ]
+  },
+  {
+   "id": "devils-reign-event",
+   "title": "Devil's Reign",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Devil's Reign",
+   "imprint": null,
+   "characters": [
+    "Kingpin",
+    "Daredevil"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2021–2022",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-12",
+     "end": "2022-05",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2021 | endmo = May | endyr = 2022",
+     "source_url": "https://en.wikipedia.org/wiki/Devil's_Reign"
+    }
+   ]
+  },
+  {
+   "id": "judgment-day-event",
+   "title": "A.X.E.: Judgment Day",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "A.X.E.: Judgment Day",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "X-Men",
+    "Eternals"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Also known as Avengers/X-Men/Eternals: Judgment Day.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2022",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2022-07",
+     "end": "2022-11",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2022 | endmo = November | endyr = 2022 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/A.X.E.:_Judgment_Day"
+    }
+   ]
+  },
+  {
+   "id": "sins-of-sinister-event",
+   "title": "Sins of Sinister",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Sins of Sinister",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Mister Sinister"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2023",
+     "issues": null,
+     "issue_count": null,
+     "start": "2023-01",
+     "end": "2023-04",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 2023 | endmo = April | endyr = 2023",
+     "source_url": "https://en.wikipedia.org/wiki/Sins_of_Sinister"
+    }
+   ]
+  },
+  {
+   "id": "fall-of-x-event",
+   "title": "Fall of X",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Fall of X",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "X-Men line initiative; final phase of the Krakoan Age.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2023–2024",
+     "issues": null,
+     "issue_count": null,
+     "start": "2023-08",
+     "end": "2024-06",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2023 | endmo = June | endyr = 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Fall_of_X"
+    }
+   ]
+  },
+  {
+   "id": "gang-war-event",
+   "title": "Gang War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Gang War (comics)",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2023–2024",
+     "issues": null,
+     "issue_count": null,
+     "start": "2023-12",
+     "end": "2024-02",
+     "status": "released",
+     "date_quote": "| startmo = December | startyr = 2023 | endmo = February | endyr = 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Gang_War_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "blood-hunt-event",
+   "title": "Blood Hunt",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Blood Hunt (comics)",
+   "imprint": null,
+   "characters": [
+    "Doctor Strange"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox gives start only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2024",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2024-05",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = May | startyr = 2024 | endmo =  | endyr =  | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Blood_Hunt_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "one-world-under-doom-event",
+   "title": "One World Under Doom",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "One World Under Doom",
+   "imprint": null,
+   "characters": [
+    "Doctor Doom"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2025",
+     "issues": null,
+     "issue_count": 9,
+     "start": "2025-02",
+     "end": "2025-11",
+     "status": "released",
+     "date_quote": "| startmo = February 12, | startyr = 2025 | endmo = November 19, | endyr = 2025 | issues = 9",
+     "source_url": "https://en.wikipedia.org/wiki/One_World_Under_Doom"
+    }
+   ]
+  },
+  {
+   "id": "age-of-revelation-event",
+   "title": "Age of Revelation",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Age of Revelation",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2025",
+     "issues": null,
+     "issue_count": null,
+     "start": "2025-10",
+     "end": "2025-12",
+     "status": "released",
+     "date_quote": "| startmo = October | startyr = 2025 | endmo = December | endyr = 2025",
+     "source_url": "https://en.wikipedia.org/wiki/Age_of_Revelation"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-galactus-trilogy-event",
+   "title": "Ultimate Galactus Trilogy",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Galactus Trilogy",
+   "imprint": "ultimate-marvel",
+   "characters": [
+    "Galactus",
+    "Ultimates"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2004–2007",
+     "issues": null,
+     "issue_count": null,
+     "start": "2004-08",
+     "end": "2007-05",
+     "status": "released",
+     "date_quote": "| startmo = August | startyr = 2004 | endmo = May | endyr = 2007",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Galactus_Trilogy"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-power-event",
+   "title": "Ultimate Power",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Power",
+   "imprint": "ultimate-marvel",
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Published under the Ultimate Marvel imprint (per the infobox publisher on the related Ultimates page). Wikipedia describes a crossover with another universe; kept in 1610.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2006–2008",
+     "issues": null,
+     "issue_count": 9,
+     "start": "2006-12",
+     "end": "2008-02",
+     "status": "released",
+     "date_quote": "| date = December 2006-February 2008 | issues = Nine",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Power"
+    }
+   ]
+  },
+  {
+   "id": "ultimatum-event",
+   "title": "Ultimatum",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimatum (comics)",
+   "imprint": "ultimate-marvel",
+   "characters": [
+    "Ultimates",
+    "X-Men"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2009-01",
+     "end": "2009-09",
+     "status": "released",
+     "date_quote": "| date = January – September 2009 | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimatum_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-comics-armor-wars-event",
+   "title": "Ultimate Comics: Armor Wars",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Comics: Armor Wars",
+   "imprint": "ultimate-marvel",
+   "characters": [
+    "Iron Man"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009–2010",
+     "issues": null,
+     "issue_count": 4,
+     "start": "2009-09",
+     "end": "2010-02",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2009 | endmo = February | endyr = 2010 | issues = 4 of 4",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Comics:_Armor_Wars"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-comics-doomsday-event",
+   "title": "Ultimate Comics: Doomsday",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Comics: Doomsday",
+   "imprint": "ultimate-marvel",
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Three 4-issue limited series: Ultimate Enemy, Ultimate Mystery, Ultimate Doom.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2010–2011",
+     "issues": null,
+     "issue_count": 12,
+     "start": "2010-01",
+     "end": "2011-03",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 2010 | endmo = March | endyr = 2011 | issues = 12",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Comics:_Doomsday"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-fallout-event",
+   "title": "Ultimate Comics: Fallout",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Fallout",
+   "imprint": "ultimate-marvel",
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Aftermath of the Death of Spider-Man; Wikipedia article title: Ultimate Fallout.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2011",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2011-07",
+     "end": "2011-08",
+     "status": "released",
+     "date_quote": "| startmo = July | startyr = 2011 | endmo = August | endyr = 2011 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Fallout"
+    }
+   ]
+  },
+  {
+   "id": "cataclysm-ultimates-last-stand-event",
+   "title": "Cataclysm: The Ultimates' Last Stand",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Cataclysm (comics)",
+   "imprint": "ultimate-marvel",
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Sequel to the 616 Age of Ultron; set inside the Ultimate Marvel universe.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2013",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2013",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "| date = 2013 | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Cataclysm_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-end-event",
+   "title": "Ultimate End",
+   "type": "crossover-event",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate End",
+   "imprint": "ultimate-marvel",
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Secret Wars tie-in; final book of the Ultimate Marvel imprint per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2015",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2015-05",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "| startmo = May 20 | startyr = 2015 | endmo = December 16, | endyr = 2015 | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_End"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-invasion-event",
+   "title": "Ultimate Invasion",
+   "type": "crossover-event",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Invasion",
+   "imprint": null,
+   "characters": [
+    "Maker",
+    "Ultimates"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2023",
+     "issues": null,
+     "issue_count": 4,
+     "start": "2023-06",
+     "end": "2023-09",
+     "status": "released",
+     "date_quote": "| startmo = June | startyr = 2023 | endmo = September | endyr = 2023 | issues = 4",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Invasion"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-endgame-event",
+   "title": "Ultimate Endgame",
+   "type": "crossover-event",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Endgame",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2026",
+     "issues": null,
+     "issue_count": 5,
+     "start": "2026-01",
+     "end": "2026-06",
+     "status": "released",
+     "date_quote": "| startmo = January | startyr = 2026 | endmo = June | endyr = 2026 | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Endgame"
+    }
+   ]
+  },
+  {
+   "id": "marvel-noir-comic",
+   "title": "Marvel Noir",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Marvel Noir",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Metaseries (Earth-90214) of limited series; Wikipedia says 2009–2010 in the lead (infobox endyr is unreliable).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2009–2010",
+     "issues": null,
+     "issue_count": 42,
+     "start": "2009",
+     "end": "2010",
+     "status": "released",
+     "date_quote": "Lead: \"Marvel Noir is a 2009–2010 Marvel Comics alternative continuity\" | issues = 42 issues over 10 limited series and a one-shot",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Noir"
+    }
+   ]
+  },
+  {
+   "id": "marvel-mangaverse-comic",
+   "title": "Marvel Mangaverse",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Marvel Mangaverse",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Alternate-reality metaseries; standalone.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2000–2002",
+     "issues": null,
+     "issue_count": null,
+     "start": "2000",
+     "end": "2002",
+     "status": "released",
+     "date_quote": "| startyr = 2000 | endyr = 2002",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Mangaverse"
+    }
+   ]
+  },
+  {
+   "id": "kree-skrull-war-event",
+   "title": "Kree–Skrull War",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Kree–Skrull War",
+   "imprint": null,
+   "characters": [
+    "Avengers",
+    "Kree",
+    "Skrulls"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Pre-dates the event era; earliest storyline Wikipedia treats as a major crossover-style epic.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1971–1972",
+     "issues": "Avengers #89–97",
+     "issue_count": 9,
+     "start": "1971-06",
+     "end": "1972-03",
+     "status": "released",
+     "date_quote": "Lead: \"originally published in ... Avengers #89–97 (June 1971 – March 1972)\"",
+     "source_url": "https://en.wikipedia.org/wiki/Kree–Skrull_War"
+    }
+   ]
+  }
+ ]
+}

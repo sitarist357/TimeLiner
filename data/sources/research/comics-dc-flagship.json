@@ -1,0 +1,2858 @@
+{
+ "_meta": {
+  "publisher": "dc",
+  "part": "flagship",
+  "fetched": "2026-12-01",
+  "notes": "Wikitext fetched via the MediaWiki parse API. Infobox date/issues fields quoted into date_quote (whitespace collapsed; collapsible-list and br markup flattened, some entries abbreviated with \"...\"). Where no series infobox exists (Aquaman, Catwoman, Hawkman, Martian Manhunter, JLA, JLD, Green Lantern Corps) dates come from article prose or title lists and are year-only where the text says only a year. Issue counts are the infobox totals: they include #0, #1,000,000, #23.x and usually exclude Annuals. Absolute Universe books have era null; Earth One volumes are single graphic novels with release date as start and end. Some Wikipedia pages show 2026 dates and \"as of ... 2026 cover date\" counts, copied as stated. Eras follow the brief table on the start date.",
+  "skipped": [
+   "Justice League of America (1960 series), Justice League (2011), Justice League (2018), Justice League Unlimited, Justice League International: no stated volume dates in the Justice League article (only JLA 1997-2006, JLD, Odyssey) and no separate series pages fetched; not guessed.",
+   "Green Arrow, Doom Patrol, Legion of Super-Heroes, Superboy, Booster Gold, Batwoman, Batman and Robin: article had no series infobox and no volume dates in the text read, or the fetch failed (rate limiting); not guessed. Candidates for a second pass.",
+   "Flash: Earth One: no Wikipedia article found; Superman, Batman, Wonder Woman, Teen Titans and Green Lantern Earth One recorded.",
+   "Adventure Comics, Captain Marvel Adventures (Fawcett): not covered or not DC-published.",
+   "Elseworlds / Black Label standalone books and event series: other agents."
+  ]
+ },
+ "imprints": [
+  {
+   "id": "vertigo",
+   "name": "Vertigo",
+   "parent": "dc-comics",
+   "from": 1993,
+   "to": 2020,
+   "source_url": "https://en.wikipedia.org/wiki/Hellblazer",
+   "quote": "Hellblazer: \"by its Vertigo imprint since March 1993, when the imprint was introduced.\" The Sandman infobox: \"DC Vertigo (1993–2020; 2024–present) DC Black Label (2020–2024)\". Swamp Thing: \"Swamp Thing #129 was the first issue to carry the Vertigo logo on the cover.\""
+  },
+  {
+   "id": "dc-black-label",
+   "name": "DC Black Label",
+   "parent": "dc-comics",
+   "from": 2020,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)",
+   "quote": "following Vertigo's retirement in 2020, reprints have been published under DC's Black Label imprint."
+  },
+  {
+   "id": "earth-one",
+   "name": "Earth One",
+   "parent": "dc-comics",
+   "from": 2010,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/Superman:_Earth_One",
+   "quote": "publisher = Earth One (DC Comics); \"the inaugural title of the company's Earth One imprint\" (Superman: Earth One, October 2010)"
+  },
+  {
+   "id": "absolute-universe",
+   "name": "Absolute Universe",
+   "parent": "dc-comics",
+   "from": 2024,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/Absolute_Universe",
+   "quote": "The Absolute Universe (AU) is an imprint of American comic books published by DC Comics. The imprint is part of the DC All In initiative, debuting in the aftermath of the 2024 \"Absolute Power\" storyline."
+  }
+ ],
+ "titles": [
+  {
+   "id": "action-comics-comic",
+   "title": "Action Comics",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Action Comics",
+   "imprint": null,
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Issue counts are infobox figures and include #0, #1,000,000, #23.x issues. The 100-issue figure for the continued volume is as of August 2023 cover date; series still ongoing.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1938–2011)",
+     "issues": "#1–904",
+     "issue_count": 906,
+     "start": "1938-06",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (vol. 1) June 1938 – October 2011; (vol. 2) November 2011 – July 2016; (vol. 1 cont.) August 2016–present | issues = (vol. 1) 906 (#1–904 plus issues numbered 0 and 1,000,000) and 13 Annuals; (vol. 2) 57 (#1–52 plus issues numbered 0 and 23.1 through 23.4) and 3 Annuals; (vol. 1 cont.) 100 (#957–1056) and 2 Annuals (as of August 2023 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Action_Comics"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) June 1938 – October 2011; (vol. 2) November 2011 – July 2016; (vol. 1 cont.) August 2016–present | issues = (vol. 1) 906 (#1–904 plus issues numbered 0 and 1,000,000) and 13 Annuals; (vol. 2) 57 (#1–52 plus issues numbered 0 and 23.1 through 23.4) and 3 Annuals; (vol. 1 cont.) 100 (#957–1056) and 2 Annuals (as of August 2023 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Action_Comics"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2016–)",
+     "issues": "#957–",
+     "issue_count": 100,
+     "start": "2016-08",
+     "end": null,
+     "status": "ongoing",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) June 1938 – October 2011; (vol. 2) November 2011 – July 2016; (vol. 1 cont.) August 2016–present | issues = (vol. 1) 906 (#1–904 plus issues numbered 0 and 1,000,000) and 13 Annuals; (vol. 2) 57 (#1–52 plus issues numbered 0 and 23.1 through 23.4) and 3 Annuals; (vol. 1 cont.) 100 (#957–1056) and 2 Annuals (as of August 2023 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Action_Comics"
+    }
+   ]
+  },
+  {
+   "id": "superman-comic",
+   "title": "Superman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Superman (comic book)",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Lois Lane",
+    "Jimmy Olsen",
+    "Lex Luthor"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox date field lists vol. 1 (including the 2006-2011 run continuing Adventures of Superman numbering), vol. 4, 5 and 6 only. Vol. 2 and vol. 3 have no dates in the infobox, so start/end are null; eras for those two are inferred from the issue-numbering pattern (vol. 3 has #0 and #23.1-23.4, the New 52 marker), not stated by a date. Vol. 6 count is as of August 2024 cover date.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1939–1986, 2006–2011)",
+     "issues": "#1–423, #650–714",
+     "issue_count": 488,
+     "start": "1939-06",
+     "end": "2011-08",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (vol. 1) June 1939 – September 1986; April 2006 – August 2011 (vol. 4) June 2016 – April 2018 (vol. 5) July 2018 – June 2021 (vol. 6) February 2023 – present | issues = (vol. 1) 488 (#1–423, #650–714), 14 Annuals and four Specials (vol. 2) See 1986 revamp (vol. 3) 57 (#1–52, plus issues #0 and #23.1-23.4), 1 Special and 3 Annuals (vol. 4) 45 (#1–45) (vol. 5) 32 (vol. 6) 19 and 1 Annual (as of August 2024 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (post-1986 revamp)",
+     "issues": null,
+     "issue_count": null,
+     "start": null,
+     "end": null,
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| issues = (vol. 2) See 1986 revamp",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (New 52)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": null,
+     "end": null,
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| issues = (vol. 3) 57 (#1–52, plus issues #0 and #23.1-23.4), 1 Special and 3 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2016–2018)",
+     "issues": "#1–45",
+     "issue_count": 45,
+     "start": "2016-06",
+     "end": "2018-04",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) June 1939 – September 1986; April 2006 – August 2011 (vol. 4) June 2016 – April 2018 (vol. 5) July 2018 – June 2021 (vol. 6) February 2023 – present | issues = (vol. 1) 488 (#1–423, #650–714), 14 Annuals and four Specials (vol. 2) See 1986 revamp (vol. 3) 57 (#1–52, plus issues #0 and #23.1-23.4), 1 Special and 3 Annuals (vol. 4) 45 (#1–45) (vol. 5) 32 (vol. 6) 19 and 1 Annual (as of August 2024 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2018–2021)",
+     "issues": null,
+     "issue_count": 32,
+     "start": "2018-07",
+     "end": "2021-06",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) June 1939 – September 1986; April 2006 – August 2011 (vol. 4) June 2016 – April 2018 (vol. 5) July 2018 – June 2021 (vol. 6) February 2023 – present | issues = (vol. 1) 488 (#1–423, #650–714), 14 Annuals and four Specials (vol. 2) See 1986 revamp (vol. 3) 57 (#1–52, plus issues #0 and #23.1-23.4), 1 Special and 3 Annuals (vol. 4) 45 (#1–45) (vol. 5) 32 (vol. 6) 19 and 1 Annual (as of August 2024 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2023–)",
+     "issues": null,
+     "issue_count": 19,
+     "start": "2023-02",
+     "end": null,
+     "status": "ongoing",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1) June 1939 – September 1986; April 2006 – August 2011 (vol. 4) June 2016 – April 2018 (vol. 5) July 2018 – June 2021 (vol. 6) February 2023 – present | issues = (vol. 1) 488 (#1–423, #650–714), 14 Annuals and four Specials (vol. 2) See 1986 revamp (vol. 3) 57 (#1–52, plus issues #0 and #23.1-23.4), 1 Special and 3 Annuals (vol. 4) 45 (#1–45) (vol. 5) 32 (vol. 6) 19 and 1 Annual (as of August 2024 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "adventures-of-superman-comic",
+   "title": "The Adventures of Superman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Adventures of Superman (comic book)",
+   "imprint": null,
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1987–2006)",
+     "issues": "#424–649",
+     "issue_count": 228,
+     "start": "1987-01",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = January 1987 – April 2006 | issues = 228 (#424–649, plus issues numbered #0 and #1,000,000) and 12 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Adventures_of_Superman_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "detective-comics-comic",
+   "title": "Detective Comics",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Detective Comics",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Publisher line: Detective Comics, Inc. #1-119; National Comics Publications #120-296; National Periodical Publications #297-467; DC Comics #468-current. Continued-volume count is as of December 2023 cover date.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1937–2011)",
+     "issues": "#1–881",
+     "issue_count": 883,
+     "start": "1937-03",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (vol. 1) March 1937 – October 2011 (vol. 2) November 2011 – July 2016 (vol. 1 cont.) August 2016–present | issues = (vol. 1): 883 (#1–881, plus issues numbered #0 and #1,000,000) and 12 Annuals (vol. 2): 57 (#1–52, plus issues numbered #0 and #23.1 through #23.4) and 3 Annuals (vol. 1 cont.): 142 (#934–1075) and 5 Annuals (as of December 2023 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Detective_Comics"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) March 1937 – October 2011 (vol. 2) November 2011 – July 2016 (vol. 1 cont.) August 2016–present | issues = (vol. 1): 883 (#1–881, plus issues numbered #0 and #1,000,000) and 12 Annuals (vol. 2): 57 (#1–52, plus issues numbered #0 and #23.1 through #23.4) and 3 Annuals (vol. 1 cont.): 142 (#934–1075) and 5 Annuals (as of December 2023 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Detective_Comics"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2016–)",
+     "issues": "#934–",
+     "issue_count": 142,
+     "start": "2016-08",
+     "end": null,
+     "status": "ongoing",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) March 1937 – October 2011 (vol. 2) November 2011 – July 2016 (vol. 1 cont.) August 2016–present | issues = (vol. 1): 883 (#1–881, plus issues numbered #0 and #1,000,000) and 12 Annuals (vol. 2): 57 (#1–52, plus issues numbered #0 and #23.1 through #23.4) and 3 Annuals (vol. 1 cont.): 142 (#934–1075) and 5 Annuals (as of December 2023 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Detective_Comics"
+    }
+   ]
+  },
+  {
+   "id": "batman-comic",
+   "title": "Batman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman (comic book)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Batman Family"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 start given only as \"Spring 1940\", so year-only. Vol. 3 and vol. 4 ranges overlap exactly as quoted. Vol. 4 count is as of October 2026 cover date.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1940–2011)",
+     "issues": "#1–713",
+     "issue_count": 715,
+     "start": "1940",
+     "end": "2011-08",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (vol. 1) Spring 1940 – August 2011 (vol. 2) September 2011 – May 2016 (vol. 3) June 2016 – May 2026 (vol. 4) September 2025 – present | issues = (vol. 1): 715 (#1–713 plus issues #0 and #1,000,000), one Special and 28 Annuals (vol. 2): 57 (#1–52 plus issues #0 and #23.1–23.4), one Special and four Annuals (vol. 3): 163 plus a DC Rebirth one-shot, nine Specials and seven Annuals (vol. 4): 14 (as of October 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": "2011-09",
+     "end": "2016-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) Spring 1940 – August 2011 (vol. 2) September 2011 – May 2016 (vol. 3) June 2016 – May 2026 (vol. 4) September 2025 – present | issues = (vol. 1): 715 (#1–713 plus issues #0 and #1,000,000), one Special and 28 Annuals (vol. 2): 57 (#1–52 plus issues #0 and #23.1–23.4), one Special and four Annuals (vol. 3): 163 plus a DC Rebirth one-shot, nine Specials and seven Annuals (vol. 4): 14 (as of October 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2016–2026)",
+     "issues": null,
+     "issue_count": 163,
+     "start": "2016-06",
+     "end": "2026-05",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) Spring 1940 – August 2011 (vol. 2) September 2011 – May 2016 (vol. 3) June 2016 – May 2026 (vol. 4) September 2025 – present | issues = (vol. 1): 715 (#1–713 plus issues #0 and #1,000,000), one Special and 28 Annuals (vol. 2): 57 (#1–52 plus issues #0 and #23.1–23.4), one Special and four Annuals (vol. 3): 163 plus a DC Rebirth one-shot, nine Specials and seven Annuals (vol. 4): 14 (as of October 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2025–)",
+     "issues": null,
+     "issue_count": 14,
+     "start": "2025-09",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "| date = (vol. 1) Spring 1940 – August 2011 (vol. 2) September 2011 – May 2016 (vol. 3) June 2016 – May 2026 (vol. 4) September 2025 – present | issues = (vol. 1): 715 (#1–713 plus issues #0 and #1,000,000), one Special and 28 Annuals (vol. 2): 57 (#1–52 plus issues #0 and #23.1–23.4), one Special and four Annuals (vol. 3): 163 plus a DC Rebirth one-shot, nine Specials and seven Annuals (vol. 4): 14 (as of October 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "wonder-woman-comic",
+   "title": "Wonder Woman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Wonder Woman (comic book)",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 start given as \"Summer 1942\", so year-only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1942–1986)",
+     "issues": null,
+     "issue_count": 329,
+     "start": "1942",
+     "end": "1986-02",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1987–2006)",
+     "issues": "#1–226",
+     "issue_count": 228,
+     "start": "1987-02",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2006–2011)",
+     "issues": null,
+     "issue_count": 60,
+     "start": "2006-08",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 55,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2016–2019)",
+     "issues": null,
+     "issue_count": 83,
+     "start": "2016-08",
+     "end": "2019-12",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    },
+    {
+     "key": "vol-1-resumed",
+     "label": "Vol. 1 resumed (2020–2023)",
+     "issues": null,
+     "issue_count": 51,
+     "start": "2020-01",
+     "end": "2023-06",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2023–)",
+     "issues": null,
+     "issue_count": 37,
+     "start": "2023-09",
+     "end": null,
+     "status": "ongoing",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1): Summer 1942 – February 1986 (vol. 2): February 1987 – April 2006 (vol. 3): August 2006 – October 2011 (vol. 4): November 2011 – July 2016 (vol. 5): August 2016 – December 2019 (vol. 1 resumed): January 2020 – June 2023 (vol. 6): September 2023 – present | issues = (vol. 1): 329 (vol. 2): 228 (#1–226, plus issues numbered #0 and 1,000,000) and 8 Annuals (vol. 3): 60 and 1 Annual (vol. 4): 55 (#1–52, plus issues numbered #0 and 23.1-23.2) and 1 Annual (vol. 5): 83 + 4 Annuals + a DC Rebirth one-shot (vol. 1 resumed): 51 + 1 \"Annual\" (vol. 6): 37",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "the-flash-comic",
+   "title": "The Flash",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Flash (comic book)",
+   "imprint": null,
+   "characters": [
+    "Flash (Barry Allen)",
+    "Flash (Wally West)"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 start \"February–March 1959\": first month used. Vol. 2 ran June 1987 - March 2006 and again October 2007 - February 2009 per the infobox; given as one span. Vol. 6 count as of March 2026 cover date.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1959–1985)",
+     "issues": "#105–350",
+     "issue_count": 246,
+     "start": "1959-02",
+     "end": "1985-10",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "| date = (vol. 1) February–March 1959 – October 1985 (vol. 2) June 1987 – March 2006; October 2007 – February 2009 (vol. 3) June 2010 – July 2011 (vol. 4) November 2011 – July 2016 (vol. 5) August 2016 – August 2023 (vol. 6) November 2023 – Present | issues = (vol. 1) 246 (#105–350) and 1 Annual (vol. 2) 249 (#1–247 plus issues numbered 0 and 1,000,000) and 13 Annuals (vol. 3) 12 (vol. 4) 56 (#1–52 plus issues numbered 0, 23.1, 23.2, 23.3) and 4 Annuals (vol. 5) 139 and 5 Annuals (vol. 6) 31 (as of March 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Flash_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1987–2009)",
+     "issues": "#1–247",
+     "issue_count": 249,
+     "start": "1987-06",
+     "end": "2009-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) February–March 1959 – October 1985 (vol. 2) June 1987 – March 2006; October 2007 – February 2009 (vol. 3) June 2010 – July 2011 (vol. 4) November 2011 – July 2016 (vol. 5) August 2016 – August 2023 (vol. 6) November 2023 – Present | issues = (vol. 1) 246 (#105–350) and 1 Annual (vol. 2) 249 (#1–247 plus issues numbered 0 and 1,000,000) and 13 Annuals (vol. 3) 12 (vol. 4) 56 (#1–52 plus issues numbered 0, 23.1, 23.2, 23.3) and 4 Annuals (vol. 5) 139 and 5 Annuals (vol. 6) 31 (as of March 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Flash_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2010–2011)",
+     "issues": null,
+     "issue_count": 12,
+     "start": "2010-06",
+     "end": "2011-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) February–March 1959 – October 1985 (vol. 2) June 1987 – March 2006; October 2007 – February 2009 (vol. 3) June 2010 – July 2011 (vol. 4) November 2011 – July 2016 (vol. 5) August 2016 – August 2023 (vol. 6) November 2023 – Present | issues = (vol. 1) 246 (#105–350) and 1 Annual (vol. 2) 249 (#1–247 plus issues numbered 0 and 1,000,000) and 13 Annuals (vol. 3) 12 (vol. 4) 56 (#1–52 plus issues numbered 0, 23.1, 23.2, 23.3) and 4 Annuals (vol. 5) 139 and 5 Annuals (vol. 6) 31 (as of March 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Flash_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 56,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) February–March 1959 – October 1985 (vol. 2) June 1987 – March 2006; October 2007 – February 2009 (vol. 3) June 2010 – July 2011 (vol. 4) November 2011 – July 2016 (vol. 5) August 2016 – August 2023 (vol. 6) November 2023 – Present | issues = (vol. 1) 246 (#105–350) and 1 Annual (vol. 2) 249 (#1–247 plus issues numbered 0 and 1,000,000) and 13 Annuals (vol. 3) 12 (vol. 4) 56 (#1–52 plus issues numbered 0, 23.1, 23.2, 23.3) and 4 Annuals (vol. 5) 139 and 5 Annuals (vol. 6) 31 (as of March 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Flash_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2016–2023)",
+     "issues": null,
+     "issue_count": 139,
+     "start": "2016-08",
+     "end": "2023-08",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) February–March 1959 – October 1985 (vol. 2) June 1987 – March 2006; October 2007 – February 2009 (vol. 3) June 2010 – July 2011 (vol. 4) November 2011 – July 2016 (vol. 5) August 2016 – August 2023 (vol. 6) November 2023 – Present | issues = (vol. 1) 246 (#105–350) and 1 Annual (vol. 2) 249 (#1–247 plus issues numbered 0 and 1,000,000) and 13 Annuals (vol. 3) 12 (vol. 4) 56 (#1–52 plus issues numbered 0, 23.1, 23.2, 23.3) and 4 Annuals (vol. 5) 139 and 5 Annuals (vol. 6) 31 (as of March 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Flash_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2023–)",
+     "issues": null,
+     "issue_count": 31,
+     "start": "2023-11",
+     "end": null,
+     "status": "ongoing",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1) February–March 1959 – October 1985 (vol. 2) June 1987 – March 2006; October 2007 – February 2009 (vol. 3) June 2010 – July 2011 (vol. 4) November 2011 – July 2016 (vol. 5) August 2016 – August 2023 (vol. 6) November 2023 – Present | issues = (vol. 1) 246 (#105–350) and 1 Annual (vol. 2) 249 (#1–247 plus issues numbered 0 and 1,000,000) and 13 Annuals (vol. 3) 12 (vol. 4) 56 (#1–52 plus issues numbered 0, 23.1, 23.2, 23.3) and 4 Annuals (vol. 5) 139 and 5 Annuals (vol. 6) 31 (as of March 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Flash_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "green-lantern-comic",
+   "title": "Green Lantern",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Green Lantern (comic book)",
+   "imprint": null,
+   "characters": [
+    "Alan Scott",
+    "Hal Jordan",
+    "Guy Gardner",
+    "John Stewart",
+    "Kyle Rayner"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 is year-only because the infobox gives \"fall 1941\" and \"May–June 1949\". Vol. 2 ran July–August 1960 to April–May 1972 and again August–September 1976 to May 1988; given as one span (first month of the 1960 range).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1941–1949)",
+     "issues": null,
+     "issue_count": 38,
+     "start": "1941",
+     "end": "1949",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1960–1988)",
+     "issues": null,
+     "issue_count": 224,
+     "start": "1960-07",
+     "end": "1988-05",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1990–2004)",
+     "issues": "#1–181",
+     "issue_count": 183,
+     "start": "1990-06",
+     "end": "2004-11",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2005–2010)",
+     "issues": null,
+     "issue_count": 67,
+     "start": "2005-07",
+     "end": "2010-01",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": "2011-09",
+     "end": "2016-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "green-lanterns",
+     "label": "Green Lanterns (2016–2018)",
+     "issues": null,
+     "issue_count": 58,
+     "start": "2016-07",
+     "end": "2018-08",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "hal-jordan-glc",
+     "label": "Hal Jordan and the Green Lantern Corps (2016–2018)",
+     "issues": null,
+     "issue_count": 51,
+     "start": "2016-06",
+     "end": "2018-10",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2021–2022)",
+     "issues": null,
+     "issue_count": 12,
+     "start": "2021-04",
+     "end": "2022-04",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2023–)",
+     "issues": null,
+     "issue_count": 36,
+     "start": "2023-05",
+     "end": null,
+     "status": "ongoing",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1) fall 1941 – May–June 1949 (vol. 2) July–August 1960 – April–May 1972 and August–September 1976 – May 1988 (vol. 3) June 1990 – November 2004 (vol. 4) July 2005 – January 2010 (vol. 5) September 2011 – May 2016 (Green Lanterns) July 2016 – August 2018 (Hal Jordan and the Green Lantern Corps) June 2016 – October 2018 (vol. 6) April 2021 – April 2022 (vol. 7) May 2023 – Present | issues = (vol. 1): 38 (vol. 2): 224 plus three Annuals and two Specials (vol. 3): 183 (#1–181 plus issues #0 and #1,000,000) (vol. 4): 67 (vol. 5): 57 (#1–52 plus issues #0 and #23.1–23.4) (Green Lanterns): 58 plus a DC Rebirth one-shot and one Annual (Hal Jordan and the Green Lantern Corps): 51 plus a DC Rebirth one-shot (vol. 6): 12 and one Annual (vol. 7): 36 and three Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "nightwing-comic",
+   "title": "Nightwing",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Nightwing (comic book)",
+   "imprint": null,
+   "characters": [
+    "Nightwing"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 is a limited series per the infobox.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1995)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1995-07",
+     "end": "1995-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) July–October 1995 (vol. 2) August 1996 – February 2009 (vol. 3) September 2011 – May 2014 (vol. 4) July 2016 – present | issues = (vol. 1): 4 (plus one Special (vol. 2): 155 (plus two Annuals) (vol. 3): 30 (plus an #0 and one Annual) (vol. 4): 135 (plus three Specials and 7 Annuals)",
+     "source_url": "https://en.wikipedia.org/wiki/Nightwing_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1996–2009)",
+     "issues": null,
+     "issue_count": 155,
+     "start": "1996-08",
+     "end": "2009-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) July–October 1995 (vol. 2) August 1996 – February 2009 (vol. 3) September 2011 – May 2014 (vol. 4) July 2016 – present | issues = (vol. 1): 4 (plus one Special (vol. 2): 155 (plus two Annuals) (vol. 3): 30 (plus an #0 and one Annual) (vol. 4): 135 (plus three Specials and 7 Annuals)",
+     "source_url": "https://en.wikipedia.org/wiki/Nightwing_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2011–2014)",
+     "issues": null,
+     "issue_count": 30,
+     "start": "2011-09",
+     "end": "2014-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) July–October 1995 (vol. 2) August 1996 – February 2009 (vol. 3) September 2011 – May 2014 (vol. 4) July 2016 – present | issues = (vol. 1): 4 (plus one Special (vol. 2): 155 (plus two Annuals) (vol. 3): 30 (plus an #0 and one Annual) (vol. 4): 135 (plus three Specials and 7 Annuals)",
+     "source_url": "https://en.wikipedia.org/wiki/Nightwing_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2016–)",
+     "issues": null,
+     "issue_count": 135,
+     "start": "2016-07",
+     "end": null,
+     "status": "ongoing",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) July–October 1995 (vol. 2) August 1996 – February 2009 (vol. 3) September 2011 – May 2014 (vol. 4) July 2016 – present | issues = (vol. 1): 4 (plus one Special (vol. 2): 155 (plus two Annuals) (vol. 3): 30 (plus an #0 and one Annual) (vol. 4): 135 (plus three Specials and 7 Annuals)",
+     "source_url": "https://en.wikipedia.org/wiki/Nightwing_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "teen-titans-comic",
+   "title": "Teen Titans",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Teen Titans",
+   "imprint": null,
+   "characters": [
+    "Teen Titans"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox is in the combined Teen Titans / New Teen Titans article. Vol. 7 date and count (one issue) as stated.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1966–1978)",
+     "issues": null,
+     "issue_count": 53,
+     "start": "1966-01",
+     "end": "1978-02",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1996–1998)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "1996-10",
+     "end": "1998-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2003–2011)",
+     "issues": null,
+     "issue_count": 100,
+     "start": "2003-09",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2014)",
+     "issues": null,
+     "issue_count": 33,
+     "start": "2011-11",
+     "end": "2014-06",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2014–2016)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "2014-09",
+     "end": "2016-09",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2016–2020)",
+     "issues": null,
+     "issue_count": 47,
+     "start": "2016-09",
+     "end": "2020-11",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2026–)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "2026-09",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "| date = (vol. 1) January 1966 – February 1978 (vol. 2) October 1996 – September 1998 (vol. 3) September 2003 – October 2011 (vol. 4) November 2011 – June 2014 (vol. 5) September 2014 – September 2016 (vol. 6) September 2016 – November 2020 (vol. 7) September 2026 – present | issues = (vol. 1): 53 (vol. 2): 24 (vol. 3): 100 (vol. 4): 33 (#1–30, plus issues numbered #0, #23.1 and #23.2) (vol. 5): 24 (plus two Annuals and a Futures End one-shot issue) (vol. 6): 47 (plus two Annuals and a DC Rebirth one-shot issue) (vol. 7): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans"
+    }
+   ]
+  },
+  {
+   "id": "new-teen-titans-comic",
+   "title": "The New Teen Titans / The New Titans",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "The New Teen Titans",
+   "imprint": null,
+   "characters": [
+    "New Teen Titans"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia gives only issue ranges here, no counts, so issue_count is null. The Tales of the Teen Titans and New Teen Titans vol. 2 spans overlap exactly as stated. Era for the 1984 units: before the Post-Crisis start (1986), so Bronze Age.",
+   "volumes": [
+    {
+     "key": "new-teen-titans",
+     "label": "The New Teen Titans (1980–1984)",
+     "issues": "#1–40",
+     "issue_count": null,
+     "start": "1980-11",
+     "end": "1984-03",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = The New Teen Titans: November 1980 – March 1984 Tales of the Teen Titans: April 1984 – July 1988 The New Teen Titans vol. 2: August 1984 – November 1988 The New Titans: December 1988 – February 1996 The New Titans vol. 2: May 2026 – present | issues = The New Teen Titans: #1–40 Tales of the Teen Titans: #41–91 The New Teen Titans vol. 2: #1–49 The New Titans: #50–130 plus #0 The New Titans vol. 2: #33–39",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "tales-of-the-teen-titans",
+     "label": "Tales of the Teen Titans (1984–1988)",
+     "issues": "#41–91",
+     "issue_count": null,
+     "start": "1984-04",
+     "end": "1988-07",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = The New Teen Titans: November 1980 – March 1984 Tales of the Teen Titans: April 1984 – July 1988 The New Teen Titans vol. 2: August 1984 – November 1988 The New Titans: December 1988 – February 1996 The New Titans vol. 2: May 2026 – present | issues = The New Teen Titans: #1–40 Tales of the Teen Titans: #41–91 The New Teen Titans vol. 2: #1–49 The New Titans: #50–130 plus #0 The New Titans vol. 2: #33–39",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "new-teen-titans-vol-2",
+     "label": "The New Teen Titans vol. 2 (1984–1988)",
+     "issues": "#1–49",
+     "issue_count": null,
+     "start": "1984-08",
+     "end": "1988-11",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = The New Teen Titans: November 1980 – March 1984 Tales of the Teen Titans: April 1984 – July 1988 The New Teen Titans vol. 2: August 1984 – November 1988 The New Titans: December 1988 – February 1996 The New Titans vol. 2: May 2026 – present | issues = The New Teen Titans: #1–40 Tales of the Teen Titans: #41–91 The New Teen Titans vol. 2: #1–49 The New Titans: #50–130 plus #0 The New Titans vol. 2: #33–39",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "new-titans",
+     "label": "The New Titans (1988–1996)",
+     "issues": "#50–130 plus #0",
+     "issue_count": null,
+     "start": "1988-12",
+     "end": "1996-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = The New Teen Titans: November 1980 – March 1984 Tales of the Teen Titans: April 1984 – July 1988 The New Teen Titans vol. 2: August 1984 – November 1988 The New Titans: December 1988 – February 1996 The New Titans vol. 2: May 2026 – present | issues = The New Teen Titans: #1–40 Tales of the Teen Titans: #41–91 The New Teen Titans vol. 2: #1–49 The New Titans: #50–130 plus #0 The New Titans vol. 2: #33–39",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "new-titans-vol-2",
+     "label": "The New Titans vol. 2 (2026–)",
+     "issues": "#33–39",
+     "issue_count": null,
+     "start": "2026-05",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "| date = The New Teen Titans: November 1980 – March 1984 Tales of the Teen Titans: April 1984 – July 1988 The New Teen Titans vol. 2: August 1984 – November 1988 The New Titans: December 1988 – February 1996 The New Titans vol. 2: May 2026 – present | issues = The New Teen Titans: #1–40 Tales of the Teen Titans: #41–91 The New Teen Titans vol. 2: #1–49 The New Titans: #50–130 plus #0 The New Titans vol. 2: #33–39",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    }
+   ]
+  },
+  {
+   "id": "titans-comic",
+   "title": "Titans",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "The New Teen Titans",
+   "imprint": null,
+   "characters": [
+    "Titans"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox found in the New Teen Titans article.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1999–2003)",
+     "issues": null,
+     "issue_count": 50,
+     "start": "1999-03",
+     "end": "2003-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) March 1999 – April 2003 (vol. 2) June 2008 – October 2011 (vol. 3) July 2016 – April 2019 (vol. 4) May 2023 – February 2026 | issues = (vol. 1): 50 (vol. 2): 38 (vol. 3): 36, 2 Annuals and a DC Rebirth one-shot (vol. 4): 32",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2008–2011)",
+     "issues": null,
+     "issue_count": 38,
+     "start": "2008-06",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) March 1999 – April 2003 (vol. 2) June 2008 – October 2011 (vol. 3) July 2016 – April 2019 (vol. 4) May 2023 – February 2026 | issues = (vol. 1): 50 (vol. 2): 38 (vol. 3): 36, 2 Annuals and a DC Rebirth one-shot (vol. 4): 32",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2016–2019)",
+     "issues": null,
+     "issue_count": 36,
+     "start": "2016-07",
+     "end": "2019-04",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) March 1999 – April 2003 (vol. 2) June 2008 – October 2011 (vol. 3) July 2016 – April 2019 (vol. 4) May 2023 – February 2026 | issues = (vol. 1): 50 (vol. 2): 38 (vol. 3): 36, 2 Annuals and a DC Rebirth one-shot (vol. 4): 32",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2023–2026)",
+     "issues": null,
+     "issue_count": 32,
+     "start": "2023-05",
+     "end": "2026-02",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1) March 1999 – April 2003 (vol. 2) June 2008 – October 2011 (vol. 3) July 2016 – April 2019 (vol. 4) May 2023 – February 2026 | issues = (vol. 1): 50 (vol. 2): 38 (vol. 3): 36, 2 Annuals and a DC Rebirth one-shot (vol. 4): 32",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Teen_Titans"
+    }
+   ]
+  },
+  {
+   "id": "batgirl-comic",
+   "title": "Batgirl",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batgirl",
+   "imprint": null,
+   "characters": [
+    "Cassandra Cain",
+    "Stephanie Brown",
+    "Barbara Gordon"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 2 is a limited series per the infobox format field.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2000–2006)",
+     "issues": null,
+     "issue_count": 73,
+     "start": "2000-04",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2008–2009)",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2008-09",
+     "end": "2009-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2009–2011)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "2009-10",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2016)",
+     "issues": "#1–52, #0",
+     "issue_count": 53,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2016–2020)",
+     "issues": null,
+     "issue_count": 50,
+     "start": "2016-09",
+     "end": "2020-12",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    },
+    {
+     "key": "batgirls",
+     "label": "Batgirls (2022–2023)",
+     "issues": null,
+     "issue_count": 19,
+     "start": "2022-02",
+     "end": "2023-08",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2024–)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "2024-11",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "| date = (vol. 1) April 2000 – April 2006|(vol. 2) September 2008 – February 2009|(vol. 3) October 2009 – October 2011|(vol. 4) November 2011 – July 2016|(vol. 5) September 2016 – December 2020|(Batgirls) February 2022 – August 2023|(vol. 6) November 2024 – present | issues = (vol. 1): 73 + 1 Annual|(vol. 2): 6|(vol. 3): 24|(vol. 4): 53 (#1–52, 0) + 3 Annuals|(vol. 5): 50 + 2 Annuals and a DC Rebirth one-shot|(Batgirls): 19 + 1 Annual|(vol. 6): 1",
+     "source_url": "https://en.wikipedia.org/wiki/Batgirl"
+    }
+   ]
+  },
+  {
+   "id": "supergirl-comic",
+   "title": "Supergirl",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Supergirl (comic book)",
+   "imprint": null,
+   "characters": [
+    "Supergirl"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 end quoted as \"September/October 1974\"; first month used. Vol. 3 and Woman of Tomorrow are limited series per the infobox format field.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1972–1974)",
+     "issues": null,
+     "issue_count": 10,
+     "start": "1972-11",
+     "end": "1974-09",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "The Daring New Adventures of Supergirl / Vol. 2 (1982–1984)",
+     "issues": null,
+     "issue_count": 23,
+     "start": "1982-11",
+     "end": "1984-09",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1994)",
+     "issues": null,
+     "issue_count": 4,
+     "start": "1994-02",
+     "end": "1994-05",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (1996–2003)",
+     "issues": "#1–80",
+     "issue_count": 81,
+     "start": "1996-09",
+     "end": "2003-05",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2005–2011)",
+     "issues": "#1–67",
+     "issue_count": 68,
+     "start": "2005-08",
+     "end": "2011-08",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2011–2015)",
+     "issues": "#1–40",
+     "issue_count": 41,
+     "start": "2011-09",
+     "end": "2015-03",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2016–2020)",
+     "issues": null,
+     "issue_count": 42,
+     "start": "2016-09",
+     "end": "2020-04",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "woman-of-tomorrow",
+     "label": "Woman of Tomorrow (2021–2022)",
+     "issues": null,
+     "issue_count": 8,
+     "start": "2021-06",
+     "end": "2022-02",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2025–)",
+     "issues": null,
+     "issue_count": 15,
+     "start": "2025-05",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "| date = (vol. 1) November 1972 - September/October 1974 (The Daring New Adventures of.../vol. 2) November 1982 – September 1984 (vol. 3) February – May 1994 (vol. 4) September 1996 – May 2003 (vol. 5) August 2005 – August 2011 (vol. 6) September 2011 – March 2015 (vol. 7) September 2016 – April 2020 (Woman of Tomorrow) June 2021 – February 2022 (vol. 8) May 2025 – present | issues = (vol. 1): 10 (The Daring New Adventures of.../vol. 2): 23 (vol. 3): 4 (vol. 4): 81 (#1–80, plus #1,000,000) and 2 Annuals (vol. 5): 68 (#1–67, plus #0) and 2 Annuals (vol. 6): 41 (#1–40, plus #0) and a Supergirl: Futures End one-shot (vol. 7): 42, a Supergirl: Rebirth one-shot, and 1 Annual (Woman of Tomorrow): 8 (vol. 8): 15",
+     "source_url": "https://en.wikipedia.org/wiki/Supergirl_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "harley-quinn-comic",
+   "title": "Harley Quinn",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Harley Quinn (comic book)",
+   "imprint": null,
+   "characters": [
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 2 started January 2014, inside the New 52 era by date range although not a September 2011 launch title.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2000–2004)",
+     "issues": null,
+     "issue_count": 38,
+     "start": "2000-12",
+     "end": "2004-01",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) December 2000 – January 2004 (vol. 2) January 2014 – September 2016 (vol. 3) October 2016 – October 2020 (vol. 4) May 2021 – present | issues = (vol. 1): 38 and one Special (vol. 2): 31 (issues #1-30 plus an issue numbered 0) and one Annual and eight Special (vol. 3): 75 (vol. 4): 56 and three Annuals (as of November 2025 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Harley_Quinn_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2014–2016)",
+     "issues": "#1–30, #0",
+     "issue_count": 31,
+     "start": "2014-01",
+     "end": "2016-09",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) December 2000 – January 2004 (vol. 2) January 2014 – September 2016 (vol. 3) October 2016 – October 2020 (vol. 4) May 2021 – present | issues = (vol. 1): 38 and one Special (vol. 2): 31 (issues #1-30 plus an issue numbered 0) and one Annual and eight Special (vol. 3): 75 (vol. 4): 56 and three Annuals (as of November 2025 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Harley_Quinn_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2016–2020)",
+     "issues": null,
+     "issue_count": 75,
+     "start": "2016-10",
+     "end": "2020-10",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) December 2000 – January 2004 (vol. 2) January 2014 – September 2016 (vol. 3) October 2016 – October 2020 (vol. 4) May 2021 – present | issues = (vol. 1): 38 and one Special (vol. 2): 31 (issues #1-30 plus an issue numbered 0) and one Annual and eight Special (vol. 3): 75 (vol. 4): 56 and three Annuals (as of November 2025 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Harley_Quinn_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2021–)",
+     "issues": null,
+     "issue_count": 56,
+     "start": "2021-05",
+     "end": null,
+     "status": "ongoing",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) December 2000 – January 2004 (vol. 2) January 2014 – September 2016 (vol. 3) October 2016 – October 2020 (vol. 4) May 2021 – present | issues = (vol. 1): 38 and one Special (vol. 2): 31 (issues #1-30 plus an issue numbered 0) and one Annual and eight Special (vol. 3): 75 (vol. 4): 56 and three Annuals (as of November 2025 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Harley_Quinn_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "suicide-squad-comic",
+   "title": "Suicide Squad",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Suicide Squad",
+   "imprint": null,
+   "characters": [
+    "Suicide Squad"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 7 has no issue count in the infobox text read (null).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1987–1992)",
+     "issues": "#1–66",
+     "issue_count": 68,
+     "start": "1987-05",
+     "end": "1992-06",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2001–2002)",
+     "issues": null,
+     "issue_count": 12,
+     "start": "2001-11",
+     "end": "2002-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2007–2008)",
+     "issues": null,
+     "issue_count": 8,
+     "start": "2007-11",
+     "end": "2008-06",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2014)",
+     "issues": "#1–30, #0",
+     "issue_count": 32,
+     "start": "2011-11",
+     "end": "2014-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "new-suicide-squad",
+     "label": "New Suicide Squad (2014–2016)",
+     "issues": null,
+     "issue_count": 22,
+     "start": "2014-09",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2016–2019)",
+     "issues": null,
+     "issue_count": 50,
+     "start": "2016-08",
+     "end": "2019-01",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2019–2020)",
+     "issues": null,
+     "issue_count": 11,
+     "start": "2019-12",
+     "end": "2020-11",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2021–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-03",
+     "end": null,
+     "status": "ongoing",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = Vol. 1: May 1987 – June 1992 Vol. 2: November 2001 – October 2002 Vol. 3: November 2007 – June 2008 Vol. 4: November 2011 – July 2014 New Suicide Squad: September 2014 – July 2016 Vol. 5 August 2016 – January 2019 Vol. 6 December 2019 – November 2020 Vol. 7 March 2021 – present | issues = Vol. 1: 68 (#1–66 plus 1 Annual and 1 Special) Vol. 2: 12 Vol. 3: 8 Vol. 4: 32 (#1–30 plus issue #0 and one Special) New Suicide Squad: 22 (20 regular, 1 Annual and 1 Special) Vol. 5 50 (plus a DC Rebirth one-shot) Vol. 6 11",
+     "source_url": "https://en.wikipedia.org/wiki/Suicide_Squad"
+    }
+   ]
+  },
+  {
+   "id": "birds-of-prey-comic",
+   "title": "Birds of Prey",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Birds of Prey (comics)",
+   "imprint": null,
+   "characters": [
+    "Birds of Prey",
+    "Black Canary",
+    "Oracle"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1999–2009)",
+     "issues": null,
+     "issue_count": 127,
+     "start": "1999-01",
+     "end": "2009-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1999 – April 2009 (vol. 2) July 2010 – August 2011 (vol. 3) September 2011 – October 2014 (Batgirl and the Birds of Prey) July 2016 – May 2018 (vol 4) September 2023 – December 2025 | issues = (vol. 1): 127 (vol. 2): 15 (vol. 3): 34 Batgirl and the Birds of Prey: 22 and a Rebirth one-shot (vol. 4): 28",
+     "source_url": "https://en.wikipedia.org/wiki/Birds_of_Prey_(comics)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2010–2011)",
+     "issues": null,
+     "issue_count": 15,
+     "start": "2010-07",
+     "end": "2011-08",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1999 – April 2009 (vol. 2) July 2010 – August 2011 (vol. 3) September 2011 – October 2014 (Batgirl and the Birds of Prey) July 2016 – May 2018 (vol 4) September 2023 – December 2025 | issues = (vol. 1): 127 (vol. 2): 15 (vol. 3): 34 Batgirl and the Birds of Prey: 22 and a Rebirth one-shot (vol. 4): 28",
+     "source_url": "https://en.wikipedia.org/wiki/Birds_of_Prey_(comics)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2011–2014)",
+     "issues": null,
+     "issue_count": 34,
+     "start": "2011-09",
+     "end": "2014-10",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) January 1999 – April 2009 (vol. 2) July 2010 – August 2011 (vol. 3) September 2011 – October 2014 (Batgirl and the Birds of Prey) July 2016 – May 2018 (vol 4) September 2023 – December 2025 | issues = (vol. 1): 127 (vol. 2): 15 (vol. 3): 34 Batgirl and the Birds of Prey: 22 and a Rebirth one-shot (vol. 4): 28",
+     "source_url": "https://en.wikipedia.org/wiki/Birds_of_Prey_(comics)"
+    },
+    {
+     "key": "batgirl-and-the-birds-of-prey",
+     "label": "Batgirl and the Birds of Prey (2016–2018)",
+     "issues": null,
+     "issue_count": 22,
+     "start": "2016-07",
+     "end": "2018-05",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) January 1999 – April 2009 (vol. 2) July 2010 – August 2011 (vol. 3) September 2011 – October 2014 (Batgirl and the Birds of Prey) July 2016 – May 2018 (vol 4) September 2023 – December 2025 | issues = (vol. 1): 127 (vol. 2): 15 (vol. 3): 34 Batgirl and the Birds of Prey: 22 and a Rebirth one-shot (vol. 4): 28",
+     "source_url": "https://en.wikipedia.org/wiki/Birds_of_Prey_(comics)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2023–2025)",
+     "issues": null,
+     "issue_count": 28,
+     "start": "2023-09",
+     "end": "2025-12",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1) January 1999 – April 2009 (vol. 2) July 2010 – August 2011 (vol. 3) September 2011 – October 2014 (Batgirl and the Birds of Prey) July 2016 – May 2018 (vol 4) September 2023 – December 2025 | issues = (vol. 1): 127 (vol. 2): 15 (vol. 3): 34 Batgirl and the Birds of Prey: 22 and a Rebirth one-shot (vol. 4): 28",
+     "source_url": "https://en.wikipedia.org/wiki/Birds_of_Prey_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "swamp-thing-comic",
+   "title": "Swamp Thing",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Swamp Thing (comic book)",
+   "imprint": "vertigo",
+   "characters": [
+    "Swamp Thing"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox publisher is DC Comics only. Article text: Swamp Thing #129 (vol. 2, 1993) was the first issue to carry the Vertigo logo, so the Vertigo imprint applies only to the later part of vol. 2 (from #129) and Vol. 2 annuals. Two-month cover ranges: first month of each range used. Vol. 2 started August 1985, before the Post-Crisis era (1986), so Bronze Age. The article also says Veitch final four issues were announced for 2026 under Black Label (not a volume here).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1972–1976)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "1972-10",
+     "end": "1976-08",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "saga-of-the-swamp-thing",
+     "label": "The Saga of the Swamp Thing (1982–1985)",
+     "issues": null,
+     "issue_count": 38,
+     "start": "1982-05",
+     "end": "1985-07",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1985–1996)",
+     "issues": null,
+     "issue_count": 133,
+     "start": "1985-08",
+     "end": "1996-10",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2000–2001)",
+     "issues": null,
+     "issue_count": 20,
+     "start": "2000-05",
+     "end": "2001-12",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2004–2006)",
+     "issues": null,
+     "issue_count": 29,
+     "start": "2004-05",
+     "end": "2006-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2011–2015)",
+     "issues": "#1–40, #0, #23.1",
+     "issue_count": 42,
+     "start": "2011-09",
+     "end": "2015-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2016)",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2016-01",
+     "end": "2016-06",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    },
+    {
+     "key": "the-swamp-thing",
+     "label": "The Swamp Thing (2021–2022)",
+     "issues": null,
+     "issue_count": 16,
+     "start": "2021-03",
+     "end": "2022-08",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) October–November 1972 – August–September 1976 (The Saga of the Swamp Thing) May 1982 – July 1985 (vol. 2) August 1985 – October 1996 (vol. 3) May 2000 – December 2001 (vol. 4) May 2004 – September 2006 (vol. 5) September 2011 – May 2015 (vol. 6) January 2016 – June 2016 (The Swamp Thing) March 2021 – August 2022 | issues = (vol. 1): 24 (The Saga of the Swamp Thing): 38 plus one Annual (vol. 2): 133, plus six Annuals (vol. 3): 20 (vol. 4): 29 (vol. 5): 42 (#1–40, plus #0 and 23.1), a Swamp Thing: Futures End one-shot and three Annuals (vol. 6): 6 (The Swamp Thing): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "justice-society-of-america-1991-comic",
+   "title": "Justice Society of America (1991-1993)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice Society of America",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vol. 1 is a limited series, vol. 2 an ongoing series (infobox format field).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1991)",
+     "issues": null,
+     "issue_count": 8,
+     "start": "1991-04",
+     "end": "1991-11",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (Vol. 1) April 1991 – November 1991 (Vol. 2) August 1992 – May 1993 | issues = Vol. 1 8 Vol. 2 10",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1992–1993)",
+     "issues": null,
+     "issue_count": 10,
+     "start": "1992-08",
+     "end": "1993-05",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (Vol. 1) April 1991 – November 1991 (Vol. 2) August 1992 – May 1993 | issues = Vol. 1 8 Vol. 2 10",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    }
+   ]
+  },
+  {
+   "id": "jsa-comic",
+   "title": "JSA",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice Society of America",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "JSA (1999–2006)",
+     "issues": null,
+     "issue_count": 87,
+     "start": "1999-08",
+     "end": "2006-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = JSA | date = August 1999 – September 2006 | issues = 87",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    },
+    {
+     "key": "vol-2",
+     "label": "JSA vol. 2 (2024–2026)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "2024-11",
+     "end": "2026-10",
+     "status": "released",
+     "era": "All In",
+     "date_quote": "| title = JSA (vol. 2) | date = November 2024 – October 2026 | issues = 24",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    }
+   ]
+  },
+  {
+   "id": "jsa-classified-comic",
+   "title": "JSA: Classified",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice Society of America",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2005–2008)",
+     "issues": null,
+     "issue_count": 39,
+     "start": "2005-09",
+     "end": "2008-08",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = JSA: Classified | date = September 2005 – August 2008 | issues = 39",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    }
+   ]
+  },
+  {
+   "id": "justice-society-of-america-2007-comic",
+   "title": "Justice Society of America (2007-2011)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice Society of America",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2007–2011)",
+     "issues": null,
+     "issue_count": 54,
+     "start": "2007-02",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = Justice Society of America vol. 3 | date = February 2007 – October 2011 | issues = 54",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    }
+   ]
+  },
+  {
+   "id": "jsa-all-stars-comic",
+   "title": "JSA All-Stars",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice Society of America",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "The earlier limited series JSA: All Stars (July 2003 - February 2004) is mentioned in article text but has no infobox.",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2010–2011)",
+     "issues": null,
+     "issue_count": 18,
+     "start": "2010-02",
+     "end": "2011-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = JSA All-Stars (vol. 2) | date = February 2010 – July 2011 | issues = 18",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_Society_of_America"
+    }
+   ]
+  },
+  {
+   "id": "shazam-comic",
+   "title": "Shazam!",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Captain Marvel (DC Comics)",
+   "imprint": null,
+   "characters": [
+    "Shazam",
+    "Captain Marvel",
+    "Billy Batson"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Fawcett-era Captain Marvel Adventures / Whiz Comics are not DC-published, so only the DC Shazam! volumes are listed. Vol. 1 end quoted \"May–June 1978\", first month used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1973–1978)",
+     "issues": null,
+     "issue_count": 35,
+     "start": "1973-02",
+     "end": "1978-05",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = (vol. 1) February 1973 – May–June 1978 (vol. 2) March 2011 (vol. 3) December 2018 – September 2020 (vol. 4) July 2021–October 2021 (vol. 5) May 2023–March 2025 | issues = (vol. 1) 35 (vol. 2) 1 (vol. 3) 15 (vol. 4) 4 (vol. 5) 21",
+     "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2011)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "2011-03",
+     "end": "2011-03",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) February 1973 – May–June 1978 (vol. 2) March 2011 (vol. 3) December 2018 – September 2020 (vol. 4) July 2021–October 2021 (vol. 5) May 2023–March 2025 | issues = (vol. 1) 35 (vol. 2) 1 (vol. 3) 15 (vol. 4) 4 (vol. 5) 21",
+     "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2018–2020)",
+     "issues": null,
+     "issue_count": 15,
+     "start": "2018-12",
+     "end": "2020-09",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| date = (vol. 1) February 1973 – May–June 1978 (vol. 2) March 2011 (vol. 3) December 2018 – September 2020 (vol. 4) July 2021–October 2021 (vol. 5) May 2023–March 2025 | issues = (vol. 1) 35 (vol. 2) 1 (vol. 3) 15 (vol. 4) 4 (vol. 5) 21",
+     "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2021)",
+     "issues": null,
+     "issue_count": 4,
+     "start": "2021-07",
+     "end": "2021-10",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) February 1973 – May–June 1978 (vol. 2) March 2011 (vol. 3) December 2018 – September 2020 (vol. 4) July 2021–October 2021 (vol. 5) May 2023–March 2025 | issues = (vol. 1) 35 (vol. 2) 1 (vol. 3) 15 (vol. 4) 4 (vol. 5) 21",
+     "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2023–2025)",
+     "issues": null,
+     "issue_count": 21,
+     "start": "2023-05",
+     "end": "2025-03",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "| date = (vol. 1) February 1973 – May–June 1978 (vol. 2) March 2011 (vol. 3) December 2018 – September 2020 (vol. 4) July 2021–October 2021 (vol. 5) May 2023–March 2025 | issues = (vol. 1) 35 (vol. 2) 1 (vol. 3) 15 (vol. 4) 4 (vol. 5) 21",
+     "source_url": "https://en.wikipedia.org/wiki/Captain_Marvel_(DC_Comics)"
+    }
+   ]
+  },
+  {
+   "id": "absolute-batman-comic",
+   "title": "Absolute Batman",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Batman",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start/end are full dates given by Wikipedia (not cover dates). No era: Absolute Universe is its own continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2024–)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "2024-10-09",
+     "end": null,
+     "status": "ongoing",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (Absolute Universe) | date = 2024-10-9 – present | issues = 24 + 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Batman"
+    }
+   ]
+  },
+  {
+   "id": "absolute-superman-comic",
+   "title": "Absolute Superman",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Superman",
+   "imprint": null,
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start/end are full dates given by Wikipedia (not cover dates). No era: Absolute Universe is its own continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2024–)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "2024-11-06",
+     "end": null,
+     "status": "ongoing",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (Absolute Universe) | date = 2024-11-6 – present | issues = 24",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Superman"
+    }
+   ]
+  },
+  {
+   "id": "absolute-wonder-woman-comic",
+   "title": "Absolute Wonder Woman",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Wonder Woman",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start/end are full dates given by Wikipedia (not cover dates). No era: Absolute Universe is its own continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2024–)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "2024-10-23",
+     "end": null,
+     "status": "ongoing",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (Absolute Universe) | date = 2024-10-23 – present | issues = 24 + 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Wonder_Woman"
+    }
+   ]
+  },
+  {
+   "id": "absolute-flash-comic",
+   "title": "Absolute Flash",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Flash",
+   "imprint": null,
+   "characters": [
+    "Flash"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start/end are full dates given by Wikipedia (not cover dates). No era: Absolute Universe is its own continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2025–)",
+     "issues": null,
+     "issue_count": 19,
+     "start": "2025-03-19",
+     "end": null,
+     "status": "ongoing",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (Absolute Universe) | date = 2025-3-19 – present | issues = 19",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Flash"
+    }
+   ]
+  },
+  {
+   "id": "absolute-green-lantern-comic",
+   "title": "Absolute Green Lantern",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Green Lantern",
+   "imprint": null,
+   "characters": [
+    "Green Lantern"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start/end are full dates given by Wikipedia (not cover dates). No era: Absolute Universe is its own continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2025–)",
+     "issues": null,
+     "issue_count": 19,
+     "start": "2025-04-02",
+     "end": null,
+     "status": "ongoing",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (Absolute Universe) | date = 2025-4-2 – present | issues = 19",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Green_Lantern"
+    }
+   ]
+  },
+  {
+   "id": "absolute-martian-manhunter-comic",
+   "title": "Absolute Martian Manhunter",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Martian Manhunter",
+   "imprint": null,
+   "characters": [
+    "Martian Manhunter"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start/end are full dates given by Wikipedia (not cover dates). No era: Absolute Universe is its own continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2025–2026)",
+     "issues": null,
+     "issue_count": 12,
+     "start": "2025-03-26",
+     "end": "2026-07-01",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (Absolute Universe) | date = 2025-3-26 – 2026-7-1 | issues = 12",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Martian_Manhunter"
+    }
+   ]
+  },
+  {
+   "id": "superman-earth-one-graphic-novel",
+   "title": "Superman: Earth One",
+   "type": "graphic-novel",
+   "continuity": "dc-earth-one",
+   "enwiki": "Superman: Earth One",
+   "imprint": "earth-one",
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Each volume is a single original graphic novel; start = end = the release date Wikipedia gives (full date, not a cover date). Page counts not collected.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Volume One (2010)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-10-27",
+     "end": "2010-10-27",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) October 27, 2010 (Volume Two) October 31, 2012 (Volume Three) February 4, 2015",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_Earth_One"
+    },
+    {
+     "key": "vol-2",
+     "label": "Volume Two (2012)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2012-10-31",
+     "end": "2012-10-31",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) October 27, 2010 (Volume Two) October 31, 2012 (Volume Three) February 4, 2015",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_Earth_One"
+    },
+    {
+     "key": "vol-3",
+     "label": "Volume Three (2015)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2015-02-04",
+     "end": "2015-02-04",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) October 27, 2010 (Volume Two) October 31, 2012 (Volume Three) February 4, 2015",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_Earth_One"
+    }
+   ]
+  },
+  {
+   "id": "batman-earth-one-graphic-novel",
+   "title": "Batman: Earth One",
+   "type": "graphic-novel",
+   "continuity": "dc-earth-one",
+   "enwiki": "Batman: Earth One",
+   "imprint": "earth-one",
+   "characters": [
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Each volume is a single original graphic novel; start = end = the release date Wikipedia gives (full date, not a cover date). Page counts not collected.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Volume One (2012)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2012-07-04",
+     "end": "2012-07-04",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) 2012-7-4 (Volume Two) 2015-5-6 (Volume Three) 2021-6-8",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Earth_One"
+    },
+    {
+     "key": "vol-2",
+     "label": "Volume Two (2015)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2015-05-06",
+     "end": "2015-05-06",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) 2012-7-4 (Volume Two) 2015-5-6 (Volume Three) 2021-6-8",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Earth_One"
+    },
+    {
+     "key": "vol-3",
+     "label": "Volume Three (2021)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-06-08",
+     "end": "2021-06-08",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) 2012-7-4 (Volume Two) 2015-5-6 (Volume Three) 2021-6-8",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Earth_One"
+    }
+   ]
+  },
+  {
+   "id": "wonder-woman-earth-one-graphic-novel",
+   "title": "Wonder Woman: Earth One",
+   "type": "graphic-novel",
+   "continuity": "dc-earth-one",
+   "enwiki": "Wonder Woman: Earth One",
+   "imprint": "earth-one",
+   "characters": [
+    "Wonder Woman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Each volume is a single original graphic novel; start = end = the release date Wikipedia gives (full date, not a cover date). Page counts not collected.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Volume One (2016)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016-04-06",
+     "end": "2016-04-06",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) April 6, 2016 (Volume Two) October 3, 2018 (Volume Three) March 9, 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman:_Earth_One"
+    },
+    {
+     "key": "vol-2",
+     "label": "Volume Two (2018)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-10-03",
+     "end": "2018-10-03",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) April 6, 2016 (Volume Two) October 3, 2018 (Volume Three) March 9, 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman:_Earth_One"
+    },
+    {
+     "key": "vol-3",
+     "label": "Volume Three (2021)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-03-09",
+     "end": "2021-03-09",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) April 6, 2016 (Volume Two) October 3, 2018 (Volume Three) March 9, 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Wonder_Woman:_Earth_One"
+    }
+   ]
+  },
+  {
+   "id": "teen-titans-earth-one-graphic-novel",
+   "title": "Teen Titans: Earth One",
+   "type": "graphic-novel",
+   "continuity": "dc-earth-one",
+   "enwiki": "Teen Titans: Earth One",
+   "imprint": "earth-one",
+   "characters": [
+    "Teen Titans"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Each volume is a single original graphic novel; start = end = the release date Wikipedia gives (full date, not a cover date). Page counts not collected.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Volume One (2014)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2014-11-19",
+     "end": "2014-11-19",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) November 19, 2014 (Volume Two) August 10, 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans:_Earth_One"
+    },
+    {
+     "key": "vol-2",
+     "label": "Volume Two (2016)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016-08-10",
+     "end": "2016-08-10",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = (Volume One) November 19, 2014 (Volume Two) August 10, 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Teen_Titans:_Earth_One"
+    }
+   ]
+  },
+  {
+   "id": "green-lantern-earth-one-graphic-novel",
+   "title": "Green Lantern: Earth One",
+   "type": "graphic-novel",
+   "continuity": "dc-earth-one",
+   "enwiki": "Green Lantern: Earth One",
+   "imprint": "earth-one",
+   "characters": [
+    "Green Lantern"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Each volume is a single original graphic novel; start = end = the release date Wikipedia gives (full date, not a cover date). Page counts not collected.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Volume One (2018)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-03-20",
+     "end": "2018-03-20",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = March 20, 2018 (Volume One) August 11, 2020 (Volume Two)",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern:_Earth_One"
+    },
+    {
+     "key": "vol-2",
+     "label": "Volume Two (2020)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-08-11",
+     "end": "2020-08-11",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = Earth One (DC Comics) | date = March 20, 2018 (Volume One) August 11, 2020 (Volume Two)",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern:_Earth_One"
+    }
+   ]
+  },
+  {
+   "id": "robin-comic",
+   "title": "Robin",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Robin (comic book)",
+   "imprint": null,
+   "characters": [
+    "Robin",
+    "Tim Drake"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vols. 1-3 are limited series (volume numbering as quoted).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1991)",
+     "issues": null,
+     "issue_count": 5,
+     "start": "1991-01",
+     "end": "1991-05",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1991 – May 1991 (Robin II: The Joker's Wild!) October 1991 – December 1991 (Robin III: Cry of the Huntress) December 1992 – March 1993 (vol. 4) November 1993 – April 2009 (vol. 5) April 2021 – August 2022 | issues = (vol. 1): 5 (Robin II): 4 (Robin III): 6 (vol. 4): 185 (including issues #0 and 1,000,000), plus 7 Annuals (vol. 5): 17",
+     "source_url": "https://en.wikipedia.org/wiki/Robin_(comic_book)"
+    },
+    {
+     "key": "robin-ii",
+     "label": "Robin II: The Joker's Wild! (1991)",
+     "issues": null,
+     "issue_count": 4,
+     "start": "1991-10",
+     "end": "1991-12",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1991 – May 1991 (Robin II: The Joker's Wild!) October 1991 – December 1991 (Robin III: Cry of the Huntress) December 1992 – March 1993 (vol. 4) November 1993 – April 2009 (vol. 5) April 2021 – August 2022 | issues = (vol. 1): 5 (Robin II): 4 (Robin III): 6 (vol. 4): 185 (including issues #0 and 1,000,000), plus 7 Annuals (vol. 5): 17",
+     "source_url": "https://en.wikipedia.org/wiki/Robin_(comic_book)"
+    },
+    {
+     "key": "robin-iii",
+     "label": "Robin III: Cry of the Huntress (1992–1993)",
+     "issues": null,
+     "issue_count": 6,
+     "start": "1992-12",
+     "end": "1993-03",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1991 – May 1991 (Robin II: The Joker's Wild!) October 1991 – December 1991 (Robin III: Cry of the Huntress) December 1992 – March 1993 (vol. 4) November 1993 – April 2009 (vol. 5) April 2021 – August 2022 | issues = (vol. 1): 5 (Robin II): 4 (Robin III): 6 (vol. 4): 185 (including issues #0 and 1,000,000), plus 7 Annuals (vol. 5): 17",
+     "source_url": "https://en.wikipedia.org/wiki/Robin_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (1993–2009)",
+     "issues": null,
+     "issue_count": 185,
+     "start": "1993-11",
+     "end": "2009-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| date = (vol. 1) January 1991 – May 1991 (Robin II: The Joker's Wild!) October 1991 – December 1991 (Robin III: Cry of the Huntress) December 1992 – March 1993 (vol. 4) November 1993 – April 2009 (vol. 5) April 2021 – August 2022 | issues = (vol. 1): 5 (Robin II): 4 (Robin III): 6 (vol. 4): 185 (including issues #0 and 1,000,000), plus 7 Annuals (vol. 5): 17",
+     "source_url": "https://en.wikipedia.org/wiki/Robin_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2021–2022)",
+     "issues": null,
+     "issue_count": 17,
+     "start": "2021-04",
+     "end": "2022-08",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = (vol. 1) January 1991 – May 1991 (Robin II: The Joker's Wild!) October 1991 – December 1991 (Robin III: Cry of the Huntress) December 1992 – March 1993 (vol. 4) November 1993 – April 2009 (vol. 5) April 2021 – August 2022 | issues = (vol. 1): 5 (Robin II): 4 (Robin III): 6 (vol. 4): 185 (including issues #0 and 1,000,000), plus 7 Annuals (vol. 5): 17",
+     "source_url": "https://en.wikipedia.org/wiki/Robin_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "blue-beetle-comic",
+   "title": "Blue Beetle",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Blue Beetle (comic book)",
+   "imprint": null,
+   "characters": [
+    "Blue Beetle"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Vols. 1-5 (1940-1968) were published by Fox Feature Syndicate and Charlton Comics, not DC (publisher line quoted), so omitted.",
+   "volumes": [
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (1986–1988)",
+     "issues": null,
+     "issue_count": 24,
+     "start": "1986-06",
+     "end": "1988-05",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| publisher = Fox Feature Syndicate / Charlton Comics / DC Comics | date = Vol. 6: June 1986 – May 1988 Vol. 7: May 2006 – February 2009 Vol. 8: September 2011 – January 2013 Vol. 9: September 2016 – February 2018 Vol. 10: September 2023 – July 2024 | issues = Vol. 6: 24 Vol. 7: 36 Vol. 8: 17 (numbered 1–12; 0; 13–16) Vol. 9: 19 (Includes a DC Rebirth one-shot) Vol. 10: 8",
+     "source_url": "https://en.wikipedia.org/wiki/Blue_Beetle_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2006–2009)",
+     "issues": null,
+     "issue_count": 36,
+     "start": "2006-05",
+     "end": "2009-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| publisher = Fox Feature Syndicate / Charlton Comics / DC Comics | date = Vol. 6: June 1986 – May 1988 Vol. 7: May 2006 – February 2009 Vol. 8: September 2011 – January 2013 Vol. 9: September 2016 – February 2018 Vol. 10: September 2023 – July 2024 | issues = Vol. 6: 24 Vol. 7: 36 Vol. 8: 17 (numbered 1–12; 0; 13–16) Vol. 9: 19 (Includes a DC Rebirth one-shot) Vol. 10: 8",
+     "source_url": "https://en.wikipedia.org/wiki/Blue_Beetle_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2011–2013)",
+     "issues": "#1–12, #0, #13–16",
+     "issue_count": 17,
+     "start": "2011-09",
+     "end": "2013-01",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| publisher = Fox Feature Syndicate / Charlton Comics / DC Comics | date = Vol. 6: June 1986 – May 1988 Vol. 7: May 2006 – February 2009 Vol. 8: September 2011 – January 2013 Vol. 9: September 2016 – February 2018 Vol. 10: September 2023 – July 2024 | issues = Vol. 6: 24 Vol. 7: 36 Vol. 8: 17 (numbered 1–12; 0; 13–16) Vol. 9: 19 (Includes a DC Rebirth one-shot) Vol. 10: 8",
+     "source_url": "https://en.wikipedia.org/wiki/Blue_Beetle_(comic_book)"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2016–2018)",
+     "issues": null,
+     "issue_count": 19,
+     "start": "2016-09",
+     "end": "2018-02",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| publisher = Fox Feature Syndicate / Charlton Comics / DC Comics | date = Vol. 6: June 1986 – May 1988 Vol. 7: May 2006 – February 2009 Vol. 8: September 2011 – January 2013 Vol. 9: September 2016 – February 2018 Vol. 10: September 2023 – July 2024 | issues = Vol. 6: 24 Vol. 7: 36 Vol. 8: 17 (numbered 1–12; 0; 13–16) Vol. 9: 19 (Includes a DC Rebirth one-shot) Vol. 10: 8",
+     "source_url": "https://en.wikipedia.org/wiki/Blue_Beetle_(comic_book)"
+    },
+    {
+     "key": "vol-10",
+     "label": "Vol. 10 (2023–2024)",
+     "issues": null,
+     "issue_count": 8,
+     "start": "2023-09",
+     "end": "2024-07",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "| publisher = Fox Feature Syndicate / Charlton Comics / DC Comics | date = Vol. 6: June 1986 – May 1988 Vol. 7: May 2006 – February 2009 Vol. 8: September 2011 – January 2013 Vol. 9: September 2016 – February 2018 Vol. 10: September 2023 – July 2024 | issues = Vol. 6: 24 Vol. 7: 36 Vol. 8: 17 (numbered 1–12; 0; 13–16) Vol. 9: 19 (Includes a DC Rebirth one-shot) Vol. 10: 8",
+     "source_url": "https://en.wikipedia.org/wiki/Blue_Beetle_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "aquaman-comic",
+   "title": "Aquaman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Aquaman",
+   "imprint": null,
+   "characters": [
+    "Aquaman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Aquaman has no series infobox on Wikipedia; every date comes from prose in the character article, so vol. 5 start and vol. 6/8 end are null and others year-only; needs a second source. Vol. 3 (1989 five-issue miniseries) omitted as a limited series with no stated dates. Vol. 4 given start year only, status released (cancelled after 13 issues). Vol. 6 and 8 end dates not stated; status \"released\" is inferred from the later volume starting.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1962–1971; revived 1977–1978)",
+     "issues": "#1–56; #57–63",
+     "issue_count": 63,
+     "start": "1962-02",
+     "end": "1978",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "the first Aquaman solo series began, with the first issue cover-dated February 1962 ... would last 56 issues in its initial run until 1971 ... revival of the Aquaman solo series in 1977, resuming the initial run's numbering at #57; however, the series ended after just seven issues with #63 in 1978.",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (1991)",
+     "issues": null,
+     "issue_count": 13,
+     "start": "1991",
+     "end": null,
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "A new ongoing series, Aquaman (vol. 4), began in 1991, but was cancelled after 13 issues.",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (to 2001)",
+     "issues": null,
+     "issue_count": 75,
+     "start": null,
+     "end": "2001",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "a new ongoing series, Aquaman (vol. 5), which lasted until 2001 with 75 issues altogether",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2003–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2003",
+     "end": null,
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "Aquaman (vol. 6) was launched in 2003, following on from the Obsidian Age storyline in JLA.",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": null,
+     "start": "2011",
+     "end": "2016",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "The New 52 continuity reboot in September 2011 saw the beginning of the ongoing series Aquaman (vol. 7) ... ending with issue #52 in 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2016–)",
+     "issues": null,
+     "issue_count": 66,
+     "start": "2016",
+     "end": null,
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "Aquaman: Rebirth one-shot, preceding the launch of the ongoing series Aquaman (vol. 8), which ended with issue #66.",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2025–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2025-01",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "In January 2025 a new ongoing series began with Aquaman (vol. 9) as part of the DC All In initiative.",
+     "source_url": "https://en.wikipedia.org/wiki/Aquaman"
+    }
+   ]
+  },
+  {
+   "id": "catwoman-comic",
+   "title": "Catwoman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Catwoman",
+   "imprint": null,
+   "characters": [
+    "Catwoman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "From the \"List of Catwoman titles\" in the Catwoman character article (no series infobox). Year-only dates. Vol. 5 shown ongoing per that list; no end date or count stated.",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1993–2001)",
+     "issues": "#1–94",
+     "issue_count": 94,
+     "start": "1993",
+     "end": "2001",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "* Catwoman (vol. 2) #1–94 (1993–2001)",
+     "source_url": "https://en.wikipedia.org/wiki/Catwoman"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2002–2010)",
+     "issues": "#1–83",
+     "issue_count": 83,
+     "start": "2002",
+     "end": "2010",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "* Catwoman (vol. 3) #1–83 (2002–2008, 2010)",
+     "source_url": "https://en.wikipedia.org/wiki/Catwoman"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 52,
+     "start": "2011",
+     "end": "2016",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "* Catwoman (vol. 4) #1–52 (2011–2016)",
+     "source_url": "https://en.wikipedia.org/wiki/Catwoman"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2018–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018",
+     "end": null,
+     "status": "ongoing",
+     "era": "Rebirth",
+     "date_quote": "* Catwoman (vol. 5) #1–ongoing (2018–present)",
+     "source_url": "https://en.wikipedia.org/wiki/Catwoman"
+    }
+   ]
+  },
+  {
+   "id": "gotham-city-sirens-comic",
+   "title": "Gotham City Sirens",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Catwoman",
+   "imprint": null,
+   "characters": [
+    "Catwoman",
+    "Poison Ivy",
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "From the Catwoman article title list.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2009–2011)",
+     "issues": "#1–26",
+     "issue_count": 26,
+     "start": "2009",
+     "end": "2011",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "* Gotham City Sirens #1–26 (2009–2011) (Catwoman co-stars in the title alongside Poison Ivy and Harley Quinn)",
+     "source_url": "https://en.wikipedia.org/wiki/Catwoman"
+    }
+   ]
+  },
+  {
+   "id": "green-lantern-corps-comic",
+   "title": "Green Lantern Corps",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Green Lantern Corps",
+   "imprint": null,
+   "characters": [
+    "Green Lantern Corps"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "From the title list in the Green Lantern Corps article. Vol. 1 and the 1990s series are not dated there and are omitted.",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2006–2011)",
+     "issues": "#1–63",
+     "issue_count": 63,
+     "start": "2006-08",
+     "end": "2011-08",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "* Green Lantern Corps (vol. 2) #1 – 63 (August 2006 – August 2011) * Green Lantern Corps (vol. 3) #1 – 40 (September 2011 – March 2015) * Green Lantern Corps (vol. 4) #1- (February 2025 – )",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_Corps"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2011–2015)",
+     "issues": "#1–40",
+     "issue_count": 40,
+     "start": "2011-09",
+     "end": "2015-03",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "* Green Lantern Corps (vol. 2) #1 – 63 (August 2006 – August 2011) * Green Lantern Corps (vol. 3) #1 – 40 (September 2011 – March 2015) * Green Lantern Corps (vol. 4) #1- (February 2025 – )",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_Corps"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2025–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2025-02",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "* Green Lantern Corps (vol. 2) #1 – 63 (August 2006 – August 2011) * Green Lantern Corps (vol. 3) #1 – 40 (September 2011 – March 2015) * Green Lantern Corps (vol. 4) #1- (February 2025 – )",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern_Corps"
+    }
+   ]
+  },
+  {
+   "id": "hawkman-comic",
+   "title": "Hawkman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Hawkman",
+   "imprint": null,
+   "characters": [
+    "Hawkman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Hawkman article has no series infobox; prose only. Other volumes (including 2018 series) not dated in the text read, so omitted.",
+   "volumes": [
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2002–2007)",
+     "issues": "#1–66",
+     "issue_count": 66,
+     "start": "2002",
+     "end": "2007-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "Hawkman was reincarnated and given a new series in 2002 entitled Hawkman vol. 4. This series was cancelled with issue #66 in July 2007.",
+     "source_url": "https://en.wikipedia.org/wiki/Hawkman"
+    }
+   ]
+  },
+  {
+   "id": "martian-manhunter-comic",
+   "title": "Martian Manhunter",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Martian Manhunter",
+   "imprint": null,
+   "characters": [
+    "Martian Manhunter"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Only the 1998 ongoing series has a stated date in the article prose; end date not read (null). Later series are not dated in the text read. Absolute Martian Manhunter is under absolute-universe.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Ongoing series (1998–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1998",
+     "end": null,
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "Martian Manhunter began as an ongoing series in 1998, written by John Ostrander and illustrated by Tom Mandrake",
+     "source_url": "https://en.wikipedia.org/wiki/Martian_Manhunter"
+    }
+   ]
+  },
+  {
+   "id": "jla-comic",
+   "title": "JLA",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Prose in the Justice League article; no series infobox. Justice League of America (1960 series) own-series start is not stated in that text (only the March 1960 Brave and the Bold #28 tryout), so omitted rather than guessed.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "JLA (1997–2006)",
+     "issues": null,
+     "issue_count": 126,
+     "start": "1997-01",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "The ongoing series began its monthly run in January 1997, and concluded in April 2006 after 126 issues.",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-dark-comic",
+   "title": "Justice League Dark",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League",
+   "imprint": null,
+   "characters": [
+    "Justice League Dark"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Prose only. Vol. 1 end date not stated in the text read.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2011–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2011",
+     "end": null,
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "In 2011, DC Comics also released a spin-off title called Justice League Dark",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2018–2021)",
+     "issues": null,
+     "issue_count": 29,
+     "start": "2018-07",
+     "end": "2021-02",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "A second volume of Justice League Dark ... ran regularly for 29 issues from July 2018 to February 2021.",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-odyssey-comic",
+   "title": "Justice League Odyssey",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Year-only dates from prose.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2018–2020)",
+     "issues": null,
+     "issue_count": 25,
+     "start": "2018",
+     "end": "2020",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "Justice League Odyssey that established its 25-issue run from 2018 to 2020.",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League"
+    }
+   ]
+  },
+  {
+   "id": "sandman-comic",
+   "title": "The Sandman",
+   "type": "comic",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "The Sandman (comic book)",
+   "imprint": "vertigo",
+   "characters": [
+    "Dream",
+    "Morpheus"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Standalone continuity: Wikipedia treats The Sandman as a Vertigo title; no era because it is not placed on the main-line reboot calendar here. Text says it moved to Vertigo from issue #47. Dream Hunters end date not stated (null).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "The Sandman (1989–1996)",
+     "issues": null,
+     "issue_count": 75,
+     "start": "1989-01",
+     "end": "1996-03",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = DC Comics (1989–1993) DC Vertigo (1993–2020; 2024–present) DC Black Label (2020–2024) | date = The Sandman (January 1989–March 1996) | issues = The Sandman (75)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)"
+    },
+    {
+     "key": "dream-hunters",
+     "label": "The Sandman: The Dream Hunters (1999)",
+     "issues": null,
+     "issue_count": 4,
+     "start": "1999",
+     "end": null,
+     "status": "released",
+     "era": null,
+     "date_quote": "| date = The Sandman: The Dream Hunters (1999) | issues = (4)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)"
+    },
+    {
+     "key": "overture",
+     "label": "The Sandman: Overture (2013–2015)",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2013-10",
+     "end": "2015-11",
+     "status": "released",
+     "era": null,
+     "date_quote": "| date = The Sandman: Overture (October 2013–November 2015) | issues = (6)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "hellblazer-comic",
+   "title": "Hellblazer",
+   "type": "comic",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Hellblazer",
+   "imprint": "vertigo",
+   "characters": [
+    "John Constantine"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Text: published by DC Comics since January 1988 and by Vertigo since March 1993 (#63); the 2019 revival ran under DC Black Label. Infobox says \"12 (new series)\" while the text says twenty-four issues for the 2019 revival, so counts for the two revival units are null. Standalone because Wikipedia places it in Vertigo.",
+   "volumes": [
+    {
+     "key": "original",
+     "label": "Original series (1988–2013)",
+     "issues": null,
+     "issue_count": 300,
+     "start": "1988-01",
+     "end": "2013-02",
+     "status": "released",
+     "era": null,
+     "date_quote": "| publisher = DC Comics / Vertigo / Titan Books / DC Black Label | date = January 1988 – February 2013; November 2019 – October 2020; January 2024 – December 2024 | issues = 300 (original series) / 12 (new series)",
+     "source_url": "https://en.wikipedia.org/wiki/Hellblazer"
+    },
+    {
+     "key": "black-label-2019",
+     "label": "Sandman Universe revival (2019–2020)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-11",
+     "end": "2020-10",
+     "status": "released",
+     "era": null,
+     "date_quote": "| date = ... November 2019 – October 2020 ... (text: revived in November 2019 for twenty-four issues as part of The Sandman Universe line, under the DC Black Label brand)",
+     "source_url": "https://en.wikipedia.org/wiki/Hellblazer"
+    },
+    {
+     "key": "2024",
+     "label": "Hellblazer (2024)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2024-01",
+     "end": "2024-12",
+     "status": "released",
+     "era": null,
+     "date_quote": "| date = ... January 2024 – December 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Hellblazer"
+    }
+   ]
+  }
+ ]
+}

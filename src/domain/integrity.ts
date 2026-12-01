@@ -115,7 +115,7 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
     for (const id of [...(t.label ? [t.label] : []), ...t.also_labels]) {
       const l = studios.get(id);
       if (!l) err('ref-label', where, `label "${id}" not in registry`);
-      else if (l.kind !== 'label') warn('label-kind', where, `label "${id}" is a ${l.kind}`);
+      else if (l.kind !== 'label' && l.kind !== 'imprint') warn('label-kind', where, `label "${id}" is a ${l.kind}`);
     }
     if (t.label && t.also_labels.includes(t.label)) err('label-duplicate', where, `label "${t.label}" repeated in also_labels`);
     if (!t.label && t.also_labels.length) err('label-main-missing', where, 'also_labels without a main label');

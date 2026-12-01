@@ -8847,5 +8847,1116 @@
     "group": null,
     "active": null,
     "note": ""
+  },
+  {
+    "id": "dc-comics",
+    "label": "DC Comics",
+    "short_label": "DC Comics",
+    "kind": "publisher",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "marvel-knights",
+    "label": "Marvel Knights",
+    "short_label": "Marvel Knights",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1998,
+      "to": 2013
+    },
+    "note": "Wikipedia: \"\"The imprint originated in 1998 when Marvel outsourced four titles ... to Joe Quesada and Jimmy Palmiotti's company Event Comics\"; \"Marvel Knights became dormant after 2013.\" Contained Earth-616 material.\""
+  },
+  {
+    "id": "marvel-max",
+    "label": "MAX",
+    "short_label": "MAX",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 2001,
+      "to": null
+    },
+    "note": "Wikipedia: \"\"MAX Comics was an imprint of Marvel Comics ... launched in 2001\"; \"Since 2012, the new works under the MAX imprint have been limited to the Punisher series ... MAX [is now] a rating\"; latest MAX issue Oct 2024 cover date; infobox | founded = 2001.\""
+  },
+  {
+    "id": "icon",
+    "label": "Icon Comics",
+    "short_label": "Icon Comics",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 2004,
+      "to": 2017
+    },
+    "note": "Wikipedia: \"\"Icon Comics was launched in 2004 ...\"; infobox | defunct = 2017; \"Following the move of Brian Michael Bendis ... to DC Comics in 2017, the Icon imprint has been dormant\". Creator-owned titles.\""
+  },
+  {
+    "id": "epic",
+    "label": "Epic Comics",
+    "short_label": "Epic Comics",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1982,
+      "to": 1996
+    },
+    "note": "Wikipedia: \"\"Epic Comics ... was an imprint of American publishing company Marvel Comics, active from 1982 to 1996.\" Name revived mid-2000s for a short pitch program.\""
+  },
+  {
+    "id": "ultimate-marvel",
+    "label": "Ultimate Marvel",
+    "short_label": "Ultimate Marvel",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 2000,
+      "to": 2015
+    },
+    "note": "Wikipedia: \"Infobox | startyr = 2000 | endyr = 2015; \"The imprint was launched in 2000 with the publication of the series Ultimate Spider-Man\". Earth-1610 line; later called Ultimate Comics.\""
+  },
+  {
+    "id": "marvel-adventures",
+    "label": "Marvel Adventures (formerly Marvel Age)",
+    "short_label": "Marvel Adventures (formerly Marvel Age)",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 2003,
+      "to": 2012
+    },
+    "note": "Wikipedia: \"\"Marvel Adventures, formerly Marvel Age, was an imprint of Marvel Comics intended for younger audiences\"; \"established as the Marvel Age imprint in 2003\"; \"In April 2012 it was replaced by the all new All Ages line\". Distinct from the 1983–1994 Marvel Age promo magazine.\""
+  },
+  {
+    "id": "marvel-uk",
+    "label": "Marvel UK",
+    "short_label": "Marvel UK",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1972,
+      "to": 1995
+    },
+    "note": "Wikipedia: \"\"Marvel UK was an imprint of Marvel Comics formed in 1972 ...\"; \"Panini Comics obtained the license to print Marvel material in 1995 and took over the UK office's remaining titles.\" End year is the Panini takeover, not an explicit dissolution date.\""
+  },
+  {
+    "id": "star-comics",
+    "label": "Star Comics",
+    "short_label": "Star Comics",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1984,
+      "to": 1988
+    },
+    "note": "Wikipedia: \"\"Star Comics was an imprint of Marvel Comics that began in 1984 ... The last comic published under the imprint featured a May 1988 cover date\".\""
+  },
+  {
+    "id": "amalgam",
+    "label": "Amalgam Comics",
+    "short_label": "Amalgam Comics",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1996,
+      "to": 1997
+    },
+    "note": "Wikipedia: \"Joint DC/Marvel imprint: \"12 one-shots ... published in April 1996\"; \"A second set of 12 one-shots followed one year later in June 1997\". Shared with DC; the DC agent may list it too.\""
+  },
+  {
+    "id": "absolute-universe",
+    "label": "Absolute Universe",
+    "short_label": "Absolute Universe",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2024,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 2024 | status = Active\""
+  },
+  {
+    "id": "all-star",
+    "label": "All Star",
+    "short_label": "All Star",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2005,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = September 2005 | status = Inactive\""
+  },
+  {
+    "id": "amalgam-comics",
+    "label": "Amalgam Comics",
+    "short_label": "Amalgam Comics",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1996,
+      "to": 1997
+    },
+    "note": "Wikipedia: \"| founded = 1996 | defunct = 1997\""
+  },
+  {
+    "id": "dc-black-label",
+    "label": "DC Black Label",
+    "short_label": "DC Black Label",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2018,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 2018 | status = Active\""
+  },
+  {
+    "id": "dc-focus",
+    "label": "DC Focus",
+    "short_label": "DC Focus",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2004,
+      "to": 2005
+    },
+    "note": "Wikipedia: \"| founded = 2004 | defunct = mid-2005\""
+  },
+  {
+    "id": "dc-ink",
+    "label": "DC Ink",
+    "short_label": "DC Ink",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2018,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 2018 | status = Active\""
+  },
+  {
+    "id": "dc-zoom",
+    "label": "DC Zoom",
+    "short_label": "DC Zoom",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2018,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 2018 | status = Active\""
+  },
+  {
+    "id": "earth-m",
+    "label": "Earth M",
+    "short_label": "Earth M",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2020,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 2020 | status = Active\""
+  },
+  {
+    "id": "earth-one",
+    "label": "Earth One",
+    "short_label": "Earth One",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2009,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 2009 | status = Active\""
+  },
+  {
+    "id": "elseworlds-imprint",
+    "label": "Elseworlds",
+    "short_label": "Elseworlds",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1989,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 1989\""
+  },
+  {
+    "id": "helix",
+    "label": "Helix",
+    "short_label": "Helix",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1996,
+      "to": 1998
+    },
+    "note": "Wikipedia: \"| founded = July 1996 | defunct = 1998\""
+  },
+  {
+    "id": "impact-comics",
+    "label": "Impact Comics",
+    "short_label": "Impact Comics",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1991,
+      "to": 1993
+    },
+    "note": "Wikipedia: \"| founded = 1991 | defunct = 1993\""
+  },
+  {
+    "id": "johnny-dc",
+    "label": "Johnny DC",
+    "short_label": "Johnny DC",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2004,
+      "to": 2012
+    },
+    "note": "Wikipedia: \"| founded = September 2004 | defunct = 2012\""
+  },
+  {
+    "id": "minx",
+    "label": "Minx",
+    "short_label": "Minx",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2007,
+      "to": 2008
+    },
+    "note": "Wikipedia: \"| founded = 2007 | defunct = 2008\""
+  },
+  {
+    "id": "paradox-press",
+    "label": "Paradox Press",
+    "short_label": "Paradox Press",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1994,
+      "to": 2001
+    },
+    "note": "Wikipedia: \"| founded = 1994 | defunct = 2001\""
+  },
+  {
+    "id": "piranha-press",
+    "label": "Piranha Press",
+    "short_label": "Piranha Press",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1989,
+      "to": 1994
+    },
+    "note": "Wikipedia: \"| founded = 1989 | defunct = 1994\""
+  },
+  {
+    "id": "tangent-comics",
+    "label": "Tangent Comics",
+    "short_label": "Tangent Comics",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1997,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 1997 | status = Inactive (since 2009)\""
+  },
+  {
+    "id": "vertigo",
+    "label": "Vertigo",
+    "short_label": "Vertigo",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1993,
+      "to": null
+    },
+    "note": "Wikipedia: \"| founded = 1993\""
+  },
+  {
+    "id": "americas-best-comics",
+    "label": "America's Best Comics",
+    "short_label": "America's Best Comics",
+    "kind": "imprint",
+    "parent": "wildstorm",
+    "group": null,
+    "active": {
+      "from": 1999,
+      "to": 2010
+    },
+    "note": "Wikipedia: \"| founded = 1999 | defunct = 2010\""
+  },
+  {
+    "id": "zuda-comics",
+    "label": "Zuda Comics",
+    "short_label": "Zuda Comics",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2007,
+      "to": 2010
+    },
+    "note": "Wikipedia: \"| founded = July 9, 2007 | defunct = September 27, 2010\""
+  },
+  {
+    "id": "wonder-comics",
+    "label": "Wonder Comics",
+    "short_label": "Wonder Comics",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2018,
+      "to": 2021
+    },
+    "note": "Wikipedia: \"| founded = 2018 | defunct = 2021\""
+  },
+  {
+    "id": "young-animal",
+    "label": "Young Animal",
+    "short_label": "Young Animal",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2016,
+      "to": 2021
+    },
+    "note": "Wikipedia: \"| founded = 2016 | defunct = 2021\""
+  },
+  {
+    "id": "first-wave",
+    "label": "First Wave",
+    "short_label": "First Wave",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2009,
+      "to": 2011
+    },
+    "note": "Wikipedia: \"| founded = 2009 | defunct = 2011\""
+  },
+  {
+    "id": "hanna-barbera-beyond",
+    "label": "Hanna-Barbera Beyond",
+    "short_label": "Hanna-Barbera Beyond",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2016,
+      "to": 2019
+    },
+    "note": "Wikipedia: \"| founded = 2016 | defunct = 2019\""
+  },
+  {
+    "id": "red-circle",
+    "label": "Red Circle",
+    "short_label": "Red Circle",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2009,
+      "to": 2011
+    },
+    "note": "Wikipedia: \"| founded = 2009 | defunct = 2011\""
+  },
+  {
+    "id": "new-age-of-heroes",
+    "label": "The New Age of Heroes",
+    "short_label": "The New Age of Heroes",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 2017,
+      "to": 2020
+    },
+    "note": "Wikipedia: \"| founded = 2017 | defunct = 2020\""
+  },
+  {
+    "id": "milestone",
+    "label": "Milestone",
+    "short_label": "Milestone",
+    "kind": "imprint",
+    "parent": "dc-comics",
+    "group": null,
+    "active": {
+      "from": 1993,
+      "to": null
+    },
+    "note": "Wikipedia: \"The company was founded in 1993 by a coalition of African-American artists and writers ... which were published and distributed by DC Comics\""
+  },
+  {
+    "id": "lightyear-entertainment",
+    "label": "Lightyear Entertainment",
+    "short_label": "Lightyear Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "superman-inc",
+    "label": "Superman Inc.",
+    "short_label": "Superman Inc.",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "motion-pictures-for-television",
+    "label": "Motion Pictures for Television",
+    "short_label": "Motion Pictures for Television",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "greenway-productions",
+    "label": "Greenway Productions",
+    "short_label": "Greenway Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "the-douglas-s-cramer-co",
+    "label": "The Douglas S. Cramer Co.",
+    "short_label": "The Douglas S. Cramer Co.",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "batfilm-productions-inc",
+    "label": "Batfilm Productions, Inc.",
+    "short_label": "Batfilm Productions, Inc.",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "pet-fly-productions",
+    "label": "Pet Fly Productions",
+    "short_label": "Pet Fly Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "gangbuster-films-inc",
+    "label": "Gangbuster Films Inc.",
+    "short_label": "Gangbuster Films Inc.",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "flash-film-works",
+    "label": "Flash Film Works",
+    "short_label": "Flash Film Works",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "wonderland-sound-and-vision",
+    "label": "Wonderland Sound and Vision",
+    "short_label": "Wonderland Sound and Vision",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "ehsugadee-productions",
+    "label": "Ehsugadee Productions",
+    "short_label": "Ehsugadee Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "array-filmworks",
+    "label": "ARRAY Filmworks",
+    "short_label": "ARRAY Filmworks",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "berlanti-productions",
+    "label": "Berlanti Productions",
+    "short_label": "Berlanti Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "artisan-entertainment",
+    "label": "Artisan Entertainment",
+    "short_label": "Artisan Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "dc-entertainment",
+    "label": "DC Entertainment",
+    "short_label": "DC Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "atomic-monster",
+    "label": "Atomic Monster",
+    "short_label": "Atomic Monster",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "multiverse-cowboy",
+    "label": "Multiverse Cowboy",
+    "short_label": "Multiverse Cowboy",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "troll-court-entertainment",
+    "label": "Troll Court Entertainment",
+    "short_label": "Troll Court Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "mattel",
+    "label": "Mattel",
+    "short_label": "Mattel",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "spondoolie-productions",
+    "label": "Spondoolie Productions",
+    "short_label": "Spondoolie Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "short-drive-entertainment",
+    "label": "Short Drive Entertainment",
+    "short_label": "Short Drive Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "nightshade",
+    "label": "Nightshade",
+    "short_label": "Nightshade",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "future-investigations",
+    "label": "Future Investigations",
+    "short_label": "Future Investigations",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "purepop-inc",
+    "label": "PurePop Inc.",
+    "short_label": "PurePop Inc.",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "stoopid-monkey",
+    "label": "Stoopid Monkey",
+    "short_label": "Stoopid Monkey",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "miller-gough-ink",
+    "label": "Miller/Gough Ink",
+    "short_label": "Miller/Gough Ink",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "eidos-interactive",
+    "label": "Eidos Interactive",
+    "short_label": "Eidos Interactive",
+    "kind": "publisher",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "new-regency-productions",
+    "label": "New Regency Productions",
+    "short_label": "New Regency Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "park-entertainment",
+    "label": "Park Entertainment",
+    "short_label": "Park Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "idiot-box-productions",
+    "label": "Idiot Box Productions",
+    "short_label": "Idiot Box Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "square-head-pictures",
+    "label": "Square Head Pictures",
+    "short_label": "Square Head Pictures",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "illiterate-manifesto",
+    "label": "Illiterate Manifesto",
+    "short_label": "Illiterate Manifesto",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "linson-entertainment",
+    "label": "Linson Entertainment",
+    "short_label": "Linson Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "101-studios",
+    "label": "101 Studios",
+    "short_label": "101 Studios",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "paramount-television-studios",
+    "label": "Paramount Television Studios",
+    "short_label": "Paramount Television Studios",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "catch-fire",
+    "label": "Catch Fire",
+    "short_label": "Catch Fire",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "high-bridge-entertainment",
+    "label": "High Bridge Entertainment",
+    "short_label": "High Bridge Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "amc-networks-content-room",
+    "label": "AMC Networks Content Room",
+    "short_label": "AMC Networks Content Room",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "lynch-frost-productions",
+    "label": "Lynch/Frost Productions",
+    "short_label": "Lynch/Frost Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "absurda",
+    "label": "Absurda",
+    "short_label": "Absurda",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "albert-kim-pictures",
+    "label": "Albert Kim Pictures",
+    "short_label": "Albert Kim Pictures",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "titmouse",
+    "label": "Titmouse",
+    "short_label": "Titmouse",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "fazekas-penny-arcade",
+    "label": "Fazekas Penny Arcade",
+    "short_label": "Fazekas Penny Arcade",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "diga-vision",
+    "label": "DiGa Vision",
+    "short_label": "DiGa Vision",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "renaissance-pictures",
+    "label": "Renaissance Pictures",
+    "short_label": "Renaissance Pictures",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "stone-television",
+    "label": "Stone Television",
+    "short_label": "Stone Television",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "united-artists",
+    "label": "United Artists",
+    "short_label": "United Artists",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "living-doll-productions",
+    "label": "Living Doll Productions",
+    "short_label": "Living Doll Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "david-kirschner-productions",
+    "label": "David Kirschner Productions",
+    "short_label": "David Kirschner Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "la-sienaga-productions",
+    "label": "La Sienaga Productions",
+    "short_label": "La Sienaga Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "pheidippides",
+    "label": "Pheidippides",
+    "short_label": "Pheidippides",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "hoya-productions",
+    "label": "Hoya Productions",
+    "short_label": "Hoya Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "morgan-creek-entertainment",
+    "label": "Morgan Creek Entertainment",
+    "short_label": "Morgan Creek Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "solana-films",
+    "label": "Solana Films",
+    "short_label": "Solana Films",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "atlantique-productions",
+    "label": "Atlantique Productions",
+    "short_label": "Atlantique Productions",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "marv-films",
+    "label": "Marv Films",
+    "short_label": "Marv Films",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "marv-studios",
+    "label": "Marv Studios",
+    "short_label": "Marv Studios",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "interscope-communications",
+    "label": "Interscope Communications",
+    "short_label": "Interscope Communications",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "troopstar",
+    "label": "Troopstar",
+    "short_label": "Troopstar",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "metro-goldwyn-mayer-pictures",
+    "label": "Metro-Goldwyn-Mayer Pictures",
+    "short_label": "Metro-Goldwyn-Mayer Pictures",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "rysher-entertainment",
+    "label": "Rysher Entertainment",
+    "short_label": "Rysher Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "fireworks-entertainment",
+    "label": "Fireworks Entertainment",
+    "short_label": "Fireworks Entertainment",
+    "kind": "studio",
+    "parent": null,
+    "group": null,
+    "active": null,
+    "note": ""
+  },
+  {
+    "id": "marvel-edge",
+    "label": "Marvel Edge",
+    "short_label": "Marvel Edge",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1995,
+      "to": 1996
+    },
+    "note": "Wikipedia: \"The imprint was launched with the storyline \"Over the Edge\" (beginning in comics cover-dated September 1995) ... The Marvel Edge imprint was discontinued after all comics were published with a cover-date of April 1996.\""
   }
 ]

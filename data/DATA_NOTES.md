@@ -1017,3 +1017,37 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - Studio filled in where it was "not stated" (36 titles), including Katherine Tegen Books, the HarperCollins imprint for the Divergent books.
   - Left as "not stated": titles whose infobox names only a distributor (The Return of Swamp Thing, Adventures of Captain Marvel, Spy Smasher), and titles with several production companies that weren't resolved yet.
   - Not used as labels: Adult Swim (a programming block) and Lucasfilm Games (a licensing credit).
+
+## Studios filled in (2026-12-01)
+- Script `scripts/migrations/2026-12-01-studio-fill.ts`; research in `data/sources/research/studio-fill-2026-12-01.json`.
+- 156 titles that said "studio not stated" now name the first company in their Wikipedia infobox (`studio` / `production_companies` / `company` for screen titles, `publisher` for books, `developer` for games). Each entry was re-checked against the live article.
+- Labels found at the same time:
+  - The Kingsman comics are Icon (Marvel's creator-owned imprint).
+- Left as "not stated":
+  - Titles whose infobox names only a distributor (Adventures of Captain Marvel, Spy Smasher, Exorcist II).
+  - 4 entries that failed the re-check (Superboy 1988, The Batman 2004, Legion of Super-Heroes 2006, Allegiant).
+  - Kingsman: The Secret Service (its list could not be read).
+  - Titles with no Wikipedia article or no infobox value.
+
+## Marvel and DC comics (2026-12-01, R-85)
+- Script `scripts/migrations/2026-12-01-comics.ts`; research in `data/sources/research/comics-{marvel,dc}-{events,flagship}.json`. Dates are from Wikipedia infobox or list-page lines (quoted in each unit's release note). The script rebuilds the comics continuities from those files each time it runs.
+- Order and dates:
+  - No in-universe years (sliding timescale). Story order is publication order, marked `inferred`.
+  - Event dates from story-arc infoboxes span the whole storyline, including tie-ins.
+  - Some DC events are year-only, from Wikipedia's crossover table.
+  - When the end is given only as the start's year (e.g. "2011" after "May 2011"), it is dropped.
+  - Volumes with no date in any source are left out (R-79): Superman vols. 2–3, Aquaman vol. 5, and three others.
+- Placement:
+  - Events are stored as comics (limited series), with "Crossover event." in the notes. Same-name events get their start year (Secret Wars [1984] / [2015], Heroes Reborn [1996] / [2021]).
+  - Line-wide initiatives (Dark Reign, Heroic Age, Marvel Legacy, Dawn/Reign/Fall of X) are included and flagged.
+  - Placed as defaults, since Wikipedia doesn't say which continuity they belong to:
+    - Age of Apocalypse and Age of X: in 616 (published as 616 line events).
+    - Spider-Gwen (Earth-65), Punisher MAX, Marvel Noir, Marvel Zombies and Mangaverse: in Marvel standalone.
+    - The Long Halloween, Dark Victory and Tales from the Dark Multiverse: in the DC main line.
+    - The Killing Joke, Watchmen and V for Vendetta: in DC standalone.
+  - DC main-line volumes carry the era in which they started (Comics era filter).
+- Imprints: an imprint is a label when the whole title was published under it. A per-volume imprint (Daredevil vol. 2, Marvel Knights) goes in that volume's notes.
+- Known gaps (no dated Wikipedia source yet):
+  - Marvel: Black Panther, Captain Marvel, Ms. Marvel, She-Hulk, Guardians of the Galaxy, Hawkeye.
+  - DC: Justice League (1960/2011/2018), Justice League International, Green Arrow, Doom Patrol, Legion of Super-Heroes, Superboy, Booster Gold, Batwoman, Batman and Robin; also the events Onslaught and Korvac Saga.
+

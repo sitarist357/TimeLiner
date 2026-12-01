@@ -161,3 +161,6 @@
 - [ ] Feedback: set FORM_ID once the Formspree form exists (needs the owner's account)
 - [ ] Cast & crew (npm run credits) for the wave 10/11 universes
 - [ ] Volumes + events for more manga; arcs where fan wikis add ranges
+- [x] R-85 Marvel and DC comics: 216 events and 93 flagship series (642 units), imprints as labels
+- [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
+- [ ] Studios still not stated: about 50 titles (no Wikipedia article, no infobox value, or distributor only)

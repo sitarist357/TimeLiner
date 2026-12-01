@@ -3909,5 +3909,131 @@
       "https://en.wikipedia.org/wiki/Gotham_Knights_(video_game)"
     ],
     "notes": ""
+  },
+  {
+    "id": "dc-comics-main",
+    "universe": "dc",
+    "name": "DC Comics main line",
+    "short_name": "DC comics",
+    "order": 98,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "comics-era"
+    ],
+    "alt_orders": [],
+    "description": "The main DC Universe line across its reboots (Golden Age to All In; see the Comics era filter): line-wide events and the flagship series, in publication order (comics run on a sliding timescale).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/DC_Universe"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "absolute-universe",
+    "universe": "dc",
+    "name": "DC Absolute Universe",
+    "short_name": "Absolute",
+    "order": 99,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "DC's Absolute Universe line (2024–), separate from the main line.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/DC_All_In"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dc-earth-one",
+    "universe": "dc",
+    "name": "DC Earth One",
+    "short_name": "Earth One",
+    "order": 100,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Earth One graphic novels, a separate continuity.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/DC_Earth_One"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dc-comics-standalone",
+    "universe": "dc",
+    "name": "DC Comics: Elseworlds, Black Label and other standalone books",
+    "short_name": "Standalone comics",
+    "order": 101,
+    "kind": "standalone-collection",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "DC comics outside the main line (Elseworlds, Black Label…). Each stands alone.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Elseworlds"
+    ],
+    "notes": ""
   }
 ]

@@ -52,7 +52,7 @@ export const doneVerb = (t: TitleType) => ({ print: 'read', audio: 'listened to'
 export const releaseWord = (t: TitleType) => ({ print: 'Published', audio: 'First broadcast', stage: 'First performance', game: 'Released', screen: 'Released' } as const)[mediumOf(t)];
 
 export function unitDisplayName(t: Title, u: Unit, titleName = t.title): string {
-  return t.units.length === 1 && /^(Film|Special|Short film|Miniseries|Season 1|Novel|Novella|Book|Short story|Anthology)$/.test(u.label) ? titleName : `${titleName} — ${u.label}`;
+  return t.units.length === 1 && /^(Film|Special|Short film|Miniseries|Season 1|Novel|Novella|Book|Short story|Anthology|Event)$/.test(u.label) ? titleName : `${titleName} — ${u.label}`;
 }
 
 const YEAR_IN_PARENS = /\s*\((\d{4})\s*([^)]*)\)/;

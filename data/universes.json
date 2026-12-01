@@ -170,6 +170,67 @@
             "parent": null
           }
         ]
+      },
+      {
+        "id": "comics-era",
+        "label": "Comics era",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "golden-age",
+            "label": "Golden Age",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "silver-age",
+            "label": "Silver Age",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "bronze-age",
+            "label": "Bronze Age",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "post-crisis",
+            "label": "Post-Crisis",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "new-52",
+            "label": "New 52",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "rebirth",
+            "label": "Rebirth",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "infinite-frontier",
+            "label": "Infinite Frontier",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "dawn-of-dc",
+            "label": "Dawn of DC",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "all-in",
+            "label": "All In",
+            "order": 9,
+            "parent": null
+          }
+        ]
       }
     ],
     "data_dir": "dc",

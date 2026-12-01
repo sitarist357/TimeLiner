@@ -1331,5 +1331,191 @@
       "https://en.wikipedia.org/wiki/Marvel's_Guardians_of_the_Galaxy"
     ],
     "notes": ""
+  },
+  {
+    "id": "marvel-616-comics",
+    "universe": "marvel",
+    "name": "Marvel Comics (Earth-616)",
+    "short_name": "616 comics",
+    "order": 20,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The main Marvel Comics line: line-wide events and the flagship series, in publication order (comics run on a sliding timescale).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Earth-616"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "ultimate-marvel-1610",
+    "universe": "marvel",
+    "name": "Ultimate Marvel (Earth-1610), 2000–2015",
+    "short_name": "Ultimate (1610)",
+    "order": 21,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Ultimate Marvel imprint's universe, 2000–2015.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Ultimate_Marvel"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "ultimate-universe-6160",
+    "universe": "marvel",
+    "name": "Ultimate Universe (Earth-6160), 2023–",
+    "short_name": "Ultimate (6160)",
+    "order": 22,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Ultimate Universe line begun in 2023, separate from Earth-1610.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Ultimate_Universe_(2023)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "marvel-2099-comics",
+    "universe": "marvel",
+    "name": "Marvel 2099 (Earth-928)",
+    "short_name": "2099",
+    "order": 23,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Marvel 2099 future line.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Marvel_2099"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "mc2-comics",
+    "universe": "marvel",
+    "name": "MC2 (Earth-982)",
+    "short_name": "MC2",
+    "order": 24,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The MC2 imprint (Spider-Girl and others).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/MC2_(comics)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "marvel-comics-standalone",
+    "universe": "marvel",
+    "name": "Marvel Comics: standalone and other realities",
+    "short_name": "Standalone comics",
+    "order": 25,
+    "kind": "standalone-collection",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Comics outside the main Marvel continuities (Marvel Noir, Marvel Zombies, Mangaverse…). Each stands alone.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Multiverse_(Marvel_Comics)"
+    ],
+    "notes": ""
   }
 ]

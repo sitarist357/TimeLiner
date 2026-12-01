@@ -1,0 +1,3211 @@
+{
+ "_meta": {
+  "publisher": "dc",
+  "part": "events",
+  "fetched": "2026-12-01",
+  "notes": "Dates are cover/publication dates as Wikipedia states them. Where Wikipedia text gives only a year, YYYY is used; where the crossover-events table (Publication history of DC Comics crossover events) is the only source, date_quote starts with \"T:\" and shows the table row (event || date). Era for dc-comics-main = era in which the event started, by Wikipedia reboot dates (Rebirth May/June 2016, Infinite Frontier 2021, Dawn of DC Jan 2023, All In Oct 2024). Core issue counts are from infoboxes/leads; null where not stated. tie_in_titles left empty (not collected in this pass).",
+  "skipped": [
+   "Hill House Comics, Sandman Universe, The Killing Zone, Edge, TSR (imprints): not collected / no usable dates in the collected text (Hill House launched ~2019 per article but not quoted here).",
+   "Crossover table rows from 2026 (Reign of the Superboys, Kingdom of Zod, Batman: Bad Seeds, First Light, DC K.O. 2025-2026): release status unknown (today is 2026-12), skipped.",
+   "Older pre-Crisis and minor crossovers in the table (Cosmic Odyssey, Janus Directive, War of the Gods, Trinity, etc.): minor, skipped to stay in scope.",
+   "Single-series story arcs (Batman: Year One, Year Two, Hush, A Death in the Family, R.I.P., Last Son, Secret Origin, Judas Contract, Great Darkness Saga): not events, left to the flagship-series agent.",
+   "DC/Marvel and other publisher crossovers (DC/Marvel 1976-2026, DC vs Marvel, etc.): not DC-internal events.",
+   "Batman: Black and White (multi-volume 1996/2013-14/2020), Earth One graphic novels (other agent), Absolute Universe series (Absolute Batman etc.), Mother Panic / Young Animal series: series, not events.",
+   "Day of Judgment cache key: the unqualified title resolves to Last Judgment; the right article is Day of Judgment (DC Comics)."
+  ]
+ },
+ "imprints": [
+  {
+   "id": "absolute-universe",
+   "name": "Absolute Universe",
+   "parent": "dc-comics",
+   "from": 2024,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2024 | status = Active",
+   "note": "Wikipedia calls it an imprint (and a shared universe, Alpha-World); modeled as its own continuity id absolute-universe in the brief."
+  },
+  {
+   "id": "all-star",
+   "name": "All Star",
+   "parent": "dc-comics",
+   "from": 2005,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = September 2005 | status = Inactive"
+  },
+  {
+   "id": "amalgam-comics",
+   "name": "Amalgam Comics",
+   "parent": "dc-comics+marvel-comics",
+   "from": 1996,
+   "to": 1997,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1996 | defunct = 1997"
+  },
+  {
+   "id": "dc-black-label",
+   "name": "DC Black Label",
+   "parent": "dc-comics",
+   "from": 2018,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2018 | status = Active"
+  },
+  {
+   "id": "dc-focus",
+   "name": "DC Focus",
+   "parent": "dc-comics",
+   "from": 2004,
+   "to": 2005,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2004 | defunct = mid-2005",
+   "note": "Years rounded from founded=2004 / defunct=mid-2005."
+  },
+  {
+   "id": "dc-ink",
+   "name": "DC Ink",
+   "parent": "dc-comics",
+   "from": 2018,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2018 | status = Active",
+   "note": "Renamed DC Graphic Novels for Young Adults (2019) per the Wikipedia article for that title."
+  },
+  {
+   "id": "dc-zoom",
+   "name": "DC Zoom",
+   "parent": "dc-comics",
+   "from": 2018,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2018 | status = Active",
+   "note": "Renamed DC Graphic Novels for Kids (2019) per the Wikipedia article for that title."
+  },
+  {
+   "id": "earth-m",
+   "name": "Earth M",
+   "parent": "dc-comics",
+   "from": 2020,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2020 | status = Active"
+  },
+  {
+   "id": "earth-one",
+   "name": "Earth One",
+   "parent": "dc-comics",
+   "from": 2009,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2009 | status = Active"
+  },
+  {
+   "id": "elseworlds",
+   "name": "Elseworlds",
+   "parent": "dc-comics",
+   "from": 1989,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1989",
+   "note": "List page infobox founded=1989; text says first Elseworlds title (Gotham by Gaslight) printed November 1989 and the line became an imprint with Batman: Holy Terror (October 1991)."
+  },
+  {
+   "id": "helix",
+   "name": "Helix",
+   "parent": "dc-comics",
+   "from": 1996,
+   "to": 1998,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = July 1996 | defunct = 1998"
+  },
+  {
+   "id": "impact-comics",
+   "name": "Impact Comics",
+   "parent": "dc-comics",
+   "from": 1991,
+   "to": 1993,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1991 | defunct = 1993"
+  },
+  {
+   "id": "johnny-dc",
+   "name": "Johnny DC",
+   "parent": "dc-comics",
+   "from": 2004,
+   "to": 2012,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = September 2004 | defunct = 2012"
+  },
+  {
+   "id": "minx",
+   "name": "Minx",
+   "parent": "dc-comics",
+   "from": 2007,
+   "to": 2008,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2007 | defunct = 2008"
+  },
+  {
+   "id": "paradox-press",
+   "name": "Paradox Press",
+   "parent": "dc-comics",
+   "from": 1994,
+   "to": 2001,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1994 | defunct = 2001"
+  },
+  {
+   "id": "piranha-press",
+   "name": "Piranha Press",
+   "parent": "dc-comics",
+   "from": 1989,
+   "to": 1994,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1989 | defunct = 1994"
+  },
+  {
+   "id": "tangent-comics",
+   "name": "Tangent Comics",
+   "parent": "dc-comics",
+   "from": 1997,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1997 | status = Inactive (since 2009)",
+   "note": "Status in the list infobox: Inactive (since 2009)."
+  },
+  {
+   "id": "vertigo",
+   "name": "Vertigo",
+   "parent": "dc-comics",
+   "from": 1993,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1993",
+   "note": "List page gives no end year for Vertigo; the V for Vendetta article says Vertigo collected editions were published \"until that label was shut down in 2018\", while the list page says DC discontinued all imprints as of January 2020 except pop-ups. Left open-ended."
+  },
+  {
+   "id": "wildstorm",
+   "name": "WildStorm",
+   "parent": "dc-comics",
+   "from": 1992,
+   "to": 2010,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1992 | defunct = December 2010",
+   "note": "Founded 1992 as an independent company publishing through Image; became a DC imprint in 1998 per the WildStorm article lead (\"became a publishing imprint of DC Comics in 1998\"). from=1992 is the infobox founding year; DC imprint period is 1998-2010."
+  },
+  {
+   "id": "americas-best-comics",
+   "name": "America's Best Comics",
+   "parent": "wildstorm",
+   "from": 1999,
+   "to": 2010,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 1999 | defunct = 2010"
+  },
+  {
+   "id": "zuda-comics",
+   "name": "Zuda Comics",
+   "parent": "dc-comics",
+   "from": 2007,
+   "to": 2010,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = July 9, 2007 | defunct = September 27, 2010"
+  },
+  {
+   "id": "wonder-comics",
+   "name": "Wonder Comics",
+   "parent": "dc-comics",
+   "from": 2018,
+   "to": 2021,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2018 | defunct = 2021"
+  },
+  {
+   "id": "young-animal",
+   "name": "Young Animal",
+   "parent": "dc-comics",
+   "from": 2016,
+   "to": 2021,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2016 | defunct = 2021"
+  },
+  {
+   "id": "first-wave",
+   "name": "First Wave",
+   "parent": "dc-comics",
+   "from": 2009,
+   "to": 2011,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2009 | defunct = 2011"
+  },
+  {
+   "id": "hanna-barbera-beyond",
+   "name": "Hanna-Barbera Beyond",
+   "parent": "dc-comics",
+   "from": 2016,
+   "to": 2019,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2016 | defunct = 2019"
+  },
+  {
+   "id": "red-circle",
+   "name": "Red Circle",
+   "parent": "dc-comics",
+   "from": 2009,
+   "to": 2011,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2009 | defunct = 2011"
+  },
+  {
+   "id": "new-age-of-heroes",
+   "name": "The New Age of Heroes",
+   "parent": "dc-comics",
+   "from": 2017,
+   "to": 2020,
+   "source_url": "https://en.wikipedia.org/wiki/List_of_DC_Comics_imprints",
+   "quote": "| founded = 2017 | defunct = 2020"
+  },
+  {
+   "id": "milestone",
+   "name": "Milestone",
+   "parent": "dc-comics",
+   "from": 1993,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/Milestone_Media",
+   "quote": "The company was founded in 1993 by a coalition of African-American artists and writers ... which were published and distributed by DC Comics",
+   "note": "Milestone Media is a separate company; DC published and distributed the Milestone line. Wikipedia infobox says Imprint of DC Comics (short description). End year not stated in the collected text; later relaunched as Earth M (2020)."
+  }
+ ],
+ "titles": [
+  {
+   "id": "crisis-on-infinite-earths-event",
+   "title": "Crisis on Infinite Earths",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Crisis on Infinite Earths",
+   "imprint": null,
+   "characters": [
+    "Flash",
+    "Supergirl",
+    "Monitor",
+    "Anti-Monitor"
+   ],
+   "tie_in_titles": [],
+   "notes": "Line-wide crossover that closed the Multiverse; the start of the Post-Crisis era by Wikipedia reckoning (issue cover dates April 1985 start, so era Bronze Age here).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1985–1986)",
+     "issues": "#1-12",
+     "issue_count": 12,
+     "start": "1985-04",
+     "end": "1986-03",
+     "status": "released",
+     "date_quote": "date = April 1985 – March 1986 | issues = 12",
+     "source_url": "https://en.wikipedia.org/wiki/Crisis_on_Infinite_Earths",
+     "era": "Bronze Age"
+    }
+   ]
+  },
+  {
+   "id": "legends-event",
+   "title": "Legends",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Legends (comics)",
+   "imprint": null,
+   "characters": [
+    "Justice League",
+    "Suicide Squad"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia gives years only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1986–1987)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "1986",
+     "end": "1987",
+     "status": "released",
+     "date_quote": "a comic book crossover story line that ran through a six-issue, self-titled limited series and various other titles published by DC Comics in 1986 and 1987",
+     "source_url": "https://en.wikipedia.org/wiki/Legends_(comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "millennium-event",
+   "title": "Millennium",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Millennium (comics)",
+   "imprint": null,
+   "characters": [
+    "Justice League International",
+    "Green Lantern Corps",
+    "New Guardians",
+    "Manhunters"
+   ],
+   "tie_in_titles": [],
+   "notes": "Eight-issue weekly limited series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1988)",
+     "issues": "#1-8",
+     "issue_count": 8,
+     "start": "1988-01",
+     "end": "1988-02",
+     "status": "released",
+     "date_quote": "an eight-issue, self-titled, limited series and various other titles cover dated January and February 1988",
+     "source_url": "https://en.wikipedia.org/wiki/Millennium_(comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "invasion-event",
+   "title": "Invasion!",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Invasion! (comics)",
+   "imprint": null,
+   "characters": [
+    "Justice League International"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia gives the year only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1988)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "1988",
+     "end": "1988",
+     "status": "released",
+     "date_quote": "Invasion! was a three-issue American comic book limited series and crossover event published in 1988",
+     "source_url": "https://en.wikipedia.org/wiki/Invasion!_(DC_Comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "armageddon-2001-event",
+   "title": "Armageddon 2001",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Armageddon 2001",
+   "imprint": null,
+   "characters": [
+    "Waverider",
+    "Monarch"
+   ],
+   "tie_in_titles": [],
+   "notes": "Annual crossover; the year (1991) comes from the lead sentence \"a 1991 crossover event storyline\".",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1991)",
+     "issues": "#1-2",
+     "issue_count": 2,
+     "start": "1991-05",
+     "end": "1991-10",
+     "status": "released",
+     "date_quote": "It ran through a self-titled, two-issue limited series and most of the annuals DC published that year from May through October",
+     "source_url": "https://en.wikipedia.org/wiki/Armageddon_2001",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "eclipso-the-darkness-within-event",
+   "title": "Eclipso: The Darkness Within",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Eclipso: The Darkness Within",
+   "imprint": null,
+   "characters": [
+    "Eclipso"
+   ],
+   "tie_in_titles": [],
+   "notes": "End month not given in the lead; year only (1992) from the lead and crossover table. Issue count not stated; left null.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1992)",
+     "issues": "#1-2",
+     "issue_count": null,
+     "start": "1992-07",
+     "end": "1992",
+     "status": "released",
+     "date_quote": "Issue #1 debuted July 1992",
+     "source_url": "https://en.wikipedia.org/wiki/Eclipso:_The_Darkness_Within",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "the-death-of-superman-event",
+   "title": "The Death of Superman",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Death of Superman",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Doomsday",
+    "Supergirl",
+    "Steel",
+    "Cyborg Superman",
+    "Eradicator",
+    "Superboy"
+   ],
+   "adapted_by": [
+    "Superman: Doomsday"
+   ],
+   "tie_in_titles": [],
+   "notes": "Spans the \"Doomsday!\", \"Funeral for a Friend\" and \"Reign of the Supermen!\" arcs.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1992–1993)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1992-12",
+     "end": "1993-10",
+     "status": "released",
+     "date_quote": "began in December 1992 and lasted until October 1993",
+     "source_url": "https://en.wikipedia.org/wiki/The_Death_of_Superman",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-knightfall-event",
+   "title": "Batman: Knightfall",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Knightfall (comics)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Bane",
+    "Azrael"
+   ],
+   "tie_in_titles": [],
+   "notes": "Trilogy of storylines \"Knightfall\", \"Knightquest\" and \"KnightsEnd\". Wikipedia article title is Batman: Knightfall (redirect from Knightfall (comics)).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1993–1994)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993",
+     "end": "1994",
+     "status": "released",
+     "date_quote": "is a 1993–1994 Batman story arc published by DC Comics",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Knightfall",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "bloodlines-event",
+   "title": "Bloodlines",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Bloodlines (comics)",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Year only, from the crossover table; the Bloodlines article infobox has no date.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1993–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993",
+     "end": null,
+     "status": "released",
+     "date_quote": "T: Bloodlines || 1993",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "zero-hour-event",
+   "title": "Zero Hour: Crisis in Time!",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Zero Hour: Crisis in Time",
+   "imprint": null,
+   "characters": [
+    "Hal Jordan",
+    "Extant",
+    "Waverider"
+   ],
+   "tie_in_titles": [],
+   "notes": "Five-issue weekly limited series (issues numbered 4 to 0 in publication).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1994)",
+     "issues": null,
+     "issue_count": 5,
+     "start": "1994-09",
+     "end": "1994-09",
+     "status": "released",
+     "date_quote": "date = September 1994 | issues = 5",
+     "source_url": "https://en.wikipedia.org/wiki/Zero_Hour:_Crisis_in_Time!",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "underworld-unleashed-event",
+   "title": "Underworld Unleashed",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Underworld Unleashed",
+   "imprint": null,
+   "characters": [
+    "Neron"
+   ],
+   "tie_in_titles": [],
+   "notes": "Three-issue core series plus tie-ins and one-shots.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1995)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "1995-11",
+     "end": "1995-12",
+     "status": "released",
+     "date_quote": "date = November 1995 – late December 1995 | issues = 3",
+     "source_url": "https://en.wikipedia.org/wiki/Underworld_Unleashed",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "the-final-night-event",
+   "title": "The Final Night",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Final Night",
+   "imprint": null,
+   "characters": [
+    "Justice League of America",
+    "Legion of Super-Heroes"
+   ],
+   "tie_in_titles": [],
+   "notes": "Cover date November 1996 (on sale September 1996).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1996)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1996-11",
+     "end": "1996-11",
+     "status": "released",
+     "date_quote": "spanning most of DC's ongoing titles in the month of September 1996 (cover-dated November)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Final_Night",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-contagion-event",
+   "title": "Batman: Contagion",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Contagion",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "Year only (crossover table); the article lead text is not used because the snippet was not captured in full. Leads into Batman: Legacy and Cataclysm.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1996)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1996",
+     "end": "1996",
+     "status": "released",
+     "date_quote": "T: Batman: Contagion || 1996",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-legacy-event",
+   "title": "Batman: Legacy",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Legacy",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "Year only (crossover table).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1996)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1996",
+     "end": "1996",
+     "status": "released",
+     "date_quote": "T: Batman: Legacy || 1996",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "genesis-event",
+   "title": "Genesis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "No dedicated Wikipedia article found under the title tried (Genesis (comics) is a disambiguation page); year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1997)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1997",
+     "end": "1997",
+     "status": "released",
+     "date_quote": "T: Genesis || 1997",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-cataclysm-event",
+   "title": "Batman: Cataclysm",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Cataclysm",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "18 chapters, not 18 issues of one title; count is chapters.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1998)",
+     "issues": "#1-18",
+     "issue_count": 18,
+     "start": "1998-03",
+     "end": "1998-05",
+     "status": "released",
+     "date_quote": "an 18-chapter DC Comics crossover story arc that ran through the various Batman family comics from March to May 1998",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Cataclysm",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "dc-one-million-event",
+   "title": "DC One Million",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "DC One Million",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Weekly miniseries plus special issues of almost all DCU titles.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1998)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1998-11",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "published by DC Comics in November 1998",
+     "source_url": "https://en.wikipedia.org/wiki/DC_One_Million",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "day-of-judgment-event",
+   "title": "Day of Judgment",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Day of Judgment (DC Comics)",
+   "imprint": null,
+   "characters": [
+    "Spectre"
+   ],
+   "tie_in_titles": [],
+   "notes": "Autumn 1999; no months stated.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1999)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1999",
+     "end": "1999",
+     "status": "released",
+     "date_quote": "a multi-title DC Comics miniseries and crossover storyline during the autumn of 1999",
+     "source_url": "https://en.wikipedia.org/wiki/Day_of_Judgment_(comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-no-mans-land-event",
+   "title": "Batman: No Man's Land",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: No Man's Land",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Batgirl"
+   ],
+   "tie_in_titles": [],
+   "notes": "Year only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1999)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1999",
+     "end": "1999",
+     "status": "released",
+     "date_quote": "ran for almost all of 1999 through the Batman comic book titles",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_No_Man's_Land",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "superman-emperor-joker-event",
+   "title": "Superman: Emperor Joker",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Joker",
+    "Mr. Mxyzptlk"
+   ],
+   "tie_in_titles": [],
+   "notes": "No dedicated article (Emperor Joker redirects to the Joker character page); year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2000)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2000",
+     "end": "2000",
+     "status": "released",
+     "date_quote": "T: Superman: Emperor Joker || 2000",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-officer-down-event",
+   "title": "Batman: Officer Down",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Commissioner Gordon"
+   ],
+   "tie_in_titles": [],
+   "notes": "No dedicated article found; year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2001)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2001",
+     "end": "2001",
+     "status": "released",
+     "date_quote": "T: Batman: Officer Down || 2001",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "our-worlds-at-war-event",
+   "title": "Our Worlds at War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Our Worlds at War",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Wonder Woman",
+    "Imperiex"
+   ],
+   "tie_in_titles": [],
+   "notes": "\"mid-2001\"; year only.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2001)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2001",
+     "end": "2001",
+     "status": "released",
+     "date_quote": "is a comic book storyline, published by DC Comics in mid-2001",
+     "source_url": "https://en.wikipedia.org/wiki/Our_Worlds_at_War",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "joker-last-laugh-event",
+   "title": "Joker: Last Laugh",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "No dedicated article under the title tried; years from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2001–2002)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2001",
+     "end": "2002",
+     "status": "released",
+     "date_quote": "T: Joker: Last Laugh || 2001–2002",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "identity-crisis-event",
+   "title": "Identity Crisis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Identity Crisis (DC Comics)",
+   "imprint": null,
+   "characters": [
+    "Justice League",
+    "Elongated Man",
+    "Sue Dibny"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infobox range (August 2004 - February 2005) is cover-date style; the article lead says the series was published from June to December 2004. Both are Wikipedia statements; the infobox range is used per the brief.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2004–2005)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2004-08",
+     "end": "2005-02",
+     "status": "released",
+     "date_quote": "date = August 2004 – February 2005 | issues = 7",
+     "source_url": "https://en.wikipedia.org/wiki/Identity_Crisis_(DC_Comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "green-lantern-rebirth-event",
+   "title": "Green Lantern: Rebirth",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Green Lantern: Rebirth",
+   "imprint": null,
+   "characters": [
+    "Hal Jordan",
+    "Parallax"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infobox gives December 2004 - July 2005 (cover dates, per GCDB); the lead gives October 2004 - May 2005 (on-sale). Cover dates used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2004–2005)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2004-12",
+     "end": "2005-07",
+     "status": "released",
+     "date_quote": "Published by DC Comics between October 2004 and May 2005",
+     "source_url": "https://en.wikipedia.org/wiki/Green_Lantern:_Rebirth",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "infinite-crisis-event",
+   "title": "Infinite Crisis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Infinite Crisis",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Batman",
+    "Wonder Woman",
+    "Superboy-Prime",
+    "Alexander Luthor Jr."
+   ],
+   "tie_in_titles": [],
+   "notes": "Final issue month not in the lead; year 2006 given.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2005–2006)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2005-12",
+     "end": "2006",
+     "status": "released",
+     "date_quote": "The main miniseries debuted in December 2005 | issues = 7 | is a 2005–2006 comic book storyline",
+     "source_url": "https://en.wikipedia.org/wiki/Infinite_Crisis",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "day-of-vengeance-event",
+   "title": "Day of Vengeance",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Day of Vengeance",
+   "imprint": null,
+   "characters": [
+    "Spectre",
+    "Shadowpact"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infinite Crisis lead-in limited series; plus one Infinite Crisis Special (March 2006).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2005)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2005-06",
+     "end": "2005-11",
+     "status": "released",
+     "date_quote": "(limited series) June 2005 – November 2005",
+     "source_url": "https://en.wikipedia.org/wiki/Day_of_Vengeance",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "the-omac-project-event",
+   "title": "The OMAC Project",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The OMAC Project",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Checkmate",
+    "OMACs"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infinite Crisis lead-in limited series; plus one Infinite Crisis Special (May 2006).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2005)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2005-06",
+     "end": "2005-11",
+     "status": "released",
+     "date_quote": "(limited series) June – November 2005",
+     "source_url": "https://en.wikipedia.org/wiki/The_OMAC_Project",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "villains-united-event",
+   "title": "Villains United",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Villains United",
+   "imprint": null,
+   "characters": [
+    "Secret Six",
+    "Secret Society of Super Villains"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infinite Crisis lead-in limited series; plus one Infinite Crisis Special (April 2006).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2005)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2005-07",
+     "end": "2005-12",
+     "status": "released",
+     "date_quote": "(Limited series) July - December",
+     "source_url": "https://en.wikipedia.org/wiki/Villains_United",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "rann-thanagar-war-event",
+   "title": "Rann-Thanagar War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Rann–Thanagar War",
+   "imprint": null,
+   "characters": [
+    "Adam Strange",
+    "Hawkman",
+    "Green Lantern Corps"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infinite Crisis lead-in limited series; plus one Infinite Crisis Special (April 2006).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2005)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2005-07",
+     "end": "2005-12",
+     "status": "released",
+     "date_quote": "(Limited series) July",
+     "source_url": "https://en.wikipedia.org/wiki/Rann%E2%80%93Thanagar_War",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "seven-soldiers-event",
+   "title": "Seven Soldiers",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Seven Soldiers",
+   "imprint": null,
+   "characters": [
+    "Seven Soldiers of Victory"
+   ],
+   "tie_in_titles": [],
+   "notes": "Metaseries of seven interlinked miniseries plus two bookend issues; infobox issues = 30.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2005–2006)",
+     "issues": null,
+     "issue_count": 30,
+     "start": "2005",
+     "end": "2006",
+     "status": "released",
+     "date_quote": "is a 2005–2006 comic book metaseries",
+     "source_url": "https://en.wikipedia.org/wiki/Seven_Soldiers",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "52-event",
+   "title": "52",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "52 (comics)",
+   "imprint": null,
+   "characters": [
+    "Booster Gold",
+    "Renee Montoya",
+    "Black Adam"
+   ],
+   "tie_in_titles": [],
+   "notes": "Weekly series; counts as an event limited series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2006–2007)",
+     "issues": "#1-52",
+     "issue_count": 52,
+     "start": "2006-05",
+     "end": "2007-05",
+     "status": "released",
+     "date_quote": "date = May 2006 – May 2007 | issues = 52",
+     "source_url": "https://en.wikipedia.org/wiki/52_(comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "countdown-to-final-crisis-event",
+   "title": "Countdown to Final Crisis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Countdown to Final Crisis",
+   "imprint": null,
+   "characters": [
+    "Jimmy Olsen",
+    "Mary Marvel",
+    "Donna Troy"
+   ],
+   "tie_in_titles": [],
+   "notes": "Weekly; also known as Countdown. Infobox: 51 issues plus DC Universe #0. Numbered backwards from #51.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2007–2008)",
+     "issues": null,
+     "issue_count": 51,
+     "start": "2007-05",
+     "end": "2008-04",
+     "status": "released",
+     "date_quote": "date = May 2007 - April 2008 | issues = 51 + DC Universe #0",
+     "source_url": "https://en.wikipedia.org/wiki/Countdown_to_Final_Crisis",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "amazons-attack-event",
+   "title": "Amazons Attack!",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Amazons Attack!",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2007)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2007-03",
+     "end": "2007-08",
+     "status": "released",
+     "date_quote": "date = March–August 2007 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/Amazons_Attack!",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "sinestro-corps-war-event",
+   "title": "Sinestro Corps War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Sinestro Corps War",
+   "imprint": null,
+   "characters": [
+    "Green Lantern",
+    "Sinestro"
+   ],
+   "tie_in_titles": [],
+   "notes": "11-part saga across Green Lantern and Green Lantern Corps.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2007)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2007-06",
+     "end": "2007-12",
+     "status": "released",
+     "date_quote": "the 11-part saga was originally published between June and December 2007",
+     "source_url": "https://en.wikipedia.org/wiki/Sinestro_Corps_War",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "salvation-run-event",
+   "title": "Salvation Run",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Salvation Run",
+   "imprint": null,
+   "characters": [
+    "Lex Luthor",
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2007–2008)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2007-11",
+     "end": "2008-06",
+     "status": "released",
+     "date_quote": "date = November 2007 &ndash; June 2008 | issues = 7",
+     "source_url": "https://en.wikipedia.org/wiki/Salvation_Run",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "final-crisis-event",
+   "title": "Final Crisis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Final Crisis",
+   "imprint": null,
+   "characters": [
+    "Darkseid",
+    "Superman",
+    "Libra"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia gives year only in the lead; seven-issue core series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2008)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2008",
+     "end": "2008",
+     "status": "released",
+     "date_quote": "is a 2008 American comics crossover storyline | issues = 7",
+     "source_url": "https://en.wikipedia.org/wiki/Final_Crisis",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "blackest-night-event",
+   "title": "Blackest Night",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Blackest Night",
+   "imprint": null,
+   "characters": [
+    "Green Lantern",
+    "Nekron",
+    "Black Lantern Corps"
+   ],
+   "tie_in_titles": [],
+   "notes": "Years only; Blackest Night #0 released May 2, 2009.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2009–2010)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2009",
+     "end": "2010",
+     "status": "released",
+     "date_quote": "is a 2009–10 American comic book crossover storyline",
+     "source_url": "https://en.wikipedia.org/wiki/Blackest_Night",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-cry-for-justice-event",
+   "title": "Justice League: Cry for Justice",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League: Cry for Justice",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2009)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2009",
+     "end": "2009",
+     "status": "released",
+     "date_quote": "is a seven-issue comic book limited series, written by James Robinson, drawn by Mauro Cascioli, and published by DC Comics in 2009",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League:_Cry_for_Justice",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-battle-for-the-cowl-event",
+   "title": "Batman: Battle for the Cowl",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Battle for the Cowl",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Nightwing",
+    "Red Hood"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2009)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2009",
+     "end": "2009",
+     "status": "released",
+     "date_quote": "is a 2009 comic book storyline published by the comic book publishing company DC Comics, consisting of an eponymous, three-issue miniseries",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Battle_for_the_Cowl",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "brightest-day-event",
+   "title": "Brightest Day",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Brightest Day",
+   "imprint": null,
+   "characters": [
+    "Aquaman",
+    "Firestorm",
+    "Martian Manhunter"
+   ],
+   "tie_in_titles": [],
+   "notes": "Lead is titled \"2010–2011 crossover storyline\".",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2010–2011)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2010-04",
+     "end": "2011",
+     "status": "released",
+     "date_quote": "a year-long comic book maxiseries that began in April 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Brightest_Day",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-the-return-of-bruce-wayne-event",
+   "title": "Batman: The Return of Bruce Wayne",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: The Return of Bruce Wayne",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Bruce Wayne"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2010)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2010-05",
+     "end": "2010-11",
+     "status": "released",
+     "date_quote": "a 6-issue American comic book limited series published by the publishing company DC Comics beginning in May to November 2010",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_The_Return_of_Bruce_Wayne",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-generation-lost-event",
+   "title": "Justice League: Generation Lost",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League: Generation Lost",
+   "imprint": null,
+   "characters": [
+    "Justice League International",
+    "Maxwell Lord"
+   ],
+   "tie_in_titles": [],
+   "notes": "End date not stated in the lead (biweekly, alternating with Brightest Day).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2010–)",
+     "issues": "#1-24",
+     "issue_count": 24,
+     "start": "2010-07",
+     "end": null,
+     "status": "released",
+     "date_quote": "is a comic book limited series that premiered in July 2010. It ran twice a month for 24 issues",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League:_Generation_Lost",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "war-of-the-green-lanterns-event",
+   "title": "War of the Green Lanterns",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "War of the Green Lanterns",
+   "imprint": null,
+   "characters": [
+    "Green Lantern",
+    "Krona"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2011)",
+     "issues": null,
+     "issue_count": 10,
+     "start": "2011",
+     "end": "2011",
+     "status": "released",
+     "date_quote": "is a 2011 10-issue American comic book crossover storyline",
+     "source_url": "https://en.wikipedia.org/wiki/War_of_the_Green_Lanterns",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "flashpoint-event",
+   "title": "Flashpoint",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Flashpoint (comics)",
+   "imprint": null,
+   "characters": [
+    "Flash",
+    "Barry Allen",
+    "Reverse-Flash"
+   ],
+   "tie_in_titles": [],
+   "notes": "Led into the New 52 relaunch. Core limited series plus tie-ins; end month not in the lead.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2011)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2011-05",
+     "end": "2011",
+     "status": "released",
+     "date_quote": "is a 2011 comic book crossover story arc ... the storyline premiered in May 2011",
+     "source_url": "https://en.wikipedia.org/wiki/Flashpoint_(comics)",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-night-of-the-owls-event",
+   "title": "Batman: Night of the Owls",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Night of the Owls",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Court of Owls"
+   ],
+   "tie_in_titles": [],
+   "notes": "First major crossover of the New 52.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2012)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2012-04",
+     "end": "2012-05",
+     "status": "released",
+     "date_quote": "date           = April–May [[2012 in comics|2012]]",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Night_of_the_Owls",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "batman-death-of-the-family-event",
+   "title": "Batman: Death of the Family",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Death of the Family",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "Lead says 2012; the crossover table says 2012–2013. 23 issues.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2012–2013)",
+     "issues": null,
+     "issue_count": 23,
+     "start": "2012",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "is a 23-issue comic book story arc first published by the comic book publishing company DC Comics in 2012 | T: Batman: Death of the Family || 2012–2013",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Death_of_the_Family",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "throne-of-atlantis-event",
+   "title": "Throne of Atlantis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Throne of Atlantis",
+   "imprint": null,
+   "characters": [
+    "Aquaman",
+    "Justice League"
+   ],
+   "tie_in_titles": [],
+   "notes": "Six issues across Justice League and Aquaman.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2012–2013)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2012",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "is a 2012–2013 comic book storyline",
+     "source_url": "https://en.wikipedia.org/wiki/Throne_of_Atlantis",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "trinity-war-event",
+   "title": "Trinity War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Trinity War",
+   "imprint": null,
+   "characters": [
+    "Justice League",
+    "Justice League of America",
+    "Justice League Dark"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2013)",
+     "issues": null,
+     "issue_count": 11,
+     "start": "2013",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "is an 11-issue comic book story arc first published in 2013",
+     "source_url": "https://en.wikipedia.org/wiki/Trinity_War",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "wrath-of-the-first-lantern-event",
+   "title": "Wrath of the First Lantern",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Wrath of the First Lantern",
+   "imprint": null,
+   "characters": [
+    "Green Lantern",
+    "Volthoom"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2013)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2013",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "is a 2013 Green Lantern comic book crossover event",
+     "source_url": "https://en.wikipedia.org/wiki/Wrath_of_the_First_Lantern",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "batman-zero-year-event",
+   "title": "Batman: Zero Year",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Zero Year",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Riddler"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2013–2014)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2013-06",
+     "end": "2014-07",
+     "status": "released",
+     "date_quote": "began in June 2013 and ended in July 2014",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Zero_Year",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "forever-evil-event",
+   "title": "Forever Evil",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Forever Evil",
+   "imprint": null,
+   "characters": [
+    "Crime Syndicate",
+    "Lex Luthor"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2013–2014)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2013-09",
+     "end": "2014-05",
+     "status": "released",
+     "date_quote": "began in September 2013 and ended in May 2014",
+     "source_url": "https://en.wikipedia.org/wiki/Forever_Evil",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "batman-eternal-event",
+   "title": "Batman Eternal",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Eternal",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Gotham City"
+   ],
+   "tie_in_titles": [],
+   "notes": "Weekly year-long limited series; end month not in the sources collected.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2014–)",
+     "issues": null,
+     "issue_count": 52,
+     "start": "2014-04",
+     "end": null,
+     "status": "released",
+     "date_quote": "began in April 2014 | issues = 52",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_Eternal",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "superman-doomed-event",
+   "title": "Superman: Doomed",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Superman: Doomed",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Doomsday"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2014–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2014-05",
+     "end": null,
+     "status": "released",
+     "date_quote": "starting in May 2014",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_Doomed",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "batman-endgame-event",
+   "title": "Batman: Endgame",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Endgame",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2014–2015)",
+     "issues": null,
+     "issue_count": 6,
+     "start": "2014",
+     "end": "2015",
+     "status": "released",
+     "date_quote": "is a six-issue comic book story arc first published ... in 2014 | T: Batman: Endgame || 2014–2015",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Endgame",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "convergence-event",
+   "title": "Convergence",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "The Wikipedia disambiguation page for Convergence names \"A 2015 crossover storyline spanning the DC Comics Multiverse\" but no dedicated article title was resolved; year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2015)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2015",
+     "end": "2015",
+     "status": "released",
+     "date_quote": "T: Convergence || 2015",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "robin-war-event",
+   "title": "Robin War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Robin War",
+   "imprint": null,
+   "characters": [
+    "Robin",
+    "Court of Owls"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2015–2016)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2015-12",
+     "end": "2016-01",
+     "status": "released",
+     "date_quote": "The event ran from December 2015 to January 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Robin_War",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "dc-rebirth-event",
+   "title": "DC Rebirth",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "DC Rebirth",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Line-wide relaunch (not a limited series); no month for the start is given as a publication date in the lead.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2016–2017)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016",
+     "end": "2017-12",
+     "status": "released",
+     "date_quote": "DC Rebirth is a 2016 relaunch ... DC Comics ended the Rebirth branding in December 2017",
+     "source_url": "https://en.wikipedia.org/wiki/DC_Rebirth",
+     "era": "New 52"
+    }
+   ]
+  },
+  {
+   "id": "the-button-event",
+   "title": "The Button",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Button (comics)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Flash"
+   ],
+   "tie_in_titles": [],
+   "notes": "Four issues of Batman and Flash.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2017)",
+     "issues": null,
+     "issue_count": 4,
+     "start": "2017",
+     "end": "2017",
+     "status": "released",
+     "date_quote": "is a 2017 comic book crossover",
+     "source_url": "https://en.wikipedia.org/wiki/The_Button_(comics)",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "dark-nights-metal-event",
+   "title": "Dark Nights: Metal",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Dark Nights: Metal",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Barbatos"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2017–2018)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2017-06",
+     "end": "2018-04",
+     "status": "released",
+     "date_quote": "Premiering in June 2017 and lasting until April 2018",
+     "source_url": "https://en.wikipedia.org/wiki/Dark_Nights:_Metal",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "doomsday-clock-event",
+   "title": "Doomsday Clock",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Doomsday Clock (comics)",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Doctor Manhattan"
+   ],
+   "tie_in_titles": [],
+   "notes": "Sequel to Watchmen; set in the main DC Universe.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2017–2019)",
+     "issues": "#1-12",
+     "issue_count": 12,
+     "start": "2017-11",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "date                = November 2017 – December 2019 | issues              = 12",
+     "source_url": "https://en.wikipedia.org/wiki/Doomsday_Clock_(comics)",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "heroes-in-crisis-event",
+   "title": "Heroes in Crisis",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Heroes in Crisis",
+   "imprint": null,
+   "characters": [
+    "Booster Gold",
+    "Harley Quinn"
+   ],
+   "tie_in_titles": [],
+   "notes": "Years from the crossover table; nine-issue limited series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2018–2019)",
+     "issues": "#1-9",
+     "issue_count": 9,
+     "start": "2018",
+     "end": "2019",
+     "status": "released",
+     "date_quote": "T: Heroes in Crisis || 2018–2019 | issues = 9",
+     "source_url": "https://en.wikipedia.org/wiki/Heroes_in_Crisis",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "year-of-the-villain-event",
+   "title": "Year of the Villain",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Year of the Villain",
+   "imprint": null,
+   "characters": [
+    "Lex Luthor",
+    "Legion of Doom"
+   ],
+   "tie_in_titles": [],
+   "notes": "End year from the crossover table (2019–2020).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2019–2020)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-05",
+     "end": "2020",
+     "status": "released",
+     "date_quote": "Beginning May 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Year_of_the_Villain",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "event-leviathan-event",
+   "title": "Event Leviathan",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [
+    "Leviathan"
+   ],
+   "tie_in_titles": [],
+   "notes": "No Wikipedia article resolved under the titles tried. Year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2019)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019",
+     "end": "2019",
+     "status": "released",
+     "date_quote": "T: Event Leviathan || 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "dark-nights-death-metal-event",
+   "title": "Dark Nights: Death Metal",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Dark Nights: Death Metal",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman",
+    "Batman Who Laughs",
+    "Perpetua"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2020–2021)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2020-06",
+     "end": "2021-01",
+     "status": "released",
+     "date_quote": "The seven-issue miniseries was released from June 16, 2020, to January 5, 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Dark_Nights:_Death_Metal",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "the-joker-war-event",
+   "title": "The Joker War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "No article resolved; year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2020)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020",
+     "end": "2020",
+     "status": "released",
+     "date_quote": "T: The Joker War || 2020",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "endless-winter-event",
+   "title": "Endless Winter",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Endless Winter",
+   "imprint": null,
+   "characters": [
+    "Justice League",
+    "Frost King"
+   ],
+   "tie_in_titles": [],
+   "notes": "Frost King storyline (the New Justice relaunch).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2020)",
+     "issues": null,
+     "issue_count": 9,
+     "start": "2020-12",
+     "end": "2020-12",
+     "status": "released",
+     "date_quote": "the story appeared in nine issues spread across five comic titles published over five weeks in December 2020",
+     "source_url": "https://en.wikipedia.org/wiki/Endless_Winter",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "future-state-event",
+   "title": "Future State",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Future State",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Multiple limited series published in place of ongoing series for two months.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2021)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-01",
+     "end": "2021-02",
+     "status": "released",
+     "date_quote": "published by DC Comics in January and February 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Future_State",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "infinite-frontier-event",
+   "title": "Infinite Frontier",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Infinite Frontier",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Line-wide relaunch / event.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2021)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021",
+     "end": "2021",
+     "status": "released",
+     "date_quote": "Infinite Frontier is a 2021 relaunch by the American comic book publisher DC Comics",
+     "source_url": "https://en.wikipedia.org/wiki/Infinite_Frontier",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "shadow-war-event",
+   "title": "Shadow War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Shadow War (DC Comics)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Deathstroke"
+   ],
+   "tie_in_titles": [],
+   "notes": "Year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2022)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2022",
+     "end": "2022",
+     "status": "released",
+     "date_quote": "T: Shadow War || 2022",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Infinite Frontier"
+    }
+   ]
+  },
+  {
+   "id": "dark-crisis-on-infinite-earths-event",
+   "title": "Dark Crisis on Infinite Earths",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Dark Crisis on Infinite Earths",
+   "imprint": null,
+   "characters": [
+    "Justice League",
+    "Pariah"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia article title is \"Dark Crisis\" (redirect from Dark Crisis on Infinite Earths).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2022)",
+     "issues": "#1-7",
+     "issue_count": 7,
+     "start": "2022",
+     "end": "2022",
+     "status": "released",
+     "date_quote": "is a 2022 comic book storyline published by DC Comics, comprising an eponymous central 7 issue mini-series",
+     "source_url": "https://en.wikipedia.org/wiki/Dark_Crisis",
+     "era": "Infinite Frontier"
+    }
+   ]
+  },
+  {
+   "id": "lazarus-planet-event",
+   "title": "Lazarus Planet",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Lazarus Planet",
+   "imprint": null,
+   "characters": [
+    "Nezha",
+    "King Fire Bull"
+   ],
+   "tie_in_titles": [],
+   "notes": "Announced October 2022; Wikipedia lead says 2023. Placed in the Infinite Frontier era because Dawn of DC followed it per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2023)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2023",
+     "end": "2023",
+     "status": "released",
+     "date_quote": "is a 2023 American comic book crossover storyline",
+     "source_url": "https://en.wikipedia.org/wiki/Lazarus_Planet",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "dawn-of-dc-event",
+   "title": "Dawn of DC",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Dawn of DC",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Publishing initiative / line relaunch; end follows Absolute Power (DC All In page: successor of Dawn of DC, following the end of Absolute Power).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2023–2024)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2023-01",
+     "end": "2024",
+     "status": "released",
+     "date_quote": "Dawn of DC is a 2023 publishing initiative ... started the Dawn of DC line in January 2023",
+     "source_url": "https://en.wikipedia.org/wiki/Dawn_of_DC",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "knight-terrors-event",
+   "title": "Knight Terrors",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Knight Terrors",
+   "imprint": null,
+   "characters": [
+    "Insomnia"
+   ],
+   "tie_in_titles": [],
+   "notes": "Core 4-issue miniseries plus First Blood and Nightmare Continues one-shots.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2023)",
+     "issues": null,
+     "issue_count": 4,
+     "start": "2023-07",
+     "end": "2023-08",
+     "status": "released",
+     "date_quote": "published by DC Comics from July to August 2023",
+     "source_url": "https://en.wikipedia.org/wiki/Knight_Terrors",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "gotham-war-event",
+   "title": "Gotham War",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Gotham War",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Catwoman"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2023)",
+     "issues": null,
+     "issue_count": 8,
+     "start": "2023",
+     "end": "2023",
+     "status": "released",
+     "date_quote": "is an eight-issue comic book crossover storyline published ... in late 2023",
+     "source_url": "https://en.wikipedia.org/wiki/Gotham_War",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "titans-beast-world-event",
+   "title": "Titans: Beast World",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Titans: Beast World",
+   "imprint": null,
+   "characters": [
+    "Titans",
+    "Beast Boy"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2023–2024)",
+     "issues": null,
+     "issue_count": 8,
+     "start": "2023-11",
+     "end": "2024-01",
+     "status": "released",
+     "date_quote": "is an eight-issue comic book crossover storyline published by DC Comics from November 2023 to January 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Titans:_Beast_World",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "house-of-brainiac-event",
+   "title": "House of Brainiac",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Brainiac Queen"
+   ],
+   "tie_in_titles": [],
+   "notes": "Year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2024)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2024",
+     "end": "2024",
+     "status": "released",
+     "date_quote": "T: House of Brainiac || 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "absolute-power-event",
+   "title": "Absolute Power",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Absolute Power (comics)",
+   "imprint": null,
+   "characters": [
+    "Amanda Waller",
+    "Justice League"
+   ],
+   "tie_in_titles": [],
+   "notes": "Conclusion to Dawn of DC; led into DC All In and the Absolute Universe.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2024)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2024-07",
+     "end": "2024-10",
+     "status": "released",
+     "date_quote": "The storyline ran between July 3 and October 2, 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Power_(comics)",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "dc-all-in-event",
+   "title": "DC All In",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "DC All In",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Initiative / line relaunch; the Absolute Universe launched as part of it (separate continuity).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2024–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2024-10",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "debuted in October 2024 by DC Comics",
+     "source_url": "https://en.wikipedia.org/wiki/DC_All_In",
+     "era": "Dawn of DC"
+    }
+   ]
+  },
+  {
+   "id": "we-are-yesterday-event",
+   "title": "We Are Yesterday",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2025)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2025",
+     "end": "2025",
+     "status": "released",
+     "date_quote": "T: We are Yesterday || 2025",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "All In"
+    }
+   ]
+  },
+  {
+   "id": "the-starbreaker-supremacy-event",
+   "title": "The Starbreaker Supremacy",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": null,
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Year only from the crossover table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2025)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2025",
+     "end": "2025",
+     "status": "released",
+     "date_quote": "T: The Starbreaker Supremacy || 2025",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+     "era": "All In"
+    }
+   ]
+  },
+  {
+   "id": "tales-from-the-dark-multiverse-event",
+   "title": "Tales from the Dark Multiverse",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Tales from the Dark Multiverse",
+   "imprint": null,
+   "characters": [
+    "Tempus Fuginaut"
+   ],
+   "tie_in_titles": [],
+   "notes": "Anthology of one-shots re-imagining past DC events; end date not in the sources collected. Placed in main continuity because it follows Dark Nights: Metal; the stories are Dark Multiverse what-ifs.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2019–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-10",
+     "end": null,
+     "status": "released",
+     "date_quote": "beginning on October 16, 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Tales_from_the_Dark_Multiverse",
+     "era": "Rebirth"
+    }
+   ]
+  },
+  {
+   "id": "batman-the-long-halloween-event",
+   "title": "Batman: The Long Halloween",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: The Long Halloween",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Harvey Dent",
+    "Holiday"
+   ],
+   "tie_in_titles": [],
+   "notes": "Limited series; not a crossover, listed with the event limited series. Placement in the main line is the lead-agent default; Wikipedia treats it as a Batman story set in early years.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1996–1997)",
+     "issues": "#1-13",
+     "issue_count": 13,
+     "start": "1996-12",
+     "end": "1997-07",
+     "status": "released",
+     "date_quote": "issues = 13 | date = December 1996–July 1997",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_The_Long_Halloween",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "batman-dark-victory-event",
+   "title": "Batman: Dark Victory",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Dark Victory",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin",
+    "Two-Face"
+   ],
+   "tie_in_titles": [],
+   "notes": "Sequel to The Long Halloween; 14-part limited series including a #0.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1999–2000)",
+     "issues": null,
+     "issue_count": 14,
+     "start": "1999-11",
+     "end": "2000-12",
+     "status": "released",
+     "date_quote": "date = November 1999 – December 2000 | issues = 14",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Dark_Victory",
+     "era": "Post-Crisis"
+    }
+   ]
+  },
+  {
+   "id": "kingdom-come-event",
+   "title": "Kingdom Come",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Kingdom Come (comics)",
+   "imprint": "elseworlds",
+   "characters": [
+    "Superman",
+    "Justice League"
+   ],
+   "tie_in_titles": [],
+   "notes": "Published under the Elseworlds imprint per the lead.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1996)",
+     "issues": "#1-4",
+     "issue_count": 4,
+     "start": "1996-05",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "date = May–August [[1996 in comics|1996]] | issues = 4",
+     "source_url": "https://en.wikipedia.org/wiki/Kingdom_Come_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight-returns-event",
+   "title": "The Dark Knight Returns",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "The Dark Knight Returns",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "Alternate-future Batman story; not placed in the main continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1986)",
+     "issues": "#1-4",
+     "issue_count": 4,
+     "start": "1986-02",
+     "end": "1986-06",
+     "status": "released",
+     "date_quote": "date           = February – June 1986 | issues         = 4",
+     "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Returns"
+    }
+   ]
+  },
+  {
+   "id": "watchmen-event",
+   "title": "Watchmen",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Watchmen",
+   "imprint": null,
+   "characters": [
+    "Rorschach",
+    "Doctor Manhattan",
+    "Ozymandias"
+   ],
+   "tie_in_titles": [],
+   "notes": "Own universe (Charlton characters reimagined); Doomsday Clock later brought it into the main DCU.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1986–1987)",
+     "issues": "#1-12",
+     "issue_count": 12,
+     "start": "1986-09",
+     "end": "1987-10",
+     "status": "released",
+     "date_quote": "The title was later published as a 12-issue maxiseries from DC Comics, cover-dated September 1986 to October 1987",
+     "source_url": "https://en.wikipedia.org/wiki/Watchmen"
+    }
+   ]
+  },
+  {
+   "id": "batman-the-killing-joke-event",
+   "title": "Batman: The Killing Joke",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: The Killing Joke",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker",
+    "Batgirl"
+   ],
+   "tie_in_titles": [],
+   "notes": "One-shot graphic novel. Continuity placement: Wikipedia treats it as a Batman story; kept standalone by default.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1988)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "1988-03",
+     "end": "1988-03",
+     "status": "released",
+     "date_quote": "date           = March 1988",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_The_Killing_Joke"
+    }
+   ]
+  },
+  {
+   "id": "superman-red-son-event",
+   "title": "Superman: Red Son",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Superman: Red Son",
+   "imprint": "elseworlds",
+   "characters": [
+    "Superman"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2003)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2003",
+     "end": "2003",
+     "status": "released",
+     "date_quote": "published by DC Comics that was released under their Elseworlds imprint in 2003",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_Red_Son"
+    }
+   ]
+  },
+  {
+   "id": "jla-the-nail-event",
+   "title": "JLA: The Nail",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "JLA: The Nail",
+   "imprint": "elseworlds",
+   "characters": [
+    "Justice League"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1998)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "1998",
+     "end": "1998",
+     "status": "released",
+     "date_quote": "is a three-issue American comic book miniseries published by DC Comics in 1998 under its Elseworlds imprint",
+     "source_url": "https://en.wikipedia.org/wiki/JLA:_The_Nail_series"
+    }
+   ]
+  },
+  {
+   "id": "gotham-by-gaslight-event",
+   "title": "Gotham by Gaslight",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Gotham by Gaslight",
+   "imprint": "elseworlds",
+   "characters": [
+    "Batman",
+    "Jack the Ripper"
+   ],
+   "tie_in_titles": [],
+   "notes": "Two dates conflict inside Wikipedia (infobox: February 1989; Elseworlds imprint article: printed November 1989). Year only (1989) used. The Gotham by Gaslight article says it is considered the first Elseworlds story; initial printings did not carry the label.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1989)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "1989",
+     "end": "1989",
+     "status": "released",
+     "date_quote": "date = February [[1989 in comics|1989]]",
+     "source_url": "https://en.wikipedia.org/wiki/Gotham_by_Gaslight"
+    }
+   ]
+  },
+  {
+   "id": "batman-holy-terror-event",
+   "title": "Batman: Holy Terror",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: Holy Terror",
+   "imprint": "elseworlds",
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "First book to bear the Elseworlds logo.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1991)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "1991",
+     "end": "1991",
+     "status": "released",
+     "date_quote": "is an Elseworlds one-shot comic published by DC Comics in 1991",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Holy_Terror"
+    }
+   ]
+  },
+  {
+   "id": "batman-dracula-red-rain-event",
+   "title": "Batman & Dracula: Red Rain",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman & Dracula trilogy",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Dracula"
+   ],
+   "tie_in_titles": [],
+   "notes": "Trilogy of graphic novels (1991, 1994, 1998); imprint not verified, so left null.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1991–1998)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1991",
+     "end": "1998",
+     "status": "released",
+     "date_quote": "Batman & Dracula: Red Rain (1991), Batman: Bloodstorm (1994), and Batman: Crimson Mist (1998)",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_%26_Dracula_trilogy"
+    }
+   ]
+  },
+  {
+   "id": "batman-year-100-event",
+   "title": "Batman: Year 100",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: Year 100",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "Imprint not verified; left null.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2006)",
+     "issues": "#1-4",
+     "issue_count": 4,
+     "start": "2006-02",
+     "end": "2006-05",
+     "status": "released",
+     "date_quote": "date = February - May [[2006 in comics|2006]] | issues = 4",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Year_100"
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight-strikes-again-event",
+   "title": "The Dark Knight Strikes Again",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "The Dark Knight Strikes Again",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "Sequel to The Dark Knight Returns.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2001–2002)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2001-12",
+     "end": "2002-02",
+     "status": "released",
+     "date_quote": "date=December 2001 – February 2002 | issues=3",
+     "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Strikes_Again"
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight-iii-the-master-race-event",
+   "title": "The Dark Knight III: The Master Race",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "The Dark Knight III: The Master Race",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Superman",
+    "Wonder Woman"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2015–2017)",
+     "issues": "#1-9",
+     "issue_count": 9,
+     "start": "2015-11",
+     "end": "2017-06",
+     "status": "released",
+     "date_quote": "date = November 2015 – June 2017 | issues = 9",
+     "source_url": "https://en.wikipedia.org/wiki/The_Dark_Knight_III:_The_Master_Race"
+    }
+   ]
+  },
+  {
+   "id": "dc-the-new-frontier-event",
+   "title": "DC: The New Frontier",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "DC: The New Frontier",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "tie_in_titles": [],
+   "notes": "Year only; the article says collected in 2004 and 2005.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2004)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2004",
+     "end": "2004",
+     "status": "released",
+     "date_quote": "date = 2004 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/DC:_The_New_Frontier"
+    }
+   ]
+  },
+  {
+   "id": "joker-event",
+   "title": "Joker",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Joker (graphic novel)",
+   "imprint": null,
+   "characters": [
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "Set outside regular continuity per the lead.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2008)",
+     "issues": null,
+     "issue_count": 1,
+     "start": "2008",
+     "end": "2008",
+     "status": "released",
+     "date_quote": "is an American graphic novel published by DC Comics in 2008",
+     "source_url": "https://en.wikipedia.org/wiki/Joker_(graphic_novel)"
+    }
+   ]
+  },
+  {
+   "id": "batman-white-knight-event",
+   "title": "Batman: White Knight",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: White Knight",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "First instalment of the Murphyverse (self-contained alternate reality). The collected edition was the first graphic novel under DC Black Label; the single issues predate the label, so no imprint is recorded.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2017–2018)",
+     "issues": "#1-8",
+     "issue_count": 8,
+     "start": "2017-10",
+     "end": "2018-05",
+     "status": "released",
+     "date_quote": "began monthly publication in October 2017 and concluded in May 2018",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_White_Knight"
+    }
+   ]
+  },
+  {
+   "id": "batman-damned-event",
+   "title": "Batman: Damned",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: Damned",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Batman",
+    "John Constantine"
+   ],
+   "tie_in_titles": [],
+   "notes": "First title of DC Black Label.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2018–2019)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2018-09",
+     "end": "2019-06",
+     "status": "released",
+     "date_quote": "began on September 19, 2018 and concluded on June 26, 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Damned"
+    }
+   ]
+  },
+  {
+   "id": "batman-curse-of-the-white-knight-event",
+   "title": "Batman: Curse of the White Knight",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: Curse of the White Knight",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Batman",
+    "Azrael",
+    "Joker"
+   ],
+   "tie_in_titles": [],
+   "notes": "Second instalment in the Murphyverse.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2019–2020)",
+     "issues": "#1-8",
+     "issue_count": 8,
+     "start": "2019-07",
+     "end": "2020-03",
+     "status": "released",
+     "date_quote": "published by DC Comics under its Black Label imprint. The eight-issue limited series, written and illustrated by Sean Murphy, began publication on July 24, 2019 and concluded on March 25, 2020",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Curse_of_the_White_Knight"
+    }
+   ]
+  },
+  {
+   "id": "batman-three-jokers-event",
+   "title": "Batman: Three Jokers",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: Three Jokers",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Batman",
+    "Joker",
+    "Batgirl",
+    "Red Hood"
+   ],
+   "tie_in_titles": [],
+   "notes": "Published under DC Black Label per the lead.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2020)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2020-08",
+     "end": "2020-10",
+     "status": "released",
+     "date_quote": "began in August and concluded in October 2020",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Three_Jokers"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-the-white-knight-event",
+   "title": "Batman: Beyond the White Knight",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Batman: Beyond the White Knight",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Batman",
+    "Terry McGinnis"
+   ],
+   "tie_in_titles": [],
+   "notes": "Fifth instalment of the Murphyverse.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2022–2023)",
+     "issues": "#1-8",
+     "issue_count": 8,
+     "start": "2022-03",
+     "end": "2023-02",
+     "status": "released",
+     "date_quote": "began its monthly publication on March 29, 2022, and ended on February 14, 2023",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Beyond_the_White_Knight"
+    }
+   ]
+  },
+  {
+   "id": "dark-knights-of-steel-event",
+   "title": "Dark Knights of Steel",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "Dark Knights of Steel",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Batman"
+   ],
+   "tie_in_titles": [],
+   "notes": "End date not captured. The page also mentions a sequel series; only the first is recorded. Alternate-universe high-fantasy DC.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2021–)",
+     "issues": "#1-12",
+     "issue_count": 12,
+     "start": "2021-11",
+     "end": null,
+     "status": "released",
+     "date_quote": "The twelve-issue limited series ... began its monthly publication on November 2, 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Dark_Knights_of_Steel"
+    }
+   ]
+  },
+  {
+   "id": "v-for-vendetta-event",
+   "title": "V for Vendetta",
+   "type": "graphic-novel",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "V for Vendetta",
+   "imprint": null,
+   "characters": [
+    "V",
+    "Evey Hammond"
+   ],
+   "tie_in_titles": [],
+   "notes": "Not a DC Universe book. Collected editions were typically published under DC Vertigo.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1982–1989)",
+     "issues": null,
+     "issue_count": 10,
+     "start": "1982",
+     "end": "1989",
+     "status": "released",
+     "date_quote": "Initially published between 1982 and 1985 in black and white as an ongoing serial in the British anthology Warrior, its serialisation was completed in 1988–89 in a ten-issue colour limited series",
+     "source_url": "https://en.wikipedia.org/wiki/V_for_Vendetta"
+    }
+   ]
+  },
+  {
+   "id": "all-star-superman-event",
+   "title": "All-Star Superman",
+   "type": "comic",
+   "continuity": "dc-comics-standalone",
+   "enwiki": "All-Star Superman",
+   "imprint": "all-star",
+   "characters": [
+    "Superman"
+   ],
+   "tie_in_titles": [],
+   "notes": "Twelve-issue series from the All Star imprint; may overlap the flagship-series agent.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2005–2008)",
+     "issues": "#1-12",
+     "issue_count": 12,
+     "start": "2005-11",
+     "end": "2008-10",
+     "status": "released",
+     "date_quote": "The series ran from November 2005 to October 2008",
+     "source_url": "https://en.wikipedia.org/wiki/All-Star_Superman"
+    }
+   ]
+  }
+ ]
+}

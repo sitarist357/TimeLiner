@@ -1,0 +1,3686 @@
+{
+ "_meta": {
+  "publisher": "marvel",
+  "part": "flagship",
+  "fetched": "2026-12-01",
+  "notes": "Source: English Wikipedia wikitext via the MediaWiki API (batch revisions query). Quotes in date_quote are the infobox/list fields with wiki markup stripped (templates collapsed, \"|\" separating fields, \"<br>\" shown as spaces); \"||\" separates two quoted sources when both were used. Where Wikipedia pages disagree, the main article infobox was preferred and the conflict is in the volume note. Dates are cover dates except the 2023- Ultimate Universe books, which Wikipedia lists as debut/conclusion (on-sale) dates. Volume-level \"imprint\" is an addition to the template (Wikipedia gives imprints per volume, not per series); title-level imprint is null unless the whole title was under one imprint.",
+  "skipped": [
+   "Black Panther (Marvel Comics series): Wikipedia has no series article; the character article lists volumes only in prose (vol. 3 1998 Marvel Knights, vol. 4 2005 62 issues, vol. 5 Feb 2009) with no usable dates, so no title is written. The Marvel Knights imprint of Black Panther vol. 3 is quoted in the imprint note only.",
+   "Captain Marvel (Carol Danvers) / Ms. Marvel (Kamala Khan) / She-Hulk / Guardians of the Galaxy / Hawkeye: no series-level Wikipedia article with volume dates could be fetched under the rate limit; their character articles give only partial prose dates. Not written rather than invented.",
+   "Ultimate Marvel spin-offs (Ultimate Comics: Avengers, Ultimate Iron Man, Ultimate Marvel Team-Up etc.), What If? and Marvel Adventures lines: not flagship; Marvel Adventures/Age lines left out.",
+   "X-Men: Legacy / New X-Men / Astonishing X-Men / Wolverine and the X-Men and other X-books: not flagship; covered only through Uncanny X-Men and X-Men (2010-).",
+   "Spectacular Spider-Girl, Araña, Amazing Fantasy vol. 2, Spider-Girl vols. 2–3: infobox gives counts only, no dates.",
+   "Moon Knight \"Vengeance\", \"Legacy\", \"Fist of Khonshu\" volumes and Marc Spector vol. 2: counts only, no dates in the text.",
+   "Wolverine vol. 7 dates: infobox gives only an issue count (50); dates left null."
+  ]
+ },
+ "imprints": [
+  {
+   "id": "marvel-knights",
+   "name": "Marvel Knights",
+   "parent": "marvel-comics",
+   "from": 1998,
+   "to": null,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_Knights",
+   "quote": "|founded = September 16, 1998; 27 years ago |status = Active"
+  },
+  {
+   "id": "marvel-max",
+   "name": "MAX Comics (Marvel MAX)",
+   "parent": "marvel-comics",
+   "from": 2001,
+   "to": 2024,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_MAX",
+   "quote": "| founded = 2001 | defunct = 2024"
+  },
+  {
+   "id": "marvel-edge",
+   "name": "Marvel Edge",
+   "parent": "marvel-comics",
+   "from": 1995,
+   "to": 1996,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_Edge",
+   "quote": "The imprint was launched with the storyline \"Over the Edge\" (beginning in comics cover-dated September 1995) ... The Marvel Edge imprint was discontinued after all comics were published with a cover-date of April 1996."
+  }
+ ],
+ "titles": [
+  {
+   "id": "amazing-spider-man-comic",
+   "title": "The Amazing Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Amazing Spider-Man",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia infobox publisher list: Non-Pareil/Magazine Management/Perfect Film & Chemical (#1–118) then Marvel Comics (#119–present). Imprint not applicable.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1963–1998)",
+     "issues": "#1–441 (+ #-1)",
+     "issue_count": 442,
+     "start": "1963-03",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) March 1963 – November 1998 | issues = (vol. 1) 442 (#1–441 plus #–1) and 31 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1999–2003)",
+     "issues": "#1–58",
+     "issue_count": 58,
+     "start": "1999-01",
+     "end": "2003-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) January 1999 – November 2003 | issues = (vol. 2) 58 and 3 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2003–2014), #500–700",
+     "issues": "#500–700, #789–801 (as counted in the infobox)",
+     "issue_count": 222,
+     "start": "2003-12",
+     "end": "2014-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 continued) December 2003 – February 2014 | issues = (vol. 1 cont.) 222 (#500–700 plus issues #654.1, 679.1, 699.1, 700.1, 700.2, 700.3, 700.4, and 700.5, #789–801) and 6 Annuals",
+     "note": "Wikipedia infobox ends this run at February 2014 but its issue string also lists #789–801 (the 2017–2018 legacy-numbered issues).",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2014–2015)",
+     "issues": "#1–20.1",
+     "issue_count": 28,
+     "start": "2014-06",
+     "end": "2015-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) June 2014 – October 2015 | issues = (vol. 3) 28 (#1–20.1 plus issues #1.1 ... 20.1) and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2015–2017)",
+     "issues": "#1–32",
+     "issue_count": 38,
+     "start": "2015-12",
+     "end": "2017-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) December 2015 – September 2017 | issues = (vol. 4) 38 (#1–32 plus issues #1.1, 1.2, 1.3, 1.4, 1.5, and 1.6) and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2018–2022)",
+     "issues": "#1–93",
+     "issue_count": 104,
+     "start": "2018-07",
+     "end": "2022-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) July 2018 – March 2022 | issues = (vol. 5) 104 (#1–93 plus issues #16.HU ... 92.1) and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2022–2025)",
+     "issues": "#1–70",
+     "issue_count": 70,
+     "start": "2022-04",
+     "end": "2025-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) April 2022 – March 2025 | issues = (vol. 6) 70 (#1–70 plus issues #65.DEATHS and 68.DEATHS)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2025–)",
+     "issues": "#1–36 as of the Wikipedia snapshot",
+     "issue_count": 36,
+     "start": "2025-04",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (vol. 7) April 2025 – Present | issues = (vol. 7) 36 (#1-36) (as of August 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man"
+    }
+   ]
+  },
+  {
+   "id": "spectacular-spider-man-comic",
+   "title": "The Spectacular Spider-Man / Peter Parker, the Spectacular Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Peter Parker: The Spectacular Spider-Man",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "magazine",
+     "label": "Magazine (1968)",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "1968-07",
+     "end": "1968-11",
+     "status": "released",
+     "date_quote": "| date = magazine: July 1968 – November 1968 | issues = magazine: 2",
+     "source_url": "https://en.wikipedia.org/wiki/Peter_Parker:_The_Spectacular_Spider-Man"
+    },
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1976–1998)",
+     "issues": "#1–263 (+ -1)",
+     "issue_count": 264,
+     "start": "1976-12",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 1): December 1976 – December 1987 (as Peter Parker, the Spectacular Spider-Man) January 1988 – November 1998 (as The Spectacular Spider-Man) | issues = (vol. 1): 264 (#1–263, plus −1) and 14 Annuals",
+     "note": "Retitled The Spectacular Spider-Man in January 1988.",
+     "source_url": "https://en.wikipedia.org/wiki/Peter_Parker:_The_Spectacular_Spider-Man"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2003–2005)",
+     "issues": "#1–27",
+     "issue_count": 27,
+     "start": "2003-09",
+     "end": "2005-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 2): September 2003 – June 2005 | issues = (vol. 2): 27",
+     "source_url": "https://en.wikipedia.org/wiki/Peter_Parker:_The_Spectacular_Spider-Man"
+    },
+    {
+     "key": "vol-3",
+     "label": "Peter Parker: The Spectacular Spider-Man (2017–2018)",
+     "issues": "#1–6 and 297–313",
+     "issue_count": 23,
+     "start": "2017-06",
+     "end": "2018-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 3): June 2017 — December 2018 (as Peter Parker: The Spectacular Spider-Man) | issues = (vol. 3): 23 (#1–6 and 297–313) and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Peter_Parker:_The_Spectacular_Spider-Man"
+    }
+   ]
+  },
+  {
+   "id": "web-of-spider-man-comic",
+   "title": "Web of Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Web of Spider-Man",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1985–1995)",
+     "issues": "#1–129",
+     "issue_count": 129,
+     "start": "1985-04",
+     "end": "1995-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) April 1985 – October 1995 | issues = (vol. 1) 129 and 10 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Web_of_Spider-Man"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2009–2010)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2009-12",
+     "end": "2010-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) December 2009 – November 2010 | issues = (vol. 2) 12",
+     "source_url": "https://en.wikipedia.org/wiki/Web_of_Spider-Man"
+    }
+   ]
+  },
+  {
+   "id": "spider-man-1990-comic",
+   "title": "Spider-Man (1990 series)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Spider-Man (comic book)",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Vols. 3 and 4 in the same article (2019–2020, 2022–2023) are described by Wikipedia as limited runs (the List of Spider-Man titles calls vol. 3 an out-of-continuity miniseries) and are left out.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1990–1998)",
+     "issues": "#1–98 (+ -1)",
+     "issue_count": 99,
+     "start": "1990-08",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "| date = vol. 1: August 1990 – November 1998 | issues = vol. 1: 99 (#1–98 and #−1)",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Man_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Peter Parker: Spider-Man, Vol. 2 (1999–2003)",
+     "issues": "#1–57",
+     "issue_count": 57,
+     "start": "1999-01",
+     "end": "2003-08",
+     "status": "released",
+     "date_quote": "| date = vol. 2: January 1999 – August 2003 | issues = vol. 2: 57 (#1–57)",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Man_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "marvel-knights-spider-man-comic",
+   "title": "Marvel Knights Spider-Man / The Sensational Spider-Man (vol. 2)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Marvel Knights Spider-Man",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: \"originally published under the Marvel Knights imprint (as Marvel Knights Spider-Man, vol. 1, issues #1–22)\". Imprint recorded on volume 1 only. Issue count of the second volume is derived from the range #23–41.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Marvel Knights Spider-Man (2004–2006)",
+     "issues": "#1–22",
+     "issue_count": 22,
+     "start": "2004-06",
+     "end": "2006-03",
+     "status": "released",
+     "date_quote": "| date = Marvel Knights Spider-Man #1–22 (June 2004 – March 2006)",
+     "imprint": "marvel-knights",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Knights_Spider-Man"
+    },
+    {
+     "key": "sensational-vol-2",
+     "label": "The Sensational Spider-Man, Vol. 2 (2006–2007)",
+     "issues": "#23–41",
+     "issue_count": 19,
+     "start": "2006-04",
+     "end": "2007-11",
+     "status": "released",
+     "date_quote": "| date = The Sensational Spider-Man (vol. 2) #23–41 (April 2006 – November 2007)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Knights_Spider-Man"
+    }
+   ]
+  },
+  {
+   "id": "friendly-neighborhood-spider-man-comic",
+   "title": "Friendly Neighborhood Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Spider-Man titles",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2005–2007)",
+     "issues": "#1–24",
+     "issue_count": null,
+     "start": "2005-10",
+     "end": "2007-10",
+     "status": "released",
+     "date_quote": "* Friendly Neighborhood Spider-Man ** #1–24 (October 2005 – October 2007)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2019)",
+     "issues": "#1–14",
+     "issue_count": null,
+     "start": "2019-01",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "** (vol. 2) #1–14 (January – December 2019)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "superior-spider-man-comic",
+   "title": "The Superior Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Spider-Man titles",
+   "imprint": null,
+   "characters": [
+    "Spider-Man",
+    "Doctor Octopus"
+   ],
+   "tie_in_titles": [],
+   "notes": "Issue count 33 matches the Superior Spider-Man article infobox (\"Vol. 1: 33\"). Later volumes are listed inconsistently between Wikipedia pages and are left out.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2013–2014)",
+     "issues": "#1–33",
+     "issue_count": 33,
+     "start": "2013-01",
+     "end": "2014-08",
+     "status": "released",
+     "date_quote": "* The Superior Spider-Man #1–33 (January 2013 – August 2014)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "marvel-team-up-comic",
+   "title": "Marvel Team-Up",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Marvel Team-Up",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1972–1985)",
+     "issues": "#1–150",
+     "issue_count": 150,
+     "start": "1972-03",
+     "end": "1985-02",
+     "status": "released",
+     "date_quote": "| date = Marvel Team-Up : March 1972–February 1985 | issues = Marvel Team-Up (vol. 1): 150 and 7 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Team-Up"
+    },
+    {
+     "key": "spider-man-team-up",
+     "label": "Spider-Man Team-Up (1995–1997)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "1995-12",
+     "end": "1997-06",
+     "status": "released",
+     "date_quote": "| date = Spider-Man Team-Up: December 1995–June 1997 | issues = Spider-Man Team-Up: 7",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Team-Up"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1997–1998)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "1997-09",
+     "end": "1998-07",
+     "status": "released",
+     "date_quote": "| date = Marvel Team-Up (vol. 2): September 1997–July 1998 | issues = Marvel Team-Up (vol. 2): 11",
+     "note": "The List of Spider-Man titles gives the end as March 1998; the Marvel Team-Up infobox says July 1998.",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Team-Up"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2005–2006)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2005-01",
+     "end": "2006-12",
+     "status": "released",
+     "date_quote": "| date = Marvel Team-Up (vol. 3): January 2005–December 2006 | issues = Marvel Team-Up (vol. 3): 25",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Team-Up"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2019)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2019-06",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = Marvel Team-Up (vol. 4): June 2019–present | issues = Marvel Team-Up (vol. 4): 6",
+     "note": "Infobox says \"present\"; the List of Spider-Man titles gives September 2019 as the end. Status left as ongoing per infobox; builder may treat as released.",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Team-Up"
+    }
+   ]
+  },
+  {
+   "id": "venom-comic",
+   "title": "Venom",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Venom (comic book)",
+   "imprint": null,
+   "characters": [
+    "Venom"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "limited-series",
+     "label": "Consecutive limited series (1993–1998)",
+     "issues": "60 issues across the limited series",
+     "issue_count": 60,
+     "start": "1993-02",
+     "end": "1998-01",
+     "status": "released",
+     "date_quote": "| date = (consecutive limited series) February 1993 – January 1998 | issues = (consecutive limited series): 60",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2003–2004)",
+     "issues": "",
+     "issue_count": 18,
+     "start": "2003-06",
+     "end": "2004-11",
+     "status": "released",
+     "date_quote": "| date = Vol. 1: June 2003 – November 2004 | issues = Vol. 1: 18",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2011–2013)",
+     "issues": "",
+     "issue_count": 42,
+     "start": "2011-04",
+     "end": "2013-10",
+     "status": "released",
+     "date_quote": "| date = Vol. 2: April 2011 – October 2013 | issues = Vol. 2: 42",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2017)",
+     "issues": "",
+     "issue_count": 6,
+     "start": "2017-01",
+     "end": "2017-06",
+     "status": "released",
+     "date_quote": "| date = Vol. 3: January 2017 – June 2017 | issues = Vol. 3: 6",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-1-resumed",
+     "label": "Vol. 1 resumed (2017–2018)",
+     "issues": "",
+     "issue_count": 16,
+     "start": "2017-07",
+     "end": "2018-06",
+     "status": "released",
+     "date_quote": "| date = Vol. 1 (resumed): July 2017 – June 2018 | issues = Vol. 1 (resumed): 16",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2018–2021)",
+     "issues": "",
+     "issue_count": 35,
+     "start": "2018-07",
+     "end": "2021-07",
+     "status": "released",
+     "date_quote": "| date = Vol. 4: July 2018 — July 2021 | issues = Vol. 4: 35",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2021–2024)",
+     "issues": "",
+     "issue_count": 39,
+     "start": "2021-10",
+     "end": "2024-11",
+     "status": "released",
+     "date_quote": "| date = Vol. 5: October 2021 — November 2024 | issues = Vol. 5: 39",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2024–)",
+     "issues": "",
+     "issue_count": 18,
+     "start": "2024-12",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = Vol. 6: December 2024 — present | issues = Vol. 6: 18",
+     "source_url": "https://en.wikipedia.org/wiki/Venom_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "miles-morales-spider-man-comic",
+   "title": "Miles Morales: Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Spider-Man titles",
+   "imprint": null,
+   "characters": [
+    "Miles Morales"
+   ],
+   "tie_in_titles": [],
+   "notes": "Miles Morales has been Earth-616 since 2015 per Wikipedia; Earth-1610 runs are separate titles below.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2018–2022)",
+     "issues": "#1–42",
+     "issue_count": 42,
+     "start": "2018-12",
+     "end": "2022-09",
+     "status": "released",
+     "date_quote": "* Miles Morales: Spider-Man ** #1–42 (December 2018 – September 2022), Annual #1 (2021)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2022–)",
+     "issues": "#1–current",
+     "issue_count": null,
+     "start": "2022-12",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "** (vol. 2) #1–current (December 2022 – present)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "spider-gwen-comic",
+   "title": "Spider-Gwen / Ghost-Spider",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Spider-Gwen",
+   "imprint": null,
+   "characters": [
+    "Spider-Gwen"
+   ],
+   "tie_in_titles": [],
+   "notes": "Gwen Stacy of Earth-65 (alternate universe). Placed in the standalone continuity because the brief gives no id for Earth-65. Volume numbering is the Wikipedia infobox table labels.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1: Most Wanted? (2015)",
+     "issues": "5 issues",
+     "issue_count": 5,
+     "start": "2015-02",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "| Spider-Gwen: Vol. 1: Most Wanted? (vol. 1) | 5 issues | Feb.–June 2015",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2015–2018)",
+     "issues": "34 issues and 1 Annual",
+     "issue_count": 34,
+     "start": "2015-10",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 2 | 34 issues and 1 Annual | Oct. 2015 – July 2018",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3: Ghost-Spider (2018–2019)",
+     "issues": "10 issues",
+     "issue_count": 10,
+     "start": "2018-10",
+     "end": "2019-07",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 3: Ghost-Spider | 10 issues | Oct. 2018 – July 2019",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4: Into the Unknown (2019–2020)",
+     "issues": "10+ issues and 1 Annual",
+     "issue_count": null,
+     "start": "2019-08",
+     "end": "2020-06",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 4: Into the Unknown | 10+ issues and 1 Annual | Aug. 2019 – June 2020",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5: Gwenom vs. Carnage (2021)",
+     "issues": "3 issues",
+     "issue_count": 3,
+     "start": "2021-01",
+     "end": "2021-03",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 5: Gwenom vs. Carnage | 3 issues | January–March 2021",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6: Gwenverse (2022)",
+     "issues": "5 issues",
+     "issue_count": 5,
+     "start": "2022-03",
+     "end": "2022-08",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 6: Gwenverse | 5 issues | March–August 2022",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7: Shadow Clones (2023)",
+     "issues": "5 issues",
+     "issue_count": 5,
+     "start": "2023-03",
+     "end": "2023-07",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 7: Shadow Clones | 5 issues | March–July 2023",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8: Smash (2023–2024)",
+     "issues": "5 issues",
+     "issue_count": 5,
+     "start": "2023-12",
+     "end": "2024-02",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 8: Smash | 5 issues | December 2023 – February 2024",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9: The Ghost-Spider (2024–2025)",
+     "issues": "15 issues",
+     "issue_count": 15,
+     "start": "2024-05",
+     "end": "2025-07",
+     "status": "released",
+     "date_quote": "| Spider-Gwen Vol. 9: The Ghost-Spider | 15 issues | May 2024 – July 2025",
+     "source_url": "https://en.wikipedia.org/wiki/Spider-Gwen"
+    }
+   ]
+  },
+  {
+   "id": "fantastic-four-comic",
+   "title": "Fantastic Four",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Fantastic Four (comic book)",
+   "imprint": null,
+   "characters": [
+    "Fantastic Four"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1961–1996)",
+     "issues": "#1–416",
+     "issue_count": 416,
+     "start": "1961-11",
+     "end": "1996-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) November 1961 – September 1996 | issues = (vol. 1): 416 (#1–416) and 27 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1996–1997)",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "1996-11",
+     "end": "1997-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) November 1996 – November 1997 | issues = (vol. 2): 13",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1998–2003)",
+     "issues": "#1–70",
+     "issue_count": 70,
+     "start": "1998-01",
+     "end": "2003-08",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) January 1998 – August 2003 | issues = (vol. 3): 70",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2003–2009)",
+     "issues": "#500–588",
+     "issue_count": 89,
+     "start": "2003-09",
+     "end": "2009-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont.) September 2003 – December 2009 | issues = (vol. 1 cont.): 89",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "ff-vol-1",
+     "label": "FF, Vol. 1 (2011)",
+     "issues": "#1–11 (doubling as #589–599)",
+     "issue_count": 23,
+     "start": "2011-05",
+     "end": "2011-12",
+     "status": "released",
+     "date_quote": "| date = (FF vol. 1) May – December 2011 | issues = (FF vol. 1): 23 (#1–11 double as vol. 1 #589–599)",
+     "note": "The infobox gives 23 issues although the range #1–11 is printed; kept verbatim.",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-1-cont-2",
+     "label": "Vol. 1 continued (2012)",
+     "issues": "#600–611",
+     "issue_count": 13,
+     "start": "2012-01",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont. #2) January – December 2012 | issues = (vol. 1 cont. #2): 13 (#600–611 plus #605.1)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2013–2014)",
+     "issues": "#1–16",
+     "issue_count": 17,
+     "start": "2013-01",
+     "end": "2014-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) January 2013 – March 2014 | issues = (vol. 4): 17 (#1–16 plus #5AU)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "ff-vol-2",
+     "label": "FF, Vol. 2 (2013–2014)",
+     "issues": "",
+     "issue_count": 16,
+     "start": "2013-01",
+     "end": "2014-03",
+     "status": "released",
+     "date_quote": "| date = (FF vol. 2) January 2013 – March 2014 | issues = (FF vol. 2): 16 (not included in vol. 1 numbering)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2014–2015)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "2014-04",
+     "end": "2015-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) April 2014 – February 2015 | issues = (vol. 5): 14 (#1–14 and 1 Annual)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-1-cont-3",
+     "label": "Vol. 1 continued (2015)",
+     "issues": "#642–645",
+     "issue_count": 4,
+     "start": "2015-03",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont. #3) March – June 2015 | issues = (vol. 1 cont. #3): 4 (#642–645)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2018–2022)",
+     "issues": "#1–48",
+     "issue_count": 48,
+     "start": "2018-08",
+     "end": "2022-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) August 2018 – October 2022 | issues = (vol. 6): 48 (#1–48)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2022–2025)",
+     "issues": "#1–33",
+     "issue_count": 33,
+     "start": "2022-11",
+     "end": "2025-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 7) November 2022 – June 2025 | issues = (vol. 7): 33 (#1–33 and 1 Annual)",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2025–)",
+     "issues": "#1–present",
+     "issue_count": null,
+     "start": "2025-07",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (vol. 8) July 2025 – present | issues = (vol. 8): #1–present",
+     "source_url": "https://en.wikipedia.org/wiki/Fantastic_Four_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "avengers-comic",
+   "title": "The Avengers",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Avengers (comic book)",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1963–1996)",
+     "issues": "#1–402",
+     "issue_count": 402,
+     "start": "1963-09",
+     "end": "1996-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) September 1963 – September 1996 | issues = (vol. 1): 402 and 23 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1996–1997)",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "1996-11",
+     "end": "1997-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) November 1996 – November 1997 | issues = (vol. 2): 13",
+     "note": "Wikipedia list notes vol. 2 was published by Extreme Studios/Wildstorm under Marvel (Heroes Reborn).",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1998–2004)",
+     "issues": "#1–84",
+     "issue_count": 84,
+     "start": "1998-02",
+     "end": "2004-08",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) February 1998 – August 2004 | issues = (vol. 3): 84 and 4 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2004)",
+     "issues": "#500–503",
+     "issue_count": 4,
+     "start": "2004-09",
+     "end": "2004-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont.) September – December 2004 | issues = (vol. 1 cont.): 4 (#500-503)",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2010–2013)",
+     "issues": "#1–34",
+     "issue_count": 36,
+     "start": "2010-07",
+     "end": "2013-01",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) July 2010 – January 2013 | issues = (vol. 4): 36 (#1–34 plus #12.1 and #24.1) and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2013–2015)",
+     "issues": "#1–44",
+     "issue_count": 46,
+     "start": "2013-02",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) February 2013 – June 2015 | issues = (vol. 5): 46 (#1–44 plus #34.1 and #34.2) and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2015–2016)",
+     "issues": "",
+     "issue_count": 15,
+     "start": "2015-12",
+     "end": "2016-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) December 2015 - December 2016 | issues = (vol. 6): 15 and 1 Annual",
+     "note": "List of Avengers titles calls this series All-New, All-Different Avengers (Oct 2015 – Sep 2016) and has a different date; the main article infobox is used.",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2017–2018)",
+     "issues": "#1–11, #672–690",
+     "issue_count": 36,
+     "start": "2017-01",
+     "end": "2018-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 7) January 2017 – June 2018 | issues = (vol. 7): 36 (#1–11, #672-690 plus #1.1–5.1 and #1.MU)",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2018–2023)",
+     "issues": "#1–66",
+     "issue_count": 66,
+     "start": "2018-07",
+     "end": "2023-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 8) July 2018 – May 2023 | issues = (vol. 8): 66",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2023–)",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2023-07",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (vol. 9) July 2023 – present | issues = (vol. 9): 3 (#1–20) and 2 annuals (as of January 2025 cover date)",
+     "note": "Issue count in the infobox is inconsistent (\"3 (#1–20)\"), so issue_count is left null.",
+     "source_url": "https://en.wikipedia.org/wiki/Avengers_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "new-avengers-comic",
+   "title": "New Avengers",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "New Avengers (comic book)",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2005–2010)",
+     "issues": "#1–64",
+     "issue_count": 64,
+     "start": "2005-01",
+     "end": "2010-04",
+     "status": "released",
+     "date_quote": "| date = Vol. 1: January 2005 – April 2010 | issues = Vol. 1: 64 (+3 Annuals and 1 Finale Special)",
+     "source_url": "https://en.wikipedia.org/wiki/New_Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2010–2012)",
+     "issues": "#1–34",
+     "issue_count": 34,
+     "start": "2010-06",
+     "end": "2012-11",
+     "status": "released",
+     "date_quote": "| date = Vol. 2: June 2010 – November 2012 | issues = Vol. 2: 34 (+1 Annual)",
+     "source_url": "https://en.wikipedia.org/wiki/New_Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2013–2015)",
+     "issues": "#1–33",
+     "issue_count": 33,
+     "start": "2013-01",
+     "end": "2015-04",
+     "status": "released",
+     "date_quote": "| date = Vol. 3: December 2012 – April 2015 | issues = Vol. 3: 33 (+1 Annual)",
+     "note": "Infobox says December 2012; List of Avengers titles says January 2013 (cover date). Cover date January 2013 used; infobox start is December 2012.",
+     "source_url": "https://en.wikipedia.org/wiki/New_Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2015–2016)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2015-10",
+     "end": "2016-11",
+     "status": "released",
+     "date_quote": "| date = Vol. 4: October 2015 – November 2016 | issues = Vol. 4: 18",
+     "source_url": "https://en.wikipedia.org/wiki/New_Avengers_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2025–)",
+     "issues": "#1–present",
+     "issue_count": null,
+     "start": "2025-06",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "** New Avengers vol. 5 #1-present (June 2025 – Present)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Avengers_titles"
+    }
+   ]
+  },
+  {
+   "id": "uncanny-x-men-comic",
+   "title": "The Uncanny X-Men",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Uncanny X-Men",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1963–2011)",
+     "issues": "#1–544",
+     "issue_count": 544,
+     "start": "1963-09",
+     "end": "2011-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) September 1963 – December 2011 | issues = (vol. 1): 544 and 18 Annuals",
+     "note": "Titled The X-Men until 1978 (issue #114).",
+     "source_url": "https://en.wikipedia.org/wiki/Uncanny_X-Men"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2012)",
+     "issues": "",
+     "issue_count": 20,
+     "start": "2012-01",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) January – December 2012 | issues = (vol. 2): 20",
+     "source_url": "https://en.wikipedia.org/wiki/Uncanny_X-Men"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2013–2015)",
+     "issues": "",
+     "issue_count": 36,
+     "start": "2013-04",
+     "end": "2015-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) April 2013 – September 2015 | issues = (vol. 3): 36 and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Uncanny_X-Men"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2016–2017)",
+     "issues": "",
+     "issue_count": 19,
+     "start": "2016-01",
+     "end": "2017-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) January 2016 – March 2017 | issues = (vol. 4): 19",
+     "source_url": "https://en.wikipedia.org/wiki/Uncanny_X-Men"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2019)",
+     "issues": "",
+     "issue_count": 22,
+     "start": "2019-01",
+     "end": "2019-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) January – September 2019 | issues = (vol. 5): 22 and 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Uncanny_X-Men"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2024–)",
+     "issues": "",
+     "issue_count": null,
+     "start": "2024-10",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (vol. 6) October 2024 - present | issues = (vol. 6): Ongoing",
+     "source_url": "https://en.wikipedia.org/wiki/Uncanny_X-Men"
+    }
+   ]
+  },
+  {
+   "id": "x-men-comic",
+   "title": "X-Men (2010–)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Men (comic book)",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: the first series is Uncanny X-Men; the series titled X-Men 1991–2001 and 2004–2008 is covered in its own article (X-Men: Legacy), not included here.",
+   "volumes": [
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2010–2013)",
+     "issues": "",
+     "issue_count": 41,
+     "start": "2010-09",
+     "end": "2013-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) September 2010 – February 2013 | issues = (vol. 3) 41, plus 1 Giant-Size issue",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2013–2015)",
+     "issues": "",
+     "issue_count": 26,
+     "start": "2013-05",
+     "end": "2015-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) May 2013 – May 2015 | issues = (vol. 4) 26",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2019–2021)",
+     "issues": "",
+     "issue_count": 21,
+     "start": "2019-10",
+     "end": "2021-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) October 2019 – June 2021 | issues = (vol. 5) 21",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2021–2024)",
+     "issues": "",
+     "issue_count": 35,
+     "start": "2021-07",
+     "end": "2024-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) July 2021 – June 2024 | issues = (vol. 6) 35",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2024–)",
+     "issues": "",
+     "issue_count": 12,
+     "start": "2024-07",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (vol. 7) July 2024 – Present | issues = (vol. 7) 12",
+     "source_url": "https://en.wikipedia.org/wiki/X-Men_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "x-factor-comic",
+   "title": "X-Factor",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Factor (comic book)",
+   "imprint": null,
+   "characters": [
+    "X-Factor"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1986–1998)",
+     "issues": "",
+     "issue_count": 149,
+     "start": "1986-02",
+     "end": "1998-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) Feb. 1986–Sept. 1998 | issues = (vol. 1): 149",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2002)",
+     "issues": "",
+     "issue_count": 4,
+     "start": "2002-06",
+     "end": "2002-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) June–Oct. 2002 | issues = (vol. 2): 4",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2006–2009)",
+     "issues": "",
+     "issue_count": 50,
+     "start": "2006-02",
+     "end": "2009-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) Feb. 2006–Dec. 2009 | issues = (vol. 3): 50",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2010–2013)",
+     "issues": "",
+     "issue_count": 63,
+     "start": "2010-02",
+     "end": "2013-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont.) Feb. 2010–Sept. 2013 | issues = (vol. 1 cont.): 63",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    },
+    {
+     "key": "all-new",
+     "label": "All-New X-Factor (2014–2015)",
+     "issues": "",
+     "issue_count": 20,
+     "start": "2014-01",
+     "end": "2015-01",
+     "status": "released",
+     "date_quote": "| date = All-New X-Factor Jan. 2014–Jan. 2015 | issues = All-New X-Factor: 20",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2020–2021)",
+     "issues": "",
+     "issue_count": 10,
+     "start": "2020-07",
+     "end": "2021-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) July 2020-June 2021 | issues = (vol. 4): 10",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2024–2025)",
+     "issues": "",
+     "issue_count": 10,
+     "start": "2024-08",
+     "end": "2025-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) Aug. 2024-May 2025 | issues = (vol. 5): 10",
+     "source_url": "https://en.wikipedia.org/wiki/X-Factor_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "new-mutants-comic",
+   "title": "New Mutants",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "New Mutants (comic book)",
+   "imprint": null,
+   "characters": [
+    "New Mutants"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1982–1991)",
+     "issues": "",
+     "issue_count": 100,
+     "start": "1982-11",
+     "end": "1991-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) Nov. 1982–Feb. 1991 | issues = (vol. 1): 100",
+     "source_url": "https://en.wikipedia.org/wiki/New_Mutants_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2003–2004)",
+     "issues": "",
+     "issue_count": 13,
+     "start": "2003-05",
+     "end": "2004-04",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) May 2003–Apr. 2004 | issues = (vol. 2): 13",
+     "source_url": "https://en.wikipedia.org/wiki/New_Mutants_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2009–2012)",
+     "issues": "",
+     "issue_count": 50,
+     "start": "2009-05",
+     "end": "2012-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) May 2009–Oct. 2012 | issues = (vol. 3): 50",
+     "source_url": "https://en.wikipedia.org/wiki/New_Mutants_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2019–2022)",
+     "issues": "",
+     "issue_count": 33,
+     "start": "2019-11",
+     "end": "2022-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) Nov. 2019–Dec. 2022 | issues = (vol. 4): 33",
+     "source_url": "https://en.wikipedia.org/wiki/New_Mutants_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "captain-america-comic",
+   "title": "Captain America",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Captain America titles",
+   "imprint": null,
+   "characters": [
+    "Captain America"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia's list is the source; vol. 8, 11, 12 (single issues #694, #735, #750) are omitted. Golden Age and 1954 runs are included as part of the same ongoing title family per the Wikipedia list. Early Timely/Atlas lines may be treated separately by the builder.",
+   "volumes": [
+    {
+     "key": "comics-1941",
+     "label": "Captain America Comics (1941–1949)",
+     "issues": "#1–73",
+     "issue_count": null,
+     "start": "1941-03",
+     "end": "1949-07",
+     "status": "released",
+     "date_quote": "* Captain America Comics #1–73 (Timely Comics; March 1941 – July 1949)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "weird-tales",
+     "label": "Captain America's Weird Tales (1949–1950)",
+     "issues": "#74–75",
+     "issue_count": null,
+     "start": "1949-10",
+     "end": "1950-02",
+     "status": "released",
+     "date_quote": "* Captain America's Weird Tales #74–75 (Timely Comics; October 1949 – February 1950)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "atlas-1954",
+     "label": "Captain America (Atlas, 1954)",
+     "issues": "#76–78",
+     "issue_count": null,
+     "start": "1954-05",
+     "end": "1954-09",
+     "status": "released",
+     "date_quote": "* Captain America #76–78 (Atlas Comics; May–September 1954)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "tales-of-suspense",
+     "label": "Tales of Suspense (Captain America stories, 1964–1968)",
+     "issues": "#58–99",
+     "issue_count": null,
+     "start": "1964-10",
+     "end": "1968-03",
+     "status": "released",
+     "date_quote": "* Tales of Suspense #58–99 (Marvel Comics, October 1964 – March 1968)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-1",
+     "label": "Captain America (1968–1996)",
+     "issues": "#100–454",
+     "issue_count": null,
+     "start": "1968-04",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "* Captain America #100–454 (April 1968 – August 1996)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1996–1997)",
+     "issues": "#1–13",
+     "issue_count": null,
+     "start": "1996-11",
+     "end": "1997-11",
+     "status": "released",
+     "date_quote": "* Captain America vol. 2 #1–13 [#455–467] (November 1996 – November 1997)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1998–2002)",
+     "issues": "#1–50",
+     "issue_count": null,
+     "start": "1998-01",
+     "end": "2002-02",
+     "status": "released",
+     "date_quote": "* Captain America vol. 3 #1–50 [#468–517] (January 1998 – February 2002)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2002–2004)",
+     "issues": "#1–32",
+     "issue_count": null,
+     "start": "2002-06",
+     "end": "2004-12",
+     "status": "released",
+     "date_quote": "* Captain America vol. 4 #1–32 [#518–549] (June 2002 – December 2004)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2005–2009)",
+     "issues": "#1–50",
+     "issue_count": null,
+     "start": "2005-01",
+     "end": "2009-07",
+     "status": "released",
+     "date_quote": "* Captain America vol. 5 #1–50 [#550–599] (January 2005 – July 2009)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-1-600",
+     "label": "Vol. 1 numbering resumed (2009–2011)",
+     "issues": "#600–619",
+     "issue_count": null,
+     "start": "2009-08",
+     "end": "2011-08",
+     "status": "released",
+     "date_quote": "* Captain America #600–619 (August 2009 – August 2011)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2011–2012)",
+     "issues": "#1–19",
+     "issue_count": null,
+     "start": "2011-09",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "* Captain America vol. 6 #1–19 [#620–638] (September 2011 – December 2012)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2013–2014)",
+     "issues": "#1–25",
+     "issue_count": null,
+     "start": "2013-01",
+     "end": "2014-12",
+     "status": "released",
+     "date_quote": "* Captain America vol. 7 #1–25 [#639–663] (January 2013 – December 2014)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "all-new",
+     "label": "All-New Captain America (2015)",
+     "issues": "#1–6",
+     "issue_count": null,
+     "start": "2015-01",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "* All-New Captain America #1–6 [#664–669] (January 2015 – June 2015)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "sam-wilson",
+     "label": "Captain America: Sam Wilson (2015–2017)",
+     "issues": "#1–24",
+     "issue_count": null,
+     "start": "2015-12",
+     "end": "2017-09",
+     "status": "released",
+     "date_quote": "* Captain America: Sam Wilson #1–24 [#670–693] (December 2015 – September 2017)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2018)",
+     "issues": "#695–704",
+     "issue_count": null,
+     "start": "2018-01",
+     "end": "2018-08",
+     "status": "released",
+     "date_quote": "* Captain America vol. 9 #695–704 (January 2018 – August 2018)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-10",
+     "label": "Vol. 10 (2018–2021)",
+     "issues": "#1–30",
+     "issue_count": null,
+     "start": "2018-09",
+     "end": "2021-09",
+     "status": "released",
+     "date_quote": "* Captain America vol. 10 #1–30 [#705–734] (September 2018 – September 2021)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "symbol-of-truth",
+     "label": "Captain America: Symbol of Truth (2022–2023)",
+     "issues": "#1–14",
+     "issue_count": null,
+     "start": "2022-07",
+     "end": "2023-08",
+     "status": "released",
+     "date_quote": "* Captain America: Symbol of Truth #1–14 [#736–749] (July 2022 – August 2023)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-13",
+     "label": "Vol. 13 (2023–2025)",
+     "issues": "#1–16",
+     "issue_count": null,
+     "start": "2023-11",
+     "end": "2025-02",
+     "status": "released",
+     "date_quote": "* Captain America vol. 13 #1–16 [#751–766] (November 2023 – February 2025)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "sam-wilson-captain-america",
+     "label": "Sam Wilson: Captain America (2025)",
+     "issues": "#1–5",
+     "issue_count": null,
+     "start": "2025-01",
+     "end": "2025-05",
+     "status": "released",
+     "date_quote": "* Sam Wilson: Captain America #1–#5 [#767–#771] (January 2025 – May 2025)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    },
+    {
+     "key": "vol-14",
+     "label": "Vol. 14 (2025–)",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2025-07",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "* Captain America vol. 14 #1– [#772– ] (July 2025 – Ongoing)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Captain_America_titles"
+    }
+   ]
+  },
+  {
+   "id": "iron-man-comic",
+   "title": "Iron Man / The Invincible Iron Man",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Iron Man titles",
+   "imprint": null,
+   "characters": [
+    "Iron Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates and issue ranges from the Wikipedia List of Iron Man titles \"Primary series\". Counts only where the Iron Man (comic book) article infobox states them.",
+   "volumes": [
+    {
+     "key": "tales-of-suspense",
+     "label": "Tales of Suspense (Iron Man stories, 1963–1968)",
+     "issues": "#39–99",
+     "issue_count": null,
+     "start": "1963-03",
+     "end": "1968-03",
+     "status": "released",
+     "date_quote": "* Tales of Suspense #39-99 (March 1963 – March 1968)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1968–1996)",
+     "issues": "#1–332",
+     "issue_count": 332,
+     "start": "1968-05",
+     "end": "1996-09",
+     "status": "released",
+     "date_quote": "* Iron Man #1-332 (May 1968 - September 1996)",
+     "note": "Issue count 332 from the Iron Man article infobox.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1996–1997)",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "1996-11",
+     "end": "1997-11",
+     "status": "released",
+     "date_quote": "* Iron Man vol. 2 #1-13 [#333-345] (November 1996 - November 1997)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1998–2004)",
+     "issues": "#1–89",
+     "issue_count": 89,
+     "start": "1998-02",
+     "end": "2004-12",
+     "status": "released",
+     "date_quote": "* Iron Man vol. 3 #1-89 [#346-434] (February 1998 - December 2004)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2005–2009)",
+     "issues": "#1–35",
+     "issue_count": 35,
+     "start": "2005-01",
+     "end": "2009-01",
+     "status": "released",
+     "date_quote": "* Iron Man vol. 4 #1-16 [#435-450] (January 2005 - May 2007); The Invincible Iron Man #17-28; Iron Man: Director of S.H.I.E.L.D. #29-35 (to January, 2009)",
+     "note": "Vol. 4 (35 issues in the infobox) was retitled The Invincible Iron Man and then Iron Man: Director of S.H.I.E.L.D. within the run.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "invincible-vol-1",
+     "label": "The Invincible Iron Man, Vol. 1 (2008–2011)",
+     "issues": "#1–33",
+     "issue_count": 33,
+     "start": "2008-07",
+     "end": "2011-02",
+     "status": "released",
+     "date_quote": "* The Invincible Iron Man vol. 2 #1-33 [#470-502] (July 2008 - February 2011)",
+     "note": "The List of Iron Man titles calls this \"vol. 2\"; the article infobox calls it \"Invincible Iron Man (vol. 1)\".",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2011–2012)",
+     "issues": "#500–527",
+     "issue_count": 29,
+     "start": "2011-03",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "* The Invincible Iron Man #500-527 [#503-530] (March 2011 - December 2012)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2013–2014)",
+     "issues": "#1–28",
+     "issue_count": 29,
+     "start": "2013-01",
+     "end": "2014-08",
+     "status": "released",
+     "date_quote": "* Iron Man vol. 5 #1-28 [#531-558] (January 2013 - August 2014)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "superior",
+     "label": "Superior Iron Man (2015)",
+     "issues": "#1–9",
+     "issue_count": 9,
+     "start": "2015-01",
+     "end": "2015-08",
+     "status": "released",
+     "date_quote": "* Superior Iron Man #1-9 [#559-567] (January 2015 - August 2015)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "invincible-vol-2",
+     "label": "The Invincible Iron Man, Vol. 2 (2015–2016)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "2015-12",
+     "end": "2016-12",
+     "status": "released",
+     "date_quote": "* The Invincible Iron Man vol. 3 #1-14 [#568-581] (December 2015 - December 2016)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "invincible-vol-3",
+     "label": "The Invincible Iron Man, Vol. 3 (2017)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "2017-01",
+     "end": "2017-11",
+     "status": "released",
+     "date_quote": "* The Invincible Iron Man vol. 4 #1-11 [#582-592] (January 2017 - November 2017)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-1-593",
+     "label": "Iron Man legacy numbering (2017–2018)",
+     "issues": "#593–600",
+     "issue_count": null,
+     "start": "2017-12",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "* Iron Man #593-600 (December 2017 - July 2018)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "tony-stark",
+     "label": "Tony Stark: Iron Man (2018–2020)",
+     "issues": "#1–19",
+     "issue_count": 11,
+     "start": "2018-08",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "* Tony Stark: Iron Man #1-19 [#601-619] (August 2018 - February 2020)",
+     "note": "The article infobox gives 11 issues for Tony Stark: Iron Man; the list gives #1-19. Issue count left per infobox but disputed.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2020–2023)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2020-11",
+     "end": "2023-01",
+     "status": "released",
+     "date_quote": "* Iron Man vol. 6 #1-25 [#626-650] (November 2020 - January 2023)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "invincible-vol-5",
+     "label": "The Invincible Iron Man, Vol. 5 (2023–2024)",
+     "issues": "#1–20",
+     "issue_count": null,
+     "start": "2023-02",
+     "end": "2024-09",
+     "status": "released",
+     "date_quote": "* The Invincible Iron Man vol. 5 #1-20 [#651-670] (February 2023 - September 2024)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2024–2025)",
+     "issues": "#1–10",
+     "issue_count": null,
+     "start": "2024-12",
+     "end": "2025-09",
+     "status": "released",
+     "date_quote": "* Iron Man vol. 7 #1-10 [#671-680] (December 2024 - September 2025)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2026–)",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2026-03",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "* Iron Man vol. 8 #1-present [#681-present] (March 2026 - present)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Iron_Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "thor-comic",
+   "title": "Thor / The Mighty Thor",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Thor titles",
+   "imprint": null,
+   "characters": [
+    "Thor"
+   ],
+   "tie_in_titles": [],
+   "notes": "Volumes follow the Thor (comic book) infobox; the earlier Journey into Mystery run is from the List of Thor titles. Journey into Mystery is a pre-Thor anthology title.",
+   "volumes": [
+    {
+     "key": "jim",
+     "label": "Journey into Mystery (Thor stories, 1962–1966)",
+     "issues": "#83–125",
+     "issue_count": null,
+     "start": "1962-08",
+     "end": "1966-02",
+     "status": "released",
+     "date_quote": "*Journey into Mystery #83–125 (August 1962{{spnd}}February 1966)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "vol-1",
+     "label": "Thor / The Mighty Thor, Vol. 1 (1966–1996)",
+     "issues": "#126–502",
+     "issue_count": 377,
+     "start": "1966-03",
+     "end": "1996-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) March 1966 – September 1996 | issues = (vol. 1) 377 (#126–502) plus 18 annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)",
+     "note": "Retitled The Mighty Thor #407–490 (1989–1995), then Thor #491–502."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1998–2004)",
+     "issues": "#1–85",
+     "issue_count": 85,
+     "start": "1998-07",
+     "end": "2004-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) July 1998 – December 2004 | issues = (vol. 2) 85 (#1–85) plus 3 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2007–2008)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2007-09",
+     "end": "2009-01",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) September 2007 – January 2009 | issues = (vol. 3) 12 (#1–12)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)",
+     "note": "Infobox gives September 2007 – January 2009; the List of Thor titles gives July 2007 – December 2008 (differing date conventions). Infobox used."
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2009–2011)",
+     "issues": "#600–621",
+     "issue_count": 23,
+     "start": "2009-04",
+     "end": "2011-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont.) April 2009 – May 2011 | issues = (vol. 1 cont.) 23 (#600–621 and #620.1), 1 Annual and 2 Specials",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)",
+     "note": "List of Thor titles gives February 2009 – March 2011; infobox dates used."
+    },
+    {
+     "key": "mighty-vol-1",
+     "label": "The Mighty Thor, Vol. 1 (2011–2012)",
+     "issues": "#1–22",
+     "issue_count": 23,
+     "start": "2011-06",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "| date = (The Mighty Thor vol. 1) June 2011 – December 2012 | issues = (The Mighty Thor vol. 1) 23 (#1–22 plus #12.1)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "god-of-thunder",
+     "label": "Thor: God of Thunder (2013–2014)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2013-01",
+     "end": "2014-11",
+     "status": "released",
+     "date_quote": "| date = (Thor: God of Thunder) January 2013 – November 2014 | issues = (Thor: God of Thunder) 25 (#1–25)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2014–2015)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2014-10",
+     "end": "2015-07",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) October 2014 – July 2015 | issues = (vol. 4) 8 (#1–8)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "mighty-vol-2",
+     "label": "The Mighty Thor, Vol. 2 (2016–2018)",
+     "issues": "#1–23, #700–706",
+     "issue_count": 30,
+     "start": "2016-01",
+     "end": "2018-06",
+     "status": "released",
+     "date_quote": "| date = (The Mighty Thor vol. 2) January 2016 – June 2018 | issues = (The Mighty Thor vol. 2) 30 (#1–23 and #700–706)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2018–2019)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2018-08",
+     "end": "2019-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) August 2018 – October 2019 | issues = (vol. 5) 16 (#1–16)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "king-thor",
+     "label": "King Thor (2019–2020)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2019-11",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "| date = (King Thor) November 2019 – February 2020 | issues = (King Thor) 4 (#1–4)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2020–2023)",
+     "issues": "#1–35",
+     "issue_count": 36,
+     "start": "2020-03",
+     "end": "2023-08",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) March 2020 – August 2023 | issues = (vol. 6) 36 (#1–35, Annual #1)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "immortal-thor",
+     "label": "Immortal Thor (2023–2025)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2023-10",
+     "end": "2025-07",
+     "status": "released",
+     "date_quote": "| date = (Immortal Thor) October 2023 – July 2025) | issues = (Immortal Thor) 25 (#1–25)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "mortal-thor",
+     "label": "Mortal Thor (2025–2026)",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "2025-08",
+     "end": "2026-07",
+     "status": "released",
+     "date_quote": "| date = (Mortal Thor) August 2025 – July 2026 | issues = (Mortal Thor) 13 (#1–13)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2026–)",
+     "issues": "#800–",
+     "issue_count": 2,
+     "start": "2026-08",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (vol. 7) August 2026 – | issues = (vol. 7) 2 (#800–801) (as of November 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/Thor_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "incredible-hulk-comic",
+   "title": "The Incredible Hulk / Hulk",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Incredible Hulk (comic book)",
+   "imprint": null,
+   "characters": [
+    "Hulk"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infobox volume labels kept. List of Hulk titles gives slightly different start for Infernal Hulk (November 2025); infobox used. Tales to Astonish (#59–101) carried the Hulk before vol. 2 and is not a separate title here.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1962–1963)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1962-05",
+     "end": "1963-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) May 1962 – March 1963 | issues = (vol. 1) 6 (#1–6)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1968–1999)",
+     "issues": "#102–474 (+ -1)",
+     "issue_count": 374,
+     "start": "1968-04",
+     "end": "1999-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) April 1968 – March 1999 | issues = (vol. 2) 374 (#102–474 plus #−1)",
+     "note": "Continues numbering from Tales to Astonish #101.",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "hulk-vol-1",
+     "label": "Hulk, Vol. 1 (1999–2000)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "1999-04",
+     "end": "2000-02",
+     "status": "released",
+     "date_quote": "| date = (Hulk vol. 1) April 1999 – February 2000 | issues = (Hulk vol. 1) 11 (#1–11)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2000–2007)",
+     "issues": "#12–111",
+     "issue_count": 100,
+     "start": "2000-03",
+     "end": "2007-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) March 2000 – December 2007 | issues = (vol. 3) 100 (#12–111)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "hulk-vol-2",
+     "label": "Hulk, Vol. 2 (2008–2012)",
+     "issues": "#1–57",
+     "issue_count": 57,
+     "start": "2008-03",
+     "end": "2012-10",
+     "status": "released",
+     "date_quote": "| date = (Hulk vol. 2) March 2008 – October 2012 | issues = (Hulk vol. 2) 57 (#1–57)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "vol-2-cont",
+     "label": "Vol. 2 continued (2009–2010)",
+     "issues": "#600–611",
+     "issue_count": 12,
+     "start": "2009-09",
+     "end": "2010-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 2 cont.) September 2009 – October 2010 | issues = (vol. 2 cont.) 12 (#600–611)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "incredible-hulks",
+     "label": "Incredible Hulks (2010–2011)",
+     "issues": "#612–635",
+     "issue_count": 24,
+     "start": "2010-11",
+     "end": "2011-10",
+     "status": "released",
+     "date_quote": "| date = (Incredible Hulks) November 2010 – October 2011 | issues = (Incredible Hulks) 24 (#612–635)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2011–2012)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2011-12",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) December 2011 – December 2012 | issues = (vol. 4) 15 (#1–15)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "indestructible",
+     "label": "Indestructible Hulk (2013–2014)",
+     "issues": "#1–20",
+     "issue_count": 20,
+     "start": "2013-01",
+     "end": "2014-05",
+     "status": "released",
+     "date_quote": "| date = (Indestructible Hulk) January 2013 – May 2014 | issues = (Indestructible Hulk) 20 (#1–20)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "hulk-vol-3",
+     "label": "Hulk, Vol. 3 (2014–2015)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2014-06",
+     "end": "2015-07",
+     "status": "released",
+     "date_quote": "| date = (Hulk vol. 3) June 2014 – July 2015 | issues = (Hulk vol. 3) 16 (#1–16)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "totally-awesome",
+     "label": "Totally Awesome Hulk (2016–2017)",
+     "issues": "#1–23",
+     "issue_count": 24,
+     "start": "2016-02",
+     "end": "2017-11",
+     "status": "released",
+     "date_quote": "| date = (Totally Awesome Hulk) February 2016 – November 2017 | issues = (Totally Awesome Hulk) 24 (#1–23 plus #1.MU)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "hulk-vol-4",
+     "label": "Hulk, Vol. 4 (2017)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "2017-02",
+     "end": "2017-12",
+     "status": "released",
+     "date_quote": "| date = (Hulk vol. 4) February 2017 – December 2017 | issues = (Hulk vol. 4) 11 (#1–11)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "vol-2-cont-2",
+     "label": "Vol. 2 continued (2017–2018)",
+     "issues": "#709–717",
+     "issue_count": 9,
+     "start": "2017-12",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "| date = (vol. 2 cont. #2) December 2017 – July 2018 | issues = (vol. 2 cont. #2) 9 (#709–717)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "immortal",
+     "label": "The Immortal Hulk (2018–2021)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2018-08",
+     "end": "2021-12",
+     "status": "released",
+     "date_quote": "| date = (The Immortal Hulk) August 2018 – December 2021 | issues = (The Immortal Hulk) 50 (#1–50)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "hulk-vol-5",
+     "label": "Hulk, Vol. 5 (2022–2023)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "2022-01",
+     "end": "2023-06",
+     "status": "released",
+     "date_quote": "| date = (Hulk vol. 5) January 2022 – June 2023 | issues = (Hulk vol. 5) 14 (#1–14)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "vol-4-2023",
+     "label": "The Incredible Hulk, Vol. 4 (2023–2025)",
+     "issues": "#1–30",
+     "issue_count": 30,
+     "start": "2023-08",
+     "end": "2025-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) August 2023 – December 2025 | issues = (vol. 4) 30 (#1–30) (as of December 2025 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    },
+    {
+     "key": "infernal",
+     "label": "Infernal Hulk (2026–)",
+     "issues": "#1–",
+     "issue_count": 1,
+     "start": "2026-01",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| date = (Infernal Hulk) January 2026 – present | issues = (Infernal Hulk) 1 (#1) (as of January 2026 cover date)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "daredevil-comic",
+   "title": "Daredevil",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Daredevil (Marvel Comics series)",
+   "imprint": null,
+   "characters": [
+    "Daredevil"
+   ],
+   "tie_in_titles": [],
+   "notes": "Issue counts are from the Daredevil (Marvel Comics series) infobox; volume dates come from the List of Daredevil titles. Note: the Daredevil article in Wikipedia is titled \"Daredevil (Marvel Comics series)\".",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1964–1998)",
+     "issues": "#1–380 (+ -1)",
+     "issue_count": 381,
+     "start": "1964-04",
+     "end": "1998-10",
+     "status": "released",
+     "date_quote": "| issues = (vol. 1): 381 (#1–380 plus #−1) and 10 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles",
+     "note": "Dates from List of Daredevil titles: \"Daredevil #1–380 (April 1964 – Oct. 1998)\"."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1998–2009)",
+     "issues": "#1–119",
+     "issue_count": 119,
+     "start": "1998-11",
+     "end": "2009-08",
+     "status": "released",
+     "date_quote": "| issues = (vol. 2): 119 || Daredevil Vol. 2, #1–119 [#381–499] (Nov. 1998 – Aug. 2009)",
+     "imprint": "marvel-knights",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles",
+     "note": "Wikipedia: \"revived a month later as part of the Marvel Knights imprint\" and \"first edited under the Marvel Knights imprint\". Wikipedia does not say when (or whether) the imprint tag ended during the run."
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2009–2010)",
+     "issues": "#500–512",
+     "issue_count": 13,
+     "start": "2009-10",
+     "end": "2010-12",
+     "status": "released",
+     "date_quote": "| issues = (vol. 1 cont.): 13 || Daredevil #500–512 (Oct. 2009 – Dec. 2010)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2011–2014)",
+     "issues": "#1–36 (+ 10.1)",
+     "issue_count": 37,
+     "start": "2011-07",
+     "end": "2014-02",
+     "status": "released",
+     "date_quote": "| issues = (vol. 3): 37 (#1–36 plus #10.1) and 1 Annual || Daredevil Vol. 3, #1–36, #10.1 [#513–548] (July 2011 – February 2014)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2014–2015)",
+     "issues": "#1–18",
+     "issue_count": 21,
+     "start": "2014-03",
+     "end": "2015-09",
+     "status": "released",
+     "date_quote": "| issues = (vol. 4): 21 (#1–18 plus #0.1, #1.50 and 15.1) || Daredevil Vol. 4 #1–18, #1.50, #15.1 [#549–566] (March 2014 – September 2015)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2016–2017)",
+     "issues": "#1–28",
+     "issue_count": 28,
+     "start": "2016-02",
+     "end": "2017-12",
+     "status": "released",
+     "date_quote": "| issues = (vol. 5): 28 and 1 Annual || Daredevil Vol. 5 #1–28 [#567–594] (February 2016–December 2017)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles"
+    },
+    {
+     "key": "vol-1-595",
+     "label": "Vol. 1 legacy numbering (2017–2018)",
+     "issues": "#595–612",
+     "issue_count": 18,
+     "start": "2017",
+     "end": "2018",
+     "status": "released",
+     "date_quote": "| issues = (vol. 1 cont.): 18 || Daredevil #595–612 (2017–2018)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles",
+     "note": "Only years are given by Wikipedia."
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2019–2021)",
+     "issues": "#1–36",
+     "issue_count": 36,
+     "start": "2019",
+     "end": "2021",
+     "status": "released",
+     "date_quote": "| issues = (vol. 6): 36 and 1 Annual || Daredevil Vol. 6 #1–36 [#613–648] (2019–2021)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles",
+     "note": "Only years are given by Wikipedia."
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2022–2023)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "2022",
+     "end": "2023",
+     "status": "released",
+     "date_quote": "| issues = (vol. 7): 14 || Daredevil Vol. 7 #1–14 [#649–662] (2022–2023)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles",
+     "note": "Only years are given by Wikipedia."
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2023–2025)",
+     "issues": "#1–25",
+     "issue_count": null,
+     "start": "2023",
+     "end": "2025",
+     "status": "released",
+     "date_quote": "| issues = (vol. 8): 13 (#1–13) (as of December 2024 cover date) || Daredevil Vol. 8 #1–25 [#663–687] (2023–2025)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles",
+     "note": "Article infobox counted 13 issues at December 2024; the list gives #1–25. issue_count left null."
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2026–)",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2026",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| Daredevil Vol. 9 #1 [#668-] (2026-)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Daredevil_titles"
+    }
+   ]
+  },
+  {
+   "id": "doctor-strange-comic",
+   "title": "Doctor Strange",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Doctor Strange (comic book)",
+   "imprint": null,
+   "characters": [
+    "Doctor Strange"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1968–1969)",
+     "issues": "#169–183",
+     "issue_count": 15,
+     "start": "1968-06",
+     "end": "1969-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) June 1968 – November 1969 | issues = (vol. 1) 15 (#169–183)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1974–1987)",
+     "issues": "#1–81",
+     "issue_count": 81,
+     "start": "1974-06",
+     "end": "1987-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) June 1974 – February 1987 | issues = (vol. 2) 81 (#1–81)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "sorcerer-supreme",
+     "label": "Doctor Strange, Sorcerer Supreme (1988–1996)",
+     "issues": "#1–90",
+     "issue_count": 90,
+     "start": "1988-11",
+     "end": "1996-06",
+     "status": "released",
+     "date_quote": "| date = (Sorcerer Supreme) November 1988 – June 1996 | issues = (Sorcerer Supreme) 90 (#1–90)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1999)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1999-02",
+     "end": "1999-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) February 1999 – May 1999 | issues = (vol. 3) 4 (#1–4)",
+     "imprint": "marvel-knights",
+     "note": "Wikipedia: \"As part of the Marvel Knights imprint, the third volume of Doctor Strange was released in 1999.\"",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2015–2017)",
+     "issues": "#1–26, #381–390",
+     "issue_count": 36,
+     "start": "2015-12",
+     "end": "2017-04",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) December 2015 – April 2017 | issues = (vol. 4) 36 (#1–26, #381–390)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "vol-1-cont",
+     "label": "Vol. 1 continued (2018)",
+     "issues": "",
+     "issue_count": null,
+     "start": "2018-01",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "| date = (vol. 1 cont.) January 2018 – July 2018",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2018–2019)",
+     "issues": "#1–20",
+     "issue_count": 20,
+     "start": "2018-08",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) August 2018 – December 2019 | issues = (vol. 5) 20 (#1–20)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "dr-strange",
+     "label": "Dr. Strange (2020)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2020-02",
+     "end": "2020-10",
+     "status": "released",
+     "date_quote": "| date = (Dr. Strange) February 2020 – October 2020 | issues = (Dr. Strange) 6 (#1–6)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2023–2024)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2023-05",
+     "end": "2024-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) May 2023 – October 2024 | issues = (vol. 6) 18 (#1–18)",
+     "source_url": "https://en.wikipedia.org/wiki/Doctor_Strange_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "wolverine-comic",
+   "title": "Wolverine",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Wolverine (comic book)",
+   "imprint": null,
+   "characters": [
+    "Wolverine"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1982)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1982-09",
+     "end": "1982-12",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) September – December 1982 | issues = (vol. 1): 4",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1988–2003)",
+     "issues": "",
+     "issue_count": 189,
+     "start": "1988-11",
+     "end": "2003-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) November 1988 – June 2003 | issues = (vol. 2): 189 + 6 Annuals + #1/2 + #-1",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2003–2009)",
+     "issues": "",
+     "issue_count": 74,
+     "start": "2003-07",
+     "end": "2009-08",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) July 2003 – August 2009 | issues = (vol. 3): 74 + 2 Annuals + 2 Giant-Size",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2010–2013)",
+     "issues": "",
+     "issue_count": 20,
+     "start": "2010-11",
+     "end": "2013-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) November 2010 – February 2013 | issues = (vol. 4): 20 + #5.1 + #300-317 (return to vol. 2 numbering)",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2013–2014)",
+     "issues": "",
+     "issue_count": 13,
+     "start": "2013-03",
+     "end": "2014-03",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) March 2013 – March 2014 | issues = (vol. 5): 13",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2014)",
+     "issues": "",
+     "issue_count": 12,
+     "start": "2014-04",
+     "end": "2014-10",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) April – October 2014 | issues = (vol. 6): 12 + 1 Annual",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7",
+     "issues": "",
+     "issue_count": 50,
+     "start": null,
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = (vol. 7): 50",
+     "note": "The infobox lists an issue count for vol. 7 but no date, so dates are left null (not invented).",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "deadpool-comic",
+   "title": "Deadpool",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Deadpool (comic book)",
+   "imprint": null,
+   "characters": [
+    "Deadpool"
+   ],
+   "tie_in_titles": [],
+   "notes": "Volume numbering follows the Deadpool (comic book) infobox issue list (Vol. 1–9); dates are from the List of Deadpool titles. The Circle Chase and Sins of the Past miniseries (1993, 1994) are omitted as limited series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1997–2002)",
+     "issues": "#1–69",
+     "issue_count": 69,
+     "start": "1997-05",
+     "end": "2002-09",
+     "status": "released",
+     "date_quote": "| issues = Vol. 1: 69 || Deadpool (1997) #1-7 May 1997; Deadpool (1997) #65-69 ... September 2002",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2008–2012)",
+     "issues": "#1–63",
+     "issue_count": 63,
+     "start": "2008-09",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "| issues = Vol. 2: 63 || Deadpool (2008) #1-16 September 2008; Deadpool (2008) #37-63, 49.1 ... December 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2013–2015)",
+     "issues": "#1–45",
+     "issue_count": 45,
+     "start": "2013-01",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "| issues = Vol. 3: 45 || Deadpool (2013) #1-19 January 2013; Deadpool (2013) #35-45 ... June 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2015–2017)",
+     "issues": "#1–36",
+     "issue_count": 36,
+     "start": "2015-11",
+     "end": "2017-09",
+     "status": "released",
+     "date_quote": "| issues = Vol. 4: 36 || Deadpool (2015) #1-36, 3.1 November 2015 ... September 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "despicable",
+     "label": "The Despicable Deadpool (2017–2018)",
+     "issues": "#287–300",
+     "issue_count": 14,
+     "start": "2017-10",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "| issues = Vol. 5: 14 || The Despicable Deadpool #287-300 October 2017 ... July 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles",
+     "note": "The infobox labels this as Vol. 5."
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2018–2019)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2018-06",
+     "end": "2019-09",
+     "status": "released",
+     "date_quote": "| issues = Vol. 6: 15 || Deadpool (2018) #1-15 June 2018 ... September 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2019–2021)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2019-11",
+     "end": "2021-01",
+     "status": "released",
+     "date_quote": "| issues = Vol. 7: 10 || Deadpool (2019) #1-10 November 2019 ... January 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2022–2023)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2022-11",
+     "end": "2023-05",
+     "status": "released",
+     "date_quote": "| issues = Vol. 8: 10 || Deadpool (2022) #1-10 November 2022 ... May 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2024–2025)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2024-04",
+     "end": "2025-06",
+     "status": "released",
+     "date_quote": "| issues = Vol. 9: 15 || Deadpool (2024) #1-15 April 2024 ... June 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    },
+    {
+     "key": "wade-wilson",
+     "label": "Wade Wilson: Deadpool (2026–)",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2026-02",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "| Wade Wilson: Deadpool #1- | Benjamin Percy | February 2026",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Deadpool_titles"
+    }
+   ]
+  },
+  {
+   "id": "silver-surfer-comic",
+   "title": "Silver Surfer",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Silver Surfer (comic book)",
+   "imprint": null,
+   "characters": [
+    "Silver Surfer"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1968–1970)",
+     "issues": "",
+     "issue_count": 18,
+     "start": "1968-08",
+     "end": "1970-09",
+     "status": "released",
+     "date_quote": "|date = vol. 1 August 1968 – September 1970 | issues = vol. 1 18",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1982)",
+     "issues": "",
+     "issue_count": 1,
+     "start": "1982-06",
+     "end": "1982-06",
+     "status": "released",
+     "date_quote": "|date = vol. 2 June 1982 | issues = vol. 2 1",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1987–1998)",
+     "issues": "#1–146 (+ -1)",
+     "issue_count": 147,
+     "start": "1987-07",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "|date = vol. 3 July 1987 – November 1998 | issues = vol. 3 147 (#1–146 and #-1) and 8 Annuals",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (1988–1989)",
+     "issues": "",
+     "issue_count": 2,
+     "start": "1988-12",
+     "end": "1989-01",
+     "status": "released",
+     "date_quote": "|date = vol. 4 December 1988 – January 1989 | issues = vol. 4 2",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2003–2004)",
+     "issues": "",
+     "issue_count": 14,
+     "start": "2003-09",
+     "end": "2004-12",
+     "status": "released",
+     "date_quote": "|date = vol. 5 September 2003 – December 2004 | issues = vol. 5 14",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2011)",
+     "issues": "",
+     "issue_count": 5,
+     "start": "2011-04",
+     "end": "2011-08",
+     "status": "released",
+     "date_quote": "|date = vol. 6 April 2011 – August 2011 | issues = vol. 6 5",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2014–2015)",
+     "issues": "",
+     "issue_count": 15,
+     "start": "2014-05",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "|date = vol. 7 May 2014 – December 2015 | issues = vol. 7 15",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2016–2017)",
+     "issues": "",
+     "issue_count": 14,
+     "start": "2016-01",
+     "end": "2017-10",
+     "status": "released",
+     "date_quote": "|date = vol. 8 January 2016 – October 2017 | issues = vol. 8 14",
+     "source_url": "https://en.wikipedia.org/wiki/Silver_Surfer_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "ghost-rider-comic",
+   "title": "Ghost Rider",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Ghost Rider (comic book)",
+   "imprint": null,
+   "characters": [
+    "Ghost Rider"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1967)",
+     "issues": "",
+     "issue_count": 7,
+     "start": "1967-02",
+     "end": "1967-11",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) February – November 1967 | issues = (vol. 1) 7",
+     "note": "Johnny Blaze/Western Ghost Rider line begins with Marvel Spotlight; Wikipedia article is a multi-character disambiguation-style article.",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1973–1983)",
+     "issues": "",
+     "issue_count": 81,
+     "start": "1973-09",
+     "end": "1983-06",
+     "status": "released",
+     "date_quote": "| date = (vol. 2) September 1973 – June 1983 | issues = (vol. 2) 81",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1990–1998)",
+     "issues": "",
+     "issue_count": 95,
+     "start": "1990-05",
+     "end": "1998-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 3) May 1990 – February 1998 | issues = (vol. 3) 95",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2001–2002)",
+     "issues": "",
+     "issue_count": 6,
+     "start": "2001-07",
+     "end": "2002-01",
+     "status": "released",
+     "date_quote": "| date = (vol. 4) July 2001 – January 2002 | issues = (vol. 4) 6",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2005–2006)",
+     "issues": "",
+     "issue_count": 6,
+     "start": "2005-11",
+     "end": "2006-04",
+     "status": "released",
+     "date_quote": "| date = (vol. 5) November 2005 – April 2006 | issues = (vol. 5) 6",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2006–2009)",
+     "issues": "",
+     "issue_count": 35,
+     "start": "2006-09",
+     "end": "2009-07",
+     "status": "released",
+     "date_quote": "| date = (vol. 6) September 2006 – July 2009 | issues = (vol. 6) 35",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2011–2012)",
+     "issues": "",
+     "issue_count": 9,
+     "start": "2011-08",
+     "end": "2012-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 7) August 2011 – May 2012 | issues = (vol. 7) 9",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2017)",
+     "issues": "",
+     "issue_count": 5,
+     "start": "2017-01",
+     "end": "2017-05",
+     "status": "released",
+     "date_quote": "| date = (vol. 8) January – May 2017 | issues = (vol. 8) 5",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2019–2020)",
+     "issues": "",
+     "issue_count": 7,
+     "start": "2019-12",
+     "end": "2020-09",
+     "status": "released",
+     "date_quote": "| date = (vol. 9) December 2019 – September 2020 | issues = (vol. 9) 7",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    },
+    {
+     "key": "vol-10",
+     "label": "Vol. 10 (2022–2024)",
+     "issues": "",
+     "issue_count": 21,
+     "start": "2022-04",
+     "end": "2024-02",
+     "status": "released",
+     "date_quote": "| date = (vol. 10) April 2022 – February 2024 | issues = (vol. 10) 21",
+     "source_url": "https://en.wikipedia.org/wiki/Ghost_Rider_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "moon-knight-comic",
+   "title": "Moon Knight",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Moon Knight (comic book)",
+   "imprint": null,
+   "characters": [
+    "Moon Knight"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are incomplete on Wikipedia for this series; nulls are deliberate. Volumes after vol. 9 (Vengeance, Legacy, Fist of Khonshu) are in the infobox issue list but have no dates in the text and are omitted.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1980–)",
+     "issues": "",
+     "issue_count": 38,
+     "start": "1980-11",
+     "end": null,
+     "status": "released",
+     "date_quote": "| startmo = November | startyr = 1980 | issues = vol. 1: 38",
+     "note": "Infobox gives only the start month/year of the whole series, plus issue counts. End date for vol. 1 is not stated in the infobox, so end is null. Status \"released\" inferred from vol. 2 existing.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2",
+     "issues": "",
+     "issue_count": 6,
+     "start": null,
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = vol. 2: 6",
+     "note": "No dates in the infobox.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "marc-spector",
+     "label": "Marc Spector: Moon Knight",
+     "issues": "",
+     "issue_count": 60,
+     "start": null,
+     "end": "1994-03",
+     "status": "released",
+     "date_quote": "| issues = Marc Spector: 60 || Marc Spector: Moon Knight ended with #60 (March 1994)",
+     "note": "Only the end date (March 1994) is stated in the article text.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1998)",
+     "issues": "",
+     "issue_count": 4,
+     "start": "1998",
+     "end": "1998",
+     "status": "released",
+     "date_quote": "| issues = vol. 3: 4 || In 1998, the 4-issue mini-series Moon Knight vol. 3 was published",
+     "note": "Only the year is stated.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (1999)",
+     "issues": "",
+     "issue_count": 4,
+     "start": "1999",
+     "end": "1999",
+     "status": "released",
+     "date_quote": "| issues = vol. 4: 4 || In 1999, Moench and artist Mark Texeira produced Moon Knight vol. 4",
+     "note": "Only the year is stated.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2006–2009)",
+     "issues": "",
+     "issue_count": 30,
+     "start": "2006-04",
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = vol. 5: 30 || A new ongoing series, Moon Knight vol. 5, was launched in April 2006",
+     "note": "Start month stated in text; end date not in the quoted text.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2011–2012)",
+     "issues": "",
+     "issue_count": 12,
+     "start": "2011",
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = vol. 6: 12 || In 2011, the series Moon Knight vol. 6 was launched",
+     "note": "Only the start year is stated in the text.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2014)",
+     "issues": "",
+     "issue_count": 17,
+     "start": "2014-03",
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = vol. 7: 17 || In March 2014, the Marvel NOW! initiative launched Moon Knight vol. 7",
+     "note": "Start month stated; end date not given in the text.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2016–2017)",
+     "issues": "",
+     "issue_count": 14,
+     "start": "2016-04",
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = vol. 8: 14 || In April 2016, the \"All-New, All-Different Marvel\" initiative included the new series Moon Knight vol. 8",
+     "note": "Start month stated; end date not given in the text.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2021–)",
+     "issues": "",
+     "issue_count": 30,
+     "start": "2021",
+     "end": null,
+     "status": "released",
+     "date_quote": "| issues = vol. 9: 30 || In 2021, the series Moon Knight vol. 9 launched under writer Jed MacKay",
+     "note": "Only the start year is stated in the text. Status unclear from Wikipedia; marked released only because later volumes are listed in the infobox.",
+     "source_url": "https://en.wikipedia.org/wiki/Moon_Knight_(comic_book)"
+    }
+   ]
+  },
+  {
+   "id": "power-man-and-iron-fist-comic",
+   "title": "Power Man and Iron Fist",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Power Man and Iron Fist",
+   "imprint": null,
+   "characters": [
+    "Luke Cage",
+    "Iron Fist"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "series",
+     "label": "Hero for Hire / Power Man / Power Man and Iron Fist (1972–1986)",
+     "issues": "",
+     "issue_count": null,
+     "start": "1972",
+     "end": "1986",
+     "status": "released",
+     "date_quote": "| date = 1972–1986",
+     "note": "Infobox lists the combined run (Hero for Hire became Power Man, then Power Man and Iron Fist) only by year.",
+     "source_url": "https://en.wikipedia.org/wiki/Power_Man_and_Iron_Fist"
+    }
+   ]
+  },
+  {
+   "id": "punisher-comic",
+   "title": "The Punisher",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Punisher titles",
+   "imprint": null,
+   "characters": [
+    "Punisher"
+   ],
+   "tie_in_titles": [],
+   "notes": "Vol. 7 (Punisher MAX, 2004–2009) is split into its own title because Wikipedia lists it under MAX Comics. Imprints per volume are quoted from the List of Punisher titles table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1986)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "1986-01",
+     "end": "1986-05",
+     "status": "released",
+     "date_quote": "| vol. 1 | #1–5 | January 1986 – May 1986 | Marvel Comics | Limited series.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1987–1995)",
+     "issues": "#1–104",
+     "issue_count": 104,
+     "start": "1987-07",
+     "end": "1995-07",
+     "status": "released",
+     "date_quote": "| vol. 2 | #1–104 | July 1987 – July 1995 | Marvel Comics",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1995–1997)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "1995-11",
+     "end": "1997-04",
+     "status": "released",
+     "date_quote": "| vol. 3 | #1–18 | November 1995 – April 1997 | Marvel Edge (#1–6) Marvel (#7–18)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles",
+     "note": "Marvel Edge imprint on #1–6 per the list; Marvel Edge was discontinued with April 1996 cover dates."
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4: Purgatory (1998–1999)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1998-11",
+     "end": "1999-02",
+     "status": "released",
+     "date_quote": "| vol. 4 | #1–4 | November 1998 – February 1999 | Marvel Knights | Limited series. Also known as The Punisher: Purgatory.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles",
+     "imprint": "marvel-knights"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5: Welcome Back, Frank (2000–2001)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2000-04",
+     "end": "2001-03",
+     "status": "released",
+     "date_quote": "| vol. 5 | #1–12 | April 2000 – March 2001 | Marvel Knights | Limited series. Also known as The Punisher: Welcome Back, Frank.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles",
+     "imprint": "marvel-knights"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2001–2004)",
+     "issues": "#1–37",
+     "issue_count": 37,
+     "start": "2001-08",
+     "end": "2004-02",
+     "status": "released",
+     "date_quote": "| vol. 6 | #1–37 | August 2001 – February 2004 | Marvel Knights",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles",
+     "imprint": "marvel-knights"
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 / Franken-Castle (2009–2010)",
+     "issues": "#1–21",
+     "issue_count": 21,
+     "start": "2009-03",
+     "end": "2010-11",
+     "status": "released",
+     "date_quote": "| vol. 8 | #1–21 | March 2009 – November 2010 | Marvel Comics | Retitled Franken-Castle starting with issue #17.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2011–2012)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2011-08",
+     "end": "2012-09",
+     "status": "released",
+     "date_quote": "| vol. 9 | #1–16 | August 2011 – September 2012 | Marvel Comics",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-10",
+     "label": "Vol. 10 (2014–2015)",
+     "issues": "#1–20",
+     "issue_count": 20,
+     "start": "2014-02",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "| vol. 10 | #1–20 | February 2014 – June 2015 | Marvel Comics",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-11",
+     "label": "Vol. 11 (2016–2018)",
+     "issues": "#1–17 (#218–228)",
+     "issue_count": null,
+     "start": "2016-05",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "| vol. 11 | #1–17 (#218–228) | May 2016 – October 2017 November 2017 - July 2018 | Marvel Comics | Series resumed legacy numbering with #18 / 218.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-12",
+     "label": "Vol. 12 (2018–2019)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2018-08",
+     "end": "2019-10",
+     "status": "released",
+     "date_quote": "| vol. 12 | #1–16 | August 2018 – October 2019 | Marvel Comics",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-13",
+     "label": "Vol. 13 (2022–2023)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2022-03",
+     "end": "2023-04",
+     "status": "released",
+     "date_quote": "| vol. 13 | #1–12 | March 2022 – April 2023 | Marvel Comics",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    },
+    {
+     "key": "vol-14",
+     "label": "Vol. 14 (2023–2024)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2023-11",
+     "end": "2024-04",
+     "status": "released",
+     "date_quote": "|vol. 14 |#1-4 |November 2023 – April 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles"
+    }
+   ]
+  },
+  {
+   "id": "punisher-max-comic",
+   "title": "Punisher MAX / PunisherMAX",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "List of Punisher titles",
+   "imprint": "marvel-max",
+   "characters": [
+    "Punisher"
+   ],
+   "tie_in_titles": [],
+   "notes": "Placed in standalone because these are MAX-imprint books; the brief says to use standalone for MAX books Wikipedia says are outside 616, and the Punisher list does not state their continuity, so this is a conservative placement for the builder to review.",
+   "volumes": [
+    {
+     "key": "vol-7",
+     "label": "The Punisher, Vol. 7 (MAX, 2004–2009)",
+     "issues": "#1–75",
+     "issue_count": 75,
+     "start": "2004-03",
+     "end": "2009-10",
+     "status": "released",
+     "date_quote": "| vol. 7 | #1–75 Annual #1 | March 2004 – October 2009 | MAX Comics | Retitled Punisher: Frank Castle MAX (in indicia) starting with issue #66. Series is often referred to as The Punisher MAX.",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles",
+     "imprint": "marvel-max"
+    },
+    {
+     "key": "punishermax",
+     "label": "PunisherMAX (2010–2012)",
+     "issues": "#1–22",
+     "issue_count": 22,
+     "start": "2010-01",
+     "end": "2012-02",
+     "status": "released",
+     "date_quote": "| PunisherMAX | #1–22 | January 2010 – February 2012 | MAX Comics",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Punisher_titles",
+     "imprint": "marvel-max"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-spider-man-comic",
+   "title": "Ultimate Spider-Man (vol. 1)",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Spider-Man",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infobox covers the original series including the Ultimate Comics: Spider-Man #1–15 and #150–160 (renumbered) run. The List of Spider-Man titles gives \"#1–133, 1/2 (October 2000 – June 2009)\" for the first run, a different convention; the infobox is used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2000–2011)",
+     "issues": "#1–133, 150–160",
+     "issue_count": 160,
+     "start": "2000-09",
+     "end": "2011-06",
+     "status": "released",
+     "date_quote": "| date = September 2000 – June 2011 | issues = 160 (+ 3 Annuals, 1 Special)",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-comics-spider-man-miles-comic",
+   "title": "Ultimate Comics: Spider-Man (Miles Morales)",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Comics: Spider-Man",
+   "imprint": null,
+   "characters": [
+    "Miles Morales"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2011–2013)",
+     "issues": "#1–28 (+ 16.1)",
+     "issue_count": 29,
+     "start": "2011-09",
+     "end": "2013-10",
+     "status": "released",
+     "date_quote": "| date = September 2011 – October 2013 | issues = 29",
+     "note": "List of Spider-Man titles: \"#1–28, 16.1, 200 (September 2011 – April 2014)\".",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Comics:_Spider-Man"
+    },
+    {
+     "key": "miles-morales-ultimate",
+     "label": "Miles Morales: The Ultimate Spider-Man (2014–2015)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2014-05",
+     "end": "2015-04",
+     "status": "released",
+     "date_quote": "* Miles Morales: The Ultimate Spider-Man #1–12 (May 2014 – April 2015)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "ultimates-comic",
+   "title": "The Ultimates",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "The Ultimates (comic book)",
+   "imprint": null,
+   "characters": [
+    "Ultimates"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia has no single article for the whole series line; the Ultimates (comic book) article covers vol. 1 (2002–2004) only. Later volumes are from the List of Ultimate Marvel publications.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2002–2004)",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "2002-03",
+     "end": "2004-04",
+     "status": "released",
+     "date_quote": "| date = March 2002 – April 2004 | issues = 13",
+     "source_url": "https://en.wikipedia.org/wiki/The_Ultimates_(comic_book)"
+    },
+    {
+     "key": "vol-2",
+     "label": "The Ultimates 2 (2005–2007)",
+     "issues": "#1–13",
+     "issue_count": null,
+     "start": "2005",
+     "end": "2007",
+     "status": "released",
+     "date_quote": "| The Ultimates 2 || #1–13<br/>(2005–2007)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Ultimate_Marvel_publications",
+     "note": "Years only; the Wikipedia caption dates issue #1 to February 2005."
+    },
+    {
+     "key": "ultimate-comics-ultimates",
+     "label": "Ultimate Comics: The Ultimates (2011–2013)",
+     "issues": "#1–30 (+ 18.1)",
+     "issue_count": 31,
+     "start": "2011",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "| Ultimate Comics: The Ultimates || #1–30 (2011–2013) || #18.1",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Ultimate_Marvel_publications",
+     "note": "Years only. Count (31) is the Ultimate Marvel article's own \"31 issues total\"."
+    }
+   ]
+  },
+  {
+   "id": "ultimate-x-men-comic",
+   "title": "Ultimate X-Men",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate X-Men",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2001–2009)",
+     "issues": "#1–100 (+ 1/2)",
+     "issue_count": 101,
+     "start": "2001-02",
+     "end": "2009-02",
+     "status": "released",
+     "date_quote": "| date = February 2001 – February 2009 | issues = 101",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_X-Men"
+    },
+    {
+     "key": "ultimate-comics-x-men",
+     "label": "Ultimate Comics: X-Men (2011–2013)",
+     "issues": "#1–33 (+ 18.1)",
+     "issue_count": 34,
+     "start": "2011",
+     "end": "2013",
+     "status": "released",
+     "date_quote": "| Ultimate Comics: X-Men #1–33 (2011–2013) plus #18.1 (34 issues total)",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Marvel"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-fantastic-four-comic",
+   "title": "Ultimate Fantastic Four",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Fantastic Four",
+   "imprint": null,
+   "characters": [
+    "Fantastic Four"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2004–2009)",
+     "issues": "#1–60",
+     "issue_count": 60,
+     "start": "2004-02",
+     "end": "2009-02",
+     "status": "released",
+     "date_quote": "| startmo = February | startyr = 2004 | endmo = February | endyr = 2009 | issues = 60",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Fantastic_Four"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-spider-man-2024-comic",
+   "title": "Ultimate Spider-Man (2024)",
+   "type": "comic",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Universe",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia numbers this \"Vol. 3\" because earlier Ultimate Spider-Man volumes exist.",
+   "volumes": [
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2024–2026)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2024-01",
+     "end": "2026-02",
+     "status": "released",
+     "date_quote": "! scope=\"col\" | Ultimate Spider-Man Vol. 3 | {{dts|2024-1-10}} | {{dts|2026-2-18}}",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Universe",
+     "note": "Dates are the debut and conclusion dates (on-sale) listed on Wikipedia; not cover dates."
+    }
+   ]
+  },
+  {
+   "id": "ultimate-black-panther-comic",
+   "title": "Ultimate Black Panther",
+   "type": "comic",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Universe",
+   "imprint": null,
+   "characters": [
+    "Black Panther"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2024–2026)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2024-02",
+     "end": "2026-01",
+     "status": "released",
+     "date_quote": "! scope=\"col\" | Ultimate Black Panther Vol. 1 | {{dts|2024-2-7}} | {{dts|2026-1-21}}",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Universe",
+     "note": "Dates are on-sale debut/conclusion dates. The issue range #1–24 is a shared rowspan cell covering the first four ongoing series in the table."
+    }
+   ]
+  },
+  {
+   "id": "ultimate-x-men-2024-comic",
+   "title": "Ultimate X-Men (2024)",
+   "type": "comic",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Universe",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2024–2026)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2024-03",
+     "end": "2026-02",
+     "status": "released",
+     "date_quote": "! scope=\"col\" | Ultimate X-Men Vol. 2 | {{dts|2024-3-6}} | {{dts|2026-2-11}}",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Universe",
+     "note": "Dates are on-sale debut/conclusion dates."
+    }
+   ]
+  },
+  {
+   "id": "ultimates-2024-comic",
+   "title": "The Ultimates (2024)",
+   "type": "comic",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Universe",
+   "imprint": null,
+   "characters": [
+    "Ultimates"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2024–2026)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2024-06",
+     "end": "2026-05",
+     "status": "released",
+     "date_quote": "! scope=\"col\" | The Ultimates Vol. 4 | {{dts|2024-6-5}} | {{dts|2026-5-27}}",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Universe",
+     "note": "Dates are on-sale debut/conclusion dates."
+    }
+   ]
+  },
+  {
+   "id": "ultimate-wolverine-comic",
+   "title": "Ultimate Wolverine",
+   "type": "comic",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Universe",
+   "imprint": null,
+   "characters": [
+    "Wolverine"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2025–2026)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2025-01",
+     "end": "2026-04",
+     "status": "released",
+     "date_quote": "! scope=\"col\" | Ultimate Wolverine Vol. 1 | {{dts|2025-1-15}} | {{dts|2026-4-15}} |#1–16",
+     "source_url": "https://en.wikipedia.org/wiki/Ultimate_Universe",
+     "note": "Dates are on-sale debut/conclusion dates."
+    }
+   ]
+  },
+  {
+   "id": "spider-man-2099-comic",
+   "title": "Spider-Man 2099 (Marvel 2099 series)",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "List of Spider-Man titles",
+   "imprint": null,
+   "characters": [
+    "Spider-Man 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1992–1996)",
+     "issues": "#1–46",
+     "issue_count": 46,
+     "start": "1992-11",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "** Spider-Man 2099 #1–46 (November 1992 – August 1996). Takes place in the year 2099",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "spider-man-2099-616-comic",
+   "title": "Spider-Man 2099 (Earth-616 volumes)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "List of Spider-Man titles",
+   "imprint": null,
+   "characters": [
+    "Spider-Man 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: \"Character moves to Earth-616 in (vol. 2)\".",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2014–2015)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2014-07",
+     "end": "2015-05",
+     "status": "released",
+     "date_quote": "***(vol. 2) #1–12 (July 2014 – May 2015)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2015–2017)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2015-12",
+     "end": "2017-07",
+     "status": "released",
+     "date_quote": "***(vol. 3) #1–25 (December 2015 – July 2017)",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  },
+  {
+   "id": "spider-girl-comic",
+   "title": "Spider-Girl / The Amazing Spider-Girl (May Parker)",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Spider-Girl (comic book)",
+   "imprint": null,
+   "characters": [
+    "Spider-Girl"
+   ],
+   "tie_in_titles": [],
+   "notes": "Infobox overall dates: October 1998 – September 2011 (startyr 1998 / endyr 2011), covering the later Spectacular Spider-Girl runs and other characters, which are not included.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Spider-Girl, Vol. 1 (1998–2006)",
+     "issues": "#0–100",
+     "issue_count": 104,
+     "start": "1998-10",
+     "end": "2006-09",
+     "status": "released",
+     "date_quote": "** Spider-Girl #0–100 (October 1998 – September 2006). | issues = Spider-Girl Vol 1: 104 plus one Annual",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles",
+     "note": "Date from List of Spider-Man titles; the count of 104 from the Spider-Girl (comic book) infobox. The issues range printed there (#0–100) does not match the count; count kept as stated."
+    },
+    {
+     "key": "amazing-vol-1",
+     "label": "The Amazing Spider-Girl, Vol. 1 (2006–2009)",
+     "issues": "#0–30",
+     "issue_count": 31,
+     "start": "2006-10",
+     "end": "2009-02",
+     "status": "released",
+     "date_quote": "** The Amazing Spider-Girl #0–30 (October 2006 – February 2009). | issues = Amazing Spider-Girl Vol 1: 31",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Spider-Man_titles"
+    }
+   ]
+  }
+ ]
+}
