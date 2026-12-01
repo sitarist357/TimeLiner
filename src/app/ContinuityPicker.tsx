@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState } from 'react';
 import type { Continuity } from '@/domain/schema';
 import type { Dataset } from '@/domain/model';
-import { PRINT_TYPES } from '@/domain/model';
+import { COMIC_TYPES, PRINT_TYPES } from '@/domain/model';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
@@ -9,7 +9,7 @@ import { Check, ChevronDown } from 'lucide-react';
 import { lastInputWasKeyboard } from './HeaderSelect';
 
 interface Info { c: Continuity; titles: number; first: number | null; last: number | null; group: string }
-const GROUPS = ['Shared universes', 'Animated', 'Live-action films & series', 'Books', 'Collections'] as const;
+const GROUPS = ['Shared universes', 'Animated', 'Live-action films & series', 'Comics', 'Books', 'Collections'] as const;
 
 /** Groups are derived from the data (no franchise names in code): collections by kind, then by medium and size. */
 function describe(ds: Dataset, conts: Continuity[]): Info[] {
@@ -18,7 +18,9 @@ function describe(ds: Dataset, conts: Continuity[]): Info[] {
     const years = ts.flatMap((t) => t.units.map((u) => u.release.year)).filter((y): y is number => y !== null);
     const animated = ts.filter((t) => t.type.startsWith('animated') || t.type === 'motion-comic').length;
     const print = ts.filter((t) => PRINT_TYPES.includes(t.type)).length;
+    const comics = ts.filter((t) => COMIC_TYPES.includes(t.type)).length;
     const group = c.kind === 'standalone-collection' ? 'Collections'
+      : comics > ts.length / 2 ? 'Comics'
       : print > ts.length / 2 ? 'Books'
       : ts.length >= 3 && animated <= ts.length / 2 ? 'Shared universes'
       : animated > ts.length / 2 ? 'Animated' : 'Live-action films & series';

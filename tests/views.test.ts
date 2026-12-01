@@ -194,5 +194,11 @@ describe('media (R-48)', () => {
     expect(releaseWord('novel')).toBe('Published');
     expect(mediumOf('video-game')).toBe('game');
     expect(doneVerb('video-game')).toBe('played');
+    // Comics are their own medium (own quick filter), separate from prose books.
+    expect(mediumOf('comic')).toBe('comic');
+    expect(mediumOf('graphic-novel')).toBe('comic');
+    expect(mediumOf('novel')).toBe('print');
+    expect(doneVerb('comic')).toBe('read');
+    expect(releaseWord('comic')).toBe('Published');
   });
 });

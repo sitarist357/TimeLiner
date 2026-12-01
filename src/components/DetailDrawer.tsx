@@ -18,7 +18,7 @@ import { Credits } from './Credits';
 import { PlatformReleases } from './PlatformReleases';
 import { FilmStats, filmStatSources, formatRuntime } from './FilmStats';
 import { Viewership } from './Viewership';
-import { doneVerb, releaseWord } from '@/domain/model';
+import { doneVerb, isPrintMedium, releaseWord } from '@/domain/model';
 import { tierText, typeText } from '@/domain/labels';
 import { rangeText, withAncestors } from '@/domain/groupings';
 import type { Row } from '@/domain/model';
@@ -143,7 +143,7 @@ export function DetailDrawer() {
   const siblings = row ? row.title.units.filter((u) => u.id !== row.key) : [];
   const verb = row ? doneVerb(row.type) : 'watched';
   const Verb = verb[0]!.toUpperCase() + verb.slice(1);
-  const isPrint = row?.medium === 'print';
+  const isPrint = row ? isPrintMedium(row.medium) : false;
   // Numbered source list; facts with their own source (e.g. word counts) cite it Wikipedia-style: [n].
   const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...(row.unit.segments ?? []).map((x) => x.source_url), ...row.title.source_urls])] : [];
   const cite = (url: string | null) => {
@@ -283,7 +283,7 @@ export function DetailDrawer() {
               )}
 
               {row.title.credits.length > 0 && (
-                <Section title={row.medium === 'print' ? 'Credits' : 'Cast & crew'}>
+                <Section title={isPrint ? 'Credits' : 'Cast & crew'}>
                   <Credits credits={row.title.credits} />
                 </Section>
               )}
