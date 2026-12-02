@@ -2056,5 +2056,73 @@
     ],
     "constituents": [],
     "also_labels": []
+  },
+  {
+    "id": "adventures-of-young-indiana-jones-1999",
+    "title": "The Adventures of Young Indiana Jones (1999 re-edit)",
+    "sort_title": "Adventures of Young Indiana Jones (1999 re-edit)",
+    "type": "re-edit",
+    "universe": "indiana-jones",
+    "continuity": "indiana-jones-main",
+    "studio_brand": "lucasfilm",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Young Indiana Jones Chronicles",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Young_Indiana_Jones_Chronicles"
+    ],
+    "notes": "Added from the screen-gaps research. The dataset already has the series young-indiana-jones-chronicles (units: Season 1, Season 2, \"TV films (1994-96)\"), so the four 1994-96 TV films are NOT missing and are skipped. The 1999 \"Adventures\" re-edit is 22 feature-length \"Chapter\" TV films (chapters 23-25 are the original TV films). 1999-10-26 is the first VHS release (\"half of the series\"), a partial date; the TV air run of the re-edits is not confirmed in the cache. Wikipedia lead: \"In 1999, the series was re-edited into 22 television films\". Season-based ordering is by broadcast, not strictly by in-universe year (existing dataset n",
+    "units": [
+      {
+        "id": "adventures-of-young-indiana-jones-1999",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 22,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "No year given",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The sources give no in-universe year.",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1999-10-26",
+          "end_date": null,
+          "year": 1999,
+          "note": "Wikipedia: \"On October 26, 1999, half of the series was released on VHS in the United States for $14.99 each, along with a box set of the feature films. The series was labeled as Chapters 1–22, while the feature \"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Young_Indiana_Jones_Chronicles"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
   }
 ]

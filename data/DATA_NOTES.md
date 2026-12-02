@@ -1028,6 +1028,14 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - Kingsman: The Secret Service (its list could not be read).
   - Titles with no Wikipedia article or no infobox value.
 
+## Screen gaps (2026-12-02, R-92)
+- Found with `tsx scripts/fetch/missing-titles.ts` (Wikidata: titles filed under a franchise or series the site covers, minus what is in) plus the old "out of scope" list; researched into `data/sources/research/screen-missing-2026-12-02.json` and applied by `2026-12-02-screen-gaps.ts`. Dates quoted from Wikipedia (spot check 16/16); the Showa Kamen Rider films only from Wikidata.
+- Marvel (32): the Fox Fantastic Four films (2005/2007 and 2015 as two continuities), Blade (films and Blade: The Series, which follows Trinity), Ghost Rider, Hulk (2003), Daredevil and Elektra, the three Punisher films (each its own; War Zone is a reboot), Howard the Duck, Man-Thing, Generation X, Nick Fury (1998), the Captain America serial (1944), TV films (1979) and film (1990, the only one with a stated setting, 1936–1992), The Incredible Hulk (1977) with its NBC films, The Amazing Spider-Man (1977) with its films, and Once Upon a Deadpool (a re-edit of Deadpool 2, so it shares its placement). Earliest release dates are used where a film opened abroad first (The Punisher 1989, Captain America 1990, The Dragon's Challenge); the notes give the US date.
+- Scooby-Doo (46): the Hanna-Barbera Superstars 10 films, Arabian Nights, the direct-to-video films from Zombie Island (1998) to Krypto, Too! (2023), the live-action TV films and Scoob!. The direct-to-video films are one continuity as a release series; whether they share one story continuity is not sourced (D-94).
+- Doctor Who: The Night of the Doctor (2013, during the Time War, no year); The Curse of Fatal Death and Dimensions in Time as non-canon charity specials. The Day of the Doctor was already in the 2013 specials.
+- Indiana Jones: The Adventures of Young Indiana Jones (1999 re-edit; first VHS date, TV air dates unconfirmed). The 1994–96 TV films were already in.
+- Kamen Rider: four Showa films (two are movie versions of episodes) and three Geats films. The Walking Dead: seven web series.
+
 ## Comics continuities, story order and missing series (2026-12-02, R-91)
 - Prompted by an outside review. Its claims were checked first (`data/sources/research/comics-continuity-check-2026-12-02.json`, each with a quote): all held, two only partly.
 - Moved (`2026-12-01-comics.ts`, REASSIGN and SPLIT; unit ids kept, so done marks stay):

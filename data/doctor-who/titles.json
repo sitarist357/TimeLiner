@@ -12822,5 +12822,209 @@
     "links": [],
     "constituents": [],
     "credits": []
+  },
+  {
+    "id": "the-curse-of-fatal-death",
+    "title": "The Curse of Fatal Death",
+    "sort_title": "Curse of Fatal Death",
+    "type": "special",
+    "universe": "doctor-who",
+    "continuity": "dw-non-canon-charity-specials",
+    "studio_brand": "bbc",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "bbc-one",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Curse of Fatal Death",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Curse_of_Fatal_Death"
+    ],
+    "notes": "Added from the screen-gaps research. Wikipedia lead: \"originally broadcast in four parts on BBC One on 12 March 1999\". Red Nose Day charity telethon special. Non-canon (category \"Non-canon Doctor Who episodes\"). Not in dataset.",
+    "units": [
+      {
+        "id": "the-curse-of-fatal-death",
+        "label": "Special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Release order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year in the sources; placed by release order.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1999-03-12",
+          "end_date": null,
+          "year": 1999,
+          "note": "Wikipedia: \"| date =\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Curse_of_Fatal_Death"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "dimensions-in-time",
+    "title": "Dimensions in Time",
+    "sort_title": null,
+    "type": "special",
+    "universe": "doctor-who",
+    "continuity": "dw-non-canon-charity-specials",
+    "studio_brand": "bbc",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "bbc-one",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Dimensions in Time",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Dimensions_in_Time"
+    ],
+    "notes": "Added from the screen-gaps research. Charity crossover with EastEnders for Children in Need, in two parts on 26 and 27 November 1993. Wikipedia: \"generally not considered 'canon' to Doctor Who continuity\". Studio/channel: only the BBC broadcast and producer are in the cache; channel BBC One is stated for the sibling Curse page, not verified here (Wikipedia says only \"broadcast ... for Children in Need\").",
+    "units": [
+      {
+        "id": "dimensions-in-time",
+        "label": "Special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 2,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Release order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe year in the sources; placed by release order.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1993-11-26",
+          "end_date": "1993-11-27",
+          "year": 1993,
+          "note": "Wikipedia: \"Dimensions in Time is a charity television special crossover between the science fiction series Doctor Who and the soap opera EastEnders, bro...\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Dimensions_in_Time"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "the-night-of-the-doctor",
+    "title": "The Night of the Doctor",
+    "sort_title": "Night of the Doctor",
+    "type": "special",
+    "universe": "doctor-who",
+    "continuity": "whoniverse",
+    "studio_brand": "bbc",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "bbc-red-button",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Night of the Doctor",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Night_of_the_Doctor"
+    ],
+    "notes": "Added from the screen-gaps research. Mini-episode, prequel to The Day of the Doctor, part of Wikipedia's \"2013 specials\" series. The dataset already has the unit doctor-who-2005-specials-2013 (The Day of the Doctor + The Time of the Doctor, 2 episodes) so The Day of the Doctor is skipped; the minisode is NOT in that unit (episode_count 2). Add as a separate special or as a third episode entry. Placement: Time War, Eighth Doctor regeneration into the War Doctor.",
+    "units": [
+      {
+        "id": "the-night-of-the-doctor",
+        "label": "Special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "During the Time War",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"During the destructive Time War between the Daleks and Time Lords, the Eighth Doctor attempts to rescue a pilot\". No in-universe year is given.",
+          "order_index": 800,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-11-14",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: \"| date =\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Night_of_the_Doctor"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
   }
 ]

@@ -1,0 +1,1707 @@
+{
+ "_meta": {
+  "fetched": "2026-12-02",
+  "notes": [
+   "All Wikipedia text read via action=parse prop=wikitext (cache: scratchpad/msc/*.txt). Quotes are cleaned wikitext lines (refs removed), not rendered text.",
+   "Titles listed as \"unverified\" studios came from infobox lines that cache did not expose; studio fields beyond distributors should be checked before import.",
+   "Existing-title checks: marvel has no Fox FF, Blade, Ghost Rider, Hulk 2003, Daredevil 2003, Elektra, Punisher films, Howard the Duck, Man-Thing, 1944/79/90 Captain America, 1977 Hulk/Spider-Man TV, Generation X, Nick Fury 1998, Once Upon a Deadpool. scooby-doo has only 10 TV series plus the two 2002/2004 live-action films. doctor-who stores The Day of the Doctor inside the unit doctor-who-2005-specials-2013 (hence skipped); other specials are per-title units. indiana-jones stores the four 1994-96 TV films as the unit young-indiana-jones-chronicles-tv-films. kamen-rider has no film titles except Shin Kamen Rider. the-walking-dead has no web series."
+  ],
+  "skipped": [
+   "doctor-who: The Day of the Doctor (2013) already represented in unit doctor-who-2005-specials-2013.",
+   "indiana-jones: the four 1994-96 Young Indiana Jones TV films already in unit young-indiana-jones-chronicles-tv-films.",
+   "scooby-doo: Scoob! Holiday Haunt (cancelled); filmstrips, shorts, specials and web shorts (outside this brief); Scooby-Doo! Arabian Nights is included.",
+   "kamen-rider: Kamen Rider V3 vs. the Destron Monsters (1973), X/Amazon/Stronger movie versions and 1974-75 Five Riders vs. King Dark etc. exist on the Wikipedia franchise list but had no date source or were outside the request.",
+   "marvel: 1977 Incredible Hulk pilot films (likely among the \"5 TV movies\") not added separately; The Amazing Spider-Man 1977 episodes not itemised."
+  ],
+  "new_continuities": [
+   {
+    "id": "fox-fantastic-four",
+    "universe": "marvel",
+    "name": "Fantastic Four films (20th Century Fox, 2005-2007)",
+    "reason": "Fantastic Four (2005) and its sequel Rise of the Silver Surfer (2007) form one film series (Wikipedia: \"The sequel to Fantastic Four (2005)\").",
+    "calendar_hint": "gregorian; in-universe dates unstated, order by release"
+   },
+   {
+    "id": "fantastic-four-2015",
+    "universe": "marvel",
+    "name": "Fantastic Four (2015 reboot)",
+    "reason": "Wikipedia: \"the first reboot of the Fantastic Four film series since Rise of the Silver Surfer (2007)\". Not merged with the 2005/2007 films.",
+    "calendar_hint": "gregorian; single film"
+   },
+   {
+    "id": "blade-films",
+    "universe": "marvel",
+    "name": "Blade film series and Blade: The Series (New Line)",
+    "reason": "Wikipedia on Blade: The Series: \"Sharing continuity with New Line Cinema's Blade franchise ... takes place after the events of the film Blade: Trinity (2004)\". Films and series share one continuity.",
+    "calendar_hint": "gregorian; stated order only (series after Trinity)"
+   },
+   {
+    "id": "ghost-rider-films",
+    "universe": "marvel",
+    "name": "Ghost Rider films (Sony/Columbia, 2007-2011)",
+    "reason": "Spirit of Vengeance is \"a sequel to the 2007 film Ghost Rider\" (Wikipedia).",
+    "calendar_hint": "gregorian; Spirit of Vengeance set eight years after the first per producer quote (not a date)"
+   },
+   {
+    "id": "hulk-2003",
+    "universe": "marvel",
+    "name": "Hulk (2003, Ang Lee)",
+    "reason": "Standalone film; no sequel. Separate from the MCU Incredible Hulk (2008), which the dataset already holds in mcu.",
+    "calendar_hint": "gregorian; single film"
+   },
+   {
+    "id": "daredevil-elektra-films",
+    "universe": "marvel",
+    "name": "Daredevil (2003) and Elektra (2005) (20th Century Fox)",
+    "reason": "Elektra \"is a spin-off from the film Daredevil (2003)\" (Wikipedia), sharing a continuity.",
+    "calendar_hint": "gregorian; order by release"
+   },
+   {
+    "id": "punisher-1989",
+    "universe": "marvel",
+    "name": "The Punisher (1989)",
+    "reason": "Standalone film; the 2004 and 2008 films are not sequels to it (separate casts and productions).",
+    "calendar_hint": "gregorian; single film"
+   },
+   {
+    "id": "punisher-2004",
+    "universe": "marvel",
+    "name": "The Punisher (2004, Lionsgate)",
+    "reason": "Wikipedia: War Zone is \"Rather than a sequel to 2004's The Punisher, the film is a reboot\", so the 2004 film is its own continuity.",
+    "calendar_hint": "gregorian; single film"
+   },
+   {
+    "id": "punisher-war-zone",
+    "universe": "marvel",
+    "name": "Punisher: War Zone (2008 reboot)",
+    "reason": "A reboot of the Punisher films (Wikipedia), not part of the 2004 film's continuity.",
+    "calendar_hint": "gregorian; single film"
+   },
+   {
+    "id": "marvel-live-action-standalone",
+    "universe": "marvel",
+    "name": "Marvel live-action: standalone films and pilots (1986-2005)",
+    "reason": "Collection continuity (kind standalone-collection as noted in DATA_NOTES) for unrelated single titles: Howard the Duck (1986), Generation X (1996), Nick Fury: Agent of S.H.I.E.L.D. (1998), Man-Thing (2005). No ordering across them.",
+    "calendar_hint": "none; release order only"
+   },
+   {
+    "id": "captain-america-1944-serial",
+    "universe": "marvel",
+    "name": "Captain America (1944 Republic serial)",
+    "reason": "Standalone serial, \"loosely based\" on the character; no shared continuity with later adaptations.",
+    "calendar_hint": "gregorian; single serial"
+   },
+   {
+    "id": "captain-america-1979-tv",
+    "universe": "marvel",
+    "name": "Captain America TV films (1979, CBS)",
+    "reason": "Captain America (1979) and Captain America II: Death Too Soon (1979) are a two-film series (\"followed by Captain America II\").",
+    "calendar_hint": "gregorian; order by release"
+   },
+   {
+    "id": "captain-america-1990",
+    "universe": "marvel",
+    "name": "Captain America (1990 film)",
+    "reason": "Standalone film; not connected to the 1944 serial or the 1979 TV films.",
+    "calendar_hint": "gregorian; stated years 1936 (start) and 1992 (present day) in plot summary"
+   },
+   {
+    "id": "incredible-hulk-1977-tv",
+    "universe": "marvel",
+    "name": "The Incredible Hulk (1977-1982 CBS series and 1988-1990 NBC TV films)",
+    "reason": "The Incredible Hulk Returns \"serves as a continuation of the 1978-1982 television series\" (Wikipedia); the Trial and Death TV films follow it. Separate from the MCU/2003 Hulk.",
+    "calendar_hint": "gregorian; order by release"
+   },
+   {
+    "id": "amazing-spider-man-1977-tv",
+    "universe": "marvel",
+    "name": "The Amazing Spider-Man (1977-1979 CBS series) and its theatrical compilation films",
+    "reason": "Spider-Man (1977) is \"the pilot to the 1977 television series\"; Strikes Back and The Dragon's Challenge are composites of series episodes. Separate from the Raimi, Webb and MCU Spider-Men.",
+    "calendar_hint": "gregorian; order by release"
+   },
+   {
+    "id": "sd-superstars-10",
+    "universe": "scooby-doo",
+    "name": "Hanna-Barbera Superstars 10 Scooby-Doo TV films (1987-1988)",
+    "reason": "Boo Brothers, Ghoul School and Reluctant Werewolf were made \"as part of the Hanna-Barbera Superstars 10 series\" (Wikipedia); distinct from the TV series continuities (sd-pup, sd-where-are-you).",
+    "calendar_hint": "none; undated, release order"
+   },
+   {
+    "id": "sd-standalone-tv-films",
+    "universe": "scooby-doo",
+    "name": "Standalone TV film: Scooby-Doo! in Arabian Nights (1994)",
+    "reason": "Listed with the animated TV films but not a Superstars 10 title; a single film kept in its own continuity rather than merged with any series.",
+    "calendar_hint": "none; undated"
+   },
+   {
+    "id": "sd-dtv-films",
+    "universe": "scooby-doo",
+    "name": "Scooby-Doo direct-to-video animated films (1998-2023)",
+    "reason": "Wikipedia calls Return to Zombie Island \"the thirty-third entry in the direct-to-video series of Scooby-Doo films\", so they are one release series. Whether the films share an in-story continuity is NOT sourced; films are ordered by release only and are not merged with the TV series continuities. Return to Zombie Island is a standalone sequel to Zombie Island (cross-link). Candidate DECISIONS item: split into eras (Warner Premiere 2008-09, Lego, WWE crossovers).",
+    "calendar_hint": "none; undated, release order only"
+   },
+   {
+    "id": "sd-live-action-reboot",
+    "universe": "scooby-doo",
+    "name": "Live-action reboot series (2009-2018)",
+    "reason": "Scooby-Doo in film (Wikipedia) heads these under \"Reboot series\": The Mystery Begins (2009) is \"A reboot television film\", Curse of the Lake Monster is its sequel, and Daphne & Velma is listed in the same reboot section. Distinct from the 2002/2004 theatrical films (scooby-live-action).",
+    "calendar_hint": "none; Mystery Begins is categorised \"Films set in 2009\" on Wikipedia"
+   },
+   {
+    "id": "scoob-films",
+    "universe": "scooby-doo",
+    "name": "Scoob! (2020 animated reboot)",
+    "reason": "Wikipedia: Scoob! \"is a reboot of the theatrical Scooby-Doo film series\". Own continuity; the cancelled prequel Scoob! Holiday Haunt is not a released title (skipped).",
+    "calendar_hint": "none; single film"
+   },
+   {
+    "id": "dw-non-canon-charity-specials",
+    "universe": "doctor-who",
+    "name": "Doctor Who charity specials (non-canon)",
+    "reason": "Wikipedia calls Dimensions in Time \"generally not considered canon\" and categorises The Curse of Fatal Death as a \"Non-canon Doctor Who episode\"; kept out of the Whoniverse continuity per the never-merge rule.",
+    "calendar_hint": "none; Doctor-personal order not applicable"
+   }
+  ],
+  "missing_quote_ids": []
+ },
+ "titles": [
+  {
+   "id": "fantastic-four-2005",
+   "title": "Fantastic Four",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "fox-fantastic-four",
+   "release": {
+    "date": "2005-07-08",
+    "quote": "| released = {{Film date|2005|7|8}}",
+    "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2005_film)"
+   },
+   "studio": "20th Century Fox; Constantin Film; Marvel Enterprises; 1492 Pictures",
+   "network": "theatrical (20th Century Fox)",
+   "notes": "Release date is the infobox Film date (US)."
+  },
+  {
+   "id": "fantastic-four-rise-of-the-silver-surfer",
+   "title": "Fantastic Four: Rise of the Silver Surfer",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "fox-fantastic-four",
+   "release": {
+    "date": "2007-06-15",
+    "quote": "| released = {{film date|2007|6|13|Premiere{{efn|First released in Bahrain, Egypt, Indonesia, Jamaica, Kuwait, Oman, the Philippines, and Trinidad and Tobago}}|2007|6|15|United Kingdom and United States|2007|8|14|Germany}}",
+    "url": "https://en.wikipedia.org/wiki/Fantastic_Four:_Rise_of_the_Silver_Surfer"
+   },
+   "studio": "20th Century Fox; Constantin Film; Marvel Entertainment (credited as Marvel Studios)",
+   "network": "theatrical (20th Century Fox)",
+   "notes": "Infobox gives premiere on 2007-06-13 in several countries and 2007-06-15 in the United Kingdom and United States; 2007-06-15 used as the wide release."
+  },
+  {
+   "id": "fantastic-four-2015",
+   "title": "Fantastic Four (2015)",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "fantastic-four-2015",
+   "release": {
+    "date": "2015-08-07",
+    "quote": "| released = {{Film date|2015|08|04|[[New York City]]|2015|08|07|United States}}",
+    "url": "https://en.wikipedia.org/wiki/Fantastic_Four_(2015_film)"
+   },
+   "studio": "20th Century Fox; Constantin Film; Marvel Entertainment; Marv Films; Moving Picture Company (and others in the infobox)",
+   "network": "theatrical (20th Century Fox)",
+   "notes": "Infobox: premiere 2015-08-04 New York City, 2015-08-07 United States. Title is given with the year in the dataset because of the same-name 2005 film (titleLabel() rule)."
+  },
+  {
+   "id": "blade-1998",
+   "title": "Blade",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "blade-films",
+   "release": {
+    "date": "1998-08-21",
+    "quote": "| released = {{Film date|1998|08|21}}",
+    "url": "https://en.wikipedia.org/wiki/Blade_(1998_film)"
+   },
+   "studio": "New Line Cinema; Marvel Enterprises; Amen Ra Films; Imaginary Forces",
+   "network": "theatrical (New Line Cinema)",
+   "notes": ""
+  },
+  {
+   "id": "blade-ii",
+   "title": "Blade II",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "blade-films",
+   "release": {
+    "date": "2002-03-22",
+    "quote": "| released = {{Film date|2002|03|22}}",
+    "url": "https://en.wikipedia.org/wiki/Blade_II"
+   },
+   "studio": "New Line Cinema; Marvel Enterprises; Amen Ra Films",
+   "network": "theatrical (New Line Cinema)",
+   "notes": ""
+  },
+  {
+   "id": "blade-trinity",
+   "title": "Blade: Trinity",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "blade-films",
+   "release": {
+    "date": "2004-12-08",
+    "quote": "| released = {{Film date|2004|12|08}}",
+    "url": "https://en.wikipedia.org/wiki/Blade:_Trinity"
+   },
+   "studio": "New Line Cinema; Marvel Enterprises; Amen Ra Films; Imaginary Forces; Shawn Danielle Productions",
+   "network": "theatrical (New Line Cinema)",
+   "notes": ""
+  },
+  {
+   "id": "blade-the-series",
+   "title": "Blade: The Series",
+   "type": "series",
+   "universe": "marvel",
+   "continuity": "blade-films",
+   "release": {
+    "date": "2006-06-28",
+    "quote": "| first_aired = {{Start date|2006|06|28}}",
+    "url": "https://en.wikipedia.org/wiki/Blade:_The_Series"
+   },
+   "end_date": "2006-09-13",
+   "episode_count": 13,
+   "studio": "Phantom Four Films; Marvel Entertainment; New Line Television",
+   "network": "Spike",
+   "in_universe": {
+    "start_y": null,
+    "end_y": null,
+    "label": "After Blade: Trinity (no year stated)",
+    "quote": "The series takes place after the events of the film ''Blade: Trinity'' (2004)",
+    "url": "https://en.wikipedia.org/wiki/Blade:_The_Series",
+    "confidence": "stated"
+   },
+   "notes": "Infobox: 13 episodes, first_aired 2006-06-28, last_aired 2006-09-13. Wikipedia: \"takes place after the events of the film Blade: Trinity (2004)\" (stated order, no year). Note the existing marvel-anime-blade title is a separate Japanese anime continuity."
+  },
+  {
+   "id": "ghost-rider-2007",
+   "title": "Ghost Rider",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "ghost-rider-films",
+   "release": {
+    "date": "2007-02-16",
+    "quote": "| released = {{Film date|2007|01|15|Ukraine|2007|02|16|United States}}",
+    "url": "https://en.wikipedia.org/wiki/Ghost_Rider_(2007_film)"
+   },
+   "studio": "Columbia Pictures; Marvel Entertainment (credited as Marvel Studios); Crystal Sky Pictures; Relativity Media",
+   "network": "theatrical (Sony Pictures Releasing)",
+   "notes": "Infobox Film date: 2007-01-15 (Ukraine), 2007-02-16 (United States); US date used. The dataset already has an unrelated MCU title ghost-rider-2028."
+  },
+  {
+   "id": "ghost-rider-spirit-of-vengeance",
+   "title": "Ghost Rider: Spirit of Vengeance",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "ghost-rider-films",
+   "release": {
+    "date": "2012-02-17",
+    "quote": "| released = {{Film date|2011|12|11|[[List of films shown at Butt-Numb-A-Thon#Butt-Numb-A-Thon: ThirTEEN WOLF, aka BNAT13WOLF (2011)|Butt-Numb-A-Thon]]|2012|2|17|United States}}",
+    "url": "https://en.wikipedia.org/wiki/Ghost_Rider:_Spirit_of_Vengeance"
+   },
+   "studio": "Marvel Entertainment; Crystal Sky Pictures; Hyde Park Entertainment; Imagenation Abu Dhabi (production_companies, first four listed)",
+   "network": "theatrical (Sony Pictures Releasing)",
+   "notes": "Infobox Film date: 2011-12-11 (Butt-Numb-A-Thon), 2012-02-17 (United States); US date used. Sequel to 2007 film per Wikipedia lead; a producer quote on the page says the story \"picks up eight years after the first film\" (not a calendar year)."
+  },
+  {
+   "id": "hulk-2003",
+   "title": "Hulk",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "hulk-2003",
+   "release": {
+    "date": "2003-06-20",
+    "quote": "| released = {{Film date|2003|6|20}}",
+    "url": "https://en.wikipedia.org/wiki/Hulk_(film)"
+   },
+   "studio": "Universal Pictures; Marvel Enterprises; Valhalla Motion Pictures; Good Machine",
+   "network": "theatrical (Universal Pictures)",
+   "notes": "Dataset title should carry the year (same-name MCU title The Incredible Hulk, 2008, exists)."
+  },
+  {
+   "id": "daredevil-2003",
+   "title": "Daredevil",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "daredevil-elektra-films",
+   "release": {
+    "date": "2003-02-14",
+    "quote": "| released = {{Film date|2003|2|14}}",
+    "url": "https://en.wikipedia.org/wiki/Daredevil_(film)"
+   },
+   "studio": "Regency Enterprises; Marvel Enterprises; New Regency; Horseshoe Bay Productions (distributor 20th Century Fox)",
+   "network": "theatrical (20th Century Fox)",
+   "notes": "Title needs the year in brackets (an MCU/Netflix series titled Daredevil exists as id daredevil)."
+  },
+  {
+   "id": "elektra-2005",
+   "title": "Elektra",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "daredevil-elektra-films",
+   "release": {
+    "date": "2005-01-14",
+    "quote": "| released = {{Film date|2005|01|14}}",
+    "url": "https://en.wikipedia.org/wiki/Elektra_(2005_film)"
+   },
+   "studio": "Regency Enterprises; Marvel Enterprises; New Regency Productions; Horseshoe Bay Productions (distributor 20th Century Studios in current wikitext)",
+   "network": "theatrical (20th Century Fox)",
+   "notes": "Infobox Film date 2005-01-14. Wikipedia: \"a spin-off from the film Daredevil (2003)\". Distributor is credited as 20th Century Studios in the current wikitext (rebrand), original release was Fox."
+  },
+  {
+   "id": "the-punisher-1989",
+   "title": "The Punisher (1989)",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "punisher-1989",
+   "release": {
+    "date": "1989-10-05",
+    "quote": "| released = {{Film date|1989|10|05|West Germany|1991|04|25|U.S.}}",
+    "url": "https://en.wikipedia.org/wiki/The_Punisher_(1989_film)"
+   },
+   "studio": "New World International; Marvel Entertainment",
+   "network": "theatrical/home video (West Germany first; US direct-to-video)",
+   "notes": "Infobox Film date: 1989-10-05 West Germany, 1991-04-25 U.S. The first date is the earliest release; the US release was 1991."
+  },
+  {
+   "id": "the-punisher-2004",
+   "title": "The Punisher (2004)",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "punisher-2004",
+   "release": {
+    "date": "2004-04-16",
+    "quote": "| released = {{Film date|2004|04|16}}",
+    "url": "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)"
+   },
+   "studio": "Marvel Enterprises; Valhalla Motion Pictures; Artisan Entertainment (later billed Lions Gate Films) and two German film funds",
+   "network": "theatrical (Lions Gate Films)",
+   "notes": "Existing MCU/Netflix title the-punisher is a series; this one needs the year."
+  },
+  {
+   "id": "punisher-war-zone",
+   "title": "Punisher: War Zone",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "punisher-war-zone",
+   "release": {
+    "date": "2008-12-05",
+    "quote": "| released = {{Film date|2008|12|05}}",
+    "url": "https://en.wikipedia.org/wiki/Punisher:_War_Zone"
+   },
+   "studio": "Lionsgate Films; Marvel Studios (Marvel Knights banner); Valhalla Motion Pictures; MHF Zweite Academy Film; SGF Entertainment",
+   "network": "theatrical (Lionsgate Films)",
+   "notes": "Wikipedia: \"Rather than a sequel to 2004's The Punisher, the film is a reboot\"."
+  },
+  {
+   "id": "howard-the-duck-1986",
+   "title": "Howard the Duck",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "marvel-live-action-standalone",
+   "release": {
+    "date": "1986-08-01",
+    "quote": "| released = {{Film date|1986|08|01}}",
+    "url": "https://en.wikipedia.org/wiki/Howard_the_Duck_(film)"
+   },
+   "studio": "Lucasfilm; Marvel Comics Group (distributor Universal Pictures)",
+   "network": "theatrical (Universal Pictures)",
+   "notes": "Infobox studio: Lucasfilm and Marvel Comics Group. Not connected to the MCU Howard the Duck cameos (dataset keeps continuities separate)."
+  },
+  {
+   "id": "man-thing-2005",
+   "title": "Man-Thing",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "marvel-live-action-standalone",
+   "release": {
+    "date": "2005-04-30",
+    "quote": "| released = {{Start date|2005|04|30}}",
+    "url": "https://en.wikipedia.org/wiki/Man-Thing_(film)"
+   },
+   "studio": "Marvel Enterprises; Fierce Entertainment; Screenland Movieworld",
+   "network": "Sci Fi Channel",
+   "notes": "Aired on Sci Fi Channel 2005-04-30 (infobox network). Wikipedia lists a different later date (March 17, 2009) in a secondary field (home release); the TV premiere is the release date."
+  },
+  {
+   "id": "generation-x-1996",
+   "title": "Generation X",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "marvel-live-action-standalone",
+   "release": {
+    "date": "1996-02-20",
+    "quote": "| released = {{Start date|1996|02|20}}",
+    "url": "https://en.wikipedia.org/wiki/Generation_X_(film)"
+   },
+   "studio": "MT2 Services; Marvel Studios; Marvel Entertainment; New World Pictures; Fox Film",
+   "network": "Fox Broadcasting Company",
+   "notes": "Wikipedia: \"1996 American television pilot ... aired on Fox on February 20, 1996. It was later broadcast as a television film.\" Type film. Not part of the Fox X-Men film series (fox-x-men); cross-link only."
+  },
+  {
+   "id": "nick-fury-agent-of-shield-1998",
+   "title": "Nick Fury: Agent of S.H.I.E.L.D.",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "marvel-live-action-standalone",
+   "release": {
+    "date": "1998-05-26",
+    "quote": "| released = {{Start date|1998|05|26}}",
+    "url": "https://en.wikipedia.org/wiki/Nick_Fury:_Agent_of_S.H.I.E.L.D._(film)"
+   },
+   "studio": "20th Television; Marvel Entertainment Group",
+   "network": "Fox",
+   "notes": "Backdoor pilot TV film (Wikipedia). Not part of the MCU; the dataset already has a series called agents-of-shield (mcu)."
+  },
+  {
+   "id": "captain-america-1944",
+   "title": "Captain America",
+   "type": "series",
+   "universe": "marvel",
+   "continuity": "captain-america-1944-serial",
+   "release": {
+    "date": "1944-02-05",
+    "quote": "| released = {{Film date|1944|02|05|U.S. serial|1953|09|30|U.S. re-release}}",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_(serial)"
+   },
+   "episode_count": 15,
+   "studio": "Republic Pictures",
+   "network": "theatrical serial (Republic Pictures)",
+   "notes": "15-chapter serial; modeled as series (episode_count = chapters). Infobox: U.S. serial 1944-02-05; US re-release 1953-09-30 (skipped per scope). Re-release and 1953 not listed."
+  },
+  {
+   "id": "captain-america-1979",
+   "title": "Captain America (1979)",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "captain-america-1979-tv",
+   "release": {
+    "date": "1979-01-19",
+    "quote": "| released = {{Start date|1979|01|19}}",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_(1979_film)"
+   },
+   "studio": "Universal Television",
+   "network": "CBS",
+   "notes": ""
+  },
+  {
+   "id": "captain-america-ii-death-too-soon",
+   "title": "Captain America II: Death Too Soon",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "captain-america-1979-tv",
+   "release": {
+    "date": "1979-11-23",
+    "quote": "| released = {{Start date|1979|11|23}}",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_II:_Death_Too_Soon"
+   },
+   "studio": "Universal Television",
+   "network": "CBS",
+   "notes": ""
+  },
+  {
+   "id": "captain-america-1990",
+   "title": "Captain America (1990)",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "captain-america-1990",
+   "release": {
+    "date": "1990-12-14",
+    "quote": "| released = {{Film date|1990|12|14|United Kingdom|1992|07|22|United States}}",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_(1990_film)"
+   },
+   "studio": "21st Century Film Corporation; Marvel Entertainment Group; Jadran Film",
+   "network": "direct-to-video (UK first, US 1992)",
+   "in_universe": {
+    "start_y": 1936,
+    "end_y": 1992,
+    "label": "1936 to 1992",
+    "quote": "In 1936, in Italy, the Fascist government kidnaps child prodigy Tadzio De Santis ... In 1992, Tom Kimball was elected President of the United States.",
+    "url": "https://en.wikipedia.org/wiki/Captain_America_(1990_film)",
+    "confidence": "stated"
+   },
+   "notes": "Infobox Film date: 1990-12-14 United Kingdom, 1992-07-22 United States.  Wikipedia says rights were sold to The Cannon Group founders in 1984."
+  },
+  {
+   "id": "the-incredible-hulk-1977",
+   "title": "The Incredible Hulk",
+   "type": "series",
+   "universe": "marvel",
+   "continuity": "incredible-hulk-1977-tv",
+   "release": {
+    "date": "1977-11-04",
+    "quote": "| first_aired = {{Start date|1977|11|4}}",
+    "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_(1978_TV_series)"
+   },
+   "end_date": "1982-05-12",
+   "episode_count": 80,
+   "studio": "Universal Television; Marvel Comics Group",
+   "network": "CBS",
+   "notes": "Infobox: 5 seasons, \"80 + 5 TV movies\", first_aired 1977-11-04, last_aired 1982-05-12. The 1977 pilot films (\"The Incredible Hulk\", \"Death in the Family\") are likely among the 5 TV movies (not confirmed from cached text). The three NBC revival films are separate titles."
+  },
+  {
+   "id": "the-incredible-hulk-returns",
+   "title": "The Incredible Hulk Returns",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "incredible-hulk-1977-tv",
+   "release": {
+    "date": "1988-05-22",
+    "quote": "| released = {{Start date|1988|05|22}}",
+    "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk_Returns"
+   },
+   "studio": "Bixby-Brandon Productions; New World Television; Marvel Comics",
+   "network": "NBC",
+   "notes": "Wikipedia: \"serves as a continuation of the 1978-1982 television series\"."
+  },
+  {
+   "id": "the-trial-of-the-incredible-hulk",
+   "title": "The Trial of the Incredible Hulk",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "incredible-hulk-1977-tv",
+   "release": {
+    "date": "1989-05-07",
+    "quote": "| released = {{Start date|1989|05|07}}",
+    "url": "https://en.wikipedia.org/wiki/The_Trial_of_the_Incredible_Hulk"
+   },
+   "studio": "Bixby-Brandon Productions; New World Television; Marvel Comics",
+   "network": "NBC",
+   "notes": ""
+  },
+  {
+   "id": "the-death-of-the-incredible-hulk",
+   "title": "The Death of the Incredible Hulk",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "incredible-hulk-1977-tv",
+   "release": {
+    "date": "1990-02-18",
+    "quote": "| released = {{Start date|1990|02|18}}",
+    "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Incredible_Hulk"
+   },
+   "studio": "Bixby-Brandon Productions; New World Television; Marvel Comics",
+   "network": "NBC",
+   "notes": ""
+  },
+  {
+   "id": "the-amazing-spider-man-1977",
+   "title": "The Amazing Spider-Man",
+   "type": "series",
+   "universe": "marvel",
+   "continuity": "amazing-spider-man-1977-tv",
+   "release": {
+    "date": "1977-09-14",
+    "quote": "| first_aired = {{Start date|1977|9|14}}",
+    "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(TV_series)"
+   },
+   "end_date": "1979-07-06",
+   "episode_count": 13,
+   "studio": "Charles Fries Productions; Dan Goodman Productions; Marvel Comics Group; Columbia Pictures Television",
+   "network": "CBS",
+   "notes": "Infobox: 13 episodes, first_aired 1977-09-14, last_aired 1979-07-06. The 1977-09-14 start date coincides with the pilot film Spider-Man (1977), which Wikipedia calls \"the pilot to the 1977 television series\". Title name given with year to avoid clash with Webb film The Amazing Spider-Man."
+  },
+  {
+   "id": "spider-man-1977",
+   "title": "Spider-Man (1977)",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "amazing-spider-man-1977-tv",
+   "release": {
+    "date": "1977-09-14",
+    "quote": "| released = {{Start date|1977|09|14}}",
+    "url": "https://en.wikipedia.org/wiki/Spider-Man_(1977_film)"
+   },
+   "studio": "Danchuck Productions",
+   "network": "CBS",
+   "notes": "TV pilot film, \"had a theatrical release outside the US\". Same 1977-09-14 date as the series start. Can alternatively be a unit of the series title."
+  },
+  {
+   "id": "spider-man-strikes-back",
+   "title": "Spider-Man Strikes Back",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "amazing-spider-man-1977-tv",
+   "release": {
+    "date": "1978-05-08",
+    "quote": "| released = {{Film date|1978|05|08|Europe|1978|12|21|worldwide}}",
+    "url": "https://en.wikipedia.org/wiki/Spider-Man_Strikes_Back"
+   },
+   "studio": "Charles Fries Productions",
+   "network": "theatrical release abroad (Columbia Pictures)",
+   "notes": "Wikipedia: \"a composite of the two-parter episode 'Deadly Dust'\". Infobox: 1978-05-08 Europe, 1978-12-21 worldwide. Compilation of series episodes, so arguably a re-edit (type re-edit is an option)."
+  },
+  {
+   "id": "spider-man-the-dragons-challenge",
+   "title": "Spider-Man: The Dragon's Challenge",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "amazing-spider-man-1977-tv",
+   "release": {
+    "date": "1981-02-03",
+    "quote": "| released = {{Film date|1981|02|3|Europe|1981|05|09|worldwide}}",
+    "url": "https://en.wikipedia.org/wiki/Spider-Man:_The_Dragon's_Challenge"
+   },
+   "studio": "Columbia Pictures Television (distributor; production company not in the cached infobox, series is by Charles Fries Productions)",
+   "network": "theatrical release abroad (Columbia Pictures)",
+   "notes": "Infobox Film date: 1981-02-03 Europe, 1981-05-09 worldwide; the lead sentence says \"released on May 9, 1981\". Earliest date used. Composite of 1979 two-parter \"The Chinese Web\" (re-edit option)."
+  },
+  {
+   "id": "once-upon-a-deadpool",
+   "title": "Once Upon a Deadpool",
+   "type": "film",
+   "universe": "marvel",
+   "continuity": "fox-x-men",
+   "release": {
+    "date": "2018-12-12",
+    "quote": "A PG-13-rated version of the film, titled Once Upon a Deadpool, was released on December 12, 2018, to mixed reviews. (Deadpool 2 article lead; wikitext: ''[[#Once Upon a Deadpool|Once Upon a Deadpool]]'', was released on December 12, 2018)",
+    "url": "https://en.wikipedia.org/wiki/Deadpool_2"
+   },
+   "studio": "20th Century Fox; Marvel Entertainment; Kinberg Genre; Maximum Effort; The Donners' Company; 87North Productions",
+   "network": "theatrical (20th Century Fox)",
+   "notes": "Wikipedia has no standalone page (it redirects to Deadpool 2); date is from the Deadpool 2 article. PG-13 re-cut of Deadpool 2 with new framing material, so a re-edit; type film or re-edit is a decision. Same studio as Deadpool 2 per infobox. Branch to use: same as deadpool-2 in the dataset (not verified)."
+  },
+  {
+   "id": "scooby-doo-meets-the-boo-brothers",
+   "title": "Scooby-Doo Meets the Boo Brothers",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-superstars-10",
+   "release": {
+    "date": "1987-10-18",
+    "quote": "| {{dts|1987|10|18}} | ''[[Scooby-Doo Meets the Boo Brothers]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo_Meets_the_Boo_Brothers"
+   },
+   "studio": "Hanna-Barbera Productions",
+   "network": "Syndication",
+   "notes": ""
+  },
+  {
+   "id": "scooby-doo-and-the-ghoul-school",
+   "title": "Scooby-Doo and the Ghoul School",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-superstars-10",
+   "release": {
+    "date": "1988-10-16",
+    "quote": "| {{dts|1988|10|16}} | ''[[Scooby-Doo and the Ghoul School]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo_and_the_Ghoul_School"
+   },
+   "studio": "Hanna-Barbera Productions; Wang Film Productions",
+   "network": "Syndication",
+   "notes": ""
+  },
+  {
+   "id": "scooby-doo-and-the-reluctant-werewolf",
+   "title": "Scooby-Doo! and the Reluctant Werewolf",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-superstars-10",
+   "release": {
+    "date": "1988-11-13",
+    "quote": "| {{dts|1988|11|13}} | ''[[Scooby-Doo! and the Reluctant Werewolf]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Reluctant_Werewolf"
+   },
+   "studio": "Hanna-Barbera Productions",
+   "network": "Syndicated",
+   "notes": ""
+  },
+  {
+   "id": "scooby-doo-in-arabian-nights",
+   "title": "Scooby-Doo! in Arabian Nights",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-standalone-tv-films",
+   "release": {
+    "date": "1994-09-03",
+    "quote": "| {{dts|1994|9|3}} | ''[[Scooby-Doo! in Arabian Nights]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_in_Arabian_Nights"
+   },
+   "studio": "Hanna-Barbera Cartoons",
+   "network": "Syndication",
+   "notes": ""
+  },
+  {
+   "id": "scooby-doo-on-zombie-island",
+   "title": "Scooby-Doo on Zombie Island",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "1998-09-22",
+    "quote": "| {{dts|1998|9|22}} || ''[[Scooby-Doo on Zombie Island]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo_on_Zombie_Island"
+   },
+   "studio": "Hanna-Barbera Cartoons; Warner Bros. Animation; Warner Bros. Family Entertainment",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only. First/Second title related by sequel link."
+  },
+  {
+   "id": "scooby-doo-and-the-witchs-ghost",
+   "title": "Scooby-Doo! and the Witch's Ghost",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "1999-10-05",
+    "quote": "| {{dts|1999|10|5}} || ''[[Scooby-Doo! and the Witch's Ghost]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Witch's_Ghost"
+   },
+   "studio": "Hanna-Barbera Cartoons; Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-alien-invaders",
+   "title": "Scooby-Doo and the Alien Invaders",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2000-10-03",
+    "quote": "| {{dts|2000|10|3}} || ''[[Scooby-Doo and the Alien Invaders]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo_and_the_Alien_Invaders"
+   },
+   "studio": "Hanna-Barbera Cartoons; Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-cyber-chase",
+   "title": "Scooby-Doo and the Cyber Chase",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2001-10-09",
+    "quote": "| {{dts|2001|10|9}} || ''[[Scooby-Doo and the Cyber Chase]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo_and_the_Cyber_Chase"
+   },
+   "studio": "Hanna-Barbera Cartoons; Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-legend-of-the-vampire",
+   "title": "Scooby-Doo! and the Legend of the Vampire",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2003-03-04",
+    "quote": "| {{dts|2003|3|4}} || ''[[Scooby-Doo! and the Legend of the Vampire]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Legend_of_the_Vampire"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-monster-of-mexico",
+   "title": "Scooby-Doo! and the Monster of Mexico",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2003-09-30",
+    "quote": "| {{dts|2003|9|30}} || ''[[Scooby-Doo! and the Monster of Mexico]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Monster_of_Mexico"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-loch-ness-monster",
+   "title": "Scooby-Doo! and the Loch Ness Monster",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2004-06-22",
+    "quote": "| {{dts|2004|6|22}} || ''[[Scooby-Doo! and the Loch Ness Monster]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Loch_Ness_Monster"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "aloha-scooby-doo",
+   "title": "Aloha, Scooby-Doo!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2005-02-08",
+    "quote": "| {{dts|2005|2|8}} || ''[[Aloha, Scooby-Doo!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Aloha,_Scooby-Doo!"
+   },
+   "studio": "Warner Bros. Animation; Warner Bros. Family Entertainment",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-in-wheres-my-mummy",
+   "title": "Scooby-Doo! in Where's My Mummy?",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2005-12-13",
+    "quote": "| {{dts|2005|12|13}} || ''[[Scooby-Doo! in Where's My Mummy?]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_in_Where's_My_Mummy?"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Kidtoon Films (theatrical); Warner Home Video (home video))",
+   "notes": "Infobox first date 2005-05-13 differs from the list-page date 2005-12-13; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2005|5|13|Theatrical|2005|11|24|[[Cartoon Network]]|2005|12|13|Home Video}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-pirates-ahoy",
+   "title": "Scooby-Doo! Pirates Ahoy!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2006-09-19",
+    "quote": "| {{dts|2006|9|19}} || ''[[Scooby-Doo! Pirates Ahoy!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Pirates_Ahoy!"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "chill-out-scooby-doo",
+   "title": "Chill Out, Scooby-Doo!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2007-09-04",
+    "quote": "| {{dts|2007|9|4}} || ''[[Chill Out, Scooby-Doo!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Chill_Out,_Scooby-Doo!"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-goblin-king",
+   "title": "Scooby-Doo! and the Goblin King",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2008-09-23",
+    "quote": "| {{dts|2008|9|23}} || ''[[Scooby-Doo! and the Goblin King]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Goblin_King"
+   },
+   "studio": "Warner Premiere; Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-samurai-sword",
+   "title": "Scooby-Doo! and the Samurai Sword",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2009-04-07",
+    "quote": "| {{dts|2009|4|7}} || ''[[Scooby-Doo! and the Samurai Sword]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Samurai_Sword"
+   },
+   "studio": "Warner Premiere; Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-abracadabra-doo",
+   "title": "Scooby-Doo! Abracadabra-Doo",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2010-02-16",
+    "quote": "| {{dts|2010|2|16}} || ''[[Scooby-Doo! Abracadabra-Doo]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Abracadabra-Doo"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-camp-scare",
+   "title": "Scooby-Doo! Camp Scare",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2010-09-14",
+    "quote": "| {{dts|2010|9|14}} || ''[[Scooby-Doo! Camp Scare]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Camp_Scare"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-legend-of-the-phantosaur",
+   "title": "Scooby-Doo! Legend of the Phantosaur",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2011-09-06",
+    "quote": "| {{dts|2011|9|6}} || ''[[Scooby-Doo! Legend of the Phantosaur]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Legend_of_the_Phantosaur"
+   },
+   "studio": "Warner Bros. Animation",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-music-of-the-vampire",
+   "title": "Scooby-Doo! Music of the Vampire",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2012-03-13",
+    "quote": "| {{dts|2012|3|13}} || ''[[Scooby-Doo! Music of the Vampire]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Music_of_the_Vampire"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "big-top-scooby-doo",
+   "title": "Big Top Scooby-Doo!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2012-10-09",
+    "quote": "| {{dts|2012|10|9}} || ''[[Big Top Scooby-Doo!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Big_Top_Scooby-Doo!"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-mask-of-the-blue-falcon",
+   "title": "Scooby-Doo! Mask of the Blue Falcon",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2013-02-26",
+    "quote": "| {{dts|2013|2|26}} || ''[[Scooby-Doo! Mask of the Blue Falcon]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Mask_of_the_Blue_Falcon"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-adventures-the-mystery-map",
+   "title": "Scooby-Doo! Adventures: The Mystery Map",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2013-07-23",
+    "quote": "| {{dts|2013|7|23}} || ''[[Scooby-Doo! Adventures: The Mystery Map]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Adventures:_The_Mystery_Map"
+   },
+   "studio": "Warner Bros. Animation; Spiffy Pictures",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2013-07-21 differs from the list-page date 2013-07-23; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2013|7|21|[[San Diego Comic-Con]]|2013|07|23|United States}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-stage-fright",
+   "title": "Scooby-Doo! Stage Fright",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2013-08-20",
+    "quote": "| {{dts|2013|8|20}} || ''[[Scooby-Doo! Stage Fright]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Stage_Fright"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-wrestlemania-mystery",
+   "title": "Scooby-Doo! WrestleMania Mystery",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2014-03-25",
+    "quote": "| {{dts|2014|3|25}} || ''[[Scooby-Doo! WrestleMania Mystery]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_WrestleMania_Mystery"
+   },
+   "studio": "Warner Bros. Animation; WWE Studios",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2014-03-24 differs from the list-page date 2014-03-25; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2014|03|24|UK|2014|03|25|United States|ref1=|ref2=}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-frankencreepy",
+   "title": "Scooby-Doo! Frankencreepy",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2014-08-19",
+    "quote": "| {{dts|2014|8|19}} || ''[[Scooby-Doo! Frankencreepy]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Frankencreepy"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2014-07-27 differs from the list-page date 2014-08-19; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2014|7|27|[[San Diego Comic-Con]]|2014|08|05|Digital HD|2014|08|19|DVD & Blu-ray}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-moon-monster-madness",
+   "title": "Scooby-Doo! Moon Monster Madness",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2015-02-17",
+    "quote": "| {{dts|2015|2|17}} || ''[[Scooby-Doo! Moon Monster Madness]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Moon_Monster_Madness"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2015-02-03 differs from the list-page date 2015-02-17; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2015|02|03|Digital HD|2015|02|17|DVD}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-kiss-rock-and-roll-mystery",
+   "title": "Scooby-Doo! and Kiss: Rock and Roll Mystery",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2015-07-21",
+    "quote": "| {{dts|2015|7|21}} || ''[[Scooby-Doo! and Kiss: Rock and Roll Mystery]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_Kiss:_Rock_and_Roll_Mystery"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2015-07-10 differs from the list-page date 2015-07-21; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2015|07|10|Digital|2015|07|21|DVD and Blu-ray}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "lego-scooby-doo-haunted-hollywood",
+   "title": "Lego Scooby-Doo! Haunted Hollywood",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2016-05-10",
+    "quote": "| {{dts|2016|5|10}} || ''[[Lego Scooby-Doo! Haunted Hollywood]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Lego_Scooby-Doo!_Haunted_Hollywood"
+   },
+   "studio": "Warner Bros. Animation; The Lego Group",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-wwe-curse-of-the-speed-demon",
+   "title": "Scooby-Doo! and WWE: Curse of the Speed Demon",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2016-08-09",
+    "quote": "| {{dts|2016|8|9}} || ''[[Scooby-Doo! and WWE: Curse of the Speed Demon]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_WWE:_Curse_of_the_Speed_Demon"
+   },
+   "studio": "Warner Bros. Animation; WWE Studios",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2016-07-23 differs from the list-page date 2016-08-09; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2016|7|23|[[San Diego Comic-Con]]|ref1=|2016|7|26|Digital|ref2=|2016|8|9|DVD & Blu-ray}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-shaggys-showdown",
+   "title": "Scooby-Doo! Shaggy's Showdown",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2017-02-14",
+    "quote": "| {{dts|2017|2|14}} || ''[[Scooby-Doo! Shaggy's Showdown]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Shaggy's_Showdown"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Home Video)",
+   "notes": "Infobox first date 2017-01-31 differs from the list-page date 2017-02-14; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2017|01|31}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "lego-scooby-doo-blowout-beach-bash",
+   "title": "Lego Scooby-Doo! Blowout Beach Bash",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2017-07-25",
+    "quote": "| {{dts|2017|7|25}} || ''[[Lego Scooby-Doo! Blowout Beach Bash]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Lego_Scooby-Doo!_Blowout_Beach_Bash"
+   },
+   "studio": "Warner Bros. Animation; The Lego Group",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "Infobox first date 2017-07-11 differs from the list-page date 2017-07-25; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2017|07|11|digital|2017|07|25|DVD and Blu-ray}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-batman-the-brave-and-the-bold",
+   "title": "Scooby-Doo! & Batman: The Brave and the Bold",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2018-01-09",
+    "quote": "| {{dts|2018|1|9}} || ''[[Scooby-Doo! & Batman: The Brave and the Bold]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_&_Batman:_The_Brave_and_the_Bold"
+   },
+   "studio": "Warner Bros. Animation; DC Entertainment",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "Infobox first date 2018-01-06 differs from the list-page date 2018-01-09; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2018|01|06|[[Grauman's Chinese Theatre|TCL Chinese Theatre]]|2018|01|09|DVD and digital}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-gourmet-ghost",
+   "title": "Scooby-Doo! and the Gourmet Ghost",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2018-09-11",
+    "quote": "| {{dts|2018|9|11}} || ''[[Scooby-Doo! and the Gourmet Ghost]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Gourmet_Ghost"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "Infobox first date 2018-07-22 differs from the list-page date 2018-09-11; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2018|07|22|[[San Diego Comic-Con]]|ref1=|2018|08|28|Digital|ref2=}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-the-curse-of-the-13th-ghost",
+   "title": "Scooby-Doo! and the Curse of the 13th Ghost",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2019-02-05",
+    "quote": "| {{dts|2019|2|5}} | ''[[Scooby-Doo! and the Curse of the 13th Ghost]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_the_Curse_of_the_13th_Ghost"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-return-to-zombie-island",
+   "title": "Scooby-Doo! Return to Zombie Island",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2019-10-01",
+    "quote": "| {{dts|2019|10|1}} | ''[[Scooby-Doo! Return to Zombie Island]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Return_to_Zombie_Island"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "Infobox first date 2019-07-21 differs from the list-page date 2019-10-01; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2019|7|21|[[San Diego Comic-Con|SDCC]]|2019|9|3|United States|ref2=}}. Standalone sequel to Scooby-Doo on Zombie Island (infobox/lead). Cross-link, same-continuity assumption not asserted. In-universe placement: none stated; relative to release order only. First/Second title related by sequel link."
+  },
+  {
+   "id": "happy-halloween-scooby-doo",
+   "title": "Happy Halloween, Scooby-Doo!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2020-10-06",
+    "quote": "| {{dts|2020|10|6}} | ''[[Happy Halloween, Scooby-Doo!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Happy_Halloween,_Scooby-Doo!"
+   },
+   "studio": "Warner Bros. Animation; DC Entertainment",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-the-sword-and-the-scoob",
+   "title": "Scooby-Doo! The Sword and the Scoob",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2021-02-23",
+    "quote": "| {{dts|2021|2|23}} | ''[[Scooby-Doo! The Sword and the Scoob]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_The_Sword_and_the_Scoob"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "straight-outta-nowhere-scooby-doo-meets-courage-the-cowardly-dog",
+   "title": "Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2021-09-14",
+    "quote": "| {{dts|2021|9|14}} | ''[[Straight Outta Nowhere: Scooby-Doo! Meets Courage the Cowardly Dog]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Straight_Outta_Nowhere:_Scooby-Doo!_Meets_Courage_the_Cowardly_Dog"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "trick-or-treat-scooby-doo",
+   "title": "Trick or Treat Scooby-Doo!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2022-10-18",
+    "quote": "| {{dts|2022|10|18}} | ''[[Trick or Treat Scooby-Doo!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Trick_or_Treat_Scooby-Doo!"
+   },
+   "studio": "Warner Bros. Animation",
+   "network": "direct-to-video (Warner Bros. Home Entertainment (Studio Distribution Services))",
+   "notes": "Infobox first date 2022-10-04 differs from the list-page date 2022-10-18; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2022|10|4|Digital|2022|10|18|DVD}}. In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-and-krypto-too",
+   "title": "Scooby-Doo! and Krypto, Too!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "sd-dtv-films",
+   "release": {
+    "date": "2023-09-26",
+    "quote": "| {{dts|2023|09|26}} | ''[[Scooby-Doo! and Krypto, Too!]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_and_Krypto,_Too!"
+   },
+   "studio": "Warner Bros. Animation; DC Entertainment",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "In-universe placement: none stated; relative to release order only."
+  },
+  {
+   "id": "scooby-doo-the-mystery-begins",
+   "title": "Scooby-Doo! The Mystery Begins",
+   "type": "film",
+   "universe": "scooby-doo",
+   "continuity": "sd-live-action-reboot",
+   "release": {
+    "date": "2009-09-13",
+    "quote": "| {{dts|2009|9|13}} | ''[[Scooby-Doo! The Mystery Begins]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_The_Mystery_Begins"
+   },
+   "studio": "Warner Bros. Pictures",
+   "network": "Cartoon Network",
+   "notes": ""
+  },
+  {
+   "id": "scooby-doo-curse-of-the-lake-monster",
+   "title": "Scooby-Doo! Curse of the Lake Monster",
+   "type": "film",
+   "universe": "scooby-doo",
+   "continuity": "sd-live-action-reboot",
+   "release": {
+    "date": "2010-10-16",
+    "quote": "| {{dts|2010|10|16}} | ''[[Scooby-Doo! Curse of the Lake Monster]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scooby-Doo!_Curse_of_the_Lake_Monster"
+   },
+   "studio": "Warner Bros. Pictures; Atlas Entertainment; Telvan Productions; Nine/8 Entertainment",
+   "network": "Cartoon Network",
+   "notes": ""
+  },
+  {
+   "id": "daphne-and-velma",
+   "title": "Daphne & Velma",
+   "type": "film",
+   "universe": "scooby-doo",
+   "continuity": "sd-live-action-reboot",
+   "release": {
+    "date": "2018-05-22",
+    "quote": "| {{dts|2018|05|22}} | ''[[Daphne & Velma]]''",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Daphne_&_Velma"
+   },
+   "studio": "Blondie Girl Productions; Lifeboat Productions; Blue Ribbon Content",
+   "network": "direct-to-video (Warner Bros. Home Entertainment)",
+   "notes": "Infobox first date 2018-04-07 differs from the list-page date 2018-05-22; the list-page (home-video/air) date is used. Infobox film date: {{Film date|2018|4|7|[[Chicago Comic & Entertainment Expo|C2E2]]|2018|5|22|United States}}."
+  },
+  {
+   "id": "scoob",
+   "title": "Scoob!",
+   "type": "animated-film",
+   "universe": "scooby-doo",
+   "continuity": "scoob-films",
+   "release": {
+    "date": "2020-05-15",
+    "quote": "| {{dts|2020|5|15}} | ''[[Scoob!]]''{{efn|Released [[Digital distribution|digitally]] in the United States and Canada through [[video on demand]] due to the [[COVID-19 pandemic in North America|COVID-19 pandemic]]. Theatrical release in select countries.}}",
+    "url": "https://en.wikipedia.org/wiki/List_of_Scooby-Doo_media",
+    "also_see": "https://en.wikipedia.org/wiki/Scoob!"
+   },
+   "studio": "Warner Bros. Animation (unverified: infobox studio field blank in cache)",
+   "network": "digital VOD in US/Canada, theatrical in select countries (Warner Bros. Pictures)",
+   "notes": "Released digitally in the US and Canada (VOD) because of COVID-19; theatrical in select countries (list-page footnote). Not requested originally; missing from dataset. Studio: Warner Animation Group/Warner Bros. Pictures per distributor (infobox studio blank in cache)."
+  },
+  {
+   "id": "the-curse-of-fatal-death",
+   "title": "The Curse of Fatal Death",
+   "type": "special",
+   "universe": "doctor-who",
+   "continuity": "dw-non-canon-charity-specials",
+   "release": {
+    "date": "1999-03-12",
+    "quote": "| date = {{Start date|1999|3|12|df=y}}",
+    "url": "https://en.wikipedia.org/wiki/The_Curse_of_Fatal_Death"
+   },
+   "studio": "BBC (produced by Sue Vertue; executive producer Richard Curtis; Comic Relief)",
+   "network": "BBC One",
+   "notes": "Wikipedia lead: \"originally broadcast in four parts on BBC One on 12 March 1999\". Red Nose Day charity telethon special. Non-canon (category \"Non-canon Doctor Who episodes\"). Not in dataset."
+  },
+  {
+   "id": "dimensions-in-time",
+   "title": "Dimensions in Time",
+   "type": "special",
+   "universe": "doctor-who",
+   "continuity": "dw-non-canon-charity-specials",
+   "release": {
+    "date": "1993-11-26",
+    "quote": "'''''Dimensions in Time''''' is a charity [[television special]] [[Crossover (fiction)|crossover]] between the [[science fiction television|science fiction]] series ''[[Doctor Who]]'' and the [[soap opera]] ''[[EastEnders]],'' bro...",
+    "url": "https://en.wikipedia.org/wiki/Dimensions_in_Time"
+   },
+   "end_date": "1993-11-27",
+   "episode_count": 2,
+   "studio": "BBC (producer John Nathan-Turner)",
+   "network": "BBC One",
+   "notes": "Charity crossover with EastEnders for Children in Need, in two parts on 26 and 27 November 1993. Wikipedia: \"generally not considered 'canon' to Doctor Who continuity\". Studio/channel: only the BBC broadcast and producer are in the cache; channel BBC One is stated for the sibling Curse page, not verified here (Wikipedia says only \"broadcast ... for Children in Need\")."
+  },
+  {
+   "id": "the-night-of-the-doctor",
+   "title": "The Night of the Doctor",
+   "type": "special",
+   "universe": "doctor-who",
+   "continuity": "whoniverse",
+   "release": {
+    "date": "2013-11-14",
+    "quote": "| date = {{Start date|2013|11|14|df=y}}",
+    "url": "https://en.wikipedia.org/wiki/The_Night_of_the_Doctor"
+   },
+   "studio": "BBC (producer Denise Paul; executive producer Steven Moffat)",
+   "network": "BBC Red Button / online",
+   "in_universe": {
+    "start_y": null,
+    "end_y": null,
+    "label": "During the Time War (no year)",
+    "quote": "During the destructive Time War between the Daleks and Time Lords, the Eighth Doctor attempts to rescue a pilot",
+    "url": "https://en.wikipedia.org/wiki/The_Night_of_the_Doctor",
+    "confidence": "stated"
+   },
+   "notes": "Mini-episode, prequel to The Day of the Doctor, part of Wikipedia's \"2013 specials\" series. The dataset already has the unit doctor-who-2005-specials-2013 (The Day of the Doctor + The Time of the Doctor, 2 episodes) so The Day of the Doctor is skipped; the minisode is NOT in that unit (episode_count 2). Add as a separate special or as a third episode entry. Placement: Time War, Eighth Doctor regeneration into the War Doctor."
+  },
+  {
+   "id": "adventures-of-young-indiana-jones-1999",
+   "title": "The Adventures of Young Indiana Jones (1999 re-edit)",
+   "type": "re-edit",
+   "universe": "indiana-jones",
+   "continuity": "indiana-jones-main",
+   "release": {
+    "date": "1999-10-26",
+    "quote": "On October 26, 1999, half of the series was released on VHS in the United States for $14.99 each, along with a box set of the feature films. The series was labeled as Chapters 1–22, while the feature films were labeled as Chapters...",
+    "url": "https://en.wikipedia.org/wiki/The_Young_Indiana_Jones_Chronicles"
+   },
+   "episode_count": 22,
+   "studio": "Lucasfilm; Amblin (unverified: infobox company list not read); original network ABC",
+   "network": "VHS/home video (original run ABC, The Family Channel)",
+   "notes": "The dataset already has the series young-indiana-jones-chronicles (units: Season 1, Season 2, \"TV films (1994-96)\"), so the four 1994-96 TV films are NOT missing and are skipped. The 1999 \"Adventures\" re-edit is 22 feature-length \"Chapter\" TV films (chapters 23-25 are the original TV films). 1999-10-26 is the first VHS release (\"half of the series\"), a partial date; the TV air run of the re-edits is not confirmed in the cache. Wikipedia lead: \"In 1999, the series was re-edited into 22 television films\". Season-based ordering is by broadcast, not strictly by in-universe year (existing dataset note)."
+  },
+  {
+   "id": "go-go-kamen-rider",
+   "title": "Go Go Kamen Rider",
+   "type": "re-edit",
+   "universe": "kamen-rider",
+   "continuity": "kr-showa",
+   "release": {
+    "date": "1971",
+    "quote": "Wikidata Q118287741: release date (P577) +1971-00-00 (year precision); Wikipedia: \"1971: Go Go Kamen Rider - A movie version of episode 13.\"",
+    "url": "https://www.wikidata.org/wiki/Q118287741",
+    "precision": "year"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Only the year is available (Wikidata day/month blank; Wikipedia gives year). Movie version (compilation re-edit) of episode 13 of Kamen Rider (1971). No Wikipedia article. Studio Toei from the franchise page; exact release date unknown."
+  },
+  {
+   "id": "kamen-rider-vs-ambassador-hell",
+   "title": "Kamen Rider vs. Ambassador Hell",
+   "type": "film",
+   "universe": "kamen-rider",
+   "continuity": "kr-showa",
+   "release": {
+    "date": "1972-07-16",
+    "quote": "Wikidata Q11378438: release date (P577) +1972-07-16 (day precision); Wikipedia franchise page: \"1972: Kamen Rider vs. Ambassador Hell\"",
+    "url": "https://www.wikidata.org/wiki/Q11378438",
+    "precision": "exact"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Date from Wikidata only (no English Wikipedia article). Verify against a Japanese source before use."
+  },
+  {
+   "id": "kamen-rider-v3-the-movie",
+   "title": "Kamen Rider V3: The Movie",
+   "type": "re-edit",
+   "universe": "kamen-rider",
+   "continuity": "kr-showa",
+   "release": {
+    "date": "1973",
+    "quote": "Wikidata Q118346823: release date (P577) +1973-00-00 (year precision); Wikipedia franchise page: \"1973: Kamen Rider V3 (Movie version of episode 2)\"",
+    "url": "https://www.wikidata.org/wiki/Q118346823",
+    "precision": "year"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Year only. Movie version of V3 episode 2. A second 1973 title \"Kamen Rider V3 vs. the Destron Monsters\" is listed on the franchise page and was NOT added (no Wikidata item found)."
+  },
+  {
+   "id": "kamen-rider-vs-shocker",
+   "title": "Kamen Rider vs. Shocker",
+   "type": "film",
+   "universe": "kamen-rider",
+   "continuity": "kr-showa",
+   "release": {
+    "date": "1972-03-18",
+    "quote": "released = {{Film date|1972|03|18}}; runtime = 32 minutes",
+    "url": "https://en.wikipedia.org/wiki/Kamen_Rider_vs._Shocker",
+    "precision": "exact"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Not in the requested list but also missing from the dataset; Wikipedia infobox date. 32-minute short film."
+  },
+  {
+   "id": "kamen-rider-geats-x-revice-movie-battle-royale",
+   "title": "Kamen Rider Geats x Revice: Movie Battle Royale",
+   "type": "film",
+   "universe": "kamen-rider",
+   "continuity": "kr-geats",
+   "release": {
+    "date": "2022-12-23",
+    "quote": "{{nihongo|''Kamen Rider Geats × Revice: Movie Battle Royale''|仮面ライダーギーツ×リバイス MOVIEバトルロワイヤル|Kamen Raidā Gītsu Ribaisu Mūbī Batoru Rowaiyaru}} is a crossover film released on December 23, 2022, starring the casts of ''Geats'' and ''...",
+    "url": "https://en.wikipedia.org/wiki/Kamen_Rider_Geats",
+    "precision": "exact"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Crossover with Revice (kr-revice) and four Ryuki Riders. Placed in kr-geats as the host series; cross-continuity relations are links only. Studio Toei is assumed from the franchise (not stated in the cached text)."
+  },
+  {
+   "id": "kamen-rider-geats-the-movie-4-aces-and-the-black-fox",
+   "title": "Kamen Rider Geats the Movie: 4 Aces and the Black Fox",
+   "type": "film",
+   "universe": "kamen-rider",
+   "continuity": "kr-geats",
+   "release": {
+    "date": "2023-07-28",
+    "quote": "{{nihongo|''Kamen Rider Geats the Movie: 4 Aces and the Black Fox''|映画 仮面ライダーギーツ 4人のエースと黒狐|Eiga Kamen Raidā Gītsu Yo-nin no Ēsu to Kurogitsune}} is a film released on July 28, 2023, double-billed with ''Ohsama Sentai King-Ohger th...",
+    "url": "https://en.wikipedia.org/wiki/Kamen_Rider_Geats",
+    "precision": "exact"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Double-billed with Ohsama Sentai King-Ohger the Movie: Adventure Heaven."
+  },
+  {
+   "id": "kamen-rider-the-winter-movie-gotchard-and-geats",
+   "title": "Kamen Rider the Winter Movie: Gotchard & Geats Strongest Chemy Gotcha Great Operation",
+   "type": "film",
+   "universe": "kamen-rider",
+   "continuity": "kr-geats",
+   "release": {
+    "date": "2023-12-22",
+    "quote": "{{nihongo|''Kamen Rider the Winter Movie: Gotchard & Geats Strongest Chemy ★ Gotcha Great Operation''|仮面ライダー THE WINTER MOVIE ガッチャード&ギーツ 最強ケミー★ガッチャ大作戦|Kamen Raidā Za Wintā Mūbī Gatchādo Ando Gītsu Saikyō Kemī Gatcha Dai Sakusen}} ...",
+    "url": "https://en.wikipedia.org/wiki/Kamen_Rider_Geats",
+    "precision": "exact"
+   },
+   "studio": "Toei Company",
+   "network": "theatrical (Toei)",
+   "notes": "Crossover with Gotchard (kr-gotchard); placed in kr-geats, link to kr-gotchard. Could instead live in either series."
+  },
+  {
+   "id": "twd-torn-apart",
+   "title": "The Walking Dead: Torn Apart",
+   "type": "series",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2011-10-03",
+    "quote": "Prior to the start of season 2, a six-episode [[web series]] called [[The Walking Dead: Torn Apart|''Torn Apart'']] premiered on October 3, 2011, on AMC's official website. The web series is directed by special effects makeup arti...",
+    "url": "https://en.wikipedia.org/wiki/List_of_The_Walking_Dead_episodes"
+   },
+   "end_date": "2011-10-03",
+   "episode_count": 6,
+   "studio": "AMC",
+   "network": "AMC.com",
+   "notes": "Six-episode web series, directed by Greg Nicotero; origin story of \"Bicycle Girl\" (Hannah). Source also states it \"premiered on October 3, 2011\" prior to season 2 (end date uncertain; kept equal to premiere because all episodes release is not stated). In-universe: before the TV series pilot (the walker Rick killed in episode 1), relative only. The page Torn_Apart does not exist as a standalone Wikipedia article in cache; transcluded in the episode list."
+  },
+  {
+   "id": "twd-cold-storage",
+   "title": "The Walking Dead: Cold Storage",
+   "type": "series",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2012-10-01",
+    "quote": "| first_aired = {{Start date|2012|10|01}}",
+    "url": "https://en.wikipedia.org/wiki/The_Walking_Dead:_Cold_Storage"
+   },
+   "end_date": "2012-10-01",
+   "episode_count": 4,
+   "studio": "AMC",
+   "network": "AMC.com",
+   "notes": "Four-part web series; \"aired in its entirety on October 1, 2012, on AMC's official website\". In-universe relative: set during the apocalypse; the storage unit was owned by Rick Grimes."
+  },
+  {
+   "id": "twd-the-oath",
+   "title": "The Walking Dead: The Oath",
+   "type": "series",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2013-10-01",
+    "quote": "The series aired its first episode on AMC Network on October 1, 2013, with episodes two and three being released the same day. The webseries was also released on the AMC YouTube Channel.",
+    "url": "https://en.wikipedia.org/wiki/The_Walking_Dead:_The_Oath"
+   },
+   "end_date": "2013-10-01",
+   "episode_count": 3,
+   "studio": "AMC Networks",
+   "network": "AMC.com / YouTube",
+   "notes": "Release date conflict inside Wikipedia: article body and list page say 2013-10-01 (with episodes 2 and 3 the same day); the infobox and episode table say 2013-10-11. 2013-10-01 used (two statements plus a review dated 2013-10-02 cited in the article); flag as disputed if the user prefers. Three-part web series directed by Greg Nicotero; origin of the \"Don't Open, Dead Inside\" paint at Rick's hospital."
+  },
+  {
+   "id": "fear-twd-flight-462",
+   "title": "Fear the Walking Dead: Flight 462",
+   "type": "series",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2015-10-04",
+    "quote": "| first_aired = {{start date|2015|10|4}}",
+    "url": "https://en.wikipedia.org/wiki/Fear_the_Walking_Dead:_Flight_462"
+   },
+   "end_date": "2016-03-26",
+   "episode_count": 16,
+   "studio": "AMC",
+   "network": "AMC.com",
+   "notes": "16-part web series: outbreak aboard a commercial flight. Infobox first_aired 2015-10-04, last_aired 2016-03-26. Companion to Fear the Walking Dead (same twd-tv continuity). In-universe relative."
+  },
+  {
+   "id": "fear-twd-passage",
+   "title": "Fear the Walking Dead: Passage",
+   "type": "series",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2016-10-17",
+    "quote": "A second 16-part web series, was released from October 17, 2016, and March 27, 2017, and episodes were made available online weekly and aired as promos during the [[The Walking Dead (season 7)|seventh season of ''The Walking Dead'']]. The web series follows Sierra, a capable survivor, who helps an i...",
+    "url": "https://en.wikipedia.org/wiki/List_of_Fear_the_Walking_Dead_episodes"
+   },
+   "end_date": "2017-03-27",
+   "episode_count": 16,
+   "studio": "AMC",
+   "network": "AMC.com",
+   "notes": "Second 16-part web series (Sierra and Gabi). Dates from the list page prose; no separate Wikipedia article (the page redirects to the list). Writers Lauren Signorino and Mike Zunic, director Andrew Bernstein."
+  },
+  {
+   "id": "fear-twd-dead-in-the-water",
+   "title": "Dead in the Water: A Fear the Walking Dead Story",
+   "type": "special",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2022-04-10",
+    "quote": "In March 2021, AMC announced the digital spin-off series ''Dead in the Water: A Fear the Walking Dead Story'', which is set aboard {{USS|Pennsylvania|SSBN-735|6}} and \"tells the story of a submarine crew fighting for survival, cut off from the surface world just as the apocalypse hits, becoming a nuclear-fueled walker-filled death trap with no way out.\" The special stars [[Nick Stahl]] as Jason Ri...",
+    "url": "https://en.wikipedia.org/wiki/List_of_Fear_the_Walking_Dead_episodes"
+   },
+   "studio": "AMC",
+   "network": "AMC+",
+   "notes": "Digital special set aboard USS Pennsylvania (SSBN-735); \"premiered on AMC+ on April 10, 2022\". Stars Nick Stahl. No separate article (redirects to the list). Episode count not stated."
+  },
+  {
+   "id": "fear-twd-althea-tapes",
+   "title": "Fear the Walking Dead: The Althea Tapes",
+   "type": "series",
+   "universe": "the-walking-dead",
+   "continuity": "twd-tv",
+   "release": {
+    "date": "2019-07-27",
+    "quote": "A six-part web series was released from July 27 to August 8, 2019, on AMC.com and YouTube. The web series features Althea interviewing different survivors for their story.",
+    "url": "https://en.wikipedia.org/wiki/List_of_Fear_the_Walking_Dead_episodes"
+   },
+   "end_date": "2019-08-08",
+   "episode_count": 6,
+   "studio": "AMC",
+   "network": "AMC.com / YouTube",
+   "notes": "Not in the request but also missing from the dataset; same list section as Passage/Flight 462."
+  }
+ ]
+}

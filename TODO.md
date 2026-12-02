@@ -166,7 +166,9 @@
 - [x] R-87 Star Wars comics: 95 series on the BBY/ABY timelines
 - [x] R-90 batch A comics: Hellboy, The Boys, Invincible, TWD, TMNT
 - [x] R-90 batch B comics: Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator
-- [ ] Screen gaps from the Wikidata audit (`tsx scripts/fetch/missing-titles.ts`, results in data/sources/research/missing-titles-2026-12-02.json): non-MCU Marvel films (Blade, Fox Fantastic Four, Ghost Rider, Daredevil/Elektra, Punisher, Hulk 2003, 1970s Spider-Man and Hulk TV), Scooby-Doo direct-to-video films (~45), Doctor Who 50th-anniversary specials, Young Indiana Jones TV films, Showa Kamen Rider films, TWD webisodes. The audit only finds what Wikidata groups under a franchise the site already covers.
+- [x] R-92 screen gaps: 96 titles (non-MCU Marvel, Scooby-Doo films, Doctor Who specials, Young Indy re-edit, Kamen Rider films, TWD web series)
+- [ ] Cast & crew for the R-92 titles (npm run credits); rerun the audit after the next universes
+- [ ] (done above) Screen gaps from the Wikidata audit (`tsx scripts/fetch/missing-titles.ts`, results in data/sources/research/missing-titles-2026-12-02.json): non-MCU Marvel films (Blade, Fox Fantastic Four, Ghost Rider, Daredevil/Elektra, Punisher, Hulk 2003, 1970s Spider-Man and Hulk TV), Scooby-Doo direct-to-video films (~45), Doctor Who 50th-anniversary specials, Young Indiana Jones TV films, Showa Kamen Rider films, TWD webisodes. The audit only finds what Wikidata groups under a franchise the site already covers.
 - [x] R-91 comics accuracy: continuity moves, DC pre-Crisis Earths, sourced story-order relations, 57 missing series
 - [ ] Comics story order from a reading-order source (Marvel Chronology Project character lists or CMRO; DC Database), so flashback and period stories sit where they happen
 - [ ] Comics follow-ups: Doctor Who (per-Doctor Titan runs, DWM stories, IDW dates), WildC.A.T.s #21–50, What If? vol. 5+; Hellboy, Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator, TMNT, The Boys, Invincible, The Walking Dead (one entry each now)

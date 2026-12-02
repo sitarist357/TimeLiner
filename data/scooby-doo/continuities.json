@@ -344,5 +344,155 @@
       "https://en.wikipedia.org/w/index.php?title=Scooby-Doo_2:_Monsters_Unleashed&oldid=1386802658"
     ],
     "notes": ""
+  },
+  {
+    "id": "sd-superstars-10",
+    "universe": "scooby-doo",
+    "name": "Hanna-Barbera Superstars 10 Scooby-Doo TV films (1987-1988)",
+    "short_name": "Hanna-Barbera Superstars 10 Scooby-Doo TV films",
+    "order": 12,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "The sources give no in-universe years; entries follow release order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Boo Brothers, Ghoul School and Reluctant Werewolf were made \"as part of the Hanna-Barbera Superstars 10 series\" (Wikipedia); distinct from the TV series continuities (sd-pup, sd-where-are-you).",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "sd-standalone-tv-films",
+    "universe": "scooby-doo",
+    "name": "Standalone TV film: Scooby-Doo! in Arabian Nights (1994)",
+    "short_name": "Standalone TV film: Scooby-Doo! in Arabian Nights",
+    "order": 13,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "The sources give no in-universe years; entries follow release order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Listed with the animated TV films but not a Superstars 10 title; a single film kept in its own continuity rather than merged with any series.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "sd-dtv-films",
+    "universe": "scooby-doo",
+    "name": "Scooby-Doo direct-to-video animated films (1998-2023)",
+    "short_name": "Scooby-Doo direct-to-video animated films",
+    "order": 14,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "The sources give no in-universe years; entries follow release order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia calls Return to Zombie Island \"the thirty-third entry in the direct-to-video series of Scooby-Doo films\", so they are one release series. Whether the films share an in-story continuity is NOT sourced; films are ordered by release only and are not merged with the TV series continuities. Ret",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "sd-live-action-reboot",
+    "universe": "scooby-doo",
+    "name": "Live-action reboot series (2009-2018)",
+    "short_name": "Live-action reboot series",
+    "order": 15,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "The sources give no in-universe years; entries follow release order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Scooby-Doo in film (Wikipedia) heads these under \"Reboot series\": The Mystery Begins (2009) is \"A reboot television film\", Curse of the Lake Monster is its sequel, and Daphne & Velma is listed in the same reboot section. Distinct from the 2002/2004 theatrical films (scooby-live-action).",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "scoob-films",
+    "universe": "scooby-doo",
+    "name": "Scoob! (2020 animated reboot)",
+    "short_name": "Scoob!",
+    "order": 16,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "The sources give no in-universe years; entries follow release order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: Scoob! \"is a reboot of the theatrical Scooby-Doo film series\". Own continuity; the cancelled prequel Scoob! Holiday Haunt is not a released title (skipped).",
+    "source_urls": [],
+    "notes": ""
   }
 ]

@@ -240,5 +240,35 @@
     "description": "Titan Comics per-Doctor lines that cross over with each other; separate from TV and DWM.",
     "source_urls": [],
     "notes": ""
+  },
+  {
+    "id": "dw-non-canon-charity-specials",
+    "universe": "doctor-who",
+    "name": "Doctor Who charity specials (non-canon)",
+    "short_name": "Doctor Who charity specials",
+    "order": 9,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "The sources give no in-universe years; entries follow release order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia calls Dimensions in Time \"generally not considered canon\" and categorises The Curse of Fatal Death as a \"Non-canon Doctor Who episode\"; kept out of the Whoniverse continuity per the never-merge rule.",
+    "source_urls": [],
+    "notes": ""
   }
 ]
