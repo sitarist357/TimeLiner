@@ -284,10 +284,10 @@
     "units": [
       {
         "id": "invincible-comic",
-        "label": "Issues #1–144",
+        "label": "Comic",
         "season": null,
         "episode_range": null,
-        "episode_count": null,
+        "episode_count": 144,
         "runtime_min": null,
         "pages": null,
         "word_count": null,
@@ -297,10 +297,10 @@
         "in_universe": {
           "start": null,
           "end": null,
-          "label": "present day",
+          "label": "Publication order",
           "precision": "relative",
           "confidence": "inferred",
-          "note": "No in-universe year checked.",
+          "note": "No in-universe calendar: story order follows publication.",
           "order_index": 10,
           "relative_to": null
         },
@@ -308,7 +308,7 @@
           "date": "2003-01",
           "end_date": "2018-02",
           "year": 2003,
-          "note": "Wikipedia: | publisher = Skybound Entertainment (Image Comics) | startmo = January | startyr = 2003 | endmo = February | endyr = 2018 | issues = 144 (25 volumes)"
+          "note": "Issues #1–144. Source: startmo = January | startyr = 2003 | endmo = February | endyr = 2018 | issues = 144 (25 volumes) Infobox: January 2003 to February 2018. The text says \"began publication on January 22, 2003, before concluding on February 14, 2018\" but also \"ended on February 8, 2018 with issue #144\" (day conflict only; month unaffected)."
         },
         "status": "released",
         "groupings": {},
@@ -324,5 +324,382 @@
     "credits": [],
     "constituents": [],
     "also_labels": []
+  },
+  {
+    "id": "guarding-the-globe-comic",
+    "title": "Guarding the Globe",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "invincible",
+    "continuity": "invincible-comic",
+    "studio_brand": "image-comics",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Guarding the Globe",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Guarding_the_Globe"
+    ],
+    "notes": "Comic added from research (comics batches). Spin-off; Wikipedia (Invincible): \"A series focused on the Guardians of the Globe.\" Two six-issue volumes.",
+    "units": [
+      {
+        "id": "guarding-the-globe-comic-vol-1",
+        "label": "Vol. 1 (2010–2011)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-08",
+          "end_date": "2011-10",
+          "year": 2010,
+          "note": "Issues #1–6. Source: date = Aug. 2010 – Oct. 2011 Sept. 2012 – Feb. 2013 | issues = 12 (6 + 6) First date range assigned to vol. 1, second to vol. 2, in order."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Guarding_the_Globe"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "guarding-the-globe-comic-vol-2",
+        "label": "Vol. 2 (2012–2013)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-09",
+          "end_date": "2013-02",
+          "year": 2012,
+          "note": "Issues #1–6. Source: date = Aug. 2010 – Oct. 2011 Sept. 2012 – Feb. 2013 | issues = 12 (6 + 6) See vol. 1."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Guarding_the_Globe"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "invincible-universe-battle-beast-comic",
+    "title": "Invincible Universe: Battle Beast",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "invincible",
+    "continuity": "invincible-comic",
+    "studio_brand": "image-comics",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Invincible (comics)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Invincible_(comics)"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia: \"set between issues 19 and 55 of the original Invincible series\" (relative to the main series only; no calendar year).",
+    "units": [
+      {
+        "id": "invincible-universe-battle-beast-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-05",
+          "end_date": "2026-08",
+          "year": 2025,
+          "note": "Issues #1–12. Source: The first issue of the series debuted on May 14, 2025 and ran for 12 issues, with the 12th releasing on August 19,2026"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Invincible_(comics)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "astounding-wolf-man-comic",
+    "title": "The Astounding Wolf-Man",
+    "sort_title": "Astounding Wolf-Man",
+    "type": "comic",
+    "universe": "invincible",
+    "continuity": "invincible-comic",
+    "studio_brand": "image-comics",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Astounding Wolf-Man",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Astounding_Wolf-Man"
+    ],
+    "notes": "Comic added from research (comics batches). Kirkman spin-off that crosses into Invincible (issue #11 is collected with Invincible #54-59 in the Wikipedia collected-editions table).",
+    "units": [
+      {
+        "id": "astounding-wolf-man-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-05",
+          "end_date": "2010",
+          "year": 2007,
+          "note": "Issues #1–25. Source: launched by American company Image Comics on May 5, 2007. It ran until its final 25th issue in 2010. End is year precision only."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Astounding_Wolf-Man"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tech-jacket-comic",
+    "title": "Tech Jacket",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "invincible",
+    "continuity": "invincible-comic",
+    "studio_brand": "image-comics",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Tech Jacket",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Tech_Jacket"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia (Invincible): \"At first shown to barely coexist in the same universe, the characters have since been integrated into Invincible's book.\" Only vol. 1 is dated in the sources.",
+    "units": [
+      {
+        "id": "tech-jacket-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2002-11",
+          "end_date": "2003-04",
+          "year": 2002,
+          "note": "Issues #1–8. Source: first published monthly by Image Comics from November 2002 to April 2003 | issues = Tech Jacket #1–8 Issue count disputed: the Tech Jacket infobox says #1–8, the Invincible article says \"cancelled at #6\". 8 written from the dedicated article."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Tech_Jacket"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "the-pact-comic",
+    "title": "The Pact",
+    "sort_title": "Pact",
+    "type": "comic",
+    "universe": "invincible",
+    "continuity": "invincible-comic",
+    "studio_brand": "image-comics",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Pact (comics)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Pact_(comics)"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia (Invincible): \"The first Invincible crossover with the titular character teaming up with other teen superheroes.\" Only vol. 2 (2005) is written; vol. 1 (1994) is an unrelated earlier series.",
+    "units": [
+      {
+        "id": "the-pact-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2005-03",
+          "end_date": null,
+          "year": 2005,
+          "note": "Issues #1–4. Source: date = (vol 1) February 1994 (vol 2) March 2005 | issues = (vol. 1): 3 (vol. 2): 4 Infobox gives one date (March 2005) for vol. 2; end not stated. The link to Invincible rests on the Invincible collected-editions table listing \"The Pact #4\" with Invincible #31-35."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Pact_(comics)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
   }
 ]

@@ -896,16 +896,24 @@
       "imdb": null
     },
     "source_urls": [
-      "https://en.wikipedia.org/wiki/The_Boys_(comics)"
+      "https://en.wikipedia.org/wiki/The_Boys_(comics)",
+      "https://en.wikipedia.org/wiki/Get_Some_(comic_book)",
+      "https://en.wikipedia.org/wiki/Good_for_the_Soul_(comic_book)",
+      "https://en.wikipedia.org/wiki/We_Gotta_Go_Now",
+      "https://en.wikipedia.org/wiki/The_Self-Preservation_Society",
+      "https://en.wikipedia.org/wiki/The_Innocents_(comic_book)",
+      "https://en.wikipedia.org/wiki/The_Big_Ride",
+      "https://en.wikipedia.org/wiki/Over_the_Hill_with_the_Swords_of_a_Thousand_Men",
+      "https://en.wikipedia.org/wiki/The_Bloody_Doors_Off"
     ],
     "notes": "Spin-off minis (Herogasm, Highland Laddie, Butcher Baker, Dear Becky...) not split out.",
     "units": [
       {
         "id": "the-boys-comic",
-        "label": "Issues #1–72",
+        "label": "The Name of the Game (2006)",
         "season": null,
         "episode_range": null,
-        "episode_count": null,
+        "episode_count": 6,
         "runtime_min": null,
         "pages": null,
         "word_count": null,
@@ -915,18 +923,18 @@
         "in_universe": {
           "start": null,
           "end": null,
-          "label": "present day",
+          "label": "Publication order",
           "precision": "relative",
           "confidence": "inferred",
-          "note": "No in-universe year checked; single-title continuity.",
+          "note": "No in-universe calendar: story order follows publication.",
           "order_index": 10,
           "relative_to": null
         },
         "release": {
           "date": "2006-10",
-          "end_date": "2012-11",
+          "end_date": null,
           "year": 2006,
-          "note": "Wikipedia: | publisher = WildStorm/DC Comics (#1–6) Dynamite Entertainment (#7–72, Dear Becky) | date = October 2006 – November 2012 | issues = 72"
+          "note": "Issues #1–6. Source: The first six issues of The Boys were published by Wildstorm, starting in 2006. On January 24, 2007, the series was abruptly canceled with issue 6. | Debuting in October 2006 Only the series start (October 2006) is given; issue #6 is not dated, so end is null."
         },
         "status": "released",
         "groupings": {},
@@ -934,6 +942,302 @@
         "source_keys": {},
         "source_urls": [
           "https://en.wikipedia.org/wiki/The_Boys_(comics)"
+        ],
+        "notes": "Imprint: WildStorm."
+      },
+      {
+        "id": "the-boys-comic-get-some",
+        "label": "Get Some (2007–2008)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2007-05",
+          "end_date": "2008-01",
+          "year": 2007,
+          "note": "Issues #7–14. Source: Get Some | The Boys #7–14 | May 30–September 5, 2007 (Get Some); October 17, 2007–January 9, 2008 (Glorious Five Year Plan) Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Get_Some_(comic_book)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-good-for-the-soul",
+        "label": "Good for the Soul (2008)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2008-02",
+          "end_date": "2008-09",
+          "year": 2008,
+          "note": "Issues #15–22. Source: Good for the Soul | The Boys #15–22 | February 6–May 7, 2008 (Good for the Soul); June 4–September 3, 2008 (I Tell You No Lie, G.I.) Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Good_for_the_Soul_(comic_book)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-we-gotta-go-now",
+        "label": "We Gotta Go Now (2008–2009)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2008-10",
+          "end_date": "2009-05",
+          "year": 2008,
+          "note": "Issues #23–30. Source: We Gotta Go Now | The Boys #23–30 | October 1, 2008 (Part 1) ... May 6, 2009 (Part 8) Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/We_Gotta_Go_Now"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-the-self-preservation-society",
+        "label": "The Self-Preservation Society (2009–2010)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-06",
+          "end_date": "2010-01",
+          "year": 2009,
+          "note": "Issues #31–38. Source: The Self-Preservation Society | The Boys #31–38 | June 3–September 2, 2009; October 7–November 4, 2009; December 2, 2009; January 6, 2010 Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Self-Preservation_Society"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-the-innocents",
+        "label": "The Innocents (2010)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 9,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-02",
+          "end_date": "2010-10",
+          "year": 2010,
+          "note": "Issues #39–47. Source: The Innocents | The Boys #39–47 | the five-part story arc The Innocents ..., released from February 3 to June 16, and the four-part story arc Believe ..., released from July 7 to October 6 (all 2010) Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Innocents_(comic_book)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-the-big-ride",
+        "label": "The Big Ride (2010–2011)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 12,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-11",
+          "end_date": "2011-10",
+          "year": 2010,
+          "note": "Issues #48–59. Source: The Big Ride | The Boys #48–59 | Nov. 3, 2010–Feb. 16, 2011; March 2–June 1, 2011; July 6–October 5, 2011 Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Big_Ride"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-over-the-hill-with-the-swords-of-a-thousand-men",
+        "label": "Over the Hill with the Swords of a Thousand Men (2011–2012)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-11",
+          "end_date": "2012-04",
+          "year": 2011,
+          "note": "Issues #60–65. Source: Over the Hill with the Swords of a Thousand Men | The Boys #60–65 | November 2, 2011 (Part 1) ... April 4, 2012 (Part 6) Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Over_the_Hill_with_the_Swords_of_a_Thousand_Men"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-boys-comic-the-bloody-doors-off",
+        "label": "The Bloody Doors Off (2012)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 7,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-05",
+          "end_date": "2012-11",
+          "year": 2012,
+          "note": "Issues #66–72. Source: The Bloody Doors Off | The Boys #66–72 | May 2, 2012 (Part 1) ... November 14, 2012 (Part 7) Dates are release dates from the volume article infobox (and the collected-editions table for issue ranges)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_Bloody_Doors_Off"
         ],
         "notes": ""
       }
@@ -952,5 +1256,277 @@
     ],
     "constituents": [],
     "also_labels": []
+  },
+  {
+    "id": "herogasm-comic",
+    "title": "Herogasm",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "the-boys",
+    "continuity": "the-boys-comic",
+    "studio_brand": "dynamite-entertainment",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Herogasm",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Herogasm"
+    ],
+    "notes": "Comic added from research (comics batches). Six-issue miniseries, collected as The Boys volume 5.",
+    "units": [
+      {
+        "id": "herogasm-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-05",
+          "end_date": "2009-10",
+          "year": 2009,
+          "note": "Issues #1–6. Source: Herogasm | limited = y | startmo = May | startyr = 2009 | endmo = October | endyr = 2009 | issues = 6"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Herogasm"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "highland-laddie-comic",
+    "title": "The Boys: Highland Laddie",
+    "sort_title": "Boys: Highland Laddie",
+    "type": "comic",
+    "universe": "the-boys",
+    "continuity": "the-boys-comic",
+    "studio_brand": "dynamite-entertainment",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Highland Laddie (comic book)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Highland_Laddie_(comic_book)"
+    ],
+    "notes": "Comic added from research (comics batches). Six-issue miniseries, collected as The Boys volume 8.",
+    "units": [
+      {
+        "id": "highland-laddie-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-08",
+          "end_date": "2011-01",
+          "year": 2010,
+          "note": "Issues #1–6. Source: Highland Laddie | limited = y | startmo = Aug. | startyr = 2010 | endmo = Jan. | endyr = 2011 | issues = 6"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Highland_Laddie_(comic_book)"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "butcher-baker-candlestickmaker-comic",
+    "title": "The Boys: Butcher, Baker, Candlestickmaker",
+    "sort_title": "Boys: Butcher, Baker, Candlestickmaker",
+    "type": "comic",
+    "universe": "the-boys",
+    "continuity": "the-boys-comic",
+    "studio_brand": "dynamite-entertainment",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Butcher, Baker, Candlestickmaker",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Butcher,_Baker,_Candlestickmaker"
+    ],
+    "notes": "Comic added from research (comics batches). Six-issue miniseries, collected as volume 10. The infobox month fields carry day numbers (\"July 20\", \"December 21,\"); read as July and December 2011.",
+    "units": [
+      {
+        "id": "butcher-baker-candlestickmaker-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-07",
+          "end_date": "2011-12",
+          "year": 2011,
+          "note": "Issues #1–6. Source: Butcher, Baker, Candlestickmaker | limited = y | startmo = July 20 | startyr = 2011 | endmo = December 21, | endyr = 2011 | issues = 6"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Butcher,_Baker,_Candlestickmaker"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "dear-becky-comic",
+    "title": "The Boys: Dear Becky",
+    "sort_title": "Boys: Dear Becky",
+    "type": "comic",
+    "universe": "the-boys",
+    "continuity": "the-boys-comic",
+    "studio_brand": "dynamite-entertainment",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Dear Becky",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Dear_Becky"
+    ],
+    "notes": "Comic added from research (comics batches). Epilogue miniseries, collected as volume 13. Conflict: the Dear Becky infobox says June to December 2020 while the Wikipedia The Boys (comics) article says \"published from June to November 2020\"; infobox value written.",
+    "units": [
+      {
+        "id": "dear-becky-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-06",
+          "end_date": "2020-12",
+          "year": 2020,
+          "note": "Issues #1–8. Source: Dear Becky | limited = y | startmo = June | startyr = 2020 | endmo = December | endyr = 2020 | issues = 8"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Dear_Becky"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
   }
 ]

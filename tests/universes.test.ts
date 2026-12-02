@@ -62,6 +62,21 @@ describe('Star Wars comics', () => {
   });
 });
 
+describe('Comics for comics-origin universes', () => {
+  it('a split comic keeps its old unit id first (watched state survives) and volumes follow publication order', () => {
+    const t = ds.titles.find((x) => x.id === 'the-boys-comic')!;
+    expect(t.units.length).toBeGreaterThan(1);
+    expect(t.units[0]!.id).toBe('the-boys-comic');
+    const order = spine(scoped('the-boys', 'the-boys-comic'), 'in-universe').sections.flatMap((s) => s.rows.map((r) => r.key));
+    expect(order.indexOf('the-boys-comic')).toBeLessThan(order.indexOf(t.units[1]!.id));
+  });
+  it('Hellboy comics are their own continuity, never merged with the films', () => {
+    const comics = ds.titles.filter((x) => x.universe === 'hellboy' && x.type === 'comic');
+    expect(comics.length).toBeGreaterThan(20);
+    expect(new Set(comics.map((x) => x.continuity))).toEqual(new Set(['hellboy-comics']));
+  });
+});
+
 describe('A Song of Ice and Fire (books pilot)', () => {
   it('formats the AC/BC calendar', () => {
     const cal = ds.continuities.find((c) => c.id === 'asoiaf-books')!.calendar;

@@ -27,10 +27,10 @@
     "units": [
       {
         "id": "tmnt-mirage-comic",
-        "label": "Volumes 1–4 (1984–2014)",
+        "label": "Volume 1 (1984–1993)",
         "season": null,
         "episode_range": null,
-        "episode_count": null,
+        "episode_count": 62,
         "runtime_min": null,
         "pages": null,
         "word_count": null,
@@ -40,26 +40,136 @@
         "in_universe": {
           "start": null,
           "end": null,
-          "label": "Contemporary (no year stated)",
+          "label": "Publication order",
           "precision": "relative",
           "confidence": "inferred",
-          "note": "No in-universe year in the sources.",
+          "note": "No in-universe calendar: story order follows publication.",
           "order_index": 10,
           "relative_to": null
         },
         "release": {
           "date": "1984-05",
-          "end_date": "2014",
+          "end_date": "1993-08",
           "year": 1984,
-          "note": "Wikipedia: The book premiered in May 1984 at a comic book convention in Portsmouth, New Hampshire. … Teenage Mutant Ninja Turtles (TMNT) is a comic book series that was published by Mirage Studios between 1984 and 2014."
+          "note": "Issues #1–62. Source: The book premiered in May 1984 at a comic book convention in Portsmouth, New Hampshire. ... Both \"City at War\" and Volume 1 concluded with the publication of issue #62 in August 1993."
         },
         "status": "released",
         "groupings": {},
         "platform_or_network": null,
         "source_keys": {},
         "source_urls": [
-          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)",
-          "https://en.wikipedia.org/w/index.php?title=Teenage_Mutant_Ninja_Turtles_%28Mirage_Studios%29&oldid=1376142896"
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "tmnt-mirage-comic-vol-2",
+        "label": "Volume 2 (1993–1995)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 13,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1993-10",
+          "end_date": "1995-10",
+          "year": 1993,
+          "note": "Issues #1–13. Source: Mirage Studios launched Volume 2 with much fanfare in October 1993 ... the series lasted only thirteen issues before ceasing publication in October 1995."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "tmnt-mirage-comic-vol-3",
+        "label": "Volume 3 (Image, 1996–1999)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 23,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1996-06",
+          "end_date": "1999",
+          "year": 1996,
+          "note": "Issues #1–23. Source: Erik Larsen relaunched the series in June 1996, with the publication of a third volume under the Image Comics banner. ... The series ceased publication on a cliffhanger in 1999 with issue #23 End is year precision. Published by Image, not Mirage. Wikipedia: it \"was no longer considered part of the official TMNT canon\" and Volume 4 omits its events. In 2018 IDW reprinted it as TMNT: Urban Legends and commissioned a three-issue conclusion (month not given; not written)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "tmnt-mirage-comic-vol-4",
+        "label": "Volume 4 (2001–2014)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 32,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2001-12",
+          "end_date": "2014",
+          "year": 2001,
+          "note": "Issues #1–32. Source: Peter Laird and Jim Lawson brought the Turtles back to their roots with the simply-titled TMNT in December 2001. ... issue no. 32 was released for the 2014 Free Comic Book Day End is year precision. Relative in-universe placement only: \"Picking up fifteen years after the conclusion of Volume 2 (and omitting the events of Volume 3)\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(Mirage_Studios)"
         ],
         "notes": ""
       }
@@ -3231,5 +3341,2356 @@
     ],
     "constituents": [],
     "also_labels": []
+  },
+  {
+    "id": "tmnt-adventures-archie-comic",
+    "title": "Teenage Mutant Ninja Turtles Adventures",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-archie",
+    "studio_brand": "archie-comics",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles Adventures",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_Adventures"
+    ],
+    "notes": "Comic added from research (comics batches). Archie series \"aimed at a younger audience than Mirage Studios' ... comic book series\". Spin-offs (Mighty Mutanimals, April O'Neil, Meet Archie) are named in the article without dates and not written.",
+    "units": [
+      {
+        "id": "tmnt-adventures-archie-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 72,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1988-08",
+          "end_date": "1995-10",
+          "year": 1988,
+          "note": "Issues #1–72. Source: date = August 1988 – October 1995 | issues = 72 | debuted in August 1988 as a three-part miniseries Began as a three-part miniseries before the ongoing; the infobox counts 72 issues for the whole."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_Adventures"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-idw-comic",
+    "title": "Teenage Mutant Ninja Turtles (IDW)",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+    ],
+    "notes": "Comic added from research (comics batches). Main IDW ongoing: Vol. 1 (2011-2024) and the 2024 relaunch Vol. 2. Spin-off ongoing series and miniseries are separate titles.",
+    "units": [
+      {
+        "id": "tmnt-idw-comic-vol-1",
+        "label": "Vol. 1 (2011–2024)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 150,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-08",
+          "end_date": "2024-04",
+          "year": 2011,
+          "note": "Issues #1–150. Source: Teenage Mutant Ninja Turtles (Vol. 1) | 1–150 | August 24, 2011 | April 24, 2024 Wikipedia table gives issues 1–150."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "tmnt-idw-comic-vol-2",
+        "label": "Vol. 2 (2024–)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 220,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-07",
+          "end_date": null,
+          "year": 2024,
+          "note": "Issues #1–. Source: Teenage Mutant Ninja Turtles (Vol. 2) | 1– | July 24, 2024 | - Ongoing; no end date or issue count in the source."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-universe-idw-comic",
+    "title": "Teenage Mutant Ninja Turtles Universe",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+    ],
+    "notes": "Comic added from research (comics batches). Ongoing spin-off series. Wikipedia note: Former ongoing series focusing on characters outside the story told in the main run",
+    "units": [
+      {
+        "id": "tmnt-universe-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 100,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-08",
+          "end_date": "2018-08",
+          "year": 2016,
+          "note": "Issues #1–25. Source: Teenage Mutant Ninja Turtles Universe | 1–25 | August 31, 2016 | August 1, 2018"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-shredder-idw-comic",
+    "title": "Shredder",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+    ],
+    "notes": "Comic added from research (comics batches). Ongoing spin-off series. Wikipedia note: Spinoff ongoing series to volume 2 focusing on the Shredder having returned to Earth to reclaim the Foot Clan.",
+    "units": [
+      {
+        "id": "tmnt-shredder-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 250,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-08",
+          "end_date": null,
+          "year": 2025,
+          "note": "Issues #1–. Source: Shredder | 1– | August 27, 2025 | - Ongoing; no end date in the source."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-micro-series-idw-comic",
+    "title": "Micro-Series",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A series of one-shot issues focusing on individual characters. Featured are the Turtles, as well as Splinter, Casey Jones, April O'Neil, and the Fugitoid.",
+    "units": [
+      {
+        "id": "tmnt-micro-series-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2011-12",
+          "end_date": "2012-09",
+          "year": 2011,
+          "note": "Issues #1–8. Source: Micro-Series | 1–8 | December 7, 2011 | September 5, 2012"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-micro-series-villains-idw-comic",
+    "title": "Micro-Series: Villains",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A second series of one-shots featuring the main villains at the time, including Krang, Baxter Stockman, Old Hob, Alopex, Karai, Hun, Bebop and Rocksteady, and Shredder.",
+    "units": [
+      {
+        "id": "tmnt-micro-series-villains-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-04",
+          "end_date": "2013-12",
+          "year": 2013,
+          "note": "Issues #1–8. Source: Micro-Series: Villains | 1–8 | April 17, 2013 | December 4, 2013"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-secret-history-of-the-foot-clan-idw-comic",
+    "title": "Secret History of the Foot Clan",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Miniseries telling the story of the formation of the Foot Clan and its connection to mystic forces, which the Turtles slowly discover in the present day.",
+    "units": [
+      {
+        "id": "tmnt-secret-history-of-the-foot-clan-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-01",
+          "end_date": "2013-03",
+          "year": 2013,
+          "note": "Issues #1–4. Source: Secret History of the Foot Clan | 1–4 | January 9, 2013 | March 20, 2013"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-utrom-empire-idw-comic",
+    "title": "Utrom Empire",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Focuses on Krang, Professor Honeycutt and Baxter Stockman, as their struggles against each other put the last of the Utrom race into dire peril, as well as the story about the last days of the titular Utrom empire.",
+    "units": [
+      {
+        "id": "tmnt-utrom-empire-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 3,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-01",
+          "end_date": "2014-03",
+          "year": 2014,
+          "note": "Issues #1–3. Source: Utrom Empire | 1–3 | January 22, 2014 | March 19, 2014"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-turtles-in-time-idw-comic",
+    "title": "Turtles in Time",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A follow-up on the 2014 annual. Due to a lingering aftereffect of their adventure in the Battle Nexus, the Turtles end up popping through several critical points in the time continuum where their action will prove decisive for their own past and future.",
+    "units": [
+      {
+        "id": "tmnt-turtles-in-time-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-06",
+          "end_date": "2014-09",
+          "year": 2014,
+          "note": "Issues #1–4. Source: Turtles in Time | 1–4 | June 18, 2014 | September 17, 2014"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-mutanimals-idw-comic",
+    "title": "Mutanimals",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A limited series in which Old Hob and his Mutanimals clash with Madame Null, who wishes to exploit mutantkind as a slave force for her business.",
+    "units": [
+      {
+        "id": "tmnt-mutanimals-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-02",
+          "end_date": "2015-06",
+          "year": 2015,
+          "note": "Issues #1–4. Source: Mutanimals | 1–4 | February 25, 2015 | June 3, 2015"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-casey-and-april-idw-comic",
+    "title": "Casey & April",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: While going on a road trip, April O'Neil and Casey Jones get ensnared by the schemings of the Rat King, but find an unexpected ally in his sister Aka.",
+    "units": [
+      {
+        "id": "tmnt-casey-and-april-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2015-06",
+          "end_date": "2015-09",
+          "year": 2015,
+          "note": "Issues #1–4. Source: Casey & April | 1–4 | June 17, 2015 | September 23, 2015"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-bebop-and-rocksteady-destroy-everything-idw-comic",
+    "title": "Bebop & Rocksteady Destroy Everything!",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A story arc detailing the chaotic adventures Bebop and Rocksteady engage in after they get their hands on Renet's Time Scepter, in which course their violent antics threaten to unravel the fabric of time itself.",
+    "units": [
+      {
+        "id": "tmnt-bebop-and-rocksteady-destroy-everything-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 90,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-06",
+          "end_date": null,
+          "year": 2016,
+          "note": "Issues #1–5. Source: Bebop & Rocksteady Destroy Everything! | 1–5 | June 1, 2016 | June 29, 2016"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-dimension-x-idw-comic",
+    "title": "Dimension X",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A tie-in to the Trial of Krang story arc (issues #73 to #75), the Turtles and their Neutrino friends must travel throughout Dimension X looking for material witnesses against Krang whilst trying to outwit the bounty hunter Hakk-R, who was hired by Krang to eliminate said witnesses.",
+    "units": [
+      {
+        "id": "tmnt-dimension-x-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-08",
+          "end_date": null,
+          "year": 2017,
+          "note": "Issues #1–5. Source: Dimension X | 1–5 | August 2, 2017 | August 30, 2017"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-bebop-and-rocksteady-hit-the-road-idw-comic",
+    "title": "Bebop & Rocksteady Hit the Road",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: After the events of Bebop & Rocksteady Destroy Everything, the two titular characters try to find their way back to New York, leaving their habitual trail of chaos and destruction in their wake.",
+    "units": [
+      {
+        "id": "tmnt-bebop-and-rocksteady-hit-the-road-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-08",
+          "end_date": null,
+          "year": 2018,
+          "note": "Issues #1–5. Source: Bebop & Rocksteady Hit the Road | 1–5 | August 1, 2018 | August 29, 2018"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-macro-series-idw-comic",
+    "title": "Macro-Series",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Extra-large stories focusing on each main turtle in the buildup to the main run's 100th issue.",
+    "units": [
+      {
+        "id": "tmnt-macro-series-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 130,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2018-09",
+          "end_date": "2018-12",
+          "year": 2018,
+          "note": "Issues #1–4. Source: Macro-Series | 1–4 | September 26, 2018 | December 19, 2018"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-shredder-in-hell-idw-comic",
+    "title": "Shredder in Hell",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A miniseries and tie-in with the City at War story arc (issues #93 to #100), Oroku Saki, once again in hell, is offered a chance to reconcile with his former friend Hamato Yoshi and redeem himself by challenging The Dragon, the allfather of the Pantheon, before Kitsune can summon him to Earth.",
+    "units": [
+      {
+        "id": "tmnt-shredder-in-hell-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 140,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2019-01",
+          "end_date": "2019-12",
+          "year": 2019,
+          "note": "Issues #1–5. Source: Shredder in Hell | 1–5 | January 16, 2019 | December 4, 2019"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-jennika-idw-comic",
+    "title": "Jennika",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Desperate to reverse her unwanted mutation, Jennika teams up with her ex-boyfriend Silas and his shifty friend Ivan to try and procure a cure; but soon she finds out that this quest is far too easy to be true.",
+    "units": [
+      {
+        "id": "tmnt-jennika-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 3,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 150,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-02",
+          "end_date": "2020-06",
+          "year": 2020,
+          "note": "Issues #1–3. Source: Jennika | 1–3 | February 26, 2020 | June 24, 2020"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-jennika-ii-idw-comic",
+    "title": "Jennika II",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A two-part follow-up on the first Jennika limited series. In the first part, \"Monsters\", Jennika teams up with Ivan once more to neutralize a new menace to the inhabitants of Mutant Town. In the second part, \"Redemption\", Jennika is forced to confront a ghost from her past as a Foot Assassin in order to find closure.",
+    "units": [
+      {
+        "id": "tmnt-jennika-ii-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 160,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-11",
+          "end_date": "2021-04",
+          "year": 2020,
+          "note": "Issues #1–6. Source: Jennika II | 1–6 | November 4, 2020 | April 14, 2021"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-armageddon-game-opening-moves-idw-comic",
+    "title": "The Armageddon Game: Opening Moves",
+    "sort_title": "Armageddon Game: Opening Moves",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: In order to counter the Rat King's looming \"game\" of chaos, Oroku Saki and Kitsune intrude upon the memories of the mad demigod's allies to discover their most critical weaknesses.",
+    "units": [
+      {
+        "id": "tmnt-the-armageddon-game-opening-moves-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 2,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 170,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-07",
+          "end_date": "2022-08",
+          "year": 2022,
+          "note": "Issues #1–2. Source: The Armageddon Game: Opening Moves | 1–2 | July 13, 2022 | August 24, 2022"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-armageddon-game-idw-comic",
+    "title": "The Armageddon Game",
+    "sort_title": "Armageddon Game",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A story arc directly tying in with issues #133 to #139, it centers on the Turtles gathering the allies they need to thwart the Rat King's insidious \"game\" of destruction.",
+    "units": [
+      {
+        "id": "tmnt-the-armageddon-game-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 180,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-09",
+          "end_date": "2023-07",
+          "year": 2022,
+          "note": "Issues #1–8. Source: The Armageddon Game | 1–8 | September 28, 2022 | July 5, 2023"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-saturday-morning-adventures-comic",
+    "title": "Teenage Mutant Ninja Turtles: Saturday Morning Adventures",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-1987",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia: \"Adaptation and continuation of the 1987 cartoon series\", so placed in tmnt-1987 rather than the IDW main continuity. Wikipedia note: Adaptation and continuation of the 1987 cartoon series to celebrate its 35th anniversary. Later expanded to its own ongoing series.",
+    "units": [
+      {
+        "id": "tmnt-saturday-morning-adventures-comic-main",
+        "label": "Issues #1–4 (2022–2023)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 110,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-10",
+          "end_date": "2023-01",
+          "year": 2022,
+          "note": "Issues #1–4. Source: Teenage Mutant Ninja Turtles: Saturday Morning Adventures | 1–4 | October 5, 2022 | January 25, 2023"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "tmnt-saturday-morning-adventures-comic-vol-2",
+        "label": "Vol. 2 (2023–2026)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 41,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 120,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-05",
+          "end_date": "2026-09",
+          "year": 2023,
+          "note": "Issues #1–41. Source: Teenage Mutant Ninja Turtles: Saturday Morning Adventures (Vol. 2) | 1–41 | May 31, 2023 | September 23, 2026 Wikipedia: takes place \"after the events of season 7 and before the events of season 8\" of the 1987 cartoon."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Ongoing"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-armageddon-game-the-alliance-idw-comic",
+    "title": "The Armageddon Game-The Alliance",
+    "sort_title": "Armageddon Game-The Alliance",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A tie-in to the Armageddon Game story arc, Karai gathers a group of unlikely allies to expose the sinister alliance that the Rat King has forged with some of the Turtles' deadliest enemies.",
+    "units": [
+      {
+        "id": "tmnt-the-armageddon-game-the-alliance-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 190,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2022-11",
+          "end_date": "2023-04",
+          "year": 2022,
+          "note": "Issues #1–6. Source: The Armageddon Game-The Alliance | 1–6 | November 9, 2022 | April 19, 2023"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-untold-destiny-of-the-foot-clan-idw-comic",
+    "title": "The Untold Destiny of the Foot Clan",
+    "sort_title": "Untold Destiny of the Foot Clan",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Focuses on Karai discovering secrets about the Oroku family on her mission to rebuild the Foot Clan.",
+    "units": [
+      {
+        "id": "tmnt-the-untold-destiny-of-the-foot-clan-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 200,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-03",
+          "end_date": "2024-07",
+          "year": 2024,
+          "note": "Issues #1–5. Source: The Untold Destiny of the Foot Clan | 1–5 | March 20, 2024 | July 17, 2024"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-black-white-and-green-idw-comic",
+    "title": "Black, White & Green",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Anthology series celebrating the series' 40th anniversary, using only Black, White, and various shades of Green.",
+    "units": [
+      {
+        "id": "tmnt-black-white-and-green-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 4,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 210,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-05",
+          "end_date": "2024-08",
+          "year": 2024,
+          "note": "Issues #1–4. Source: Black, White & Green | 1–4 | May 8, 2024 | August 28, 2024"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-nightwatcher-idw-comic",
+    "title": "Teenage Mutant Ninja Turtles: Nightwatcher",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Spinoff miniseries to volume 2 featuring Jennika as the Vigilante Nightwatcher.",
+    "units": [
+      {
+        "id": "tmnt-nightwatcher-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 7,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 230,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-08",
+          "end_date": "2025-04",
+          "year": 2024,
+          "note": "Issues #1–7. Source: Teenage Mutant Ninja Turtles: Nightwatcher | 1–7 | August 14, 2024 | April 9, 2025"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-mutant-nation-idw-comic",
+    "title": "Teenage Mutant Ninja Turtles: Mutant Nation",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Spinoff miniseries to volume 2 focusing on stories beyond the main run, using the same format as Universe.",
+    "units": [
+      {
+        "id": "tmnt-mutant-nation-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 9,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 240,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-09",
+          "end_date": "2025-08",
+          "year": 2024,
+          "note": "Issues #1–9. Source: Teenage Mutant Ninja Turtles: Mutant Nation | 1–9 | September 18, 2024 | August 13, 2025"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-casey-jones-idw-comic",
+    "title": "Casey Jones",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: Spinoff miniseries to volume 2 focusing on Casey Jones. After recovering from being shot by Hieronymus Hale, Casey discovers a new sense of purpose as he chases after the source of a superserum circulated among the New York street gangs and protects mutants from the predations of fanatic hunter Jack Marlin.",
+    "units": [
+      {
+        "id": "tmnt-casey-jones-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 6,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 260,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-09",
+          "end_date": "2026-04",
+          "year": 2025,
+          "note": "Issues #1–6. Source: Casey Jones | 1–6 | September 10, 2025 | April 1, 2026"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-battle-nexus-idw-comic",
+    "title": "Battle Nexus",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-idw",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+    ],
+    "notes": "Comic added from research (comics batches). Wikipedia note: A bi-weekly mini-series event with the Turtles enter a multidimensional tournament facing allies and enemies from all times and universes such as Alopex, Shredder from Mirage, Metalhead from 2012 animated series, a resurrected Slash and new character Umeko.",
+    "units": [
+      {
+        "id": "tmnt-battle-nexus-idw-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 270,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2025-12",
+          "end_date": "2026-02",
+          "year": 2025,
+          "note": "Issues #1–5. Source: Battle Nexus | 1–5 | December 24, 2025 | February 18, 2026"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Mini-series"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-last-ronin-comic",
+    "title": "Teenage Mutant Ninja Turtles: The Last Ronin",
+    "sort_title": null,
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-roninverse",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles: The Last Ronin",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles:_The_Last_Ronin",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+    ],
+    "notes": "Comic added from research (comics batches). Roninverse: Wikipedia calls it \"A separate continuity focusing on a cyberpunk dystopia several years in the future, based on an idea originally conceived for the Mirage Comics.\" Wikipedia note: A lone Michaelangelo seeks vengeance for the death of his friends and family in a futuristic New York City under the control of Shredder's grandson, Oroku Hiroto.",
+    "units": [
+      {
+        "id": "tmnt-the-last-ronin-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2020-10",
+          "end_date": "2022-04",
+          "year": 2020,
+          "note": "Issues #1–5. Source: Teenage Mutant Ninja Turtles: The Last Ronin | 1–5 | October 28, 2020 | April 27, 2022 The Last Ronin article infobox agrees: startmo October 2020, endmo April 2022, 5 issues."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-last-ronin-lost-years-comic",
+    "title": "The Last Ronin: Lost Years",
+    "sort_title": "Last Ronin: Lost Years",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-roninverse",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+    ],
+    "notes": "Comic added from research (comics batches). Roninverse: Wikipedia calls it \"A separate continuity focusing on a cyberpunk dystopia several years in the future, based on an idea originally conceived for the Mirage Comics.\" Wikipedia note: Tells the story of Casey Marie Jones, April O'Neils daughter, raising a new generation of Ninja Turtles (Uno, Moja, Odyn, and Yi), as well as Mikey's 15-year journey to kill gang leader Death Worm.",
+    "units": [
+      {
+        "id": "tmnt-the-last-ronin-lost-years-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-01",
+          "end_date": "2023-08",
+          "year": 2023,
+          "note": "Issues #1–5. Source: The Last Ronin: Lost Years | 1–5 | January 25, 2023 | August 2, 2023"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-last-ronin-lost-day-special-comic",
+    "title": "The Last Ronin: Lost Day Special",
+    "sort_title": "Last Ronin: Lost Day Special",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-roninverse",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+    ],
+    "notes": "Comic added from research (comics batches). Roninverse: Wikipedia calls it \"A separate continuity focusing on a cyberpunk dystopia several years in the future, based on an idea originally conceived for the Mirage Comics.\" Wikipedia note:",
+    "units": [
+      {
+        "id": "tmnt-the-last-ronin-lost-day-special-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 1,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2023-07",
+          "end_date": null,
+          "year": 2023,
+          "note": "Issues One-shot. Source: The Last Ronin: Lost Day Special | One-shot | July 19, 2023 | Follows April O'Neil traveling the city with the new Ninja Turtles to obtain something for a friend while Casey Marie is out on a date."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-last-ronin-ii-re-evolution-comic",
+    "title": "The Last Ronin II: Re-Evolution",
+    "sort_title": "Last Ronin II: Re-Evolution",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-roninverse",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+    ],
+    "notes": "Comic added from research (comics batches). Roninverse: Wikipedia calls it \"A separate continuity focusing on a cyberpunk dystopia several years in the future, based on an idea originally conceived for the Mirage Comics.\" Wikipedia note: Follows the new Ninja Turtles as they fight against forces that threaten to destroy the city.",
+    "units": [
+      {
+        "id": "tmnt-the-last-ronin-ii-re-evolution-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 5,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-03",
+          "end_date": "2025-04",
+          "year": 2024,
+          "note": "Issues #1–5. Source: The Last Ronin II: Re-Evolution | 1–5 | March 6, 2024 | April 30, 2025"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
+  },
+  {
+    "id": "tmnt-the-last-ronin-training-day-comic",
+    "title": "The Last Ronin: Training Day",
+    "sort_title": "Last Ronin: Training Day",
+    "type": "comic",
+    "universe": "tmnt",
+    "continuity": "tmnt-roninverse",
+    "studio_brand": "idw-publishing",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-comic",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Teenage Mutant Ninja Turtles (IDW Publishing)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)",
+      "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+    ],
+    "notes": "Comic added from research (comics batches). Roninverse: Wikipedia calls it \"A separate continuity focusing on a cyberpunk dystopia several years in the future, based on an idea originally conceived for the Mirage Comics.\" Wikipedia note:",
+    "units": [
+      {
+        "id": "tmnt-the-last-ronin-training-day-comic",
+        "label": "Comic",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 1,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Publication order",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe calendar: story order follows publication.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2026-07",
+          "end_date": null,
+          "year": 2026,
+          "note": "Issues One-shot. Source: The Last Ronin: Training Day | One-shot | July 15, 2026 | Set between issues 3 and 4 of the original series, it follows Michaelangelo's efforts to train Casey Marie over a 24-hour period. Set between issues 3 and 4 of the original series (relative, no year)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(IDW_Publishing)#Roninverse"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "constituents": [],
+    "credits": []
   }
 ]

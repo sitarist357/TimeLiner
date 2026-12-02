@@ -1029,6 +1029,14 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - Kingsman: The Secret Service (its list could not be read).
   - Titles with no Wikipedia article or no infobox value.
 
+## Comics for comics-origin universes (2026-12-02, R-90)
+- Script `scripts/migrations/2026-12-02-comics-batches.ts` reads `data/sources/research/comics-batch-*.json`. Batch A: Hellboy, The Boys, Invincible, The Walking Dead, TMNT, all from Wikipedia (spot check 14 of 14).
+- Hellboy: 32 titles, 195 volumes from the chronological list in Wikipedia's List of Hellboy comics, in a new Hellboy comics continuity (the films and animated films stay separate). Only 19 volumes have a sourced setting year (B.P.R.D. 1946–1948, Hellboy and the B.P.R.D. 1952–1957, from their titles); since most have none, the continuity has no calendar and those years show as "Set in 1952" labels, with story order following publication. Left out: Junior, Animated, Weird Tales, crossovers, anthology shorts.
+- The Boys: the single series entry is split into its nine arcs (the first keeps the old id, so done marks stay); Herogasm, Highland Laddie, Butcher Baker and Dear Becky added.
+- Invincible: Guarding the Globe, Battle Beast, The Astounding Wolf-Man, Tech Jacket, The Pact added. Invincible Universe, Atom Eve and others have no month in Wikipedia and are not in.
+- The Walking Dead: the comic stays one entry (its continuity has a calendar and the trades have no in-universe years); 7 specials and the Clementine books are added under No confirmed placement.
+- TMNT: Mirage split into volumes 1–4 (vol. 3, the Image run Wikipedia calls non-canon, stays with a note); new continuities Archie TMNT Adventures, IDW (2011–) and the Roninverse (The Last Ronin); Saturday Morning Adventures in the 1987 continuity (Wikipedia: a continuation of the cartoon).
+
 ## DC comics gaps (2026-12-02, R-89)
 - Research `data/sources/research/comics-dc-gaps.json` (93 titles, 153 volumes), applied by `2026-12-01-comics.ts`. Series dates are cover dates from the Grand Comics Database (comics.org) series pages ("Publication Dates … Number of Issues Published" quoted); events and the Sandman Universe table are from Wikipedia (the Sandman Universe dates are release, not cover, dates). Where Wikipedia and the GCD disagree (Locke & Key: Hell & Gone, DCeased: Unkillables, War Games, New Krypton) the note says which was used.
 - Filled: Justice League of America (5 series), Justice League (2011, 2016, 2018), Justice League Unlimited (2025), Justice League International (1987 run and the International series), Green Arrow, Doom Patrol, Legion of Super-Heroes, Superboy, Booster Gold, Batwoman, Batman and Robin, Batman Beyond (main line), plus dates for Superman vols. 2–3 and Aquaman vol. 5 (later research files can patch volumes of an earlier title). 20 events (three year-only from Wikipedia's crossover table; Trial of the Amazons year-only because its infobox contradicts itself).

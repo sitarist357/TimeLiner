@@ -123,5 +123,35 @@
       "https://en.wikipedia.org/w/index.php?title=Hellboy%3A_Blood_and_Iron&oldid=1361589323"
     ],
     "notes": ""
+  },
+  {
+    "id": "hellboy-comics",
+    "universe": "hellboy",
+    "name": "Hellboy comics (Mignolaverse / Hellboy Universe)",
+    "short_name": "Hellboy comics",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia separates \"Hellboy Universe\" stories from \"Non-Hellboy Universe\" ones; the del Toro films, 2019 reboot, Crooked Man and the animated films are already separate continuities, so the comics are their own.",
+    "source_urls": [],
+    "notes": ""
   }
 ]

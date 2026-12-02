@@ -282,5 +282,95 @@
       "https://en.wikipedia.org/w/index.php?title=Tales_of_the_Teenage_Mutant_Ninja_Turtles_%28TV_series%29&oldid=1387255117"
     ],
     "notes": ""
+  },
+  {
+    "id": "tmnt-archie",
+    "universe": "tmnt",
+    "name": "Archie TMNT Adventures (1988-1995)",
+    "short_name": "Archie TMNT Adventures",
+    "order": 10,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Archie comic for a younger audience, separate from Mirage; the dataset keeps each TMNT version as its own continuity.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tmnt-idw",
+    "universe": "tmnt",
+    "name": "IDW TMNT comics (2011-)",
+    "short_name": "IDW TMNT comics",
+    "order": 11,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "IDW ongoing series and its spin-offs, a reboot separate from Mirage.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tmnt-roninverse",
+    "universe": "tmnt",
+    "name": "Roninverse (The Last Ronin, 2020-)",
+    "short_name": "Roninverse",
+    "order": 12,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"A separate continuity focusing on a cyberpunk dystopia several years in the future\".",
+    "source_urls": [],
+    "notes": ""
   }
 ]
