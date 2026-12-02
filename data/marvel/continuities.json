@@ -1462,7 +1462,7 @@
     "kind": "shared",
     "calendar": {
       "kind": "ordered-only",
-      "note": "The Marvel 2099 line is set in the future year 2099 (Wikipedia: first planned as \"Marvel 2093\", one hundred years after the titles launched, then published as Marvel 2099). No finer in-universe dates are given, so entries follow publication order."
+      "note": "The original Marvel 2099 line (1992–1998, Earth-928; its 2019 relaunch is a separate reality) is set in the future year 2099 (Wikipedia: first planned as \"Marvel 2093\", one hundred years after the titles launched, then published as Marvel 2099). No finer in-universe dates are given, so entries follow publication order."
     },
     "branches": [
       {
@@ -1760,6 +1760,230 @@
     "description": "Marvel's all-ages line; its titles are outside the main Marvel Universe.",
     "source_urls": [
       "https://en.wikipedia.org/wiki/Marvel_Adventures"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "guardians-earth-691",
+    "universe": "marvel",
+    "name": "Guardians of the Galaxy (Earth-691, 31st century)",
+    "short_name": "Guardians 3000",
+    "order": 32,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Set in the 31st century of Earth-691 (Marvel Database); no finer in-universe dates, so entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original 31st-century Guardians of the Galaxy (Vance Astro, Yondu, Charlie-27) of Earth-691, not Earth-616.",
+    "source_urls": [
+      "https://marvel.fandom.com/wiki/Earth-691"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "marvel-2099-earth-2099",
+    "universe": "marvel",
+    "name": "Marvel 2099 (Earth-2099, 2019–)",
+    "short_name": "2099 (2019–)",
+    "order": 33,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Set in a future 2099 that replaced the original 2099 world (Marvel Database, Earth-2099). No finer in-universe dates; publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2019 relaunch of the 2099 line: a new future reality (Earth-2099) that overwrote the original Earth-928 one.",
+    "source_urls": [
+      "https://marvel.fandom.com/wiki/Earth-2099"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "spider-gwen-earth-65",
+    "universe": "marvel",
+    "name": "Spider-Gwen (Earth-65)",
+    "short_name": "Spider-Gwen",
+    "order": 34,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Gwen Stacy's world, Earth-65. Later volumes move her to Earth-616 (not checked volume by volume).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Spider-Gwen"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "marvel-zombies-earth-2149",
+    "universe": "marvel",
+    "name": "Marvel Zombies (Earth-2149)",
+    "short_name": "Marvel Zombies",
+    "order": 35,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar. Entries follow publication order, except where a source places a prequel before the original series."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Marvel Zombies reality and its direct sequels and prequels. Some later volumes (2015 Secret Wars tie-in, Resurrection, Black White & Blood, Dawn of Decay, 2025) are not checked against Earth-2149.",
+    "source_urls": [
+      "https://marvel.fandom.com/wiki/Earth-2149"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "age-of-apocalypse-earth-295",
+    "universe": "marvel",
+    "name": "Age of Apocalypse (Earth-295)",
+    "short_name": "Age of Apocalypse",
+    "order": 36,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Age of Apocalypse reality, Earth-295.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Age_of_Apocalypse"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "old-man-logan",
+    "universe": "marvel",
+    "name": "Old Man Logan (alternate future, Earth-807128)",
+    "short_name": "Old Man Logan",
+    "order": 37,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "A possible future of the Marvel Universe; no in-universe years are given, so entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The future of Old Man Logan, introduced in Wolverine vol. 3 #66 (2008). His later series set after he reaches Earth-616 are in the Earth-616 line.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Old_Man_Logan"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "squadron-supreme-earth-712",
+    "universe": "marvel",
+    "name": "Squadron Supreme (Earth-712)",
+    "short_name": "Squadron Supreme",
+    "order": 38,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Squadron Supreme on their own world (Earth-712), not Earth-616.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Squadron_Supreme"
     ],
     "notes": ""
   }

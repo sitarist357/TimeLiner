@@ -1,0 +1,898 @@
+{
+ "_meta": {
+  "publisher": "dc",
+  "part": "missing",
+  "fetched": "2026-12-02",
+  "notes": "Sources: English Wikipedia wikitext via the MediaWiki API (cached in scratchpad folder 'mis'); infobox / lead / table text quoted in date_quote. The Grand Comics Database (comics.org) blocks automated requests and was not used, so Wikipedia's dates are not necessarily cover dates (flagged per title where they conflict). Where only a season or a bimonthly range is given the first month (or the year for seasons) is written; this matches the precedent in comics-dc-flagship.json. Era for dc-comics-main volumes follows the same start-date table as comics-dc-gaps.json (Golden Age <1956, Silver Age 1956-1969, Bronze Age 1970-1985, Post-Crisis 1986 to Aug 2011, New 52 Sept 2011 to May 2016, Rebirth, Infinite Frontier from March 2021, Dawn of DC from Jan 2023, All In from Oct 2024); other continuities have no era. data/dc/titles.json was checked first: none of these ids existed (existing similar: the-dreaming-comic, books-of-magic-2018-comic and lucifer-sandman-universe-comic are the 2018 Sandman Universe series, so the 1990s/2000s originals are new titles; batman-hush, batman-year-one-animated, batman-death-in-the-family, batman-under-the-red-hood and lucifer are animated or TV).",
+  "new_continuities": [
+   {
+    "id": "milestone-dakotaverse",
+    "name": "Milestone (Dakotaverse), 1993-1997 and Milestone Returns",
+    "reason": "Wikipedia (Icon): Milestone titles 'took place in a different continuity' from the DCU. Whether the 2020 Milestone Returns / Earth-M relaunch continues the 1993 reality is not stated, so they are placed together provisionally (user decision)."
+   }
+  ],
+  "skipped": [
+   "Existing continuities reused: dc-comics-main, absolute-universe, vertigo, dc-animated-universe-comics. New: milestone-dakotaverse.",
+   "Confirmed to exist: Absolute Evil (one-shot, October 1, 2025). Milestone 2021: no Wikipedia article found; Milestone Returns (Sep 2020 - Feb 2025) written instead.",
+   "Court of Owls: the arc's end month is not stated on Wikipedia (only Batman vol. 2 #1-7 and the vol. 2 start of September 2011): end null.",
+   "Mister Miracle (1971): end date not found; Static, Icon and Hardware (1993): end dates, issue counts and last issues not found: all null. Only Blood Syndicate has an issue count (35) and end year (1996).",
+   "Fourth World: Jimmy Olsen (Superman's Pal) and New Gods vols. 2-5, Mister Miracle later volumes not written. Forever People later volumes not written.",
+   "All-Star Comics revival issue range (#58-74) and the Showcase #104 end are inferred from counts or not quoted: written as counts only or noted.",
+   "Under the Red Hood is the Batman #635-650 arc (Wikipedia title Batman: Under the Hood), not the animated film.",
+   "DCAU comics: Batman Adventures: The Lost Years (1998, 5 issues), DC Classics: The Batman Adventures (2020) and Batman: The Adventures Continue (2020) not written (not requested).",
+   "The Batman Adventures / Batman and Robin Adventures / Gotham Adventures / Justice League Adventures: month-level dates not found; years from section headings or the Wikipedia lead text.",
+   "Books of Magic: month-level dates not found (infobox gives years only). Lucifer: Nirvana one-shot not dated.",
+   "Static (New 52, 2011, 8 issues) mentioned in Milestone Media article: not written (different continuity)."
+  ],
+  "counts_by_continuity": {
+   "dc-comics-main": {
+    "titles": 13,
+    "volumes": 16
+   },
+   "absolute-universe": {
+    "titles": 1,
+    "volumes": 1
+   },
+   "vertigo": {
+    "titles": 3,
+    "volumes": 4
+   },
+   "dc-animated-universe-comics": {
+    "titles": 5,
+    "volumes": 6
+   },
+   "milestone-dakotaverse": {
+    "titles": 5,
+    "volumes": 5
+   }
+  }
+ },
+ "imprints": [
+  {
+   "id": "milestone",
+   "name": "Milestone Media",
+   "parent": "dc-comics",
+   "from": 1993,
+   "to": 1997,
+   "source_url": "https://en.wikipedia.org/wiki/Milestone_Media",
+   "quote": "Milestone Media Company LLC is the media company which created the Milestone Comics line, which were published and distributed by DC Comics. | The company was founded in 1993 | Milestone shut down its comic book division in 1997"
+  }
+ ],
+ "titles": [
+  {
+   "id": "all-star-comics-comic",
+   "title": "All-Star Comics",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "All-Star Comics",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Golden Age JSA anthology (1940) and 1970s revival. The 2000s All-Star titles are not covered here.",
+   "volumes": [
+    {
+     "key": "original-1940",
+     "label": "Original run (1940–1951)",
+     "issues": null,
+     "issue_count": 57,
+     "start": "1940",
+     "end": "1951-02",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = (Original run) Summer 1940 - February-March 1951 | issues = (Original run) 57 ... the JSA lasted through March 1951 with issue #57",
+     "source_url": "https://en.wikipedia.org/wiki/All-Star_Comics",
+     "note": "Summer start written as the year (seasonal date). Bimonthly cover 'February-March 1951' -> first month. Renamed All-Star Western in 1951 (article). Issue range not quoted; count 57 from the infobox."
+    },
+    {
+     "key": "revival-1976",
+     "label": "Revival (1976–1978)",
+     "issues": null,
+     "issue_count": 17,
+     "start": "1976-01",
+     "end": "1978-09",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| date = ... (Revival) January-February 1976 - September-October 1978 | issues = ... (Revival) 17",
+     "source_url": "https://en.wikipedia.org/wiki/All-Star_Comics",
+     "note": "Bimonthly 'January-February' / 'September-October' written as first months. Issue range (#58-74) not quoted in the text read."
+    }
+   ]
+  },
+  {
+   "id": "flash-comics-comic",
+   "title": "Flash Comics",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Flash Comics",
+   "imprint": null,
+   "characters": [
+    "The Flash",
+    "Hawkman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Golden Age anthology. The Flash (Jay Garrick) debuted here.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Original run (1940–1949)",
+     "issues": "#1–104",
+     "issue_count": 104,
+     "start": "1940-01",
+     "end": "1949-02",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "| date = January 1940 - February 1949 | issues = 104 | schedule = Monthly: #1-64, #70-104 Bimonthly: #65-69",
+     "source_url": "https://en.wikipedia.org/wiki/Flash_Comics",
+     "note": "Issue range assumed contiguous #1-104 (schedule lists #1-64, #65-69, #70-104); not separately quoted as a range."
+    }
+   ]
+  },
+  {
+   "id": "showcase-comic",
+   "title": "Showcase",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Showcase (comics)",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Anthology used to try out new characters (Silver Age Flash, Green Lantern, etc.). Individual character tryouts are not separate titles.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Original run (1956–1970)",
+     "issues": "#1–93",
+     "issue_count": 93,
+     "start": "1956-03",
+     "end": "1970-09",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "The series ran from March-April 1956 to September 1970, suspending publication with issue #93, and then was revived for eleven issues from August 1977 to September 1978. | date = March 1956 - September 1970 | issues = 104",
+     "source_url": "https://en.wikipedia.org/wiki/Showcase_(comics)",
+     "note": "Bimonthly 'March-April 1956' -> March. Issue #93 end quoted; #1 start implied."
+    },
+    {
+     "key": "revival-1977",
+     "label": "Revival (1977–1978)",
+     "issues": "#94–104",
+     "issue_count": 11,
+     "start": "1977-08",
+     "end": "1978-09",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "The series ran from March-April 1956 to September 1970, suspending publication with issue #93, and then was revived for eleven issues from August 1977 to September 1978. The revived Showcase, using the original numbering, began with issue #94",
+     "source_url": "https://en.wikipedia.org/wiki/Showcase_(comics)",
+     "note": "#104 inferred from 93 + 11 issues (infobox total 104)."
+    }
+   ]
+  },
+  {
+   "id": "new-gods-1971-comic",
+   "title": "New Gods (Fourth World)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "New Gods",
+   "imprint": null,
+   "characters": [
+    "New Gods",
+    "Orion",
+    "Darkseid"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Jack Kirby's Fourth World: New Gods, Forever People and Mister Miracle launched in 1971 (Jimmy Olsen not covered). Vols. 2-5 not written (dates not read).",
+   "volumes": [
+    {
+     "key": "vol-1-1971",
+     "label": "Vol. 1 (1971–1972)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1971-02",
+     "end": "1972-10",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "The New Gods first appeared in New Gods #1 (February-March 1971) | 1stishhead = Vol. 1 | 1stishyr = 1971 | 1stishmo = February | endishyr = 1972 | endishmo = October/November",
+     "source_url": "https://en.wikipedia.org/wiki/New_Gods",
+     "note": "Bimonthly; 'October/November' end written as October. Part of Jack Kirby's Fourth World. Infobox total for vol. 1 is 19 issues (both runs); the split between the two runs is not quoted."
+    },
+    {
+     "key": "vol-1-1977",
+     "label": "Vol. 1 continued (1977–1978)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1977-07",
+     "end": "1978-07",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "| 1stishhead1 = Vol. 1 continued | 1stishyr1 = 1977 | 1stishmo1 = July | endishyr1 = 1978 | endishmo1 = July/August",
+     "source_url": "https://en.wikipedia.org/wiki/New_Gods",
+     "note": "'July/August' end written as July. Revival of the same numbering."
+    }
+   ]
+  },
+  {
+   "id": "mister-miracle-1971-comic",
+   "title": "Mister Miracle (Fourth World)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Mister Miracle",
+   "imprint": null,
+   "characters": [
+    "Mister Miracle",
+    "Scott Free"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Jack Kirby's Fourth World. Later volumes (1989, 1996, 2017) are not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1971–?)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "1971-03",
+     "end": null,
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "Another Fourth World title Mister Miracle was launched the following month (March-April 1971). | debut = Mister Miracle #1 (April 1971) | lasting 18 issues ... Scott and Barda married in issue #18, the last issue of the original run.",
+     "source_url": "https://en.wikipedia.org/wiki/Mister_Miracle",
+     "note": "Wikipedia gives both 'March-April 1971' (launch text) and 'April 1971' (character debut box): sources disagree; first month of the bimonthly range written. End date not found in the text read: left null."
+    }
+   ]
+  },
+  {
+   "id": "forever-people-1971-comic",
+   "title": "The Forever People (Fourth World)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Forever People",
+   "imprint": null,
+   "characters": [
+    "Forever People"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Jack Kirby's Fourth World.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1971–1972)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "1971-02",
+     "end": "1972-08",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "They first appeared in Forever People #1 (cover-dated February-March 1971) ... Their own title, The Forever People, debuted in 1971 and lasted 11 issues. ... The Forever People #11 date = August-September 1972",
+     "source_url": "https://en.wikipedia.org/wiki/Forever_People",
+     "note": "Bimonthly ranges written as first months."
+    }
+   ]
+  },
+  {
+   "id": "the-man-of-steel-1986-comic",
+   "title": "The Man of Steel (1986)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Man of Steel (comic book)",
+   "imprint": null,
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "John Byrne's post-Crisis reboot of Superman's origin.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1986)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1986-07",
+     "end": "1986-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = The Man of Steel | schedule = Twice monthly | limited = y | publisher = DC Comics | date = July-September 1986 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/The_Man_of_Steel_(comic_book)",
+     "note": "Wikipedia gives these months without saying cover or on-sale date; the Grand Comics Database (cover dates) is blocked to automated requests, so cover dates were not verified. (Infobox months may be on-sale months; cover dates of a six-issue biweekly run would normally run later.)"
+    }
+   ]
+  },
+  {
+   "id": "batman-year-one-comic",
+   "title": "Batman: Year One",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Year One",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "James Gordon"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Story arc; the animated film is a separate title (batman-year-one-animated).",
+   "volumes": [
+    {
+     "key": "batman-404-407",
+     "label": "Batman #404–407 (1987)",
+     "issues": "#404–407",
+     "issue_count": 4,
+     "start": "1987-02",
+     "end": "1987-05",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "\"Year One\" was originally published by DC Comics in Batman #404-407 in 1987. | startmo = February | startyr = 1987 | endmo = May | endyr = 1987",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Year_One",
+     "note": "Story arc inside Batman vol. 1 (existing title batman-comic). Wikipedia gives these months without saying cover or on-sale date; the Grand Comics Database (cover dates) is blocked to automated requests, so cover dates were not verified."
+    }
+   ]
+  },
+  {
+   "id": "batman-a-death-in-the-family-comic",
+   "title": "Batman: A Death in the Family",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: A Death in the Family",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin",
+    "Joker"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Story arc; the animated adaptation is a separate title (batman-death-in-the-family).",
+   "volumes": [
+    {
+     "key": "batman-426-429",
+     "label": "Batman #426–429 (1988)",
+     "issues": "#426–429",
+     "issue_count": 4,
+     "start": "1988-08",
+     "end": "1988-11",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "Serialized in Batman #426-429 from August to November 1988 | startmo = August | startyr = 1988 | endmo = November | endyr = 1988",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_A_Death_in_the_Family",
+     "note": "Story arc inside Batman vol. 1. Wikipedia gives these months without saying cover or on-sale date; the Grand Comics Database (cover dates) is blocked to automated requests, so cover dates were not verified."
+    }
+   ]
+  },
+  {
+   "id": "batman-hush-comic",
+   "title": "Batman: Hush",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Hush",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Hush"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Story arc; the animated film is a separate title (batman-hush).",
+   "volumes": [
+    {
+     "key": "batman-608-619",
+     "label": "Batman #608–619 (2002–2003)",
+     "issues": "#608–619",
+     "issue_count": 12,
+     "start": "2002-10",
+     "end": "2003-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "running from issue #608-619 in October 2002 until September 2003 | startmo = October | startyr = 2002 | endmo = September | endyr = 2003",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Hush",
+     "note": "Story arc inside Batman vol. 1. The infobox caption gives Batman #608 as December 2002 (cover date), so the quoted October 2002-September 2003 appear to be on-sale months, not cover dates."
+    }
+   ]
+  },
+  {
+   "id": "batman-under-the-hood-comic",
+   "title": "Batman: Under the Hood (Under the Red Hood)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: Under the Hood",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Jason Todd",
+    "Red Hood"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Story arc; the animated film Batman: Under the Red Hood is a separate title in dc-animated-standalone.",
+   "volumes": [
+    {
+     "key": "batman-635-650",
+     "label": "Batman #635–650 (2005–2006)",
+     "issues": "#635–641, 645–650, Annual #25",
+     "issue_count": 14,
+     "start": "2005-02",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = Under the Hood | startmo = February | startyr = 2005 | endmo = April | endyr = 2006 | titles = Batman #635-641, 645-650, Annual #25",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_Under_the_Hood",
+     "note": "Story arc inside Batman vol. 1 (also known as 'Batman: Under the Red Hood'); issues 642-644 are not part of the arc. Count = 7 + 6 + Annual. Wikipedia gives these months without saying cover or on-sale date; the Grand Comics Database (cover dates) is blocked to automated requests, so cover dates were not verified."
+    }
+   ]
+  },
+  {
+   "id": "batman-court-of-owls-comic",
+   "title": "Batman: The Court of Owls",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman (comic book)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Court of Owls"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "First story arc of Batman vol. 2 ('The Court of Owls', Scott Snyder and Greg Capullo).",
+   "volumes": [
+    {
+     "key": "batman-v2-1-7",
+     "label": "Batman vol. 2 #1–7 (2011–2012)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "2011-09",
+     "end": null,
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "Batman Vol. 1: The Court of Owls | Batman (vol. 2) #1-7 | (vol. 2): September 2011 - May 2016",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_(comic_book)",
+     "note": "Start is the first month of Batman vol. 2 (infobox, 'vol. 2 September 2011 - May 2016'); the arc's end month is not stated in the Wikipedia text read, so end is null. Story arc inside Batman vol. 2 (existing event batman-night-of-the-owls-event is the follow-up crossover)."
+    }
+   ]
+  },
+  {
+   "id": "the-new-52-futures-end-comic",
+   "title": "The New 52: Futures End",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "The New 52: Futures End",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Set five years in the future of the New 52 continuity.",
+   "volumes": [
+    {
+     "key": "weekly-2014",
+     "label": "Weekly series (2014–2015)",
+     "issues": "#0, #1–48",
+     "issue_count": 49,
+     "start": "2014-05",
+     "end": "2015-04",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "| schedule = Weekly | limited = Y | startmo = May | startyr = 2014 | endmo = April | endyr = 2015 | issues = 48, plus a 0 issue",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_52:_Futures_End",
+     "note": "Count = 48 issues plus a #0 issue (infobox). Weekly limited series. Count and 'start May 2014' are as in the infobox."
+    }
+   ]
+  },
+  {
+   "id": "absolute-evil-comic",
+   "title": "Absolute Evil",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Universe",
+   "imprint": null,
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Confirmed to exist on Wikipedia.",
+   "volumes": [
+    {
+     "key": "one-shot",
+     "label": "One-shot (2025)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2025-10",
+     "end": "2025-10",
+     "status": "released",
+     "date_quote": "One-shots table: Absolute Evil | Al Ewing | Giuseppe Camuncoli, Stefano Nesi | Romulo Fajardo Jr. | October 1, 2025",
+     "source_url": "https://en.wikipedia.org/wiki/Absolute_Universe",
+     "note": "Publication date (October 1, 2025), not a cover date. Confirmed in the Absolute Universe article's One-shots table; the article also shows an 'Absolute Evil #1' image caption and an Absolute Green Arrow collection that includes Absolute Evil #1."
+    }
+   ]
+  },
+  {
+   "id": "the-books-of-magic-comic",
+   "title": "The Books of Magic (1990 and 1994)",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Books of Magic",
+   "imprint": null,
+   "characters": [
+    "Tim Hunter"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "The 2018 series is already the existing title books-of-magic-2018-comic (The Sandman Universe, different relaunch).",
+   "volumes": [
+    {
+     "key": "vol-1-miniseries",
+     "label": "Vol. 1 miniseries (1990–1991)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1990",
+     "end": "1991",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) 1990-1991 (vol. 2) 1994-2000 | issues = (vol. 1) 4 (vol. 2) 75 ... The first issue came out in 1990.",
+     "source_url": "https://en.wikipedia.org/wiki/The_Books_of_Magic",
+     "note": "Years only; month-level dates not found in the text read. Published by DC Comics."
+    },
+    {
+     "key": "vol-2-ongoing",
+     "label": "Vol. 2 ongoing (1994–2000)",
+     "issues": "#1–75",
+     "issue_count": 75,
+     "start": "1994",
+     "end": "2000",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) 1990-1991 (vol. 2) 1994-2000 | issues = (vol. 1) 4 (vol. 2) 75 | publisher = DC Comics (Vertigo for volume 2 and the collected editions)",
+     "source_url": "https://en.wikipedia.org/wiki/The_Books_of_Magic",
+     "note": "Years only. Issue range assumed #1-75 from the issue count."
+    }
+   ]
+  },
+  {
+   "id": "lucifer-2000-comic",
+   "title": "Lucifer (2000)",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "Lucifer (DC Comics)",
+   "imprint": null,
+   "characters": [
+    "Lucifer Morningstar"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Mike Carey spin-off of The Sandman.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2000–2006)",
+     "issues": "#1–75",
+     "issue_count": 75,
+     "start": "2000-06",
+     "end": "2006-08",
+     "status": "released",
+     "date_quote": "Lucifer was the main character in an eponymous series that ran for 75 issues (plus the Lucifer: Nirvana one-shot issue) from June 2000 to August 2006, the entire run of which was written by Mike Carey.",
+     "source_url": "https://en.wikipedia.org/wiki/Lucifer_(DC_Comics)",
+     "note": "Plus Lucifer: Nirvana one-shot (date not quoted). Distinct from the 2018 Sandman Universe series (existing lucifer-sandman-universe-comic) and the TV show."
+    }
+   ]
+  },
+  {
+   "id": "the-dreaming-1996-comic",
+   "title": "The Dreaming (1996)",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Dreaming (comics)",
+   "imprint": null,
+   "characters": [
+    "Dream"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Original Vertigo series; the 2018 revival is the existing title the-dreaming-comic.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Original run (1996–2001)",
+     "issues": "#1–60",
+     "issue_count": 60,
+     "start": "1996-06",
+     "end": "2001-05",
+     "status": "released",
+     "date_quote": "The Dreaming was a monthly comic series that ran for 60 issues (June 1996 to May 2001) | date=June 1996 - May 2001 | issues=60",
+     "source_url": "https://en.wikipedia.org/wiki/The_Dreaming_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "the-batman-adventures-comic",
+   "title": "The Batman Adventures",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "The Batman Adventures",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Tie-in to Batman: The Animated Series; existing DC animated TV titles live in the dcau universe continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1992–1995)",
+     "issues": "#1–36",
+     "issue_count": 36,
+     "start": "1992",
+     "end": "1995",
+     "status": "released",
+     "date_quote": "The Batman Adventures (vol. 1, 1992-1995) ... the first series ran for 36 issues, 2 annuals, and 3 specials",
+     "source_url": "https://en.wikipedia.org/wiki/The_Batman_Adventures",
+     "note": "Years from the section heading; Batman: The Animated Series tie-in. Month-level dates not found in Wikipedia."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2003–2004)",
+     "issues": "#1–17",
+     "issue_count": 17,
+     "start": "2003",
+     "end": "2004",
+     "status": "released",
+     "date_quote": "Batman Adventures (vol. 2, 2003-2004) ... It ran for 17 issues before being canceled ... The first issue was made available through regular purchases and Free Comic Book Day (May 3, 2003).",
+     "source_url": "https://en.wikipedia.org/wiki/The_Batman_Adventures",
+     "note": "Years from the section heading; first issue was available on Free Comic Book Day (May 3, 2003).  The article says it launched shortly after Batman: Gotham Adventures was cancelled."
+    }
+   ]
+  },
+  {
+   "id": "the-batman-and-robin-adventures-comic",
+   "title": "The Batman and Robin Adventures",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "The Batman Adventures",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Relaunch after the animated series was rebranded The Adventures of Batman and Robin. The user listed this as 'Batman & Robin Adventures'.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (1995–1997)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "1995",
+     "end": "1997",
+     "status": "released",
+     "date_quote": "The Batman and Robin Adventures (1995-1997) ... It ran for 25 issues and 2 annuals, as well as 2 specials",
+     "source_url": "https://en.wikipedia.org/wiki/The_Batman_Adventures",
+     "note": "Years from the section heading."
+    }
+   ]
+  },
+  {
+   "id": "batman-gotham-adventures-comic",
+   "title": "Batman: Gotham Adventures",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "The Batman Adventures",
+   "imprint": null,
+   "characters": [
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Based on The New Batman Adventures.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (1998–2003)",
+     "issues": "#1–60",
+     "issue_count": 60,
+     "start": "1998",
+     "end": "2003",
+     "status": "released",
+     "date_quote": "Batman: Gotham Adventures (1998-2003) ... ran for 60 issues. This was the longest-running series in the Batman Adventures line.",
+     "source_url": "https://en.wikipedia.org/wiki/The_Batman_Adventures",
+     "note": "Years from the section heading. Not requested but part of the same line."
+    }
+   ]
+  },
+  {
+   "id": "superman-adventures-comic",
+   "title": "Superman Adventures",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "Superman Adventures",
+   "imprint": null,
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Set in the continuity and style of Superman: The Animated Series (article).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (1996–2002)",
+     "issues": "#1–66",
+     "issue_count": 66,
+     "start": "1996-11",
+     "end": "2002-04",
+     "status": "released",
+     "date_quote": "| schedule = Monthly | ongoing = y | publisher = DC Comics | date = 1996-2002 | startmo = November | startyr = 1996 | endmo = April | endyr = 2002 | issues = 66",
+     "source_url": "https://en.wikipedia.org/wiki/Superman_Adventures"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-adventures-comic",
+   "title": "Justice League Adventures",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "Justice League Adventures",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Set in the DC Animated Universe continuity of Justice League and Justice League Unlimited.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2002–2004)",
+     "issues": "#1–34",
+     "issue_count": 34,
+     "start": "2002",
+     "end": "2004",
+     "status": "released",
+     "date_quote": "Justice League Adventures ran for 34 issues from 2002 to 2004 before being restarted under the title Justice League Unlimited",
+     "source_url": "https://en.wikipedia.org/wiki/Justice_League_Adventures",
+     "note": "Years only. Continued by Justice League Unlimited (existing title justice-league-unlimited-dcau-comic)."
+    }
+   ]
+  },
+  {
+   "id": "static-milestone-comic",
+   "title": "Static (Milestone, 1993)",
+   "type": "comic",
+   "continuity": "milestone-dakotaverse",
+   "enwiki": "Static (comics)",
+   "imprint": "milestone",
+   "characters": [
+    "Static"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Milestone Comics (published and distributed by DC).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1993–?)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993-06",
+     "end": null,
+     "status": "released",
+     "date_quote": "The character first appeared in a 3-page preview in Icon #1 (May 1993) with his first full appearance in Static #1 (June 1993)",
+     "source_url": "https://en.wikipedia.org/wiki/Static_(comics)",
+     "note": "The same article's image caption says Static #1 (May 1993): sources disagree; the text value (June 1993) is written. End date, last issue and issue count not found in Wikipedia: left null. The New 52 Static Shock (2011, 8 issues) is not part of this continuity and is not written."
+    }
+   ]
+  },
+  {
+   "id": "icon-milestone-comic",
+   "title": "Icon (Milestone, 1993)",
+   "type": "comic",
+   "continuity": "milestone-dakotaverse",
+   "enwiki": "Icon (character)",
+   "imprint": "milestone",
+   "characters": [
+    "Icon",
+    "Rocket"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Milestone Comics. Although published and distributed by DC Comics, the Milestone titles took place in a different continuity (Icon article).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1993–?)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993-05",
+     "end": null,
+     "status": "released",
+     "date_quote": "An original character from Milestone Comics ... first appeared in Icon #1 (May 1993). | debut = Icon #1 (May 1993)",
+     "source_url": "https://en.wikipedia.org/wiki/Icon_(character)",
+     "note": "End date, last issue and issue count not found in Wikipedia: left null."
+    }
+   ]
+  },
+  {
+   "id": "hardware-milestone-comic",
+   "title": "Hardware (Milestone, 1993)",
+   "type": "comic",
+   "continuity": "milestone-dakotaverse",
+   "enwiki": "Hardware (comics)",
+   "imprint": "milestone",
+   "characters": [
+    "Hardware"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Milestone Comics.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1993–?)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1993-04",
+     "end": null,
+     "status": "released",
+     "date_quote": "first appeared in Hardware #1 (April 1993), and was created by Dwayne McDuffie and Denys Cowan.",
+     "source_url": "https://en.wikipedia.org/wiki/Hardware_(comics)",
+     "note": "End date, last issue and issue count not found in Wikipedia: left null."
+    }
+   ]
+  },
+  {
+   "id": "blood-syndicate-milestone-comic",
+   "title": "Blood Syndicate (Milestone, 1993)",
+   "type": "comic",
+   "continuity": "milestone-dakotaverse",
+   "enwiki": "Blood Syndicate",
+   "imprint": "milestone",
+   "characters": [
+    "Blood Syndicate"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Milestone Comics.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1993–1996)",
+     "issues": "#1–35",
+     "issue_count": 35,
+     "start": "1993-04",
+     "end": "1996",
+     "status": "released",
+     "date_quote": "35 issues of the group's eponymous comic book ... were published between 1993 and 1996. | The team first appeared in Blood Syndicate #1 (April 1993)",
+     "source_url": "https://en.wikipedia.org/wiki/Blood_Syndicate",
+     "note": "Start month from the first-appearance line (April 1993); end year only."
+    }
+   ]
+  },
+  {
+   "id": "milestone-returns-comic",
+   "title": "Milestone Returns (Earth-M)",
+   "type": "comic",
+   "continuity": "milestone-dakotaverse",
+   "enwiki": "Milestone Returns",
+   "imprint": "milestone",
+   "characters": [],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Relaunch of the Milestone line.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Relaunch (2020–2025)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-09",
+     "end": "2025-02",
+     "status": "released",
+     "date_quote": "| startmo = September | startyr = 2020 | endyr = 2025 | endmo = February | main_char_team = Earth-M (Milestone Universe) ... a relaunch of American comic books published by DC Comics that began in September 2020.",
+     "source_url": "https://en.wikipedia.org/wiki/Milestone_Returns",
+     "note": "Infobox; the line begins with Milestone Returns #0 (September 2020 per the Milestone Media article). Whether the relaunch is the same continuity as the 1993-1997 books is not stated: placed in the same proposed continuity, flagged for user decision. 'Milestone 2021' has no Wikipedia article and was not found."
+    }
+   ]
+  }
+ ]
+}

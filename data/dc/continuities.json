@@ -3925,14 +3925,59 @@
     "branches": [
       {
         "id": "main",
-        "label": "Main",
+        "label": "Main line",
         "marker": "dot",
-        "description": "",
+        "description": "One universe from Crisis on Infinite Earths on; before it, long-running series that span the Earths.",
         "placeable": true,
         "parent": null,
         "diverges_at": null,
         "merges_into": null,
         "is_main": true
+      },
+      {
+        "id": "earth-two",
+        "label": "Earth-Two",
+        "marker": "hollow-dot",
+        "description": "The Golden Age heroes (Justice Society, Alan Scott, Jay Garrick), retroactively placed on Earth-Two, parallel to Earth-One until Crisis.",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": {
+          "branch": "main",
+          "at": null,
+          "note": "Merged into one universe at Crisis on Infinite Earths (1985–86)"
+        },
+        "is_main": false
+      },
+      {
+        "id": "earth-one",
+        "label": "Earth-One",
+        "marker": "diamond",
+        "description": "The Silver and Bronze Age heroes (Justice League, Barry Allen, Hal Jordan), parallel to Earth-Two until Crisis.",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": {
+          "branch": "main",
+          "at": null,
+          "note": "Merged into one universe at Crisis on Infinite Earths (1985–86)"
+        },
+        "is_main": false
+      },
+      {
+        "id": "earth-s",
+        "label": "Earth-S",
+        "marker": "square",
+        "description": "The Fawcett heroes (Shazam!), on their own Earth until Crisis.",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": {
+          "branch": "main",
+          "at": null,
+          "note": "Merged into one universe at Crisis on Infinite Earths (1985–86)"
+        },
+        "is_main": false
       }
     ],
     "grouping_schemes": [
@@ -3946,7 +3991,10 @@
       "https://dc.fandom.com/wiki/Prime_Earth",
       "https://dc.fandom.com/wiki/Infinite_Crisis",
       "https://dc.fandom.com/wiki/Justice_League_Vol_2_1",
-      "https://en.wikipedia.org/wiki/Floating_timeline"
+      "https://en.wikipedia.org/wiki/Floating_timeline",
+      "https://dc.fandom.com/wiki/Earth-Two",
+      "https://dc.fandom.com/wiki/Earth-One",
+      "https://dc.fandom.com/wiki/Earth-S"
     ],
     "notes": ""
   },
@@ -4396,6 +4444,135 @@
     "description": "Comics continuing the 1966 Batman TV series, with its crossovers.",
     "source_urls": [
       "https://en.wikipedia.org/wiki/Batman_'66"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dark-knight-earth-31",
+    "universe": "dc",
+    "name": "The Dark Knight (Earth-31, Frank Miller)",
+    "short_name": "Dark Knight",
+    "order": 113,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "A future Batman reality (Earth-31). No in-universe years; the books follow each other as sequels."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Dark Knight Returns and its sequels, one future reality (Earth-31 in the DC Database).",
+    "source_urls": [
+      "https://dc.fandom.com/wiki/Earth-31"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "joker-damned",
+    "universe": "dc",
+    "name": "Joker and Batman: Damned (Azzarello and Bermejo)",
+    "short_name": "Joker / Damned",
+    "order": 114,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Two connected books outside the main line; Damned \"begins shortly after the events of Joker\" (Wikipedia)."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Joker (2008) and Batman: Damned, which \"begins shortly after the events of Joker\" (Wikipedia), outside the main line.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Batman:_Damned"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "watchmen-comics",
+    "universe": "dc",
+    "name": "Watchmen (comics)",
+    "short_name": "Watchmen",
+    "order": 115,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Watchmen is its own world. The DC main line meets this world in The Button and Doomsday Clock, which stay in the main line."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Watchmen, its own world; the DC main line meets it in The Button and Doomsday Clock (linked, never merged).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Watchmen",
+      "https://en.wikipedia.org/wiki/Doomsday_Clock"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "milestone-dakotaverse",
+    "universe": "dc",
+    "name": "Milestone (Dakotaverse)",
+    "short_name": "Milestone",
+    "order": 116,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Milestone books, which took place in a different continuity from the DC Universe (Wikipedia); Milestone Returns (2020) is grouped with them, as no source says it is a separate reality.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Milestone_Media"
     ],
     "notes": ""
   }

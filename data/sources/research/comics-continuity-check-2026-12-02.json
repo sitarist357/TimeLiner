@@ -1,0 +1,535 @@
+{
+ "claims": [
+  {
+   "n": 1,
+   "verdict": "true",
+   "title_ids": [
+    "batman-the-killing-joke-event"
+   ],
+   "proposed_continuity": "dc-comics-main",
+   "quote": "When DC Comics relaunched its continuity in 2011, many of Batman's stories were erased from history or altered, but the events of The Killing Joke remained intact. ... it has been widely accepted and adopted into DC continuity",
+   "url": "https://en.wikipedia.org/wiki/Batman:_The_Killing_Joke",
+   "confidence": "stated",
+   "note": "Wikipedia. Moore intended one possible origin, but DC adopted it (Barbara Gordon paralysis is main-line canon). Currently sits in dc-comics-standalone."
+  },
+  {
+   "n": 2,
+   "verdict": "true",
+   "title_ids": [
+    "guardians-of-the-galaxy-comic-vol-1"
+   ],
+   "proposed_continuity": "new continuity: Earth-691 (31st-century Guardians of the Galaxy)",
+   "quote": "Marvel DB, Guardians of the Galaxy Vol 1 (1990): featured = Guardians of the Galaxy (Earth-691). Earth-691 page: Title = 'Home to Guardians of the Galaxy 31st Century'; 'Earth-691 does not appear to be affected by a Sliding Timescale.'",
+   "url": "https://marvel.fandom.com/wiki/Guardians_of_the_Galaxy_Vol_1",
+   "url2": "https://marvel.fandom.com/wiki/Earth-691",
+   "confidence": "inferred",
+   "note": "Marvel DB (fandom) = inferred. Later issues involve Earth-616 Vance Astrovik; the series is catalogued under the Earth-691 team. Vols 2+ (2008-) are Earth-616 (not re-checked here). Not verified issue by issue."
+  },
+  {
+   "n": 3,
+   "verdict": "partly",
+   "title_ids": [
+    "spider-man-2099-comic",
+    "doom-2099-comic-vol-1",
+    "x-men-2099-comic-vol-1",
+    "punisher-2099-comic-vol-1",
+    "ravage-2099-comic",
+    "hulk-2099-comic",
+    "ghost-rider-2099-comic-vol-1",
+    "fantastic-four-2099-comic-vol-1",
+    "2099-unlimited-comic",
+    "2099-world-of-tomorrow-comic",
+    "2099-ad-one-shots-comic-manifest-destiny",
+    "secret-wars-2099-comic",
+    "2099-alpha-omega-event-alpha",
+    "2099-alpha-omega-event-omega",
+    "conan-2099-comic",
+    "venom-2099-comic",
+    "spider-man-2099-extras-comic-vol-4",
+    "spider-man-2099-extras-comic-exodus",
+    "spider-man-2099-extras-comic-exodus-alpha",
+    "spider-man-2099-extras-comic-exodus-omega",
+    "spider-man-2099-extras-comic-dark-genesis",
+    "doom-2099-comic-vol-2",
+    "doom-2099-comic-doomed-2099",
+    "doom-2099-comic-rage-of-doom",
+    "2099-revival-2024-2026-comic-* (5 units)",
+    "marvel-knights-2099-comic-* (5 units)",
+    "spider-man-2099-616-comic-vol-2",
+    "spider-man-2099-616-comic-vol-3"
+   ],
+   "proposed_continuity": "Split marvel-2099-comics into (a) Earth-928: 1992-1998 books; (b) Earth-23291 / Battleworld 2099: Secret Wars 2099; (c) Earth-2099: 2019- books. Marvel Knights 2099 = Earth-2992 (already separate).",
+   "quote": "Earth-928 (Marvel DB): First = Spider-Man 2099 Vol 1 1; Status = Destroyed; '...this timeline seemingly ceased to exist, having been overwritten by a new future, as a result of the attempted assassination of Doctor Doom in the Prime Marvel Universe.' | Earth-23291: 'The remnants of this reality, which perished due to the incursions, were salvaged by God Emperor Doom, and were made part of his Battleworld. What remained of this universe became the domain known as 2099.' | Earth-2099: 'Earth-2099 is a reality rewoven from disparate timelines. Created by Sorceress Supreme Jean Davidson, it combines elements ... in various realities such as Earth-928, Earth-2992, Earth-16356, Earth-23291, and Earth-96099.'",
+   "url": "https://marvel.fandom.com/wiki/Earth-928",
+   "url2": "https://marvel.fandom.com/wiki/Earth-2099",
+   "url3": "https://marvel.fandom.com/wiki/Earth-23291",
+   "confidence": "inferred",
+   "note": "Correction: Marvel DB says Earth-2099 was created by Jean Davidson (cited The End 2099 #2) and replaced Earth-928 after events in Amazing Spider-Man vol. 5 #32-34 (Doom assassination attempt), so \"created in Amazing Spider-Man\" is only half right. Secret Wars 2099 is Earth-23291 (a different 2099 reality) absorbed into Battleworld, not Earth-928. Spider-Man 2099 vols 2-3 (2014-17, currently in marvel-616-comics) show Miguel stranded in the 616 present; vol. 3 shows a reality mixing Earth-928 and Earth-23291 elements (Earth-16713 per Marvel DB). Earth-2099 = 2099 Alpha (cover 2020-01) onward including Omega, Exodus, Dark Genesis; revival minis 2024-26 not individually verified."
+  },
+  {
+   "n": 4,
+   "verdict": "true",
+   "title_ids": [
+    "spider-gwen-comic-vol-1",
+    "spider-gwen-comic-vol-2",
+    "marvel-zombies-event",
+    "marvel-zombies-series-comic-*",
+    "age-of-apocalypse-event",
+    "age-of-x-event"
+   ],
+   "proposed_continuity": "Earth-65 (Spider-Gwen vols 1-2 at least); Earth-2149 (Marvel Zombies 2005 + direct sequels); Earth-295 (Age of Apocalypse); Earth-11326 (Age of X). Old Man Logan (Earth-807128) has no separate unit in the data.",
+   "quote": "Earth-65 (Marvel DB): 'Title = Home to Spider-Gwen ... Gwen Stacy was bitten by the radioactive spider instead of Peter Parker, and she became Spider-Woman' | Earth-2149 (Wikipedia, Marvel Zombies): 'Within the Marvel Multiverse is an alternate Earth designated Earth-2149, which contains alternate zombie versions of Marvel superheroes.' | Earth-295 (Marvel DB): 'Earth-295 is a reality that was accidentally created through the actions of Legion of Earth-616 ... The M'kraan Crystal resolved the paradox by restructuring reality.' (Title = Age of Apocalypse) | Age of X (Wikipedia): 'set in an alternate reality known as Earth-11326' | Earth-807128 (Marvel DB): 'Title = Old Man Logan ... In this universe, the super-villains united under Red Skull and defeated the heroes.'",
+   "url": "https://marvel.fandom.com/wiki/Earth-65",
+   "url2": "https://en.wikipedia.org/wiki/Marvel_Zombies",
+   "url3": "https://marvel.fandom.com/wiki/Earth-295",
+   "url4": "https://en.wikipedia.org/wiki/Age_of_X",
+   "url5": "https://marvel.fandom.com/wiki/Earth-807128",
+   "confidence": "stated (Wikipedia: 2149, Age of X) / inferred (Marvel DB: 65, 295, 807128)",
+   "note": "All five identifications right. Caveats: (1) Age of X is a simulated reality inside Legion (Wikipedia summary), currently in marvel-616-comics; (2) not every Marvel Zombies unit is Earth-2149: 2015 vol. 2 is a Secret Wars domain tie-in; Resurrection, Black White & Blood, Dawn of Decay, 2025 vol. 3 were not checked; (3) later Spider-Gwen volumes (Ghost-Spider 2018-) not checked for Earth-65 vs Earth-616 setting; (4) Old Man Logan appears only inside Wolverine vol. 3 in the data."
+  },
+  {
+   "n": 5,
+   "verdict": "partly",
+   "title_ids": [
+    "the-dark-knight-returns-event",
+    "the-dark-knight-strikes-again-event",
+    "the-dark-knight-iii-the-master-race-event",
+    "joker-event",
+    "batman-damned-event",
+    "v-for-vendetta-event"
+   ],
+   "proposed_continuity": "Earth-31 / Millerverse: DKR, DKSA, DK III (Last Crusade and Golden Child not in data); Joker + Damned = shared Azzarello/Bermejo setting; V for Vendetta = not a DC Universe book",
+   "quote": "DC DB Earth-31 'Based on': 'Batman: The Dark Knight Returns, Batman: Year One, The Dark Knight Strikes Again, All Star Batman and Robin, the Boy Wonder, Dark Knight III: The Master Race, The Dark Knight Returns: The Last Crusade, and Dark Knight Returns: The Golden Child' | Wikipedia Batman: Damned: 'is set in Gotham City outside the continuity of the mainstream DC Universe. The series begins shortly after the events of Joker' | Wikipedia Joker (2008): 'set outside regular continuity' | Wikipedia V for Vendetta: 'a British graphic novel ... Initially published ... in Warrior ... bring down the fascist state' (US reprints via Vertigo)",
+   "url": "https://dc.fandom.com/wiki/Earth-31",
+   "url2": "https://en.wikipedia.org/wiki/Batman:_Damned",
+   "url3": "https://en.wikipedia.org/wiki/Joker_(graphic_novel)",
+   "url4": "https://en.wikipedia.org/wiki/V_for_Vendetta",
+   "confidence": "inferred (DC DB) / stated (Wikipedia)",
+   "note": "\"Partly\" only because DC DB also folds Batman: Year One into Earth-31 (Wikipedia instead says The Long Halloween continues Year One in the main continuity), a dispute to flag. DKR + DKSA + DK III one continuity: true. Joker + Damned one setting: true. V for Vendetta: true, not DC-universe (UK Warrior serial, fascist-Britain setting), should not sit in a DC continuity."
+  },
+  {
+   "n": 6,
+   "verdict": "true",
+   "title_ids": [
+    "watchmen-event",
+    "the-button-event",
+    "doomsday-clock-event"
+   ],
+   "proposed_continuity": "Keep Watchmen in its own continuity; add links Watchmen -> Doomsday Clock (dc-comics-main) via The Button. Never merge.",
+   "quote": "Doomsday Clock (Wikipedia): 'is a 2017-2019 superhero comic book limited series ... a sequel to the 1986-1987 graphic novel Watchmen' and 'is part of the DC Rebirth initiative, and it continues the narrative that was established with the 2016 one-shot DC Universe: Rebirth #1, the 2017 crossover event \"The Button\"' | The Button (Wikipedia): Batman 'finds the Comedian's bloody button' (Watchmen item) in the Batcave.",
+   "url": "https://en.wikipedia.org/wiki/Doomsday_Clock_(comics)",
+   "url2": "https://en.wikipedia.org/wiki/The_Button_(comics)",
+   "confidence": "stated",
+   "note": "Wikipedia also records that Geoff Johns calls Doomsday Clock \"standalone\" while DiDio promoted it as an official sequel. Before Watchmen (2012) is a prequel but is not in the data."
+  },
+  {
+   "n": 7,
+   "verdict": "true",
+   "title_ids": [
+    "ghost-rider-comic-vol-1"
+   ],
+   "proposed_continuity": "stays in marvel-616-comics (Earth-616); fix character label: Carter Slade (Western), not Johnny Blaze",
+   "quote": "Phantom Rider (Wikipedia): debut = 'Ghost Rider #1 (February 1967)', real_name Carter Slade; 'Phantom Rider is the name of several Old West heroic gunfighter characters ... The character was originally called Ghost Rider, and was renamed following the introduction of Marvel's motorcycle-riding character of the same name.' | Marvel DB Ghost Rider Vol 1 (1967): genres = Super Hero; Western; featured = Carter Slade (Earth-616)",
+   "url": "https://en.wikipedia.org/wiki/Phantom_Rider",
+   "url2": "https://marvel.fandom.com/wiki/Ghost_Rider_Vol_1",
+   "confidence": "stated",
+   "note": "The supernatural motorcycle Ghost Rider (Johnny Blaze) is from the 1970s run (Wikipedia: \"The first supernatural Ghost Rider is stunt motorcyclist Johnny Blaze\"). The 1967 Western series should not list Johnny Blaze."
+  }
+ ],
+ "pre_crisis": [
+  {
+   "unit_id": "detective-comics-comic-vol-1",
+   "earth": "other",
+   "split": "earth-two (Golden Age) then earth-one (from #327) then post-Crisis from 1986",
+   "quote": "Detective Comics Vol 1 (DC DB), Golden Age: 'Bruce Wayne (Earth-Two) Batman / Batman and Richard Grayson (Earth-Two) Robin: issues #27-224'. Earth-One page: 'Detective Comics Vol 1 327 has been designated by DC as the first appearance of both the Earth-One Batman and Gotham City.'",
+   "url": "https://dc.fandom.com/wiki/Detective_Comics_Vol_1",
+   "url2": "https://dc.fandom.com/wiki/Earth-One",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "action-comics-comic-vol-1",
+   "earth": "other",
+   "split": "earth-two (Golden Age) then earth-one then post-Crisis",
+   "quote": "Action Comics Vol 1 (DC DB): 'Charles Dawson (Earth-Two): #1-22' and later 'Kara Zor-El (Earth-One) Supergirl: #252-376'",
+   "url": "https://dc.fandom.com/wiki/Action_Comics_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "superman-comic-vol-1",
+   "earth": "other",
+   "split": "earth-two (Kal-L) and earth-one (Kal-El); post-Crisis 1987+ is Superman vol. 2",
+   "quote": "Superman Vol 1 (DC DB): 'Lois Lane (Earth-Two), Lois Lane, Girl Reporter: #28-40, #42' and 'Kal-El (Earth-One) Superman: #201-392'",
+   "url": "https://dc.fandom.com/wiki/Superman_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "batman-comic-vol-1",
+   "earth": "other",
+   "split": "earth-two (Golden Age) then earth-one; post-Crisis to 2011",
+   "quote": "Earth-Two page: 'the native incarnations of Superman (Kal-L), Batman (Police Commissioner Bruce Wayne), Robin (Ambassador Richard \"Dick\" Grayson) and Wonder Woman' | Earth-One page: 'Detective Comics Vol 1 327 ... first appearance of both the Earth-One Batman and Gotham City.' (Batman Vol 1 page has Golden Age and Silver Age sections)",
+   "url": "https://dc.fandom.com/wiki/Batman_Vol_1",
+   "url2": "https://dc.fandom.com/wiki/Earth-Two",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "green-lantern-comic-vol-1",
+   "earth": "earth-two",
+   "quote": "Earth-Two history: 'Alan Scott comes into possession of an ancient Chinese mystical lantern and becomes Green Lantern.' (DC DB Green Lantern Vol 1 category: Golden Age Titles)",
+   "url": "https://dc.fandom.com/wiki/Earth-Two",
+   "url2": "https://dc.fandom.com/wiki/Green_Lantern_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "wonder-woman-comic-vol-1",
+   "earth": "other",
+   "split": "earth-two (Golden Age) / earth-one; ends Feb 1986",
+   "quote": "Wonder Woman Vol 1 (DC DB): 'It initially ran from 1942 until 1986 ... from #271 to #321, had a back-up feature with the Huntress' [Helena Wayne (Earth-Two)]. Earth-One page cites 'Wonder Woman Vol 1 209' for an Earth-One event.",
+   "url": "https://dc.fandom.com/wiki/Wonder_Woman_Vol_1",
+   "url2": "https://dc.fandom.com/wiki/Earth-One",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "superboy-comic-1949",
+   "earth": "earth-one",
+   "quote": "Earth-One: 'On this Earth, Superman had a career as Superboy and teamed up with the Legion of Super-Heroes in the 30th century'",
+   "url": "https://dc.fandom.com/wiki/Earth-One",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "the-flash-comic-vol-1",
+   "earth": "earth-one",
+   "quote": "Earth-One page: 'the first travel to another parallel universe occurred when the Flash (Barry Allen) accidentally changed his vibrational frequency to match that of Earth-Two, where he met Jay Garrick, the Golden Age Flash.' | Flash Vol 1 (DC DB): 'It has primarily starred Barry Allen, the Silver Age Flash.'",
+   "url": "https://dc.fandom.com/wiki/Earth-One",
+   "url2": "https://dc.fandom.com/wiki/The_Flash_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "green-lantern-comic-vol-2",
+   "earth": "earth-one",
+   "quote": "Green Lantern Vol 2 (DC DB): 'began publication in August of 1960. The series spotlighted the Silver Age Green Lantern, Hal Jordan'",
+   "url": "https://dc.fandom.com/wiki/Green_Lantern_Vol_2",
+   "confidence": "inferred (Earth-One implied by Silver Age; the Hal Jordan (Earth-One) DC DB page is merged into New Earth)"
+  },
+  {
+   "unit_id": "justice-league-of-america-comic-1960",
+   "earth": "earth-one",
+   "quote": "Earth-One page: 'an embryo of what one year later would become the Justice League of America was formed when General Blanx and his group of White Martians went after the Martian Manhunter' | Wikipedia Multiverse (DC Comics): 'Earth-One being the JLA reality and Earth-Two the JSA reality'",
+   "url": "https://dc.fandom.com/wiki/Earth-One",
+   "url2": "https://en.wikipedia.org/wiki/Multiverse_(DC_Comics)",
+   "confidence": "stated/inferred"
+  },
+  {
+   "unit_id": "aquaman-comic-vol-1",
+   "earth": "other",
+   "quote": "No Earth stated in the sources fetched (DC DB Aquaman Vol 1 is tagged Silver Age and Bronze Age Titles only). Presumed Earth-One but UNVERIFIED.",
+   "url": "https://dc.fandom.com/wiki/Aquaman_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "doom-patrol-comic-1964",
+   "earth": "other",
+   "quote": "No Earth stated in the sources fetched (DC DB Doom Patrol Vol 1 tagged Silver Age/Bronze Age Titles). Presumed Earth-One but UNVERIFIED.",
+   "url": "https://dc.fandom.com/wiki/Doom_Patrol_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "teen-titans-comic-vol-1",
+   "earth": "other",
+   "quote": "No Earth stated for the 1966 series. DC DB New Teen Titans Vol 1 links its Robin as Richard Grayson (Earth-One), which supports Earth-One for the Titans line, but the 1966 volume itself is UNVERIFIED.",
+   "url": "https://dc.fandom.com/wiki/New_Teen_Titans_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "swamp-thing-comic-vol-1",
+   "earth": "other",
+   "quote": "No Earth stated by the sources fetched (DC DB Swamp Thing Vol 1 tagged Bronze Age Titles). UNVERIFIED.",
+   "url": "https://dc.fandom.com/wiki/Swamp_Thing_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "supergirl-comic-vol-1",
+   "earth": "earth-one",
+   "quote": "Supergirl Vol 1 (DC DB): 'The title featured the Pre-Crisis Supergirl Kara Zor-El' [linked as Kara Zor-El (Earth-One)]",
+   "url": "https://dc.fandom.com/wiki/Supergirl_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "shazam-comic-vol-1",
+   "earth": "earth-s",
+   "quote": "Earth-S timeline (DC DB), 1973: 'Mister Mind was revealed to be still alive.' [citing Shazam! Vol 1 2]; also 'Three super-hero teams - the Justice Society of America from Earth-Two, the Justice League of America from Earth-One, and Shazam's Squadron of Justice from Earth-S - joined forces' | Shazam! Vol 1: 'DC's first title starring former Fawcett Publications characters.'",
+   "url": "https://dc.fandom.com/wiki/Earth-S",
+   "url2": "https://dc.fandom.com/wiki/Shazam!_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "superboy-comic-1977-legion",
+   "earth": "earth-one",
+   "quote": "Superboy and the Legion of Super-Heroes Vol 1 (DC DB): 'the post-Crisis universe went even further and removed Superboy from the continuity' (the pre-Crisis series is Earth-One). Earth-One page: 'Superman had a career as Superboy and teamed up with the Legion of Super-Heroes in the 30th century'",
+   "url": "https://dc.fandom.com/wiki/Superboy_and_the_Legion_of_Super-Heroes_Vol_1",
+   "url2": "https://dc.fandom.com/wiki/Earth-One",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "new-teen-titans-comic-new-teen-titans",
+   "earth": "earth-one",
+   "quote": "New Teen Titans Vol 1 (DC DB): 'These new heroes united with Richard Grayson (Earth-One) Robin, Kid Flash and Wonder Girl to form the New Teen Titans.'",
+   "url": "https://dc.fandom.com/wiki/New_Teen_Titans_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "swamp-thing-comic-saga-of-the-swamp-thing",
+   "earth": "other",
+   "quote": "Saga of the Swamp Thing Vol 1 (1982-85): DC DB tags Bronze Age Titles only; no Earth stated. UNVERIFIED.",
+   "url": "https://dc.fandom.com/wiki/Saga_of_the_Swamp_Thing_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "supergirl-comic-vol-2",
+   "earth": "earth-one",
+   "quote": "Daring New Adventures of Supergirl Vol 1 (DC DB): 'This was the last regular comic series to feature the Pre-Crisis Kara Zor-El' [linked as Kara Zor-El (Earth-One)]",
+   "url": "https://dc.fandom.com/wiki/Daring_New_Adventures_of_Supergirl_Vol_1",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "green-arrow-comic-1983",
+   "earth": "other",
+   "quote": "DC DB Green Arrow Vol 1 (1983 miniseries) page has no Earth statement (Bronze Age Titles). UNVERIFIED; presumed Earth-One.",
+   "url": "https://dc.fandom.com/wiki/Green_Arrow_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "new-teen-titans-comic-tales-of-the-teen-titans",
+   "earth": "other",
+   "quote": "Tales of the Teen Titans Vol 1 (1984-88): DC DB gives no Earth (Bronze Age Titles). Cover dates straddle Crisis. UNVERIFIED.",
+   "url": "https://dc.fandom.com/wiki/Tales_of_the_Teen_Titans_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "legion-of-super-heroes-comic-1984",
+   "earth": "earth-one",
+   "quote": "Earth-One page: 'Earth-One had at least two possible 30th centuries: the Legion of Super-Heroes and Kamandi' | Crisis on Infinite Earths Vol 1 (DC DB) trivia: 'Legion of Super-Heroes Vol 3 18 ... were supposed to retroactively erase all Earth-One history'",
+   "url": "https://dc.fandom.com/wiki/Earth-One",
+   "url2": "https://dc.fandom.com/wiki/Crisis_on_Infinite_Earths_Vol_1",
+   "confidence": "inferred (series straddles the Crisis)"
+  },
+  {
+   "unit_id": "new-teen-titans-comic-new-teen-titans-vol-2",
+   "earth": "other",
+   "quote": "Vol. 2 started Aug 1984, ran to 1988 and crosses the Crisis; DC DB gives no Earth. UNVERIFIED (straddles Earth-One and post-Crisis).",
+   "url": "https://dc.fandom.com/wiki/New_Teen_Titans_Vol_2",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "crisis-on-infinite-earths-event",
+   "earth": "other",
+   "quote": "Wikipedia, Multiverse (DC Comics): 'The whole Multiverse is destroyed except for five Earths (the Silver Age's Earth-One, the Golden Age's Earth-Two, Charlton Comics' Earth-Four, Fawcett Comics' Earth-S and Quality Comics' ...' Earth-X) - the event is the multiverse merger itself.",
+   "url": "https://en.wikipedia.org/wiki/Multiverse_(DC_Comics)",
+   "confidence": "stated"
+  },
+  {
+   "unit_id": "swamp-thing-comic-vol-2",
+   "earth": "other",
+   "quote": "Swamp Thing vol. 2 (cover 1985-08 in data) is the post-Crisis run (Moore); issues #44-46 tie into Crisis on Infinite Earths (Wikipedia, Swamp Thing (comic book) crossover list). Not pre-Crisis Earth-One/Two.",
+   "url": "https://en.wikipedia.org/wiki/Swamp_Thing_(comic_book)",
+   "confidence": "inferred"
+  },
+  {
+   "unit_id": "booster-gold-comic-1986",
+   "earth": "other",
+   "quote": "Booster Gold (cover 1986-02) is a post-Crisis title; listed only because its cover date precedes 1986-04. No Earth statement fetched.",
+   "url": "https://dc.fandom.com/wiki/Booster_Gold_Vol_1",
+   "confidence": "unverified"
+  },
+  {
+   "unit_id": "legends-event",
+   "earth": "other",
+   "quote": "Legends (1986-87) is a post-Crisis event listed with year-only date; no Earth statement fetched.",
+   "url": "https://dc.fandom.com/wiki/Legends_Vol_1",
+   "confidence": "unverified"
+  }
+ ],
+ "settings": [
+  {
+   "title_id": "legion-of-super-heroes-comic-1984",
+   "setting": "30th/31st century future of the DC Universe (Earth-One pre-Crisis)",
+   "quote": "'a group of superpowered beings living in the 30th and 31st centuries of the DC Universe' (Wikipedia, Legion of Super-Heroes)",
+   "url": "https://en.wikipedia.org/wiki/Legion_of_Super-Heroes"
+  },
+  {
+   "title_id": "legion-of-super-heroes-comic-1989",
+   "setting": "31st century (post-Crisis continuity); applies equally to the 2005, 2008, 2010, 2011, 2020 and 2026 Legion volumes",
+   "quote": "'a group of superpowered beings living in the 30th and 31st centuries of the DC Universe' (Wikipedia, Legion of Super-Heroes)",
+   "url": "https://en.wikipedia.org/wiki/Legion_of_Super-Heroes"
+  },
+  {
+   "title_id": "superboy-comic-1977-legion",
+   "setting": "Superboy in the present with the 30th-century Legion (pre-Crisis Earth-One)",
+   "quote": "Earth-One had at least two possible 30th centuries: the Legion of Super-Heroes and Kamandi, the Last Boy on Earth",
+   "url": "https://dc.fandom.com/wiki/Earth-One"
+  },
+  {
+   "title_id": "batman-beyond-comic-2015",
+   "setting": "future of the New 52 timeline (Terry McGinnis of Futures End), not the DCAU Earth-12",
+   "quote": "Batman Beyond Vol 5 (DC DB): PreviousVol = The New 52: Futures End Vol 1; Vol 6: 'featured the return of Terrence McGinnis (Futures End) to the role of Batman Beyond'",
+   "url": "https://dc.fandom.com/wiki/Batman_Beyond_Vol_6",
+   "note": "DC DB Earth-12 (the DCAU-like Batman Beyond reality): \"This reality is set fifty-years into the future.\" The mainstream-DCU series are the Futures End timeline, a different future. Exact year offsets not verified."
+  },
+  {
+   "title_id": "batman-beyond-comic-2016",
+   "setting": "future timeline of DC Rebirth (Terry McGinnis, Futures End)",
+   "quote": "Batman Beyond (Volume 6): 'an ongoing series published after DC Rebirth and featured the return of Terrence McGinnis (Futures End) to the role of Batman Beyond'",
+   "url": "https://dc.fandom.com/wiki/Batman_Beyond_Vol_6"
+  },
+  {
+   "title_id": "batman-beyond-dcau-comic-1999-mini",
+   "setting": "future Neo-Gotham of the DCAU (Earth-12-type reality, about fifty years ahead)",
+   "quote": "Batman Beyond (TV, Wikipedia): 'follows the exploits of teenager Terry McGinnis, who becomes the new Batman for the city of Gotham in the near future.' | DC DB Earth-12: 'This reality is set fifty-years into the future.'",
+   "url": "https://en.wikipedia.org/wiki/Batman_Beyond",
+   "url2": "https://dc.fandom.com/wiki/Earth-12"
+  }
+ ],
+ "story_order": [
+  {
+   "id": "injustice-year-zero-comic",
+   "anchor_id": "injustice-gods-among-us-comic-year-one",
+   "relation": "before",
+   "quote": "While Year Zero takes place before Year One and tells the story of how the Joker got the idea to drive Superman to madness, Year One to Year Four sees Superman's totalitarian regime fighting against one enemy after another.",
+   "url": "https://en.wikipedia.org/wiki/Injustice:_Gods_Among_Us_(comic_book)",
+   "confidence": "stated",
+   "note": "The data unit Injustice: Year Zero is dated 2020 (order 90, after Masters of the Universe); Wikipedia describes the Year Zero chapter of the Gods Among Us comic as preceding Year One. Confirm the data unit is that chapter before moving it."
+  },
+  {
+   "id": "sandman-comic-overture",
+   "anchor_id": "sandman-comic-vol-1",
+   "relation": "before",
+   "quote": "The Sandman: Overture recounts the events leading to the first issue of the original Sandman series, in which the protagonist Dream ... is captured by a human occultist. ... This work is a prequel to The Sandman",
+   "url": "https://en.wikipedia.org/wiki/The_Sandman:_Overture",
+   "confidence": "stated"
+  },
+  {
+   "id": "batman-the-long-halloween-event",
+   "anchor_id": null,
+   "anchor_note": "Batman: Year One (not in data)",
+   "relation": "after",
+   "quote": "Set during Batman's early days of crime-fighting ... In continuity terms, The Long Halloween continues the story of \"Batman: Year One\" for the characters of Batman, Gordon, Catwoman, and Falcone, and is considered to replace the earlier effort \"Batman: Year Two\"",
+   "url": "https://en.wikipedia.org/wiki/Batman:_The_Long_Halloween",
+   "confidence": "stated"
+  },
+  {
+   "id": "batman-dark-victory-event",
+   "anchor_id": "batman-the-long-halloween-event",
+   "relation": "after",
+   "quote": "Batman: Dark Victory ... serves as a sequel to Batman: The Long Halloween. ... The story brings closure to many characters introduced in Frank Miller's Batman: Year One.",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Dark_Victory",
+   "confidence": "stated"
+  },
+  {
+   "id": "batman-zero-year-event",
+   "anchor_id": null,
+   "anchor_note": "Early-career origin; published in Batman vol. 2 #21-33 (data unit batman-comic-vol-2)",
+   "relation": "era",
+   "quote": "The story is intended to redefine the origin of Batman in The New 52, being a fresh story unconnected to other interpretations such as Batman: Year One. The story does, however, incorporate several elements from Batman: Year One, such as Bruce Wayne's long absence from Gotham City and his first attempts at vigilantism.",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Zero_Year",
+   "confidence": "stated"
+  },
+  {
+   "id": "batman-and-robin-year-one-comic",
+   "anchor_id": null,
+   "relation": "era",
+   "quote": "NOT VERIFIED: no Wikipedia article found under the titles tried; no source quote obtained. Do not place without a source.",
+   "url": "",
+   "confidence": "unverified"
+  },
+  {
+   "id": "batman-white-knight-presents-von-freeze-comic",
+   "anchor_id": "batman-curse-of-the-white-knight-event",
+   "relation": "before",
+   "quote": "As the third installment in the Murphyverse's White Knight series, it acts as a prequel to Batman: Curse of the White Knight, and follows Mr. Freeze as he reveals the difficult childhood he faced during World War II in Nazi Germany to Thomas Wayne, while the latter's wife Martha must give birth to their son Bruce.",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Curse_of_the_White_Knight",
+   "confidence": "stated",
+   "note": "WWII-era story; in the data it sits after Curse of the White Knight (order 40 vs 30)."
+  },
+  {
+   "id": "batman-curse-of-the-white-knight-event",
+   "anchor_id": "batman-white-knight-event",
+   "relation": "after",
+   "quote": "Batman: Curse of the White Knight is set one year after the events of Batman: White Knight",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Curse_of_the_White_Knight",
+   "confidence": "stated"
+  },
+  {
+   "id": "batman-beyond-the-white-knight-event",
+   "anchor_id": "batman-curse-of-the-white-knight-event",
+   "relation": "after",
+   "quote": "Batman: Beyond the White Knight takes place 12 years after the events of the previous volume Curse of the White Knight",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Beyond_the_White_Knight",
+   "confidence": "stated"
+  },
+  {
+   "id": "the-dark-knight-iii-the-master-race-event",
+   "anchor_id": "the-dark-knight-strikes-again-event",
+   "relation": "after",
+   "quote": "The series is a sequel to Miller's 1986 Batman miniseries The Dark Knight Returns and the 2001 miniseries The Dark Knight Strikes Again",
+   "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_III:_The_Master_Race",
+   "confidence": "stated"
+  },
+  {
+   "id": "the-dark-knight-strikes-again-event",
+   "anchor_id": "the-dark-knight-returns-event",
+   "relation": "after",
+   "quote": "The Dark Knight III: The Master Race ... is a sequel to Miller's 1986 Batman miniseries The Dark Knight Returns and the 2001 miniseries The Dark Knight Strikes Again (DKSA is the 2001 follow-up to DKR)",
+   "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_III:_The_Master_Race",
+   "confidence": "stated"
+  },
+  {
+   "id": "batman-damned-event",
+   "anchor_id": "joker-event",
+   "relation": "after",
+   "quote": "The series begins shortly after the events of Joker, when the criminal Joker seemingly dies during a fight with his archenemy, the superhero Batman",
+   "url": "https://en.wikipedia.org/wiki/Batman:_Damned",
+   "confidence": "stated"
+  },
+  {
+   "id": "marvel-zombies-series-comic-dead-days",
+   "anchor_id": "marvel-zombies-event",
+   "relation": "before",
+   "quote": "Marvel Zombies: Dead Days ... is part of the Marvel Zombies series and a prequel to Marvel's first Marvel Zombies limited series",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies:_Dead_Days",
+   "confidence": "stated",
+   "note": "In the data Dead Days is at order 110, after the original (80) and vs. Army of Darkness (100): should move before 80."
+  },
+  {
+   "id": "marvel-zombies-series-comic-vs-army-of-darkness",
+   "anchor_id": "marvel-zombies-event",
+   "relation": "before",
+   "quote": "The crossover is continuous with the Marvel Zombies prequel Marvel Zombies: Dead Days and explains events happening in the prequel (such as information regarding the zombified Sentry, who initially spread the plague).",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies_vs._Army_of_Darkness",
+   "confidence": "stated",
+   "note": "Wikipedia (Marvel Zombies): it \"provided information as to the source of the zombie infection\". Place with Dead Days, before the original series."
+  },
+  {
+   "id": "marvel-zombies-series-comic-2",
+   "anchor_id": "marvel-zombies-event",
+   "relation": "after",
+   "quote": "A sequel to the original series, the five-issue Marvel Zombies 2, was published from October 2007 to February 2008, and Marvel Zombies 3 a four-issue series, commenced October 2008.",
+   "url": "https://en.wikipedia.org/wiki/Marvel_Zombies",
+   "confidence": "stated"
+  },
+  {
+   "id": "ultimate-fallout-event",
+   "anchor_id": "ultimate-comics-spider-man-miles-comic-vol-2",
+   "relation": "before",
+   "quote": "The series takes place in the Ultimate Universe, following both Ultimate Comics: Avengers, Ultimate Comics: X, and specifically the \"Death of Spider-Man\" in Ultimate Comics: Spider-Man. At the same time, the series represents the beginning of the second re-launch (or Rebirth) of Ultimate Marvel, which would bring about new ongoing titles such as Ultimate Comics: Ultimates, Ultimate Comics: ...",
+   "url": "https://en.wikipedia.org/wiki/Ultimate_Comics:_Fallout",
+   "confidence": "stated",
+   "note": "Fallout leads into the 2011 Ultimates and Miles Morales Spider-Man ongoings; also before ultimates-comic-ultimate-comics-ultimates and (likely) ultimate-x-men-comic-ultimate-comics-x-men (X-Men relaunch title cut off in the excerpt, not separately verified)."
+  }
+ ],
+ "notes": [
+  "Wolverine/X-Men period pieces: none present in the data (no Wolverine: Origins, X-Men: First Class etc.).",
+  "Marvel DB / DC DB (fandom) = inferred per project rule.",
+  "DC DB Hal Jordan (Earth-One) and Alan Scott (Earth-Two) pages redirect to the merged New Earth page; Earth for those series comes from volume pages and the Earth-One/Earth-Two reality pages.",
+  "Not found in data: Batman: Year One, Dark Knight Returns: Last Crusade/Golden Child, All-Star Comics, Flash Comics (Golden Age) as units.",
+  "Pages cached in scratchpad/cvf."
+ ]
+}

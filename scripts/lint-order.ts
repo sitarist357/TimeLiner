@@ -41,7 +41,8 @@ for (const t of ds.titles) byUni.set(t.universe, [...(byUni.get(t.universe) ?? [
 for (const [u, ts] of byUni) {
   for (let i = 0; i < ts.length; i++) for (let j = i + 1; j < ts.length; j++) {
     const a = ts[i]!, b = ts[j]!;
-    if (a.type !== b.type) continue;
+    // Same name in different continuities is intended (e.g. a series split across realities).
+    if (a.type !== b.type || a.continuity !== b.continuity) continue;
     const sameWiki = a.external_ids.enwiki && a.external_ids.enwiki === b.external_ids.enwiki;
     const sa = span(a), sb = span(b);
     const overlap = sa && sb && sa[0] <= sb[1] && sb[0] <= sa[1];

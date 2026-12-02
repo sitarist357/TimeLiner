@@ -42,6 +42,13 @@ const MARVEL_NOTES: Record<string, { note: string; headings?: string; src: strin
   'ultimate-marvel-1610': { headings: 'comics-age', note: `${GENERIC_NOTE} ${AGES_NOTE}`, src: AGE_SOURCES },
   'ultimate-universe-6160': { headings: 'comics-age', note: `${GENERIC_NOTE} ${AGES_NOTE}`, src: AGE_SOURCES },
   'marvel-comics-standalone': { headings: 'comics-age', note: `Separate stories, each in its own reality, listed in publication order. ${AGES_NOTE}`, src: AGE_SOURCES },
+  'guardians-earth-691': { note: 'Set in the 31st century of Earth-691 (Marvel Database); no finer in-universe dates, so entries follow publication order.', src: ['https://marvel.fandom.com/wiki/Earth-691'] },
+  'marvel-2099-earth-2099': { note: 'Set in a future 2099 that replaced the original 2099 world (Marvel Database, Earth-2099). No finer in-universe dates; publication order.', src: ['https://marvel.fandom.com/wiki/Earth-2099'] },
+  'spider-gwen-earth-65': { note: GENERIC_NOTE, src: [] },
+  'marvel-zombies-earth-2149': { note: 'No in-universe calendar. Entries follow publication order, except where a source places a prequel before the original series.', src: [] },
+  'age-of-apocalypse-earth-295': { note: GENERIC_NOTE, src: [] },
+  'old-man-logan': { note: 'A possible future of the Marvel Universe; no in-universe years are given, so entries follow publication order.', src: [W('Old Man Logan')] },
+  'squadron-supreme-earth-712': { note: GENERIC_NOTE, src: [] },
   'marvel-knights-2099': { note: 'Set in a future 2099 on a different world from the Marvel 2099 line (Wikipedia, Marvel Knights). No finer in-universe dates; publication order.', src: [W('Marvel Knights')] },
   'new-universe': { headings: 'comics-age', note: `${GENERIC_NOTE} ${AGES_NOTE}`, src: AGE_SOURCES },
   'newuniversal': { note: GENERIC_NOTE, src: [] },
@@ -49,7 +56,7 @@ const MARVEL_NOTES: Record<string, { note: string; headings?: string; src: strin
   'earth-x': { note: 'A future reality; the sources give no in-universe years, so the trilogy follows publication order.', src: [W('Earth X')] },
   'marvel-adventures': { note: 'Separate all-ages stories, listed in publication order.', src: [] },
   'marvel-2099-comics': {
-    note: 'The Marvel 2099 line is set in the future year 2099 (Wikipedia: first planned as "Marvel 2093", one hundred years after the titles launched, then published as Marvel 2099). No finer in-universe dates are given, so entries follow publication order.',
+    note: 'The original Marvel 2099 line (1992–1998, Earth-928; its 2019 relaunch is a separate reality) is set in the future year 2099 (Wikipedia: first planned as "Marvel 2093", one hundred years after the titles launched, then published as Marvel 2099). No finer in-universe dates are given, so entries follow publication order.',
     src: [W('Marvel 2099')],
   },
   'mc2-comics': {
@@ -65,6 +72,10 @@ const DC_NOTES: Record<string, { note: string; headings?: string; src: string[] 
     src: [DCDB_NEW_EARTH, DCDB_PRIME, 'https://dc.fandom.com/wiki/Infinite_Crisis', 'https://dc.fandom.com/wiki/Justice_League_Vol_2_1', W('Floating timeline')],
   },
   'dc-comics-standalone': { note: 'Separate stories, each standing alone, listed in publication order.', src: [] },
+  'dark-knight-earth-31': { note: 'A future Batman reality (Earth-31). No in-universe years; the books follow each other as sequels.', src: ['https://dc.fandom.com/wiki/Earth-31'] },
+  'joker-damned': { note: 'Two connected books outside the main line; Damned "begins shortly after the events of Joker" (Wikipedia).', src: [W('Batman: Damned')] },
+  'milestone-dakotaverse': { note: GENERIC_NOTE, src: [] },
+  'watchmen-comics': { note: 'Watchmen is its own world. The DC main line meets this world in The Button and Doomsday Clock, which stay in the main line.', src: [W('Watchmen')] },
   ...Object.fromEntries(['injustice-comics', 'dceased-comics', 'dc-comics-bombshells', 'tangent-comics', 'kingdom-come', 'wildstorm-universe', 'wildstorm-2017', 'vertigo', 'batman-66-comics', 'batman-white-knight', 'dc-animated-universe-comics']
     .map((id) => [id, { note: GENERIC_NOTE, src: [] as string[] }])),
   'absolute-universe': { note: GENERIC_NOTE, src: [] },

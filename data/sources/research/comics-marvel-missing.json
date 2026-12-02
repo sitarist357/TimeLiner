@@ -1,0 +1,1410 @@
+{
+ "_meta": {
+  "publisher": "marvel",
+  "part": "missing",
+  "fetched": "2026-12-02",
+  "notes": "Sources: English Wikipedia wikitext via the MediaWiki API (cached in scratchpad folder 'mis'). Primary source is the table in List of Marvel Comics publications (A) through (W-Z) (columns title / series / issues / dates); date_quote is that row's cells joined by ' | ' with markup stripped (HTML line breaks written as commas). Those list dates are cover dates. Timely-era titles, Wolverine: Origin, Onslaught and the Old Man Logan arc come from article text (quoted). The Grand Comics Database was not used (blocks automated requests). data/marvel/titles.json was checked first: none of these ids or series existed as comics (The Defenders, Inhumans, Eternals, Runaways and Thunderbolts exist only as MCU titles; Wolverine: Origin only as a motion comic). Seasonal Timely dates are written as years (precedent: Action Comics 'Spring 1940' -> 1940). Files are written with real en dashes in labels.",
+  "new_continuities": [
+   {
+    "id": "old-man-logan",
+    "name": "Old Man Logan (alternate future)",
+    "reason": "Wikipedia: Old Man Logan is an alternative version of Wolverine, introduced in Wolverine (Vol 3) #66 (June 2008) and Secret Wars (2015) tie-in vol. 1. Kept out of marvel-616-comics. User decision: vol. 2 (2016) is set after he arrives in Earth-616 and could move to marvel-616-comics."
+   },
+   {
+    "id": "squadron-supreme-earth-712",
+    "name": "Squadron Supreme (Earth-712), 1985",
+    "reason": "The 1985 limited series is about the Squadron Supreme's own world (Earth-712 per the Squadron Supreme article), not Earth-616."
+   }
+  ],
+  "skipped": [
+   "Existing continuities reused: marvel-616-comics, ultimate-marvel-1610, ultimate-universe-6160 (Ultimate Spider-Man: Incursion).",
+   "Confirmed to exist with dates: Ultimate Spider-Man: Incursion (list Aug-Dec 2025) and Avengers: Armageddon (list Aug-Dec 2026; List of Avengers titles says June-Oct 2026).",
+   "Sub-Mariner Comics #1 start date: not found in the Wikipedia text read; start is null. Revival end date and last issue also not found.",
+   "Human Torch Comics #1 was Red Raven Comics #1 (the series took over the numbering); #2 (Fall 1940) is written as start year 1940.",
+   "X-Force vol. 2 (2004-05), vol. 4 (2014-15), vols. 5-7 (2019-2025): in the list but not requested; not written.",
+   "Runaways vol. 4: no row found in the list. Defenders vol. 3: no row found. Inhumans minis and Marvel Knights-era imprint attribution not verified.",
+   "Nova (2006 limited series), Nova: Centurion (2026), Excalibur one-shots: not written (outside request).",
+   "Squadron Supreme vols. 2-4 and Squadron Supreme: Death of a Universe (1989): not written; no per-volume continuity verified.",
+   "Old Man Logan vols. 3+ (the article's schedule field mentions 'vol. 6-12'): not in the list under that title; not written.",
+   "Avengers/Invaders (2008-09, Dynamite co-publication): not written.",
+   "Marvel Comics #1 (1939) has no separate title; it is the first issue of Marvel Mystery Comics (marvel-mystery-comics-comic).",
+   "Wolverine: Origin is not in the Wikipedia publications list under that name; dates come from its own article.",
+   "Magneto Testament: the Magneto article says a trade paperback released September 2008; the list says limited series Nov 2008 - Mar 2009. List used."
+  ],
+  "counts_by_continuity": {
+   "marvel-616-comics": {
+    "titles": 25,
+    "volumes": 68
+   },
+   "ultimate-marvel-1610": {
+    "titles": 2,
+    "volumes": 3
+   },
+   "ultimate-universe-6160": {
+    "titles": 1,
+    "volumes": 1
+   },
+   "old-man-logan": {
+    "titles": 1,
+    "volumes": 4
+   },
+   "squadron-supreme-earth-712": {
+    "titles": 1,
+    "volumes": 1
+   }
+  }
+ },
+ "imprints": [],
+ "titles": [
+  {
+   "id": "marvel-mystery-comics-comic",
+   "title": "Marvel Mystery Comics (originally Marvel Comics #1)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Marvel Mystery Comics",
+   "imprint": null,
+   "characters": [
+    "Human Torch",
+    "Sub-Mariner",
+    "Angel"
+   ],
+   "tie_in_titles": [],
+   "notes": "Timely Comics (Marvel's predecessor) series; Marvel Comics #1 (Oct 1939) is Marvel's first comic. Placed in the 616 comics continuity as the earliest publication; no in-universe date is claimed.",
+   "volumes": [
+    {
+     "key": "marvel-comics-1-92",
+     "label": "Marvel Comics #1 / Marvel Mystery Comics (1939–1949)",
+     "issues": "#1–92",
+     "issue_count": 92,
+     "start": "1939-10",
+     "end": "1949-06",
+     "status": "released",
+     "date_quote": "Marvel Comics #1 (Oct. 1939) [Timely Comics article] | Marvel Mystery Comics ended its run with #92 (June 1949) [Human Torch (android) article]",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Mystery_Comics",
+     "note": "Start from the Timely Comics article and the Marvel Mystery Comics infobox (startmo October, startyr 1939); end from the Human Torch (android) article. Timely Comics article is consistent: Marvel Tales began with #93 (Aug. 1949). Issue count 92 = #1-92 (superhero run)."
+    },
+    {
+     "key": "marvel-tales-93-159",
+     "label": "Continued as Marvel Tales (#93–159, 1949–1957)",
+     "issues": "#93–159",
+     "issue_count": 67,
+     "start": "1949-08",
+     "end": "1957-08",
+     "status": "released",
+     "date_quote": "the book was converted into the horror anthology Marvel Tales from issue #93-159 (Aug. 1949 - Aug. 1957), when it ceased publication.",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Mystery_Comics",
+     "note": "Same numbering as Marvel Mystery Comics; infobox: startmo October 1939, endmo August 1957, issues 159. Written as a continuation volume rather than a separate title."
+    }
+   ]
+  },
+  {
+   "id": "sub-mariner-comics-comic",
+   "title": "Sub-Mariner Comics (1941)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Namor",
+   "imprint": null,
+   "characters": [
+    "Namor"
+   ],
+   "tie_in_titles": [],
+   "notes": "Timely/Atlas series sharing one numbering run.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Original run (to 1949)",
+     "issues": "#1–32",
+     "issue_count": null,
+     "start": null,
+     "end": "1949-06",
+     "status": "released",
+     "date_quote": "Sub-Mariner Comics and Human Torch Comics had already ended with #32 (June 1949) and #35 (March 1949) respectively",
+     "source_url": "https://en.wikipedia.org/wiki/Timely_Comics",
+     "note": "Start date of #1 not found in the Wikipedia text read; left null. Issue count not stated."
+    },
+    {
+     "key": "revival-1954",
+     "label": "Revival (1954)",
+     "issues": "#33–",
+     "issue_count": null,
+     "start": "1954-04",
+     "end": null,
+     "status": "released",
+     "date_quote": "When the series was revived in 1954<!--issue #33 cover-dated April 1954-->, Namor lost his ankle wings ... restored in Sub-Mariner Comics #38 (Feb. 1955)",
+     "source_url": "https://en.wikipedia.org/wiki/Namor",
+     "note": "Start taken from an HTML comment in the Namor wikitext ('issue #33 cover-dated April 1954'), consistent with #38 (Feb. 1955). End date and last issue number not found."
+    }
+   ]
+  },
+  {
+   "id": "human-torch-comics-comic",
+   "title": "Human Torch Comics (1940)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Human Torch (android)",
+   "imprint": null,
+   "characters": [
+    "Human Torch"
+   ],
+   "tie_in_titles": [],
+   "notes": "Timely Comics series. Wikipedia text calls the solo book 'The Human Torch'; Human Torch Comics is the common title.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Original run (1940–1949)",
+     "issues": "#2–35",
+     "issue_count": null,
+     "start": "1940",
+     "end": "1949-03",
+     "status": "released",
+     "date_quote": "The Human Torch (premiering with issue #2, Fall 1940, having taken over the numbering of the defunct Red Raven Comics) ... The Human Torch with #35 (March 1949)",
+     "source_url": "https://en.wikipedia.org/wiki/Human_Torch_(android)",
+     "note": "First issue is numbered #2 (Fall 1940; the series took over Red Raven Comics numbering). Season-only start so the year is written. Issue count not stated (collected editions show #5A and #5B)."
+    },
+    {
+     "key": "revival-1954",
+     "label": "Revival (1954)",
+     "issues": "#36–38",
+     "issue_count": 3,
+     "start": "1954-04",
+     "end": "1954-08",
+     "status": "released",
+     "date_quote": "The solo title The Human Torch returned for issues #36-38 (April-Aug. 1954) before again being canceled.",
+     "source_url": "https://en.wikipedia.org/wiki/Human_Torch_(android)"
+    }
+   ]
+  },
+  {
+   "id": "all-winners-comics-comic",
+   "title": "All Winners Comics (1941)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "All Winners Comics",
+   "imprint": null,
+   "characters": [
+    "Captain America",
+    "Human Torch",
+    "Sub-Mariner"
+   ],
+   "tie_in_titles": [],
+   "notes": "Timely Comics. The 2009 All Winners Comics 70th Anniversary Special one-shot (Oct 2009) is not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1941–1947)",
+     "issues": "#1–19, #21",
+     "issue_count": 20,
+     "start": "1941",
+     "end": "1947",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) Summer 1941 - Winter 1946/47 (vol. 2) Aug. 1948 | issues = (vol. 1) 20 ... numbered #1-19 and #21 (Summer 1941 - Winter 1946/47)",
+     "source_url": "https://en.wikipedia.org/wiki/All_Winners_Comics",
+     "note": "Seasonal dates written as years (end 'Winter 1946/47' -> 1947). No issue #20 was published. Features the All-Winners Squad."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1948)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1948-08",
+     "end": "1948-08",
+     "status": "released",
+     "date_quote": "| date = (vol. 1) Summer 1941 - Winter 1946/47 (vol. 2) Aug. 1948 | issues = (vol. 1) 20 (vol. 2) 1",
+     "source_url": "https://en.wikipedia.org/wiki/All_Winners_Comics",
+     "note": "Retitled later as All-Western Winners, Western Winners, Black Rider, Western Tales of Black Rider and Gunsmoke Western."
+    }
+   ]
+  },
+  {
+   "id": "invaders-comic",
+   "title": "The Invaders",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Invaders (comics)",
+   "imprint": null,
+   "characters": [
+    "Captain America",
+    "Human Torch",
+    "Sub-Mariner"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Vol. 1 (1975-79) is the WWII-set team book. Avengers/Invaders (2008-09, co-published with Dynamite) not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1975–1979)",
+     "issues": "#1–41",
+     "issue_count": 41,
+     "start": "1975-08",
+     "end": "1979-09",
+     "status": "released",
+     "date_quote": "The Invaders | vol. 1 | #1–41 | Aug 1975 – Sep 1979",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)",
+     "note": "Plus Annual #1 (1977) and Giant-Size #1 (Jun 1975)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1993)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1993-05",
+     "end": "1993-08",
+     "status": "released",
+     "date_quote": "The Invaders | vol. 2 | #1–4 | May 1993 – Aug 1993",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2019–2020)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2019-03",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "The Invaders | vol. 3 | #1–12 | Mar 2019 – Feb 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "new-invaders",
+     "label": "The New Invaders (2004–2005)",
+     "issues": "#0–9",
+     "issue_count": 10,
+     "start": "2004-08",
+     "end": "2005-06",
+     "status": "released",
+     "date_quote": "The New Invaders | #0–9 | Aug 2004 – Jun 2005",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "all-new-invaders",
+     "label": "All-New Invaders (2014–2015)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2014-03",
+     "end": "2015-04",
+     "status": "released",
+     "date_quote": "All-New Invaders | #1–15 | Mar 2014 – Apr 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    },
+    {
+     "key": "invaders-now",
+     "label": "Invaders Now! (2010–2011)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2010-11",
+     "end": "2011-03",
+     "status": "released",
+     "date_quote": "Invaders Now! | #1–5 | Nov 2010 – Mar 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    }
+   ]
+  },
+  {
+   "id": "x-men-1991-comic",
+   "title": "X-Men (vol. 2, 1991)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Men (comic book)",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). The Wikipedia list writes the 1991 series as vol. 2.",
+   "volumes": [
+    {
+     "key": "vol-2-1991",
+     "label": "Vol. 2 (1991–2001)",
+     "issues": "#1–113, -1",
+     "issue_count": 114,
+     "start": "1991-10",
+     "end": "2001-06",
+     "status": "released",
+     "date_quote": "X-Men | vol. 2 | #1–113, -1 | Oct 1991 – Jun 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Count includes issue #-1. Continued as New X-Men vol. 1 for #114-156 (see new-x-men-comic)."
+    },
+    {
+     "key": "vol-2-2004",
+     "label": "Vol. 2 continued (2004–2008)",
+     "issues": "#157–207",
+     "issue_count": 51,
+     "start": "2004-07",
+     "end": "2008-03",
+     "status": "released",
+     "date_quote": "X-Men | vol. 2 | #157–207 | Jul 2004 – Mar 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Numbering continued from New X-Men vol. 1; continued as X-Men: Legacy from #208."
+    }
+   ]
+  },
+  {
+   "id": "new-x-men-comic",
+   "title": "New X-Men",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "New X-Men",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Vol. 1 (2001-2004) is the run that took over X-Men vol. 2 numbering; vol. 2 (2004-2008) is a separate series by the same title.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2001–2004)",
+     "issues": "#114–156",
+     "issue_count": 43,
+     "start": "2001-07",
+     "end": "2004-06",
+     "status": "released",
+     "date_quote": "New X-Men | vol. 1 | #114–156 | Jul 2001 – Jun 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Continued from X-Men vol. 2; continued as X-Men vol. 2 #157 onward."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2004–2008)",
+     "issues": "#1–46",
+     "issue_count": 46,
+     "start": "2004-07",
+     "end": "2008-03",
+     "status": "released",
+     "date_quote": "New X-Men | vol. 2 | #1–46 | Jul 2004 – Mar 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "x-men-legacy-comic",
+   "title": "X-Men: Legacy",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Men: Legacy",
+   "imprint": null,
+   "characters": [
+    "X-Men"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2008–2012)",
+     "issues": "#208–275 260.1",
+     "issue_count": 69,
+     "start": "2008-04",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "X-Men Legacy | vol. 1 | #208–275 260.1 | Apr 2008 – Dec 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Continued from X-Men vol. 2; count includes #260.1. Plus Annual #1 (2009)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2013–2014)",
+     "issues": "#1–24, 300",
+     "issue_count": 25,
+     "start": "2013-01",
+     "end": "2014-05",
+     "status": "released",
+     "date_quote": "X-Men Legacy | vol. 2 | #1–24, 300 | Jan 2013 – May 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Renumbered after #24 to #300; count includes #300."
+    }
+   ]
+  },
+  {
+   "id": "x-force-comic",
+   "title": "X-Force",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "X-Force",
+   "imprint": null,
+   "characters": [
+    "X-Force",
+    "Cable",
+    "Wolverine"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Vol. 2 (2004-05), vol. 4 (2014-15) and vols. 5-7 (2019-2025) are in the list but were not requested; see _meta.skipped.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1991–2002)",
+     "issues": "#1–129, -1",
+     "issue_count": 130,
+     "start": "1991-08",
+     "end": "2002-08",
+     "status": "released",
+     "date_quote": "X-Force | vol. 1 | #1–129, -1 | Aug 1991 – Aug 2002",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Count includes issue #-1."
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2008–2010)",
+     "issues": "#1–28",
+     "issue_count": 28,
+     "start": "2008-04",
+     "end": "2010-09",
+     "status": "released",
+     "date_quote": "X-Force | vol. 3 | #1–28 | Apr 2008 – Sep 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)"
+    }
+   ]
+  },
+  {
+   "id": "uncanny-x-force-comic",
+   "title": "Uncanny X-Force",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Uncanny X-Force",
+   "imprint": null,
+   "characters": [
+    "X-Force"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2010–2013)",
+     "issues": "#1–35 5.1, 19.1",
+     "issue_count": 37,
+     "start": "2010-12",
+     "end": "2013-02",
+     "status": "released",
+     "date_quote": "Uncanny X-Force | vol. 1 | #1–35 5.1, 19.1 | Dec 2010 – Feb 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "Count includes #5.1 and #19.1."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2013–2014)",
+     "issues": "#1–17",
+     "issue_count": 17,
+     "start": "2013-03",
+     "end": "2014-03",
+     "status": "released",
+     "date_quote": "Uncanny X-Force | vol. 2 | #1–17 | Mar 2013 – Mar 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    }
+   ]
+  },
+  {
+   "id": "excalibur-comic",
+   "title": "Excalibur",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Excalibur (comics)",
+   "imprint": null,
+   "characters": [
+    "Excalibur"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1988–1998)",
+     "issues": "#1–125, -1",
+     "issue_count": 126,
+     "start": "1988-10",
+     "end": "1998-10",
+     "status": "released",
+     "date_quote": "Excalibur | vol. 1 | #1–125, -1 | Oct 1988 – Oct 1998",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Count includes #-1. Plus Annual #1-2 (1993-1994)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2001)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2001-02",
+     "end": "2001-05",
+     "status": "released",
+     "date_quote": "Excalibur | vol. 2 | #1–4 | Feb 2001 – May 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2004–2005)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "2004-07",
+     "end": "2005-07",
+     "status": "released",
+     "date_quote": "Excalibur | vol. 3 | #1–14 | Jul 2004 – Jul 2005",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2019–2022)",
+     "issues": "#1–26",
+     "issue_count": 26,
+     "start": "2019-12",
+     "end": "2022-02",
+     "status": "released",
+     "date_quote": "Excalibur | vol. 4 | #1–26 | Dec 2019 – Feb 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    }
+   ]
+  },
+  {
+   "id": "thunderbolts-comic",
+   "title": "Thunderbolts",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Thunderbolts (comics)",
+   "imprint": null,
+   "characters": [
+    "Thunderbolts"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Thunderbolts vols. 5+ (2020s) and the 2011/2021 limited series not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1997–2003)",
+     "issues": "#1–81",
+     "issue_count": 81,
+     "start": "1997-04",
+     "end": "2003-09",
+     "status": "released",
+     "date_quote": "Thunderbolts | vol. 1 | #1–81 | Apr 1997 – Sep 2003",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "Continued as New Thunderbolts."
+    },
+    {
+     "key": "new-thunderbolts",
+     "label": "New Thunderbolts (2005–2006)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2005-01",
+     "end": "2006-04",
+     "status": "released",
+     "date_quote": "New Thunderbolts | #1–18 | Jan 2005 – Apr 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Dual numbered #82-99; continued as Thunderbolts vol. 2 (list note)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2006–2012)",
+     "issues": "#100–174, 163.1",
+     "issue_count": 76,
+     "start": "2006-05",
+     "end": "2012-07",
+     "status": "released",
+     "date_quote": "Thunderbolts | vol. 2 | #100–174, 163.1 | May 2006 – Jul 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "Continued from New Thunderbolts; count includes #163.1."
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2013–2014)",
+     "issues": "#1–32",
+     "issue_count": 32,
+     "start": "2013-02",
+     "end": "2014-12",
+     "status": "released",
+     "date_quote": "Thunderbolts | vol. 3 | #1–32 | Feb 2013 – Dec 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2016–2017)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2016-07",
+     "end": "2017-06",
+     "status": "released",
+     "date_quote": "Thunderbolts | vol. 4 | #1–12 | Jul 2016 – Jun 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    }
+   ]
+  },
+  {
+   "id": "runaways-comic",
+   "title": "Runaways",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Runaways (comics)",
+   "imprint": null,
+   "characters": [
+    "Runaways"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). No vol. 4 row was found in the list, so none is written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2003–2004)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2003-07",
+     "end": "2004-11",
+     "status": "released",
+     "date_quote": "Runaways | vol. 1 | #1–18 | Jul 2003 – Nov 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2005–2008)",
+     "issues": "#1–30",
+     "issue_count": 30,
+     "start": "2005-04",
+     "end": "2008-08",
+     "status": "released",
+     "date_quote": "Runaways | vol. 2 | #1–30 | Apr 2005 – Aug 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2008–2009)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "2008-10",
+     "end": "2009-11",
+     "status": "released",
+     "date_quote": "Runaways | vol. 3 | #1–14 | Oct 2008 – Nov 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2017–2021)",
+     "issues": "#1–38",
+     "issue_count": 38,
+     "start": "2017-11",
+     "end": "2021-10",
+     "status": "released",
+     "date_quote": "Runaways | vol. 5 | #1–38 | Nov 2017 – Oct 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "young-avengers-comic",
+   "title": "Young Avengers",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Young Avengers",
+   "imprint": null,
+   "characters": [
+    "Young Avengers"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2005–2006)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2005-04",
+     "end": "2006-08",
+     "status": "released",
+     "date_quote": "Young Avengers | vol. 1 | #1–12 | Apr 2005 – Aug 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Plus Special #1 (Feb 2006)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2013–2014)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2013-03",
+     "end": "2014-03",
+     "status": "released",
+     "date_quote": "Young Avengers | vol. 2 | #1–15 | Mar 2013 – Mar 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)"
+    }
+   ]
+  },
+  {
+   "id": "nova-comic",
+   "title": "Nova",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Nova (comics)",
+   "imprint": null,
+   "characters": [
+    "Nova"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Vol. 4 (2007) is the Richard Rider relaunch (character not stated in the list row). Nova: Centurion (2026) and the 2006 limited series not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1976–1979)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "1976-09",
+     "end": "1979-05",
+     "status": "released",
+     "date_quote": "Nova | vol. 1 | #1–25 | Sep 1976 – May 1979",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1994–1995)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "1994-01",
+     "end": "1995-06",
+     "status": "released",
+     "date_quote": "Nova | vol. 2 | #1–18 | Jan 1994 – Jun 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1999)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "1999-05",
+     "end": "1999-11",
+     "status": "released",
+     "date_quote": "Nova | vol. 3 | #1–7 | May 1999 – Nov 1999",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2007–2010)",
+     "issues": "#1–36",
+     "issue_count": 36,
+     "start": "2007-06",
+     "end": "2010-06",
+     "status": "released",
+     "date_quote": "Nova | vol. 4 | #1–36 | Jun 2007 – Jun 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2013–2015)",
+     "issues": "#1–31",
+     "issue_count": 31,
+     "start": "2013-04",
+     "end": "2015-07",
+     "status": "released",
+     "date_quote": "Nova | vol. 5 | #1–31 | Apr 2013 – Jul 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2016)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "2016-01",
+     "end": "2016-12",
+     "status": "released",
+     "date_quote": "Nova | vol. 6 | #1–11 | Jan 2016 – Dec 2016",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2017)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "2017-02",
+     "end": "2017-06",
+     "status": "released",
+     "date_quote": "Nova | vol. 7 | #1–7 | Feb 2017 – Jun 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "alias-comic",
+   "title": "Alias",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Alias (comics)",
+   "imprint": null,
+   "characters": [
+    "Jessica Jones"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). No imprint verified per volume (vol. 1 was a Marvel MAX title: not checked).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2001–2004)",
+     "issues": "#1–28",
+     "issue_count": 28,
+     "start": "2001-11",
+     "end": "2004-01",
+     "status": "released",
+     "date_quote": "Alias | vol. 1 | #1–28 | Nov 2001 – Jan 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (Alias: Red Band) (2026)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2026-05",
+     "end": "2026-09",
+     "status": "released",
+     "date_quote": "Alias | vol. 2 | #1–5 | May 2026 – Sep 2026",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    }
+   ]
+  },
+  {
+   "id": "the-defenders-comic",
+   "title": "The Defenders",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Defenders (comics)",
+   "imprint": null,
+   "characters": [
+    "Defenders"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). No vol. 3 row found under this title; not written. Defenders of Dynatron City (1992) is a video-game tie-in, not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1972–1986)",
+     "issues": "#1–152",
+     "issue_count": 152,
+     "start": "1972-08",
+     "end": "1986-02",
+     "status": "released",
+     "date_quote": "Defenders | vol. 1 | #1–152 | Aug 1972 – Feb 1986",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Titled The Defenders for #1-139 and The New Defenders for #140-152 (list note). Plus Giant-Size #1-5 (Jul 1974 - Jul 1975)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2001–2002)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2001-03",
+     "end": "2002-02",
+     "status": "released",
+     "date_quote": "Defenders | vol. 2 | #1–12 | Mar 2001 – Feb 2002",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Continued as The Order vol. 1."
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2012–2013)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2012-02",
+     "end": "2013-01",
+     "status": "released",
+     "date_quote": "Defenders | vol. 4 | #1–12 | Feb 2012 – Jan 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2017–2018)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2017-04",
+     "end": "2018-04",
+     "status": "released",
+     "date_quote": "Defenders | vol. 5 | #1–10 | Apr 2017 – Apr 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    }
+   ]
+  },
+  {
+   "id": "eternals-comic",
+   "title": "The Eternals",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Eternals (comics)",
+   "imprint": null,
+   "characters": [
+    "Eternals"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). The 2006 revival is vol. 3 in the list and the 2008 series is vol. 4.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1976–1978)",
+     "issues": "#1–19",
+     "issue_count": 19,
+     "start": "1976-07",
+     "end": "1978-01",
+     "status": "released",
+     "date_quote": "Eternals | vol. 1 | #1–19 | Jul 1976 – Jan 1978",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Titled The Eternals (list note). Plus Annual #1 (1977)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1985–1986)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1985-10",
+     "end": "1986-09",
+     "status": "released",
+     "date_quote": "Eternals | vol. 2 | #1–12 | Oct 1985 – Sep 1986",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2006–2007)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "2006-08",
+     "end": "2007-03",
+     "status": "released",
+     "date_quote": "Eternals | vol. 3 | #1–7 | Aug 2006 – Mar 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2008–2009)",
+     "issues": "#1–9",
+     "issue_count": 9,
+     "start": "2008-08",
+     "end": "2009-05",
+     "status": "released",
+     "date_quote": "Eternals | vol. 4 | #1–9 | Aug 2008 – May 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Plus Annual #1 (2009)."
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2021–2022)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2021-03",
+     "end": "2022-07",
+     "status": "released",
+     "date_quote": "Eternals | vol. 5 | #1–12 | Mar 2021 – Jul 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    }
+   ]
+  },
+  {
+   "id": "inhumans-comic",
+   "title": "Inhumans",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Inhumans",
+   "imprint": null,
+   "characters": [
+    "Inhumans"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Vols. 2-4 are limited series. Imprint attribution (Marvel Knights for 1998 and 2003) not verified. Inhumans (2008, 2010 minis), Attilan Rising and other minis not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1975–1977)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1975-10",
+     "end": "1977-08",
+     "status": "released",
+     "date_quote": "Inhumans | vol. 1 | #1–12 | Oct 1975 – Aug 1977",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1998–1999)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1998-11",
+     "end": "1999-10",
+     "status": "released",
+     "date_quote": "Inhumans | vol. 2 | #1–12 | Nov 1998 – Oct 1999",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2000)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2000-06",
+     "end": "2000-10",
+     "status": "released",
+     "date_quote": "Inhumans | vol. 3 | #1–4 | Jun 2000 – Oct 2000",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2003–2004)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2003-06",
+     "end": "2004-06",
+     "status": "released",
+     "date_quote": "Inhumans | vol. 4 | #1–12 | Jun 2003 – Jun 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    }
+   ]
+  },
+  {
+   "id": "onslaught-saga-event",
+   "title": "Onslaught",
+   "type": "crossover-event",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Onslaught (Marvel Comics)",
+   "imprint": null,
+   "characters": [
+    "X-Men",
+    "Avengers",
+    "Fantastic Four"
+   ],
+   "tie_in_titles": [],
+   "notes": "Leads to the Heroes Reborn relaunch (existing title heroes-reborn-1996-event). Tie-in issues not enumerated.",
+   "volumes": [
+    {
+     "key": "onslaught-saga",
+     "label": "Onslaught Saga (1996)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1996-08",
+     "end": "1998-10",
+     "status": "released",
+     "date_quote": "Onslaught Saga | August 1996 - October 1998 | Event | ... (X-Men #53, June 1996, Onslaught: X-Men Special, August 1996, Onslaught: Marvel Universe, October 1996).",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_Marvel_Comics_crossover_events",
+     "note": "Range as printed in the crossover-events table. The October 1998 end looks like it includes aftermath (the table's own examples stop at Onslaught: Marvel Universe, Oct 1996; the list shows Onslaught: Epilogue Feb 1997). Prologue X-Men #53 is June 1996 in the table but May 1996 in the Onslaught article infobox: sources disagree."
+    }
+   ]
+  },
+  {
+   "id": "the-marvels-project-comic",
+   "title": "The Marvels Project",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "The Marvels Project",
+   "imprint": null,
+   "characters": [
+    "Captain America",
+    "Human Torch",
+    "Namor"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). Retells the 1939-1941 period; no in-universe date claimed.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2009–2010)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2009-10",
+     "end": "2010-07",
+     "status": "released",
+     "date_quote": "The Marvels Project | #1–8 | Oct 2009 – Jul 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    }
+   ]
+  },
+  {
+   "id": "wolverine-origin-comic",
+   "title": "Wolverine: Origin",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Wolverine: Origin",
+   "imprint": null,
+   "characters": [
+    "Wolverine"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia title: Origin (also Wolverine: Origin / Origin: The True Story of Wolverine). Not the Marvel Knights Animation motion comic (existing title wolverine-origin) nor Wolverine: Origins (2006-2010).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2001–2002)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2001-11",
+     "end": "2002-07",
+     "status": "released",
+     "date_quote": "Origin ... is a six-issue comic book limited series published by Marvel Comics from November 2001 to July 2002 | date = November 2001 - July 2002 | issues = 6",
+     "source_url": "https://en.wikipedia.org/wiki/Wolverine:_Origin"
+    }
+   ]
+  },
+  {
+   "id": "magneto-testament-comic",
+   "title": "X-Men: Magneto Testament",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Magneto (Marvel Comics character)",
+   "imprint": null,
+   "characters": [
+    "Magneto"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates). The Magneto article calls it 'a trade paperback novel ... released in September 2008', which disagrees with the list's limited-series dates (Nov 2008 - Mar 2009); the list is used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2008–2009)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2008-11",
+     "end": "2009-03",
+     "status": "released",
+     "date_quote": "X-Men | Magneto Testament | #1–5 | Nov 2008 – Mar 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)"
+    }
+   ]
+  },
+  {
+   "id": "spider-men-comic",
+   "title": "Spider-Men",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Spider-Men",
+   "imprint": null,
+   "characters": [
+    "Spider-Man",
+    "Miles Morales"
+   ],
+   "tie_in_titles": [],
+   "notes": "Crossover between two continuities: filed under marvel-616-comics only; the Earth-1610 side is a cross-continuity link, never a shared ordering.",
+   "volumes": [
+    {
+     "key": "spider-men-2012",
+     "label": "Spider-Men (2012)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2012-08",
+     "end": "2012-11",
+     "status": "released",
+     "date_quote": "Spider-Men | #1–5 | Aug 2012 – Nov 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Crossover of the Earth-616 Peter Parker and the Ultimate Marvel (Earth-1610) Miles Morales; both realities appear. Wikipedia: the five-issue 2012 miniseries features 'Peter Parker, the original Spider-Man, and Miles Morales, the second and current Ultimate Marvel version of Spider-Man' in a crossover."
+    },
+    {
+     "key": "spider-men-ii",
+     "label": "Spider-Men II (2017–2018)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2017-09",
+     "end": "2018-02",
+     "status": "released",
+     "date_quote": "Spider-Men | II | #1–5 | Sep 2017 – Feb 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Sequel; the list gives the dates only. Realities involved for the sequel were not quoted."
+    }
+   ]
+  },
+  {
+   "id": "avengers-armageddon-comic",
+   "title": "Avengers: Armageddon",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Avengers (comics)",
+   "imprint": null,
+   "characters": [
+    "Avengers"
+   ],
+   "tie_in_titles": [],
+   "notes": "Confirmed to exist on Wikipedia (publications list and List of Avengers titles).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2026)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2026-08",
+     "end": "2026-12",
+     "status": "ongoing",
+     "date_quote": "Avengers | Armageddon | #1-5 | Aug 2026 - Dec 2026 | limited series",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)",
+     "note": "The List of Avengers titles article gives 'Avengers: Armageddon #1-5 [#803-807] (June 2026 - October 2026)', which conflicts with the publications list (Aug-Dec 2026); the publications list value is written. Status is 'ongoing' because the Dec 2026 cover date had not clearly passed on the fetch date (2026-12-02). Wikipedia has no standalone article."
+    }
+   ]
+  },
+  {
+   "id": "ultimates-3-comic",
+   "title": "The Ultimates 3",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimates 3",
+   "imprint": null,
+   "characters": [
+    "Ultimates"
+   ],
+   "tie_in_titles": [],
+   "notes": "Ultimate Marvel imprint; sequel to The Ultimates 2 and prelude to Ultimatum (Ultimates 3 article).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2008)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2008-02",
+     "end": "2008-11",
+     "status": "released",
+     "date_quote": "The Ultimates 3 | #1–5 | Feb 2008 – Nov 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "The article infobox gives Dec 5, 2007 - Sep 24, 2008 (release dates); the list's cover dates are written. Full title The Ultimates 3: Who Killed the Scarlet Witch?."
+    }
+   ]
+  },
+  {
+   "id": "ultimate-comics-avengers-comic",
+   "title": "Ultimate Comics: Avengers",
+   "type": "comic",
+   "continuity": "ultimate-marvel-1610",
+   "enwiki": "Ultimate Comics: Avengers",
+   "imprint": null,
+   "characters": [
+    "Ultimates"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates are cover dates from the Wikipedia publications list (columns title / series / issues / dates).",
+   "volumes": [
+    {
+     "key": "avengers-1-3",
+     "label": "Ultimate Comics: Avengers (2009–2011)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2009-10",
+     "end": "2011-03",
+     "status": "released",
+     "date_quote": "Ultimate Avengers | #1–18 | Oct 2009 – Mar 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "The list row 'Ultimate Avengers #1-18' links to the Ultimate Comics: Avengers article; the Ultimate Marvel article describes three 6-issue series (Avengers 2009-2010, Avengers 2 2010, Avengers 3 2010-2011)."
+    },
+    {
+     "key": "vs-new-ultimates",
+     "label": "Ultimate Comics: Avengers vs. New Ultimates (2011)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2011-04",
+     "end": "2011-09",
+     "status": "released",
+     "date_quote": "Ultimate Avengers vs. New Ultimates | #1–6 | Apr 2011 – Sep 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    }
+   ]
+  },
+  {
+   "id": "ultimate-spider-man-incursion-comic",
+   "title": "Ultimate Spider-Man: Incursion",
+   "type": "comic",
+   "continuity": "ultimate-universe-6160",
+   "enwiki": "Ultimate Spider-Man: Incursion",
+   "imprint": null,
+   "characters": [
+    "Miles Morales",
+    "Peter Parker"
+   ],
+   "tie_in_titles": [],
+   "notes": "Confirmed on Wikipedia. Filed under ultimate-universe-6160 (set on Earth-6160 per the article); no merge with Earth-616.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2025)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2025-08",
+     "end": "2025-12",
+     "status": "released",
+     "date_quote": "Ultimate Spider-Man | Incursion | #1–5 | Aug 2025 – Dec 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "The article infobox gives June 2025 - October 2025; the list's Aug-Dec 2025 cover dates are written. The article describes a crossover between Miles Morales: Spider-Man and Ultimate Spider-Man 'set on Earth-6160'."
+    }
+   ]
+  },
+  {
+   "id": "old-man-logan-comic",
+   "title": "Old Man Logan",
+   "type": "comic",
+   "continuity": "old-man-logan",
+   "enwiki": "Old Man Logan",
+   "imprint": null,
+   "characters": [
+    "Old Man Logan",
+    "Wolverine"
+   ],
+   "tie_in_titles": [],
+   "notes": "Proposed new continuity (Wikipedia: Old Man Logan is an alternative version of Wolverine). Vol. 2 (2016-2018) follows the character after he reaches Earth-616; whether it belongs here or in marvel-616-comics is a user decision (see _meta.notes).",
+   "volumes": [
+    {
+     "key": "wolverine-arc",
+     "label": "Wolverine vol. 3 #66–72 storyline (2008–2009)",
+     "issues": "Wolverine (vol. 3) #66–72",
+     "issue_count": 7,
+     "start": "2008-06",
+     "end": "2009-06",
+     "status": "released",
+     "date_quote": "a storyline of the same name, which ran in Wolverine (Vol 3) #66-72 (June 2008 - June 2009) and which concluded in Wolverine Giant-Size Old Man Logan #1 (November 2009)",
+     "source_url": "https://en.wikipedia.org/wiki/Old_Man_Logan",
+     "note": "Story arc inside Wolverine vol. 3 (existing title wolverine-comic). Creators Mark Millar and Steve McNiven. The Earth-807128 designation appears only in an image file name in the article wikitext, not in prose."
+    },
+    {
+     "key": "giant-size",
+     "label": "Giant-Size (2009)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2009-11",
+     "end": "2009-11",
+     "status": "released",
+     "date_quote": "Old Man Logan Giant-Size | #1 | Nov 2009 | one-shot",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "One-shot that concluded the storyline (Old Man Logan article)."
+    },
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2015)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2015-07",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "Old Man Logan | vol. 1 | #1–5 | Jul 2015 – Dec 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Secret Wars (2015) tie-in (list note)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2016–2018)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2016-03",
+     "end": "2018-12",
+     "status": "released",
+     "date_quote": "Old Man Logan | vol. 2 | #1–50 | Mar 2016 – Dec 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "The list also shows Annual #1 (2018)."
+    }
+   ]
+  },
+  {
+   "id": "squadron-supreme-1985-comic",
+   "title": "Squadron Supreme",
+   "type": "comic",
+   "continuity": "squadron-supreme-earth-712",
+   "enwiki": "Squadron Supreme",
+   "imprint": null,
+   "characters": [
+    "Hyperion",
+    "Nighthawk",
+    "Doctor Spectrum"
+   ],
+   "tie_in_titles": [],
+   "notes": "Proposed new continuity: the team's own world (the Squadron Supreme article labels its Hyperion and Doctor Spectrum as Earth-712). Vols. 2-4 (2006, 2008, 2016) are other versions and are not written.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1985–1986)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1985-09",
+     "end": "1986-08",
+     "status": "released",
+     "date_quote": "Squadron Supreme | vol. 1 | #1–12 | Sep 1985 – Aug 1986",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Squadron Supreme article: 'in 1985 was featured in a self-titled twelve-issue limited series by Mark Gruenwald'. The 1989 graphic novel sequel Squadron Supreme: Death of a Universe is not written (no date read)."
+    }
+   ]
+  }
+ ]
+}

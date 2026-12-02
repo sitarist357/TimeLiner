@@ -15,7 +15,7 @@ const sk = (d: string | null | undefined) => (!d ? "9999" : d.length === 4 ? `${
 const write = (f: string, v: unknown) => writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 const W = (p: string) => `https://en.wikipedia.org/wiki/${encodeURIComponent(p.replace(/ /g, '_')).replace(/%2F/g, '/').replace(/%3A/g, ':').replace(/%2C/g, ',').replace(/%27/g, "'").replace(/%28/g, '(').replace(/%29/g, ')')}`;
 
-interface Vol { imprint?: string | null; key: string; label: string; issues?: string | null; issue_count?: number | null; start: string | null; end: string | null; status?: string; era?: string; date_quote?: string; source_url?: string }
+interface Vol { uid?: string; imprint?: string | null; key: string; label: string; issues?: string | null; issue_count?: number | null; start: string | null; end: string | null; status?: string; era?: string; date_quote?: string; source_url?: string }
 interface RTitle { id: string; title: string; type: string; continuity: string; enwiki: string | null; imprint?: string | null; characters?: string[]; adapted_by?: string[]; tie_in_titles?: string[]; notes?: string; volumes: Vol[] }
 interface RImprint { id: string; name: string; parent: string; from?: number | null; to?: number | null; source_url?: string; quote?: string }
 interface Research { _meta: { publisher: string; part: string }; imprints?: RImprint[]; titles: RTitle[] }
@@ -62,14 +62,44 @@ const CONTS: Record<string, { id: string; name: string; short: string; kind: 'sh
     { id: 'batman-66-comics', name: 'Batman \'66 (comics)', short: 'Batman \'66', kind: 'shared', desc: 'Comics continuing the 1966 Batman TV series, with its crossovers.', src: [W('Batman \'66')] },
     { id: 'batman-white-knight', name: 'Batman: White Knight (Murphyverse)', short: 'White Knight', kind: 'shared', desc: 'Sean Murphy\'s White Knight books and spin-offs: one reality.', src: [W('Batman: White Knight')] },
     { id: 'dc-animated-universe-comics', name: 'DC Animated Universe comics', short: 'DCAU comics', kind: 'shared', desc: 'Comics continuing the DC animated series (Batman Beyond, Justice League Unlimited). Kept apart from the shows until tie-ins are decided.', src: [W('Batman Beyond (comics)')] },
+    // Added 2026-12-02 after the continuity check (data/sources/research/comics-continuity-check-2026-12-02.json).
+    { id: 'dark-knight-earth-31', name: 'The Dark Knight (Earth-31, Frank Miller)', short: 'Dark Knight', kind: 'shared', desc: 'The Dark Knight Returns and its sequels, one future reality (Earth-31 in the DC Database).', src: ['https://dc.fandom.com/wiki/Earth-31'] },
+    { id: 'joker-damned', name: 'Joker and Batman: Damned (Azzarello and Bermejo)', short: 'Joker / Damned', kind: 'shared', desc: 'Joker (2008) and Batman: Damned, which "begins shortly after the events of Joker" (Wikipedia), outside the main line.', src: [W('Batman: Damned')] },
+    { id: 'milestone-dakotaverse', name: 'Milestone (Dakotaverse)', short: 'Milestone', kind: 'shared', desc: 'The Milestone books, which took place in a different continuity from the DC Universe (Wikipedia); Milestone Returns (2020) is grouped with them, as no source says it is a separate reality.', src: [W('Milestone Media')] },
+    { id: 'watchmen-comics', name: 'Watchmen (comics)', short: 'Watchmen', kind: 'shared', desc: 'Watchmen, its own world; the DC main line meets it in The Button and Doomsday Clock (linked, never merged).', src: [W('Watchmen'), W('Doomsday Clock')] },
   ],
 };
+// Marvel continuities added 2026-12-02 after the continuity check.
+CONTS.marvel!.push(
+  { id: 'guardians-earth-691', name: 'Guardians of the Galaxy (Earth-691, 31st century)', short: 'Guardians 3000', kind: 'shared', desc: 'The original 31st-century Guardians of the Galaxy (Vance Astro, Yondu, Charlie-27) of Earth-691, not Earth-616.', src: ['https://marvel.fandom.com/wiki/Earth-691'] },
+  { id: 'marvel-2099-earth-2099', name: 'Marvel 2099 (Earth-2099, 2019–)', short: '2099 (2019–)', kind: 'shared', desc: 'The 2019 relaunch of the 2099 line: a new future reality (Earth-2099) that overwrote the original Earth-928 one.', src: ['https://marvel.fandom.com/wiki/Earth-2099'] },
+  { id: 'spider-gwen-earth-65', name: 'Spider-Gwen (Earth-65)', short: 'Spider-Gwen', kind: 'shared', desc: 'Gwen Stacy\'s world, Earth-65. Later volumes move her to Earth-616 (not checked volume by volume).', src: [W('Spider-Gwen')] },
+  { id: 'marvel-zombies-earth-2149', name: 'Marvel Zombies (Earth-2149)', short: 'Marvel Zombies', kind: 'shared', desc: 'The Marvel Zombies reality and its direct sequels and prequels. Some later volumes (2015 Secret Wars tie-in, Resurrection, Black White & Blood, Dawn of Decay, 2025) are not checked against Earth-2149.', src: ['https://marvel.fandom.com/wiki/Earth-2149'] },
+  { id: 'old-man-logan', name: 'Old Man Logan (alternate future, Earth-807128)', short: 'Old Man Logan', kind: 'shared', desc: 'The future of Old Man Logan, introduced in Wolverine vol. 3 #66 (2008). His later series set after he reaches Earth-616 are in the Earth-616 line.', src: [W('Old Man Logan')] },
+  { id: 'squadron-supreme-earth-712', name: 'Squadron Supreme (Earth-712)', short: 'Squadron Supreme', kind: 'shared', desc: 'The Squadron Supreme on their own world (Earth-712), not Earth-616.', src: [W('Squadron Supreme')] },
+  { id: 'age-of-apocalypse-earth-295', name: 'Age of Apocalypse (Earth-295)', short: 'Age of Apocalypse', kind: 'shared', desc: 'The Age of Apocalypse reality, Earth-295.', src: [W('Age of Apocalypse')] },
+);
+// Volumes that belong to another reality than the rest of their series: moved to a title of their own, keeping their
+// unit ids (watched state stays). `since` picks volumes starting in or after that year.
+const SPLIT: { from: string; keys?: string[]; since?: string; id: string; title: string; continuity: string }[] = [
+  { from: 'old-man-logan-comic', keys: ['vol-2'], id: 'old-man-logan-616-comic', title: 'Old Man Logan (2016–2018)', continuity: 'marvel-616-comics' },
+  { from: 'guardians-of-the-galaxy-comic', keys: ['vol-1'], id: 'guardians-of-the-galaxy-1990-comic', title: 'Guardians of the Galaxy (1990, 31st century)', continuity: 'guardians-earth-691' },
+  ...([['spider-man-2099-extras-comic', 'Spider-Man 2099 (2019–)'], ['doom-2099-comic', 'Doom 2099 (2019–)'], ['punisher-2099-comic', 'Punisher 2099 (2019–)'], ['ghost-rider-2099-comic', 'Ghost Rider 2099 (2019–)'], ['fantastic-four-2099-comic', 'Fantastic Four 2099 (2019–)']] as const)
+    .map(([from, title]) => ({ from, since: '2019', id: `${from.replace(/-comic$/, '')}-earth-2099-comic`, title, continuity: 'marvel-2099-earth-2099' })),
+];
 // Existing titles that research later placed in a new continuity (title id → continuity).
 // Research continuity ids that clash with an existing (screen) continuity: renamed here.
 const CONT_RENAME: Record<string, string> = { 'batman-66': 'batman-66-comics' };
 const REASSIGN: Record<string, string> = {
   'sandman-comic': 'vertigo', 'hellblazer-comic': 'vertigo', 'kingdom-come-event': 'kingdom-come',
   'batman-white-knight-event': 'batman-white-knight', 'batman-curse-of-the-white-knight-event': 'batman-white-knight', 'batman-beyond-the-white-knight-event': 'batman-white-knight',
+  // continuity check 2026-12-02 (each with a source quote in the check file)
+  'batman-the-killing-joke-event': 'dc-comics-main', 'watchmen-event': 'watchmen-comics',
+  'the-dark-knight-returns-event': 'dark-knight-earth-31', 'the-dark-knight-strikes-again-event': 'dark-knight-earth-31', 'the-dark-knight-iii-the-master-race-event': 'dark-knight-earth-31',
+  'joker-event': 'joker-damned', 'batman-damned-event': 'joker-damned',
+  'spider-gwen-comic': 'spider-gwen-earth-65', 'marvel-zombies-event': 'marvel-zombies-earth-2149', 'marvel-zombies-series-comic': 'marvel-zombies-earth-2149',
+  'age-of-apocalypse-event': 'age-of-apocalypse-earth-295', 'secret-wars-2099-comic': 'marvel-comics-standalone',
+  '2099-alpha-omega-event': 'marvel-2099-earth-2099', 'conan-2099-comic': 'marvel-2099-earth-2099', 'venom-2099-comic': 'marvel-2099-earth-2099', '2099-revival-2024-2026-comic': 'marvel-2099-earth-2099',
 };
 const ERAS = ['Golden Age', 'Silver Age', 'Bronze Age', 'Post-Crisis', 'New 52', 'Rebirth', 'Infinite Frontier', 'Dawn of DC', 'All In'];
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -93,7 +123,7 @@ if (!hasStudio('dc-comics')) studios.push({ id: 'dc-comics', label: 'DC Comics',
 
 const log: string[] = [];
 for (const pub of ['marvel', 'dc'] as const) {
-  const files = ['events', 'flagship', 'gaps'].map((p) => `data/sources/research/comics-${pub}-${p}.json`).filter(existsSync);
+  const files = ['events', 'flagship', 'gaps', 'missing'].map((p) => `data/sources/research/comics-${pub}-${p}.json`).filter(existsSync);
   if (!files.length) { log.push(`${pub}: no research yet`); continue; }
   const research: Research[] = files.map(read);
   const publisher = pub === 'marvel' ? 'marvel-comics' : 'dc-comics';
@@ -137,6 +167,18 @@ for (const pub of ['marvel', 'dc'] as const) {
     prev.volumes.sort((a, b) => sk(a.start).localeCompare(sk(b.start)));
     log.push(`${pub}: ${rt.id} patched from a later research file`);
   }
+  // Split volumes into their own title (other reality); their unit ids are kept.
+  for (const s of SPLIT) {
+    const src = all.find((x) => x.id === s.from);
+    if (!src) continue;
+    const vols = src.volumes.filter((v) => (s.keys ? s.keys.includes(v.key) : !!v.start && v.start.slice(0, 4) >= s.since!));
+    if (!vols.length || vols.length === src.volumes.length) continue;
+    for (const v of vols) v.uid = `${src.id}-${slug(v.key)}`;
+    for (const v of src.volumes) if (!vols.includes(v)) v.uid ??= `${src.id}-${slug(v.key)}`;
+    src.volumes = src.volumes.filter((v) => !vols.includes(v));
+    all.push({ ...src, id: s.id, title: s.title || `${src.title} (2019–)`, continuity: s.continuity, volumes: vols, imprint: src.imprint });
+    log.push(`${pub}: ${vols.length} volume(s) of ${s.from} moved to ${s.id}`);
+  }
   const seen = new Set<string>();
   const built: any[] = [];
   for (const rt of all) {
@@ -152,7 +194,7 @@ for (const pub of ['marvel', 'dc'] as const) {
     seen.add(id);
     const page = rt.enwiki ? W(rt.enwiki) : null;
     const units = rt.volumes.map((v, i) => {
-      const uid = rt.volumes.length === 1 ? id : `${id}-${slug(v.key || `vol-${i + 1}`)}`;
+      const uid = v.uid ?? (rt.volumes.length === 1 ? id : `${id}-${slug(v.key || `vol-${i + 1}`)}`);
       const year = v.start ? Number(v.start.slice(0, 4)) : null;
       // An end given only as the start's year ("2011" after "2011-05") adds nothing and would sort before the start.
       const end = v.end && v.start && v.end.length < v.start.length && v.start.startsWith(v.end) ? null : v.end;
