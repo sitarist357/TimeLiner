@@ -9,6 +9,7 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | # | Question | Default being used |
 |---|---|---|
 | D-89 | Ultimate Universe (Earth-6160): the Marvel Database says the Maker's barrier spans 1963–2024, which would put the line in 2024. Not checked against the comics. | Not dated; left in publication order. |
+| D-90 | Official screen tie-in comics (MCU prelude comics, Batman: The Animated Series / DCAU comics, Arrowverse comics, Smallville Season 11): add them to their screen continuity, flagged as tie-ins? | Left out for now; comics waves cover the comics lines only. |
 
 ## Resolved
 
