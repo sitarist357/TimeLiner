@@ -120,5 +120,125 @@
     "description": "",
     "source_urls": [],
     "notes": "Licensed audio dramas, 1998/1999 to the present. Separate by default; no in-universe placement recorded."
+  },
+  {
+    "id": "dw-polystyle-comics",
+    "universe": "doctor-who",
+    "name": "Doctor Who Polystyle comic strip (1964-1979)",
+    "short_name": "Doctor Who Polystyle comic strip",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "TV Comic/Countdown strip; Wikipedia: material \"directly contradicted what would be shown on television\"; not the Whoniverse TV continuity.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "dw-dwm-comics",
+    "universe": "doctor-who",
+    "name": "Doctor Who Magazine comic strip (1979-)",
+    "short_name": "Doctor Who Magazine comic strip",
+    "order": 6,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Marvel UK / Panini strip \"independent of the novels and the audios\"; its own continuity, separate from TV and Big Finish.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "dw-idw-comics",
+    "universe": "doctor-who",
+    "name": "Doctor Who IDW comics (2008-2011)",
+    "short_name": "Doctor Who IDW comics",
+    "order": 7,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "IDW licensed comics; no source ties them to the TV, DWM or Titan continuities.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "dw-titan-comics",
+    "universe": "doctor-who",
+    "name": "Doctor Who Titan comics (2014-)",
+    "short_name": "Doctor Who Titan comics",
+    "order": 8,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Titan Comics per-Doctor lines that cross over with each other; separate from TV and DWM.",
+    "source_urls": [],
+    "notes": ""
   }
 ]

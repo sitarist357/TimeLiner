@@ -501,5 +501,185 @@
       "https://en.wikipedia.org/wiki/Godzilla_(franchise)"
     ],
     "notes": ""
+  },
+  {
+    "id": "godzilla-marvel-comics",
+    "universe": "godzilla-kong",
+    "name": "Godzilla (Marvel Comics, 1977-1979)",
+    "short_name": "Godzilla",
+    "order": 13,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"The series is set in the publishers' shared Marvel Universe\" - its own comic reality, separate from every Toho film continuity.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "godzilla-dark-horse-comics",
+    "universe": "godzilla-kong",
+    "name": "Godzilla (Dark Horse comics, 1987-1999)",
+    "short_name": "Godzilla",
+    "order": 14,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Dark Horse licensed series; no Wikipedia statement that it shares continuity with Marvel, IDW or the films.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "godzilla-idw-comics",
+    "universe": "godzilla-kong",
+    "name": "Godzilla (IDW Publishing, 2011-2016)",
+    "short_name": "Godzilla",
+    "order": 15,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "IDW's first licensed run. Wikipedia does not state whether these share one continuity; kept as one run, flagged for review.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "godzilla-idw-standalone-comics",
+    "universe": "godzilla-kong",
+    "name": "Godzilla (IDW stand-alone miniseries, 2021-2024)",
+    "short_name": "Godzilla",
+    "order": 16,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Later IDW miniseries with no stated link to other runs.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "godzilla-idw-kai-sei",
+    "universe": "godzilla-kong",
+    "name": "Godzilla: The Kai-Sei Era (IDW, 2025-)",
+    "short_name": "Godzilla: The Kai-Sei Era",
+    "order": 17,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"a line of comics established into a shared universe which launch in July 2025\".",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "jl-godzilla-kong",
+    "universe": "godzilla-kong",
+    "name": "Justice League vs. Godzilla vs. Kong",
+    "short_name": "Justice League vs. Godzilla vs. Kong",
+    "order": 18,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Legendary/DC crossover; separate from the MonsterVerse film continuity because it crosses into the DC Comics universe.",
+    "source_urls": [],
+    "notes": ""
   }
 ]

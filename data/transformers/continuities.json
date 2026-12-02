@@ -190,5 +190,215 @@
       "https://en.wikipedia.org/w/index.php?title=Transformers&oldid=1388165025"
     ],
     "notes": ""
+  },
+  {
+    "id": "tf-marvel-comics",
+    "universe": "transformers",
+    "name": "Transformers Marvel comics (US and UK, 1984-1994; Generation 2, Regeneration One, 84)",
+    "short_name": "Transformers Marvel comics",
+    "order": 7,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia overview) groups The Transformers, The Transformers UK, G.I. Joe and the Transformers, Headmasters, Generation 2, Regeneration One and '84: Secrets & Lies under \"Marvel Comics continuity\". Separate from the G1 cartoon continuity and from every later publisher.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tf-dreamwave-g1",
+    "universe": "transformers",
+    "name": "Dreamwave Generation One comics (2002-2004)",
+    "short_name": "Dreamwave Generation One comics",
+    "order": 8,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"Dreamwave Generation One comics continuity\"; \"The G1 stories were not bound by the previous Marvel stories nor the animated series.\"",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tf-dreamwave-unicron",
+    "universe": "transformers",
+    "name": "Dreamwave Unicron Trilogy comics (Armada, Energon)",
+    "short_name": "Dreamwave Unicron Trilogy comics",
+    "order": 9,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia overview heading \"Dreamwave Unicron Trilogy comics\"; Armada comic \"wholly its own continuity\" from the cartoon.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tf-idw-2005",
+    "universe": "transformers",
+    "name": "IDW 2005 / Hasbro Comic Book Universe (2005-2018)",
+    "short_name": "IDW 2005 / Hasbro Comic Book Universe",
+    "order": 10,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"IDW 2005 comics continuity\"; \"longest continuously running Transformers continuity\", ended by Unicron; from 2016 part of the Hasbro Comic Book Universe.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tf-idw-2019",
+    "universe": "transformers",
+    "name": "IDW 2019 continuity (2019-2022)",
+    "short_name": "IDW 2019 continuity",
+    "order": 11,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: Transformers is \"a new continuity that is separate from the Hasbro Comic Book Universe\".",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tf-energon-universe",
+    "universe": "transformers",
+    "name": "Skybound Energon Universe (2023-)",
+    "short_name": "Skybound Energon Universe",
+    "order": 12,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Skybound relaunch; Wikipedia calls the Energon Universe the \"successor\" of IDW's Hasbro Comic Book Universe, with its own continuity.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "tf-idw-beast-wars-2021",
+    "universe": "transformers",
+    "name": "IDW Beast Wars (2021-2022)",
+    "short_name": "IDW Beast Wars",
+    "order": 13,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "2021 series is a fresh restart; not stated to be in-continuity with the TV series or the 2006 IDW miniseries.",
+    "source_urls": [],
+    "notes": ""
   }
 ]

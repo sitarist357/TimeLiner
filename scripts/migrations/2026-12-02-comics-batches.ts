@@ -49,7 +49,8 @@ for (const u of universes) {
 const log: string[] = [];
 const byUniverse = new Map<string, RT[]>();
 for (const b of batches) for (const t of b.titles) byUniverse.set(t.universe, [...(byUniverse.get(t.universe) ?? []), t]);
-const newConts = batches.flatMap((b) => b._meta.new_continuities ?? []);
+// A new continuity's universe is the universe of the titles that use it, when the file doesn't say.
+const newConts = batches.flatMap((b) => (b._meta.new_continuities ?? []).map((c) => ({ ...c, universe: c.universe ?? b.titles.find((t) => t.continuity === c.id)?.universe ?? '' })));
 
 for (const [uni, list] of byUniverse) {
   const cf = `data/${uni}/continuities.json`; const tf = `data/${uni}/titles.json`;
@@ -85,12 +86,15 @@ for (const [uni, list] of byUniverse) {
     const units = vols.map((v, i) => {
       const uid = i === 0 && keepId ? keepId : vols.length === 1 ? id : `${id}-${slug(v.key || `vol-${i + 1}`)}`;
       const iu = v.in_universe;
-      const sy = iu ? Math.trunc(iu.start_y) : null; const ey = iu ? Math.trunc(iu.end_y ?? iu.start_y) : null;
-      const iuNote = iu ? `${iu.url.includes('wikipedia') ? 'Wikipedia' : 'Source'}: "${plain(iu.quote).slice(0, 200)}".` : '';
+      const sy = iu && typeof iu.start_y === 'number' ? Math.trunc(iu.start_y) : null;
+      const ey = iu && sy !== null ? Math.trunc(typeof iu.end_y === 'number' ? iu.end_y : iu.start_y) : null;
+      const iuNote = iu ? `${(iu.url ?? '').includes('wikipedia') ? 'Wikipedia' : 'Source'}: "${plain(iu.quote ?? '').slice(0, 200)}".` : '';
+      // A relative placement only ("between Voyager and Nemesis"): shown as the label, no date.
+      const rel = iu && sy === null && iu.label ? iu.label : null;
       const in_universe = !ordered && iu && sy !== null && ey !== null
         ? { start: { y: Math.min(sy, ey) }, end: { y: Math.max(sy, ey) }, label: iu.label, precision: sy === ey ? 'year' : 'range', confidence: iu.confidence === 'stated' ? 'stated' : 'inferred', note: iuNote, order_index: 0, relative_to: null }
-        : { start: null, end: null, label: ordered ? (iu ? `Set in ${iu.label}` : 'Publication order') : 'No year given', precision: 'relative', confidence: 'inferred',
-            note: ordered ? `${iuNote} No in-universe calendar: story order follows publication.`.trim() : 'The sources give no in-universe year for this comic.', order_index: 0, relative_to: null };
+        : { start: null, end: null, label: rel ?? (ordered ? (iu ? (/^\d/.test(iu.label) ? `Set in ${iu.label}` : iu.label.charAt(0).toUpperCase() + iu.label.slice(1)) : 'Publication order') : 'No year given'), precision: 'relative', confidence: 'inferred',
+            note: ordered ? `${iuNote} No in-universe calendar: story order follows publication.`.trim() : rel ? `${iuNote} No year is given, so it has no fixed point on the timeline.` : 'The sources give no in-universe year for this comic.', order_index: 0, relative_to: null };
       return {
         id: uid, label: vols.length === 1 ? 'Comic' : v.label, season: null, episode_range: null, episode_count: v.issue_count ?? null, runtime_min: null, pages: null, word_count: null, word_count_source: null,
         timeline_branch: 'main', canon_tier: null, in_universe,
@@ -112,8 +116,10 @@ for (const [uni, list] of byUniverse) {
       continue;
     }
     fresh.add(id);
-    const volImprints = [...new Set(vols.map((v) => (v.imprint && has(v.imprint) ? v.imprint : null)))];
-    const lbl = rt.imprint && has(rt.imprint) ? rt.imprint : volImprints.length === 1 ? volImprints[0] : null;
+    // Only labels and imprints can be a title's label (a company such as a studio is not).
+    const isLabel = (id: string | null | undefined) => !!id && ['label', 'imprint'].includes(studios.find((x: { id: string }) => x.id === id)?.kind);
+    const volImprints = [...new Set(vols.map((v) => (isLabel(v.imprint) ? v.imprint! : null)))];
+    const lbl = isLabel(rt.imprint) ? rt.imprint! : volImprints.length === 1 ? volImprints[0] : null;
     titles.push({
       id, title: rt.title, sort_title: /^(The|A|An)\s/.test(rt.title) ? rt.title.replace(/^(The|A|An)\s+/, '') : null,
       type: rt.type === 'graphic-novel' ? 'graphic-novel' : 'comic', universe: uni, continuity: rt.continuity,

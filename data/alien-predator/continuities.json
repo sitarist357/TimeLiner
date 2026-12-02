@@ -92,5 +92,65 @@
       "https://en.wikipedia.org/w/index.php?title=Alien_(franchise)&oldid=1388333020"
     ],
     "notes": ""
+  },
+  {
+    "id": "ap-dark-horse-comics",
+    "universe": "alien-predator",
+    "name": "Dark Horse Aliens / Predator / Aliens vs. Predator comics (1988-2020)",
+    "short_name": "Dark Horse Aliens / Predator / Aliens vs. Predator comics",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"The Predator creature exists in this extended comic universe due to multiple Alien vs. Predator crossovers\"; Dark Horse \"also published the Aliens and Predator lines\". Separate from the films.",
+    "source_urls": [],
+    "notes": ""
+  },
+  {
+    "id": "ap-marvel-comics",
+    "universe": "alien-predator",
+    "name": "Marvel Alien / Predator comics (2021-)",
+    "short_name": "Marvel Alien / Predator comics",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe calendar in the sources; entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Marvel licence from 2021; own line, kept separate from the Dark Horse comics universe.",
+    "source_urls": [],
+    "notes": ""
   }
 ]

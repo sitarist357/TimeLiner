@@ -165,7 +165,8 @@
 - [x] R-86 comics: own Comics category; story-order timelines headed by era with the sliding timescale explained; Marvel Chronology Project years for 13 events
 - [x] R-87 Star Wars comics: 95 series on the BBY/ABY timelines
 - [x] R-90 batch A comics: Hellboy, The Boys, Invincible, TWD, TMNT
-- [ ] Comics for comics-origin universes that have none: Hellboy, Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator, TMNT, The Boys, Invincible, The Walking Dead (one entry each now)
+- [x] R-90 batch B comics: Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator
+- [ ] Comics follow-ups: Doctor Who (per-Doctor Titan runs, DWM stories, IDW dates), WildC.A.T.s #21–50, What If? vol. 5+; Hellboy, Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator, TMNT, The Boys, Invincible, The Walking Dead (one entry each now)
 - [ ] Marvel Time years beyond the MCP 2008 calendar (character chronologies on chronologyproject.com; History of the Marvel Universe 2019)
 - [x] R-88 Marvel comics gaps: 70 series incl. 2099, MC2, New Universe, 1602, Earth X
 - [x] R-89 DC comics gaps: 93 series incl. Justice League, Injustice, DCeased, WildStorm, Vertigo, Kingdom Come
