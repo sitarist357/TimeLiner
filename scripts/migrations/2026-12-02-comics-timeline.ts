@@ -65,7 +65,7 @@ const DC_NOTES: Record<string, { note: string; headings?: string; src: string[] 
     src: [DCDB_NEW_EARTH, DCDB_PRIME, 'https://dc.fandom.com/wiki/Infinite_Crisis', 'https://dc.fandom.com/wiki/Justice_League_Vol_2_1', W('Floating timeline')],
   },
   'dc-comics-standalone': { note: 'Separate stories, each standing alone, listed in publication order.', src: [] },
-  ...Object.fromEntries(['injustice-comics', 'dceased-comics', 'dc-comics-bombshells', 'tangent-comics', 'kingdom-come', 'wildstorm-universe', 'wildstorm-2017', 'vertigo', 'batman-66', 'batman-white-knight', 'dc-animated-universe-comics']
+  ...Object.fromEntries(['injustice-comics', 'dceased-comics', 'dc-comics-bombshells', 'tangent-comics', 'kingdom-come', 'wildstorm-universe', 'wildstorm-2017', 'vertigo', 'batman-66-comics', 'batman-white-knight', 'dc-animated-universe-comics']
     .map((id) => [id, { note: GENERIC_NOTE, src: [] as string[] }])),
   'absolute-universe': { note: GENERIC_NOTE, src: [] },
   'dc-earth-one': { note: GENERIC_NOTE, src: [] },
@@ -118,11 +118,21 @@ for (const [uni, notes] of [['marvel', MARVEL_NOTES], ['dc', DC_NOTES]] as const
 
   const T = read(`data/${uni}/titles.json`);
   const ts = Array.isArray(T) ? T : T.titles;
+  // DC main-line era by the date a volume / event started, so era headings follow the publication-order timeline
+  // (the research's per-volume era labels disagreed with the dates around each relaunch). Boundaries (Wikipedia):
+  // Crisis on Infinite Earths ran April 1985 – March 1986; the New 52 debuted September 2011; Rebirth followed the
+  // New 52's end in May 2016; Infinite Frontier is a "2021 relaunch" (its event's own date here); Dawn of DC began
+  // January 2023; DC All In debuted October 2024. Ages before Crisis as for Marvel. Year-only dates count as late in the year.
+  const ifStart = ts.find((t: { id: string }) => t.id === 'infinite-frontier-event')?.units[0].release.date ?? '2021-03';
+  const DC_ERAS: [string, string][] = [['0000', 'golden-age'], ['1956', 'silver-age'], ['1970', 'bronze-age'], ['1986-04', 'post-crisis'], ['2011-09', 'new-52'], ['2016-06', 'rebirth'], [ifStart, 'infinite-frontier'], ['2023-01', 'dawn-of-dc'], ['2024-10', 'all-in']];
+  const ekey = (d: string) => (d.length === 4 ? `${d}-13` : d);
+  const dcEra = (d: string) => [...DC_ERAS].reverse().find(([from]) => ekey(d) >= from)![1];
   for (const t of ts) {
     const n = notes[t.continuity];
     if (!n) continue;
     for (const unit of t.units) {
       const iu = unit.in_universe;
+      if (n.headings === 'comics-era' && unit.release.date && unit.groupings['comics-era'] !== dcEra(unit.release.date)) { unit.groupings['comics-era'] = dcEra(unit.release.date); changed++; }
       // Marvel ages by the year the volume / event started.
       if (n.headings === 'comics-age') {
         const y = unit.release.year ?? (unit.release.date ? Number(unit.release.date.slice(0, 4)) : null);

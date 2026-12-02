@@ -149,7 +149,7 @@ The other `disputed` units:
   - *X-Men*, *X2*, *The Last Stand* and *The Wolverine* are **inferred** as c. their release year. The article says the settings are "mostly contemporaneous", and its timeline chart spans 2000–2006 and 2013.
   - *Deadpool*, *Deadpool 2*, *The New Mutants* and *Logan* are **disputed**. The chart places them (2016, 2018, 2020, 2029), but the article says continuity "is not uniform": Jackman calls *Logan* an alternate timeline, and *The New Mutants* "bears no obvious relationship".
   - *Origins* and *First Class* are on the *original* branch. They are shared history before the 1973 divergence, and the app should show them as common to both branches.
-  - Fox's *Legion* and *The Gifted* are out of scope (Stage 0 decision 2), as is Fox's Fantastic Four.
+  - Fox's *Legion* and *The Gifted* were later added to this continuity. Fox's Fantastic Four is still not in (see section 7).
 - **SSU, Raimi and Webb Spider-Man** are `ordered-only`. Sources give no in-universe years, so `order_index` follows release order (sequels) and `precision` is `relative`. Connections to the MCU are links only:
   - *No Way Home* is linked to Raimi, Webb and *Let There Be Carnage*.
   - SSU release dates come from the SSU page table. Raimi and Webb dates come from Wikidata (US date).
@@ -163,8 +163,7 @@ The other `disputed` units:
 |---|---|
 | *Armor Wars* | "In development", no date. Titles are added once they are dated or in production. |
 | Untitled Nova film, *Shang-Chi* sequel, other "Future" items | Same rule. |
-| *Legion*, *The Gifted* | Fox TV, out of scope. |
-| Spider-Verse films, Fox *Fantastic Four*, *Blade*, *Ghost Rider* (2007), *Hulk* (2003), *Daredevil* (2003), *Elektra*, *Punisher* films | Out of scope (Stage 0 decision 2). Can be added later as `standalone-collection` continuities. |
+| Spider-Verse films (now their own universe), Fox *Fantastic Four*, Fox *Fantastic Four*, *Blade*, *Ghost Rider* (2007), *Hulk* (2003), *Daredevil* (2003), *Elektra*, *Punisher* films | Out of scope (Stage 0 decision 2). Can be added later as `standalone-collection` continuities. |
 | LEGO Marvel specials, *Spidey and His Amazing Friends*, *Marvel Studios: Assembled*, other documentaries | Not narrative MCU content. Not reviewed in detail. |
 
 ### 8. Upcoming titles (status as of 2026-11-26)
@@ -1028,6 +1027,12 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - 4 entries that failed the re-check (Superboy 1988, The Batman 2004, Legion of Super-Heroes 2006, Allegiant).
   - Kingsman: The Secret Service (its list could not be read).
   - Titles with no Wikipedia article or no infobox value.
+
+## Comics order fixes (2026-12-02)
+- Bug: the comics scripts sorted publication dates as raw text, so a year-only date ("2011") came before every dated entry of that year ("2011-01"), and events appeared before what led into them (Dark Reign before Secret Invasion, Final Crisis before Batman R.I.P.). Partial dates now sort at the end of their period, as the app's Release order always did. `npm run lint:order` checks every continuity for this, for era headings that come back, and for likely duplicates; screen, book and game timelines had none of the order problems (their story order comes from in-universe dates).
+- DC main-line era headings now follow publication date with Wikipedia's relaunch dates (Crisis April 1985 – March 1986, New 52 September 2011, Rebirth after May 2016, Infinite Frontier 2021, Dawn of DC January 2023, All In October 2024) instead of the research's per-volume labels, which disagreed around each relaunch.
+- Bug: the Batman '66 comics were first given the continuity id of the 1966 TV series, and the comics rebuild removed the series and the film. Both were restored from the previous version; the comics continuity is now `batman-66-comics`, and the rebuild only ever removes comics.
+- The 2017 Hulk series (Jennifer Walters) was listed under both The Incredible Hulk and She-Hulk; it stays under She-Hulk (old id aliased).
 
 ## Comics for comics-origin universes (2026-12-02, R-90)
 - Script `scripts/migrations/2026-12-02-comics-batches.ts` reads `data/sources/research/comics-batch-*.json`. Batch A: Hellboy, The Boys, Invincible, The Walking Dead, TMNT, all from Wikipedia (spot check 14 of 14).

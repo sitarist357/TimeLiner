@@ -9,6 +9,9 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const read = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
+// Sort key for partial dates: a year-only or month-only date sorts at the end of its period (as the app does), never
+// before the dated items of that year (a raw string sort put "2011" before "2011-01").
+const sk = (d: string | null | undefined) => (!d ? "9999" : d.length === 4 ? `${d}-13` : d.length === 7 ? `${d}-99` : d);
 const write = (f: string, v: unknown) => writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 const W = (p: string) => `https://en.wikipedia.org/wiki/${encodeURIComponent(p.replace(/ /g, '_')).replace(/%2F/g, '/').replace(/%3A/g, ':').replace(/%2C/g, ',').replace(/%27/g, "'").replace(/%28/g, '(').replace(/%29/g, ')')}`;
 
@@ -56,12 +59,14 @@ const CONTS: Record<string, { id: string; name: string; short: string; kind: 'sh
     { id: 'wildstorm-universe', name: 'WildStorm Universe (1992–2010)', short: 'WildStorm', kind: 'shared', desc: 'The original WildStorm books (Image, then DC), editorially separate from the DC Universe.', src: [W('WildStorm')] },
     { id: 'wildstorm-2017', name: 'The Wild Storm (2017 reboot)', short: 'Wild Storm 2017', kind: 'shared', desc: 'Warren Ellis\'s 2017 reimagining of WildStorm, a standalone universe.', src: [W('The Wild Storm')] },
     { id: 'vertigo', name: 'Vertigo: The Sandman and Hellblazer', short: 'Vertigo', kind: 'shared', desc: 'The Sandman, Hellblazer and the Sandman Universe line, published under Vertigo and Black Label apart from the main line.', src: [W('The Sandman (comic book)'), W('The Sandman Universe')] },
-    { id: 'batman-66', name: 'Batman \'66 (comics)', short: 'Batman \'66', kind: 'shared', desc: 'Comics continuing the 1966 Batman TV series, with its crossovers.', src: [W('Batman \'66')] },
+    { id: 'batman-66-comics', name: 'Batman \'66 (comics)', short: 'Batman \'66', kind: 'shared', desc: 'Comics continuing the 1966 Batman TV series, with its crossovers.', src: [W('Batman \'66')] },
     { id: 'batman-white-knight', name: 'Batman: White Knight (Murphyverse)', short: 'White Knight', kind: 'shared', desc: 'Sean Murphy\'s White Knight books and spin-offs: one reality.', src: [W('Batman: White Knight')] },
     { id: 'dc-animated-universe-comics', name: 'DC Animated Universe comics', short: 'DCAU comics', kind: 'shared', desc: 'Comics continuing the DC animated series (Batman Beyond, Justice League Unlimited). Kept apart from the shows until tie-ins are decided.', src: [W('Batman Beyond (comics)')] },
   ],
 };
 // Existing titles that research later placed in a new continuity (title id → continuity).
+// Research continuity ids that clash with an existing (screen) continuity: renamed here.
+const CONT_RENAME: Record<string, string> = { 'batman-66': 'batman-66-comics' };
 const REASSIGN: Record<string, string> = {
   'sandman-comic': 'vertigo', 'hellblazer-comic': 'vertigo', 'kingdom-come-event': 'kingdom-come',
   'batman-white-knight-event': 'batman-white-knight', 'batman-curse-of-the-white-knight-event': 'batman-white-knight', 'batman-beyond-the-white-knight-event': 'batman-white-knight',
@@ -121,6 +126,7 @@ for (const pub of ['marvel', 'dc'] as const) {
   // Later files may patch an earlier title (same id): volumes are merged, a dated copy of a volume replacing an undated one.
   const all: RTitle[] = [];
   for (const rt of research.flatMap((r) => r.titles)) {
+    if (CONT_RENAME[rt.continuity]) rt.continuity = CONT_RENAME[rt.continuity]!;
     if (REASSIGN[rt.id]) rt.continuity = REASSIGN[rt.id]!;
     const prev = all.find((x) => x.id === rt.id);
     if (!prev) { all.push(rt); continue; }
@@ -128,7 +134,7 @@ for (const pub of ['marvel', 'dc'] as const) {
       const i = prev.volumes.findIndex((p) => p.key === v.key);
       if (i < 0) prev.volumes.push(v); else if (!prev.volumes[i]!.start && v.start) prev.volumes[i] = v;
     }
-    prev.volumes.sort((a, b) => (a.start ?? '9999').localeCompare(b.start ?? '9999'));
+    prev.volumes.sort((a, b) => sk(a.start).localeCompare(sk(b.start)));
     log.push(`${pub}: ${rt.id} patched from a later research file`);
   }
   const seen = new Set<string>();
@@ -180,11 +186,11 @@ for (const pub of ['marvel', 'dc'] as const) {
   for (const b of built) { const k = `${b.continuity}::${b.title.toLowerCase()}`; byName.set(k, [...(byName.get(k) ?? []), b]); }
   for (const group of byName.values()) if (group.length > 1) for (const b of group) { const y = b.units[0].release.year; if (y) b.title = `${b.title} (${y})`; }
   // Replace earlier copies of these titles, then order each comics continuity by publication date.
-  titles = titles.filter((t: { continuity: string }) => !contIds.has(t.continuity));
+  titles = titles.filter((t: { continuity: string; type: string }) => !(contIds.has(t.continuity) && ['comic', 'graphic-novel'].includes(t.type)));
   titles.push(...built);
   for (const cid of contIds) {
     const us = titles.filter((t: any) => t.continuity === cid).flatMap((t: any) => t.units.map((u: any) => ({ u, t })));
-    us.sort((a: any, b: any) => (a.u.release.date ?? '9999').localeCompare(b.u.release.date ?? '9999') || a.t.title.localeCompare(b.t.title) || a.u.id.localeCompare(b.u.id));
+    us.sort((a: any, b: any) => sk(a.u.release.date).localeCompare(sk(b.u.release.date)) || a.t.title.localeCompare(b.t.title) || a.u.id.localeCompare(b.u.id));
     us.forEach((x: any, i: number) => { x.u.in_universe.order_index = (i + 1) * 10; });
   }
   if (Array.isArray(tRaw)) write(tf, titles); else write(tf, { ...tRaw, titles });

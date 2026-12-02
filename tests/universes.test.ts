@@ -70,6 +70,21 @@ describe('Comics for comics-origin universes', () => {
     const order = spine(scoped('the-boys', 'the-boys-comic'), 'in-universe').sections.flatMap((s) => s.rows.map((r) => r.key));
     expect(order.indexOf('the-boys-comic')).toBeLessThan(order.indexOf(t.units[1]!.id));
   });
+  it('comics rebuilds never touch screen titles (Batman 1966 keeps its own continuity)', () => {
+    const t = ds.titles.find((x) => x.id === 'batman-1966-tv')!;
+    expect(t.continuity).toBe('batman-66');
+    expect(ds.titles.filter((x) => x.continuity === 'batman-66').every((x) => x.type !== 'comic')).toBe(true);
+    expect(ds.titles.some((x) => x.continuity === 'batman-66-comics')).toBe(true);
+  });
+  it('comics story order never puts a year-only date before the dated entries of that year', () => {
+    for (const cid of ['dc-comics-main', 'marvel-616-comics']) {
+      const us = ds.titles.filter((x) => x.continuity === cid).flatMap((x) => x.units).sort((a, b) => a.in_universe.order_index - b.in_universe.order_index);
+      us.forEach((u, i) => {
+        const d = u.release.date;
+        if (d?.length === 4) expect(us.slice(i + 1).some((v) => v.release.date && v.release.date.length > 4 && v.release.date.startsWith(d)), u.id).toBe(false);
+      });
+    }
+  });
   it('Hellboy comics are their own continuity, never merged with the films', () => {
     const comics = ds.titles.filter((x) => x.universe === 'hellboy' && x.type === 'comic');
     expect(comics.length).toBeGreaterThan(20);

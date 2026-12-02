@@ -10,6 +10,9 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const read = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
+// Sort key for partial dates: a year-only or month-only date sorts at the end of its period (as the app does), never
+// before the dated items of that year (a raw string sort put "2011" before "2011-01").
+const sk = (d: string | null | undefined) => (!d ? "9999" : d.length === 4 ? `${d}-13` : d.length === 7 ? `${d}-99` : d);
 const write = (f: string, v: unknown) => writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const W = (p: string) => `https://en.wikipedia.org/wiki/${p.replace(/ /g, '_')}`;
@@ -140,7 +143,7 @@ for (const [uni, list] of byUniverse) {
   // comics are appended by publication date (ordered-only) or inserted by in-universe year (calendar continuities).
   for (const cid of touched) {
     const all = titles.filter((t: any) => t.continuity === cid);
-    const byDate = (a: any, b: any) => (a.release.date ?? '9999').localeCompare(b.release.date ?? '9999') || a.id.localeCompare(b.id);
+    const byDate = (a: any, b: any) => sk(a.release.date).localeCompare(sk(b.release.date)) || a.id.localeCompare(b.id);
     const seq: any[] = all.filter((t: any) => !fresh.has(t.id)).flatMap((t: any) => t.units).sort((a: any, b: any) => a.in_universe.order_index - b.in_universe.order_index);
     const add = all.filter((t: any) => fresh.has(t.id)).flatMap((t: any) => t.units).sort(byDate);
     for (const u of add) {

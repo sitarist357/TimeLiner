@@ -2037,8 +2037,7 @@
     "order": 39,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only",
-      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+      "kind": "ordered-only"
     },
     "branches": [
       {
@@ -4365,6 +4364,38 @@
     "description": "Comics continuing the DC animated series (Batman Beyond, Justice League Unlimited). Kept apart from the shows until tie-ins are decided.",
     "source_urls": [
       "https://en.wikipedia.org/wiki/Batman_Beyond_(comics)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "batman-66-comics",
+    "universe": "dc",
+    "name": "Batman '66 (comics)",
+    "short_name": "Batman '66",
+    "order": 112,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Comics continuing the 1966 Batman TV series, with its crossovers.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Batman_'66"
     ],
     "notes": ""
   }

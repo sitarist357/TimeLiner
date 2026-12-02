@@ -7,6 +7,9 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 
 const read = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
+// Sort key for partial dates: a year-only or month-only date sorts at the end of its period (as the app does), never
+// before the dated items of that year (a raw string sort put "2011" before "2011-01").
+const sk = (d: string | null | undefined) => (!d ? "9999" : d.length === 4 ? `${d}-13` : d.length === 7 ? `${d}-99` : d);
 const write = (f: string, v: unknown) => writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const LIST = 'https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books';
@@ -74,7 +77,7 @@ for (const rt of research.titles) {
 for (const cid of Object.values(CONT)) {
   const existing = titles.filter((t: any) => t.continuity === cid).flatMap((t: any) => t.units).sort((a: any, b: any) => a.in_universe.order_index - b.in_universe.order_index);
   const comics = built.filter((t) => t.continuity === cid).flatMap((t) => t.units.map((u: any) => ({ u, d: t.units[0].release.date ?? '9999' })))
-    .sort((a, b) => (a.u.in_universe.start?.y ?? 1e9) - (b.u.in_universe.start?.y ?? 1e9) || a.d.localeCompare(b.d) || a.u.id.localeCompare(b.u.id)).map((x) => x.u);
+    .sort((a, b) => (a.u.in_universe.start?.y ?? 1e9) - (b.u.in_universe.start?.y ?? 1e9) || sk(a.d).localeCompare(sk(b.d)) || a.u.id.localeCompare(b.u.id)).map((x) => x.u);
   const seq: any[] = [...existing];
   for (const c of comics) {
     const y = c.in_universe.start?.y;
