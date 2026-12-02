@@ -1029,6 +1029,14 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - Kingsman: The Secret Service (its list could not be read).
   - Titles with no Wikipedia article or no infobox value.
 
+## Marvel comics gaps (2026-12-02, R-88)
+- Research `data/sources/research/comics-marvel-gaps.json` (70 titles, 191 volumes), applied by `2026-12-01-comics.ts` (which now reads events, flagship and gaps files). Dates are cover dates from Wikipedia's "List of Marvel Comics publications" tables (row quoted per volume) and the Marvel 2099, Marvel Comics 2, What If, Timestorm, Last Hero Standing and Last Planet Standing articles. Spot check: 15 of 15 match live Wikipedia.
+- Added: 616 flagships Black Panther, Captain Marvel / Ms. Marvel (Carol Danvers), Ms. Marvel (Kamala Khan), She-Hulk, Guardians of the Galaxy, Hawkeye, and Spider-Girl vols. 2–3 (Anya Corazon, 616); the 2099 line (16 titles) and MC2 (13); Exiles, Marvel Zombies minis, What If? vols. 1–4 and Timestorm in standalone.
+- New continuities, each a separate reality per Wikipedia: Marvel Knights 2099 (Earth-2992, not the 2099 line), New Universe (1986–89 plus Untold Tales 2006), newuniversal (2007, kept apart from the New Universe), Marvel 1602, the Earth X trilogy, Marvel Adventures (all-ages, outside 616).
+- Where sources disagree, the list's cover date is used (MC2 titles: the Marvel Comics 2 article) and the volume note names both.
+- Defaults: the 2099 Exodus / Dark Genesis books, Secret Wars 2099 and the 2024–26 minis go in the 2099 line because the Marvel 2099 article groups them there; their Earth-928 status is not stated. Web of Spider-Man (2009) stays only in 616 (its Spider-Girl back-ups are MC2).
+- To recheck: Marvel Zombies (2005–06 event entry) against the list's Feb–Jul 2006. Not written: What If? vol. 5 on, Araña, Amazing Fantasy vols. 2–3, Edge of Spider-Verse, Deadpool 2099.
+
 ## Star Wars comics (2026-12-02, R-87)
 - Script `scripts/migrations/2026-12-02-star-wars-comics.ts`; research `data/sources/research/comics-star-wars-2026-12-02.json` (one source: Wikipedia, List of Star Wars comic books; Publishing Date and Timeline cells quoted per unit). Spot check: 20 of 20 entries match the live list.
 - Placements are `inferred`: the Timeline column cites a fan site in places. "0.5 ABY" bounds keep their label and are stored rounded toward year 0. Year storage follows the existing convention (BBY negative, 0 = 0 ABY).

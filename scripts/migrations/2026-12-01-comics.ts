@@ -34,6 +34,13 @@ const CONTS: Record<string, { id: string; name: string; short: string; kind: 'sh
     { id: 'marvel-2099-comics', name: 'Marvel 2099 (Earth-928)', short: '2099', kind: 'shared', desc: 'The Marvel 2099 future line.', src: [W('Marvel 2099')] },
     { id: 'mc2-comics', name: 'MC2 (Earth-982)', short: 'MC2', kind: 'shared', desc: 'The MC2 imprint (Spider-Girl and others).', src: [W('MC2 (comics)')] },
     { id: 'marvel-comics-standalone', name: 'Marvel Comics: standalone and other realities', short: 'Standalone comics', kind: 'standalone-collection', desc: 'Comics outside the main Marvel continuities (Marvel Noir, Marvel Zombies, Mangaverse…). Each stands alone.', src: [W('Multiverse (Marvel Comics)')] },
+    // Added 2026-12-02 from comics-marvel-gaps.json (each its own reality, per Wikipedia).
+    { id: 'marvel-knights-2099', name: 'Marvel Knights 2099 (Earth-2992)', short: 'MK 2099', kind: 'shared', desc: 'The 2004 Marvel Knights 2099 one-shots, set on a world separate from the Marvel 2099 line.', src: [W('Marvel Knights')] },
+    { id: 'new-universe', name: 'New Universe (Earth-148611), 1986–1989', short: 'New Universe', kind: 'shared', desc: 'Marvel\'s 1986 New Universe imprint: one shared reality, later revisited by Untold Tales of the New Universe (2006).', src: [W('New Universe')] },
+    { id: 'newuniversal', name: 'newuniversal (2007–2008)', short: 'newuniversal', kind: 'shared', desc: 'Warren Ellis\'s reimagining of the New Universe, separate from the 1986 reality.', src: [W('Newuniversal')] },
+    { id: 'marvel-1602', name: 'Marvel 1602', short: '1602', kind: 'shared', desc: 'Neil Gaiman\'s Marvel 1602 and its sequels, set in the year 1602.', src: [W('Marvel 1602')] },
+    { id: 'earth-x', name: 'Earth X trilogy', short: 'Earth X', kind: 'shared', desc: 'Earth X, Universe X and Paradise X, one future reality.', src: [W('Earth X')] },
+    { id: 'marvel-adventures', name: 'Marvel Adventures (2005–2012, all ages)', short: 'Marvel Adventures', kind: 'standalone-collection', desc: 'Marvel\'s all-ages line; its titles are outside the main Marvel Universe.', src: [W('Marvel Adventures')] },
   ],
   dc: [
     { id: 'dc-comics-main', name: 'DC Comics main line', short: 'DC comics', kind: 'shared', desc: 'The main DC Universe line across its reboots (Golden Age to All In; see the Comics era filter): line-wide events and the flagship series, in publication order (comics run on a sliding timescale).', src: [W('DC Universe')], schemes: ['comics-era'] },
@@ -62,7 +69,7 @@ if (!hasStudio('dc-comics')) studios.push({ id: 'dc-comics', label: 'DC Comics',
 
 const log: string[] = [];
 for (const pub of ['marvel', 'dc'] as const) {
-  const files = ['events', 'flagship'].map((p) => `data/sources/research/comics-${pub}-${p}.json`).filter(existsSync);
+  const files = ['events', 'flagship', 'gaps'].map((p) => `data/sources/research/comics-${pub}-${p}.json`).filter(existsSync);
   if (!files.length) { log.push(`${pub}: no research yet`); continue; }
   const research: Research[] = files.map(read);
   const publisher = pub === 'marvel' ? 'marvel-comics' : 'dc-comics';

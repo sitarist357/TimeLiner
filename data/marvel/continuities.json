@@ -1563,5 +1563,204 @@
       "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
     ],
     "notes": ""
+  },
+  {
+    "id": "marvel-knights-2099",
+    "universe": "marvel",
+    "name": "Marvel Knights 2099 (Earth-2992)",
+    "short_name": "MK 2099",
+    "order": 26,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Set in a future 2099 on a different world from the Marvel 2099 line (Wikipedia, Marvel Knights). No finer in-universe dates; publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2004 Marvel Knights 2099 one-shots, set on a world separate from the Marvel 2099 line.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Marvel_Knights"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "new-universe",
+    "universe": "marvel",
+    "name": "New Universe (Earth-148611), 1986–1989",
+    "short_name": "New Universe",
+    "order": 27,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "headings": "comics-age",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication. Headings are the publication ages of American comics (Wikipedia: Golden Age 1938–1956, Silver Age 1956–1970, Bronze Age 1970–1985, Modern Age 1985 to now)."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "comics-age"
+    ],
+    "alt_orders": [],
+    "description": "Marvel's 1986 New Universe imprint: one shared reality, later revisited by Untold Tales of the New Universe (2006).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/New_Universe",
+      "https://en.wikipedia.org/wiki/Golden_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Silver_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Bronze_Age_of_Comic_Books",
+      "https://en.wikipedia.org/wiki/Modern_Age_of_Comic_Books"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "newuniversal",
+    "universe": "marvel",
+    "name": "newuniversal (2007–2008)",
+    "short_name": "newuniversal",
+    "order": 28,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Warren Ellis's reimagining of the New Universe, separate from the 1986 reality.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Newuniversal"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "marvel-1602",
+    "universe": "marvel",
+    "name": "Marvel 1602",
+    "short_name": "1602",
+    "order": 29,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Set in the year 1602 (Wikipedia, Marvel 1602). No finer in-universe dates are given, so entries follow publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Neil Gaiman's Marvel 1602 and its sequels, set in the year 1602.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Marvel_1602"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "earth-x",
+    "universe": "marvel",
+    "name": "Earth X trilogy",
+    "short_name": "Earth X",
+    "order": 30,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "A future reality; the sources give no in-universe years, so the trilogy follows publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Earth X, Universe X and Paradise X, one future reality.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Earth_X"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "marvel-adventures",
+    "universe": "marvel",
+    "name": "Marvel Adventures (2005–2012, all ages)",
+    "short_name": "Marvel Adventures",
+    "order": 31,
+    "kind": "standalone-collection",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "Separate all-ages stories, listed in publication order."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Marvel's all-ages line; its titles are outside the main Marvel Universe.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Marvel_Adventures"
+    ],
+    "notes": ""
   }
 ]

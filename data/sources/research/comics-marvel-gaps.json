@@ -1,0 +1,3361 @@
+{
+ "_meta": {
+  "publisher": "marvel",
+  "part": "gaps",
+  "fetched": "2026-12-02",
+  "notes": "Sources: English Wikipedia wikitext via the MediaWiki API. Primary source for most volumes is the table in List of Marvel Comics publications (A) through (W-Z) (columns title / volume / issues / dates); date_quote is that row's cells joined by ' | ' with markup stripped, '||' separating a second quoted row (annuals). Those list dates are cover dates. Volumes with an article-style quote come from the Marvel 2099, Marvel Comics 2, What If (comics), Timestorm 2009-2099, Last Hero Standing or Last Planet Standing articles. Where two Wikipedia pages disagree the volume note records both and the value written is the one named first (usually the list's cover date). A single date given for a multi-issue run is written as start only (end null) and noted. Each title also has a continuity field. Grand Comics Database and Marvel.com were not used: Wikipedia's tables gave dates for every volume written.",
+  "new_continuities": [
+   {
+    "id": "marvel-knights-2099",
+    "name": "Marvel Knights 2099 (Earth-2992)",
+    "reason": "Wikipedia (Marvel Knights): the 2004 Marvel Knights 2099 one-shots take place on Earth-2992, an alternate world not identical to the Earth-928 Marvel 2099 line."
+   },
+   {
+    "id": "new-universe",
+    "name": "New Universe (Earth-148611), 1986-1989",
+    "reason": "The 1986 New Universe imprint is one shared reality (Earth-148611 per the New Universe article); includes the 2006 Untold Tales set in a pre-Pitt timeframe in the original continuity."
+   },
+   {
+    "id": "newuniversal",
+    "name": "newuniversal (2007-2008)",
+    "reason": "Warren Ellis's reboot of the New Universe; kept separate from the 1986 reality (never merge continuities)."
+   },
+   {
+    "id": "marvel-1602",
+    "name": "Marvel 1602",
+    "reason": "Marvel 1602, 1602: New World, Fantastick Four and Spider-Man: 1602 share the 1602 setting; Witch Hunter Angela (Secret Wars 2015 tie-in) is included by title with a note."
+   },
+   {
+    "id": "earth-x",
+    "name": "Earth X trilogy",
+    "reason": "Earth X, Universe X and Paradise X (and their one-shots) are one story reality; no Earth-number designation is quoted from a source here."
+   },
+   {
+    "id": "marvel-adventures",
+    "name": "Marvel Adventures (2005-2012 all-ages line)",
+    "reason": "Wikipedia (Marvel Adventures): none of the titles take place within the primary Marvel Universe continuity."
+   }
+  ],
+  "skipped": [
+   "Spider-Girl vol. 2 and vol. 3 are not MC2 (Anya Corazon on Earth-616; Maka Akana), so they were written as spider-girl-616-comic in marvel-616-comics rather than under mc2-comics.",
+   "Captain Marvel vols. 1-7 (Mar-Vell, Genis-Vell, Monica Rambeau): not Carol Danvers, left out.",
+   "Black Panther minis (World of Wakanda, Legends, Intergalactic, Blood Hunt, Panther's Prey, Agents of Wakanda, Crew, vs. Deadpool, Namor: Doomed): not flagship volumes, left out.",
+   "Guardians of the Galaxy 1969 stories (Marvel Super-Heroes) and Legendary Star-Lord: not written.",
+   "Spectacular Spider-Girl 'Vol 1' (10 issues, serialised inside Amazing Spider-Man Family and Web of Spider-Man): no separate dates; only the 4-issue run is written.",
+   "Arana: The Heart of the Spider and Amazing Fantasy vol. 2-3 (Anya Corazon, Earth-616): dated in the list but outside the requested MC2 scope; not written.",
+   "What If? vols. 5 onwards (2006 one-shot sets, What If? Infinity, Miles Morales, Dark, Venom, Galactus, Marvel & Disney): dates exist in the list but the article's volume numbers were not reconciled with the list's, so no volume labels were written.",
+   "Marvel Adventures main titles only; Marvel Age (2004 retellings of 1960s stories), Marvel Adventures (1997) and Marvel Super Hero Adventures not written (continuity relation not sourced).",
+   "Spider-Gwen and Spider-Verse: Spider-Gwen (spider-gwen-comic, standalone) and the Spider-Verse event (spider-verse-event, 616) are already in titles.json; the list also has Edge of Spider-Verse vols. 1-4, Spider-Verse vols. 2-3 and Spider-Verse Team-Up, not written.",
+   "Spitfire (Sep 2010 one-shot), Starbrand and Nightmask (2016), Justice: Four Balance (1994): later uses of New Universe names, not written as New Universe.",
+   "Marvel Zombies vol. 1 (2006) already exists as marvel-zombies-event; Evil Evolution, The Book of Angels, Spotlight one-shots and Marvel Zombies: War Zone (Nov 2026 - present) not written.",
+   "Deadpool 2099 (2016): the stories ran inside Deadpool vol. 6 #6, 12, 19 and 25 (Marvel 2099 article footnote), so there is no separate series to date.",
+   "2099 Limited (Ashcan, 1993) and 2099 Sketchbook (Sep 1993): promotional items in the Marvel 2099 table, not written.",
+   "Imprint attribution for volumes other than Black Panther vol. 3 and the Marvel Knights 2099 one-shots was not checked per volume; title-level imprint is set only for MC2, Marvel Adventures and New Universe titles.",
+   "Last Hero Standing: no end date in any source (infobox end blank; list gives one date), so end is null.",
+   "Web of Spider-Man (2009) in MC2: dropped when applying (2026-12-02); the volume is already Web of Spider-Man vol. 2 in Earth-616 (its Spider-Girl back-ups are MC2)."
+  ],
+  "counts_by_continuity": {
+   "marvel-616-comics": {
+    "titles": 8,
+    "volumes": 56
+   },
+   "marvel-2099-comics": {
+    "titles": 16,
+    "volumes": 40
+   },
+   "marvel-knights-2099": {
+    "titles": 1,
+    "volumes": 5
+   },
+   "marvel-comics-standalone": {
+    "titles": 4,
+    "volumes": 26
+   },
+   "mc2-comics": {
+    "titles": 14,
+    "volumes": 16
+   },
+   "new-universe": {
+    "titles": 12,
+    "volumes": 17
+   },
+   "newuniversal": {
+    "titles": 1,
+    "volumes": 4
+   },
+   "marvel-1602": {
+    "titles": 5,
+    "volumes": 5
+   },
+   "earth-x": {
+    "titles": 3,
+    "volumes": 14
+   },
+   "marvel-adventures": {
+    "titles": 6,
+    "volumes": 9
+   }
+  }
+ },
+ "imprints": [
+  {
+   "id": "marvel-2099",
+   "name": "Marvel 2099",
+   "parent": "marvel-comics",
+   "from": 1992,
+   "to": 1998,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_2099",
+   "quote": "{{Short description|Marvel Comics imprint}} ... | startyr = 1992 | endyr = 1998"
+  },
+  {
+   "id": "mc2",
+   "name": "Marvel Comics 2 (MC2)",
+   "parent": "marvel-comics",
+   "from": 1998,
+   "to": 2011,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2",
+   "quote": "|name = Marvel Comics 2 |founded = 1998 |defunct = 2011 |parent = Marvel Comics"
+  },
+  {
+   "id": "new-universe",
+   "name": "New Universe",
+   "parent": "marvel-comics",
+   "from": 1986,
+   "to": 1989,
+   "source_url": "https://en.wikipedia.org/wiki/New_Universe",
+   "quote": "| name = New Universe | parent = Marvel Comics | founded = 1986 | defunct = 1989"
+  },
+  {
+   "id": "marvel-adventures",
+   "name": "Marvel Adventures",
+   "parent": "marvel-comics",
+   "from": 2005,
+   "to": 2012,
+   "source_url": "https://en.wikipedia.org/wiki/Marvel_Adventures",
+   "quote": "Marvel Adventures, formerly Marvel Age, was an imprint of Marvel Comics intended for younger audiences ... In April 2012 it was replaced by the all new All Ages line"
+  }
+ ],
+ "titles": [
+  {
+   "id": "black-panther-comic",
+   "title": "Black Panther",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Black Panther (character)",
+   "imprint": null,
+   "characters": [
+    "Black Panther"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia has no series article; dates are from the Wikipedia publications list (cover dates). Spin-off minis (World of Wakanda, Legends, Intergalactic, etc.) not included.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1977–1979)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "1977-01",
+     "end": "1979-05",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 1 | #1–15 | Jan 1977 – May 1979",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (limited series) (1988)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1988-07",
+     "end": "1988-10",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 2 | #1–4 | Jul 1988 – Oct 1988",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (1998–2003)",
+     "issues": "#1–62",
+     "issue_count": 62,
+     "start": "1998-11",
+     "end": "2003-09",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 3 | #1–62 | Nov 1998 – Sep 2003",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "imprint": "marvel-knights",
+     "note": "Imprint: Wikipedia (Black Panther (character)): \"1998 series Black Panther vol. 3 re-invented the character, initially under the Marvel Knights imprint\"."
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2005–2008)",
+     "issues": "#1–41",
+     "issue_count": 41,
+     "start": "2005-04",
+     "end": "2008-11",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 4 | #1–41 | Apr 2005 – Nov 2008 || Black Panther | vol. 4 | Annual #1 | Apr 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Plus Annual #1 (Apr 2008)."
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2009–2010)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2009-04",
+     "end": "2010-03",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 5 | #1–12 | Apr 2009 – Mar 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2016–2017)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2016-06",
+     "end": "2017-11",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 6 | #1–18 | Jun 2016 – Nov 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (legacy numbering) (2017–2018)",
+     "issues": "#166–172",
+     "issue_count": 7,
+     "start": "2017-12",
+     "end": "2018-06",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 7 | #166–172 | Dec 2017 – Jun 2018 || Black Panther | vol. 7 | Annual #1 | Apr 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Numbering continued from vol. 1. Plus Annual #1 (Apr 2018)."
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2018–2021)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2018-07",
+     "end": "2021-07",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 8 | #1–25 | Jul 2018 – Jul 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2022–2023)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2022-01",
+     "end": "2023-05",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 9 | #1–15 | Jan 2022 – May 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-10",
+     "label": "Vol. 10 (2023–2024)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2023-08",
+     "end": "2024-05",
+     "status": "released",
+     "date_quote": "Black Panther | vol. 10 | #1–10 | Aug 2023 – May 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "man-without-fear",
+     "label": "The Man Without Fear (2011)",
+     "issues": "#513–523",
+     "issue_count": 11,
+     "start": "2011-02",
+     "end": "2011-11",
+     "status": "released",
+     "date_quote": "Black Panther | The Man Without Fear | #513–523 | Feb 2011 – Nov 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Continued from Daredevil vol. 2 (#513-523); continued as The Most Dangerous Man Alive."
+    },
+    {
+     "key": "most-dangerous-man-alive",
+     "label": "The Most Dangerous Man Alive (2011–2012)",
+     "issues": "#523.1-529",
+     "issue_count": 7,
+     "start": "2011-11",
+     "end": "2012-04",
+     "status": "released",
+     "date_quote": "Black Panther | The Most Dangerous Man Alive | #523.1 – 529 | Nov 2011 – Apr 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Continued from The Man Without Fear. Issue count: #523.1 plus #524-529."
+    }
+   ]
+  },
+  {
+   "id": "captain-marvel-danvers-comic",
+   "title": "Captain Marvel (Carol Danvers)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Carol Danvers",
+   "imprint": null,
+   "characters": [
+    "Carol Danvers"
+   ],
+   "tie_in_titles": [],
+   "notes": "Carol Danvers volumes of Captain Marvel only. In the Wikipedia list \"Captain Marvel\" vols. 1-7 star other characters (Mar-Vell, Genis-Vell, Monica Rambeau) and are not included. Ms. Marvel (Carol) is a separate title.",
+   "volumes": [
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2012)",
+     "issues": "#1–17",
+     "issue_count": 17,
+     "start": "2012-09",
+     "end": "2014-02",
+     "status": "released",
+     "date_quote": "Captain Marvel | vol. 8 | #1–17 | Sep 2012 – Feb 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "vol-9",
+     "label": "Vol. 9 (2014)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2014-05",
+     "end": "2015-05",
+     "status": "released",
+     "date_quote": "Captain Marvel | vol. 9 | #1–15 | May 2014 – May 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "carol-corps",
+     "label": "Captain Marvel and the Carol Corps (2015)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2015-08",
+     "end": "2015-09",
+     "status": "released",
+     "date_quote": "Captain Marvel and the Carol Corps | #1–4 | Aug 2015 – Sep 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Secret Wars (2015) tie-in."
+    },
+    {
+     "key": "vol-10",
+     "label": "Vol. 10 (2016)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2016-03",
+     "end": "2017-01",
+     "status": "released",
+     "date_quote": "Captain Marvel | vol. 10 | #1–10 | Mar 2016 – Jan 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    },
+    {
+     "key": "mighty",
+     "label": "The Mighty Captain Marvel (2017)",
+     "issues": "#0–9",
+     "issue_count": 10,
+     "start": "2017-02",
+     "end": "2017-11",
+     "status": "released",
+     "date_quote": "The Mighty Captain Marvel | #0–9 | Feb 2017 – Nov 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "vol-11",
+     "label": "Vol. 11 (legacy numbering) (2017–2018)",
+     "issues": "#125–129",
+     "issue_count": 5,
+     "start": "2017-12",
+     "end": "2018-04",
+     "status": "released",
+     "date_quote": "Captain Marvel | vol. 11 | #125–129 | Dec 2017 – Apr 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Continued from The Mighty Captain Marvel; numbering continued from Ms. Marvel vol. 1."
+    },
+    {
+     "key": "vol-12",
+     "label": "Vol. 12 (2019)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2019-03",
+     "end": "2023-08",
+     "status": "released",
+     "date_quote": "Captain Marvel | vol. 12 | #1–50 | Mar 2019 – Aug 2023 || Captain Marvel | vol. 12 | Annual #1 | 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "note": "Plus Annual #1 (2022)."
+    },
+    {
+     "key": "vol-13",
+     "label": "Vol. 13 (2023)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2023-12",
+     "end": "2024-09",
+     "status": "released",
+     "date_quote": "Captain Marvel | vol. 13 | #1–10 | Dec 2023 – Sep 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    }
+   ]
+  },
+  {
+   "id": "ms-marvel-danvers-comic",
+   "title": "Ms. Marvel (Carol Danvers)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Carol Danvers",
+   "imprint": null,
+   "characters": [
+    "Carol Danvers"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list (cover dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1977–1979)",
+     "issues": "#1–23",
+     "issue_count": 23,
+     "start": "1977-01",
+     "end": "1979-04",
+     "status": "released",
+     "date_quote": "Ms. Marvel | vol. 1 | #1–23 | Jan 1977 – Apr 1979",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2006–2010)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2006-05",
+     "end": "2010-04",
+     "status": "released",
+     "date_quote": "Ms. Marvel | vol. 2 | #1–50 | May 2006 – Apr 2010 || Ms. Marvel | vol. 2 | Annual #1 | Nov 2008 || Ms. Marvel | vol. 2 | Giant-Size #1 | Apr 2006 || Ms. Marvel | vol. 2 | Special #1 | Mar 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Plus Giant-Size #1 (Apr 2006), Special #1 (Mar 2007), Annual #1 (Nov 2008) and Special: Storyteller #1 (Jan 2009); the first three list rows are quoted."
+    }
+   ]
+  },
+  {
+   "id": "ms-marvel-khan-comic",
+   "title": "Ms. Marvel (Kamala Khan)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Kamala Khan",
+   "imprint": null,
+   "characters": [
+    "Kamala Khan"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list (cover dates). Volume numbers continue the Ms. Marvel numbering (vols. 1-2 are Carol Danvers).",
+   "volumes": [
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2014)",
+     "issues": "#1–19",
+     "issue_count": 19,
+     "start": "2014-04",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "Ms. Marvel | vol. 3 | #1–19 | Apr 2014 – Dec 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2016)",
+     "issues": "#1–38",
+     "issue_count": 38,
+     "start": "2016-01",
+     "end": "2019-04",
+     "status": "released",
+     "date_quote": "Ms. Marvel | vol. 4 | #1–38 | Jan 2016 – Apr 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "magnificent",
+     "label": "Magnificent Ms. Marvel (2019–2021)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2019-05",
+     "end": "2021-04",
+     "status": "released",
+     "date_quote": "Magnificent Ms. Marvel | #1–18 | May 2019 – Apr 2021 || Magnificent Ms. Marvel | Annual #1 | Sep 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Plus Annual #1 (Sep 2019)."
+    },
+    {
+     "key": "beyond-the-limit",
+     "label": "Ms. Marvel: Beyond the Limit (2022)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2022-02",
+     "end": "2022-06",
+     "status": "released",
+     "date_quote": "Ms. Marvel | Beyond the Limit | #1–5 | Feb 2022 – Jun 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "the-new-mutant",
+     "label": "Ms. Marvel: The New Mutant (2023–2024)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2023-10",
+     "end": "2024-01",
+     "status": "released",
+     "date_quote": "Ms. Marvel | The New Mutant | #1–4 | Oct 2023 – Jan 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Fall of X tie-in."
+    },
+    {
+     "key": "mutant-menace",
+     "label": "Ms. Marvel: Mutant Menace (2024)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-05",
+     "end": "2024-08",
+     "status": "released",
+     "date_quote": "Ms. Marvel | Mutant Menace | #1–4 | May 2024 – Aug 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Fall of the House of X tie-in."
+    }
+   ]
+  },
+  {
+   "id": "she-hulk-comic",
+   "title": "She-Hulk",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "She-Hulk",
+   "imprint": null,
+   "characters": [
+    "She-Hulk"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list (cover dates). Minis and one-shots (She-Hulks, Cosmic Collision, etc.) not included.",
+   "volumes": [
+    {
+     "key": "savage",
+     "label": "The Savage She-Hulk (1980–1982)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "1980-02",
+     "end": "1982-02",
+     "status": "released",
+     "date_quote": "The Savage She-Hulk | #1–25 | Feb 1980 – Feb 1982",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "sensational-vol-1",
+     "label": "The Sensational She-Hulk (vol. 1) (1989–1994)",
+     "issues": "#1–60",
+     "issue_count": 60,
+     "start": "1989-05",
+     "end": "1994-02",
+     "status": "released",
+     "date_quote": "The Sensational She-Hulk | vol. 1 | #1–60 | May 1989 – Feb 1994",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "vol-1",
+     "label": "She-Hulk (vol. 1, 2004)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2004-05",
+     "end": "2005-04",
+     "status": "released",
+     "date_quote": "She-Hulk | vol. 1 | #1–12 | May 2004 – Apr 2005",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "vol-2",
+     "label": "She-Hulk (vol. 2, 2005)",
+     "issues": "#1–38",
+     "issue_count": 38,
+     "start": "2005-12",
+     "end": "2009-04",
+     "status": "released",
+     "date_quote": "She-Hulk | vol. 2 | #1–38 | Dec 2005 – Apr 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "vol-3",
+     "label": "She-Hulk (vol. 3, 2014)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2014-04",
+     "end": "2015-04",
+     "status": "released",
+     "date_quote": "She-Hulk | vol. 3 | #1–12 | Apr 2014 – Apr 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "hulk-vol-5",
+     "label": "Hulk (vol. 5, Jennifer Walters) (2017)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "2017-02",
+     "end": "2017-12",
+     "status": "released",
+     "date_quote": "Hulk | vol. 5 | #1–11 | Feb 2017 – Dec 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)",
+     "note": "Continued as She-Hulk vol. 4; stars She-Hulk as the Hulk."
+    },
+    {
+     "key": "vol-4",
+     "label": "She-Hulk (vol. 4, legacy numbering) (2018)",
+     "issues": "#159–163",
+     "issue_count": 5,
+     "start": "2018-01",
+     "end": "2018-05",
+     "status": "released",
+     "date_quote": "She-Hulk | vol. 4 | #159–163 | Jan 2018 – May 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Continued from Hulk vol. 5; numbering continued from The Savage She-Hulk."
+    },
+    {
+     "key": "vol-5",
+     "label": "She-Hulk (vol. 5, 2022)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2022-03",
+     "end": "2023-09",
+     "status": "released",
+     "date_quote": "She-Hulk | vol. 5 | #1–15 | Mar 2022 – Sep 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "sensational-vol-2",
+     "label": "The Sensational She-Hulk (vol. 2) (2023–2024)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2023-12",
+     "end": "2024-10",
+     "status": "released",
+     "date_quote": "The Sensational She-Hulk | vol. 2 | #1–10 | Dec 2023 – Oct 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "planet-she-hulk",
+     "label": "Planet She-Hulk (2026)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2026-01",
+     "end": "2026-06",
+     "status": "released",
+     "date_quote": "Planet She-Hulk | #1–6 | Jan 2026 – Jun 2026",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "guardians-of-the-galaxy-comic",
+   "title": "Guardians of the Galaxy",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Guardians of the Galaxy (comics)",
+   "imprint": null,
+   "characters": [
+    "Guardians of the Galaxy"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list (cover dates). Not included: the 1969 Guardians stories in Marvel Super-Heroes, Legendary Star-Lord and the crossover one-shots.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1990–1995)",
+     "issues": "#1–62",
+     "issue_count": 62,
+     "start": "1990-06",
+     "end": "1995-07",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 1 | #1–62 | Jun 1990 – Jul 1995 || Guardians of the Galaxy | vol. 1 | Annual #1–4 | 1991 – 1994",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Plus Annuals #1-4 (1991-1994)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2008–2010)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2008-07",
+     "end": "2010-06",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 2 | #1–25 | Jul 2008 – Jun 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2013–2015)",
+     "issues": "#0.1 1–27",
+     "issue_count": 28,
+     "start": "2013-04",
+     "end": "2015-07",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 3 | #0.1 1–27 | Apr 2013 – Jul 2015 || Guardians of the Galaxy | vol. 3 | Annual #1 | 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Issue count: #0.1 plus #1-27. Plus Annual #1 (2015)."
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2015–2017)",
+     "issues": "#1–19 1.MU",
+     "issue_count": 20,
+     "start": "2015-12",
+     "end": "2017-06",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 4 | #1–19 1.MU | Dec 2015 – Jun 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Issue count: #1-19 plus 1.MU."
+    },
+    {
+     "key": "all-new",
+     "label": "All-New Guardians of the Galaxy (2017)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2017-07",
+     "end": "2017-12",
+     "status": "released",
+     "date_quote": "All-New Guardians of the Galaxy | #1–12 | Jul 2017 – Dec 2017 || All-New Guardians of the Galaxy | Annual #1 | Aug 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)",
+     "note": "Continued as Guardians of the Galaxy vol. 5. Plus Annual #1 (Aug 2017)."
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (legacy numbering) (2017–2018)",
+     "issues": "#146–150",
+     "issue_count": 5,
+     "start": "2017-12",
+     "end": "2018-03",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 5 | #146–150 | Dec 2017 – Mar 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Continued from All-New Guardians of the Galaxy; numbering continued from vol. 1."
+    },
+    {
+     "key": "vol-6",
+     "label": "Vol. 6 (2019–2020)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2019-03",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 6 | #1–12 | Mar 2019 – Feb 2020 || Guardians of the Galaxy | vol. 6 | Annual #1 | 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Plus Annual #1 (2019)."
+    },
+    {
+     "key": "vol-7",
+     "label": "Vol. 7 (2020–2021)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2020-03",
+     "end": "2021-11",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 7 | #1–18 | Mar 2020 – Nov 2021 || Guardians of the Galaxy | vol. 7 | Annual #1 | 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Plus Annual #1 (2021)."
+    },
+    {
+     "key": "vol-8",
+     "label": "Vol. 8 (2023–2024)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2023-06",
+     "end": "2024-03",
+     "status": "released",
+     "date_quote": "Guardians of the Galaxy | vol. 8 | #1–10 | Jun 2023 – Mar 2024 || Guardians of the Galaxy | vol. 8 | Annual #1 | 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Plus Annual #1 (2024)."
+    }
+   ]
+  },
+  {
+   "id": "hawkeye-comic",
+   "title": "Hawkeye",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Hawkeye (comics)",
+   "imprint": null,
+   "characters": [
+    "Hawkeye",
+    "Kate Bishop"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list (cover dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (limited series) (1983)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1983-09",
+     "end": "1983-12",
+     "status": "released",
+     "date_quote": "Hawkeye | vol. 1 | #1–4 | Sep 1983 – Dec 1983",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (limited series) (1994)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1994-01",
+     "end": "1994-04",
+     "status": "released",
+     "date_quote": "Hawkeye | vol. 2 | #1–4 | Jan 1994 – Apr 1994",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2003–2004)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2003-12",
+     "end": "2004-08",
+     "status": "released",
+     "date_quote": "Hawkeye | vol. 3 | #1–8 | Dec 2003 – Aug 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2012–2015)",
+     "issues": "#1–22",
+     "issue_count": 22,
+     "start": "2012-10",
+     "end": "2015-09",
+     "status": "released",
+     "date_quote": "Hawkeye | vol. 4 | #1–22 | Oct 2012 – Sep 2015 || Hawkeye | vol. 4 | Annual #1 | 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)",
+     "note": "Plus Annual #1 (2013)."
+    },
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (2017–2018)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2017-02",
+     "end": "2018-05",
+     "status": "released",
+     "date_quote": "Hawkeye | vol. 5 | #1–16 | Feb 2017 – May 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "freefall",
+     "label": "Hawkeye: Freefall (2020)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2020-03",
+     "end": "2020-11",
+     "status": "released",
+     "date_quote": "Hawkeye | Freefall | #1–6 | Mar 2020 – Nov 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    },
+    {
+     "key": "kate-bishop",
+     "label": "Hawkeye: Kate Bishop (2022)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2022-01",
+     "end": "2022-05",
+     "status": "released",
+     "date_quote": "Hawkeye | Kate Bishop | #1–5 | Jan 2022 – May 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    }
+   ]
+  },
+  {
+   "id": "spider-girl-616-comic",
+   "title": "Spider-Girl (Anya Corazon and Maka Akana volumes)",
+   "type": "comic",
+   "continuity": "marvel-616-comics",
+   "enwiki": "Spider-Girl (comic book)",
+   "imprint": null,
+   "characters": [
+    "Anya Corazon",
+    "Maka Akana"
+   ],
+   "tie_in_titles": [],
+   "notes": "Not MC2: only vol. 1 and Amazing Spider-Girl (already in spider-girl-comic) feature Mayday Parker.",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (Anya Corazon) (2011)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2011-01",
+     "end": "2011-09",
+     "status": "released",
+     "date_quote": "Spider-Girl | vol. 2 | #1–8 | Jan 2011 – Sep 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Wikipedia (Spider-Girl comic book): this series features Anya Corazon and \"occurred on Earth 616\", unconnected to MC2; it \"debuted on November 17, 2010\" (on-sale), while the list gives cover dates Jan-Sep 2011: sources disagree."
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (Maka Akana) (2025–2026)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "2025-08",
+     "end": "2026-02",
+     "status": "released",
+     "date_quote": "Spider-Girl | vol. 3 | #1–7 | Aug 2025 – Feb 2026",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Wikipedia: announced June 2025 as a spin-off of Spider-Boy vol. 2, following Maka Akana."
+    }
+   ]
+  },
+  {
+   "id": "spider-man-2099-extras-comic",
+   "title": "Spider-Man 2099 (annual, specials and later series)",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Spider-Man 2099",
+   "imprint": null,
+   "characters": [
+    "Spider-Man 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "Companion to spider-man-2099-comic (vol. 1) and spider-man-2099-616-comic (vols. 2-3). Dates from the Wikipedia publications list.",
+   "volumes": [
+    {
+     "key": "annual-1994",
+     "label": "Annual #1 (1994)",
+     "issues": "Annual #1",
+     "issue_count": 1,
+     "start": "1994",
+     "end": "1994",
+     "status": "released",
+     "date_quote": "Spider-Man 2099 | vol. 1 | Annual #1 | 1994",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "special-1995",
+     "label": "Special #1 (1995)",
+     "issues": "Special #1",
+     "issue_count": 1,
+     "start": "1995-11",
+     "end": "1995-11",
+     "status": "released",
+     "date_quote": "Spider-Man 2099 | vol. 1 | Special #1 | Nov 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "meets-spider-man",
+     "label": "Spider-Man 2099 Meets Spider-Man (1995)",
+     "issues": "one-shot",
+     "issue_count": 1,
+     "start": "1995-11",
+     "end": "1995-11",
+     "status": "released",
+     "date_quote": "Spider-Man 2099 | Meets Spider-Man | Nov 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2020 one-shot)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-02",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "Spider-Man 2099 | vol. 4 | #1 | Feb 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Part of the 2019-2020 2099 revival."
+    },
+    {
+     "key": "exodus-alpha",
+     "label": "Spider-Man 2099: Exodus Alpha (2022)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2022-07",
+     "end": "2022-07",
+     "status": "released",
+     "date_quote": "Spider-Man 2099: Exodus | Alpha | #1 | Jul 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "Continuity assignment (2099 line vs 616) follows Wikipedia's Marvel 2099 grouping; not independently verified. The Marvel 2099 article gives May 2022."
+    },
+    {
+     "key": "exodus",
+     "label": "Spider-Man 2099: Exodus (2022)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2022-07",
+     "end": "2022-10",
+     "status": "released",
+     "date_quote": "Spider-Man 2099: Exodus | #1–5 | Jul 2022 – Oct 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "The Marvel 2099 article gives \"2022, May - August\". Continuity assignment per Marvel 2099 grouping."
+    },
+    {
+     "key": "exodus-omega",
+     "label": "Spider-Man 2099: Exodus Omega (2022)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2022-11",
+     "end": "2022-11",
+     "status": "released",
+     "date_quote": "Spider-Man 2099: Exodus | Omega | #1 | Nov 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "The Marvel 2099 article gives September 2022. Continuity assignment per Marvel 2099 grouping."
+    },
+    {
+     "key": "dark-genesis",
+     "label": "Spider-Man 2099: Dark Genesis (2023)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2023-07",
+     "end": null,
+     "status": "released",
+     "date_quote": "Spider-Man 2099 | Dark Genesis | #1–5 | Jul 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "note": "The list gives a single date for this run, so the end is left null. The list gives only \"Jul 2023\" (end left null); the Marvel 2099 article gives \"2023, May\". Weekly limited series. Continuity assignment per Marvel 2099 grouping."
+    }
+   ]
+  },
+  {
+   "id": "doom-2099-comic",
+   "title": "Doom 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Doom 2099",
+   "imprint": null,
+   "characters": [
+    "Doctor Doom"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list (cover dates).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1993–1996)",
+     "issues": "#1–44",
+     "issue_count": 44,
+     "start": "1993-01",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "Doom 2099 | vol. 1 | #1–44 | Jan 1993 – Aug 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2020 one-shot)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-02",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "Doom 2099 | vol. 2 | #1 | Feb 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    },
+    {
+     "key": "doomed-2099",
+     "label": "Doomed 2099 (2025)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2025-10",
+     "end": "2025-10",
+     "status": "released",
+     "date_quote": "Doomed 2099 | #1 | Oct 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "One World Under Doom tie-in. The list gives Oct 2025; the Marvel 2099 article gives July 2025: sources disagree."
+    },
+    {
+     "key": "rage-of-doom",
+     "label": "Doom 2099: Rage of Doom (2026)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2026-06",
+     "end": "2026-06",
+     "status": "released",
+     "date_quote": "Doom 2099 | Rage of Doom | #1 | Jun 2026",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "The list gives Jun 2026; the Marvel 2099 article gives April 2026: sources disagree."
+    }
+   ]
+  },
+  {
+   "id": "x-men-2099-comic",
+   "title": "X-Men 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [
+    "X-Men 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia publications list; X-Nation 2099 from the Marvel 2099 article table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "X-Men 2099 (1993–1996)",
+     "issues": "#1–35",
+     "issue_count": 35,
+     "start": "1993-10",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "X-Men 2099 | #1–35 | Oct 1993 – Aug 1996 || X-Men 2099 | Special #1 | Oct 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Plus Special #1 (Oct 1995)."
+    },
+    {
+     "key": "oasis",
+     "label": "X-Men 2099: Oasis (1996)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1996-08",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "X-Men 2099 | Oasis | #1 | Aug 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)"
+    },
+    {
+     "key": "x-nation",
+     "label": "X-Nation 2099 (1996)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "1996-03",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "X-Nation 2099 | 6 | 1996, March - August",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099"
+    }
+   ]
+  },
+  {
+   "id": "punisher-2099-comic",
+   "title": "Punisher 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [
+    "Punisher 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "Vol. 2 (Nov 2004) is the Marvel Knights 2099 one-shot, a different reality (see marvel-knights-2099-comic).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1993–1995)",
+     "issues": "#1–34",
+     "issue_count": 34,
+     "start": "1993-02",
+     "end": "1995-11",
+     "status": "released",
+     "date_quote": "Punisher 2099 | vol. 1 | #1–34 | Feb 1993 – Nov 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2020 one-shot)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-01",
+     "end": "2020-01",
+     "status": "released",
+     "date_quote": "Punisher 2099 | vol. 3 | #1 | Jan 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "ravage-2099-comic",
+   "title": "Ravage 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [
+    "Ravage 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Ravage 2099 (1992–1995)",
+     "issues": "#1–33",
+     "issue_count": 33,
+     "start": "1992-12",
+     "end": "1995-08",
+     "status": "released",
+     "date_quote": "Ravage 2099 | #1–33 | Dec 1992 – Aug 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "hulk-2099-comic",
+   "title": "Hulk 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [
+    "Hulk 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Hulk 2099 (1994–1995)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "1994-12",
+     "end": "1995-09",
+     "status": "released",
+     "date_quote": "Hulk 2099 | #1–10 | Dec 1994 – Sep 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)"
+    }
+   ]
+  },
+  {
+   "id": "ghost-rider-2099-comic",
+   "title": "Ghost Rider 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [
+    "Ghost Rider 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1994–1996)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "1994-05",
+     "end": "1996-05",
+     "status": "released",
+     "date_quote": "Ghost Rider 2099 | vol. 1 | #1–25 | May 1994 – May 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2020 one-shot)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-02",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "Ghost Rider 2099 | vol. 2 | #1 | Feb 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)"
+    }
+   ]
+  },
+  {
+   "id": "fantastic-four-2099-comic",
+   "title": "Fantastic Four 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [
+    "Fantastic Four 2099"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1996)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "1996-01",
+     "end": "1996-08",
+     "status": "released",
+     "date_quote": "Fantastic Four 2099 | vol. 1 | #1–8 | Jan 1996 – Aug 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2020 one-shot)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-01",
+     "end": "2020-01",
+     "status": "released",
+     "date_quote": "Fantastic Four 2099 | vol. 2 | #1 | Jan 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)"
+    }
+   ]
+  },
+  {
+   "id": "2099-unlimited-comic",
+   "title": "2099 Unlimited",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2099 Unlimited (1993–1995)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "1993-07",
+     "end": "1995-10",
+     "status": "released",
+     "date_quote": "2099 | Unlimited | #1–10 | Jul 1993 – Oct 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    }
+   ]
+  },
+  {
+   "id": "2099-world-of-tomorrow-comic",
+   "title": "2099: World of Tomorrow",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "2099: World of Tomorrow (1996–1997)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "1996-09",
+     "end": "1997-04",
+     "status": "released",
+     "date_quote": "2099 | World of Tomorrow | #1–8 | Sep 1996 – Apr 1997",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    }
+   ]
+  },
+  {
+   "id": "2099-ad-one-shots-comic",
+   "title": "2099 A.D. one-shots and specials",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "2099-ad",
+     "label": "2099 A.D. (1995)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1995-05",
+     "end": "1995-05",
+     "status": "released",
+     "date_quote": "2099 A.D. | #1 | May 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    },
+    {
+     "key": "world-of-doom",
+     "label": "2099 Special: The World of Doom (1995)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1995-05",
+     "end": "1995-05",
+     "status": "released",
+     "date_quote": "2099 | Special: The World of Doom | #1 | May 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    },
+    {
+     "key": "apocalypse",
+     "label": "2099 A.D. Apocalypse (1995)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1995-12",
+     "end": "1995-12",
+     "status": "released",
+     "date_quote": "2099 A.D. | Apocalypse | #1 | Dec 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    },
+    {
+     "key": "genesis",
+     "label": "2099 A.D. Genesis (1996)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1996-01",
+     "end": "1996-01",
+     "status": "released",
+     "date_quote": "2099 A.D. | Genesis | #1 | Jan 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    },
+    {
+     "key": "manifest-destiny",
+     "label": "2099: Manifest Destiny (1998)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1998-03",
+     "end": "1998-03",
+     "status": "released",
+     "date_quote": "2099 | Manifest Destiny | #1 | Mar 1998",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    }
+   ]
+  },
+  {
+   "id": "2099-alpha-omega-event",
+   "title": "2099 Alpha / 2099 Omega (2019-2020 event)",
+   "type": "crossover-event",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "The Marvel 2099 article also ties the revival to Amazing Spider-Man (2018 series) #25 (2019), where a rift opens; that issue date is not sourced here, so no 2019 unit is written.",
+   "volumes": [
+    {
+     "key": "alpha",
+     "label": "2099 Alpha (2020)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-01",
+     "end": "2020-01",
+     "status": "released",
+     "date_quote": "2099 | Alpha | #1 | Jan 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)",
+     "note": "Framing one-shot of the 2020 2099 revival. Revival one-shots with their own titles: Spider-Man 2099 vol. 4, Doom 2099 vol. 2, Fantastic Four 2099 vol. 2, Ghost Rider 2099 vol. 2, Punisher 2099 vol. 3, Venom 2099, Conan 2099."
+    },
+    {
+     "key": "omega",
+     "label": "2099 Omega (2020)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-02",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "2099 | Omega | #1 | Feb 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    }
+   ]
+  },
+  {
+   "id": "conan-2099-comic",
+   "title": "Conan 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Conan 2099 (2020)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-01",
+     "end": "2020-01",
+     "status": "released",
+     "date_quote": "Conan 2099 | #1 | Jan 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)"
+    }
+   ]
+  },
+  {
+   "id": "venom-2099-comic",
+   "title": "Venom 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Venom 2099 (2020)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-02",
+     "end": "2020-02",
+     "status": "released",
+     "date_quote": "Venom 2099 | #1 | Feb 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    }
+   ]
+  },
+  {
+   "id": "secret-wars-2099-comic",
+   "title": "Secret Wars 2099",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Secret Wars 2099 (2015)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2015-05",
+     "end": "2015-09",
+     "status": "released",
+     "date_quote": "Secret Wars 2099 | 5 | 2015, May - 2015, September",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099",
+     "note": "Secret Wars (2015) tie-in set in the 2099 Battleworld domain; continuity assignment by Marvel 2099 grouping."
+    }
+   ]
+  },
+  {
+   "id": "2099-revival-2024-2026-comic",
+   "title": "2099 revival miniseries (2024-2026)",
+   "type": "comic",
+   "continuity": "marvel-2099-comics",
+   "enwiki": "Marvel 2099",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Marvel 2099 article table (not in the Wikipedia publications list). Placed in the 2099 line by that article; their relation to Earth-928 is not stated there.",
+   "volumes": [
+    {
+     "key": "miguel-ohara",
+     "label": "Miguel O'Hara - Spider-Man 2099 (2024)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2024-01",
+     "end": null,
+     "status": "released",
+     "date_quote": "Miguel O'Hara - Spider-Man 2099 | 5 | 2024, January",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099",
+     "note": "Single date given; end left null."
+    },
+    {
+     "key": "symbiote-spider-man-2099",
+     "label": "Symbiote Spider-Man 2099 (2024)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2024-03",
+     "end": "2024-07",
+     "status": "released",
+     "date_quote": "Symbiote Spider-Man 2099 | 5 | 2024, March - July",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099"
+    },
+    {
+     "key": "annihilation-2099",
+     "label": "Annihilation 2099 (2024)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2024-07",
+     "end": null,
+     "status": "released",
+     "date_quote": "Annihilation 2099 | 5 | 2024, July",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099",
+     "note": "Single date given; end left null."
+    },
+    {
+     "key": "conquest-2099",
+     "label": "Conquest 2099 (2024)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2024-10",
+     "end": "2024-12",
+     "status": "released",
+     "date_quote": "Conquest 2099 | 5 | 2024, October - December",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099"
+    },
+    {
+     "key": "the-end-2099",
+     "label": "The End 2099 (2025–2026)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2025-12",
+     "end": "2026-04",
+     "status": "released",
+     "date_quote": "The End 2099 | 5 | 2025, December - 2026, April",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099"
+    }
+   ]
+  },
+  {
+   "id": "marvel-knights-2099-comic",
+   "title": "Marvel Knights 2099",
+   "type": "comic",
+   "continuity": "marvel-knights-2099",
+   "enwiki": "Marvel Knights",
+   "imprint": "marvel-knights",
+   "characters": [
+    "Daredevil",
+    "Black Panther",
+    "Punisher"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia (Marvel Knights): the 2004 fifth-week event \"Marvel Knights 2099\" took place \"on an alternate world (Earth-2992) that was not identical to the alternate Marvel Universe on Earth-928\". Separate reality from the 1990s 2099 line.",
+   "volumes": [
+    {
+     "key": "daredevil",
+     "label": "Daredevil 2099 (2004)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2004-11",
+     "end": "2004-11",
+     "status": "released",
+     "date_quote": "Daredevil 2099 | #1 | Nov 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "imprint": "marvel-knights",
+     "note": "List gives Nov 2004; the Marvel 2099 article gives September 2004 for all five one-shots: sources disagree."
+    },
+    {
+     "key": "black-panther",
+     "label": "Black Panther 2099 (2004)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2004-11",
+     "end": "2004-11",
+     "status": "released",
+     "date_quote": "Black Panther 2099 | #1 | Nov 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "imprint": "marvel-knights",
+     "note": "List gives Nov 2004; the Marvel 2099 article gives September 2004."
+    },
+    {
+     "key": "inhumans",
+     "label": "Inhumans 2099 (2004)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2004-09",
+     "end": "2004-09",
+     "status": "released",
+     "date_quote": "Inhumans 2099 | 1 | 2004, September",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_2099",
+     "imprint": "marvel-knights",
+     "note": "Not in the list rows; date from the Marvel 2099 article (its siblings show Nov 2004 as cover date in the list, so this may be an on-sale date)."
+    },
+    {
+     "key": "punisher",
+     "label": "Punisher 2099 (vol. 2) (2004)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2004-11",
+     "end": "2004-11",
+     "status": "released",
+     "date_quote": "Punisher 2099 | vol. 2 | #1 | Nov 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "imprint": "marvel-knights",
+     "note": "List gives Nov 2004; the Marvel 2099 article gives September 2004."
+    },
+    {
+     "key": "mutant",
+     "label": "Mutant 2099 (2004)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2004-11",
+     "end": "2004-11",
+     "status": "released",
+     "date_quote": "Mutant 2099 | #1 | Nov 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-knights",
+     "note": "List gives Nov 2004; the Marvel 2099 article gives September 2004."
+    }
+   ]
+  },
+  {
+   "id": "timestorm-2009-2099-comic",
+   "title": "Timestorm 2009/2099",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Timestorm 2009–2099",
+   "imprint": null,
+   "characters": [
+    "Spider-Man 2099",
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: a crossover between the mainstream Marvel Universe and \"a universe very similar to, but with notable differences from\" the 2099 universe. Filed as standalone, not under Earth-928.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Timestorm 2009/2099 (2009)",
+     "issues": "#1-4 plus Spider-Man and X-Men one-shots",
+     "issue_count": 6,
+     "start": "2009-06",
+     "end": "2009-10",
+     "status": "released",
+     "date_quote": "|startmo = June |startyr = 2009 |endmo = October |endyr = 2009 |issues = 6 (including Spider-Man and X-Men one-shots)",
+     "source_url": "https://en.wikipedia.org/wiki/Timestorm_2009%E2%80%932099",
+     "note": "Infobox dates. The list gives miniseries Jun-Oct 2009 and one-shots Aug 2009; the Marvel 2099 article gives Oct-Dec 2009 (miniseries) and Jun 2009 (one-shots): sources disagree."
+    }
+   ]
+  },
+  {
+   "id": "a-next-comic",
+   "title": "A-Next",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "A-Next",
+   "imprint": "mc2",
+   "characters": [
+    "A-Next"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "A-Next (1998–1999)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1998-10",
+     "end": "1999-09",
+     "status": "released",
+     "date_quote": "A-Next | #1–12 | Oct 1998 – Sep 1999",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)",
+     "note": "Matches the Marvel Comics 2 article (\"A-Next #1-12 (October 1998 - September 1999)\")."
+    }
+   ]
+  },
+  {
+   "id": "j2-comic",
+   "title": "J2",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "J2 (comics)",
+   "imprint": "mc2",
+   "characters": [
+    "J2"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "J2 (1998–1999)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1998-10",
+     "end": "1999-09",
+     "status": "released",
+     "date_quote": "J2 | #1–12 | Oct 1998 – Sep 1999",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)",
+     "note": "Matches the Marvel Comics 2 article (\"J2 #1-12 (October 1998 - September 1999)\")."
+    }
+   ]
+  },
+  {
+   "id": "fantastic-five-comic",
+   "title": "Fantastic Five",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Fantastic Five",
+   "imprint": "mc2",
+   "characters": [
+    "Fantastic Five"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1999–2000)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "1999-10",
+     "end": "2000-02",
+     "status": "released",
+     "date_quote": "Fantastic Five | vol. 1 | #1–5 | Oct 1999 – Feb 2000",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "Matches the Marvel Comics 2 article."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2007)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2007-09",
+     "end": "2007-11",
+     "status": "released",
+     "date_quote": "Fantastic Five | vol. 2 | #1–5 | Sep 2007 – Nov 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(F%E2%80%93G)",
+     "note": "The Marvel Comics 2 article gives \"July 2007 - September 2007\"; the list gives Sep-Nov 2007 (cover dates): sources disagree."
+    }
+   ]
+  },
+  {
+   "id": "wild-thing-mc2-comic",
+   "title": "Wild Thing (MC2)",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "Wild Thing"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Wild Thing (1999)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "1999-10",
+     "end": "2000-02",
+     "status": "released",
+     "date_quote": "Wild Thing | vol. 2 | #1–5 | Oct 1999 – Feb 2000",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Marvel Comics 2 article: \"Wild Thing #1-5 (October 1999 - February 2000)\"; #0 was a 1999 Wizard giveaway."
+    }
+   ]
+  },
+  {
+   "id": "spider-girl-presents-the-buzz-comic",
+   "title": "Spider-Girl presents The Buzz",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "The Buzz"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Spider-Girl presents The Buzz (2000)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2000-07",
+     "end": "2000-09",
+     "status": "released",
+     "date_quote": "Spider-Girl presents The Buzz #1-3 (Marvel Comics, July 2000 - September 2000)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2"
+    }
+   ]
+  },
+  {
+   "id": "darkdevil-comic",
+   "title": "DarkDevil",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "DarkDevil"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "DarkDevil (2000–2001)",
+     "issues": "#1-3",
+     "issue_count": 3,
+     "start": "2000-11",
+     "end": "2001-01",
+     "status": "released",
+     "date_quote": "DarkDevil #1-3 (Marvel Comics, November 2000 - January 2001)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2"
+    }
+   ]
+  },
+  {
+   "id": "last-hero-standing-comic",
+   "title": "Last Hero Standing",
+   "type": "crossover-event",
+   "continuity": "mc2-comics",
+   "enwiki": "Last Hero Standing",
+   "imprint": "mc2",
+   "characters": [
+    "A-Next",
+    "Fantastic Five"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Last Hero Standing (2005)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2005-08",
+     "end": null,
+     "status": "released",
+     "date_quote": "|startmo = August |startyr = 2005 |endmo = |endyr = |issues = 5 |schedule = Weekly",
+     "source_url": "https://en.wikipedia.org/wiki/Last_Hero_Standing",
+     "note": "Infobox gives only a start month (end blank), so the end is left null. The Marvel Comics 2 article says \"June 2005\"; the list says Aug 2005: sources disagree. Weekly 5-issue limited series."
+    }
+   ]
+  },
+  {
+   "id": "last-planet-standing-comic",
+   "title": "Last Planet Standing",
+   "type": "crossover-event",
+   "continuity": "mc2-comics",
+   "enwiki": "Last Planet Standing",
+   "imprint": "mc2",
+   "characters": [
+    "MC2 heroes"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Last Planet Standing (2006)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2006-07",
+     "end": "2006-09",
+     "status": "released",
+     "date_quote": "|startmo = July |startyr = 2006 |endmo = September |endyr = 2006 |issues = 5 |schedule = Bi-weekly",
+     "source_url": "https://en.wikipedia.org/wiki/Last_Planet_Standing"
+    }
+   ]
+  },
+  {
+   "id": "avengers-next-comic",
+   "title": "Avengers Next",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "A-Next"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Avengers Next (2006–2007)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2006-11",
+     "end": "2007-01",
+     "status": "released",
+     "date_quote": "Avengers Next #1-5 (Marvel Comics, November 2006 - January 2007)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2"
+    }
+   ]
+  },
+  {
+   "id": "american-dream-mc2-comic",
+   "title": "American Dream (MC2)",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "American Dream"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "American Dream (2008)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2008-05",
+     "end": "2008-07",
+     "status": "released",
+     "date_quote": "American Dream #1-5 (Marvel Comics, May 2008 - July 2008)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2"
+    }
+   ]
+  },
+  {
+   "id": "amazing-spider-man-family-comic",
+   "title": "Amazing Spider-Man Family",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "Spider-Girl"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Amazing Spider-Man Family (2008–2009)",
+     "issues": "#1-8",
+     "issue_count": 8,
+     "start": "2008-10",
+     "end": "2009-09",
+     "status": "released",
+     "date_quote": "Amazing Spider-Man Family #1-8 (Marvel Comics, October 2008 - September 2009)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2",
+     "note": "Anthology; listed under MC2 by the Marvel Comics 2 article (carries Spider-Girl material). The Wikipedia publications list agrees on dates."
+    }
+   ]
+  },
+  {
+   "id": "spectacular-spider-girl-comic",
+   "title": "Spectacular Spider-Girl",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "Spider-Girl"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Spectacular Spider-Girl (vol. 2) (2010)",
+     "issues": "#1-4",
+     "issue_count": 4,
+     "start": "2010-05",
+     "end": "2010-08",
+     "status": "released",
+     "date_quote": "Spectacular Spider-Girl #1-4 (Marvel Comics, May 2010 - August 2010)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2",
+     "note": "The Wikipedia publications list gives Jul-Oct 2010 (cover dates): sources disagree. Wikipedia (Spider-Girl comic book) counts Vol 1 as 10 issues (serialised in Amazing Spider-Man Family and Web of Spider-Man) and Vol 2 as 4."
+    },
+    {
+     "key": "the-end",
+     "label": "Spider-Girl: The End! (2010)",
+     "issues": "one-shot",
+     "issue_count": 1,
+     "start": "2010-09",
+     "end": "2010-09",
+     "status": "released",
+     "date_quote": "Spider-Girl: The End One shot (Marvel Comics, September 2010)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2",
+     "note": "The Wikipedia publications list gives Oct 2010: sources disagree."
+    }
+   ]
+  },
+  {
+   "id": "captain-america-corps-comic",
+   "title": "Captain America Corps",
+   "type": "comic",
+   "continuity": "mc2-comics",
+   "enwiki": "Marvel Comics 2",
+   "imprint": "mc2",
+   "characters": [
+    "Captain America"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Captain America Corps (2011)",
+     "issues": "#1-5",
+     "issue_count": 5,
+     "start": "2011-06",
+     "end": null,
+     "status": "released",
+     "date_quote": "Captain America Corps #1-5 (Marvel Comics, June 2011)",
+     "source_url": "https://en.wikipedia.org/wiki/Marvel_Comics_2",
+     "note": "Single date given for a five-issue series; end left null."
+    }
+   ]
+  },
+  {
+   "id": "star-brand-comic",
+   "title": "Star Brand",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Ken Connell"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Star Brand / The Star Brand (1986–1989)",
+     "issues": "#1–19",
+     "issue_count": 19,
+     "start": "1986-10",
+     "end": "1989-05",
+     "status": "released",
+     "date_quote": "Star Brand | #1–19 | Oct 1986 – May 1989 || Star Brand | Annual #1 | Oct 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "imprint": "new-universe",
+     "note": "Renamed The Star Brand from #11. Plus Annual #1 (Oct 1987)."
+    }
+   ]
+  },
+  {
+   "id": "dp7-comic",
+   "title": "D.P. 7",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "D.P. 7"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "D.P.7 (1986–1989)",
+     "issues": "#1–32",
+     "issue_count": 32,
+     "start": "1986-11",
+     "end": "1989-06",
+     "status": "released",
+     "date_quote": "D.P.7 | #1–32 | Nov 1986  – Jun 1989 || D.P.7 | Annual #1 | 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "imprint": "new-universe",
+     "note": "Plus Annual #1 (1987)."
+    }
+   ]
+  },
+  {
+   "id": "psi-force-comic",
+   "title": "Psi-Force",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Psi-Force"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Psi-Force (1986–1989)",
+     "issues": "#1–32",
+     "issue_count": 32,
+     "start": "1986-11",
+     "end": "1989-06",
+     "status": "released",
+     "date_quote": "Psi-Force | #1–32 | Nov 1986 – Jun 1989 || Psi-Force | Annual #1 | 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "imprint": "new-universe",
+     "note": "Plus Annual #1 (1987)."
+    }
+   ]
+  },
+  {
+   "id": "nightmask-comic",
+   "title": "Nightmask",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Keith Remsen"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Nightmask (1986–1987)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1986-11",
+     "end": "1987-10",
+     "status": "released",
+     "date_quote": "Nightmask | #1–12 | Nov 1986 – Oct 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "imprint": "new-universe"
+    }
+   ]
+  },
+  {
+   "id": "justice-new-universe-comic",
+   "title": "Justice",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Justice"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Justice (vol. 2) (1986–1989)",
+     "issues": "#1–32",
+     "issue_count": 32,
+     "start": "1986-11",
+     "end": "1989-06",
+     "status": "released",
+     "date_quote": "Justice | vol. 2 | #1–32 | Nov 1986 – Jun 1989",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)",
+     "imprint": "new-universe",
+     "note": "The list notes \"vol. 1 published by Timely Comics and Atlas Comics\" (a different, earlier title)."
+    }
+   ]
+  },
+  {
+   "id": "kickers-inc-comic",
+   "title": "Kickers, Inc.",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Kickers, Inc."
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Kickers, Inc. (1986–1987)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1986-11",
+     "end": "1987-10",
+     "status": "released",
+     "date_quote": "Kickers, Inc. | #1–12 | Nov 1986 – Oct 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(H%E2%80%93L)",
+     "imprint": "new-universe"
+    }
+   ]
+  },
+  {
+   "id": "mark-hazzard-merc-comic",
+   "title": "Mark Hazzard: Merc",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Mark Hazzard"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Mark Hazzard: Merc (1986–1987)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "1986-11",
+     "end": "1987-10",
+     "status": "released",
+     "date_quote": "Mark Hazzard: Merc | #1–12 | Nov 1986 – Oct 1987 || Mark Hazzard: Merc | Annual #1 | 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "new-universe",
+     "note": "Plus Annual #1 (1987)."
+    }
+   ]
+  },
+  {
+   "id": "spitfire-and-the-troubleshooters-comic",
+   "title": "Spitfire and the Troubleshooters / Codename: Spitfire",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Spitfire"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "spitfire",
+     "label": "Spitfire and the Troubleshooters (1986–1987)",
+     "issues": "#1–9",
+     "issue_count": 9,
+     "start": "1986-10",
+     "end": "1987-06",
+     "status": "released",
+     "date_quote": "Spitfire and the Troubleshooters | #1–9 | Oct 1986 – Jun 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)",
+     "imprint": "new-universe",
+     "note": "Renamed Spitfire from #8 and Codename: Spitfire from #10 (New Universe article)."
+    },
+    {
+     "key": "codename-spitfire",
+     "label": "Codename: Spitfire (1987)",
+     "issues": "#10–13",
+     "issue_count": 4,
+     "start": "1987-07",
+     "end": "1987-10",
+     "status": "released",
+     "date_quote": "Codename: Spitfire | #10–13 | Jul 1987 – Oct 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(B%E2%80%93C)",
+     "imprint": "new-universe",
+     "note": "Continued from Spitfire and the Troubleshooters (numbering #10-13)."
+    }
+   ]
+  },
+  {
+   "id": "the-pitt-comic",
+   "title": "The Pitt",
+   "type": "graphic-novel",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [
+    "Pittsburgh crater"
+   ],
+   "tie_in_titles": [],
+   "notes": "The list says the indicia includes \"Marvel Graphic Novel\" as part of the official title.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "The Pitt (1987)",
+     "issues": "one-shot / graphic novel",
+     "issue_count": 1,
+     "start": "1987",
+     "end": null,
+     "status": "released",
+     "date_quote": "Marvel Graphic Novel | The Pitt | 1987 | variously described as either a one-shot or a graphic novel",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "new-universe",
+     "note": "Year only in the list; no month given, so the end is left null."
+    }
+   ]
+  },
+  {
+   "id": "the-draft-comic",
+   "title": "The Draft",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia (New Universe): a graphic novel portraying forcible military recruitment of paranormals.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "The Draft (1988)",
+     "issues": "one-shot",
+     "issue_count": 1,
+     "start": "1988-07",
+     "end": "1988-07",
+     "status": "released",
+     "date_quote": "The Draft | #1 | Jul 1988",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "imprint": "new-universe"
+    }
+   ]
+  },
+  {
+   "id": "the-war-new-universe-comic",
+   "title": "The War",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "The War (1989–1990)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1989-08",
+     "end": "1990-03",
+     "status": "released",
+     "date_quote": "The War | #1–4 | Aug 1989 – Mar 1990",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "imprint": "new-universe",
+     "note": "Wikipedia (New Universe): a four-issue limited series intended as the conclusion of the New Universe."
+    }
+   ]
+  },
+  {
+   "id": "untold-tales-of-the-new-universe-comic",
+   "title": "Untold Tales of the New Universe (2006)",
+   "type": "comic",
+   "continuity": "new-universe",
+   "enwiki": "New Universe",
+   "imprint": "new-universe",
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "Five one-shots; the article also lists tie-in stories inside other 2006 books (New Avengers #16, Amazing Fantasy #18, etc.) that are not separate titles.",
+   "volumes": [
+    {
+     "key": "dp7",
+     "label": "Untold Tales: D.P.7 (2006)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2006-05",
+     "end": "2006-05",
+     "status": "released",
+     "date_quote": "Untold Tales of the New Universe | D.P.7 | #1 | May 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "imprint": "new-universe",
+     "note": "Set in a pre-Pitt timeframe in the original continuity (Wikipedia, New Universe). The article says the event launched in \"late February and early March\" 2006 (on-sale); the list gives cover date May 2006."
+    },
+    {
+     "key": "justice",
+     "label": "Untold Tales: Justice (2006)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2006-05",
+     "end": "2006-05",
+     "status": "released",
+     "date_quote": "Untold Tales of the New Universe | Justice | #1 | May 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "imprint": "new-universe"
+    },
+    {
+     "key": "nightmask",
+     "label": "Untold Tales: Nightmask (2006)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2006-05",
+     "end": "2006-05",
+     "status": "released",
+     "date_quote": "Untold Tales of the New Universe | Nightmask | #1 | May 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "imprint": "new-universe"
+    },
+    {
+     "key": "psi-force",
+     "label": "Untold Tales: Psi-Force (2006)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2006-05",
+     "end": "2006-05",
+     "status": "released",
+     "date_quote": "Untold Tales of the New Universe | Psi-Force | #1 | May 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "imprint": "new-universe"
+    },
+    {
+     "key": "star-brand",
+     "label": "Untold Tales: Star Brand (2006)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2006-05",
+     "end": "2006-05",
+     "status": "released",
+     "date_quote": "Untold Tales of the New Universe | Star Brand | #1 | May 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "imprint": "new-universe"
+    }
+   ]
+  },
+  {
+   "id": "newuniversal-comic",
+   "title": "newuniversal",
+   "type": "comic",
+   "continuity": "newuniversal",
+   "enwiki": "Newuniversal",
+   "imprint": null,
+   "characters": [
+    "newuniversal"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia (New Universe) describes it as re-introducing the New Universe Saga; kept as its own reality, not merged with the 1986 New Universe (Earth-148611).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "newuniversal (2007)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2007-02",
+     "end": "2007-07",
+     "status": "released",
+     "date_quote": "newuniversal | #1–6 | Feb 2007 – Jul 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Warren Ellis reboot of the New Universe."
+    },
+    {
+     "key": "shockfront",
+     "label": "newuniversal: Shockfront (2008)",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "2008-07",
+     "end": "2008-08",
+     "status": "released",
+     "date_quote": "newuniversal | Shockfront | #1–2 | Jul 2008 – Aug 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "1959",
+     "label": "newuniversal: 1959 (2008)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2008-09",
+     "end": "2008-09",
+     "status": "released",
+     "date_quote": "newuniversal | 1959 | #1 | Sep 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "conqueror",
+     "label": "newuniversal: Conqueror (2008)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2008-10",
+     "end": "2008-10",
+     "status": "released",
+     "date_quote": "newuniversal | Conqueror | #1 | Oct 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "marvel-1602-comic",
+   "title": "Marvel 1602",
+   "type": "comic",
+   "continuity": "marvel-1602",
+   "enwiki": "Marvel 1602",
+   "imprint": null,
+   "characters": [
+    "Nick Fury",
+    "Doctor Strange"
+   ],
+   "tie_in_titles": [],
+   "notes": "Eight-issue limited series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Marvel 1602 (2003–2004)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2003-11",
+     "end": "2004-06",
+     "status": "released",
+     "date_quote": "Marvel 1602 | #1–8 | Nov 2003 – Jun 2004",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    }
+   ]
+  },
+  {
+   "id": "1602-new-world-comic",
+   "title": "1602: New World",
+   "type": "comic",
+   "continuity": "marvel-1602",
+   "enwiki": "Marvel 1602",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1602: New World (2005–2006)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2005-10",
+     "end": "2006-01",
+     "status": "released",
+     "date_quote": "1602: New World | #1–5 | Oct 2005 – Jan 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)"
+    }
+   ]
+  },
+  {
+   "id": "marvel-1602-fantastick-four-comic",
+   "title": "Marvel 1602: Fantastick Four",
+   "type": "comic",
+   "continuity": "marvel-1602",
+   "enwiki": "Marvel 1602",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Fantastick Four (2006–2007)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2006-11",
+     "end": "2007-03",
+     "status": "released",
+     "date_quote": "Marvel 1602 | Fantastick Four | #1–5 | Nov 2006 – Mar 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    }
+   ]
+  },
+  {
+   "id": "spider-man-1602-comic",
+   "title": "Spider-Man: 1602",
+   "type": "comic",
+   "continuity": "marvel-1602",
+   "enwiki": "Marvel 1602",
+   "imprint": null,
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Spider-Man: 1602 (2009–2010)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2009-12",
+     "end": "2010-04",
+     "status": "released",
+     "date_quote": "Spider-Man | 1602 | #1–5 | Dec 2009 – Apr 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(S)"
+    }
+   ]
+  },
+  {
+   "id": "1602-witch-hunter-angela-comic",
+   "title": "1602: Witch Hunter Angela",
+   "type": "comic",
+   "continuity": "marvel-1602",
+   "enwiki": "Marvel 1602",
+   "imprint": null,
+   "characters": [
+    "Angela"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "1602: Witch Hunter Angela (2015)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2015-08",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "1602: Witch Hunter Angela | #1–4 | Aug 2015 – Dec 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(A)",
+     "note": "Secret Wars (2015) tie-in; the 1602 setting is by title only, and its relation to the 1602 reality is not sourced here."
+    }
+   ]
+  },
+  {
+   "id": "earth-x-comic",
+   "title": "Earth X",
+   "type": "comic",
+   "continuity": "earth-x",
+   "enwiki": "Earth X",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Earth X (1999–2000)",
+     "issues": "#0–12 X",
+     "issue_count": 14,
+     "start": "1999-03",
+     "end": "2000-06",
+     "status": "released",
+     "date_quote": "Earth X | #0–12 X | Mar 1999 – Jun 2000",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Issues #0-12 plus #X (14 issues)."
+    }
+   ]
+  },
+  {
+   "id": "universe-x-comic",
+   "title": "Universe X",
+   "type": "comic",
+   "continuity": "earth-x",
+   "enwiki": "Earth X",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Universe X (2000–2001)",
+     "issues": "#0–12 X",
+     "issue_count": 14,
+     "start": "2000-09",
+     "end": "2001-11",
+     "status": "released",
+     "date_quote": "Universe X | #0–12 X | Sep 2000 – Nov 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)",
+     "note": "Issues #0-12 plus #X."
+    },
+    {
+     "key": "4",
+     "label": "Universe X: 4 (2000)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2000-10",
+     "end": "2000-10",
+     "status": "released",
+     "date_quote": "Universe X | 4 | #1 | Oct 2000",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    },
+    {
+     "key": "spidey",
+     "label": "Universe X: Spidey (2001)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2001-01",
+     "end": "2001-01",
+     "status": "released",
+     "date_quote": "Universe X | Spidey | #1 | Jan 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    },
+    {
+     "key": "cap",
+     "label": "Universe X: Cap (2001)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2001-02",
+     "end": "2001-02",
+     "status": "released",
+     "date_quote": "Universe X | Cap | #1 | Feb 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    },
+    {
+     "key": "beasts",
+     "label": "Universe X: Beasts (2001)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2001-06",
+     "end": "2001-06",
+     "status": "released",
+     "date_quote": "Universe X | Beasts | #1 | Jun 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    },
+    {
+     "key": "iron-men",
+     "label": "Universe X: Iron Men (2001)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2001-09",
+     "end": "2001-09",
+     "status": "released",
+     "date_quote": "Universe X | Iron Men | #1 | Sep 2001",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(T%E2%80%93V)"
+    }
+   ]
+  },
+  {
+   "id": "paradise-x-comic",
+   "title": "Paradise X",
+   "type": "comic",
+   "continuity": "earth-x",
+   "enwiki": "Earth X",
+   "imprint": null,
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Paradise X (2002–2003)",
+     "issues": "#0–12",
+     "issue_count": 14,
+     "start": "2002-04",
+     "end": "2003-08",
+     "status": "released",
+     "date_quote": "Paradise X | #0–12 | Apr 2002 – Aug 2003",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Issues #0-12 plus #X."
+    },
+    {
+     "key": "heralds",
+     "label": "Paradise X: Heralds (2001–2002)",
+     "issues": "#1–3",
+     "issue_count": 3,
+     "start": "2001-12",
+     "end": "2002-02",
+     "status": "released",
+     "date_quote": "Paradise X | Heralds | #1–3 | Dec 2001 – Feb 2002",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Published before the main series (Dec 2001 - Feb 2002)."
+    },
+    {
+     "key": "xen",
+     "label": "Paradise X: Xen (2002)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2002-07",
+     "end": "2002-07",
+     "status": "released",
+     "date_quote": "Paradise X | Xen | #1 | Jul 2002",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "devils",
+     "label": "Paradise X: Devils (2002)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2002-11",
+     "end": "2002-11",
+     "status": "released",
+     "date_quote": "Paradise X | Devils | #1 | Nov 2002",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "ragnarok",
+     "label": "Paradise X: Ragnarok (2003)",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "2003-03",
+     "end": "2003-04",
+     "status": "released",
+     "date_quote": "Paradise X | Ragnarok | #1–2 | Mar 2003 – Apr 2003",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "a",
+     "label": "Paradise X: A (2003)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2003-10",
+     "end": "2003-10",
+     "status": "released",
+     "date_quote": "Paradise X | A | #1 | Oct 2003",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    },
+    {
+     "key": "x",
+     "label": "Paradise X: X (2003)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2003-11",
+     "end": "2003-11",
+     "status": "released",
+     "date_quote": "Paradise X | X | #1 | Nov 2003",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)"
+    }
+   ]
+  },
+  {
+   "id": "exiles-comic",
+   "title": "Exiles",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Exiles (Marvel Comics)",
+   "imprint": null,
+   "characters": [
+    "Blink"
+   ],
+   "tie_in_titles": [],
+   "notes": "The Exiles hop between realities (Wikipedia), so the series is filed under standalone rather than any one continuity.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2001–2008)",
+     "issues": "#1–100",
+     "issue_count": 100,
+     "start": "2001-08",
+     "end": "2008-02",
+     "status": "released",
+     "date_quote": "Exiles | vol. 1 | #1–100 | Aug 2001 – Feb 2008 || Exiles | vol. 1 | Annual #1 | Feb 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "Plus Annual #1 (Feb 2007). Followed by the one-shot Days of Then and Now (Mar 2008)."
+    },
+    {
+     "key": "new-exiles",
+     "label": "New Exiles (2008–2009)",
+     "issues": "#0–18",
+     "issue_count": 19,
+     "start": "2008-03",
+     "end": "2009-04",
+     "status": "released",
+     "date_quote": "New Exiles | #0–18 | Mar 2008 – Apr 2009 || New Exiles | Annual #1 | Feb 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(N%E2%80%93R)",
+     "note": "Wikipedia (Exiles): \"In March 2008 New Exiles began\". Plus Annual #1 (Feb 2009)."
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2009)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2009-06",
+     "end": "2009-11",
+     "status": "released",
+     "date_quote": "Exiles | vol. 2 | #1–6 | Jun 2009 – Nov 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)",
+     "note": "The Exiles article says Jeff Parker relaunched with a new #1 in April 2009 (on-sale); the list gives cover date Jun 2009: sources disagree."
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2018–2019)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2018-06",
+     "end": "2019-03",
+     "status": "released",
+     "date_quote": "Exiles | vol. 3 | #1–12 | Jun 2018 – Mar 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(D%E2%80%93E)"
+    }
+   ]
+  },
+  {
+   "id": "marvel-zombies-series-comic",
+   "title": "Marvel Zombies (miniseries and one-shots)",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "Marvel Zombies (comic book)",
+   "imprint": null,
+   "characters": [
+    "Marvel Zombies"
+   ],
+   "tie_in_titles": [],
+   "notes": "The original Marvel Zombies miniseries is already in titles.json (marvel-zombies-event, dated 2005-12 to 2006-04), but the Wikipedia list gives it vol. 1 #1-5 Feb 2006 - Jul 2006 (cover dates), so that existing entry needs a recheck. Zombie-universe stories filed under standalone. Not included: Evil Evolution, The Book of Angels, Spotlight issues, and the series dated Nov 2026 - present.",
+   "volumes": [
+    {
+     "key": "dead-days",
+     "label": "Dead Days (2007)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2007-07",
+     "end": "2007-07",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Dead Days | #1 | Jul 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "vs-army-of-darkness",
+     "label": "Marvel Zombies vs. Army of Darkness (2007)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2007-05",
+     "end": "2007-09",
+     "status": "released",
+     "date_quote": "Marvel Zombies/Army of Darkness | #1–5 | May 2007 – Sep 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Co-published with Dynamite Entertainment."
+    },
+    {
+     "key": "2",
+     "label": "Marvel Zombies 2 (2007–2008)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2007-12",
+     "end": "2008-04",
+     "status": "released",
+     "date_quote": "Marvel Zombies | 2 | #1–5 | Dec 2007 – Apr 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "3",
+     "label": "Marvel Zombies 3 (2008–2009)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2008-12",
+     "end": "2009-03",
+     "status": "released",
+     "date_quote": "Marvel Zombies | 3 | #1–4 | Dec 2008 – Mar 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "4",
+     "label": "Marvel Zombies 4 (2009)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2009-06",
+     "end": "2009-09",
+     "status": "released",
+     "date_quote": "Marvel Zombies | 4 | #1–4 | Jun 2009 – Sep 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "return",
+     "label": "Marvel Zombies Return (2009)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2009-11",
+     "end": null,
+     "status": "released",
+     "date_quote": "Marvel Zombies | Return | #1–5 | Nov 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "The list gives a single date for this run, so the end is left null."
+    },
+    {
+     "key": "5",
+     "label": "Marvel Zombies 5 (2010)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2010-06",
+     "end": "2010-09",
+     "status": "released",
+     "date_quote": "Marvel Zombies | 5 | #1–5 | Jun 2010 – Sep 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "supreme",
+     "label": "Marvel Zombies Supreme (2011)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2011-05",
+     "end": "2011-08",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Supreme | #1–5 | May 2011 – Aug 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "destroy",
+     "label": "Marvel Zombies Destroy! (2012)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2012-07",
+     "end": "2012-09",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Destroy | #1–5 | Jul 2012 – Sep 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "halloween",
+     "label": "Marvel Zombies: Halloween (2012)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2012-12",
+     "end": "2012-12",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Halloween | #1 | Dec 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "vol-2-2015",
+     "label": "Marvel Zombies (vol. 2, 2015)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2015-08",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "Marvel Zombies | vol. 2 | #1–4 | Aug 2015 – Dec 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Secret Wars (2015) tie-in."
+    },
+    {
+     "key": "resurrection-1",
+     "label": "Marvel Zombies: Resurrection (vol. 1) (2019)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2019-12",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Resurrection vol. 1 | #1 | Dec 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "resurrection-2",
+     "label": "Marvel Zombies: Resurrection (vol. 2) (2020–2021)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2020-11",
+     "end": "2021-01",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Resurrection vol. 2 | #1–4 | Nov 2020 – Jan 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "black-white-blood",
+     "label": "Marvel Zombies: Black, White & Blood (2023–2024)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2023-12",
+     "end": "2024-03",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Black, White & Blood | #1–4 | Dec 2023 – Mar 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "dawn-of-decay",
+     "label": "Marvel Zombies: Dawn of Decay (2024–2025)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-11",
+     "end": "2025-02",
+     "status": "released",
+     "date_quote": "Marvel Zombies | Dawn of Decay | #1–4 | Nov 2024 – Feb 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)"
+    },
+    {
+     "key": "vol-3-2025",
+     "label": "Marvel Zombies (vol. 3, 2025)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2025-11",
+     "end": "2026-03",
+     "status": "released",
+     "date_quote": "Marvel Zombies | vol. 3 | #1–5 | Nov 2025 – Mar 2026",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Also known as Marvel Zombies: Red Band."
+    }
+   ]
+  },
+  {
+   "id": "what-if-comic",
+   "title": "What If?",
+   "type": "comic",
+   "continuity": "marvel-comics-standalone",
+   "enwiki": "What If (comics)",
+   "imprint": null,
+   "characters": [
+    "Watcher"
+   ],
+   "tie_in_titles": [],
+   "notes": "Anthology: each story is a different alternate reality (Wikipedia), so filed under standalone. Vols. 5 onwards (one-shot sets and minis, 2006-) not included: the volume numbering in the What If (comics) article was not reconciled with the list.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (1977–1984)",
+     "issues": "#1-47 (plus #0)",
+     "issue_count": 48,
+     "start": "1977-02",
+     "end": "1984-10",
+     "status": "released",
+     "date_quote": "|date = '''(vol. 1)'''<br />February 1977 - October 1984 ... |issues = '''(vol. 1)'''<br />47 (plus #0)",
+     "source_url": "https://en.wikipedia.org/wiki/What_If_(comics)"
+    },
+    {
+     "key": "special-1988",
+     "label": "What If? Special (1988)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1988-06",
+     "end": "1988-06",
+     "status": "released",
+     "date_quote": "Marvel published a one-shot What If? Special (June 1988) with the story \"What If Iron Man Had Been a Traitor?\"",
+     "source_url": "https://en.wikipedia.org/wiki/What_If_(comics)"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1989–1998)",
+     "issues": "#1-114 (plus #-1)",
+     "issue_count": 115,
+     "start": "1989-07",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "'''(vol. 2)'''<br />July 1989 - November 1998 ... 114 (plus #-1)",
+     "source_url": "https://en.wikipedia.org/wiki/What_If_(comics)",
+     "note": "Wikipedia: \"From July 1989 to November 1998, Marvel published 115 monthly What If issues (114 issues plus a #-1 issue)\". The publications list labels this run vol. 3 and the 1988 Special vol. 2."
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2005 one-shots)",
+     "issues": "six one-shots",
+     "issue_count": 6,
+     "start": "2005-02",
+     "end": "2005-02",
+     "status": "released",
+     "date_quote": "What If...? | Aunt May Had Died Instead of Uncle Ben? | #1 | Feb 2005",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Six one-shots dated Feb 2005 in the list (Aunt May, Doctor Doom Had Become the Thing, General Ross, Jessica Jones, Karen Page, Magneto). Volume number and \"six issues\" from the What If (comics) article (\"In February 2005, Marvel published a further six issues\"); the quoted row is one of the six."
+    },
+    {
+     "key": "vol-4",
+     "label": "Vol. 4 (2006 one-shots)",
+     "issues": "six one-shots",
+     "issue_count": 6,
+     "start": "2006-02",
+     "end": "2006-02",
+     "status": "released",
+     "date_quote": "What If...? | Daredevil | #1 | Feb 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(W%E2%80%93Z)",
+     "note": "Six one-shots dated Feb 2006 in the list; article: \"In February 2006, publication of volume 4 began\". The quoted row is one of the six."
+    }
+   ]
+  },
+  {
+   "id": "marvel-adventures-fantastic-four-comic",
+   "title": "Marvel Adventures: Fantastic Four",
+   "type": "comic",
+   "continuity": "marvel-adventures",
+   "enwiki": "Marvel Adventures",
+   "imprint": "marvel-adventures",
+   "characters": [
+    "Fantastic Four"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia (Marvel Adventures): \"none of the titles take place within the primary Marvel Universe continuity\". The article says it ended \"after 48 issues, in May, 2009\" (list cover date Jul 2009).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Marvel Adventures: Fantastic Four (2005–2009)",
+     "issues": "#0–48",
+     "issue_count": 49,
+     "start": "2005-07",
+     "end": "2009-07",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Fantastic Four | #0–48 | Jul 2005 – Jul 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    }
+   ]
+  },
+  {
+   "id": "marvel-adventures-spider-man-comic",
+   "title": "Marvel Adventures: Spider-Man",
+   "type": "comic",
+   "continuity": "marvel-adventures",
+   "enwiki": "Marvel Adventures",
+   "imprint": "marvel-adventures",
+   "characters": [
+    "Spider-Man"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2005–2010)",
+     "issues": "#1–61",
+     "issue_count": 61,
+     "start": "2005-05",
+     "end": "2010-05",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Spider-Man vol. 1 | #1–61 | May 2005 – May 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2010)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2010-06",
+     "end": "2012-05",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Spider-Man vol. 2 | #1–24 | Jun 2010 – May 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Article: both rebooted titles \"ended in March 2012\"; list cover date May 2012.",
+     "imprint": "marvel-adventures"
+    }
+   ]
+  },
+  {
+   "id": "marvel-adventures-the-avengers-comic",
+   "title": "Marvel Adventures: The Avengers",
+   "type": "comic",
+   "continuity": "marvel-adventures",
+   "enwiki": "Marvel Adventures",
+   "imprint": "marvel-adventures",
+   "characters": [
+    "Avengers"
+   ],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Marvel Adventures: The Avengers (2006–2009)",
+     "issues": "#1–39",
+     "issue_count": 39,
+     "start": "2006-07",
+     "end": "2009-10",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | The Avengers | #1–39 | Jul 2006 – Oct 2009 || Marvel Adventures (2005) | The Avengers | Giant-Size #1 | Sep 2007",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "note": "Plus Giant-Size #1 (Sep 2007).",
+     "imprint": "marvel-adventures"
+    }
+   ]
+  },
+  {
+   "id": "marvel-adventures-super-heroes-comic",
+   "title": "Marvel Adventures: Super Heroes",
+   "type": "comic",
+   "continuity": "marvel-adventures",
+   "enwiki": "Marvel Adventures",
+   "imprint": "marvel-adventures",
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2008–2010)",
+     "issues": "#1–21",
+     "issue_count": 21,
+     "start": "2008-09",
+     "end": "2010-05",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Super Heroes vol. 1 | #1–21 | Sep 2008 – May 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    },
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (2010)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2010-06",
+     "end": "2012-05",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Super Heroes vol. 2 | #1–24 | Jun 2010 – May 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    }
+   ]
+  },
+  {
+   "id": "marvel-adventures-iron-man-hulk-comic",
+   "title": "Marvel Adventures: Iron Man and Hulk",
+   "type": "comic",
+   "continuity": "marvel-adventures",
+   "enwiki": "Marvel Adventures",
+   "imprint": "marvel-adventures",
+   "characters": [
+    "Iron Man",
+    "Hulk"
+   ],
+   "tie_in_titles": [],
+   "notes": "Article: both \"were canceled after brief runs\".",
+   "volumes": [
+    {
+     "key": "iron-man",
+     "label": "Marvel Adventures: Iron Man (2007–2008)",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "2007-07",
+     "end": "2008-07",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Iron Man | #1–13 | Jul 2007 – Jul 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    },
+    {
+     "key": "hulk",
+     "label": "Marvel Adventures: Hulk (2007–2008)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2007-09",
+     "end": "2008-12",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Hulk | #1–16 | Sep 2007 – Dec 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    }
+   ]
+  },
+  {
+   "id": "marvel-adventures-two-in-one-comic",
+   "title": "Marvel Adventures: Two-in-One",
+   "type": "comic",
+   "continuity": "marvel-adventures",
+   "enwiki": "Marvel Adventures",
+   "imprint": "marvel-adventures",
+   "characters": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Marvel Adventures: Two-in-One (2007–2009)",
+     "issues": "#1–21",
+     "issue_count": 21,
+     "start": "2007-10",
+     "end": "2009-04",
+     "status": "released",
+     "date_quote": "Marvel Adventures (2005) | Two-in-One | #1–21 | Oct 2007 – Apr 2009",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Marvel_Comics_publications_(M)",
+     "imprint": "marvel-adventures"
+    }
+   ]
+  }
+ ]
+}

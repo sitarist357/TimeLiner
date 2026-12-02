@@ -9968,5 +9968,44 @@
     "group": null,
     "active": null,
     "note": ""
+  },
+  {
+    "id": "marvel-2099",
+    "label": "Marvel 2099",
+    "short_label": "Marvel 2099",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1992,
+      "to": 1998
+    },
+    "note": "Wikipedia: \"... | startyr = 1992 | endyr = 1998\""
+  },
+  {
+    "id": "mc2",
+    "label": "Marvel Comics 2 (MC2)",
+    "short_label": "Marvel Comics 2 (MC2)",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1998,
+      "to": 2011
+    },
+    "note": "Wikipedia: \"|name = Marvel Comics 2 |founded = 1998 |defunct = 2011 |parent = Marvel Comics\""
+  },
+  {
+    "id": "new-universe",
+    "label": "New Universe",
+    "short_label": "New Universe",
+    "kind": "imprint",
+    "parent": "marvel-comics",
+    "group": null,
+    "active": {
+      "from": 1986,
+      "to": 1989
+    },
+    "note": "Wikipedia: \"| name = New Universe | parent = Marvel Comics | founded = 1986 | defunct = 1989\""
   }
 ]

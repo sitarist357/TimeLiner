@@ -42,6 +42,12 @@ const MARVEL_NOTES: Record<string, { note: string; headings?: string; src: strin
   'ultimate-marvel-1610': { headings: 'comics-age', note: `${GENERIC_NOTE} ${AGES_NOTE}`, src: AGE_SOURCES },
   'ultimate-universe-6160': { headings: 'comics-age', note: `${GENERIC_NOTE} ${AGES_NOTE}`, src: AGE_SOURCES },
   'marvel-comics-standalone': { headings: 'comics-age', note: `Separate stories, each in its own reality, listed in publication order. ${AGES_NOTE}`, src: AGE_SOURCES },
+  'marvel-knights-2099': { note: 'Set in a future 2099 on a different world from the Marvel 2099 line (Wikipedia, Marvel Knights). No finer in-universe dates; publication order.', src: [W('Marvel Knights')] },
+  'new-universe': { headings: 'comics-age', note: `${GENERIC_NOTE} ${AGES_NOTE}`, src: AGE_SOURCES },
+  'newuniversal': { note: GENERIC_NOTE, src: [] },
+  'marvel-1602': { note: 'Set in the year 1602 (Wikipedia, Marvel 1602). No finer in-universe dates are given, so entries follow publication order.', src: [W('Marvel 1602')] },
+  'earth-x': { note: 'A future reality; the sources give no in-universe years, so the trilogy follows publication order.', src: [W('Earth X')] },
+  'marvel-adventures': { note: 'Separate all-ages stories, listed in publication order.', src: [] },
   'marvel-2099-comics': {
     note: 'The Marvel 2099 line is set in the future year 2099 (Wikipedia: first planned as "Marvel 2093", one hundred years after the titles launched, then published as Marvel 2099). No finer in-universe dates are given, so entries follow publication order.',
     src: [W('Marvel 2099')],
