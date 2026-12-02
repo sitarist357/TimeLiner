@@ -47,7 +47,24 @@ const CONTS: Record<string, { id: string; name: string; short: string; kind: 'sh
     { id: 'absolute-universe', name: 'DC Absolute Universe', short: 'Absolute', kind: 'shared', desc: 'DC\'s Absolute Universe line (2024–), separate from the main line.', src: [W('DC All In')] },
     { id: 'dc-earth-one', name: 'DC Earth One', short: 'Earth One', kind: 'shared', desc: 'The Earth One graphic novels, a separate continuity.', src: [W('DC Earth One')] },
     { id: 'dc-comics-standalone', name: 'DC Comics: Elseworlds, Black Label and other standalone books', short: 'Standalone comics', kind: 'standalone-collection', desc: 'DC comics outside the main line (Elseworlds, Black Label…). Each stands alone.', src: [W('Elseworlds')] },
+    // Added 2026-12-02 from comics-dc-gaps.json (each its own reality per Wikipedia; never merged with the main line).
+    { id: 'injustice-comics', name: 'Injustice (comics)', short: 'Injustice', kind: 'shared', desc: 'The Injustice tie-in comics (Gods Among Us, Ground Zero, Injustice 2, Year Zero): one alternate reality.', src: [W('Injustice: Gods Among Us (comics)')] },
+    { id: 'dceased-comics', name: 'DCeased', short: 'DCeased', kind: 'shared', desc: 'The DCeased books: one zombie-apocalypse reality.', src: [W('DCeased')] },
+    { id: 'dc-comics-bombshells', name: 'DC Comics Bombshells', short: 'Bombshells', kind: 'shared', desc: 'A Second World War reimagining of DC\'s heroines.', src: [W('DC Comics Bombshells')] },
+    { id: 'tangent-comics', name: 'Tangent Comics (Earth-9)', short: 'Tangent', kind: 'shared', desc: 'The 1997–98 Tangent one-shots and later Tangent books: new characters under DC names, on their own world.', src: [W('Tangent Comics')] },
+    { id: 'kingdom-come', name: 'Kingdom Come (Earth-22)', short: 'Kingdom Come', kind: 'shared', desc: 'Kingdom Come and its sequel The Kingdom.', src: [W('Kingdom Come (comics)')] },
+    { id: 'wildstorm-universe', name: 'WildStorm Universe (1992–2010)', short: 'WildStorm', kind: 'shared', desc: 'The original WildStorm books (Image, then DC), editorially separate from the DC Universe.', src: [W('WildStorm')] },
+    { id: 'wildstorm-2017', name: 'The Wild Storm (2017 reboot)', short: 'Wild Storm 2017', kind: 'shared', desc: 'Warren Ellis\'s 2017 reimagining of WildStorm, a standalone universe.', src: [W('The Wild Storm')] },
+    { id: 'vertigo', name: 'Vertigo: The Sandman and Hellblazer', short: 'Vertigo', kind: 'shared', desc: 'The Sandman, Hellblazer and the Sandman Universe line, published under Vertigo and Black Label apart from the main line.', src: [W('The Sandman (comic book)'), W('The Sandman Universe')] },
+    { id: 'batman-66', name: 'Batman \'66 (comics)', short: 'Batman \'66', kind: 'shared', desc: 'Comics continuing the 1966 Batman TV series, with its crossovers.', src: [W('Batman \'66')] },
+    { id: 'batman-white-knight', name: 'Batman: White Knight (Murphyverse)', short: 'White Knight', kind: 'shared', desc: 'Sean Murphy\'s White Knight books and spin-offs: one reality.', src: [W('Batman: White Knight')] },
+    { id: 'dc-animated-universe-comics', name: 'DC Animated Universe comics', short: 'DCAU comics', kind: 'shared', desc: 'Comics continuing the DC animated series (Batman Beyond, Justice League Unlimited). Kept apart from the shows until tie-ins are decided.', src: [W('Batman Beyond (comics)')] },
   ],
+};
+// Existing titles that research later placed in a new continuity (title id → continuity).
+const REASSIGN: Record<string, string> = {
+  'sandman-comic': 'vertigo', 'hellblazer-comic': 'vertigo', 'kingdom-come-event': 'kingdom-come',
+  'batman-white-knight-event': 'batman-white-knight', 'batman-curse-of-the-white-knight-event': 'batman-white-knight', 'batman-beyond-the-white-knight-event': 'batman-white-knight',
 };
 const ERAS = ['Golden Age', 'Silver Age', 'Bronze Age', 'Post-Crisis', 'New 52', 'Rebirth', 'Infinite Frontier', 'Dawn of DC', 'All In'];
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -66,6 +83,8 @@ for (const u of universes) {
 const reg = read('data/registry/studios.json'); const studios = Array.isArray(reg) ? reg : reg.studios;
 const hasStudio = (id: string) => studios.some((x: { id: string }) => x.id === id);
 if (!hasStudio('dc-comics')) studios.push({ id: 'dc-comics', label: 'DC Comics', short_label: 'DC Comics', kind: 'publisher', parent: null, group: null, active: null, note: '' });
+// WildStorm was entered earlier as a plain studio; it is DC's imprint (Wikipedia: parent Image Comics 1992–1998, DC Comics 1998–).
+{ const ws = studios.find((x: { id: string }) => x.id === 'wildstorm'); if (ws && ws.kind === 'studio') Object.assign(ws, { label: 'WildStorm', kind: 'imprint', parent: 'dc-comics', note: 'Wikipedia: "DC shut down the Wildstorm imprint in December 2010." Revived in 2017 as a standalone universe (The Wild Storm).' }); }
 
 const log: string[] = [];
 for (const pub of ['marvel', 'dc'] as const) {
@@ -99,7 +118,19 @@ for (const pub of ['marvel', 'dc'] as const) {
   // titles
   const tf = `data/${pub}/titles.json`; const tRaw = read(tf); let titles = Array.isArray(tRaw) ? tRaw : tRaw.titles;
   const contIds = new Set(CONTS[pub]!.map((c) => c.id));
-  const all = research.flatMap((r) => r.titles);
+  // Later files may patch an earlier title (same id): volumes are merged, a dated copy of a volume replacing an undated one.
+  const all: RTitle[] = [];
+  for (const rt of research.flatMap((r) => r.titles)) {
+    if (REASSIGN[rt.id]) rt.continuity = REASSIGN[rt.id]!;
+    const prev = all.find((x) => x.id === rt.id);
+    if (!prev) { all.push(rt); continue; }
+    for (const v of rt.volumes ?? []) {
+      const i = prev.volumes.findIndex((p) => p.key === v.key);
+      if (i < 0) prev.volumes.push(v); else if (!prev.volumes[i]!.start && v.start) prev.volumes[i] = v;
+    }
+    prev.volumes.sort((a, b) => (a.start ?? '9999').localeCompare(b.start ?? '9999'));
+    log.push(`${pub}: ${rt.id} patched from a later research file`);
+  }
   const seen = new Set<string>();
   const built: any[] = [];
   for (const rt of all) {

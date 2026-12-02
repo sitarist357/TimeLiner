@@ -2037,7 +2037,8 @@
     "order": 39,
     "kind": "shared",
     "calendar": {
-      "kind": "ordered-only"
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
     },
     "branches": [
       {
@@ -4043,6 +4044,327 @@
     "description": "DC comics outside the main line (Elseworlds, Black Label…). Each stands alone.",
     "source_urls": [
       "https://en.wikipedia.org/wiki/Elseworlds"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "injustice-comics",
+    "universe": "dc",
+    "name": "Injustice (comics)",
+    "short_name": "Injustice",
+    "order": 102,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Injustice tie-in comics (Gods Among Us, Ground Zero, Injustice 2, Year Zero): one alternate reality.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Injustice:_Gods_Among_Us_(comics)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dceased-comics",
+    "universe": "dc",
+    "name": "DCeased",
+    "short_name": "DCeased",
+    "order": 103,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The DCeased books: one zombie-apocalypse reality.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/DCeased"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dc-comics-bombshells",
+    "universe": "dc",
+    "name": "DC Comics Bombshells",
+    "short_name": "Bombshells",
+    "order": 104,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "A Second World War reimagining of DC's heroines.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/DC_Comics_Bombshells"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "tangent-comics",
+    "universe": "dc",
+    "name": "Tangent Comics (Earth-9)",
+    "short_name": "Tangent",
+    "order": 105,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1997–98 Tangent one-shots and later Tangent books: new characters under DC names, on their own world.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Tangent_Comics"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "kingdom-come",
+    "universe": "dc",
+    "name": "Kingdom Come (Earth-22)",
+    "short_name": "Kingdom Come",
+    "order": 106,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Kingdom Come and its sequel The Kingdom.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Kingdom_Come_(comics)"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "wildstorm-universe",
+    "universe": "dc",
+    "name": "WildStorm Universe (1992–2010)",
+    "short_name": "WildStorm",
+    "order": 107,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original WildStorm books (Image, then DC), editorially separate from the DC Universe.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/WildStorm"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "wildstorm-2017",
+    "universe": "dc",
+    "name": "The Wild Storm (2017 reboot)",
+    "short_name": "Wild Storm 2017",
+    "order": 108,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Warren Ellis's 2017 reimagining of WildStorm, a standalone universe.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Wild_Storm"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "vertigo",
+    "universe": "dc",
+    "name": "Vertigo: The Sandman and Hellblazer",
+    "short_name": "Vertigo",
+    "order": 109,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Sandman, Hellblazer and the Sandman Universe line, published under Vertigo and Black Label apart from the main line.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/The_Sandman_(comic_book)",
+      "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "batman-white-knight",
+    "universe": "dc",
+    "name": "Batman: White Knight (Murphyverse)",
+    "short_name": "White Knight",
+    "order": 110,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Sean Murphy's White Knight books and spin-offs: one reality.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Batman:_White_Knight"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dc-animated-universe-comics",
+    "universe": "dc",
+    "name": "DC Animated Universe comics",
+    "short_name": "DCAU comics",
+    "order": 111,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only",
+      "note": "No in-universe year: comics run on a sliding timescale, so story order follows publication."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Comics continuing the DC animated series (Batman Beyond, Justice League Unlimited). Kept apart from the shows until tie-ins are decided.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Batman_Beyond_(comics)"
     ],
     "notes": ""
   }

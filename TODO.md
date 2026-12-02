@@ -167,5 +167,6 @@
 - [ ] Comics for comics-origin universes that have none: Hellboy, Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator, TMNT, The Boys, Invincible, The Walking Dead (one entry each now)
 - [ ] Marvel Time years beyond the MCP 2008 calendar (character chronologies on chronologyproject.com; History of the Marvel Universe 2019)
 - [x] R-88 Marvel comics gaps: 70 series incl. 2099, MC2, New Universe, 1602, Earth X
+- [x] R-89 DC comics gaps: 93 series incl. Justice League, Injustice, DCeased, WildStorm, Vertigo, Kingdom Come
 - [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
 - [ ] Studios still not stated: about 50 titles (no Wikipedia article, no infobox value, or distributor only)

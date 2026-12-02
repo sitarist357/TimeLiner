@@ -65,6 +65,8 @@ const DC_NOTES: Record<string, { note: string; headings?: string; src: string[] 
     src: [DCDB_NEW_EARTH, DCDB_PRIME, 'https://dc.fandom.com/wiki/Infinite_Crisis', 'https://dc.fandom.com/wiki/Justice_League_Vol_2_1', W('Floating timeline')],
   },
   'dc-comics-standalone': { note: 'Separate stories, each standing alone, listed in publication order.', src: [] },
+  ...Object.fromEntries(['injustice-comics', 'dceased-comics', 'dc-comics-bombshells', 'tangent-comics', 'kingdom-come', 'wildstorm-universe', 'wildstorm-2017', 'vertigo', 'batman-66', 'batman-white-knight', 'dc-animated-universe-comics']
+    .map((id) => [id, { note: GENERIC_NOTE, src: [] as string[] }])),
   'absolute-universe': { note: GENERIC_NOTE, src: [] },
   'dc-earth-one': { note: GENERIC_NOTE, src: [] },
 };

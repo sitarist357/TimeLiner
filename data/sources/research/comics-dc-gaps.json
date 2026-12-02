@@ -1,0 +1,3538 @@
+{
+ "_meta": {
+  "publisher": "dc",
+  "part": "gaps",
+  "fetched": "2026-12-02",
+  "notes": "Second-pass gap fill for DC comics. Sources: the Grand Comics Database (comics.org series pages, quoted as 'Publication Dates ... Number of Issues Published ...'; dates are cover dates, bracketed GCD dates are supplied and are not used unless noted), English Wikipedia (fetched via the MediaWiki API; infobox/table text quoted in date_quote), and dc.com not used. Where a Wikipedia infobox and GCD differ the choice is stated in the title notes. Volume labels for series without Wikipedia volume numbers use start years (e.g. '2011 series'). Issue ranges are GCD's (#0 and .1 issues included, Annuals excluded). Era (main-line volumes only) follows the same start-date table as comics-dc-flagship.json: Golden Age <1956, Silver Age 1956-1969, Bronze Age 1970-1985, Post-Crisis 1986 to Aug 2011, New 52 Sept 2011 to May 2016, Rebirth from June 2016, Infinite Frontier from March 2021, Dawn of DC from Jan 2023, All In from Oct 2024. Non-main continuities have no era. Entries for superman-comic (vol-2, vol-3) and aquaman-comic (vol-5) are PATCHES of existing titles (they carry only the newly dated volumes). Imprint ids wildstorm, tangent-comics and young-animal are new (see imprints). Unsourced dates are null.",
+  "new_continuities": [
+   {
+    "id": "injustice-comics",
+    "name": "Injustice (comics)",
+    "reason": "Tom Taylor's Gods Among Us prequel, Ground Zero, Injustice 2 and Year Zero tell one alternate reality (One Earth Regime); not main-line DCU."
+   },
+   {
+    "id": "dceased-comics",
+    "name": "DCeased",
+    "reason": "All DCeased books share one zombie-apocalypse reality (Earth-2 / Earth 55 per Wikipedia)."
+   },
+   {
+    "id": "dc-comics-bombshells",
+    "name": "DC Comics Bombshells",
+    "reason": "1940s retro WWII reimagining line from the DC Collectibles statue range; own continuity."
+   },
+   {
+    "id": "tangent-comics",
+    "name": "Tangent Comics (Earth-9)",
+    "reason": "1997 imprint of all-new characters on DC names; Wikipedia gives it its own Earth-9 world."
+   },
+   {
+    "id": "kingdom-come",
+    "name": "Kingdom Come (Earth-22)",
+    "reason": "Kingdom Come future and its sequel The Kingdom. Kingdom Come itself already exists as kingdom-come-event in dc-comics-standalone and should move here."
+   },
+   {
+    "id": "wildstorm-universe",
+    "name": "WildStorm Universe (original)",
+    "reason": "1992-2010 WildStorm books (Image then DC) were editorially separate from the DCU per Wikipedia; New 52 incorporated the characters into the DCU."
+   },
+   {
+    "id": "wildstorm-2017",
+    "name": "The Wild Storm (2017 reboot)",
+    "reason": "Warren Ellis's 2017 re-imagining, which Wikipedia says was a standalone universe until characters were re-added to DCU continuity in 2021."
+   },
+   {
+    "id": "vertigo",
+    "name": "Vertigo (Sandman Universe)",
+    "reason": "The Sandman, Hellblazer (original series) and the Sandman Universe line. Wikipedia places The Sandman 'within the DC Universe' and says the Sandman Universe 'expands The Sandman's part of the DC Universe', but publishes them under Vertigo/Black Label and says the 2013 Constantine 'returned the character to the mainstream DC Universe'; default is separate."
+   },
+   {
+    "id": "batman-66",
+    "name": "Batman '66 (comics)",
+    "reason": "Comics continuity of the 1966 TV series and its licensed crossovers."
+   },
+   {
+    "id": "batman-white-knight",
+    "name": "Batman: White Knight (Murphyverse)",
+    "reason": "Sean Murphy's White Knight, Curse of the White Knight, Beyond the White Knight and the Presents spin-offs share one reality; existing events batman-white-knight-event, batman-curse-of-the-white-knight-event and batman-beyond-the-white-knight-event (now dc-comics-standalone) should move here."
+   },
+   {
+    "id": "dc-animated-universe-comics",
+    "name": "DC Animated Universe comics",
+    "reason": "Tie-in comics of the DCAU cartoons: Batman Beyond (1999-2015), Justice League Unlimited (2004). Wikipedia separates these from the 'mainstream DCU' Batman Beyond series."
+   }
+  ],
+  "patches": [
+   "superman-comic: vol-2, vol-3 (dates, counts)",
+   "aquaman-comic: vol-5 (start/end, counts)"
+  ],
+  "reassign_existing_suggestions": {
+   "sandman-comic": "vertigo",
+   "hellblazer-comic": "vertigo",
+   "kingdom-come-event": "kingdom-come",
+   "batman-white-knight-event": "batman-white-knight",
+   "batman-curse-of-the-white-knight-event": "batman-white-knight",
+   "batman-beyond-the-white-knight-event": "batman-white-knight"
+  },
+  "wikipedia_vertigo_answer": "Wikipedia (The Sandman) describes the series as 'blending mythology and history in its horror setting within the DC Universe', quotes the original ad 'a horror-edged fantasy set in the DC Universe', and says it was Vertigo's flagship; The Sandman Universe article says the line 'expands The Sandman's part of the DC Universe' (under DC Vertigo / DC Black Label). The Hellblazer article says the 2013 Constantine series 'returned the character to the mainstream DC Universe', implying the original series was not mainstream. So Wikipedia treats them as DCU-adjacent but separately imprinted. Default: new continuity 'vertigo' for Sandman, Hellblazer, the Sandman Universe books (existing sandman-comic and hellblazer-comic are in dc-comics-standalone and should move).",
+  "flags": [
+   "batwoman-comic 2011: GCD gives a January 2011 start, which is before the September 2011 New 52 launch; the series is treated as New 52 by title. Date copied as stated, unverified."
+  ],
+  "skipped": [
+   "Justice League Europe, Justice League America (1989), Justice League Task Force, Justice League Elite, Justice League of America (1987 mini): not requested / beyond the listed series; not looked up.",
+   "Legion of Super-Heroes 1973 four-issue series (GCD 2099) and the 1980-1984 volume that continued Superboy and the Legion of Super-Heroes numbering: GCD series list under the name Legion of Super-Heroes showed no 1980 series; left out rather than guessed.",
+   "Superman: undated volumes 2 and 3 now dated (patch entries); Superman vol. 1 continued 2006-2011 already in flagship file.",
+   "Aquaman vol. 5 patched; Aquaman vol. 6 (2003) and vol. 8 (2016) end dates: GCD shows 2003-02 to 2006-04 and 2016-08 to 2021-02 (series 10315 and 103459) but they were not added to the volumes list (flagship has vol-6 end null and vol-8 end null; suggest updating from those GCD rows).",
+   "Absolute Martian Manhunter: existing title likely needs its end set to 2026-09 (GCD 222122: May 2025 - September 2026); not edited here.",
+   "Injustice: Year Zero: only a year (2020) in Wikipedia text; not in GCD; end date and issue count null.",
+   "DC Super Hero Girls: skipped per brief.",
+   "Gen13, Tom Strong, Promethea, Top 10, Wildcats 3.0 minis, Authority spin-offs, WildStorm licensed titles: not collected; only WildC.A.T.s, Stormwatch, The Authority, Planetary as asked.",
+   "Reign of the Superboys (2026), Batman: Bad Seeds (2026), First Light (2026): in the crossover table with year 2026 only and no article/infobox found; release status unverified.",
+   "Justice League: No Justice (2018), Batman: City of Bane (2019), Death of Clark Kent (1995), Brotherhood of the Fist, Sink Atlantis, The Witching Hour, Drowned Earth, The Terminus Agenda, Dark Knights Rising: The Wild Hunt: listed in the table but no standalone article/infobox dates collected; minor arcs, not added.",
+   "Hell & Gone (Locke & Key / Sandman Universe): Wikipedia table gives #0-2, Dec 2020-Sep 2021, whereas GCD lists a single issue dated November 2021 (series 176458); Wikipedia used and flagged as disputed.",
+   "Wikipedia Sandman Universe table dates are release dates; GCD cover dates for the same series run about 1-2 months later (e.g. The Sandman Universe #1 Oct 2018 on GCD vs 2018-08 on Wikipedia).",
+   "Hellblazer 2019 revival and 2024 Dead in America are already in hellblazer-comic; Sandman and Sandman Overture already in sandman-comic.",
+   "Kingdom Come (1996): already in titles as kingdom-come-event; GCD lists bracketed (supplied) dates July-October 1996 vs Wikipedia May-August 1996; not re-entered.",
+   "JSA: Kingdom Come Special (2009, GCD 31652-31654) and Thy Kingdom Come storyline not added."
+  ]
+ },
+ "imprints": [
+  {
+   "id": "wildstorm",
+   "name": "WildStorm",
+   "parent": "dc-comics",
+   "from": 1992,
+   "to": 2010,
+   "source_url": "https://en.wikipedia.org/wiki/WildStorm",
+   "quote": "WildStorm Productions | founded = 1992 (original) 2017-02-16 (revival) | defunct = 2010-12 (original) | parent = Image Comics (1992-1998), DC Comics (1998-present). \"DC shut down the Wildstorm imprint in December 2010.\" \"In February 2017 Wildstorm was revived as a standalone universe with The Wild Storm\""
+  },
+  {
+   "id": "tangent-comics",
+   "name": "Tangent Comics",
+   "parent": "dc-comics",
+   "from": 1997,
+   "to": 2009,
+   "source_url": "https://en.wikipedia.org/wiki/Tangent_Comics",
+   "quote": "Tangent Comics is a DC Comics imprint created in 1997 ... | status = Dormant (since 2009) | founded = 1997"
+  },
+  {
+   "id": "young-animal",
+   "name": "DC's Young Animal",
+   "parent": "dc-comics",
+   "from": 2016,
+   "to": 2021,
+   "source_url": "https://en.wikipedia.org/wiki/DC's_Young_Animal",
+   "quote": "DC's Young Animal was a \"pop-up\" imprint of DC Comics started in 2016. | founded = 2016 | defunct = 2021"
+  }
+ ],
+ "titles": [
+  {
+   "id": "justice-league-of-america-comic",
+   "title": "Justice League of America",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Volume labels are start years, not Wikipedia volume numbers (the Justice League article gives none). Dates are GCD cover dates. The 1960 series was preceded by the Brave and the Bold #28-30 tryout (not counted). Issue ranges include #0 / .1 issues where GCD counts them.",
+   "volumes": [
+    {
+     "key": "1960",
+     "label": "1960 series (1960–1987)",
+     "issues": "#1–261",
+     "issue_count": 261,
+     "start": "1960-10",
+     "end": "1987-04",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "GCD series page \"Justice League of America\": Publication Dates: October-November 1960 - April 1987 Number of Issues Published: 261 (#1 - #261)",
+     "source_url": "https://www.comics.org/series/1449/"
+    },
+    {
+     "key": "2006",
+     "label": "2006 series (2006–2011)",
+     "issues": "#0–60",
+     "issue_count": 61,
+     "start": "2006-09",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Justice League of America\": Publication Dates: September 2006 - October 2011 Number of Issues Published: 61 (#0 - #60)",
+     "source_url": "https://www.comics.org/series/18752/"
+    },
+    {
+     "key": "2013",
+     "label": "2013 series (2013–2014)",
+     "issues": "#1–14",
+     "issue_count": 18,
+     "start": "2013-04",
+     "end": "2014-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Justice League of America\": Publication Dates: April 2013 - July 2014 Number of Issues Published: 18 (#1 - #14)",
+     "source_url": "https://www.comics.org/series/72153/"
+    },
+    {
+     "key": "2015",
+     "label": "2015 series (2015–2017)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2015-08",
+     "end": "2017-01",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Justice League of America\": Publication Dates: August 2015 - January 2017 Number of Issues Published: 10 (#1 - #10)",
+     "source_url": "https://www.comics.org/series/90178/"
+    },
+    {
+     "key": "2017",
+     "label": "2017 series (2017–2018)",
+     "issues": "#1–29",
+     "issue_count": 29,
+     "start": "2017-04",
+     "end": "2018-06",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Justice League of America\": Publication Dates: April 2017 - June 2018 Number of Issues Published: 29 (#1 - #29)",
+     "source_url": "https://www.comics.org/series/112291/"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-comic",
+   "title": "Justice League",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start-year labels. GCD cover dates. The 2016 series is the Rebirth relaunch; the 2018 series is the Scott Snyder relaunch. The 1987 Justice League #1-6 run is under Justice League International.",
+   "volumes": [
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": "2011-10",
+     "end": "2016-08",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Justice League\": Publication Dates: October 2011 - August 2016 Number of Issues Published: 57 (#1 - #52)",
+     "source_url": "https://www.comics.org/series/60709/"
+    },
+    {
+     "key": "2016",
+     "label": "2016 series (2016–2018)",
+     "issues": "#1–43",
+     "issue_count": 43,
+     "start": "2016-09",
+     "end": "2018-06",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Justice League\": Publication Dates: Mid-September 2016 - June 2018 Number of Issues Published: 43 (#1 - #43)",
+     "source_url": "https://www.comics.org/series/104347/"
+    },
+    {
+     "key": "2018",
+     "label": "2018 series (2018–2022)",
+     "issues": "#1–75",
+     "issue_count": 75,
+     "start": "2018-08",
+     "end": "2022-06",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Justice League\": Publication Dates: Early August 2018 - June 2022 Number of Issues Published: 75 (#1 - #75)",
+     "source_url": "https://www.comics.org/series/125721/"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-international-comic",
+   "title": "Justice League International",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League International",
+   "imprint": null,
+   "characters": [
+    "Justice League International",
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "GCD splits the 1987 run into two series: Justice League #1-6 (May-Oct 1987) and Justice League International (title change from #7). Justice League America (1989) and Justice League Europe are not covered in this pass.",
+   "volumes": [
+    {
+     "key": "1987-jl",
+     "label": "Justice League (1987, #1–6)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1987-05",
+     "end": "1987-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Justice League\": Publication Dates: May 1987 - October 1987 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/3364/"
+    },
+    {
+     "key": "1987-jli",
+     "label": "Justice League International (1987–1989)",
+     "issues": "#7–25",
+     "issue_count": 19,
+     "start": "1987-11",
+     "end": "1989-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Justice League International\": Publication Dates: November 1987 - April 1989 Number of Issues Published: 19 (#7 - #25)",
+     "source_url": "https://www.comics.org/series/3366/"
+    },
+    {
+     "key": "1993",
+     "label": "1993 series (1993–1994)",
+     "issues": "#51–68",
+     "issue_count": 18,
+     "start": "1993-06",
+     "end": "1994-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Justice League International\": Publication Dates: June 1993 - September 1994 Number of Issues Published: 18 (#51 - #68)",
+     "source_url": "https://www.comics.org/series/4646/"
+    },
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2012)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2011-11",
+     "end": "2012-10",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Justice League International\": Publication Dates: November 2011 - October 2012 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/59309/"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-unlimited-comic",
+   "title": "Justice League Unlimited",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Justice League Unlimited",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "All In era Justice League Unlimited (DC Comics, 2025-). Not the 2004 animated tie-in (see dc-animated-universe-comics).",
+   "volumes": [
+    {
+     "key": "2025",
+     "label": "2025 series (2025–)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "2025-01",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "GCD series page \"Justice League Unlimited\": Publication Dates: January 2025 - present Number of Issues Published: 25 (#1 - #25)",
+     "source_url": "https://www.comics.org/series/216154/"
+    }
+   ]
+  },
+  {
+   "id": "green-arrow-comic",
+   "title": "Green Arrow",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Green Arrow",
+   "imprint": null,
+   "characters": [
+    "Green Arrow",
+    "Black Canary"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start-year labels. GCD cover dates. A three-issue 2010 Green Arrow (GCD series 44347, Apr-Jun 2010) and Green Arrow/Black Canary (2007-2010) are not included.",
+   "volumes": [
+    {
+     "key": "1983",
+     "label": "1983 miniseries (1983–1983)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1983-05",
+     "end": "1983-08",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: May 1983 - August 1983 Number of Issues Published: 4 (#1 - #4)",
+     "source_url": "https://www.comics.org/series/2717/"
+    },
+    {
+     "key": "1988",
+     "label": "1988 series (1988–1998)",
+     "issues": "#1–1,000,000",
+     "issue_count": 139,
+     "start": "1988-02",
+     "end": "1998-11",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: February 1988 - November 1998 Number of Issues Published: 139 (#1 - #1,000,000)",
+     "source_url": "https://www.comics.org/series/3594/"
+    },
+    {
+     "key": "2001",
+     "label": "2001 series (2001–2007)",
+     "issues": "#1–75",
+     "issue_count": 75,
+     "start": "2001-04",
+     "end": "2007-08",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: April 2001 - August 2007 Number of Issues Published: 75 (#1 - #75)",
+     "source_url": "https://www.comics.org/series/9846/"
+    },
+    {
+     "key": "2010",
+     "label": "2010 series (2010–2011)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2010-08",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: August 2010 - October 2011 Number of Issues Published: 15 (#1 - #15)",
+     "source_url": "https://www.comics.org/series/50143/"
+    },
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 54,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: November 2011 - July 2016 Number of Issues Published: 54 (#1 - #52)",
+     "source_url": "https://www.comics.org/series/60831/"
+    },
+    {
+     "key": "2016",
+     "label": "2016 series (2016–2019)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2016-08",
+     "end": "2019-05",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: August 2016 - May 2019 Number of Issues Published: 50 (#1 - #50)",
+     "source_url": "https://www.comics.org/series/103085/"
+    },
+    {
+     "key": "2023",
+     "label": "2023 series (2023–2026)",
+     "issues": "#1–31",
+     "issue_count": 31,
+     "start": "2023-06",
+     "end": "2026-02",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "GCD series page \"Green Arrow\": Publication Dates: June 2023 - February 2026 Number of Issues Published: 31 (#1 - #31)",
+     "source_url": "https://www.comics.org/series/199330/"
+    }
+   ]
+  },
+  {
+   "id": "doom-patrol-comic",
+   "title": "Doom Patrol",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Doom Patrol",
+   "imprint": null,
+   "characters": [
+    "Doom Patrol"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start-year labels. GCD cover dates. The 1964 series continued from My Greatest Adventure #80-85 (not counted). Doom Patrol: Weight of the Worlds (2019-2020, GCD 148545) not included. Volume 2016 imprint: young-animal.",
+   "volumes": [
+    {
+     "key": "1964",
+     "label": "The Doom Patrol (1964)",
+     "issues": "#86–124",
+     "issue_count": 39,
+     "start": "1964-03",
+     "end": "1973-06",
+     "status": "released",
+     "era": "Silver Age",
+     "date_quote": "GCD series page \"The Doom Patrol\": Publication Dates: March 1964 - June-July 1973 Number of Issues Published: 39 (#86 - #124)",
+     "source_url": "https://www.comics.org/series/1622/"
+    },
+    {
+     "key": "1987",
+     "label": "1987 series (1987–1995)",
+     "issues": "#1–87",
+     "issue_count": 87,
+     "start": "1987-10",
+     "end": "1995-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Doom Patrol\": Publication Dates: October 1987 - February 1995 Number of Issues Published: 87 (#1 - #87)",
+     "source_url": "https://www.comics.org/series/3353/"
+    },
+    {
+     "key": "2001",
+     "label": "2001 series (2001–2003)",
+     "issues": "#1–22",
+     "issue_count": 22,
+     "start": "2001-12",
+     "end": "2003-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Doom Patrol\": Publication Dates: December 2001 - September 2003 Number of Issues Published: 22 (#1 - #22)",
+     "source_url": "https://www.comics.org/series/7911/"
+    },
+    {
+     "key": "2004",
+     "label": "2004 series (2004–2006)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2004-08",
+     "end": "2006-01",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Doom Patrol\": Publication Dates: August 2004 - January 2006 Number of Issues Published: 18 (#1 - #18)",
+     "source_url": "https://www.comics.org/series/11984/"
+    },
+    {
+     "key": "2009",
+     "label": "2009 series (2009–2011)",
+     "issues": "#1–22",
+     "issue_count": 22,
+     "start": "2009-10",
+     "end": "2011-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Doom Patrol\": Publication Dates: October 2009 - July 2011 Number of Issues Published: 22 (#1 - #22)",
+     "source_url": "https://www.comics.org/series/38783/"
+    },
+    {
+     "key": "2016",
+     "label": "2016 series (Young Animal)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2016-11",
+     "end": "2018-12",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Doom Patrol\": Publication Dates: November 2016 - December 2018 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/106334/"
+    },
+    {
+     "key": "2023",
+     "label": "Unstoppable Doom Patrol (2023)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "2023-05",
+     "end": "2023-12",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "GCD series page \"Unstoppable Doom Patrol\": Publication Dates: May 2023 - December 2023 Number of Issues Published: 7 (#1 - #7)",
+     "source_url": "https://www.comics.org/series/196927/"
+    },
+    {
+     "key": "2026",
+     "label": "The Doom Patrol (2026)",
+     "issues": "#1–3",
+     "issue_count": 3,
+     "start": "2026-11",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "GCD series page \"The Doom Patrol\": Publication Dates: November 2026 - present Number of Issues Published: 3 (#1 - #3)",
+     "source_url": "https://www.comics.org/series/238886/"
+    }
+   ]
+  },
+  {
+   "id": "legion-of-super-heroes-comic",
+   "title": "Legion of Super-Heroes",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Legion of Super-Heroes (comics)",
+   "imprint": null,
+   "characters": [
+    "Legion of Super-Heroes"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start-year labels. GCD cover dates. The Legion's 1960s-1980 appearances under Adventure Comics, Superboy / Superboy and the Legion of Super-Heroes and the 1973 four-issue series are not counted (see Superboy and _meta.skipped).",
+   "volumes": [
+    {
+     "key": "1984",
+     "label": "1984 series (1984–1989)",
+     "issues": "#1–63",
+     "issue_count": 63,
+     "start": "1984-08",
+     "end": "1989-08",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: August 1984 - August 1989 Number of Issues Published: 63 (#1 - #63)",
+     "source_url": "https://www.comics.org/series/2835/"
+    },
+    {
+     "key": "1989",
+     "label": "1989 series (1989–2000)",
+     "issues": "#1–125",
+     "issue_count": 127,
+     "start": "1989-11",
+     "end": "2000-03",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: November 1989 - March 2000 Number of Issues Published: 127 (#1 - #125)",
+     "source_url": "https://www.comics.org/series/3810/"
+    },
+    {
+     "key": "2005",
+     "label": "2005 series (2005–2006)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2005-02",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: February 2005 - April 2006 Number of Issues Published: 15 (#1 - #15)",
+     "source_url": "https://www.comics.org/series/11990/"
+    },
+    {
+     "key": "2008",
+     "label": "2008 series (2008–2009)",
+     "issues": "#38–50",
+     "issue_count": 13,
+     "start": "2008-03",
+     "end": "2009-03",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: March 2008 - March 2009 Number of Issues Published: 13 (#38 - #50)",
+     "source_url": "https://www.comics.org/series/28932/"
+    },
+    {
+     "key": "2010",
+     "label": "2010 series (2010–2011)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2010-07",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: July 2010 - October 2011 Number of Issues Published: 16 (#1 - #16)",
+     "source_url": "https://www.comics.org/series/43909/"
+    },
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2013)",
+     "issues": "#1–23",
+     "issue_count": 24,
+     "start": "2011-11",
+     "end": "2013-10",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: November 2011 - October 2013 Number of Issues Published: 24 (#1 - #23)",
+     "source_url": "https://www.comics.org/series/59311/"
+    },
+    {
+     "key": "2020",
+     "label": "2020 series (2020–2021)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2020-01",
+     "end": "2021-03",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: January 2020 - March 2021 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/151954/"
+    },
+    {
+     "key": "2026",
+     "label": "2026 series (2026–)",
+     "issues": "#1–3",
+     "issue_count": 3,
+     "start": "2026-11",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "GCD series page \"Legion of Super-Heroes\": Publication Dates: November 2026 - present Number of Issues Published: 3 (#1 - #3)",
+     "source_url": "https://www.comics.org/series/238885/"
+    }
+   ]
+  },
+  {
+   "id": "superboy-comic",
+   "title": "Superboy",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Superboy (comic book)",
+   "imprint": null,
+   "characters": [
+    "Superboy",
+    "Conner Kent",
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start-year labels except where a title is part of the label. GCD cover dates. The 1977 run continues the 1949 numbering under the title Superboy and the Legion of Super-Heroes; the later renaming to Legion of Super-Heroes (1980-1984) is not in the GCD series list searched.",
+   "volumes": [
+    {
+     "key": "1949",
+     "label": "Vol. 1 (1949–1977)",
+     "issues": "#1–230",
+     "issue_count": 230,
+     "start": "1949-03",
+     "end": "1977-08",
+     "status": "released",
+     "era": "Golden Age",
+     "date_quote": "GCD series page \"Superboy\": Publication Dates: March-April 1949 - August 1977 Number of Issues Published: 230 (#1 - #230)",
+     "source_url": "https://www.comics.org/series/614/"
+    },
+    {
+     "key": "1977-legion",
+     "label": "Superboy and the Legion of Super-Heroes (1977–1979)",
+     "issues": "#231–258",
+     "issue_count": 28,
+     "start": "1977-09",
+     "end": "1979-12",
+     "status": "released",
+     "era": "Bronze Age",
+     "date_quote": "GCD series page \"Superboy &amp; the Legion of Super-Heroes\": Publication Dates: September 1977 - December 1979 Number of Issues Published: 28 (#231 - #258)",
+     "source_url": "https://www.comics.org/series/2385/"
+    },
+    {
+     "key": "1990",
+     "label": "1990 series (1990–1991)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "1990-02",
+     "end": "1991-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Superboy\": Publication Dates: February 1990 - July 1991 Number of Issues Published: 18 (#1 - #18)",
+     "source_url": "https://www.comics.org/series/4002/"
+    },
+    {
+     "key": "1994",
+     "label": "1994 series (1994–2002)",
+     "issues": "#1–100",
+     "issue_count": 102,
+     "start": "1994-02",
+     "end": "2002-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Superboy\": Publication Dates: February 1994 - July 2002 Number of Issues Published: 102 (#1 - #100)",
+     "source_url": "https://www.comics.org/series/4973/"
+    },
+    {
+     "key": "2010",
+     "label": "2010 series (2011–2011)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "2011-01",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Superboy\": Publication Dates: January 2011 - Late October 2011 Number of Issues Published: 11 (#1 - #11)",
+     "source_url": "https://www.comics.org/series/53013/"
+    },
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2014)",
+     "issues": "#1–34",
+     "issue_count": 35,
+     "start": "2011-11",
+     "end": "2014-10",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Superboy\": Publication Dates: November 2011 - October 2014 Number of Issues Published: 35 (#1 - #34)",
+     "source_url": "https://www.comics.org/series/60456/"
+    },
+    {
+     "key": "2023",
+     "label": "Superboy: The Man of Tomorrow (2023)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2023-06",
+     "end": "2023-12",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "GCD series page \"Superboy: The Man of Tomorrow\": Publication Dates: June 2023 - December 2023 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/199158/"
+    }
+   ]
+  },
+  {
+   "id": "booster-gold-comic",
+   "title": "Booster Gold",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Booster Gold",
+   "imprint": null,
+   "characters": [
+    "Booster Gold"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "GCD cover dates.",
+   "volumes": [
+    {
+     "key": "1986",
+     "label": "1986 series (1986–1988)",
+     "issues": "#1–25",
+     "issue_count": 25,
+     "start": "1986-02",
+     "end": "1988-02",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Booster Gold\": Publication Dates: February 1986 - February 1988 Number of Issues Published: 25 (#1 - #25)",
+     "source_url": "https://www.comics.org/series/3143/"
+    },
+    {
+     "key": "2007",
+     "label": "2007 series (2007–2011)",
+     "issues": "#1–47",
+     "issue_count": 49,
+     "start": "2007-10",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Booster Gold\": Publication Dates: October 2007 - October 2011 Number of Issues Published: 49 (#1 - #47)",
+     "source_url": "https://www.comics.org/series/26025/"
+    }
+   ]
+  },
+  {
+   "id": "batwoman-comic",
+   "title": "Batwoman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batwoman",
+   "imprint": null,
+   "characters": [
+    "Batwoman",
+    "Kate Kane"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "GCD cover dates. The January 2011 start for the first series conflicts with the New 52 launch; flagged.",
+   "volumes": [
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2015)",
+     "issues": "#0–40",
+     "issue_count": 42,
+     "start": "2011-01",
+     "end": "2015-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Batwoman\": Publication Dates: January 2011 - May 2015 Number of Issues Published: 42 (#0 - #40)",
+     "source_url": "https://www.comics.org/series/53444/"
+    },
+    {
+     "key": "2017",
+     "label": "2017 series (2017–2018)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2017-05",
+     "end": "2018-10",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Batwoman\": Publication Dates: May 2017 - October 2018 Number of Issues Published: 18 (#1 - #18)",
+     "source_url": "https://www.comics.org/series/112645/"
+    },
+    {
+     "key": "2026",
+     "label": "2026 series (2026–)",
+     "issues": "#1–9",
+     "issue_count": 9,
+     "start": "2026-05",
+     "end": null,
+     "status": "ongoing",
+     "era": "All In",
+     "date_quote": "GCD series page \"Batwoman\": Publication Dates: May 2026 - present Number of Issues Published: 9 (#1 - #9)",
+     "source_url": "https://www.comics.org/series/233426/"
+    }
+   ]
+  },
+  {
+   "id": "batman-and-robin-comic",
+   "title": "Batman and Robin",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman and Robin (comic book)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Start-year labels. GCD cover dates. The 1995-1997 Batman & Robin Adventures (animated tie-in) is not covered.",
+   "volumes": [
+    {
+     "key": "2009",
+     "label": "2009 series (2009–2011)",
+     "issues": "#1–26",
+     "issue_count": 26,
+     "start": "2009-08",
+     "end": "2011-10",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Batman and Robin\": Publication Dates: August 2009 - October 2011 Number of Issues Published: 26 (#1 - #26)",
+     "source_url": "https://www.comics.org/series/36683/"
+    },
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2015)",
+     "issues": "#1–40",
+     "issue_count": 45,
+     "start": "2011-11",
+     "end": "2015-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Batman and Robin\": Publication Dates: November 2011 - May 2015 Number of Issues Published: 45 (#1 - #40)",
+     "source_url": "https://www.comics.org/series/60920/"
+    },
+    {
+     "key": "2023",
+     "label": "2023 series (2023–2026)",
+     "issues": "#1–30",
+     "issue_count": 30,
+     "start": "2023-11",
+     "end": "2026-04",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "GCD series page \"Batman and Robin\": Publication Dates: November 2023 - April 2026 Number of Issues Published: 30 (#1 - #30)",
+     "source_url": "https://www.comics.org/series/203863/"
+    }
+   ]
+  },
+  {
+   "id": "batman-and-robin-eternal-comic",
+   "title": "Batman and Robin Eternal",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman and Robin Eternal",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin",
+    "Dick Grayson"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Weekly 26-issue series; GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Weekly series (2015–2016)",
+     "issues": "#1–26",
+     "issue_count": 26,
+     "start": "2015-12",
+     "end": "2016-05",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Batman and Robin Eternal\": Publication Dates: December 2015 - May 2016 Number of Issues Published: 26 (#1 - #26)",
+     "source_url": "https://www.comics.org/series/92864/"
+    }
+   ]
+  },
+  {
+   "id": "batman-and-robin-year-one-comic",
+   "title": "Batman and Robin: Year One",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman and Robin: Year One",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "12-issue limited series; GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2024–2025)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2024-12",
+     "end": "2025-12",
+     "status": "released",
+     "era": "All In",
+     "date_quote": "GCD series page \"Batman and Robin: Year One\": Publication Dates: December 2024 - December 2025 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/216438/"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-comic",
+   "title": "Batman Beyond (mainstream DCU series)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman Beyond (comic book)",
+   "imprint": null,
+   "characters": [
+    "Terry McGinnis",
+    "Batman Beyond"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia calls these the mainstream-DCU Batman Beyond series (vol. 5, 2015-2016; vol. 6, 2016-2020), distinct from the DCAU tie-in series (see dc-animated-universe-comics). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "2015 series (2015–2016)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2015-08",
+     "end": "2016-11",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Batman Beyond\": Publication Dates: August 2015 - November 2016 Number of Issues Published: 16 (#1 - #16)",
+     "source_url": "https://www.comics.org/series/89715/"
+    },
+    {
+     "key": "2016",
+     "label": "2016 series (Rebirth)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2016-12",
+     "end": "2021-02",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "GCD series page \"Batman Beyond\": Publication Dates: December 2016 - February 2021 Number of Issues Published: 50 (#1 - #50)",
+     "source_url": "https://www.comics.org/series/108555/"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-neo-year-comic",
+   "title": "Batman Beyond: Neo-Year",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman Beyond (comic book)",
+   "imprint": null,
+   "characters": [
+    "Terry McGinnis",
+    "Batman Beyond"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Six-issue series, Wikipedia section on Batman Beyond comics. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2022)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2022-06",
+     "end": "2022-11",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "GCD series page \"Batman Beyond: Neo-Year\": Publication Dates: June 2022 - November 2022 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/183392/"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-neo-gothic-comic",
+   "title": "Batman Beyond: Neo-Gothic",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman Beyond (comic book)",
+   "imprint": null,
+   "characters": [
+    "Terry McGinnis",
+    "Batman Beyond"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Six-issue series. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2023–2024)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2023-09",
+     "end": "2024-02",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "GCD series page \"Batman Beyond: Neo-Gothic\": Publication Dates: September 2023 - February 2024 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/202472/"
+    }
+   ]
+  },
+  {
+   "id": "stormwatch-2011-comic",
+   "title": "Stormwatch (2011)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Stormwatch (comics)",
+   "imprint": null,
+   "characters": [
+    "Stormwatch",
+    "Midnighter",
+    "Apollo"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "New 52 Stormwatch, where Wikipedia says Wildstorm characters were incorporated into the DC continuity (2011-2016). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "2011",
+     "label": "2011 series (2011–2014)",
+     "issues": "#1–30",
+     "issue_count": 31,
+     "start": "2011-11",
+     "end": "2014-06",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Stormwatch\": Publication Dates: November 2011 - June 2014 Number of Issues Published: 31 (#1 - #30)",
+     "source_url": "https://www.comics.org/series/59313/"
+    }
+   ]
+  },
+  {
+   "id": "wildcats-2023-comic",
+   "title": "WildC.A.T.s (2023)",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Wildcats (comics)",
+   "imprint": null,
+   "characters": [
+    "WildC.A.T.s"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia (WildStorm): Wildstorm characters were officially reintroduced into DC Universe continuity in 2021; this 12-issue series by Rosenberg and Segovia ran 2022-2023. GCD gives Jan 2023-Jan 2024 cover dates.",
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "2023 series (2023–2024)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2023-01",
+     "end": "2024-01",
+     "status": "released",
+     "era": "Dawn of DC",
+     "date_quote": "GCD series page \"WildC.A.T.s\": Publication Dates: January 2023 - January 2024 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/192056/"
+    }
+   ]
+  },
+  {
+   "id": "absolute-green-arrow-comic",
+   "title": "Absolute Green Arrow",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Universe",
+   "imprint": null,
+   "characters": [
+    "Green Arrow"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Absolute Universe series not yet in the dataset. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2026–)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2026-07",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "GCD series page \"Absolute Green Arrow\": Publication Dates: July 2026 - present Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/237100/"
+    }
+   ]
+  },
+  {
+   "id": "absolute-catwoman-comic",
+   "title": "Absolute Catwoman",
+   "type": "comic",
+   "continuity": "absolute-universe",
+   "enwiki": "Absolute Universe",
+   "imprint": null,
+   "characters": [
+    "Catwoman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Absolute Universe series not yet in the dataset. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Vol. 1 (2026–)",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2026-08",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "GCD series page \"Absolute Catwoman\": Publication Dates: August 2026 - present Number of Issues Published: 4 (#1 - #4)",
+     "source_url": "https://www.comics.org/series/237099/"
+    }
+   ]
+  },
+  {
+   "id": "injustice-gods-among-us-comic",
+   "title": "Injustice: Gods Among Us",
+   "type": "comic",
+   "continuity": "injustice-comics",
+   "enwiki": "Injustice: Gods Among Us (comics)",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Batman",
+    "Wonder Woman",
+    "Harley Quinn",
+    "Flash"
+   ],
+   "adapted_by": [
+    "Injustice: Gods Among Us"
+   ],
+   "tie_in_titles": [],
+   "notes": "Print volumes as catalogued by GCD (the comic began as a digital-first weekly on 2013-01-15 per Wikipedia; the infobox covers January 2013-September 2016 for the whole run). Wikipedia names the first arc Year One and a later (2020) prequel Year Zero.",
+   "volumes": [
+    {
+     "key": "year-one",
+     "label": "Year One (2013–2014)",
+     "issues": "#1–12",
+     "issue_count": 13,
+     "start": "2013-03",
+     "end": "2014-02",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice: Gods Among Us\": Publication Dates: March 2013 - February 2014 Number of Issues Published: 13 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/71777/"
+    },
+    {
+     "key": "year-two",
+     "label": "Year Two (2014)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2014-03",
+     "end": "2014-11",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice: Gods among Us Year Two\": Publication Dates: March 2014 - Late November 2014 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/78647/"
+    },
+    {
+     "key": "year-three",
+     "label": "Year Three (2014–2015)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2014-12",
+     "end": "2015-05",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice: Gods Among Us: Year Three\": Publication Dates: Early December 2014 - Late May 2015 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/83898/"
+    },
+    {
+     "key": "year-four",
+     "label": "Year Four (2015)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2015-07",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice: Gods Among Us Year Four\": Publication Dates: Early July 2015 - December 2015 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/89287/"
+    },
+    {
+     "key": "year-five",
+     "label": "Year Five (2016)",
+     "issues": "#1–20",
+     "issue_count": 20,
+     "start": "2016-03",
+     "end": "2016-12",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice: Gods among Us Year Five\": Publication Dates: Early March 2016 - December 2016 Number of Issues Published: 20 (#1 - #20)",
+     "source_url": "https://www.comics.org/series/95468/"
+    }
+   ]
+  },
+  {
+   "id": "injustice-year-zero-comic",
+   "title": "Injustice: Year Zero",
+   "type": "comic",
+   "continuity": "injustice-comics",
+   "enwiki": "Injustice: Gods Among Us (comics)",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Batman",
+    "Joker"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Only Wikipedia's one-sentence mention (year only); not in the GCD series search. Issue count and end date unknown.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Prequel series (2020)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020",
+     "end": null,
+     "status": "released",
+     "date_quote": "Injustice: Year Zero was released in 2020.",
+     "source_url": "https://en.wikipedia.org/wiki/Injustice:_Gods_Among_Us_(comics)"
+    }
+   ]
+  },
+  {
+   "id": "injustice-ground-zero-comic",
+   "title": "Injustice: Ground Zero",
+   "type": "comic",
+   "continuity": "injustice-comics",
+   "enwiki": "Injustice: Gods Among Us (comics)",
+   "imprint": null,
+   "characters": [
+    "Harley Quinn",
+    "Superman",
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: a retelling of the game's events from Harley Quinn's perspective. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2017)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2017-02",
+     "end": "2017-07",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice: Ground Zero\": Publication Dates: February 2017 - July 2017 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/110046/"
+    }
+   ]
+  },
+  {
+   "id": "injustice-2-comic",
+   "title": "Injustice 2",
+   "type": "comic",
+   "continuity": "injustice-comics",
+   "enwiki": "Injustice: Gods Among Us (comics)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Superman",
+    "Harley Quinn"
+   ],
+   "adapted_by": [
+    "Injustice 2"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia (Sequels and spin-offs): began May 2017; GCD cover dates July 2017-December 2018 (Wikipedia gives a release month, GCD a cover date).",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2017–2018)",
+     "issues": "#1–36",
+     "issue_count": 36,
+     "start": "2017-07",
+     "end": "2018-12",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice 2\": Publication Dates: July 2017 - December 2018 Number of Issues Published: 36 (#1 - #36)",
+     "source_url": "https://www.comics.org/series/113809/"
+    }
+   ]
+  },
+  {
+   "id": "injustice-vs-masters-of-the-universe-comic",
+   "title": "Injustice vs. Masters of the Universe",
+   "type": "comic",
+   "continuity": "injustice-comics",
+   "enwiki": "Injustice: Gods Among Us (comics)",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "He-Man",
+    "Batman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Crossover with Mattel's Masters of the Universe. Wikipedia says it follows the second game's alternate ending (Superman wins), so its place in the same reality as the comic is uncertain; default is injustice-comics.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2018–2019)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2018-09",
+     "end": "2019-03",
+     "status": "released",
+     "date_quote": "GCD series page \"Injustice vs. Masters of the Universe\": Publication Dates: September 2018 - March 2019 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/126954/"
+    }
+   ]
+  },
+  {
+   "id": "dceased-comic",
+   "title": "DCeased",
+   "type": "comic",
+   "continuity": "dceased-comics",
+   "enwiki": "DCeased",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Lois Lane",
+    "Cyborg",
+    "Wonder Woman",
+    "Jon Kent"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "GCD cover dates are July-December 2019; the Wikipedia infobox gives May-October 2019 (release months). Set on Earth-2/Earth 55 per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2019)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2019-07",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "GCD series page \"DCeased\": Publication Dates: July 2019 - December 2019 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/144592/"
+    }
+   ]
+  },
+  {
+   "id": "dceased-a-good-day-to-die-comic",
+   "title": "DCeased: A Good Day to Die",
+   "type": "comic",
+   "continuity": "dceased-comics",
+   "enwiki": "DCeased",
+   "imprint": null,
+   "characters": [
+    "Mister Miracle",
+    "Big Barda"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "One-shot spin-off. GCD cover date.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2019)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2019-11",
+     "end": "2019-11",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"DCeased: A Good Day to Die (DC, 2019 series) #1 [Ryan Sook Cover]\": cover date November 2019 (1 issue)",
+     "source_url": "https://www.comics.org/series/150035/"
+    }
+   ]
+  },
+  {
+   "id": "dceased-unkillables-comic",
+   "title": "DCeased: Unkillables",
+   "type": "comic",
+   "continuity": "dceased-comics",
+   "enwiki": "DCeased",
+   "imprint": null,
+   "characters": [
+    "Deathstroke"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Spin-off; Wikipedia lists it as #1-3 (2019), GCD cover dates April-July 2020. Conflict noted; GCD used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2020)",
+     "issues": "#1–3",
+     "issue_count": 3,
+     "start": "2020-04",
+     "end": "2020-07",
+     "status": "released",
+     "date_quote": "GCD series page \"DCeased: Unkillables\": Publication Dates: April 2020 - July 2020 Number of Issues Published: 3 (#1 - #3)",
+     "source_url": "https://www.comics.org/series/156319/"
+    }
+   ]
+  },
+  {
+   "id": "dceased-hope-at-worlds-end-comic",
+   "title": "DCeased: Hope at World's End",
+   "type": "comic",
+   "continuity": "dceased-comics",
+   "enwiki": "DCeased",
+   "imprint": null,
+   "characters": [
+    "Jimmy Olsen"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia gives year only. Not in the GCD series search.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Digital-first anthology (2020)",
+     "issues": "#1-15",
+     "issue_count": 15,
+     "start": "2020",
+     "end": "2020",
+     "status": "released",
+     "date_quote": "DCeased: Hope at World's End #1-15 (2020)",
+     "source_url": "https://en.wikipedia.org/wiki/DCeased"
+    }
+   ]
+  },
+  {
+   "id": "dceased-dead-planet-comic",
+   "title": "DCeased: Dead Planet",
+   "type": "comic",
+   "continuity": "dceased-comics",
+   "enwiki": "DCeased",
+   "imprint": null,
+   "characters": [
+    "Jon Kent",
+    "Cyborg",
+    "Green Arrow"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Sequel. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2020–2021)",
+     "issues": "#1–7",
+     "issue_count": 7,
+     "start": "2020-09",
+     "end": "2021-03",
+     "status": "released",
+     "date_quote": "GCD series page \"DCeased: Dead Planet\": Publication Dates: September 2020 - March 2021 Number of Issues Published: 7 (#1 - #7)",
+     "source_url": "https://www.comics.org/series/161686/"
+    }
+   ]
+  },
+  {
+   "id": "dceased-war-of-the-undead-gods-comic",
+   "title": "DCeased: War of the Undead Gods",
+   "type": "comic",
+   "continuity": "dceased-comics",
+   "enwiki": "DCeased",
+   "imprint": null,
+   "characters": [
+    "Supergirl",
+    "Darkseid"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Sequel. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2022–2023)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2022-10",
+     "end": "2023-06",
+     "status": "released",
+     "date_quote": "GCD series page \"DCeased: War of the Undead Gods\": Publication Dates: October 2022 - June 2023 Number of Issues Published: 8 (#1 - #8)",
+     "source_url": "https://www.comics.org/series/187858/"
+    }
+   ]
+  },
+  {
+   "id": "dc-comics-bombshells-comic",
+   "title": "DC Comics: Bombshells",
+   "type": "comic",
+   "continuity": "dc-comics-bombshells",
+   "enwiki": "DC Comics Bombshells",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman",
+    "Batwoman",
+    "Stargirl",
+    "Supergirl"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Based on DC Collectibles' Bombshells statue line (1940s retro look). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Digital-first series (2015–2017)",
+     "issues": "#1–33",
+     "issue_count": 33,
+     "start": "2015-10",
+     "end": "2017-10",
+     "status": "released",
+     "date_quote": "GCD series page \"DC Comics: Bombshells\": Publication Dates: October 2015 - October 2017 Number of Issues Published: 33 (#1 - #33)",
+     "source_url": "https://www.comics.org/series/91521/"
+    }
+   ]
+  },
+  {
+   "id": "bombshells-united-comic",
+   "title": "Bombshells United",
+   "type": "comic",
+   "continuity": "dc-comics-bombshells",
+   "enwiki": "DC Comics Bombshells",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman",
+    "Batwoman",
+    "Stargirl"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Sequel series. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2017–2018)",
+     "issues": "#1–19",
+     "issue_count": 19,
+     "start": "2017-11",
+     "end": "2018-08",
+     "status": "released",
+     "date_quote": "GCD series page \"Bombshells: United\": Publication Dates: Early November 2017 - August 2018 Number of Issues Published: 19 (#1 - #19)",
+     "source_url": "https://www.comics.org/series/116551/"
+    }
+   ]
+  },
+  {
+   "id": "tangent-comics-1997-comic",
+   "title": "Tangent Comics (1997 one-shots)",
+   "type": "comic",
+   "continuity": "tangent-comics",
+   "enwiki": "Tangent Comics",
+   "imprint": "tangent-comics",
+   "characters": [
+    "The Atom",
+    "The Flash",
+    "Green Lantern",
+    "Joker",
+    "Nightwing",
+    "Doom Patrol"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Nine one-shots in December 1997 (Doom Patrol, Green Lantern, Metal Men, Nightwing, Sea Devils, Secret Six, The Atom, The Flash, The Joker per GCD). Series 5776 (Tangent Comics/The Flash) is used as the date source; counts are for that one-shot only. Earth-9 per Wikipedia.",
+   "volumes": [
+    {
+     "key": "1997",
+     "label": "1997 one-shots (1997–1997)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1997-12",
+     "end": "1997-12",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"Tangent Comics / The Flash (DC, 1997 series) #1 [Direct Sales]\": cover date December 1997 (1 issue)",
+     "source_url": "https://www.comics.org/series/5776/"
+    }
+   ]
+  },
+  {
+   "id": "tangent-comics-1998-comic",
+   "title": "Tangent Comics (1998 one-shots)",
+   "type": "comic",
+   "continuity": "tangent-comics",
+   "enwiki": "Tangent Comics",
+   "imprint": "tangent-comics",
+   "characters": [
+    "Superman",
+    "Batman",
+    "Wonder Woman",
+    "Nightwing"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Nine one-shots in September 1998 per GCD (JLA, Nightwing: Night Force, Powergirl, Tales of the Green Lantern, The Batman, The Joker's Wild, The Superman, The Trials of the Flash, Wonder Woman). Series 14428 (The Superman) is used as the date source; counts are for that one-shot only.",
+   "volumes": [
+    {
+     "key": "1998",
+     "label": "1998 one-shots (1998–1998)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "1998-09",
+     "end": "1998-09",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"Tangent Comics / The Superman (DC, 1998 series) #1 [Direct Sales]\": cover date September 1998 (1 issue)",
+     "source_url": "https://www.comics.org/series/14428/"
+    }
+   ]
+  },
+  {
+   "id": "tangent-supermans-reign-comic",
+   "title": "Tangent: Superman's Reign",
+   "type": "comic",
+   "continuity": "tangent-comics",
+   "enwiki": "Tangent Comics",
+   "imprint": "tangent-comics",
+   "characters": [
+    "Superman",
+    "Tangent Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "12-issue limited series bringing the Tangent universe (Earth-9) into the DCU per Wikipedia. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2008–2009)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2008-05",
+     "end": "2009-04",
+     "status": "released",
+     "date_quote": "GCD series page \"Tangent: Superman&#x27;s Reign\": Publication Dates: May 2008 - April 2009 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/30087/"
+    }
+   ]
+  },
+  {
+   "id": "the-kingdom-event",
+   "title": "The Kingdom",
+   "type": "crossover-event",
+   "continuity": "kingdom-come",
+   "enwiki": "The Kingdom (comics)",
+   "imprint": null,
+   "characters": [
+    "Booster Gold",
+    "Offspring",
+    "Kid Flash",
+    "Nightstar"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [
+    "The Kingdom: Kid Flash",
+    "The Kingdom: Nightstar",
+    "The Kingdom: Offspring",
+    "The Kingdom: Planet Krypton",
+    "The Kingdom: Son of the Bat",
+    "New Year's Evil: Gog",
+    "Superboy #60-65"
+   ],
+   "notes": "Two-issue series plus five one-shots (Kid Flash, Nightstar, Offspring, Planet Krypton, Son of the Bat), cover dated February 1999 per GCD. Wikipedia: a sequel and in some ways prequel to Kingdom Come; infobox start December 1998; GCD cover dates used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (1999)",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "1999-02",
+     "end": "1999-02",
+     "status": "released",
+     "date_quote": "GCD series page \"The Kingdom\": Publication Dates: February 1999 - February 1999 Number of Issues Published: 2 (#1 - #2)",
+     "source_url": "https://www.comics.org/series/6166/"
+    }
+   ]
+  },
+  {
+   "id": "wildcats-covert-action-teams-comic",
+   "title": "WildC.A.T.s: Covert Action Teams",
+   "type": "comic",
+   "continuity": "wildstorm-universe",
+   "enwiki": "Wildcats (comics)",
+   "imprint": "wildstorm",
+   "characters": [
+    "WildC.A.T.s",
+    "Spartan",
+    "Grifter"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Published by Image (WildStorm) until 1998, then DC (WildStorm imprint). Wikipedia: WildStorm remained editorially separate from DC until 2010. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "1992",
+     "label": "WildC.A.T.s: Covert Action Teams (1992–1995)",
+     "issues": "#1–20",
+     "issue_count": 20,
+     "start": "1992-08",
+     "end": "1995-05",
+     "status": "released",
+     "date_quote": "GCD series page \"WildC.A.T.s: Covert Action Teams\": Publication Dates: August 1992 - May 1995 Number of Issues Published: 20 (#1 - #20)",
+     "source_url": "https://www.comics.org/series/4613/"
+    },
+    {
+     "key": "1995",
+     "label": "WildC.A.T.s (1995–1998)",
+     "issues": "#21–50",
+     "issue_count": 30,
+     "start": "1995-07",
+     "end": "1998-06",
+     "status": "released",
+     "date_quote": "GCD series page \"WildC.A.T.s\": Publication Dates: July 1995 - June 1998 Number of Issues Published: 30 (#21 - #50)",
+     "source_url": "https://www.comics.org/series/7124/"
+    },
+    {
+     "key": "1999",
+     "label": "Wildcats (1999–2001, DC)",
+     "issues": "#1–28",
+     "issue_count": 28,
+     "start": "1999-03",
+     "end": "2001-12",
+     "status": "released",
+     "date_quote": "GCD series page \"Wildcats\": Publication Dates: March 1999 - December 2001 Number of Issues Published: 28 (#1 - #28)",
+     "source_url": "https://www.comics.org/series/10204/"
+    },
+    {
+     "key": "2002",
+     "label": "Wildcats Version 3.0 (2002–2004)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2002-10",
+     "end": "2004-10",
+     "status": "released",
+     "date_quote": "GCD series page \"Wildcats Version 3.0\": Publication Dates: October 2002 - October 2004 Number of Issues Published: 24 (#1 - #24)",
+     "source_url": "https://www.comics.org/series/11173/"
+    },
+    {
+     "key": "2008",
+     "label": "Wildcats (2008–2011)",
+     "issues": "#1–30",
+     "issue_count": 30,
+     "start": "2008-09",
+     "end": "2011-02",
+     "status": "released",
+     "date_quote": "GCD series page \"Wildcats\": Publication Dates: September 2008 - February 2011 Number of Issues Published: 30 (#1 - #30)",
+     "source_url": "https://www.comics.org/series/31449/"
+    }
+   ]
+  },
+  {
+   "id": "stormwatch-wildstorm-comic",
+   "title": "Stormwatch",
+   "type": "comic",
+   "continuity": "wildstorm-universe",
+   "enwiki": "Stormwatch (comics)",
+   "imprint": "wildstorm",
+   "characters": [
+    "Stormwatch",
+    "Jenny Sparks"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "The Ellis run of Stormwatch (1997) leads into The Authority (1999). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "1993",
+     "label": "Stormwatch (1993–1997)",
+     "issues": "#1–50",
+     "issue_count": 51,
+     "start": "1993-03",
+     "end": "1997-07",
+     "status": "released",
+     "date_quote": "GCD series page \"Stormwatch\": Publication Dates: March 1993 - July 1997 Number of Issues Published: 51 (#1 - #50)",
+     "source_url": "https://www.comics.org/series/4879/"
+    },
+    {
+     "key": "1997",
+     "label": "StormWatch (1997–1998)",
+     "issues": "#1–11",
+     "issue_count": 11,
+     "start": "1997-10",
+     "end": "1998-09",
+     "status": "released",
+     "date_quote": "GCD series page \"StormWatch\": Publication Dates: October 1997 - September 1998 Number of Issues Published: 11 (#1 - #11)",
+     "source_url": "https://www.comics.org/series/5898/"
+    },
+    {
+     "key": "2002",
+     "label": "Stormwatch: Team Achilles (2002–2004)",
+     "issues": "#1–23",
+     "issue_count": 23,
+     "start": "2002-09",
+     "end": "2004-08",
+     "status": "released",
+     "date_quote": "GCD series page \"Stormwatch: Team Achilles\": Publication Dates: September 2002 - August 2004 Number of Issues Published: 23 (#1 - #23)",
+     "source_url": "https://www.comics.org/series/11094/"
+    },
+    {
+     "key": "2007",
+     "label": "Stormwatch: P.H.D. (2007–2010)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2007-01",
+     "end": "2010-01",
+     "status": "released",
+     "date_quote": "GCD series page \"Stormwatch: P.H.D.\": Publication Dates: January 2007 - January 2010 Number of Issues Published: 24 (#1 - #24)",
+     "source_url": "https://www.comics.org/series/20665/"
+    }
+   ]
+  },
+  {
+   "id": "the-authority-comic",
+   "title": "The Authority",
+   "type": "comic",
+   "continuity": "wildstorm-universe",
+   "enwiki": "The Authority (comics)",
+   "imprint": "wildstorm",
+   "characters": [
+    "The Authority",
+    "Midnighter",
+    "Apollo"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: Wildstorm / Image to 1998, DC after. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "1999",
+     "label": "The Authority (1999–2002)",
+     "issues": "#1–29",
+     "issue_count": 29,
+     "start": "1999-05",
+     "end": "2002-07",
+     "status": "released",
+     "date_quote": "GCD series page \"The Authority\": Publication Dates: May 1999 - July 2002 Number of Issues Published: 29 (#1 - #29)",
+     "source_url": "https://www.comics.org/series/8099/"
+    },
+    {
+     "key": "2003",
+     "label": "The Authority (2003–2004)",
+     "issues": "#1–14",
+     "issue_count": 15,
+     "start": "2003-07",
+     "end": "2004-10",
+     "status": "released",
+     "date_quote": "GCD series page \"The Authority\": Publication Dates: July 2003 - October 2004 Number of Issues Published: 15 (#1 - #14)",
+     "source_url": "https://www.comics.org/series/12141/"
+    },
+    {
+     "key": "2004-revolution",
+     "label": "The Authority: Revolution (2004–2005)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2004-12",
+     "end": "2005-12",
+     "status": "released",
+     "date_quote": "GCD series page \"The Authority: Revolution\": Publication Dates: December 2004 - December 2005 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/12144/"
+    },
+    {
+     "key": "2008",
+     "label": "The Authority (2008–2011)",
+     "issues": "#1–29",
+     "issue_count": 29,
+     "start": "2008-10",
+     "end": "2011-02",
+     "status": "released",
+     "date_quote": "GCD series page \"The Authority\": Publication Dates: October 2008 - February 2011 Number of Issues Published: 29 (#1 - #29)",
+     "source_url": "https://www.comics.org/series/31874/"
+    },
+    {
+     "key": "lost-year",
+     "label": "The Authority: The Lost Year (2010)",
+     "issues": "#3–12",
+     "issue_count": 10,
+     "start": "2010-01",
+     "end": "2010-10",
+     "status": "released",
+     "date_quote": "GCD series page \"The Authority: The Lost Year\": Publication Dates: January 2010 - October 2010 Number of Issues Published: 10 (#3 - #12)",
+     "source_url": "https://www.comics.org/series/40865/"
+    }
+   ]
+  },
+  {
+   "id": "planetary-comic",
+   "title": "Planetary",
+   "type": "comic",
+   "continuity": "wildstorm-universe",
+   "enwiki": "Planetary (comics)",
+   "imprint": "wildstorm",
+   "characters": [
+    "Elijah Snow",
+    "Jakita Wagner",
+    "The Drummer"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "GCD cover dates April 1999-December 2009; the Wikipedia infobox gives September 1998-October 2009 (differing month basis). Wikipedia calls it set in the Wildstorm Universe and Ellis introduced a multiverse; Planetary/Authority, Planetary/JLA and Planetary/Batman crossovers exist.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (1999–2009)",
+     "issues": "#1–27",
+     "issue_count": 27,
+     "start": "1999-04",
+     "end": "2009-12",
+     "status": "released",
+     "date_quote": "GCD series page \"Planetary\": Publication Dates: April 1999 - December 2009 Number of Issues Published: 27 (#1 - #27)",
+     "source_url": "https://www.comics.org/series/8106/"
+    }
+   ]
+  },
+  {
+   "id": "the-wild-storm-comic",
+   "title": "The Wild Storm",
+   "type": "comic",
+   "continuity": "wildstorm-2017",
+   "enwiki": "WildStorm",
+   "imprint": "wildstorm",
+   "characters": [
+    "Jenny Sparks",
+    "Angela Spica",
+    "Grifter"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: Wildstorm was revived 16 February 2017 with The Wild Storm #1, re-imagining the Wildstorm Universe; GCD cover dates April 2017-September 2019.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2017–2019)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "2017-04",
+     "end": "2019-09",
+     "status": "released",
+     "date_quote": "GCD series page \"The Wild Storm\": Publication Dates: April 2017 - September 2019 Number of Issues Published: 24 (#1 - #24)",
+     "source_url": "https://www.comics.org/series/112143/"
+    }
+   ]
+  },
+  {
+   "id": "the-wild-storm-michael-cray-comic",
+   "title": "The Wild Storm: Michael Cray",
+   "type": "comic",
+   "continuity": "wildstorm-2017",
+   "enwiki": "WildStorm",
+   "imprint": "wildstorm",
+   "characters": [
+    "Michael Cray"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Launched 11 October 2017 per Wikipedia; GCD cover dates Dec 2017-Dec 2018.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2017–2018)",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2017-12",
+     "end": "2018-12",
+     "status": "released",
+     "date_quote": "GCD series page \"The Wild Storm: Michael Cray\": Publication Dates: December 2017 - December 2018 Number of Issues Published: 12 (#1 - #12)",
+     "source_url": "https://www.comics.org/series/117394/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-comic",
+   "title": "Batman '66",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [
+    "Batman (1966 TV series)"
+   ],
+   "tie_in_titles": [],
+   "notes": "Wikipedia infobox: July 2013-February 2016; GCD cover dates September 2013-February 2016. Digital-first; based on the 1966 TV series.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2013–2016)",
+     "issues": "#1–30",
+     "issue_count": 30,
+     "start": "2013-09",
+     "end": "2016-02",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman &#x27;66\": Publication Dates: September 2013 - February 2016 Number of Issues Published: 30 (#1 - #30)",
+     "source_url": "https://www.comics.org/series/75494/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-the-lost-episode-comic",
+   "title": "Batman '66: The Lost Episode",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "One-shot adapting a Harlan Ellison script. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2015)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2015-01",
+     "end": "2015-01",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"Batman '66 The Lost Episode (DC, 2015 series) #1\": cover date January 2015 (1 issue)",
+     "source_url": "https://www.comics.org/series/84646/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-meets-the-green-hornet-comic",
+   "title": "Batman '66 Meets the Green Hornet",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Crossover with The Green Hornet (Dynamite). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2014–2015)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2014-08",
+     "end": "2015-01",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman &#x27;66 Meets the Green Hornet\": Publication Dates: August 2014 - January 2015 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/81109/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-meets-the-man-from-uncle-comic",
+   "title": "Batman '66 Meets the Man from U.N.C.L.E.",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Crossover with The Man from U.N.C.L.E. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2016)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2016-02",
+     "end": "2016-07",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman &#x27;66 Meets the Man from U.N.C.L.E.\": Publication Dates: February 2016 - July 2016 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/94945/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-meets-steed-and-mrs-peel-comic",
+   "title": "Batman '66 Meets Steed and Mrs. Peel",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Crossover with The Avengers (UK TV series). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2016–2017)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2016-09",
+     "end": "2017-02",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman &#x27;66 Meets Steed and Mrs. Peel\": Publication Dates: September 2016 - February 2017 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/103889/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-meets-wonder-woman-77-comic",
+   "title": "Batman '66 Meets Wonder Woman '77",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Crossover with the 1970s Wonder Woman TV series continuity. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2017)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2017-03",
+     "end": "2017-08",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman &#x27;66 Meets Wonder Woman &#x27;77\": Publication Dates: March 2017 - August 2017 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/111701/"
+    }
+   ]
+  },
+  {
+   "id": "batman-66-meets-the-legion-of-super-heroes-comic",
+   "title": "Batman '66 Meets the Legion of Super-Heroes",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "One-shot. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2017)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2017-09",
+     "end": "2017-09",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"Batman '66 Meets the Legion of Super-Heroes (DC, 2017 series) #1\": cover date September 2017 (1 issue)",
+     "source_url": "https://www.comics.org/series/115514/"
+    }
+   ]
+  },
+  {
+   "id": "archie-meets-batman-66-comic",
+   "title": "Archie Meets Batman '66",
+   "type": "comic",
+   "continuity": "batman-66",
+   "enwiki": "Batman '66",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Robin"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Co-published with Archie Comics (GCD publisher Archie). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2018–2019)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2018-09",
+     "end": "2019-03",
+     "status": "released",
+     "date_quote": "GCD series page \"Archie Meets Batman &#x27;66\": Publication Dates: September 2018 - March 2019 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/127013/"
+    }
+   ]
+  },
+  {
+   "id": "batman-white-knight-presents-von-freeze-comic",
+   "title": "Batman: White Knight Presents: Von Freeze",
+   "type": "comic",
+   "continuity": "batman-white-knight",
+   "enwiki": "Batman: White Knight",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker",
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "One-shot. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2020)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2020-01",
+     "end": "2020-01",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"Batman: White Knight Presents Von Freeze (DC, 2020 series)\": cover date January 2020 (1 issue)",
+     "source_url": "https://www.comics.org/series/152841/"
+    }
+   ]
+  },
+  {
+   "id": "batman-white-knight-presents-harley-quinn-comic",
+   "title": "Batman: White Knight Presents: Harley Quinn",
+   "type": "comic",
+   "continuity": "batman-white-knight",
+   "enwiki": "Batman: White Knight",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker",
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Six-issue limited series. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2020–2021)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2020-12",
+     "end": "2021-05",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman: White Knight Presents Harley Quinn\": Publication Dates: December 2020 - May 2021 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/165283/"
+    }
+   ]
+  },
+  {
+   "id": "batman-white-knight-presents-red-hood-comic",
+   "title": "Batman: White Knight Presents: Red Hood",
+   "type": "comic",
+   "continuity": "batman-white-knight",
+   "enwiki": "Batman: White Knight",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker",
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Two-issue limited series. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2022)",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "2022-09",
+     "end": "2022-10",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman: White Knight Presents: Red Hood\": Publication Dates: September 2022 - October 2022 Number of Issues Published: 2 (#1 - #2)",
+     "source_url": "https://www.comics.org/series/187677/"
+    }
+   ]
+  },
+  {
+   "id": "batman-white-knight-presents-generation-joker-comic",
+   "title": "Batman: White Knight Presents: Generation Joker",
+   "type": "comic",
+   "continuity": "batman-white-knight",
+   "enwiki": "Batman: White Knight",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker",
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Six-issue limited series. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2023)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2023-07",
+     "end": "2023-12",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman: White Knight Presents: Generation Joker\": Publication Dates: July 2023 - December 2023 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/200157/"
+    }
+   ]
+  },
+  {
+   "id": "batman-day-white-knight-special-comic",
+   "title": "Batman Day: Batman: White Knight Special",
+   "type": "comic",
+   "continuity": "batman-white-knight",
+   "enwiki": "Batman: White Knight",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Joker",
+    "Harley Quinn"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Batman Day special. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2018)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2018-11",
+     "end": "2018-11",
+     "status": "released",
+     "date_quote": "GCD single-issue page \"Batman Day Batman: White Knight Special (DC, 2018 series) #1\": cover date November 2018 (1 issue)",
+     "source_url": "https://www.comics.org/series/128732/"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-dcau-comic",
+   "title": "Batman Beyond (DCAU tie-ins)",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "Batman Beyond (comic book)",
+   "imprint": null,
+   "characters": [
+    "Terry McGinnis",
+    "Bruce Wayne"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia: vol. 1 and 2 are DCAU tie-ins (1999-2001); the 2010 series is an attempt to mesh the DCAU with mainstream continuity; the 2011 series is vol. 4. Placement of the 2010 and 2011 series here is a default. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "1999-mini",
+     "label": "Miniseries (1999)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1999-03",
+     "end": "1999-08",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman Beyond\": Publication Dates: March 1999 - August 1999 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/6258/"
+    },
+    {
+     "key": "1999-ongoing",
+     "label": "Ongoing series (1999–2001)",
+     "issues": "#1–24",
+     "issue_count": 24,
+     "start": "1999-11",
+     "end": "2001-10",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman Beyond\": Publication Dates: November 1999 - October 2001 Number of Issues Published: 24 (#1 - #24)",
+     "source_url": "https://www.comics.org/series/6259/"
+    },
+    {
+     "key": "2010",
+     "label": "2010 miniseries (2010–2011)",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2010-08",
+     "end": "2011-01",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman Beyond\": Publication Dates: August 2010 - January 2011 Number of Issues Published: 6 (#1 - #6)",
+     "source_url": "https://www.comics.org/series/50442/"
+    },
+    {
+     "key": "2011",
+     "label": "2011 miniseries (2011–2011)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "2011-03",
+     "end": "2011-10",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman Beyond\": Publication Dates: March 2011 - October 2011 Number of Issues Published: 8 (#1 - #8)",
+     "source_url": "https://www.comics.org/series/54468/"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-unlimited-comic",
+   "title": "Batman Beyond Unlimited",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "Batman Beyond (comic book)",
+   "imprint": null,
+   "characters": [
+    "Terry McGinnis"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Digital-first DCAU continuation per Wikipedia. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2012–2013)",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2012-04",
+     "end": "2013-09",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman Beyond Unlimited\": Publication Dates: April 2012 - September 2013 Number of Issues Published: 18 (#1 - #18)",
+     "source_url": "https://www.comics.org/series/63749/"
+    }
+   ]
+  },
+  {
+   "id": "batman-beyond-universe-comic",
+   "title": "Batman Beyond Universe",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "Batman Beyond (comic book)",
+   "imprint": null,
+   "characters": [
+    "Terry McGinnis"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Wikipedia also calls it Batman Beyond 2.0; digital-first DCAU continuation. GCD cover dates.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2013–2015)",
+     "issues": "#1–16",
+     "issue_count": 16,
+     "start": "2013-10",
+     "end": "2015-01",
+     "status": "released",
+     "date_quote": "GCD series page \"Batman Beyond Universe\": Publication Dates: October 2013 - January 2015 Number of Issues Published: 16 (#1 - #16)",
+     "source_url": "https://www.comics.org/series/76113/"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-unlimited-dcau-comic",
+   "title": "Justice League Unlimited (2004)",
+   "type": "comic",
+   "continuity": "dc-animated-universe-comics",
+   "enwiki": "Justice League Unlimited",
+   "imprint": null,
+   "characters": [
+    "Justice League"
+   ],
+   "adapted_by": [
+    "Justice League Unlimited"
+   ],
+   "tie_in_titles": [],
+   "notes": "Animated-series tie-in (Justice League Unlimited TV series). GCD cover dates.",
+   "volumes": [
+    {
+     "key": "2004",
+     "label": "Series (2004–2008)",
+     "issues": "#1–46",
+     "issue_count": 46,
+     "start": "2004-11",
+     "end": "2008-08",
+     "status": "released",
+     "date_quote": "GCD series page \"Justice League Unlimited\": Publication Dates: November 2004 - August 2008 Number of Issues Published: 46 (#1 - #46)",
+     "source_url": "https://www.comics.org/series/11988/"
+    }
+   ]
+  },
+  {
+   "id": "the-sandman-universe-comic",
+   "title": "The Sandman Universe",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "vertigo",
+   "characters": [
+    "Dream",
+    "Lucifer"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2018)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2018-08",
+     "end": "2018-08",
+     "status": "released",
+     "date_quote": "The Sandman Universe | #1 | Simon Spurrier, Kat Howard, Nalo Hopkinson, Dan Watters | {{DTS|2018-08}} | One-shot",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "the-dreaming-comic",
+   "title": "The Dreaming",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "vertigo",
+   "characters": [
+    "Dream",
+    "Matthew the Raven"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2018-2020)",
+     "issues": "#1-20",
+     "issue_count": 20,
+     "start": "2018-09",
+     "end": "2020-04",
+     "status": "released",
+     "date_quote": "The Dreaming | #1-20 | Simon Spurrier | Bilquis Evely | {{DTS|2018-09}} - {{DTS|2020-04}} | Monthly ongoing",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "house-of-whispers-comic",
+   "title": "House of Whispers",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "vertigo",
+   "characters": [
+    "Erzulie",
+    "Hoodoo"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2018-2020)",
+     "issues": "#1-22",
+     "issue_count": 22,
+     "start": "2018-09",
+     "end": "2020-06",
+     "status": "released",
+     "date_quote": "House of Whispers | #1-22 | Nalo Hopkinson, Dan Watters | Dominike Stanton | {{DTS|2018-09}} - {{DTS|2020-06}} | Monthly ongoing",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "lucifer-sandman-universe-comic",
+   "title": "Lucifer (2018)",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "vertigo",
+   "characters": [
+    "Lucifer Morningstar"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2018-2020)",
+     "issues": "#1-24",
+     "issue_count": 24,
+     "start": "2018-10",
+     "end": "2020-03",
+     "status": "released",
+     "date_quote": "Lucifer | #1-24 (issues #19-24 published only as a collected edition) | Dan Watters | {{DTS|2018-10}} - {{DTS|2020-03}} | Monthly ongoing",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "books-of-magic-2018-comic",
+   "title": "The Books of Magic (2018)",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "vertigo",
+   "characters": [
+    "Tim Hunter"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Series (2018-2020)",
+     "issues": "#1-23",
+     "issue_count": 23,
+     "start": "2018-10",
+     "end": "2020-09",
+     "status": "released",
+     "date_quote": "Books of Magic | #1-23 | Kat Howard, David Barnett | Tom Fowler | {{DTS|2018-10}} - {{DTS|2020-09}} | Monthly ongoing",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "the-dreaming-waking-hours-comic",
+   "title": "The Dreaming: Waking Hours",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Dream",
+    "Matthew the Raven"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2020-2021)",
+     "issues": "#1-12",
+     "issue_count": 12,
+     "start": "2020-05",
+     "end": "2021-08",
+     "status": "released",
+     "date_quote": "The Dreaming: Waking Hours | #1-12 | G. Willow Wilson | Nick Robles | {{DTS|2020-05}} - {{DTS|2021-08}} | Limited series",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "locke-key-sandman-universe-hell-and-gone-comic",
+   "title": "Locke & Key / The Sandman Universe: Hell & Gone",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Locke family",
+    "Lucifer"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2020-2021)",
+     "issues": "#0-2",
+     "issue_count": 3,
+     "start": "2020-12",
+     "end": "2021-09",
+     "status": "released",
+     "date_quote": "Locke & Key: Hell & Gone | #0-2 | Joe Hill | Gabriel Rodriguez | {{DTS|2020-12}} - {{DTS|2021-09}} | Limited series",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "nightmare-country-comic",
+   "title": "The Sandman Universe: Nightmare Country",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Dream",
+    "Daniel Hall"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2022)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2022-04-12",
+     "end": "2022-09-27",
+     "status": "released",
+     "date_quote": "Nightmare Country | #1-6 | James Tynion IV | Lisandro Estherren | {{DTS|2022-04-12}} - {{DTS|2022-09-27}} | Limited Series",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "dead-boy-detectives-comic",
+   "title": "The Sandman Universe: Dead Boy Detectives",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Dead Boy Detectives"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2022-2023)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2022-12-27",
+     "end": "2023-05-24",
+     "status": "released",
+     "date_quote": "Dead Boy Detectives | #1-6 | Pornsak Pichetshote | Jeff Stokley | {{DTS|2022-12-27}} - {{DTS|2023-05-24}} | Limited Series",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "nightmare-country-the-glass-house-comic",
+   "title": "The Sandman Universe: Nightmare Country - The Glass House",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Dream",
+    "Daniel Hall"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Limited series (2023)",
+     "issues": "#1-6",
+     "issue_count": 6,
+     "start": "2023-04-04",
+     "end": "2023-12-26",
+     "status": "released",
+     "date_quote": "Nightmare Country: The Glass House | #1-6 | James Tynion IV | Lisandro Estherren | {{DTS|2023-04-04}} - December 26, 2023 | Limited Series",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "the-sandman-universe-special-thessaly-comic",
+   "title": "The Sandman Universe Special: Thessaly",
+   "type": "comic",
+   "continuity": "vertigo",
+   "enwiki": "The Sandman Universe",
+   "imprint": "dc-black-label",
+   "characters": [
+    "Thessaly"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Dates from the Wikipedia Sandman Universe table (release dates, not cover dates). Imprint was DC Vertigo / DC Black Label per Wikipedia.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "One-shot (2023)",
+     "issues": "#1",
+     "issue_count": 1,
+     "start": "2023-08-01",
+     "end": "2023-08-01",
+     "status": "released",
+     "date_quote": "The Sandman Universe Special: Thessaly | #1 | Maria Llovet, Reiko Murakami | August 1, 2023 | One-shot",
+     "source_url": "https://en.wikipedia.org/wiki/The_Sandman_Universe"
+    }
+   ]
+  },
+  {
+   "id": "superman-comic",
+   "title": "Superman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Superman (comic book)",
+   "imprint": null,
+   "characters": [
+    "Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "PATCH of existing title superman-comic: dates for vol-2 and vol-3, which the Wikipedia infobox left undated. GCD series 'Superman' (1987) and 'Superman' (2011). Issue counts include #0 / .1 issues as GCD counts them.",
+   "volumes": [
+    {
+     "key": "vol-2",
+     "label": "Vol. 2 (1987–2006)",
+     "issues": "#1–226",
+     "issue_count": 231,
+     "start": "1987-01",
+     "end": "2006-04",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Superman\": Publication Dates: January 1987 - April 2006 Number of Issues Published: 231 (#1 - #226)",
+     "source_url": "https://www.comics.org/series/3386/"
+    },
+    {
+     "key": "vol-3",
+     "label": "Vol. 3 (2011–2016)",
+     "issues": "#1–52",
+     "issue_count": 57,
+     "start": "2011-11",
+     "end": "2016-07",
+     "status": "released",
+     "era": "New 52",
+     "date_quote": "GCD series page \"Superman\": Publication Dates: November 2011 - July 2016 Number of Issues Published: 57 (#1 - #52)",
+     "source_url": "https://www.comics.org/series/59921/"
+    }
+   ]
+  },
+  {
+   "id": "aquaman-comic",
+   "title": "Aquaman",
+   "type": "comic",
+   "continuity": "dc-comics-main",
+   "enwiki": "Aquaman",
+   "imprint": null,
+   "characters": [
+    "Aquaman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "PATCH of existing title aquaman-comic: dates for vol-5 (flagship file had start null, end 2001). GCD series Aquaman (1994). Wikipedia text: 'lasted until 2001 with 75 issues altogether'; GCD counts 77 (includes #0 and #1,000,000).",
+   "volumes": [
+    {
+     "key": "vol-5",
+     "label": "Vol. 5 (1994–2001)",
+     "issues": "#1–75",
+     "issue_count": 77,
+     "start": "1994-08",
+     "end": "2001-01",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "GCD series page \"Aquaman\": Publication Dates: August 1994 - January 2001 Number of Issues Published: 77 (#1 - #75)",
+     "source_url": "https://www.comics.org/series/4940/"
+    }
+   ]
+  },
+  {
+   "id": "batman-war-games-event",
+   "title": "Batman: War Games",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman: War Games",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Black Mask",
+    "Spoiler",
+    "Oracle"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox dates. The crossover-events table instead says 'A 27-issue Batman titles crossover starting in June' (2004); conflict noted, infobox used.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2004–2005)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2004-10",
+     "end": "2005-01",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| startmo = October | startyr = 2004 | endmo = January | endyr = 2005 | titles = Batman #631-634; Batman: The 12 Cent Adventure; Batman: Gotham Knights #56 ...",
+     "source_url": "https://en.wikipedia.org/wiki/Batman:_War_Games"
+    }
+   ]
+  },
+  {
+   "id": "bruce-wayne-murderer-fugitive-event",
+   "title": "Bruce Wayne: Murderer? / Bruce Wayne: Fugitive",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Bruce Wayne: Fugitive",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Bruce Wayne",
+    "Vesper Fairchild"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Two linked Batman-titles crossovers (Murderer? then Fugitive) covered by one infobox.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2002–2002)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2002-03",
+     "end": "2002-09",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| title = Bruce Wayne: Murderer?\"<br>\"Bruce Wayne: Fugitive | startmo = March | startyr = 2002 | endmo = September | endyr = 2002",
+     "source_url": "https://en.wikipedia.org/wiki/Bruce_Wayne:_Fugitive"
+    }
+   ]
+  },
+  {
+   "id": "the-trial-of-superman-event",
+   "title": "The Trial of Superman",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Trial of Superman",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Cyborg Superman"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (1995–1996)",
+     "issues": null,
+     "issue_count": null,
+     "start": "1995-11",
+     "end": "1996-01",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| startmo = November | startyr = 1995 | endmo = January | endyr = 1996 | titles = Action Comics #715-717; Steel (vol. 2) #22; Superman ... ",
+     "source_url": "https://en.wikipedia.org/wiki/The_Trial_of_Superman"
+    }
+   ]
+  },
+  {
+   "id": "superman-new-krypton-event",
+   "title": "Superman: New Krypton",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Superman: New Krypton",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Supergirl",
+    "Zor-El",
+    "Alura"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox end date (March 2009) looks short given the title list runs to Action Comics #889 and Superman #700; copied as stated, flagged.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2008–2009)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2008-12",
+     "end": "2009-03",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| startmo = December | startyr = 2008 | endmo = March | endyr = 2009 | titles = Action Comics #866-889, annual #12; Adventure Comics Special Featuring the Guardian #1; Supergirl #34-52 ...",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_New_Krypton"
+    }
+   ]
+  },
+  {
+   "id": "superman-war-of-the-supermen-event",
+   "title": "Superman: War of the Supermen",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Superman: War of the Supermen",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Supergirl",
+    "Superboy"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2010–2010)",
+     "issues": "#0-4",
+     "issue_count": 5,
+     "start": "2010-06",
+     "end": "2010-07",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| startmo = June | startyr = 2010 | endmo = July | endyr = 2010 | issues = 5 (4 plus issue numbered 0) | limited = y",
+     "source_url": "https://en.wikipedia.org/wiki/Superman:_War_of_the_Supermen"
+    }
+   ]
+  },
+  {
+   "id": "batman-rip-event",
+   "title": "Batman R.I.P.",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Batman R.I.P.",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Doctor Hurt",
+    "Black Glove",
+    "Joker"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2008–2008)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2008-05",
+     "end": "2008-11",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| startmo = May | startyr = 2008 | endmo = November | endyr = 2008",
+     "source_url": "https://en.wikipedia.org/wiki/Batman_R.I.P."
+    }
+   ]
+  },
+  {
+   "id": "the-lightning-saga-event",
+   "title": "The Lightning Saga",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Lightning Saga",
+   "imprint": null,
+   "characters": [
+    "Justice League of America",
+    "Justice Society of America",
+    "Legion of Super-Heroes"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2007–2007)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2007-04",
+     "end": "2007-06",
+     "status": "released",
+     "era": "Post-Crisis",
+     "date_quote": "| startmo = April | startyr = 2007 | endmo = June | endyr = 2007 | titles = Justice League of America vol. 2, #8-10; Justice Society of America vol. 3, #5-6",
+     "source_url": "https://en.wikipedia.org/wiki/The_Lightning_Saga"
+    }
+   ]
+  },
+  {
+   "id": "the-lazarus-contract-event",
+   "title": "The Lazarus Contract",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The Lazarus Contract",
+   "imprint": null,
+   "characters": [
+    "Deathstroke",
+    "Wally West",
+    "Dick Grayson",
+    "Damian Wayne"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2017–2017)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2017-07",
+     "end": "2017-08",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| startmo = July | startyr = 2017 | endmo = August | endyr = 2017 | titles = Titans (vol. 3) #11, Teen Titans (vol. 6) #8, Deathstroke (vol. 4) #19-20, Teen Titans: The Lazarus Contract Special #1",
+     "source_url": "https://en.wikipedia.org/wiki/The_Lazarus_Contract"
+    }
+   ]
+  },
+  {
+   "id": "milk-wars-event",
+   "title": "Milk Wars",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Milk Wars",
+   "imprint": null,
+   "characters": [
+    "Doom Patrol",
+    "Justice League",
+    "Mother Panic",
+    "Shade the Changing Girl"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Young Animal / main line crossover.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2018–2018)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-03",
+     "end": "2018-04",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| startmo = March | startyr = 2018 | endmo = April | endyr = 2018 | titles = JLA/Doom Patrol Special; Mother Panic/Batman Special; Shade, the Changing Girl/Wonder Woman Special ...",
+     "source_url": "https://en.wikipedia.org/wiki/Milk_Wars"
+    }
+   ]
+  },
+  {
+   "id": "generations-event",
+   "title": "Generations",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Generations (DC Comics)",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Sinestro",
+    "Kamandi",
+    "Booster Gold",
+    "Starfire"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2020–2021)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2020-09",
+     "end": "2021-02",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "| startmo = September | startyr = 2020 | endmo = February | endyr = 2021 | issues = ",
+     "source_url": "https://en.wikipedia.org/wiki/Generations_(DC_Comics)"
+    }
+   ]
+  },
+  {
+   "id": "fear-state-event",
+   "title": "Fear State",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Fear State",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Scarecrow",
+    "Nightwing",
+    "Batgirl"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2021–2021)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-08",
+     "end": "2021-12",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| startmo = August | startyr = 2021 | endmo = December | endyr = 2021 | titles = Batman (vol. 3) #112-117, Batman: Fear State Alpha #1, ...",
+     "source_url": "https://en.wikipedia.org/wiki/Fear_State"
+    }
+   ]
+  },
+  {
+   "id": "war-for-earth-3-event",
+   "title": "War for Earth-3",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "War for Earth-3",
+   "imprint": null,
+   "characters": [
+    "Crime Syndicate of America",
+    "Suicide Squad",
+    "Teen Titans",
+    "Wally West"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2022–2022)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2022-03",
+     "end": "2022-03",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| startmo = March 1 | startyr = 2022 | endmo = March 29 | endyr = 2022 | titles = War for Earth-3 #1-2, Suicide Squad #13, Flash #780, Teen Titans Academy #13",
+     "source_url": "https://en.wikipedia.org/wiki/War_for_Earth-3"
+    }
+   ]
+  },
+  {
+   "id": "trial-of-the-amazons-event",
+   "title": "Trial of the Amazons",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Trial of the Amazons",
+   "imprint": null,
+   "characters": [
+    "Wonder Woman",
+    "Nubia",
+    "Yara Flor",
+    "Artemis"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox lists end March 2022 before start April 2022 (inconsistent), so only the year 2022 from the crossover table is used and the end is null.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2022–)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2022",
+     "end": null,
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| startmo = April | startyr = 2022 | endmo = March | endyr = 2022 (as in the infobox) ; crossover table row: Trial of the Amazons || 2022",
+     "source_url": "https://en.wikipedia.org/wiki/Trial_of_the_Amazons"
+    }
+   ]
+  },
+  {
+   "id": "flashpoint-beyond-event",
+   "title": "Flashpoint Beyond",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Flashpoint Beyond",
+   "imprint": null,
+   "characters": [
+    "Batman (Thomas Wayne)",
+    "Bruce Wayne",
+    "Rip Hunter",
+    "Time Masters"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Infobox dates are release dates (12 April-18 October 2022);.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2022–2022)",
+     "issues": null,
+     "issue_count": 7,
+     "start": "2022-04",
+     "end": "2022-10",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| date = {{DTS|2022-4-12}} - {{DTS|2022-10-18}} | issues = 7 | limited = Y",
+     "source_url": "https://en.wikipedia.org/wiki/Flashpoint_Beyond"
+    }
+   ]
+  },
+  {
+   "id": "the-new-golden-age-event",
+   "title": "The New Golden Age",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "The New Golden Age",
+   "imprint": null,
+   "characters": [
+    "Justice Society of America",
+    "Huntress",
+    "Stargirl",
+    "Red Arrow"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2022–2024)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2022-11",
+     "end": "2024-10",
+     "status": "released",
+     "era": "Infinite Frontier",
+     "date_quote": "| startmo = November | startyr = 2022 | endmo = October | endyr = 2024 | titles = The New Golden Age #1, Stargirl: The Lost Children #1-6, Justice Society of America (vol. 4) #1-12 ...",
+     "source_url": "https://en.wikipedia.org/wiki/The_New_Golden_Age"
+    }
+   ]
+  },
+  {
+   "id": "dc-ko-event",
+   "title": "DC K.O.",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "DC K.O.",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Darkseid",
+    "Batman",
+    "Wonder Woman",
+    "Justice League"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Previously skipped as release status unknown; infobox gives a finished run (Oct 2025-Mar 2026) and today is 2026-12-02.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2025–2026)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2025-10",
+     "end": "2026-03",
+     "status": "released",
+     "era": "All In",
+     "date_quote": "| startmo = October | startyr = 2025 | endmo = March | endyr = 2026",
+     "source_url": "https://en.wikipedia.org/wiki/DC_K.O."
+    }
+   ]
+  },
+  {
+   "id": "kingdom-of-zod-event",
+   "title": "Kingdom of Zod",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Kingdom of Zod",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "General Zod",
+    "Superboy-Prime",
+    "Supergirl"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2026–2026)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2026-08",
+     "end": "2026-09",
+     "status": "released",
+     "era": "All In",
+     "date_quote": "| startmo = August | startyr = 2026 | endmo = September | endyr = 2026 | titles = Superman (vol. 6) #41-42, Action Comics #1101-1102, Supergirl ...",
+     "source_url": "https://en.wikipedia.org/wiki/Kingdom_of_Zod"
+    }
+   ]
+  },
+  {
+   "id": "justice-league-vs-suicide-squad-event",
+   "title": "Justice League vs. Suicide Squad",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Publication history of DC Comics crossover events",
+   "imprint": null,
+   "characters": [
+    "Justice League",
+    "Suicide Squad",
+    "Batman",
+    "Amanda Waller"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Year-only dates from the table; no dedicated article or infobox.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2016–2017)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016",
+     "end": "2017",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "T: Justice League vs. Suicide Squad || 2016-2017 (crossover-events table row; no separate Wikipedia article)",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events"
+    }
+   ]
+  },
+  {
+   "id": "batman-night-of-the-monster-men-event",
+   "title": "Batman: Night of the Monster Men",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Publication history of DC Comics crossover events",
+   "imprint": null,
+   "characters": [
+    "Batman",
+    "Batwoman",
+    "Nightwing"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Year-only date from the table; the article search found only Batman and the Monster Men.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2016–2016)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2016",
+     "end": "2016",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "T: Batman: Night of the Monster Men || 2016 (crossover-events table row; no separate Wikipedia article)",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events"
+    }
+   ]
+  },
+  {
+   "id": "superman-reborn-event",
+   "title": "Superman Reborn",
+   "type": "crossover-event",
+   "continuity": "dc-comics-main",
+   "enwiki": "Publication history of DC Comics crossover events",
+   "imprint": null,
+   "characters": [
+    "Superman",
+    "Mr. Oz"
+   ],
+   "adapted_by": [],
+   "tie_in_titles": [],
+   "notes": "Year-only date from the table.",
+   "volumes": [
+    {
+     "key": "vol-1",
+     "label": "Event (2017–2017)",
+     "issues": null,
+     "issue_count": null,
+     "start": "2017",
+     "end": "2017",
+     "status": "released",
+     "era": "Rebirth",
+     "date_quote": "T: Superman Reborn || 2017 (crossover-events table row; no separate Wikipedia article)",
+     "source_url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events"
+    }
+   ]
+  }
+ ]
+}
