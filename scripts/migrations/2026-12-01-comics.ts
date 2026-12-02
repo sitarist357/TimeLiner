@@ -24,7 +24,7 @@ const plain = (s: string) => s
   .replace(/'{2,}/g, '').replace(/\s+/g, ' ').trim();
 
 const MAIN_BRANCH = [{ id: 'main', label: 'Main', marker: 'dot', description: '', placeable: true, parent: null, diverges_at: null, merges_into: null, is_main: true }];
-const ORDER_NOTE = 'Comics use a sliding timescale, so there is no in-universe year; placed by publication date (R-85).';
+const ORDER_NOTE = 'Comics use a sliding timescale, so there is no in-universe year; placed by publication date.';
 
 const CONTS: Record<string, { id: string; name: string; short: string; kind: 'shared' | 'standalone-collection'; desc: string; src: string[]; schemes?: string[] }[]> = {
   marvel: [

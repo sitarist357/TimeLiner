@@ -50,6 +50,18 @@ describe('Comics timelines (sliding timescale)', () => {
   });
 });
 
+describe('Star Wars comics', () => {
+  it('canon comics sit on the BBY/ABY timeline among the films (Darth Vader 2015 after A New Hope)', () => {
+    const order = spine(scoped('star-wars', 'sw-canon'), 'in-universe').sections.flatMap((s) => s.rows.map((r) => r.key));
+    const vader = rows.find((r) => r.key === 'darth-vader-2015-comic')!;
+    expect(vader.medium).toBe('comic');
+    expect(vader.unit.in_universe.confidence).toBe('inferred');
+    expect(order.indexOf('a-new-hope')).toBeGreaterThan(-1);
+    expect(order.indexOf('a-new-hope')).toBeLessThan(order.indexOf('darth-vader-2015-comic'));
+    expect(order.indexOf('darth-vader-2015-comic')).toBeLessThan(order.indexOf('the-empire-strikes-back'));
+  });
+});
+
 describe('A Song of Ice and Fire (books pilot)', () => {
   it('formats the AC/BC calendar', () => {
     const cal = ds.continuities.find((c) => c.id === 'asoiaf-books')!.calendar;

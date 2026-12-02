@@ -1029,6 +1029,14 @@ Research in `data/sources/research/research-<id>.json` (Format B), arcs in `arcs
   - Kingsman: The Secret Service (its list could not be read).
   - Titles with no Wikipedia article or no infobox value.
 
+## Star Wars comics (2026-12-02, R-87)
+- Script `scripts/migrations/2026-12-02-star-wars-comics.ts`; research `data/sources/research/comics-star-wars-2026-12-02.json` (one source: Wikipedia, List of Star Wars comic books; Publishing Date and Timeline cells quoted per unit). Spot check: 20 of 20 entries match the live list.
+- Placements are `inferred`: the Timeline column cites a fan site in places. "0.5 ABY" bounds keep their label and are stored rounded toward year 0. Year storage follows the existing convention (BBY negative, 0 = 0 ABY).
+- Inserted after existing entries that start in the same or an earlier year; existing entries keep their relative order (order_index renumbered, ids unchanged).
+- Kanan: the list gives the present-day year (4 BBY) and flashbacks to 19–18 BBY; placed at 4 BBY.
+- Publisher comes from the list's section headings (Marvel, Dark Horse, IDW); Ewoks and Droids were Marvel's Star Comics imprint.
+- Not included: one-shots, crossover tie-ins, Star Wars Tales, Infinities, strips and manga, cancelled books, some minor Legends series. No per-volume (trade) split for long series.
+
 ## Comics timelines (2026-12-02, R-86)
 - Script `scripts/migrations/2026-12-02-comics-timeline.ts`; research in `data/sources/research/comics-chronology-2026-12-02.json`.
 - No in-universe calendar exists for Marvel or DC comics. The sources only give the sliding-timescale rule:

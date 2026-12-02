@@ -1,0 +1,3115 @@
+{
+ "_meta": {
+  "fetched": "2026-12-02",
+  "notes": "Source: https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books (wikitext via MediaWiki API). Dates are cover months from the \"Publishing Date\" column; in-universe years from the \"Timeline\" column. Quotes are cleaned-markup text of the cells, verified to occur in the page text.",
+  "skipped": [
+   "Per-volume (trade paperback) splits of long ongoing series (Star Wars 2015/2020, Darth Vader 2015/2020, Doctor Aphra, Bounty Hunters, Poe Dameron, Legacy, Republic, KOTOR): the source list gives only whole-run dates, so each series is one unit. Volume dates were not sourced.",
+   "Canon one-shots and crossover tie-ins: Beckett, Rogue One: Cassian & K-2SO Special, Vader Down, The Screaming Citadel, The Last Jedi: Storms of Crait, The Last Jedi: DJ Most Wanted, Empire Ascendant, Life Day, C-3PO: The Phantom Limb, Marvel Comics #1000 \"Red Four\", Return of the Jedi (2023 one-shot set), Tales from the Rancor Pit, Tales from the Death Star, Star Wars Adventures one-shots (Destroyer Down, Tales/Return/Ghosts/Shadow of Vader's Castle, Annuals).",
+   "Cancelled canon comics, newspaper strips, webcomics, manga, magazine comic strips, German novel adaptations: out of scope.",
+   "Anthologies / multi-era titles with no timeline cell in the source (Hyperspace Stories, Star Wars Adventures, Age of Republic/Rebellion/Resistance, Black White & Red, Forces of Destiny, SWA: Clone Wars/Smuggler's Run/Weapon of a Jedi): in_universe left null.",
+   "Bounded-only placements (\"Before 42 BBY\", \"Pre-3 ABY\", \"Up to 32 BBY\", \"Between ... and ...\" with no usable pair) are not usable as start/end: in_universe null with in_universe_note.",
+   "Selective-scope decisions (not lack of data): Star Wars Tales, Infinities, Clone Wars Adventures digests, Star Wars Weekly/Pizzazz UK reprints, Legends Darth Vader mini-series, Knight Errant, Lost Tribe of the Sith, Jedi vs Sith, Jedi Council, Jedi Quest, Darth Maul (2000), Obsession, Invasion, Thrawn Trilogy adaptations, Boba Fett, Mara Jade, Union, Jedi Academy: Leviathan, Legends one-shots.",
+   "Publisher names are not quoted in the Wikipedia list (it groups by publisher-specific section headings only for anthologies); they come from general knowledge and section context and should be spot-checked.",
+   "No Wookieepedia timeline was fetched: every in-universe value is from the Wikipedia list \"Timeline\" column (partly cited to a fan site), so confidence is \"inferred\" throughout; no stated in-universe dates are claimed.",
+   "Open-ended runs (Jedi Knights, Star Wars 2025, Legacy of Vader, Chaos Agent) are marked ongoing as per the list text; the list may be stale.",
+   "enwiki/wookieepedia per-title page links not filled unless confirmed (see fields)."
+  ]
+ },
+ "titles": [
+  {
+   "key": "hr-2021",
+   "title": "Star Wars: The High Republic (2021)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "The High Republic (2021)",
+     "issues": "#1–15",
+     "issue_count": 15,
+     "start": "2021-01",
+     "end": "2022-03",
+     "status": "released",
+     "date_quote": "January 2021–March 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -232,
+      "end_y": -230,
+      "label": "232 BBY–230 BBY",
+      "quote": "c. 232-230 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-adventures",
+   "title": "Star Wars: The High Republic Adventures",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "The High Republic Adventures",
+     "issues": "#1–13",
+     "issue_count": 13,
+     "start": "2021-02",
+     "end": "2022-02",
+     "status": "released",
+     "date_quote": "February 2021–February 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -232,
+      "end_y": -230,
+      "label": "232 BBY–230 BBY",
+      "quote": "c. 232-230 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-monster-temple-peak",
+   "title": "Star Wars: The High Republic Adventures: The Monster of Temple Peak",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "The High Republic Adventures: The Monster of Temple Peak",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2021-08",
+     "end": "2021-11",
+     "status": "released",
+     "date_quote": "August–November 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -232,
+      "end_y": -232,
+      "label": "232 BBY",
+      "quote": "c. 232 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-trail-of-shadows",
+   "title": "Star Wars: The High Republic: Trail of Shadows",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "The High Republic: Trail of Shadows",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2021-10",
+     "end": "2022-02",
+     "status": "released",
+     "date_quote": "October 2021–February 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -231,
+      "end_y": -231,
+      "label": "231 BBY",
+      "quote": "231 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-eye-of-the-storm",
+   "title": "Star Wars: The High Republic: Eye of the Storm",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "The High Republic: Eye of the Storm",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "2022-01",
+     "end": "2022-03",
+     "status": "released",
+     "date_quote": "January–March 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -252,
+      "end_y": -230,
+      "label": "252 BBY–230 BBY",
+      "quote": "252–230 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-2022-blade",
+   "title": "Star Wars: The High Republic: The Blade",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "The High Republic — The Blade",
+     "issues": null,
+     "issue_count": null,
+     "start": "2022-12",
+     "end": "2023-03",
+     "status": "released",
+     "date_quote": "December 2022–March 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -382,
+      "end_y": -382,
+      "label": "382 BBY",
+      "quote": "382 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-2022",
+   "title": "Star Wars: The High Republic (2022)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "The High Republic (2022)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2022-10",
+     "end": "2023-05",
+     "status": "released",
+     "date_quote": "October 2022–May 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -382,
+      "end_y": -382,
+      "label": "382 BBY",
+      "quote": "382 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-shadows-of-starlight",
+   "title": "Star Wars: The High Republic: Shadows of Starlight",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "The High Republic: Shadows of Starlight",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2023-10",
+     "end": "2024-01",
+     "status": "released",
+     "date_quote": "October 2023–January 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -229,
+      "end_y": -229,
+      "label": "229 BBY",
+      "quote": "229 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-2023",
+   "title": "Star Wars: The High Republic (2023)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "The High Republic (2023)",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2023-11",
+     "end": "2024-08",
+     "status": "released",
+     "date_quote": "November 2023–August 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -229,
+      "end_y": -229,
+      "label": "229 BBY",
+      "quote": "229 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hr-fear-of-the-jedi",
+   "title": "Star Wars: The High Republic: Fear of the Jedi",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2025",
+     "label": "The High Republic: Fear Of The Jedi",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2025-02",
+     "end": "2025-06",
+     "status": "released",
+     "date_quote": "February 2025–June 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -228,
+      "end_y": -228,
+      "label": "228 BBY",
+      "quote": "228 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "mace-windu",
+   "title": "Star Wars: Mace Windu",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Mace Windu",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-02",
+     "end": "2024-05",
+     "status": "released",
+     "date_quote": "February 2024–May 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null,
+     "in_universe_note": "Source gives only a bound or non-year text: \"Before 42 BBY\""
+    }
+   ]
+  },
+  {
+   "key": "jedi-fallen-order-dark-temple",
+   "title": "Star Wars: Jedi Fallen Order: Dark Temple",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Jedi Fallen Order: Dark Temple",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2019-09",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "September–December 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -41,
+      "end_y": -41,
+      "label": "41 BBY",
+      "quote": "41 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "darth-maul-bwr",
+   "title": "Star Wars: Darth Maul: Black, White & Red",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Darth Maul – Black, White & Red",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-04",
+     "end": "2024-07",
+     "status": "released",
+     "date_quote": "April 2024–July 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -40,
+      "end_y": -32,
+      "label": "40 BBY–32 BBY",
+      "quote": "Between 40 BBY and 32 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Published under the Black, White & Red anthology line."
+  },
+  {
+   "key": "jango-fett",
+   "title": "Star Wars: Jango Fett",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Jango Fett",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-03",
+     "end": "2024-06",
+     "status": "released",
+     "date_quote": "March 2024–June 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -33,
+      "end_y": -33,
+      "label": "33 BBY",
+      "quote": "33 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "darth-maul-2017",
+   "title": "Star Wars: Darth Maul (2017)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2017",
+     "label": "Darth Maul",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2017-02",
+     "end": "2017-07",
+     "status": "released",
+     "date_quote": "February–July 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -32,
+      "end_y": -32,
+      "label": "32 BBY",
+      "quote": "c. 32 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "jedi-knights",
+   "title": "Star Wars: Jedi Knights",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2025",
+     "label": "Star Wars: Jedi Knights",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2025-03",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "March 2025-",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null,
+     "in_universe_note": "Source gives only a bound or non-year text: \"Up to 32 BBY\""
+    }
+   ]
+  },
+  {
+   "key": "obi-wan-anakin",
+   "title": "Star Wars: Obi-Wan & Anakin",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2016",
+     "label": "Obi-Wan & Anakin",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2016-01",
+     "end": "2016-05",
+     "status": "released",
+     "date_quote": "January–May 2016",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -29,
+      "end_y": -29,
+      "label": "29 BBY",
+      "quote": "29 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "jedi-republic-mace-windu",
+   "title": "Star Wars: Jedi of the Republic: Mace Windu",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2017",
+     "label": "Jedi of the Republic – Mace Windu",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2017-08",
+     "end": "2017-12",
+     "status": "released",
+     "date_quote": "August–December 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -22,
+      "end_y": -22,
+      "label": "22 BBY",
+      "quote": "c. 22 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "darth-maul-son-of-dathomir",
+   "title": "Star Wars: Darth Maul: Son of Dathomir",
+   "continuity": "canon",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2014",
+     "label": "Darth Maul – Son of Dathomir",
+     "issues": "#1-4",
+     "issue_count": 4,
+     "start": "2014-05",
+     "end": "2014-08",
+     "status": "released",
+     "date_quote": "May–August 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -19,
+      "end_y": -19,
+      "label": "19 BBY",
+      "quote": "19 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Originally published by Dark Horse in 2014; reprinted by Marvel in 2017 (per the list)."
+  },
+  {
+   "key": "darth-vader-dark-lord",
+   "title": "Star Wars: Darth Vader: Dark Lord of the Sith",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2017",
+     "label": "Darth Vader: Dark Lord of the Sith",
+     "issues": "#1–25, 1 annual",
+     "issue_count": 25,
+     "start": "2017-06",
+     "end": "2018-12",
+     "status": "released",
+     "date_quote": "June 2017–December 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -19,
+      "end_y": -12,
+      "label": "19 BBY–12 BBY",
+      "quote": "19 BBY–12 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "inquisitors",
+   "title": "Star Wars: Inquisitors",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Inquisitors",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-07",
+     "end": "2024-10",
+     "status": "released",
+     "date_quote": "July 2024–October 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -14,
+      "end_y": -9,
+      "label": "14 BBY–9 BBY",
+      "quote": "Between 14 BBY–9 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "thrawn",
+   "title": "Star Wars: Thrawn",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2018",
+     "label": "Thrawn",
+     "issues": "#1–6 * Adaptation of the novel",
+     "issue_count": 6,
+     "start": "2018-02",
+     "end": "2018-07",
+     "status": "released",
+     "date_quote": "February–July 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -13,
+      "end_y": -2,
+      "label": "13 BBY–2 BBY",
+      "quote": "13 BBY–2 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "lando-double-or-nothing",
+   "title": "Star Wars: Lando: Double or Nothing",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2018",
+     "label": "Lando: Double or Nothing",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2018-05",
+     "end": "2018-09",
+     "status": "released",
+     "date_quote": "May–September 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -10,
+      "end_y": -10,
+      "label": "10 BBY",
+      "quote": "10 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "han-solo-imperial-cadet",
+   "title": "Star Wars: Han Solo: Imperial Cadet",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2018",
+     "label": "Han Solo: Imperial Cadet",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2018-11",
+     "end": "2019-03",
+     "status": "released",
+     "date_quote": "November 2018–March 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -13,
+      "end_y": -10,
+      "label": "13 BBY–10 BBY",
+      "quote": "13 BBY–10 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "kanan",
+   "title": "Star Wars: Kanan",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "Kanan",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2015-04",
+     "end": "2016-03",
+     "status": "released",
+     "date_quote": "April 2015–March 2016",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -4,
+      "end_y": -4,
+      "label": "4 BBY",
+      "quote": "4 BBY During events of Star Wars Andor Star Wars Rebels Season 1.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "List says Kanan is set in 4 BBY (during Rebels season 1) with flashbacks to 19 BBY; the unit carries the 4 BBY placement only."
+  },
+  {
+   "key": "vader-dark-visions",
+   "title": "Star Wars: Vader: Dark Visions",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Vader: Dark Visions",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2019-03",
+     "end": "2019-06",
+     "status": "released",
+     "date_quote": "March–June 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -2,
+      "end_y": 0,
+      "label": "2 BBY–0 ABY",
+      "quote": "2 BBY–0 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "han-solo-chewbacca",
+   "title": "Star Wars: Han Solo & Chewbacca",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "Han Solo & Chewbacca",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2022-03",
+     "end": "2023-03",
+     "status": "released",
+     "date_quote": "March 2022–March 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -8,
+      "end_y": -2,
+      "label": "8 BBY–2 BBY",
+      "quote": "Between 8 BBY–2 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "thrawn-alliances",
+   "title": "Star Wars: Thrawn: Alliances",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Thrawn: Alliances",
+     "issues": "#1–4 * Adaptation of the novel",
+     "issue_count": 4,
+     "start": "2024-01",
+     "end": "2024-04",
+     "status": "released",
+     "date_quote": "January 2024–April 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -2,
+      "end_y": -2,
+      "label": "2 BBY",
+      "quote": "2 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "obi-wan-2022",
+   "title": "Star Wars: Obi-Wan",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "Obi-Wan",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2022-05",
+     "end": "2022-09",
+     "status": "released",
+     "date_quote": "May 2022–September 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -1,
+      "end_y": -1,
+      "label": "1 BBY",
+      "quote": "1 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "princess-leia",
+   "title": "Star Wars: Princess Leia",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "Princess Leia",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2015-03",
+     "end": "2015-06",
+     "status": "released",
+     "date_quote": "March–June 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 0,
+      "label": "0 ABY",
+      "quote": "0 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "han-solo-2016",
+   "title": "Star Wars: Han Solo (2016)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2016",
+     "label": "Han Solo",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2016-06",
+     "end": "2016-11",
+     "status": "released",
+     "date_quote": "June–November 2016",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 0,
+      "label": "0 ABY",
+      "quote": "0 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "chewbacca-2015",
+   "title": "Star Wars: Chewbacca",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "Chewbacca (2015)",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2015-10",
+     "end": "2015-12",
+     "status": "released",
+     "date_quote": "October–December 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 0,
+      "label": "0 ABY",
+      "quote": "0 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "star-wars-2015",
+   "title": "Star Wars (2015)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015-2019",
+     "label": "Star Wars (2015) #1-75",
+     "issues": "#1–75, 4 annuals",
+     "issue_count": 75,
+     "start": "2015-01",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "January 2015 – December 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "note": "Whole run as one unit; per-volume dates not sourced. Timeline column also says issues #1-25 parallel Darth Vader (2015), #26-75 parallel Doctor Aphra.",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 3,
+      "label": "0 ABY–3 ABY",
+      "quote": "0–3 ABY Issues #1–25 parallel to Star Wars: Darth Vader. Issues #26–75 parallel to Star Wars: Doctor Aphra.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "darth-vader-2015",
+   "title": "Star Wars: Darth Vader (2015)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "Darth Vader (2015)",
+     "issues": "#1–25, 1 annual",
+     "issue_count": 25,
+     "start": "2015-02",
+     "end": "2016-10",
+     "status": "released",
+     "date_quote": "February 2015–October 2016",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 1,
+      "label": "0 ABY–1 ABY",
+      "quote": "0–1 ABY Parallel to Star Wars #1–25.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "doctor-aphra-2016",
+   "title": "Star Wars: Doctor Aphra (2016)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2016",
+     "label": "Doctor Aphra (2016)",
+     "issues": "#1–40, 3 annuals",
+     "issue_count": 40,
+     "start": "2016-12",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "December 2016–December 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 3,
+      "label": "0 ABY–3 ABY",
+      "quote": "0–3 ABY Parallel to Star Wars #26–75.",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "lando-2015",
+   "title": "Star Wars: Lando (2015)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "Lando",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2015-07",
+     "end": "2015-10",
+     "status": "released",
+     "date_quote": "July–October 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 3,
+      "label": "0 ABY–3 ABY",
+      "quote": "Between 0 ABY and 3 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "target-vader",
+   "title": "Star Wars: Target Vader",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Target Vader",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2019-07",
+     "end": "2019-12",
+     "status": "released",
+     "date_quote": "July–December 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null,
+     "in_universe_note": "Source gives only a bound or non-year text: \"Pre-3 ABY\""
+    }
+   ]
+  },
+  {
+   "key": "yoda",
+   "title": "Star Wars: Yoda",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "Yoda",
+     "issues": "#1–10",
+     "issue_count": 10,
+     "start": "2022-11",
+     "end": "2023-08",
+     "status": "released",
+     "date_quote": "November 2022–August 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 3,
+      "label": "3 ABY",
+      "quote": "3 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Has flashbacks to c. 384-382 BBY, 42 BBY and 19 BBY; unit carries the 3 ABY present-day placement."
+  },
+  {
+   "key": "star-wars-2020",
+   "title": "Star Wars (2020)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Star Wars (2020)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2020-01",
+     "end": "2024-09",
+     "status": "released",
+     "date_quote": "January 2020–September 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "darth-vader-2020",
+   "title": "Star Wars: Darth Vader (2020)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Darth Vader (2020)",
+     "issues": "#1–50",
+     "issue_count": 50,
+     "start": "2020-02",
+     "end": "2024-09",
+     "status": "released",
+     "date_quote": "February 2020–September 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "doctor-aphra-2020",
+   "title": "Star Wars: Doctor Aphra (2020)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Doctor Aphra (2020)",
+     "issues": "#1–40",
+     "issue_count": 40,
+     "start": "2020-05",
+     "end": "2024-01",
+     "status": "released",
+     "date_quote": "May 2020–January 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "bounty-hunters",
+   "title": "Star Wars: Bounty Hunters",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Bounty Hunters",
+     "issues": "#1–42",
+     "issue_count": 42,
+     "start": "2020-05",
+     "end": "2024-01",
+     "status": "released",
+     "date_quote": "May 2020–January 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "war-of-the-bounty-hunters",
+   "title": "Star Wars: War of the Bounty Hunters",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "War of the Bounty Hunters Bounty Hunters, Darth Vader, Doctor Aphra, and Star Wars crossover event.",
+     "issues": null,
+     "issue_count": null,
+     "start": "2021-05",
+     "end": "2021-11",
+     "status": "released",
+     "date_quote": "May–November 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Crossover event across Star Wars, Darth Vader, Doctor Aphra and Bounty Hunters (2020 series) plus an Alpha one-shot; no single issue count given in the source."
+  },
+  {
+   "key": "crimson-reign",
+   "title": "Star Wars: Crimson Reign",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "Crimson Reign",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2021-12",
+     "end": "2022-06",
+     "status": "released",
+     "date_quote": "December 2021–June 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "hidden-empire",
+   "title": "Star Wars: The Hidden Empire",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "The Hidden Empire",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2022-11",
+     "end": "2023-04",
+     "status": "released",
+     "date_quote": "November 2022–April 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "dark-droids",
+   "title": "Star Wars: Dark Droids",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "Dark Droids",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2023-08",
+     "end": "2023-12",
+     "status": "released",
+     "date_quote": "August 2023–December 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "dark-droids-d-squad",
+   "title": "Star Wars: Dark Droids: D-Squad",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "Dark Droids: D-Squad",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2023-09",
+     "end": "2023-12",
+     "status": "released",
+     "date_quote": "September 2023–December 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "sana-starros",
+   "title": "Star Wars: Sana Starros",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "Sana Starros",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2023-02",
+     "end": "2023-06",
+     "status": "released",
+     "date_quote": "February 2023–June 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "tie-fighter",
+   "title": "Star Wars: TIE Fighter",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "TIE Fighter",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2019-04",
+     "end": "2019-08",
+     "status": "released",
+     "date_quote": "April–August 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3-4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "shattered-empire",
+   "title": "Star Wars: Shattered Empire",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2015",
+     "label": "Shattered Empire",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2015-09",
+     "end": "2015-10",
+     "status": "released",
+     "date_quote": "September–October 2015",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 4,
+      "label": "4 ABY",
+      "quote": "4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "ewoks-2024",
+   "title": "Star Wars: Ewoks",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Ewoks",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-10",
+     "end": "2025-01",
+     "status": "released",
+     "date_quote": "October 2024–January 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 4,
+      "label": "4 ABY",
+      "quote": "4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "battle-of-jakku-insurgency-rising",
+   "title": "Star Wars: Battle of Jakku: Insurgency Rising",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Battle Of Jakku — Insurgency Rising",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-10",
+     "end": "2024-11",
+     "status": "released",
+     "date_quote": "October–November 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 5,
+      "label": "4 ABY–5 ABY",
+      "quote": "c. 4-5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Timeline cell is shared (rowspan) across the three Battle of Jakku miniseries in the source."
+  },
+  {
+   "key": "battle-of-jakku-republic-under-siege",
+   "title": "Star Wars: Battle of Jakku: Republic Under Siege",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Battle Of Jakku — Republic Under Siege",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-11",
+     "end": "2024-12",
+     "status": "released",
+     "date_quote": "November–December 2024",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 5,
+      "label": "4 ABY–5 ABY",
+      "quote": "c. 4-5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Timeline cell is shared (rowspan) across the three Battle of Jakku miniseries in the source."
+  },
+  {
+   "key": "battle-of-jakku-last-stand",
+   "title": "Star Wars: Battle of Jakku: Last Stand",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2024",
+     "label": "Battle Of Jakku — Last Stand",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2024-12",
+     "end": "2025-01",
+     "status": "released",
+     "date_quote": "December 2024–January 2025",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 5,
+      "label": "4 ABY–5 ABY",
+      "quote": "c. 4-5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Timeline cell is shared (rowspan) across the three Battle of Jakku miniseries in the source."
+  },
+  {
+   "key": "doctor-aphra-chaos-agent",
+   "title": "Star Wars: Doctor Aphra: Chaos Agent",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2025",
+     "label": "Star Wars: Doctor Aphra — Chaos Agent",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2025-06",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "June 2025–",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 5,
+      "end_y": 5,
+      "label": "5 ABY",
+      "quote": "c. 5 ABY (TBC)",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "star-wars-2025",
+   "title": "Star Wars (2025)",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2025",
+     "label": "Star Wars (2025)",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2025-05",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "May 2025–",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 6,
+      "end_y": 6,
+      "label": "6 ABY",
+      "quote": "c. 6 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "rise-of-kylo-ren",
+   "title": "Star Wars: The Rise of Kylo Ren",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "The Rise Of Kylo Ren",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2019-12",
+     "end": "2020-03",
+     "status": "released",
+     "date_quote": "December 2019–March 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 28,
+      "end_y": 28,
+      "label": "28 ABY",
+      "quote": "28 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "poe-dameron",
+   "title": "Star Wars: Poe Dameron",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2016",
+     "label": "Poe Dameron",
+     "issues": "#1–31, 2 annuals",
+     "issue_count": 31,
+     "start": "2016-04",
+     "end": "2018-09",
+     "status": "released",
+     "date_quote": "April 2016–September 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 32,
+      "end_y": 34,
+      "label": "32 ABY–34 ABY",
+      "quote": "32-34 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "captain-phasma",
+   "title": "Star Wars: Captain Phasma",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2017",
+     "label": "Captain Phasma",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2017-09",
+     "end": "2017-09",
+     "status": "released",
+     "date_quote": "September 2017",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 34,
+      "end_y": 34,
+      "label": "34 ABY",
+      "quote": "34 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "allegiance",
+   "title": "Star Wars: Allegiance",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Allegiance",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2019-10",
+     "end": "2019-10",
+     "status": "released",
+     "date_quote": "October 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 34,
+      "end_y": 34,
+      "label": "34 ABY",
+      "quote": "34 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "galaxys-edge",
+   "title": "Star Wars: Galaxy's Edge",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Galaxy's Edge",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2019-04",
+     "end": "2019-08",
+     "status": "released",
+     "date_quote": "April–August 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 34,
+      "end_y": 34,
+      "label": "34 ABY",
+      "quote": "34 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "legacy-of-vader",
+   "title": "Star Wars: Legacy of Vader",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2025",
+     "label": "Star Wars: Legacy Of Vader",
+     "issues": "#1–",
+     "issue_count": null,
+     "start": "2025-02",
+     "end": null,
+     "status": "ongoing",
+     "date_quote": "February 2025–",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 34,
+      "end_y": 35,
+      "label": "34 ABY–35 ABY",
+      "quote": "34-35 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "halcyon-legacy",
+   "title": "Star Wars: Galactic Starcruiser: Halcyon Legacy",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "Galactic Starcruiser: Halcyon Legacy",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2022-02",
+     "end": "2022-07",
+     "status": "released",
+     "date_quote": "February–July 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 35,
+      "end_y": 35,
+      "label": "35 ABY",
+      "quote": "35 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "age-of-republic",
+   "title": "Star Wars: Age of Republic",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2018",
+     "label": "Star Wars: Age of Republic",
+     "issues": null,
+     "issue_count": null,
+     "start": "2018-12",
+     "end": "2019-03",
+     "status": "released",
+     "date_quote": "December 2018–March 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "age-of-rebellion",
+   "title": "Star Wars: Age of Rebellion",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Star Wars: Age of Rebellion",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-04",
+     "end": "2019-06",
+     "status": "released",
+     "date_quote": "April 2019–June 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "age-of-resistance",
+   "title": "Star Wars: Age of Resistance",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2019",
+     "label": "Star Wars: Age of Resistance",
+     "issues": null,
+     "issue_count": null,
+     "start": "2019-07",
+     "end": "2019-09",
+     "status": "released",
+     "date_quote": "July 2019–September 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "darth-vader-bwr",
+   "title": "Star Wars: Darth Vader: Black, White & Red",
+   "continuity": "canon",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2023",
+     "label": "Darth Vader – Black, White & Red",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2023-04",
+     "end": "2023-07",
+     "status": "released",
+     "date_quote": "April 2023–July 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "star-wars-adventures-2017",
+   "title": "Star Wars Adventures (2017)",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2017",
+     "label": "Star Wars Adventures (2017)",
+     "issues": "#0–32, 2 annuals, 2 FCBD issues",
+     "issue_count": 33,
+     "start": "2017-07",
+     "end": "2020-07",
+     "status": "released",
+     "date_quote": "July 2017–July 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "star-wars-adventures-2020",
+   "title": "Star Wars Adventures (2020)",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Star Wars Adventures (2020)",
+     "issues": "#1–14, 2 annuals",
+     "issue_count": 14,
+     "start": "2020-10",
+     "end": "2022-02",
+     "status": "released",
+     "date_quote": "October 2020–February 2022",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "forces-of-destiny",
+   "title": "Star Wars: Forces of Destiny",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2018",
+     "label": "Star Wars Forces of Destiny",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2018-01",
+     "end": "2018-01",
+     "status": "released",
+     "date_quote": "January 2018",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "swa-clone-wars-battle-tales",
+   "title": "Star Wars Adventures: The Clone Wars: Battle Tales",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Star Wars Adventures: The Clone Wars – Battle Tales",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2020-05",
+     "end": "2020-09",
+     "status": "released",
+     "date_quote": "May–September 2020",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "swa-smugglers-run",
+   "title": "Star Wars Adventures: Smuggler's Run",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2020",
+     "label": "Star Wars Adventures: Smuggler's Run",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "2020-12",
+     "end": "2021-01",
+     "status": "released",
+     "date_quote": "December 2020–January 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "swa-weapon-of-a-jedi",
+   "title": "Star Wars Adventures: The Weapon of a Jedi",
+   "continuity": "canon",
+   "publisher": "IDW Publishing",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2021",
+     "label": "Star Wars Adventures: The Weapon of a Jedi",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "2021-05",
+     "end": "2021-06",
+     "status": "released",
+     "date_quote": "May–June 2021",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "hyperspace-stories",
+   "title": "Star Wars: Hyperspace Stories",
+   "continuity": "canon",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2022",
+     "label": "Star Wars: Hyperspace Stories",
+     "issues": "#1–12, 1 special",
+     "issue_count": 12,
+     "start": "2022-08",
+     "end": "2023-12",
+     "status": "released",
+     "date_quote": "August 2022–December 2023",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": null
+    }
+   ]
+  },
+  {
+   "key": "sw-marvel-1977",
+   "title": "Star Wars (Marvel, 1977)",
+   "continuity": "legends",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1977a",
+     "label": "Star Wars (1977) #1-38 and Annual #1",
+     "issues": "#1–38, Annual #1",
+     "issue_count": 38,
+     "start": "1977-04",
+     "end": "1980-05",
+     "status": "released",
+     "date_quote": "April 1977–May 1980",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 0.5,
+      "label": "0 ABY–0.5 ABY",
+      "quote": "0 BBY–0.5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1977b",
+     "label": "Star Wars (1977) #39-80 and Annuals #2-3",
+     "issues": "#39–80, Annual #2–3",
+     "issue_count": 42,
+     "start": "1980-06",
+     "end": "1983-11",
+     "status": "released",
+     "date_quote": "June 24, 1980–November 1983",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 4,
+      "label": "3 ABY–4 ABY",
+      "quote": "3–4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1977c",
+     "label": "Star Wars (1977) #81-108",
+     "issues": "#81-108",
+     "issue_count": 28,
+     "start": "1983-12",
+     "end": "1986-06",
+     "status": "released",
+     "date_quote": "December 1983–June 1986, May 2019",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 5,
+      "label": "4 ABY–5 ABY",
+      "quote": "4–5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Third volume: the date cell reads \"December 1983-June 1986, May 2019\"; start/end use the first range and the May 2019 item is kept in the quote. Count 28 = 108-81+1 from the stated range."
+  },
+  {
+   "key": "return-of-the-jedi-marvel",
+   "title": "Return of the Jedi (Marvel adaptation)",
+   "continuity": "legends",
+   "publisher": "Marvel Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1983",
+     "label": "Return of the Jedi",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "1983-10",
+     "end": "1984-01",
+     "status": "released",
+     "date_quote": "October 1983–January 1984",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 4,
+      "end_y": 4,
+      "label": "4 ABY",
+      "quote": "4 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "ewoks-1985",
+   "title": "Ewoks (Marvel/Star Comics)",
+   "continuity": "legends",
+   "publisher": "Marvel Comics",
+   "imprint": "Star Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1985",
+     "label": "Ewoks (1985)",
+     "issues": "#1–14",
+     "issue_count": 14,
+     "start": "1985-05",
+     "end": "1987-07",
+     "status": "released",
+     "date_quote": "May 1985–July 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 3,
+      "label": "3 ABY",
+      "quote": "3 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Imprint per general knowledge, not quoted by the list."
+  },
+  {
+   "key": "droids-1986",
+   "title": "Droids (Marvel/Star Comics, 1986)",
+   "continuity": "legends",
+   "publisher": "Marvel Comics",
+   "imprint": "Star Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1986",
+     "label": "Droids (1986)",
+     "issues": "#1–8",
+     "issue_count": 8,
+     "start": "1986-02",
+     "end": "1987-03",
+     "status": "released",
+     "date_quote": "February 1986–March 1987",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -15,
+      "end_y": 0,
+      "label": "15 BBY–0 ABY",
+      "quote": "15–0 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Imprint per general knowledge, not quoted by the list."
+  },
+  {
+   "key": "dawn-of-the-jedi",
+   "title": "Dawn of the Jedi",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2012a",
+     "label": "Dawn of the Jedi: Force Storm",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2012-02",
+     "end": "2012-06",
+     "status": "released",
+     "date_quote": "February–June 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -25793,
+      "end_y": -25793,
+      "label": "25793 BBY",
+      "quote": "25,793 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2012b",
+     "label": "Dawn of the Jedi: The Prisoner of Bogan",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2012-11",
+     "end": "2013-05",
+     "status": "released",
+     "date_quote": "November 2012–May 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -25793,
+      "end_y": -25793,
+      "label": "25793 BBY",
+      "quote": "25,793 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2013",
+     "label": "Dawn of the Jedi: Force War",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2013-11",
+     "end": "2014-03",
+     "status": "released",
+     "date_quote": "November 2013–March 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -25792,
+      "end_y": -25792,
+      "label": "25792 BBY",
+      "quote": "25,792 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "tales-of-the-jedi",
+   "title": "Tales of the Jedi",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1993",
+     "label": "Tales of the Jedi: Knights of the Old Republic",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "1993-10",
+     "end": "1994-02",
+     "status": "released",
+     "date_quote": "October 1993–February 1994",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -4000,
+      "end_y": -3999,
+      "label": "4000 BBY–3999 BBY",
+      "quote": "4,000–3,999 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1994a",
+     "label": "Tales of the Jedi: The Freedon Nadd Uprising",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "1994-08",
+     "end": "1994-09",
+     "status": "released",
+     "date_quote": "August–September 1994",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3998,
+      "end_y": -3998,
+      "label": "3998 BBY",
+      "quote": "3,998 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1994b",
+     "label": "Tales of the Jedi: Dark Lords of the Sith",
+     "issues": "#0–6",
+     "issue_count": 7,
+     "start": "1994-09",
+     "end": "1995-03",
+     "status": "released",
+     "date_quote": "September 1994–March 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3996,
+      "end_y": -3996,
+      "label": "3996 BBY",
+      "quote": "3,996 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1995",
+     "label": "Tales of the Jedi: The Sith War",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1995-08",
+     "end": "1996-01",
+     "status": "released",
+     "date_quote": "August 1995–January 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3996,
+      "end_y": -3996,
+      "label": "3996 BBY",
+      "quote": "3,996 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1996",
+     "label": "Tales of the Jedi: Golden Age of the Sith",
+     "issues": "#0–5",
+     "issue_count": 6,
+     "start": "1996-07",
+     "end": "1997-02",
+     "status": "released",
+     "date_quote": "July 1996–February 1997",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -5000,
+      "end_y": -5000,
+      "label": "5000 BBY",
+      "quote": "5,000 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1997",
+     "label": "Tales of the Jedi: The Fall of the Sith Empire",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "1997-06",
+     "end": "1997-10",
+     "status": "released",
+     "date_quote": "June–October 1997",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -4990,
+      "end_y": -4990,
+      "label": "4990 BBY",
+      "quote": "4,990 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1998",
+     "label": "Tales of the Jedi: Redemption",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "1998-07",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "July–November 1998",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3986,
+      "end_y": -3986,
+      "label": "3986 BBY",
+      "quote": "3,986 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "kotor-comics",
+   "title": "Knights of the Old Republic (comics)",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2006",
+     "label": "Knights of the Old Republic",
+     "issues": "#0-50",
+     "issue_count": 51,
+     "start": "2006-03",
+     "end": "2010-02",
+     "status": "released",
+     "date_quote": "March 2006–February 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3964,
+      "end_y": -3963,
+      "label": "3964 BBY–3963 BBY",
+      "quote": "3964–3963 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2012",
+     "label": "Knights of the Old Republic: War",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2012-01",
+     "end": "2012-05",
+     "status": "released",
+     "date_quote": "January–May 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3962,
+      "end_y": -3962,
+      "label": "3962 BBY",
+      "quote": "3,962 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "First volume: count 51 = #0 through #50 as stated in the list title cell."
+  },
+  {
+   "key": "the-old-republic-comics",
+   "title": "The Old Republic (comics)",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2010",
+     "label": "The Old Republic",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2010-07",
+     "end": "2010-12",
+     "status": "released",
+     "date_quote": "July–December 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3678,
+      "end_y": -3653,
+      "label": "3678 BBY–3653 BBY",
+      "quote": "3,678–3,653 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2011",
+     "label": "The Old Republic—The Lost Suns",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2011-06",
+     "end": "2011-10",
+     "status": "released",
+     "date_quote": "June–October 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3643,
+      "end_y": -3643,
+      "label": "3643 BBY",
+      "quote": "3,643 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "republic-comics",
+   "title": "Star Wars: Republic",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1998",
+     "label": "Republic",
+     "issues": "#0–83 * (titled Star Wars for #0–45)",
+     "issue_count": 84,
+     "start": "1998-12",
+     "end": "2006-02",
+     "status": "released",
+     "date_quote": "December 1998–February 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -33,
+      "end_y": -19,
+      "label": "33 BBY–19 BBY",
+      "quote": "33–19 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Titled Star Wars for #0-45 per the list."
+  },
+  {
+   "key": "clone-wars-2008",
+   "title": "The Clone Wars (Dark Horse, 2008)",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2008",
+     "label": "The Clone Wars",
+     "issues": "#1–12",
+     "issue_count": 12,
+     "start": "2008-09",
+     "end": "2010-01",
+     "status": "released",
+     "date_quote": "September 2008–January 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -21,
+      "end_y": -21,
+      "label": "21 BBY",
+      "quote": "21 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "general-grievous",
+   "title": "General Grievous",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2005",
+     "label": "General Grievous",
+     "issues": "#1–4",
+     "issue_count": 4,
+     "start": "2005-03",
+     "end": "2005-07",
+     "status": "released",
+     "date_quote": "March–July 2005",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -20,
+      "end_y": -20,
+      "label": "20 BBY",
+      "quote": "20 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "dark-times",
+   "title": "Dark Times",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2006",
+     "label": "Dark Times",
+     "issues": "#0–17",
+     "issue_count": 18,
+     "start": "2006-11",
+     "end": "2010-06",
+     "status": "released",
+     "date_quote": "November 2006–June 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -19,
+      "end_y": -19,
+      "label": "19 BBY",
+      "quote": "19 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2011",
+     "label": "Dark Times—Out of the Wilderness",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2011-08",
+     "end": "2012-04",
+     "status": "released",
+     "date_quote": "August 2011–April 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -19,
+      "end_y": -19,
+      "label": "19 BBY",
+      "quote": "19 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2013a",
+     "label": "Dark Times—Fire Carrier",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2013-02",
+     "end": "2013-06",
+     "status": "released",
+     "date_quote": "February–June 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -19,
+      "end_y": -19,
+      "label": "19 BBY",
+      "quote": "19 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2013b",
+     "label": "Dark Times—A Spark Remains",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2013-07",
+     "end": "2013-12",
+     "status": "released",
+     "date_quote": "July–December 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -19,
+      "end_y": -19,
+      "label": "19 BBY",
+      "quote": "19 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "agent-of-the-empire",
+   "title": "Agent of the Empire",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2011",
+     "label": "Agent of the Empire—Iron Eclipse",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2011-12",
+     "end": "2012-04",
+     "status": "released",
+     "date_quote": "December 2011–April 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3,
+      "end_y": -3,
+      "label": "3 BBY",
+      "quote": "3 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2012",
+     "label": "Agent of the Empire—Hard Targets",
+     "issues": "#1–5",
+     "issue_count": 5,
+     "start": "2012-10",
+     "end": "2013-02",
+     "status": "released",
+     "date_quote": "October 2012–February 2013",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -3,
+      "end_y": -3,
+      "label": "3 BBY",
+      "quote": "3 BBY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "empire-comics",
+   "title": "Star Wars: Empire",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2002",
+     "label": "Empire",
+     "issues": "#1–40",
+     "issue_count": 40,
+     "start": "2002-09",
+     "end": "2006-03",
+     "status": "released",
+     "date_quote": "September 2002–March 2006",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": -1,
+      "end_y": 0.5,
+      "label": "1 BBY–0.5 ABY",
+      "quote": "1 BBY–0.5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "rebellion-comics",
+   "title": "Star Wars: Rebellion",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2006",
+     "label": "Rebellion",
+     "issues": "#0–16",
+     "issue_count": 17,
+     "start": "2006-03",
+     "end": "2008-08",
+     "status": "released",
+     "date_quote": "March 2006–August 2008",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 0,
+      "label": "0 ABY",
+      "quote": "0 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "star-wars-dh-2013",
+   "title": "Star Wars (Dark Horse, 2013)",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2013",
+     "label": "Star Wars (2013)",
+     "issues": "arcs through #20",
+     "issue_count": 20,
+     "start": "2013-01",
+     "end": "2014-08",
+     "status": "released",
+     "date_quote": "January 2013–August 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 0,
+      "end_y": 0,
+      "label": "0 ABY",
+      "quote": "0 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ],
+   "note": "Issue count 20 derived from the arc list ending \"19-20 A Shattered Hope\"; list gives no explicit issue range."
+  },
+  {
+   "key": "shadows-of-the-empire",
+   "title": "Shadows of the Empire",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1996",
+     "label": "Shadows of the Empire",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1996-05",
+     "end": "1996-10",
+     "status": "released",
+     "date_quote": "May–October 1996",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 3,
+      "end_y": 3,
+      "label": "3 ABY",
+      "quote": "3 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "x-wing-rogue-squadron",
+   "title": "X-Wing Rogue Squadron",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1995",
+     "label": "X-Wing Rogue Squadron",
+     "issues": "#1–35, ½, 1 special",
+     "issue_count": 35,
+     "start": "1995-07",
+     "end": "1998-11",
+     "status": "released",
+     "date_quote": "July 1995–November 1998",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 5,
+      "end_y": 5,
+      "label": "5 ABY",
+      "quote": "5 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "dark-empire",
+   "title": "Dark Empire",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1991",
+     "label": "Dark Empire",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1991-12",
+     "end": "1992-10",
+     "status": "released",
+     "date_quote": "December 1991–October 1992",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 10,
+      "end_y": 10,
+      "label": "10 ABY",
+      "quote": "10 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1994",
+     "label": "Dark Empire II",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1994-12",
+     "end": "1995-05",
+     "status": "released",
+     "date_quote": "December 1994–May 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 10,
+      "end_y": 10,
+      "label": "10 ABY",
+      "quote": "10 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1995",
+     "label": "Empire's End",
+     "issues": "#1–2",
+     "issue_count": 2,
+     "start": "1995-10",
+     "end": "1995-11",
+     "status": "released",
+     "date_quote": "October 1995–November 1995",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 11,
+      "end_y": 11,
+      "label": "11 ABY",
+      "quote": "11 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "crimson-empire",
+   "title": "Crimson Empire",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "1997",
+     "label": "Crimson Empire",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1997-12",
+     "end": "1998-05",
+     "status": "released",
+     "date_quote": "December 1997–May 1998",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 11,
+      "end_y": 11,
+      "label": "11 ABY",
+      "quote": "11 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "1998",
+     "label": "Crimson Empire II: Council of Blood",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "1998-11",
+     "end": "1999-04",
+     "status": "released",
+     "date_quote": "November 1998–April 1999",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 11,
+      "end_y": 11,
+      "label": "11 ABY",
+      "quote": "11 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2011",
+     "label": "Crimson Empire III—Empire Lost",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2011-10",
+     "end": "2012-04",
+     "status": "released",
+     "date_quote": "October 2011–April 2012",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 13,
+      "end_y": 13,
+      "label": "13 ABY",
+      "quote": "13 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  },
+  {
+   "key": "legacy-comics",
+   "title": "Star Wars: Legacy",
+   "continuity": "legends",
+   "publisher": "Dark Horse Comics",
+   "enwiki": null,
+   "wookieepedia": null,
+   "volumes": [
+    {
+     "key": "2006",
+     "label": "Legacy",
+     "issues": "#0, 0½, 1–50",
+     "issue_count": null,
+     "start": "2006-06",
+     "end": "2010-08",
+     "status": "released",
+     "date_quote": "June 2006–August 2010",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 130,
+      "end_y": 130,
+      "label": "130 ABY",
+      "quote": "130 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2010",
+     "label": "Legacy—War",
+     "issues": "#1–6",
+     "issue_count": 6,
+     "start": "2010-12",
+     "end": "2011-05",
+     "status": "released",
+     "date_quote": "December 2010–May 2011",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 138,
+      "end_y": 138,
+      "label": "138 ABY",
+      "quote": "138 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    },
+    {
+     "key": "2013",
+     "label": "Legacy Volume 2",
+     "issues": "#1–18",
+     "issue_count": 18,
+     "start": "2013-03",
+     "end": "2014-08",
+     "status": "released",
+     "date_quote": "March 2013–August 2014",
+     "source_url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+     "in_universe": {
+      "start_y": 138,
+      "end_y": 140,
+      "label": "138 ABY–140 ABY",
+      "quote": "138–140 ABY",
+      "url": "https://en.wikipedia.org/wiki/List_of_Star_Wars_comic_books",
+      "confidence": "inferred"
+     }
+    }
+   ]
+  }
+ ]
+}
