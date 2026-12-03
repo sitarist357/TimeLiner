@@ -3,7 +3,7 @@ import { isoToNumber } from './dates.ts';
 import { byInUniverse, byRelease, titleLabel, type Dataset, type Row } from './model.ts';
 import type { FilterState, SortId } from './filters.ts';
 import type { Branch, Continuity, StoryEvent } from './schema.ts';
-import { formatPartial, formatYear } from './dates.ts';
+import { formatPartial, formatRelease, formatYear } from './dates.ts';
 import { rangeText, segmentsIn, unitGroupValues, withAncestors } from './groupings.ts';
 
 // ---------------------------------------------------------------- ordering
@@ -384,6 +384,40 @@ export function connections(rows: Row[], ds: Dataset): { nodes: { id: string; la
     id: t.id, label: titleLabel(ds.titles, t.id), year: t.units[0]?.release.year ?? null, continuity: t.continuity,
   })).sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.label.localeCompare(b.label));
   return { nodes, edges };
+}
+
+// ---------------------------------------------------------------- upcoming (announced, not yet released)
+/** Announced or in-production units are kept off every timeline and listed as separate cards until they are
+ *  released; then the data marks them released and they take their place like any other entry. */
+export const isUpcoming = (r: Row, today: string = new Date().toISOString().slice(0, 10)) => {
+  if (r.unit.status !== 'upcoming' && r.unit.status !== 'in-production') return false;
+  const d = r.unit.release.date; // an exact release date that has passed: out, even before the data is updated
+  return !(d && d.length === 10 && d <= today);
+};
+
+const NOT_STATED = new Set(['platform-not-stated', 'studio-not-stated', 'publisher-not-stated', 'not-stated', '']);
+export interface UpcomingFacts { status: string; release: string; known: string[]; unknown: string[] }
+/** What is known and what is not yet known about an upcoming entry, from its data only (nothing guessed). */
+export function upcomingFacts(r: Row, label: { platform: (id: string) => string; studio: (id: string) => string; type: (id: string) => string }): UpcomingFacts {
+  const u = r.unit; const known: string[] = []; const unknown: string[] = [];
+  const d = u.release.date;
+  const release = !d ? 'No release date announced' : d.length === 10 ? `Releases ${formatRelease(d)}` : `Expected ${formatRelease(d)}`;
+  known.push(`Medium: ${label.type(r.type)}`);
+  if (!d) unknown.push('Release date');
+  else if (d.length < 10) { known.push(`Release: ${formatRelease(d)}`); unknown.push('Exact release date'); }
+  else known.push(`Release date: ${formatRelease(d)}`);
+  if (!NOT_STATED.has(r.platform)) known.push(`${r.medium === 'print' || r.medium === 'comic' ? 'Publication' : 'Release'}: ${label.platform(r.platform)}`);
+  else unknown.push(r.medium === 'print' || r.medium === 'comic' ? 'Format or publisher' : 'Where it will be released');
+  if (!NOT_STATED.has(r.studio)) known.push(`${r.medium === 'print' || r.medium === 'comic' ? 'Publisher' : 'Studio'}: ${label.studio(r.studio)}`);
+  if (r.placed) known.push(`Set: ${u.in_universe.label}`);
+  else unknown.push('Where it fits in the story');
+  const length = u.runtime_min ? `${u.runtime_min} min` : u.episode_count ? `${u.episode_count} episodes` : u.pages ? `${u.pages} pages` : null;
+  if (length) known.push(`Length: ${length}`);
+  else unknown.push(r.medium === 'print' || r.medium === 'comic' ? 'Length' : r.type.includes('series') ? 'Number of episodes' : 'Running time');
+  const cast = r.title.credits.length;
+  if (cast) known.push(`Cast and crew: ${cast} announced`);
+  else if (r.medium === 'screen') unknown.push('Cast and crew');
+  return { status: u.status === 'in-production' ? 'In production' : 'Announced', release, known, unknown };
 }
 
 // ---------------------------------------------------------------- progress & what's next

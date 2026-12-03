@@ -1,0 +1,109 @@
+{
+ "_meta": {
+  "universe": "paddington",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below",
+  "continuity_split": "Seven continuities: paddington-books (14 main-series collections, publication order); paddington-films (three StudioCanal films plus the fourth in development); one continuity each for the 1976 BBC stop-motion series, the 1989 Hanna-Barbera series, the 1997 CINAR series, the 2019 Heyday/StudioCanal series; paddington-musical (2025 West End). Wikipedia does not literally call these separate continuities; the split follows the assignment (film series one continuity, each TV series its own) and the fact that each is a different production adapting the same stories. Adaptations link to the first book with adapts links.",
+  "not_included": [
+   "The picture books and special publications in the Wikipedia book list (Paddington's Garden 1972, Paddington at the Tower 1973, Paddington at the Zoo 1984, etc.), Paddington's Blue Peter Story Book (1973) and Paddington on Screen (1980) (collections of Blue Peter annual stories, not main-series), Love from Paddington (2014, letters), Paddington at St Paul's (2018, picture book): the article calls the numbered 'collections' the main series",
+   "Paddington's three BBC specials (Goes to the Movies, Goes to School, Birthday Bonanza): the article gives only years and contradicts itself on them (1980-86 in a heading, 1980/1984/1986 in a table, 1983/1984/1987 in prose)",
+   "Jackanory (1966, 1970) readings, Once Upon a Time (1968-70), Children's Party at the Palace (2006), Children in Need medley (2009): one-off appearances without their own article",
+   "Paddington Bear's Magical Musical (1983) and the 1973-74 children's play: no articles",
+   "The Paddington TV spin-off series announced alongside Paddington 4: no title or date",
+   "Video game Paddington: Adventures in London (2015) and other tie-ins"
+  ],
+  "in_universe": "No source gives in-universe years or a story order; the books are stand-alone stories and all units are undated. Books are in publication order, screen continuities in release order.",
+  "data_notes": "Paddington (hand-written 2026-12-03 from Wikipedia revisions in the research file; ids prefixed paddington-). Books: the 14 numbered main-series collections of the Wikipedia book list (the first through 'fourteenth collection'); release dates are years only (the list gives only the year; the Michael Bond bibliography agrees); the picture books and Blue Peter volumes are left out as non-main. Publisher is Collins for 1958-1979 and HarperCollins after (Bond bibliography). TV: four series, each its own continuity; the 1976 series' episode-table dates are used (S1 1976-01-05 to 1976-05-20, S2 1979-10-22 to 1980-04-18) because its prose contradicts itself (1978-79 vs October 1979). The 2019 series has season counts 41/50/34 (episode-list article) that sum to 125 while its infobox says 117 episodes; season counts follow the list article and the discrepancy is noted. Films use first general release: 2014-11-28 UK, 2017-11-10 UK (world premiere 2017-11-05 not counted), 2024-11-08 UK (world premiere 2024-11-03 not counted); Paddington 4 is in development with an estimated 2027-28 release, so no date. Musical date is the first public (preview) performance 2025-11-01.",
+  "questions": [
+   {
+    "q": "Are the picture books and Blue Peter story collections wanted as books?",
+    "default": "No: only the numbered main-series collections."
+   },
+   {
+    "q": "Should the 1976 series' three later specials be added with year-only dates?",
+    "default": "No: the article's dates for them are inconsistent."
+   },
+   {
+    "q": "Is 'novel' the right type for story collections?",
+    "default": "Yes, as the closest print type (children's collections of stand-alone chapters)."
+   },
+   {
+    "q": "The 1989 Hanna-Barbera series was not in the assignment list but has its own article; keep it?",
+    "default": "Yes, as its own continuity."
+   }
+  ],
+  "cross_universe_links": [
+   "No Paddington titles found elsewhere in the dataset (grep of data/*/titles.json)."
+  ]
+ },
+ "revisions": {
+  "Paddington Bear": 1387028700,
+  "Michael Bond": 1384526035,
+  "Paddington (film)": 1386966966,
+  "Paddington 2": 1385750177,
+  "Paddington in Peru": 1389154756,
+  "Paddington (film series)": 1379962998,
+  "Paddington (TV series)": 1389102509,
+  "Paddington Bear (TV series)": 1389103093,
+  "The Adventures of Paddington Bear": 1389102962,
+  "The Adventures of Paddington (2019 TV series)": 1389102718,
+  "List of The Adventures of Paddington episodes": 1357040638,
+  "Paddington: The Musical": 1389202279
+ },
+ "dates": [
+  {
+   "title": "Main-series collections",
+   "release": "1958, 1959, 1960, 1961, 1962, 1964, 1966, 1968, 1970, 1974, 1979, 2008, 2012, 2017",
+   "quote": "Wikipedia Paddington Bear, Books: 'A Bear Called Paddington (1958)', 'The stories in this sixth collection are' (Marches On 1964), ... 'Paddington on Top (1974) The tenth collection', 'Paddington Takes the Test (1979) The eleventh collection in the main series', 'Paddington Here and Now (2008) This twelfth collection', 'Paddington Races Ahead (2012) The thirteenth collection', 'Paddington's Finest Hour (2017) The fourteenth collection of the main series'",
+   "page": "Paddington Bear"
+  },
+  {
+   "title": "Paddington (film)",
+   "release": "2014-11-28",
+   "quote": "released in the United Kingdom on 28 November 2014 and in France on 3 December ... United States ... January 16, 2015",
+   "page": "Paddington (film)"
+  },
+  {
+   "title": "Paddington 2",
+   "release": "2017-11-10",
+   "quote": "world premiere in London on 5 November 2017 and was theatrically released in the United Kingdom on 10 November",
+   "page": "Paddington 2"
+  },
+  {
+   "title": "Paddington in Peru",
+   "release": "2024-11-08",
+   "quote": "world premiere in London on 3 November 2024 ... released in cinemas in the United Kingdom ... on 8 November; 'A fourth film is in development'; 'estimated to be released in 2027 or 2028'",
+   "page": "Paddington in Peru"
+  },
+  {
+   "title": "Paddington (1976 series)",
+   "release": "S1 1976-01-05 to 1976-05-20 (30 eps); S2 1979-10-22 to 1980-04-18 (26 eps)",
+   "quote": "Episode tables; infobox first_aired 1976-01-05, last_aired 1980-04-18",
+   "page": "Paddington (TV series)"
+  },
+  {
+   "title": "Paddington Bear (1989)",
+   "release": "1989-12-02 to 1990-01-21",
+   "quote": "infobox first_aired = 1989-12-02, last_aired = 1990-01-21, num_episodes = 13",
+   "page": "Paddington Bear (TV series)"
+  },
+  {
+   "title": "The Adventures of Paddington Bear (1997)",
+   "release": "S1 1997-06-14 to 1998-03-28; S2 1998-05-02 to 1999-01-09; S3 2000-01-03 to 2000-02-02",
+   "quote": "The series was broadcast from June 14, 1997 to February 2, 2000. 39 episodes (117 segments)",
+   "page": "The Adventures of Paddington Bear"
+  },
+  {
+   "title": "The Adventures of Paddington (2019)",
+   "release": "S1 2019-12-20 to 2020-12-18; S2 2021-02-19 to 2022-10-01; S3 2023-04-03 to 2025-02-21",
+   "quote": "Series overview: start1 2019-12-20 end1 2020-12-18 episodes1 41; start2 2021-2-19 end2 2022-10-1 episodes2 50; start3 2023-4-3 end3 2025-2-21 episodes3 34",
+   "page": "List of The Adventures of Paddington episodes"
+  },
+  {
+   "title": "Paddington: The Musical",
+   "release": "2025-11-01",
+   "quote": "premiered in previews at the Savoy Theatre ... on 1 November 2025; infobox premiere_date = 1 November 2025",
+   "page": "Paddington: The Musical"
+  }
+ ]
+}

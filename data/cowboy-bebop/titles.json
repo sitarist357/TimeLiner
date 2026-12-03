@@ -8,6 +8,7 @@
     "continuity": "bebop-anime",
     "studio_brand": "sunrise",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv-tokyo",
     "canon_tier": "core",
     "characters": [],
@@ -70,8 +71,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "cowboy-bebop-movie",
@@ -82,6 +82,7 @@
     "continuity": "bebop-anime",
     "studio_brand": "bones",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -149,19 +150,74 @@
         "note": "set between episodes 22 and 23 of the series"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Shin'ichirō Watanabe",
+        "qid": "Q723867",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Keiko Nobumoto",
+        "qid": "Q3302187",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Hajime Yatate",
+        "qid": "Q1143791",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Masahiko Minami",
+        "qid": "Q6782345",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Masuo Ueda",
+        "qid": "Q11540709",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Yoko Kanno",
+        "qid": "Q224981",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "cowboy-bebop-live-action",
-    "title": "Cowboy Bebop (2021 TV series)",
+    "title": "Cowboy Bebop",
     "sort_title": null,
     "type": "series",
     "universe": "cowboy-bebop",
     "continuity": "bebop-netflix",
     "studio_brand": "tomorrow-studios",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "netflix",
     "canon_tier": "core",
     "characters": [],
@@ -229,8 +285,107 @@
         "note": "live-action series based on the 1998 anime and the 2001 film; its own continuity"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Alex García López",
+        "qid": "Q55800611",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "John Cho",
+        "qid": "Q312705",
+        "character": "Spike Spiegel",
+        "character_qid": "Q2570349",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Mustafa Shakir",
+        "qid": "Q33106588",
+        "character": "Jet Black",
+        "character_qid": "Q2306125",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Daniella Pineda",
+        "qid": "Q5219325",
+        "character": "Faye Valentine",
+        "character_qid": "Q1411547",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Alex Hassell",
+        "qid": "Q4717147",
+        "character": "Vicious",
+        "character_qid": "Q15109398",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Elena Satine",
+        "qid": "Q2601137",
+        "character": "Julia",
+        "character_qid": "Q6666461",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Jay Paulson",
+        "qid": "Q3163247",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Tamara Tunie",
+        "qid": "Q299689",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Mason Alexander Park",
+        "qid": "Q109037931",
+        "character": "Gren",
+        "character_qid": "Q109797068",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Geoff Stults",
+        "qid": "Q255293",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Rachel House",
+        "qid": "Q16213557",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

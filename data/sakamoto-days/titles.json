@@ -8,6 +8,7 @@
     "continuity": "sd-anime",
     "studio_brand": "tms-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv-tokyo",
     "canon_tier": "core",
     "characters": [],
@@ -55,15 +56,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sakamoto_Days_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Amusement Park Arc",
@@ -135,7 +127,16 @@
             "source_url": "https://sakamoto-days.fandom.com/wiki/Episode_22?oldid=13948",
             "note": "Episode 22 is listed under both JCC Transfer Exams and JCC Infiltration; it adapts chapter 72 (Transfer Exams) and 73-75, 77 (Infiltration), so it goes here. The arc continues in season 2 (not yet aired)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sakamoto_Days_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Sakamoto_Days_(TV_series)&oldid=1388634726"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-tv-s2",
@@ -179,9 +180,27 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Masaki Watanabe",
+        "qid": "Q48753448",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Taku Kishimoto",
+        "qid": "Q20039611",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "sakamoto-days-manga",
@@ -192,6 +211,7 @@
     "continuity": "sd-manga",
     "studio_brand": "yuto-suzuki",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "weekly-sho-nen-jump",
     "canon_tier": "core",
     "characters": [],
@@ -239,12 +259,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Amusement Park Arc",
@@ -290,7 +304,13 @@
             "n": 7,
             "title": "Welcome to Sugar Park!"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v002",
@@ -322,12 +342,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Amusement Park Arc",
@@ -395,7 +409,13 @@
             "n": 16,
             "title": "Department Store War"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v003",
@@ -427,12 +447,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Lab Arc",
@@ -486,7 +500,13 @@
             "n": 25,
             "title": "Science Bastard"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v004",
@@ -518,12 +538,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Lab Arc",
@@ -591,7 +605,13 @@
             "n": 34,
             "title": "Wutang"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v005",
@@ -623,12 +643,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Death Row Prisoners Arc",
@@ -682,7 +696,13 @@
             "n": 43,
             "title": "I Love You"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v006",
@@ -714,12 +734,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Death Row Prisoners Arc",
@@ -773,7 +787,13 @@
             "n": 52,
             "title": "Slice Slice Dance"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v007",
@@ -805,12 +825,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Death Row Prisoners Arc",
@@ -878,7 +892,13 @@
             "n": 61,
             "title": "Pretty Decent"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v008",
@@ -910,12 +930,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JCC Transfer Exams Arc",
@@ -969,7 +983,13 @@
             "n": 70,
             "title": "Sounds vs. Gaku"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v009",
@@ -1001,12 +1021,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JCC Transfer Exams Arc",
@@ -1074,7 +1088,13 @@
             "n": 79,
             "title": "Invisible Intent to Kill"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v010",
@@ -1106,12 +1126,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JCC Infiltration Arc",
@@ -1165,7 +1179,13 @@
             "n": 88,
             "title": "Clap"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v011",
@@ -1197,12 +1217,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JCC Infiltration Arc",
@@ -1256,7 +1270,13 @@
             "n": 97,
             "title": "One Blow"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v012",
@@ -1288,12 +1308,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JCC Infiltration Arc",
@@ -1361,7 +1375,13 @@
             "n": 106,
             "title": "Reason"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v013",
@@ -1393,12 +1413,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Taro Sakamoto's Past Arc",
@@ -1452,7 +1466,13 @@
             "n": 115,
             "title": "The Good-Deed Collector"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v014",
@@ -1484,12 +1504,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Taro Sakamoto's Past Arc",
@@ -1557,7 +1571,13 @@
             "n": 124,
             "title": "Kumanomi"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v015",
@@ -1589,12 +1609,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Bangkok Arc",
@@ -1662,7 +1676,13 @@
             "n": 133,
             "title": "Bait"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v016",
@@ -1694,12 +1714,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Assassin Exhibition of the Century Arc",
@@ -1753,7 +1767,13 @@
             "n": 142,
             "title": "X's Goal"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v017",
@@ -1785,12 +1805,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Assassin Exhibition of the Century Arc",
@@ -1844,7 +1858,13 @@
             "n": 151,
             "title": "Nagumo vs. Gaku"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v018",
@@ -1876,12 +1896,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Assassin Exhibition of the Century Arc",
@@ -1939,7 +1953,13 @@
             "n": 161,
             "title": "Shark"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v019",
@@ -1971,12 +1991,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Assassin Exhibition of the Century Arc",
@@ -2044,7 +2058,13 @@
             "n": 170,
             "title": "Cake"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v020",
@@ -2076,12 +2096,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JAA Jail Arc",
@@ -2139,7 +2153,13 @@
             "n": 180,
             "title": "I Know Someone"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v021",
@@ -2171,12 +2191,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JAA Jail Arc",
@@ -2234,7 +2248,13 @@
             "n": 190,
             "title": "One in 10¯⁴⁰⁰⁰⁰"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v022",
@@ -2266,12 +2286,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JAA Jail Arc",
@@ -2325,7 +2339,13 @@
             "n": 199,
             "title": "Ikari"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v023",
@@ -2357,12 +2377,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "JAA Jail Arc",
@@ -2430,7 +2444,13 @@
             "n": 208,
             "title": "Domino Effect"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v024",
@@ -2462,12 +2482,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -2521,7 +2535,13 @@
             "n": 217,
             "title": "It Starts With Me"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v025",
@@ -2553,12 +2573,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -2612,7 +2626,13 @@
             "n": 226,
             "title": "More than Friends, Less than Assassins"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v026",
@@ -2644,12 +2664,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -2703,7 +2717,13 @@
             "n": 235,
             "title": "Big Brother"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v027",
@@ -2735,12 +2755,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -2798,7 +2812,13 @@
             "n": 245,
             "title": "Evolution"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v028",
@@ -2830,12 +2850,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -2893,7 +2907,13 @@
             "n": 255,
             "title": "Just A Little Bit Now"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-v029",
@@ -2925,12 +2945,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -2984,7 +2998,13 @@
             "n": 264,
             "title": "The Ultimate Ideal"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       },
       {
         "id": "sakamoto-days-manga-uncollected",
@@ -3016,12 +3036,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "New JAA Arc",
@@ -3119,23 +3133,29 @@
             "n": 284,
             "title": "See You Tomorrow"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sakamoto_Days_chapters&oldid=1387103157"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "sakamoto-days-live-action-film",
-    "title": "Sakamoto Days (live-action film)",
+    "title": "Sakamoto Days",
     "sort_title": null,
     "type": "film",
     "universe": "sakamoto-days",
     "continuity": "sd-live-action",
     "studio_brand": "credeus",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -3199,8 +3219,17 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Yuto Suzuki",
+        "qid": "Q104013483",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

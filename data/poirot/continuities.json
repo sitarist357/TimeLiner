@@ -1,0 +1,258 @@
+[
+  {
+    "id": "poirot-christie-books",
+    "universe": "poirot",
+    "name": "Agatha Christie's Poirot books",
+    "short_name": "Christie books",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Christie's 33 Poirot novels (The Mysterious Affair at Styles, 1920, to Curtain, 1975) and the five collections made up wholly of Poirot stories (Poirot Investigates, Murder in the Mews, The Labours of Hercules, The Under Dog and Other Stories, Poirot's Early Cases). Wikipedia: Poirot \"first appeared in The Mysterious Affair at Styles, published in 1920, and exited in Curtain, published in 1975\". Order is by first book publication; Curtain was written in the 1940s but published last.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Hercule_Poirot&oldid=1388607940",
+      "https://en.wikipedia.org/w/index.php?title=Agatha_Christie%27s_Poirot&oldid=1387272715"
+    ],
+    "notes": "Christie's novels are set contemporaneously with the time of writing (Wikipedia, Agatha Christie's Poirot), so story years are mostly not stated and are left relative except Styles (1916, Hercule Poirot article) and Murder in Mesopotamia (three years before its 1936 publication). Release dates are the first BOOK publication anywhere (US or UK edition, the source says which); earlier magazine serialisations are mentioned in each title's notes but not used as the release date."
+  },
+  {
+    "id": "poirot-hannah-books",
+    "universe": "poirot",
+    "name": "Sophie Hannah's Poirot continuation novels",
+    "short_name": "Hannah continuations",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Hannah's \"continuation novels sanctioned by the estate of Agatha Christie\" (The Monogram Murders, 2014, onward), narrated by her own character Inspector Edward Catchpool. Kept apart from Christie's books because they are authorised continuations by a different author (judgement call); each links to the Christie novel it is set after where the source says so.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Sophie_Hannah&oldid=1372991051",
+      "https://en.wikipedia.org/w/index.php?title=The_Monogram_Murders&oldid=1384427660"
+    ],
+    "notes": "Order is by release, which matches the set-in order the articles give (Monogram Murders in 1929, Closed Casket months later)."
+  },
+  {
+    "id": "poirot-itv-suchet",
+    "universe": "poirot",
+    "name": "Agatha Christie's Poirot (ITV, 1989-2013)",
+    "short_name": "ITV (Suchet)",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "ITV's Agatha Christie's Poirot with David Suchet: 13 series and 70 episodes, 8 January 1989 to 13 November 2013. Wikipedia: Suchet played Poirot for 25 years and the series \"adapted every single novel and short story Christie had written about Poirot\". Set mostly in the 1930s.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Agatha_Christie%27s_Poirot&oldid=1387272715",
+      "https://en.wikipedia.org/w/index.php?title=Hercule_Poirot&oldid=1388607940"
+    ],
+    "notes": "Units are the 13 series in release order. Wikipedia: set \"roughly in chronological order between 1935 and 1939\", with exceptions (Styles narrates a 1917 case in series 3)."
+  },
+  {
+    "id": "poirot-branagh-films",
+    "universe": "poirot",
+    "name": "Kenneth Branagh's Hercule Poirot films",
+    "short_name": "Branagh films",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Branagh directs and stars as Poirot: Murder on the Orient Express (2017), Death on the Nile (2022) and A Haunting in Venice (2023), each a sequel to the one before (Wikipedia), written by Michael Green. No further film is announced.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Hercule_Poirot_(film_series)&oldid=1373368614",
+      "https://en.wikipedia.org/w/index.php?title=A_Haunting_in_Venice&oldid=1381195893"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "poirot-ustinov-films",
+    "universe": "poirot",
+    "name": "Peter Ustinov's Hercule Poirot films (1978-1988)",
+    "short_name": "Ustinov films",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Peter Ustinov played Poirot six times between 1978 and 1988: the cinema films Death on the Nile (1978), Evil Under the Sun (1982) and Appointment with Death (1988), and the CBS television films Thirteen at Dinner (1985), Dead Man's Folly (1986) and Murder in Three Acts (1986). The TV films were set in the contemporary era, unlike the earlier period adaptations (Wikipedia).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Hercule_Poirot&oldid=1388607940"
+    ],
+    "notes": "Order is by release. The three TV films moved the stories to the 1980s (Wikipedia, Hercule Poirot, Peter Ustinov)."
+  },
+  {
+    "id": "poirot-finney-1974",
+    "universe": "poirot",
+    "name": "Murder on the Orient Express (1974 film)",
+    "short_name": "Finney (1974)",
+    "order": 6,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Sidney Lumet's 1974 film with Albert Finney as Poirot, a standalone adaptation (Finney played Poirot only in this film).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Murder_on_the_Orient_Express_(1974_film)&oldid=1388390908"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "poirot-trevor-films",
+    "universe": "poirot",
+    "name": "Austin Trevor's Poirot films (1931-34)",
+    "short_name": "Trevor films",
+    "order": 7,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The first screen Poirot, Austin Trevor, in three British Twickenham films: Alibi (1931), Black Coffee (1931) and Lord Edgware Dies (1934).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Hercule_Poirot&oldid=1388607940",
+      "https://en.wikipedia.org/w/index.php?title=Alibi_(1931_film)&oldid=1347583961",
+      "https://en.wikipedia.org/w/index.php?title=Black_Coffee_(1931_film)&oldid=1356628903",
+      "https://en.wikipedia.org/w/index.php?title=Lord_Edgware_Dies_(film)&oldid=1372984418"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "poirot-alphabet-murders-1965",
+    "universe": "poirot",
+    "name": "The Alphabet Murders (1965 film)",
+    "short_name": "Alphabet Murders (1965)",
+    "order": 8,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Tony Randall's 1965 comedy, \"more a satire of Poirot than a straightforward adaptation\" and \"set in modern times\" (Wikipedia, Hercule Poirot); a standalone.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Alphabet_Murders&oldid=1375556117",
+      "https://en.wikipedia.org/w/index.php?title=Hercule_Poirot&oldid=1388607940"
+    ],
+    "notes": ""
+  }
+]

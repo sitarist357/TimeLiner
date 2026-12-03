@@ -1,0 +1,128 @@
+[
+  {
+    "id": "spawn-comics",
+    "universe": "spawn",
+    "name": "Spawn comics (Image Comics, 1992-)",
+    "short_name": "Comics",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The monthly Spawn series and its Image Comics spin-offs that have an article or a sourced entry in the character article's spin-off list (Curse of the Spawn, Sam & Twitch, Hellspawn, and the 2021-22 Spawn's Universe titles King Spawn, Gunslinger Spawn and The Scorched). Order is release order: the cited articles give no story order across series (several series are set in other eras, e.g. Curse of the Spawn's first issues are about 400 years in the future).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Spawn_(character)&oldid=1388823375",
+      "https://en.wikipedia.org/w/index.php?title=Curse_of_the_Spawn&oldid=1379945349",
+      "https://en.wikipedia.org/w/index.php?title=Hellspawn&oldid=1357982452"
+    ],
+    "notes": "No in-universe years are stated, so all units are relative. Only the series with an article or a dated entry in the list are included; the many one-shots and miniseries are not (see not_included in the research file)."
+  },
+  {
+    "id": "spawn-film-1997",
+    "universe": "spawn",
+    "name": "Spawn (1997 film)",
+    "short_name": "Spawn (1997 film)",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1997 New Line Cinema film with Michael Jai White; a separate adaptation, not part of the comics story.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Spawn_(1997_film)&oldid=1388750260"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "spawn-hbo-animated",
+    "universe": "spawn",
+    "name": "Todd McFarlane's Spawn (HBO animated series)",
+    "short_name": "HBO series",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The HBO adult animated series (1997-99), a separate adaptation with its own story.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Todd_McFarlane's_Spawn&oldid=1388372012"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "spawn-film-reboot",
+    "universe": "spawn",
+    "name": "King Spawn (announced live-action reboot)",
+    "short_name": "King Spawn film",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The announced Blumhouse reboot film; Wikipedia calls it \"an upcoming reboot film\", so it is its own continuity. Development status is uncertain.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Spawn_(character)&oldid=1388823375"
+    ],
+    "notes": ""
+  }
+]

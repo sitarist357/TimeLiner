@@ -1,0 +1,122 @@
+{
+ "_meta": {
+  "universe": "bridgerton",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below",
+  "continuity_split": "Two continuities: bridgerton-books (Julia Quinn's eight novels plus the companion collection The Bridgertons: Happily Ever After, publication order) and bridgerton-netflix (Shondaland's Bridgerton seasons, the Queen Charlotte limited series, the Quinn/Rhimes Queen Charlotte tie-in novel, and the announced Violet Bridgerton prequel). The show re-times the stories (season 3 adapts the novel set in 1824 but is placed in 1815 by the inference below), so books and show are kept apart and joined by adapts links.",
+  "not_included": [
+   "Quinn's Rokesby series (Because of Miss Bridgerton, The Other Miss Bridgerton, First Comes Scandal) and the Bridgerton Prequels Collection: not requested",
+   "Lady Whistledown anthologies, Bridgerton box sets and collector's editions, the Miss Butterworth graphic novel: companions/reprints without articles",
+   "The nine Bridgerton short stories (epilogues) other than the collection The Bridgertons: Happily Ever After",
+   "Season-level articles (Bridgerton season 2 etc. redirect to the main Bridgerton article, so season data comes from it)",
+   "Any Bridgerton spin-off other than Queen Charlotte and the October 2026 Violet prequel"
+  ],
+  "in_universe": "Books: The Duke and I 1813, The Viscount Who Loved Me 1814, An Offer from a Gentleman 1815, Romancing Mister Bridgerton 1824 (each from the novel article's plot text); the series spans 1813-1827 (series article). Netflix: season 1 is the '1813 season' (episode 1 summary, stated). Seasons 2 and 3 are 1814 and 1815 by inference from the Queen Charlotte article footnote ('set between Seasons 2 and 3 (1814-1815) in the fictional timeline of Bridgerton'), flagged inferred. Season 4 onward are undated. Queen Charlotte is placed between seasons 2 and 3 (1814-1815 for its present-day plotline; its other plotline is categorised as set in 1761). This differs from the books (e.g. season 3 adapts the 1824 novel).",
+  "data_notes": "Bridgerton (hand-written 2026-12-03 from Wikipedia revisions in the research file; ids prefixed bridgerton-). Books are in publication order (the series article's list); story years are given only for the four novels that have articles, from their plot text. To Sir Phillip, When He Was Wicked and It's in His Kiss have no article of their own (the latter two redirect to the series article or to a song article), so their dates come from the Julia Quinn bibliography table; for the others the article infobox date is used and conflicts with that table (The Viscount Who Loved Me 2000-12-05 vs 12-01; Romancing Mister Bridgerton 2002-07-01 vs 07-02) are noted. Netflix seasons 3 and 4 were each released in two parts; the unit date is the first part and the end date the second part (S3 2024-05-16 to 2024-06-13; S4 2026-01-29 to 2026-02-26). Seasons 5 and 6 are renewed and undated; the Violet Bridgerton prequel (greenlit October 2026) is undated and left unplaced at the end. The Quinn/Rhimes Queen Charlotte novel (2023-05-09 per the Julia Quinn table) is a TV tie-in so it sits in the Netflix continuity; its publisher is not named in the cited revision. Netflix order uses SORT_BY_YEAR with ranks so Queen Charlotte falls between seasons 2 and 3.",
+  "questions": [
+   {
+    "q": "Season 2 = 1814 and season 3 = 1815 are inferred from a footnote; should they be left undated?",
+    "default": "Kept as inferred with the footnote quoted; change to relative if you prefer only stated years."
+   },
+   {
+    "q": "Should the Queen Charlotte tie-in novel sit in the books continuity?",
+    "default": "No: it follows the TV story, so it is in the Netflix continuity next to Queen Charlotte."
+   },
+   {
+    "q": "Is The Bridgertons: Happily Ever After correctly typed as an anthology (collection of epilogues)?",
+    "default": "Typed 'anthology'; the cited revisions give only its title and date (2013-04-02)."
+   },
+   {
+    "q": "Should the Rokesby novels (prequel-era series) be added as another book continuity?",
+    "default": "No, not requested."
+   }
+  ],
+  "cross_universe_links": [
+   "Doctor Who: the Bridgerton article says the creators of 'Rogue' (sixth episode of the 2024 season, Doctor Who series 14) 'took great inspiration from Bridgerton'; a references link from that Doctor Who episode to Bridgerton could be added in the doctor-who universe (not done)."
+  ]
+ },
+ "revisions": {
+  "Bridgerton (novel series)": 1377616068,
+  "Julia Quinn": 1380129996,
+  "The Duke and I": 1384472177,
+  "The Viscount Who Loved Me": 1384481792,
+  "An Offer from a Gentleman": 1384482378,
+  "Romancing Mister Bridgerton": 1384482383,
+  "On the Way to the Wedding": 1384408797,
+  "Bridgerton": 1389031053,
+  "Queen Charlotte: A Bridgerton Story": 1387245490
+ },
+ "dates": [
+  {
+   "title": "The Duke and I",
+   "release": "2000-01-05",
+   "quote": "infobox publication_date = January 5, 2000; 'In 1813, Simon Basset, Duke of Hastings, returns to London'",
+   "page": "The Duke and I"
+  },
+  {
+   "title": "The Viscount Who Loved Me",
+   "release": "2000-12-05",
+   "quote": "infobox publication_date = December 5, 2000 (Julia Quinn table: December 1, 2000); 'In 1814, ... Anthony, Viscount Bridgerton'",
+   "page": "The Viscount Who Loved Me"
+  },
+  {
+   "title": "An Offer from a Gentleman",
+   "release": "2001-07-03",
+   "quote": "infobox publication_date = July 3, 2001; 'In 1815, Sophie is 20'",
+   "page": "An Offer from a Gentleman"
+  },
+  {
+   "title": "Romancing Mister Bridgerton",
+   "release": "2002-07-01",
+   "quote": "infobox publication_date = July 1, 2002; 'The novel takes place in 1824'",
+   "page": "Romancing Mister Bridgerton"
+  },
+  {
+   "title": "To Sir Phillip, With Love / When He Was Wicked / It's In His Kiss",
+   "release": "2003-06-24 / 2004-06-29 / 2005-06-28",
+   "quote": "Julia Quinn Bibliography table: June 24, 2003; June 29, 2004; June 28, 2005",
+   "page": "Julia Quinn"
+  },
+  {
+   "title": "On the Way to the Wedding",
+   "release": "2006-06-27",
+   "quote": "infobox publication_date = June 27, 2006",
+   "page": "On the Way to the Wedding"
+  },
+  {
+   "title": "The Bridgertons: Happily Ever After",
+   "release": "2013-04-02",
+   "quote": "Julia Quinn Bibliography table: April 2, 2013",
+   "page": "Julia Quinn"
+  },
+  {
+   "title": "Queen Charlotte (novel)",
+   "release": "2023-05-09",
+   "quote": "Julia Quinn Bibliography table: May 9, 2023; 'Queen Charlotte is a mass market paperback'; Adaptations: 'Queen Charlotte (2023 TV tie-in for Queen Charlotte: A Bridgerton Story, with Shonda Rhimes)'",
+   "page": "Julia Quinn"
+  },
+  {
+   "title": "Bridgerton seasons",
+   "release": "S1 2020-12-25; S2 2022-03-25; S3 2024-05-16 and 2024-06-13; S4 2026-01-29 and 2026-02-26",
+   "quote": "Series overview: released1 2020-12-25; released2 2022-03-25; released3A 2024-5-16, released3B 2024-6-13; released4A 2026-1-29, released4B 2026-2-26; 'The series has been renewed for a fifth and sixth season'",
+   "page": "Bridgerton"
+  },
+  {
+   "title": "Queen Charlotte: A Bridgerton Story",
+   "release": "2023-05-04",
+   "quote": "infobox released = 2023-05-04, num_episodes = 6; footnote 'set between Seasons 2 and 3 (1814-1815) in the fictional timeline of Bridgerton'",
+   "page": "Queen Charlotte: A Bridgerton Story"
+  },
+  {
+   "title": "Violet Bridgerton prequel",
+   "release": null,
+   "quote": "In October 2026, Netflix greenlit a limited prequel series from Shondaland to focus on the early life of a young Violet Bridgerton and her romance with Viscount Edmund Bridgerton.",
+   "page": "Bridgerton"
+  },
+  {
+   "title": "Season 1 year",
+   "quote": "Season 1 episode 1 ShortSummary: 'The 1813 season begins'",
+   "page": "Bridgerton"
+  }
+ ]
+}

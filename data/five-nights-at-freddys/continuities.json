@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fnaf-games",
+    "universe": "five-nights-at-freddys",
+    "name": "Five Nights at Freddy's (games)",
+    "short_name": "Games",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The eleven main-series games listed on Wikipedia's franchise page and in its timeline of release years, from Five Nights at Freddy's (2014) to Secret of the Mimic (2025). No story order or in-universe years are given by the cited articles, so order is by release.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Five_Nights_at_Freddy's&oldid=1388837000",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Five_Nights_at_Freddy's_media&oldid=1386751427"
+    ],
+    "notes": "Order is release order (no sourced story order). Spin-offs (FNaF World, Special Delivery, Into the Pit and others) are not included."
+  },
+  {
+    "id": "fnaf-films",
+    "universe": "five-nights-at-freddys",
+    "name": "Five Nights at Freddy's (films)",
+    "short_name": "Films",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Blumhouse/Universal live-action films. The second film is a sequel set a year and a half after the first (Wikipedia). Separate from the games' own story.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Five_Nights_at_Freddy's_(film)&oldid=1388753547",
+      "https://en.wikipedia.org/w/index.php?title=Five_Nights_at_Freddy's_2_(film)&oldid=1383741233"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "fnaf-novels",
+    "universe": "five-nights-at-freddys",
+    "name": "Five Nights at Freddy's (Silver Eyes novels)",
+    "short_name": "Silver Eyes novels",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Scholastic novel trilogy by Scott Cawthon and Kira Breed-Wisley (2015-2018). A separate continuity from the games and films; the novels are linked to the games by shared setting only, not by shared ordering.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Five_Nights_at_Freddy's_media&oldid=1386751427",
+      "https://en.wikipedia.org/w/index.php?title=Five_Nights_at_Freddy's&oldid=1388837000"
+    ],
+    "notes": ""
+  }
+]

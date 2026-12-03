@@ -8,6 +8,7 @@
     "continuity": "tog-webtoon",
     "studio_brand": "siu",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -60,13 +61,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Tower_of_God",
-          "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Headon's Floor",
@@ -236,7 +230,14 @@
             "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_1?oldid=182991",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Tower_of_God",
+          "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150"
+        ],
+        "notes": ""
       },
       {
         "id": "tower-of-god-webtoon-s2",
@@ -272,13 +273,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Tower_of_God",
-          "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_2_-_The_Return_of_the_Prince?oldid=182990"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Last Chance",
@@ -966,7 +960,14 @@
             "source_url": "https://towerofgod.fandom.com/wiki/Template:List_of_Arcs?oldid=178891",
             "note": "Vol.2 Ch.336-337"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Tower_of_God",
+          "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_2_-_The_Return_of_the_Prince?oldid=182990"
+        ],
+        "notes": ""
       },
       {
         "id": "tower-of-god-webtoon-s3",
@@ -1002,13 +1003,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Tower_of_God",
-          "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Deng Deng",
@@ -2004,13 +1998,29 @@
             "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God:_Part_3?oldid=182989",
             "note": "Part III's last arcs interleave by chapter (Part 3 page lists e.g. Traumerei VS Gustang as 210-213 & 218 & 221-222), so the same arc appears in several segments."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Tower_of_God",
+          "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "SIU",
+        "qid": "Q16180090",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "tower-of-god-urek-mazino",
@@ -2021,6 +2031,7 @@
     "continuity": "tog-webtoon",
     "studio_brand": "siu",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -2086,8 +2097,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "tower-of-god-anime",
@@ -2098,6 +2108,7 @@
     "continuity": "tog-anime",
     "studio_brand": "telecom-animation-film",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tokyo-mx",
     "canon_tier": "core",
     "characters": [],
@@ -2150,15 +2161,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/List_of_Tower_of_God_episodes",
-          "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Part I: The Irregular",
@@ -2174,7 +2176,16 @@
             "source_url": "https://towerofgod.fandom.com/wiki/Tower_of_God_(anime)?oldid=183000",
             "note": "Season 1 adapts Part I (Ch.0-78); last episode adapts Ch.75-78 per the episode page."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_Tower_of_God_episodes",
+          "https://towerofgod.fandom.com/wiki/Timeline?oldid=179150"
+        ],
+        "notes": ""
       },
       {
         "id": "tower-of-god-anime-s2",
@@ -2210,15 +2221,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "2"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/List_of_Tower_of_God_episodes",
-          "https://en.wikipedia.org/w/index.php?title=Tower_of_God_season_2&oldid=1373945362"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Part II, Act 1: The Prince of Zahard",
@@ -2248,7 +2250,16 @@
             "source_url": "https://towerofgod.fandom.com/wiki/Her_Name_is_Emily?oldid=178498",
             "note": "Episode 21 (Her Name is Emily) adapts Vol.2 Ch.37-41 (Extra Floor, Prologue: Emile, Connection); episode 39 ends at Ch.110. Broadcast cours split differently: Wikipedia's first cour 'Return of the Prince' is episodes 14-26 and 'Workshop Battle' 27-39; this segment follows the webtoon acts instead."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_Tower_of_God_episodes",
+          "https://en.wikipedia.org/w/index.php?title=Tower_of_God_season_2&oldid=1373945362"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -2259,7 +2270,6 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   }
 ]

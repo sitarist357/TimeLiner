@@ -1,0 +1,55 @@
+{
+ "_meta": {
+  "universe": "castlevania",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (action=query&prop=revisions), revisions below; release dates from each game's infobox 'released' field (earliest date used); in-universe years from Wikipedia's Template:Castlevania chronology, which cites Konami's 2007 Japanese timeline page and the 2006 poster 'Castlevania The Timeline', cross-checked against the game articles where they state a year.",
+  "continuity_split": "Three continuities. (1) castlevania-original: the Konami game chronology (1094-2036), story order by the template years. (2) castlevania-lords-of-shadow: MercurySteam reboot trilogy (Wikipedia: 'a reboot of the franchise'; the chronology template lists it as its own series). (3) castlevania-netflix: Netflix's Castlevania and its sequel Nocturne; Wikipedia calls them series 'based on' the games, adapting Dracula's Curse and Rondo of Blood respectively, so they are linked with adapts links and never share ordering with the games.",
+  "not_included": [
+   "Castlevania Judgment (2008, Wii fighting game; spin-off, no chronology year)",
+   "Castlevania: Harmony of Despair (2010, online multiplayer spin-off)",
+   "Castlevania: Grimoire of Souls, Order of Shadows, Kid Dracula games, Castlevania: The Arcade, pachislot titles, Konami Wai Wai World crossovers (spin-offs without chronology years)",
+   "Haunted Castle Revisited (2024): part of Castlevania Dominus Collection, no separate release date in the cited article",
+   "Castlevania Anniversary Collection / Dominus Collection / Requiem (compilations; the template comment excludes re-releases)",
+   "Castlevania comics and novels (IDW Castlevania: The Belmont Legacy, Worlds of Power novel): none has its own Wikipedia article in the revisions read, so not added",
+   "Cancelled projects: DIC Castlevania cartoon (late 1980s) and the Rogue Pictures live-action film (cancelled 2009)",
+   "Super Smash Bros. Ultimate and other third-party appearances"
+  ],
+  "in_universe": "Original continuity: years come from Konami's chronology as reproduced on Wikipedia's chronology template (1094 Lament of Innocence ... 2036 Dawn of Sorrow); Legends (1450), Circle of the Moon (1830), Legacy of Darkness (1844) and Castlevania 64 (1852) are retconned out and marked disputed. Lords of Shadow: 1047, 1073-1103, 1547-2057. Netflix: Castlevania S1 1476 (derived from 1475 + one year), later seasons undated; Nocturne 1792 (stated).",
+  "data_notes": "Castlevania (hand-written 2026-12-03, research-castlevania.json). Three continuities: the original Konami game chronology, the Lords of Shadow reboot, and the Netflix series (Castlevania 2017-21 and Nocturne 2023-). In-universe years for the games come from Wikipedia's Template:Castlevania chronology (rev 1383841092), which cites Konami's 2007 Japanese timeline page and the 2006 poster; those are entered as stated. Four games the template marks as retconned (Legends 1450, Circle of the Moon 1830, Legacy of Darkness 1844, Castlevania 64 1852) are kept as adjacent titles with disputed years. Games with no year (Vampire Killer, Haunted Castle, Castlevania Chronicles, Dracula X, The Dracula X Chronicles, The Adventure ReBirth) are placed right after the game they remake or re-imagine, with relative precision and a note saying so. Netflix Castlevania season 1 is dated 1476 as inferred (Lisa burned 1475, war begins one year later per the article's plot); seasons 2-4 are undated. Release dates are the earliest infobox date (usually the Japanese release); Castlevania Belmont's Curse (2026-10-15) is already released as of the revision read.",
+  "questions": [
+   {"q": "Should the four retconned games (Legends, Circle of the Moon, Legacy of Darkness, Castlevania 64) stay in the original continuity as adjacent/disputed entries, or move to their own 'retconned' continuity?", "default": "Kept in castlevania-original with canon tier adjacent and confidence disputed, years from the pre-retcon Konami chronology."},
+   {"q": "Haunted Castle, Vampire Killer, Chronicles, Dracula X and the remakes have no chronology year; is placing them right after the game they remake acceptable?", "default": "Yes: relative precision, no year, placement noted."},
+   {"q": "Should Castlevania Judgment, Harmony of Despair and the mobile/arcade spin-offs be added as non-placeable entries?", "default": "No: main-series games only, spin-offs listed in not_included."},
+   {"q": "Netflix Castlevania seasons 2-4 carry no year; derive 1476+ from the article or leave undated?", "default": "Left undated (relative 'After season N'); only season 1 is inferred as 1476."}
+  ],
+  "cross_universe_links": [
+   "Castlevania series cameos in Super Smash Bros. Ultimate (Simon and Richter Belmont, Nintendo universe) - not added",
+   "Konami crossovers (Contra: Hard Corps, Konami Wai Wai World, Super Bomberman R) - no title in the dataset yet, not added",
+   "Captain N: The Game Master (1989 cartoon) features Simon Belmont - not in the dataset, not added"
+  ]
+ },
+ "revisions": {
+  "Castlevania": 1388657878, "Template:Castlevania chronology": 1383841092, "Castlevania (TV series)": 1387197651, "Castlevania: Nocturne": 1387197658,
+  "Castlevania (1986 video game)": 1388906526, "Vampire Killer": 1385279583, "Castlevania II: Simon's Quest": 1387509629, "Haunted Castle (video game)": 1387773769,
+  "Castlevania: The Adventure": 1387541706, "Castlevania III: Dracula's Curse": 1388907593, "Castlevania II: Belmont's Revenge": 1388907439, "Super Castlevania IV": 1388907352,
+  "Castlevania Chronicles": 1380482275, "Castlevania: Rondo of Blood": 1384195657, "Castlevania: Bloodlines": 1388907876, "Castlevania: Dracula X": 1389101147,
+  "Castlevania: Symphony of the Night": 1389046774, "Castlevania Legends": 1387510789, "Castlevania (1999 video game)": 1387333555, "Castlevania: Legacy of Darkness": 1380725159,
+  "Castlevania: Circle of the Moon": 1389101104, "Castlevania: Harmony of Dissonance": 1389101272, "Castlevania: Aria of Sorrow": 1389101857, "Castlevania: Lament of Innocence": 1378070417,
+  "Castlevania: Dawn of Sorrow": 1373823617, "Castlevania: Curse of Darkness": 1386597754, "Castlevania: Portrait of Ruin": 1388645686, "Castlevania: The Dracula X Chronicles": 1386598058,
+  "Castlevania: Order of Ecclesia": 1386309912, "Castlevania: The Adventure ReBirth": 1386309926, "Castlevania: Lords of Shadow": 1386309889,
+  "Castlevania: Lords of Shadow – Mirror of Fate": 1386309903, "Castlevania: Lords of Shadow 2": 1389369550, "Castlevania: Belmont's Curse": 1389145060
+ },
+ "dates": [
+  {"title": "Chronology years", "page": "Template:Castlevania chronology", "quote": "1094 Lament of Innocence; 1450 Legends (retconned); 1476 Dracula's Curse; 1479 Curse of Darkness; 1499 Belmont's Curse; 1576 The Adventure; 1591 Belmont's Revenge; 1691 Castlevania (1986); 1698 Simon's Quest; 1748 Harmony of Dissonance; 1792 Rondo of Blood; 1797 Symphony of the Night; 1800s Order of Ecclesia; 1830 Circle of the Moon (retconned); 1844 Legacy of Darkness (retconned); 1852 Castlevania 1999 (retconned); 1917 Bloodlines; 1944 Portrait of Ruin; 2035 Aria of Sorrow; 2036 Dawn of Sorrow. Lords of Shadow: 1047; 1073-1103 Mirror of Fate; 1547-2057 Lords of Shadow 2. Sources: Konami 2007 Japanese timeline page and 'Castlevania The Timeline' (2006)."},
+  {"title": "Retcon", "page": "Castlevania", "quote": "In 2002, the games Legends, Circle of the Moon, Castlevania (1999) and Legacy of Darkness were retconned from the official chronology by Koji Igarashi ... In 2007, Konami still excluded them from the canon on the official Japanese website."},
+  {"title": "Netflix Castlevania S1", "release": "2017-07-07", "quote": "released1 = Start date 2017|07|07; plot: 'Twenty years later (1475) ... Lisa is burned at the stake ... One year later ... Dracula kills the archbishop'", "page": "Castlevania (TV series)"},
+  {"title": "Netflix Castlevania S2-S4", "release": "2018-10-26; 2020-03-05; 2021-05-13", "quote": "released2 = 2018-10-26, released3 = 2020-03-05, released4 = 2021-05-13; num_episodes = 32", "page": "Castlevania (TV series)"},
+  {"title": "Nocturne", "release": "S1 2023-09-28, S2 2025-01-16", "quote": "Set in 1792 during the French Revolution, primarily in the French commune of Machecoul; first_aired = 2023-09-28, last_aired = 2025-01-16, num_episodes = 16", "page": "Castlevania: Nocturne"},
+  {"title": "Belmont's Curse", "release": "2026-10-15", "quote": "released = 15 October 2026; 'takes place in 1499 within the series' original timeline'; 'the 26th main entry'", "page": "Castlevania: Belmont's Curse"},
+  {"title": "Lords of Shadow", "release": "2010-10-05", "quote": "'during \"the end of days\" in the year 1047'", "page": "Castlevania: Lords of Shadow"},
+  {"title": "Lament of Innocence", "release": "2003-10-21 (NA)", "quote": "'chronologically the first game in the Castlevania series. Set in 1094'", "page": "Castlevania: Lament of Innocence"},
+  {"title": "Harmony of Dissonance", "release": "2002-06-06 (JP)", "quote": "'set in the year 1748, fifty years after Simon Belmont vanquished Dracula'", "page": "Castlevania: Harmony of Dissonance"},
+  {"title": "Portrait of Ruin", "release": "2006-11-16 (JP)", "quote": "'set in 1944 Europe during World War II'", "page": "Castlevania: Portrait of Ruin"},
+  {"title": "Other games", "note": "Release dates are the earliest values in each infobox 'released' field, quoted in each unit's rel note."}
+ ]
+}

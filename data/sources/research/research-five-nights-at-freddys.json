@@ -1,0 +1,51 @@
+{
+ "_meta": {
+  "universe": "five-nights-at-freddys",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below. Game release dates from each game's infobox where the game has its own article, otherwise from the 'Video game titles' entries in Wikipedia's List of Five Nights at Freddy's media; film dates from film infoboxes; novel dates from the list article's novel table.",
+  "continuity_split": "Three continuities: fnaf-games (the eleven main-series games), fnaf-films (the two live-action films; the second is a sequel set a year and a half after the first) and fnaf-novels (the Silver Eyes trilogy). The cited Wikipedia articles do not say the films or novels share the games' story, so they are separate and linked with adapts links only.",
+  "not_included": [
+   "FNaF World (2016), Five Nights at Freddy's AR: Special Delivery (2019), Freddy in Space 2 / 3, Security Breach: Fury's Rage, Into the Pit (2024), Five Laps at Freddy's, Survival Crew (spin-offs; not main series)",
+   "Fazbear Fanverse and fan-developed publishing deals, troll games, crossover games and compilations (Core Collection etc.)",
+   "Fazbear Frights and Tales from the Pizzaplex short-story anthologies: they have no Wikipedia article in the revisions read, only list entries, so no series-level entry was added",
+   "Interactive novels, guides, art books, graphic novel adaptations and the two film novelizations",
+   "Security Breach DLC Ruin (2023-07-25), Help Wanted DLC Curse of Dreadbear (2019-10-23)",
+   "A third film: no announcement was found in the revisions read"
+  ],
+  "in_universe": "No in-universe years are stated in the cited articles for any title; all units are relative/undated. The second film is set 'a year and a half after the previous film'."
+  ,
+  "data_notes": "Five Nights at Freddy's (hand-written 2026-12-03, research-five-nights-at-freddys.json). Three continuities: the eleven main games (order by release, no story order is sourced), the two Blumhouse/Universal films (second film is a sequel set 18 months after the first), and the Silver Eyes novel trilogy. No in-universe years are given by the cited Wikipedia articles, so everything is relative/undated. FNaF 2 has two dates on Wikipedia (infobox November 10, 2014; list article November 11, 2014); the game's own infobox is used. The 2023 film is dated 2023-10-25 (UK release, two days before the US release); the 2025 film is dated 2025-12-05 (US opening; the 2025-12-02 TCL Chinese Theatre event is a premiere). Pizzeria Simulator, Ultimate Custom Night, Help Wanted 2, Secret of the Mimic and the novels have no own Wikipedia article in the revisions read, so their dates come from the list article.",
+  "questions": [
+   {"q": "Should spin-off games (FNaF World, Special Delivery, Into the Pit) be added as non-placeable entries?", "default": "No: main-series games only."},
+   {"q": "Should the Fazbear Frights and Tales from the Pizzaplex anthology series be added as series-level entries even though they have no own Wikipedia article?", "default": "No: the brief limits series-level entries to those with articles."},
+   {"q": "Are the novels better placed in the games continuity (lore-connected) than as their own continuity?", "default": "Own continuity (books and screen/game stay separate), linked later by adapts/references if wanted."},
+   {"q": "The 2025 film general release may have started earlier than the US date in some countries; only the US opening and the premiere are in the article.", "default": "2025-12-05 used; verify against another source if exact first release matters."}
+  ],
+  "cross_universe_links": [
+   "Freddy Fazbear and animatronic appearances in other crossover games (Fortnite Gaming Legend skins, announced for 2026-10-01 per the franchise article) - not added",
+   "Universal's Halloween Horror Nights attractions based on the films - not titles, not added"
+  ]
+ },
+ "revisions": {
+  "Five Nights at Freddy's": 1388837000, "List of Five Nights at Freddy's media": 1386751427, "Five Nights at Freddy's (video game)": 1388400053,
+  "Five Nights at Freddy's 2": 1388633674, "Five Nights at Freddy's 3": 1387602261, "Five Nights at Freddy's 4": 1381953197,
+  "Five Nights at Freddy's: Sister Location": 1388817552, "Five Nights at Freddy's: Help Wanted": 1386544976,
+  "Five Nights at Freddy's: Security Breach": 1388596224, "Five Nights at Freddy's (film)": 1388753547, "Five Nights at Freddy's 2 (film)": 1383741233
+ },
+ "dates": [
+  {"title": "FNaF 1", "release": "2014-08-08", "quote": "released = Windows August 8, 2014", "page": "Five Nights at Freddy's (video game)"},
+  {"title": "FNaF 2", "release": "2014-11-10", "quote": "released = Windows November 10, 2014 (list article says November 11, 2014)", "page": "Five Nights at Freddy's 2"},
+  {"title": "FNaF 3", "release": "2015-03-02", "quote": "released = Windows March 2, 2015", "page": "Five Nights at Freddy's 3"},
+  {"title": "FNaF 4", "release": "2015-07-23", "quote": "released = Windows July 23, 2015", "page": "Five Nights at Freddy's 4"},
+  {"title": "Sister Location", "release": "2016-10-07", "quote": "released = Windows October 7, 2016", "page": "Five Nights at Freddy's: Sister Location"},
+  {"title": "Pizzeria Simulator", "release": "2017-12-04", "quote": "Video game titles item: date = Video game release WW December 4, 2017", "page": "List of Five Nights at Freddy's media"},
+  {"title": "Ultimate Custom Night", "release": "2018-06-27", "quote": "date = Video game release WW June 27, 2018", "page": "List of Five Nights at Freddy's media"},
+  {"title": "Help Wanted", "release": "2019-05-28", "quote": "released = PlayStation 4, Windows May 28, 2019", "page": "Five Nights at Freddy's: Help Wanted"},
+  {"title": "Security Breach", "release": "2021-12-16", "quote": "released = PlayStation 4, PlayStation 5, Windows December 16, 2021", "page": "Five Nights at Freddy's: Security Breach"},
+  {"title": "Help Wanted 2", "release": "2023-12-14", "quote": "date = Video game release WW December 14, 2023", "page": "List of Five Nights at Freddy's media"},
+  {"title": "Secret of the Mimic", "release": "2025-06-13", "quote": "date = June 13, 2025; 'the eleventh main installment'", "page": "List of Five Nights at Freddy's media / Five Nights at Freddy's"},
+  {"title": "Film 2023", "release": "2023-10-25", "quote": "'It was released two days earlier on October 25, 2023, in the United Kingdom.'", "page": "Five Nights at Freddy's (film)"},
+  {"title": "Film 2025", "release": "2025-12-05", "quote": "'Set a year and a half after the previous film'; premiered at the TCL Chinese Theater December 2, 2025; opened in the US and Canada December 5, 2025", "page": "Five Nights at Freddy's 2 (film)"},
+  {"title": "Novels", "release": "2015-12-17; 2017-06-27; 2018-06-26", "quote": "novel table: Silver Eyes December 17, 2015 (original release), Twisted Ones June 27, 2017, Fourth Closet June 26, 2018", "page": "List of Five Nights at Freddy's media"}
+ ]
+}

@@ -124,6 +124,19 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
 const MOVIE_TYPES: TitleType[] = ['film', 'one-shot', 'special', 'animated-film', 're-edit'];
 const SERIES_TYPES: TitleType[] = ['series', 'animated-series', 'motion-comic', 'crossover-event'];
 
+/** Choosing a type filter (Books, Comics, Movies…) while the open continuity has nothing of that type would show an
+ *  empty timeline (e.g. James Bond opens on the Eon films, whose continuity has no novels). Returns the continuity of
+ *  that universe with the most matching entries (ties: the earlier one in the picker), or null to stay where we are:
+ *  when the filter is "all", the view spans all continuities or universes, or the current one already has matches. */
+export function continuityForQuick(rows: Row[], universe: string, current: string | null, q: Quick): string | null {
+  if (q === 'all' || universe === 'all' || !current || current === 'all') return null;
+  const hits = rows.filter((r) => r.universe.id === universe && quickMatches(r, q));
+  if (!hits.length || hits.some((r) => r.continuity.id === current)) return null;
+  const count = new Map<string, { n: number; order: number }>();
+  for (const r of hits) { const c = count.get(r.continuity.id) ?? { n: 0, order: r.continuity.order }; c.n++; count.set(r.continuity.id, c); }
+  return [...count.entries()].sort((a, b) => b[1].n - a[1].n || a[1].order - b[1].order)[0]![0];
+}
+
 export function quickMatches(r: Row, q: Quick): boolean {
   if (q === 'movies') return MOVIE_TYPES.includes(r.type);
   if (q === 'series') return SERIES_TYPES.includes(r.type);

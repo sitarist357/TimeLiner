@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "universe": "tron",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (action=query, prop=revisions), revisions below; infobox and release-table fields quoted.",
+  "continuity_split": "tron-main (films, Uprising, and the tie-ins in the franchise article's 'Tron story chronology': Betrayal, Evolution, Identity, Catalyst; Discs of Tron placed after the film as adjacent) and tron-2-0 (Tron 2.0). Wikipedia: Tron 2.0 'is set in an alternate continuity from later entries in the franchise; its events were retconned by the plot of Tron: Legacy'. Tron: Ares is in the same chronology list and described as set fifteen years after Legacy, so it is NOT split off (it uses a new Grid, the Dillinger Grid).",
+  "not_included": [
+   "Tron (1982 arcade game, a four-minigame collection; has its own article but is a film tie-in with no story)",
+   "Tron: Deadly Maze, Tron: Run/r and other minor games/mobile titles (no article fetched; Wikipedia 'Tron: Run/r' title did not resolve)",
+   "Tron: Legacy novels and comics other than Betrayal (Tron: The Ghost in the Machine, Tron: Original Movie Adaptation etc. have no articles checked)",
+   "Soundtrack albums (Tron, Tron: Legacy, Reconfigured, Uprising, Ares)",
+   "Theme park attractions",
+   "Tron: Legacy short-form tie-ins and Tron: Uprising comics"
+  ],
+  "in_universe": "Only Tron: Betrayal states a year (1983). Everything else is relative: Legacy is 27 years after Tron, Identity 13 years after Legacy, Ares 15 years after Legacy (Wikipedia), but no source gives the year of the first film's events, so no years are derived.",
+  "data_notes": "Tron (added 2026-12-03, hand-written from Wikipedia). Two continuities: tron-main follows the 'Tron story chronology' box of the franchise article (Tron, Betrayal, Evolution, Uprising, Legacy, Identity, Catalyst, Ares); tron-2-0 holds Tron 2.0, which Wikipedia says Legacy retconned (linked with an 'ignores' link from Legacy). Discs of Tron (1983 arcade) is not in the chronology and was placed right after the film as an 'adjacent' title (judgement call). Only Betrayal has a stated year (1983); all other units are relative. Release dates use the first general release: Legacy 2010-12-17 (Tokyo premiere 2010-11-30 not counted), Ares 2025-10-10 (LA premiere 2025-10-06 not counted). Betrayal is dated year-month (October 2010) and Discs of Tron year-month (September 1983) because the sources give no day.",
+  "questions": [
+   {"q": "Should Discs of Tron (1983 arcade) sit in tron-main as an adjacent title after the film, or in its own continuity?", "default": "tron-main, tier adjacent, placed after the 1982 film"},
+   {"q": "Should the 1982 Tron arcade game (own article, four minigames) be added?", "default": "Not added; no story content"},
+   {"q": "Are Tron: Run/r and other minor games wanted? The Wikipedia title Tron: Run/r did not resolve.", "default": "Not added"}
+  ],
+  "cross_universe_links": [
+   {"from": "tron-ares", "to": "(none)", "note": "No links to titles in other universes found."}
+  ]
+ },
+ "revisions": {
+  "Tron": 1388489478, "Tron (franchise)": 1383967209, "Tron: Legacy": 1388645236, "Tron: Ares": 1389293489, "Tron: Uprising": 1387258138,
+  "Discs of Tron": 1385482305, "Tron 2.0": 1379573662, "Tron: Evolution": 1388486033, "Tron: Identity": 1350367324, "Tron: Catalyst": 1382454695, "Tron: Betrayal": 1354567948
+ },
+ "dates": [
+  {"title": "Tron", "release": "1982-07-09", "quote": "released = {{Film date|1982|07|09}}", "page": "Tron"},
+  {"title": "Discs of Tron", "release": "1983-09", "quote": "release = Arcade {{vgrelease|NA|September 1983}} Xbox 360 {{vgrelease|NA|February 13, 2008}}", "page": "Discs of Tron"},
+  {"title": "Tron: Betrayal", "release": "2010-10", "quote": "published by Marvel Comics beginning in October 2010; The series is set in 1983, shortly after the events of the original film Tron", "page": "Tron: Betrayal"},
+  {"title": "Tron: Evolution", "release": "2010-11-25", "quote": "released = AU November 25, 2010 (PC, PS3) ... NA December 7, 2010; takes place before the events of the film", "page": "Tron: Evolution"},
+  {"title": "Tron: Uprising", "release": "2012-05-18 to 2013-01-28", "quote": "first_aired = 2012-5-18, last_aired = 2013-1-28, num_episodes = 19; takes place between the events of the films Tron (1982) and Tron: Legacy (2010)", "page": "Tron: Uprising"},
+  {"title": "Tron: Legacy", "release": "2010-12-17", "quote": "released = {{Film date|2010|11|30|Tokyo|2010|12|17|United States}}; Set 27 years after the events of the first film", "page": "Tron: Legacy / Tron (franchise)"},
+  {"title": "Tron: Identity", "release": "2023-04-11", "quote": "released = WW April 11, 2023; Set thirteen years after the film Tron: Legacy (2010)", "page": "Tron: Identity"},
+  {"title": "Tron: Catalyst", "release": "2025-06-17", "quote": "released = WW June 17, 2025; The game serves as the sequel to Tron: Identity", "page": "Tron: Catalyst"},
+  {"title": "Tron: Ares", "release": "2025-10-10", "quote": "released = {{Film date|2025|10|6|El Capitan Theatre|2025|10|10|United States}}; Set fifteen years after the events of the second film", "page": "Tron: Ares / Tron (franchise)"},
+  {"title": "Tron 2.0", "release": "2003-08-26", "quote": "released = Windows NA August 26, 2003; 'Tron 2.0 is set in an alternate continuity from later entries in the franchise; its events were retconned by the plot of Tron: Legacy'", "page": "Tron 2.0"}
+ ],
+ "chronology_quote": "Tron story chronology (Tron (franchise)): Tron (1982); Tron: Betrayal (2010); Tron: Evolution (2010); Tron: Uprising (2012-2013); Tron: Legacy (2010); Tron: Identity (2023); Tron: Catalyst (2025); Tron: Ares (2025)"
+}

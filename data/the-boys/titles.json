@@ -8,6 +8,7 @@
     "continuity": "the-boys-tv",
     "studio_brand": "titmouse",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "prime-video",
     "canon_tier": "core",
     "characters": [],
@@ -145,8 +146,7 @@
         "cameo_source": null
       }
     ],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "the-boys-tv",
@@ -157,6 +157,7 @@
     "continuity": "the-boys-tv",
     "studio_brand": "kripke-enterprises",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "prime-video",
     "canon_tier": "core",
     "characters": [],
@@ -681,8 +682,7 @@
         "cameo_source": null
       }
     ],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "gen-v",
@@ -693,6 +693,7 @@
     "continuity": "the-boys-tv",
     "studio_brand": "fazekas-penny-arcade",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "prime-video",
     "canon_tier": "core",
     "characters": [],
@@ -872,8 +873,7 @@
         "cameo_source": null
       }
     ],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "the-boys-comic",
@@ -884,6 +884,7 @@
     "continuity": "the-boys-comic",
     "studio_brand": "wildstorm",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-comic",
     "canon_tier": "core",
     "characters": [],
@@ -1254,8 +1255,7 @@
         "cameo_source": null
       }
     ],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "herogasm-comic",
@@ -1274,7 +1274,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Herogasm",
-      "wikidata": null,
+      "wikidata": "Q106819228",
       "tmdb": null,
       "imdb": null
     },
@@ -1322,8 +1322,18 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Garth Ennis",
+        "qid": "Q541374",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "highland-laddie-comic",
@@ -1342,7 +1352,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Highland Laddie (comic book)",
-      "wikidata": null,
+      "wikidata": "Q125867253",
       "tmdb": null,
       "imdb": null
     },
@@ -1390,8 +1400,18 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Garth Ennis",
+        "qid": "Q541374",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "butcher-baker-candlestickmaker-comic",
@@ -1410,7 +1430,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Butcher, Baker, Candlestickmaker",
-      "wikidata": null,
+      "wikidata": "Q125590683",
       "tmdb": null,
       "imdb": null
     },
@@ -1458,8 +1478,18 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Garth Ennis",
+        "qid": "Q541374",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dear-becky-comic",
@@ -1478,7 +1508,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Dear Becky",
-      "wikidata": null,
+      "wikidata": "Q126737033",
       "tmdb": null,
       "imdb": null
     },
@@ -1526,7 +1556,17 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Garth Ennis",
+        "qid": "Q541374",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

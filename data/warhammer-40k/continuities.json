@@ -1,0 +1,131 @@
+[
+  {
+    "id": "wh40k-games",
+    "universe": "warhammer-40k",
+    "name": "Warhammer 40,000 video games (and the Secret Level episode)",
+    "short_name": "Video games",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The main licensed Warhammer 40,000 video games, plus the Secret Level episode and the announced animated series that follow Space Marine 2. The games are separate stories set in one shared setting, so there is no sourced story order: units run in release order. Wikipedia says the Secret Level episode \"takes place after the events of Space Marine 2\".",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Warhammer_40,000&oldid=1389370054",
+      "https://en.wikipedia.org/w/index.php?title=Secret_Level&oldid=1387497147"
+    ],
+    "notes": "Calendar: none given by the sources for these works, so ordered-only. The setting has no single canon (each game and book tells its own story); grouping them by medium is a judgement call."
+  },
+  {
+    "id": "wh40k-black-library",
+    "universe": "warhammer-40k",
+    "name": "Black Library novel series",
+    "short_name": "Black Library",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Series-level entries for the Black Library novel series with their own Wikipedia articles. The Horus Heresy is placed first because Wikipedia states it is set in the 31st millennium, 10,000 years before the main setting; Gaunt's Ghosts and Eisenhorn are set in the main setting (no year given) and follow in release order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Horus_Heresy&oldid=1365721398",
+      "https://en.wikipedia.org/w/index.php?title=Gaunt's_Ghosts&oldid=1384954254",
+      "https://en.wikipedia.org/w/index.php?title=Eisenhorn&oldid=1380151346"
+    ],
+    "notes": "Calendar: ordered-only. The setting uses millennia (M31, M41); only the Horus Heresy is given a millennium by the cited article, and the Imperial calendar is not given as years."
+  },
+  {
+    "id": "wh40k-screen",
+    "universe": "warhammer-40k",
+    "name": "Warhammer 40,000 films and animated series",
+    "short_name": "Films and animation",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Ultramarines: A Warhammer 40,000 Movie (2010) and Games Workshop's Warhammer+ animated series (Hammer and Bolter, Angels of Death). They are separate stories; no story order is sourced, so units run in release order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Ultramarines:_A_Warhammer_40,000_Movie&oldid=1385194457",
+      "https://en.wikipedia.org/w/index.php?title=Hammer_and_Bolter&oldid=1389144621",
+      "https://en.wikipedia.org/w/index.php?title=Warhammer_40,000&oldid=1389370054"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "wh40k-amazon",
+    "universe": "warhammer-40k",
+    "name": "Amazon MGM live-action series (announced)",
+    "short_name": "Amazon live-action",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The announced Amazon MGM Studios live-action series with Henry Cavill. Wikipedia describes it as the start of a planned franchise; nothing is released, so it is kept apart from every existing continuity.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Warhammer_40,000&oldid=1389370054"
+    ],
+    "notes": ""
+  }
+]

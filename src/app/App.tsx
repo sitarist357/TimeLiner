@@ -6,7 +6,8 @@ import { usePrefs } from '@/state/prefs';
 import { hasMaps, loadDataset, universes as allUniverses } from '@/state/data';
 import { buildRows, type Dataset } from '@/domain/model';
 import { applyFilters, CONTINUITY_VIEWS, VIEWS, type ViewId, type SortId } from '@/domain/filters';
-import { nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
+import { isUpcoming, nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
+import { UpcomingSection } from '@/views/UpcomingView';
 import { HeaderBar } from './Header';
 import { HeaderSelect } from './HeaderSelect';
 import { Toolbar } from './Toolbar';
@@ -119,11 +120,14 @@ export function App() {
     // scope only (universe/continuity), for filter option counts
     return rows.filter((r) => (state.u === 'all' || r.universe.id === state.u) && (!continuityScoped || !state.c || state.c === 'all' || r.continuity.id === state.c));
   }, [rows, state.u, state.c, state.view, crossScope]);
-  const filtered = useMemo(() => applyFilters(scoped, state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
+  const allFiltered = useMemo(() => applyFilters(scoped, state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
+  // Upcoming entries are never on a timeline or chart: they are listed as separate cards below every view.
+  const filtered = useMemo(() => allFiltered.filter((r) => !isUpcoming(r)), [allFiltered]);
+  const upcoming = useMemo(() => allFiltered.filter((r) => isUpcoming(r)), [allFiltered]);
   // Connections inside one continuity also show the titles it links to elsewhere in the universe.
   const connRows = useMemo(() => {
     if (state.view !== 'connections' || crossScope || !state.c || state.c === 'all' || !ds) return filtered;
-    const universeRows = applyFilters(rows.filter((r) => r.universe.id === state.u), state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set });
+    const universeRows = applyFilters(rows.filter((r) => r.universe.id === state.u && !isUpcoming(r)), state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set });
     return withLinkedTitles(filtered, universeRows, ds);
   }, [state, crossScope, filtered, rows, ds, watched.set]);
   const tagScoped = useMemo(() => applyFilters(scoped, { ...state, tags: [] }, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
@@ -177,7 +181,7 @@ export function App() {
           </header>
           <div className="mx-auto max-w-7xl px-4 2xl:max-w-[110rem]">
             {/* The Atlas shows maps, not the title list: no progress cards or filters, the map gets the full width. */}
-            {!atlas && <Toolbar sortOptions={sortOptions} prog={prog} next={next} counts={{ shown: filtered.length, total: scoped.length, released: filtered.filter((r) => r.unit.status === 'released').length }} filterPanel={<FilterPanel scoped={scoped} sortOptions={sortOptions} />} />}
+            {!atlas && <Toolbar sortOptions={sortOptions} prog={prog} next={next} counts={{ shown: allFiltered.length, total: scoped.length, released: allFiltered.filter((r) => r.unit.status === 'released').length }} filterPanel={<FilterPanel scoped={scoped} sortOptions={sortOptions} />} />}
             <div className={atlas ? 'grid gap-6 pt-4' : 'grid gap-6 lg:grid-cols-[19rem_1fr]'}>
               <aside className={atlas ? 'hidden' : 'hidden lg:block'} aria-label="Filters sidebar">
                 <div className="sticky overflow-y-auto border border-sidebar-border bg-sidebar p-4 text-sidebar-foreground" style={{ top: 'calc(var(--header-h, 0px) + 1rem)', maxHeight: 'calc(100dvh - var(--header-h, 0px) - 2rem)' }}>
@@ -188,10 +192,10 @@ export function App() {
                 <h1 className="sr-only">{VIEW_LABELS[state.view]}{!UNIVERSE_WIDE.includes(state.view) && (continuity || allConts) ? ` — ${continuity?.name ?? 'All continuities'}` : ''}</h1>
                 <UniverseChips />
                 {!atlas && <ActiveFilters />}
-                <p className="sr-only" aria-live="polite" data-testid="result-count">{filtered.length} of {scoped.length} entries</p>
+                <p className="sr-only" aria-live="polite" data-testid="result-count">{allFiltered.length} of {scoped.length} entries</p>
                 {VIEWS.map((v) => (
                   <TabsContent key={v} value={v} tabIndex={-1}>
-                    {state.view === v && (
+                    {state.view === v && !(filtered.length === 0 && upcoming.length > 0 && !atlas) && (
                       <Suspense fallback={<p className="p-6 text-sm text-muted-foreground" role="status">Loading view…</p>}>
                         {v === 'spine' && (crossScope || ctx.multiUniverse ? <AppearancesView rows={filtered} /> : allConts ? <AllContinuities rows={filtered} /> : <SpineView rows={filtered} />)}
                         {v === 'release' && <ReleaseView rows={filtered} />}
@@ -211,6 +215,7 @@ export function App() {
                     )}
                   </TabsContent>
                 ))}
+                {!atlas && <UpcomingSection rows={upcoming} />}
                 {!atlas && <Legend rows={filtered} />}
               </main>
             </div>

@@ -8,6 +8,7 @@
     "continuity": "rez-ln",
     "studio_brand": "tappei-nagatsuki",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "mf-bunko-j",
     "canon_tier": "core",
     "characters": [],
@@ -55,13 +56,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Re:Zero_%E2%88%92_Starting_Life_in_Another_World",
-          "https://rezero.fandom.com/wiki/World_Timeline?oldid=184478"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Arc 1: The Tumultuous First Day",
@@ -203,23 +197,30 @@
             "source_url": "https://rezero.fandom.com/wiki/Arc_10?oldid=184959",
             "note": "Range numbers are light novel volume numbers. The arc page lists Volumes 44-46 so far and says the web novel arc began January 29, 2026 and is still running, so the end is open."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_%E2%88%92_Starting_Life_in_Another_World",
+          "https://rezero.fandom.com/wiki/World_Timeline?oldid=184478"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "re-zero-anime",
-    "title": "Re:Zero − Starting Life in Another World (anime)",
+    "title": "Re:Zero − Starting Life in Another World",
     "sort_title": null,
     "type": "animated-series",
     "universe": "re-zero",
     "continuity": "rez-anime",
     "studio_brand": "white-fox",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv-tokyo",
     "canon_tier": "core",
     "characters": [],
@@ -270,15 +271,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
-          "https://rezero.fandom.com/wiki/Season_1?oldid=179295"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Arc 1: The Tumultuous First Day",
@@ -322,7 +314,16 @@
             "source_url": "https://rezero.fandom.com/wiki/Arc_3?oldid=178474",
             "note": "Episode 25 is Volume 9 Ch 4-5 (Re:Zero Wiki, Episode 25)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_1?oldid=179295"
+        ],
+        "notes": ""
       },
       {
         "id": "re-zero-anime-s2",
@@ -354,15 +355,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "2"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
-          "https://rezero.fandom.com/wiki/Season_2?oldid=176241"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Arc 3: Return to the Royal Capital",
@@ -392,7 +384,16 @@
             "source_url": "https://rezero.fandom.com/wiki/Arc_4?oldid=183792",
             "note": "Episode 27 is Volume 10 Ch 1-2 and episode 50 is Volume 15 Ch 8-Final Chapter (Re:Zero Wiki episode pages); Arc 4 = volumes 10-15. The Arc 4 page says \"twenty-five episodes\"; the episode pages give 24 plus the shared episode 26."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_2?oldid=176241"
+        ],
+        "notes": ""
       },
       {
         "id": "re-zero-anime-s3",
@@ -424,15 +425,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "3"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
-          "https://rezero.fandom.com/wiki/Season_3?oldid=176240"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Arc 5: The Stars That Engrave History",
@@ -448,7 +440,16 @@
             "source_url": "https://rezero.fandom.com/wiki/Arc_5?oldid=183863",
             "note": "Episode 51 is Volume 16 Ch 1-5 and episode 66 is Volume 20 (Ch 1, Ch 6-7) (Re:Zero Wiki episode pages); Arc 5 = volumes 16-20."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_3?oldid=176240"
+        ],
+        "notes": ""
       },
       {
         "id": "re-zero-anime-s4",
@@ -480,15 +481,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "4"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
-          "https://rezero.fandom.com/wiki/Season_4?oldid=184406"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Arc 5: The Stars That Engrave History",
@@ -518,7 +510,16 @@
             "source_url": "https://rezero.fandom.com/wiki/Arc_6?oldid=184409",
             "note": "Episode 68 is Volume 21 Ch 1-3; Arc 6 = volumes 21-25. Season 4 ends at episode 85 (Wikipedia list: 19 episodes)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Re:Zero_(TV_series)",
+          "https://rezero.fandom.com/wiki/Season_4?oldid=184406"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -529,8 +530,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "re-zero-memory-snow",
@@ -541,6 +541,7 @@
     "continuity": "rez-anime",
     "studio_brand": "white-fox",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -605,8 +606,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "re-zero-frozen-bond",
@@ -617,6 +617,7 @@
     "continuity": "rez-anime",
     "studio_brand": "white-fox",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -681,7 +682,6 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   }
 ]

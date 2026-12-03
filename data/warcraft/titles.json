@@ -8,6 +8,7 @@
     "continuity": "wc-games",
     "studio_brand": "blizzard-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "ms-dos",
     "canon_tier": "core",
     "characters": [],
@@ -69,9 +70,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "producer",
+        "name": "Bill Roper",
+        "qid": "Q862425",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "warcraft-ii",
@@ -82,6 +92,7 @@
     "continuity": "wc-games",
     "studio_brand": "blizzard-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "ms-dos",
     "canon_tier": "core",
     "characters": [],
@@ -192,8 +203,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "warcraft-iii",
@@ -204,6 +214,7 @@
     "continuity": "wc-games",
     "studio_brand": "blizzard-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -314,8 +325,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "world-of-warcraft",
@@ -326,6 +336,7 @@
     "continuity": "wc-games",
     "studio_brand": "blizzard-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -893,19 +904,47 @@
         "note": "Wikipedia: WoW \"takes place within the fictional planet Azeroth, approximately four years after the events of the previous game in the series, Warcraft III: The Frozen Throne\"."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Tracy W. Bush",
+        "qid": "Q4100650",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Glenn Stafford",
+        "qid": "Q117264952",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Jason Hayes",
+        "qid": "Q3162945",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "warcraft-film",
-    "title": "Warcraft (film)",
+    "title": "Warcraft",
     "sort_title": null,
     "type": "film",
     "universe": "warcraft",
     "continuity": "wc-film",
     "studio_brand": "legendary-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -969,8 +1008,260 @@
         "note": "Wikipedia: \"a 2016 American action fantasy film based on the video game series\"; it retells the Horde's invasion of Azeroth through the Dark Portal."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Duncan Jones",
+        "qid": "Q552731",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Duncan Jones",
+        "qid": "Q552731",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Charles Leavitt",
+        "qid": "Q5080142",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Thomas Tull",
+        "qid": "Q16213294",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Michael Morhaime",
+        "qid": "Q52994",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Edward Cheng",
+        "qid": "Q67206382",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Ramin Djawadi",
+        "qid": "Q57577",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Travis Fimmel",
+        "qid": "Q201198",
+        "character": "Anduin Lothar",
+        "character_qid": "Q819128",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Dominic Cooper",
+        "qid": "Q317761",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ben Foster",
+        "qid": "Q311804",
+        "character": "Medivh",
+        "character_qid": "Q819868",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ben Schnetzer",
+        "qid": "Q15725509",
+        "character": "Khadgar",
+        "character_qid": "Q18276537",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ruth Negga",
+        "qid": "Q3453629",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Callum Keith Rennie",
+        "qid": "Q551558",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Toby Kebbell",
+        "qid": "Q719359",
+        "character": "Antonidas / Durotan",
+        "character_qid": "Q819140",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Robert Kazinsky",
+        "qid": "Q3938329",
+        "character": "Orgrim Doomhammer",
+        "character_qid": "Q819935",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Clancy Brown",
+        "qid": "Q4488",
+        "character": "Blackhand",
+        "character_qid": "Q18419095",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Daniel Wu",
+        "qid": "Q277193",
+        "character": "Gul'dan",
+        "character_qid": "Q819519",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Terry Notary",
+        "qid": "Q7704857",
+        "character": "Grom Hellscream",
+        "character_qid": "Q819500",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Anna Galvin",
+        "qid": "Q2850505",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Paula Patton",
+        "qid": "Q233213",
+        "character": "Garona Halforcen",
+        "character_qid": "Q819449",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Dean Redman",
+        "qid": "Q5246427",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Burkely Duffield",
+        "qid": "Q1016388",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Daniel Cudmore",
+        "qid": "Q553181",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ryan Robbins",
+        "qid": "Q646724",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Andre Tricoteux",
+        "qid": "Q20687426",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Glenn Close",
+        "qid": "Q372311",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Callan Mulvey",
+        "qid": "Q932490",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Dylan Schombing",
+        "qid": "Q63107183",
+        "character": "Varian Wrynn",
+        "character_qid": "Q2440723",
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

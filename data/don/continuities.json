@@ -1,0 +1,67 @@
+[
+  {
+    "id": "don-1978",
+    "universe": "don",
+    "name": "Don (1978 film)",
+    "short_name": "Don (1978)",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original 1978 Hindi film by Chandra Barot, written by Salim-Javed, starring Amitabh Bachchan in a dual role. Wikipedia: \"The film spawned the Don franchise\"; the Telugu, Tamil and Malayalam remakes (Yugandhar, Billa, Shobhraj) are outside this dataset.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Don_(1978_film)&oldid=1389125909",
+      "https://en.wikipedia.org/w/index.php?title=Don_(franchise)&oldid=1382295530"
+    ],
+    "notes": "No in-universe date is given by the sources, so ordered-only (single film)."
+  },
+  {
+    "id": "don-remake-line",
+    "universe": "don",
+    "name": "Don (Farhan Akhtar remake line)",
+    "short_name": "Remake line (2006-)",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Farhan Akhtar's 2006 remake Don: The Chase Begins Again, its sequel Don 2: The King Is Back (2011, \"set five years after the events of the first film\") and the announced Don 3. Wikipedia: \"In 2006, the franchise was rebooted\"; the remake series has its own story and does not share ordering with the 1978 film.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Don_(franchise)&oldid=1382295530",
+      "https://en.wikipedia.org/w/index.php?title=Don_(2006_Hindi_film)&oldid=1388000350",
+      "https://en.wikipedia.org/w/index.php?title=Don_2&oldid=1387284944"
+    ],
+    "notes": "Order is by release, which also matches the stated story order (Don 2 is set five years after Don). Wikipedia describes Don 3 as both \"a second sequel\" (lead) and \"a reboot\" (Don 3 section); it is kept in this line as the third entry, see the research file questions."
+  }
+]

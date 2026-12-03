@@ -13860,5 +13860,469 @@
     "category": "Anime & tokusatsu",
     "description": "Kazuki Takahashi's manga and the anime series and films built on it, from Duel Monsters to Go Rush!!.",
     "last_verified": "2026-11-29"
+  },
+  {
+    "id": "voltron",
+    "name": "Voltron",
+    "short_name": "Voltron",
+    "order": 310,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#1F4E9C"
+    },
+    "default_continuity": "voltron-classic",
+    "grouping_schemes": [],
+    "data_dir": "voltron",
+    "description": "World Events Productions' Voltron franchise: the 1984 English re-edits of Beast King GoLion and Armored Fleet Dairugger XV, their sequels (The Third Dimension, Voltron Force), the 2016 Netflix reboot Legendary Defender, the announced live-action film and the comics. Each reboot and publisher run is its own continuity.",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "robotech",
+    "name": "Robotech",
+    "short_name": "Robotech",
+    "order": 311,
+    "enabled": true,
+    "accent": {
+      "primary": "#E8B923",
+      "secondary": "#1D3B63"
+    },
+    "default_continuity": "robotech-main",
+    "grouping_schemes": [],
+    "data_dir": "robotech",
+    "description": "Harmony Gold's Robotech: the 85-episode 1985 series built from Macross, Southern Cross and Mospeada, its films, games and comics. The Del Rey novels and the 2017 Titan reboot are separate continuities. Robotech adapts Macross material; those relations are links, never shared ordering.",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "macross",
+    "name": "Macross",
+    "short_name": "Macross",
+    "order": 312,
+    "enabled": true,
+    "accent": {
+      "primary": "#D6336C",
+      "secondary": "#1B3A6B"
+    },
+    "default_continuity": "macross-main",
+    "grouping_schemes": [],
+    "data_dir": "macross",
+    "description": "Studio Nue and Big West's Macross: The Super Dimension Fortress Macross (1982) and its sequels and prequel (Zero, Plus, 7, Frontier, Delta), kept in the studio's own chronology (years from 1999 to 2067). Retellings (the 1984 film, the Frontier and Delta films, the Plus movie edition) and the non-Nue Macross II are separate continuities.",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "gi-joe",
+    "name": "G.I. Joe",
+    "short_name": "G.I. Joe",
+    "order": 314,
+    "enabled": true,
+    "accent": {
+      "primary": "#4B5320",
+      "secondary": "#C8102E"
+    },
+    "default_continuity": "gij-animated-1983",
+    "grouping_schemes": [],
+    "data_dir": "gi-joe",
+    "description": "Hasbro's G.I. Joe: A Real American Hero era: the Sunbow, movie and DiC animated continuity, each later animated series and film series as its own continuity, and the Marvel, Devil's Due, IDW and Skybound comic lines.",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "masters-of-the-universe",
+    "name": "Masters of the Universe",
+    "short_name": "Masters of the Universe",
+    "order": 315,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E5FA8",
+      "secondary": "#D9A21B"
+    },
+    "default_continuity": "motu-original",
+    "grouping_schemes": [],
+    "data_dir": "masters-of-the-universe",
+    "description": "Mattel's He-Man and She-Ra franchise on screen: the Filmation series, film and specials (with the Revelation sequel on its own branch), the 1987 live-action film, and the 2002, 2018, 2021 and 2026 reboots. Each reboot is its own continuity.",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "thundercats",
+    "name": "ThunderCats",
+    "short_name": "ThunderCats",
+    "order": 316,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8362B",
+      "secondary": "#F0B323"
+    },
+    "default_continuity": "tc-1985",
+    "grouping_schemes": [],
+    "data_dir": "thundercats",
+    "description": "The cat-like heroes of Third Earth: the 1985 Rankin/Bass series, the 2011 and 2020 reboots, and the main comics (Star Comics and Marvel UK, WildStorm, Dynamite). Each reboot and each publisher run is its own continuity.",
+    "last_verified": "2026-12-02"
+  },
+  {
+    "id": "castlevania",
+    "name": "Castlevania",
+    "short_name": "Castlevania",
+    "order": 317,
+    "enabled": true,
+    "accent": {
+      "primary": "#7A1020",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "castlevania-original",
+    "grouping_schemes": [],
+    "data_dir": "castlevania",
+    "description": "Konami's Castlevania: the original game chronology (Konami's own timeline of the Belmont clan against Dracula, 1094 to 2036), the separate Lords of Shadow reboot trilogy, and Netflix's animated Castlevania (2017-21) and Nocturne (2023-). Each is its own continuity.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "five-nights-at-freddys",
+    "name": "Five Nights at Freddy's",
+    "short_name": "FNaF",
+    "order": 318,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3121D",
+      "secondary": "#3A2A6B"
+    },
+    "default_continuity": "fnaf-games",
+    "grouping_schemes": [],
+    "data_dir": "five-nights-at-freddys",
+    "description": "Scott Cawthon's horror franchise: the eleven main games (2014-2025), the Blumhouse and Universal films (2023, 2025) and the Silver Eyes novel trilogy. Games, films and novels are separate continuities.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "minecraft",
+    "name": "Minecraft",
+    "short_name": "Minecraft",
+    "order": 319,
+    "enabled": true,
+    "accent": {
+      "primary": "#5B8731",
+      "secondary": "#7A5230"
+    },
+    "default_continuity": "minecraft-games",
+    "grouping_schemes": [],
+    "data_dir": "minecraft",
+    "description": "Mojang's Minecraft and its spin-offs: the games set in the Overworld (Minecraft, Dungeons, Legends, Earth), Telltale's Story Mode, the live-action A Minecraft Movie and its sequel, the announced Netflix animated series and the official novels. Each story line is its own continuity.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "tekken",
+    "name": "Tekken",
+    "short_name": "Tekken",
+    "order": 320,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8102E",
+      "secondary": "#F2B705"
+    },
+    "default_continuity": "tekken-games",
+    "grouping_schemes": [],
+    "data_dir": "tekken",
+    "description": "Namco's King of Iron Fist fighting-game series (1994-) and its screen adaptations: the 1998 anime OVA, the 2009 live-action film and its 2014 prequel, the 2011 CGI film Blood Vengeance and Netflix's Tekken: Bloodline (2022). Games and each adaptation are separate continuities.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "warhammer-40k",
+    "name": "Warhammer 40,000",
+    "short_name": "Warhammer 40K",
+    "order": 321,
+    "enabled": true,
+    "accent": {
+      "primary": "#8E1B1B",
+      "secondary": "#C8A24A"
+    },
+    "default_continuity": "wh40k-games",
+    "grouping_schemes": [],
+    "data_dir": "warhammer-40k",
+    "description": "Games Workshop's grimdark science-fantasy setting: the main video games (Dawn of War, Space Marine, Darktide, Rogue Trader and more), the screen works (Ultramarines, Hammer and Bolter, the Secret Level episode, the announced Amazon series) and the large Black Library series (The Horus Heresy, Gaunt's Ghosts, Eisenhorn). The tabletop editions are not titles.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "dungeons-and-dragons",
+    "name": "Dungeons & Dragons",
+    "short_name": "D&D",
+    "order": 322,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3202A",
+      "secondary": "#2D4A7A"
+    },
+    "default_continuity": "dnd-forgotten-realms",
+    "grouping_schemes": [],
+    "data_dir": "dungeons-and-dragons",
+    "description": "The tabletop role-playing game's screen works (the 1983 cartoon, the 2000 film and its sequels, Honor Among Thieves), major video games (Baldur's Gate, Neverwinter Nights, Icewind Dale, Planescape: Torment and more) and the big novel series (The Legend of Drizzt, Dragonlance). Each campaign setting is its own continuity.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "the-crow",
+    "name": "The Crow",
+    "short_name": "The Crow",
+    "order": 323,
+    "enabled": true,
+    "accent": {
+      "primary": "#1B1B26",
+      "secondary": "#8C1C2B"
+    },
+    "default_continuity": "crow-comic-original",
+    "grouping_schemes": [],
+    "data_dir": "the-crow",
+    "description": "James O'Barr's The Crow: the original 1989 comic, the later comic runs (each publisher's run its own story), the 1994 film and its sequels, the 1998 TV series The Crow: Stairway to Heaven and the 2024 reboot.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "jack-reacher",
+    "name": "Jack Reacher",
+    "short_name": "Reacher",
+    "order": 324,
+    "enabled": true,
+    "accent": {
+      "primary": "#2F3E46",
+      "secondary": "#B5651D"
+    },
+    "default_continuity": "reacher-books",
+    "grouping_schemes": [],
+    "data_dir": "jack-reacher",
+    "description": "Lee Child's (later Lee and Andrew Child's) Jack Reacher thrillers in story order, the two Tom Cruise films, and Amazon's Reacher series with its Neagley spin-off. Books and screen adaptations are separate continuities joined by adapts links.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "his-dark-materials",
+    "name": "His Dark Materials",
+    "short_name": "His Dark Materials",
+    "order": 325,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F2A44",
+      "secondary": "#C8A24A"
+    },
+    "default_continuity": "hdm-books",
+    "grouping_schemes": [],
+    "data_dir": "his-dark-materials",
+    "description": "Philip Pullman's His Dark Materials trilogy, The Book of Dust and the companion novellas in story order, plus the 2007 film, the BBC/HBO series and the National Theatre play as separate adaptation continuities.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "paddington",
+    "name": "Paddington",
+    "short_name": "Paddington",
+    "order": 326,
+    "enabled": true,
+    "accent": {
+      "primary": "#B22222",
+      "secondary": "#1F3A5F"
+    },
+    "default_continuity": "paddington-books",
+    "grouping_schemes": [],
+    "data_dir": "paddington",
+    "description": "Michael Bond's Paddington Bear: the main story collections, the 1976, 1989, 1997 and 2019 TV series, the StudioCanal film series and the West End musical. Each TV series, the film series and the musical are separate continuities.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "bridgerton",
+    "name": "Bridgerton",
+    "short_name": "Bridgerton",
+    "order": 327,
+    "enabled": true,
+    "accent": {
+      "primary": "#C8A24A",
+      "secondary": "#5B7F8C"
+    },
+    "default_continuity": "bridgerton-netflix",
+    "grouping_schemes": [],
+    "data_dir": "bridgerton",
+    "description": "Julia Quinn's eight Bridgerton Regency romance novels and Shondaland's Netflix series with its Queen Charlotte prequel. The books and the Netflix series are separate continuities joined by adapts links.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "tron",
+    "name": "Tron",
+    "short_name": "Tron",
+    "order": 328,
+    "enabled": true,
+    "accent": {
+      "primary": "#00D8FF",
+      "secondary": "#FF6A13"
+    },
+    "default_continuity": "tron-main",
+    "grouping_schemes": [],
+    "data_dir": "tron",
+    "description": "Disney's Tron franchise: the 1982 film, Tron: Legacy, Tron: Ares, the animated series Tron: Uprising and the games and comic that Wikipedia places in the story chronology. Tron 2.0 is kept as its own continuity because Tron: Legacy retconned it.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "riddick",
+    "name": "Riddick",
+    "short_name": "Riddick",
+    "order": 329,
+    "enabled": true,
+    "accent": {
+      "primary": "#C9A227",
+      "secondary": "#1B2A3A"
+    },
+    "default_continuity": "riddick-main",
+    "grouping_schemes": [],
+    "data_dir": "riddick",
+    "description": "The Chronicles of Riddick franchise: Pitch Black, the animated short Dark Fury, The Chronicles of Riddick, Riddick, the games Escape from Butcher Bay and Assault on Dark Athena, and the in-development Riddick: Furya.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "hotel-transylvania",
+    "name": "Hotel Transylvania",
+    "short_name": "Hotel Transylvania",
+    "order": 330,
+    "enabled": true,
+    "accent": {
+      "primary": "#6B3FA0",
+      "secondary": "#F28C28"
+    },
+    "default_continuity": "hotel-transylvania-films",
+    "grouping_schemes": [],
+    "data_dir": "hotel-transylvania",
+    "description": "Sony Pictures Animation's Hotel Transylvania: the four films (2012-2022), the shorts Puppy! and Monster Pets, the announced fifth film and Netflix series, and the Disney Channel prequel series Hotel Transylvania: The Series.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "spawn",
+    "name": "Spawn",
+    "short_name": "Spawn",
+    "order": 331,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B0000",
+      "secondary": "#2E8B57"
+    },
+    "default_continuity": "spawn-comics",
+    "grouping_schemes": [],
+    "data_dir": "spawn",
+    "description": "Todd McFarlane's Spawn: the Image Comics series (1992-) and its main spin-offs, the 1997 film, the HBO animated series, and the announced King Spawn reboot film. Comics, film and animated series are separate continuities.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "doraemon",
+    "name": "Doraemon",
+    "short_name": "Doraemon",
+    "order": 332,
+    "enabled": true,
+    "accent": {
+      "primary": "#0096E0",
+      "secondary": "#E60012"
+    },
+    "default_continuity": "doraemon-films",
+    "grouping_schemes": [],
+    "data_dir": "doraemon",
+    "description": "Fujiko F. Fujio's Doraemon: the Shogakukan manga (1969–1996), the three TV anime series (Nippon TV 1973, TV Asahi 1979–2005 and 2005–present) and the feature films released by Toho every year since 1980. Each anime series and the film series is its own continuity; no story order exists between them.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "gamera",
+    "name": "Gamera",
+    "short_name": "Gamera",
+    "order": 333,
+    "enabled": true,
+    "accent": {
+      "primary": "#2E7D32",
+      "secondary": "#F57C00"
+    },
+    "default_continuity": "gamera-showa",
+    "grouping_schemes": [],
+    "data_dir": "gamera",
+    "description": "Gamera, the giant flying turtle: Daiei's Shōwa-era film series (1965–1980), the 1990s Heisei trilogy, Gamera the Brave (2006) and the 2023 Netflix series Gamera Rebirth. Wikipedia describes each of the later eras as a reboot, so each is its own continuity. Godzilla is a different franchise and is not merged here.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "space-battleship-yamato",
+    "name": "Space Battleship Yamato",
+    "short_name": "Yamato",
+    "order": 334,
+    "enabled": true,
+    "accent": {
+      "primary": "#0B2A4A",
+      "secondary": "#D32F2F"
+    },
+    "default_continuity": "yamato-original",
+    "grouping_schemes": [],
+    "data_dir": "space-battleship-yamato",
+    "description": "Space Battleship Yamato (Star Blazers in the US): Yoshinobu Nishizaki and Leiji Matsumoto's 1974 anime series and its sequels, the unfinished Yamato 2520, the 2010 live-action film, and the 2012 Yamato 2199 remake series with its sequels 2202, 2205 and 3199. Wikipedia's timeline section lists the original line and the remake line separately, so each is its own continuity; story years are in the Gregorian count the series itself uses (2199 and so on).",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "lupin-iii",
+    "name": "Lupin III",
+    "short_name": "Lupin III",
+    "order": 335,
+    "enabled": true,
+    "accent": {
+      "primary": "#D9232D",
+      "secondary": "#F2C94C"
+    },
+    "default_continuity": "lupin-part1",
+    "grouping_schemes": [],
+    "data_dir": "lupin-iii",
+    "description": "Monkey Punch's Lupin III, the grandson of the gentleman thief Arsène Lupin: the Futabasha manga (1967), the seven TV anime series from Part I (1971) to Part 6 (2021), the annual TV specials, the animated films and OVAs, the Fujiko Mine and Lupin the IIIrd line and the live-action films. Wikipedia does not say how the series and films relate to one another, so each TV series, the Koike line, the standalone films and the live-action films are separate continuities (a judgement call, see the notes). The crossover with Detective Conan lives in the Detective Conan universe.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "don",
+    "name": "Don",
+    "short_name": "Don",
+    "order": 336,
+    "enabled": true,
+    "accent": {
+      "primary": "#B3202A",
+      "secondary": "#1B1B1F"
+    },
+    "default_continuity": "don-remake-line",
+    "grouping_schemes": [],
+    "data_dir": "don",
+    "description": "The Indian underworld-boss franchise: Chandra Barot's 1978 film Don (Amitabh Bachchan) and the remake line created by Farhan Akhtar (Don 2006, Don 2 2011 and the announced Don 3). The 1978 film and the remake line are separate continuities linked as a remake.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "the-family-man",
+    "name": "The Family Man",
+    "short_name": "The Family Man",
+    "order": 337,
+    "enabled": true,
+    "accent": {
+      "primary": "#1F6F5C",
+      "secondary": "#E3A21A"
+    },
+    "default_continuity": "family-man-main",
+    "grouping_schemes": [],
+    "data_dir": "the-family-man",
+    "description": "Raj & DK's Hindi Prime Video series The Family Man (a middle-class family man who is secretly a National Investigation Agency spy; three seasons) and Farzi, the counterfeit-money series that Wikipedia says shares continuity with it.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "poirot",
+    "name": "Hercule Poirot",
+    "short_name": "Poirot",
+    "order": 338,
+    "enabled": true,
+    "accent": {
+      "primary": "#8B6B2E",
+      "secondary": "#1C2B4A"
+    },
+    "default_continuity": "poirot-christie-books",
+    "grouping_schemes": [],
+    "data_dir": "poirot",
+    "description": "Agatha Christie's Belgian detective Hercule Poirot: the 33 novels and the Poirot short-story collections, Sophie Hannah's authorised continuation novels, and every screen line as its own continuity (ITV's Agatha Christie's Poirot with David Suchet, Kenneth Branagh's films, Peter Ustinov's films, Albert Finney's 1974 film, Austin Trevor's 1930s films and the 1965 Alphabet Murders). Screen adaptations link back to their source books.",
+    "last_verified": "2026-12-03"
+  },
+  {
+    "id": "goosebumps",
+    "name": "Goosebumps",
+    "short_name": "Goosebumps",
+    "order": 339,
+    "enabled": true,
+    "accent": {
+      "primary": "#7AC231",
+      "secondary": "#2A1B4D"
+    },
+    "default_continuity": "goosebumps-books",
+    "grouping_schemes": [],
+    "data_dir": "goosebumps",
+    "description": "R. L. Stine's children's horror brand: the Goosebumps book series and its spin-off lines, the 1995 TV anthology, the Jack Black films (2015, 2018) and the 2023 Disney+/Hulu series. The books and each screen line are separate continuities linked by adaptation.",
+    "last_verified": "2026-12-03"
   }
 ]

@@ -1,6 +1,6 @@
 import { useApp } from './context';
 import type { Row } from '@/domain/model';
-import type { Quick, SortId } from '@/domain/filters';
+import { continuityForQuick, type Quick, type SortId } from '@/domain/filters';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetDescription } from '@/components/ui/sheet';
@@ -68,7 +68,12 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
       </div>
       {/* controls */}
       <div className="flex flex-wrap items-center gap-2">
-        <ToggleGroup type="single" variant="outline" className="flex-wrap" value={state.quick} onValueChange={(v) => update({ quick: (v || 'all') as Quick })} aria-label="Quick type filter">
+        <ToggleGroup type="single" variant="outline" className="flex-wrap" value={state.quick} onValueChange={(v) => {
+            const quick = (v || 'all') as Quick;
+            // Open a continuity that has this type when the current one has none (e.g. Books on a films continuity).
+            const c = continuityForQuick(rows, state.u, state.c, quick);
+            update(c ? { quick, c, unit: null } : { quick });
+          }} aria-label="Quick type filter">
           {QUICK.filter((q) => !QUICK_MEDIUM[q.v] || hasMedium(QUICK_MEDIUM[q.v]!)).map((q) => (
             <ToggleGroupItem key={q.v} value={q.v}>
               {/* tooltip on an inner span: a TooltipTrigger on the item itself would overwrite its data-state="on" */}

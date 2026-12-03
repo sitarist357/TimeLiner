@@ -1,0 +1,127 @@
+[
+  {
+    "id": "hdm-books",
+    "universe": "his-dark-materials",
+    "name": "Pullman's novels (His Dark Materials and The Book of Dust)",
+    "short_name": "Books",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Philip Pullman's novels and novellas in the Northern Lights universe, in story order as the Wikipedia articles describe it: the prequel novella, La Belle Sauvage (twelve years before Northern Lights), the trilogy, then the post-trilogy works (Lyra's Oxford, Serpentine, The Secret Commonwealth, The Rose Field).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=His_Dark_Materials&oldid=1388028480",
+      "https://en.wikipedia.org/w/index.php?title=The_Book_of_Dust&oldid=1380153256"
+    ],
+    "notes": "No in-universe years are given, so the calendar is ordered-only; positions are relations (\"twelve years before\", \"ten years after\") quoted in the notes."
+  },
+  {
+    "id": "hdm-golden-compass-film",
+    "universe": "his-dark-materials",
+    "name": "The Golden Compass (2007 film)",
+    "short_name": "Golden Compass film",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "New Line Cinema's 2007 film adapting Northern Lights. The planned sequels were cancelled, so it stands alone.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Golden_Compass_(film)&oldid=1387237818"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "hdm-bbc-hbo",
+    "universe": "his-dark-materials",
+    "name": "His Dark Materials (BBC One / HBO series)",
+    "short_name": "BBC/HBO series",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2019 to 2022 BBC One and HBO adaptation of the trilogy by Bad Wolf and New Line Cinema: series 1 from Northern Lights, series 2 from The Subtle Knife, series 3 from The Amber Spyglass.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=His_Dark_Materials_(TV_series)&oldid=1388597041"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "hdm-national-theatre-play",
+    "universe": "his-dark-materials",
+    "name": "His Dark Materials (National Theatre play)",
+    "short_name": "Stage play",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Nicholas Wright's two-part stage adaptation of the trilogy at the Royal National Theatre, 2003 to 2004.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=His_Dark_Materials_(play)&oldid=1360035231"
+    ],
+    "notes": ""
+  }
+]

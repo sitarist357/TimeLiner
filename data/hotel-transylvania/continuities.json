@@ -1,0 +1,64 @@
+[
+  {
+    "id": "hotel-transylvania-films",
+    "universe": "hotel-transylvania",
+    "name": "Hotel Transylvania (films and shorts)",
+    "short_name": "Films",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The feature films and the shorts that follow the film cast (Puppy!, Monster Pets), plus the announced fifth film and the announced Netflix series Motel Transylvania. Order is release order, which is also the story order of the films; the shorts are placed by what they tease (Puppy! previews the third film).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Hotel_Transylvania&oldid=1386625833"
+    ],
+    "notes": "No in-universe years are stated, so all units are relative. Motel Transylvania is placed here because it follows Dracula and Mavis, but the source does not say how it connects to the films (judgement call)."
+  },
+  {
+    "id": "hotel-transylvania-series",
+    "universe": "hotel-transylvania",
+    "name": "Hotel Transylvania: The Series (prequel)",
+    "short_name": "The Series",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The TV series is \"based on and serves as a prequel to the film Hotel Transylvania (2012)\", set before the first film while Dracula is away at the Vampire Council. Kept as its own continuity (its own cast and production), linked to the first film.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Hotel_Transylvania:_The_Series&oldid=1387221317"
+    ],
+    "notes": ""
+  }
+]

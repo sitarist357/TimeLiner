@@ -1,0 +1,72 @@
+name: LLM review
+
+# On demand only: an LLM reads a few universes' story order and lists likely order/placement problems that the
+# deterministic checks cannot settle. Leads only, posted to the run summary, the artifacts and the open "Data quality
+# report" issue; nothing is edited.
+# Free by default (D-95): with no secrets set, an open model runs on the Actions runner itself through Ollama (no
+# account, no key; slower and weaker than a hosted model). If the LLM_API_URL, LLM_API_KEY and LLM_MODEL repository
+# secrets are set (any provider that serves the OpenAI chat-completions format, e.g. a free-tier key from Google AI
+# Studio, Groq or OpenRouter), that provider is used instead.
+on:
+  workflow_dispatch:
+    inputs:
+      universes:
+        description: 'Universe ids, comma-separated (a few at a time)'
+        required: true
+        default: 'james-bond'
+      local_model:
+        description: 'Ollama model used when no provider secrets are set'
+        required: false
+        default: 'qwen2.5:7b'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Choose the model
+        id: provider
+        env:
+          HAS_URL: ${{ secrets.LLM_API_URL != '' }}
+        run: |
+          if [ "$HAS_URL" = "true" ]; then echo "local=false" >> "$GITHUB_OUTPUT"; else echo "local=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Start a local model (no secrets set)
+        if: steps.provider.outputs.local == 'true'
+        env:
+          MODEL: ${{ inputs.local_model }}
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve > ollama.log 2>&1 &)
+          for i in $(seq 1 30); do curl -s localhost:11434/api/version && break; sleep 2; done
+          ollama pull "$MODEL"
+      - name: Review
+        env:
+          LLM_API_URL: ${{ steps.provider.outputs.local == 'true' && 'http://localhost:11434/v1' || secrets.LLM_API_URL }}
+          LLM_API_KEY: ${{ steps.provider.outputs.local == 'true' && 'ollama' || secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ steps.provider.outputs.local == 'true' && inputs.local_model || secrets.LLM_MODEL }}
+          LLM_CHUNK: ${{ steps.provider.outputs.local == 'true' && '25' || '60' }}
+          UNIVERSES: ${{ inputs.universes }}
+        run: |
+          node scripts/ci/llm-review.mjs "$UNIVERSES" --out llm-review.json
+          cat llm-review.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: llm-review-${{ github.run_id }}
+          path: llm-review.*
+          retention-days: 90
+      - name: Add the leads to the report issue
+        if: hashFiles('llm-review.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --state open --label data-audit --json number --jq '.[0].number')
+          if [ -n "$num" ]; then head -c 60000 llm-review.md > comment.md && gh issue comment "$num" --body-file comment.md; fi

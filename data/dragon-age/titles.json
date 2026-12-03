@@ -8,6 +8,7 @@
     "continuity": "da-main",
     "studio_brand": "bioware",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -69,9 +70,99 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Dan Tudge",
+        "qid": "Q96252569",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Lukas Kristjanson",
+        "qid": "Q96263435",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Dan Tudge",
+        "qid": "Q96252569",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Inon Zur",
+        "qid": "Q933777",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Steve Valentine",
+        "qid": "Q129160",
+        "character": "Alistair",
+        "character_qid": "Q4727253",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Claudia Black",
+        "qid": "Q229225",
+        "character": "Morrigan",
+        "character_qid": "Q30899673",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Corinne Kempa",
+        "qid": "Q107001391",
+        "character": "Leliana",
+        "character_qid": "Q56324424",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kate Mulgrew",
+        "qid": "Q230038",
+        "character": "Flemeth",
+        "character_qid": "Q102109813",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Simon Templeman",
+        "qid": "Q15489367",
+        "character": "Loghain Mac Tir",
+        "character_qid": "Q86762104",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Mika Simmons",
+        "qid": "Q37992292",
+        "character": "Anora Mac Tir",
+        "character_qid": "Q63049228",
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-awakening",
@@ -82,6 +173,7 @@
     "continuity": "da-main",
     "studio_brand": "bioware",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -149,9 +241,18 @@
         "note": "expansion, six months after Origins"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Inon Zur",
+        "qid": "Q933777",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-2",
@@ -162,6 +263,7 @@
     "continuity": "da-main",
     "studio_brand": "bioware",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -229,9 +331,54 @@
         "note": "runs alongside and after the Fifth Blight"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Lukas Kristjanson",
+        "qid": "Q96263435",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Inon Zur",
+        "qid": "Q933777",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Brian Bloom",
+        "qid": "Q743388",
+        "character": "Varric Tethras",
+        "character_qid": "Q85812805",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Nicholas Boulton",
+        "qid": "Q5583667",
+        "character": "Hawke",
+        "character_qid": "Q108857472",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Joanna Wyatt",
+        "qid": "Q3179664",
+        "character": "Hawke",
+        "character_qid": "Q108857472",
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-inquisition",
@@ -242,6 +389,7 @@
     "continuity": "da-main",
     "studio_brand": "bioware",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -309,9 +457,135 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Lukas Kristjanson",
+        "qid": "Q96263435",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Inon Zur",
+        "qid": "Q933777",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Gareth David-Lloyd",
+        "qid": "Q934461",
+        "character": "Solas",
+        "character_qid": "Q86753222",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Miranda Raison",
+        "qid": "Q195828",
+        "character": "Cassandra Pentaghast",
+        "character_qid": "Q19867550",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Freddie Prinze Jr.",
+        "qid": "Q309756",
+        "character": "The Iron Bull",
+        "character_qid": "Q89018977",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Brian Bloom",
+        "qid": "Q743388",
+        "character": "Varric Tethras",
+        "character_qid": "Q85812805",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Jennifer Hale",
+        "qid": "Q195041",
+        "character": "Krem",
+        "character_qid": "Q89019190",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ramon Tikaram",
+        "qid": "Q3929913",
+        "character": "Dorian Pavus",
+        "character_qid": "Q85757460",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Robyn Addison",
+        "qid": "Q7353570",
+        "character": "Sera",
+        "character_qid": "Q86755332",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Indira Varma",
+        "qid": "Q463585",
+        "character": "Vivienne",
+        "character_qid": "Q104532864",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Corinne Kempa",
+        "qid": "Q107001391",
+        "character": "Leliana",
+        "character_qid": "Q56324424",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "David Sterne",
+        "qid": "Q5240076",
+        "character": "Corypheus",
+        "character_qid": "Q30896188",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Greg Ellis",
+        "qid": "Q1332872",
+        "character": "Cullen",
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "James Norton",
+        "qid": "Q15990205",
+        "character": "Cole",
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-the-veilguard",
@@ -322,6 +596,7 @@
     "continuity": "da-main",
     "studio_brand": "bioware",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -389,9 +664,27 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Hans Zimmer",
+        "qid": "Q76364",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Lorne Balfe",
+        "qid": "Q608628",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-the-stolen-throne",
@@ -402,6 +695,7 @@
     "continuity": "da-main",
     "studio_brand": "david-gaider",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -463,9 +757,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "David Gaider",
+        "qid": "Q1174500",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-the-calling",
@@ -476,6 +779,7 @@
     "continuity": "da-main",
     "studio_brand": "david-gaider",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -543,9 +847,18 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "David Gaider",
+        "qid": "Q1174500",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-asunder",
@@ -556,6 +869,7 @@
     "continuity": "da-main",
     "studio_brand": "david-gaider",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -617,9 +931,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "David Gaider",
+        "qid": "Q1174500",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-the-masked-empire",
@@ -630,6 +953,7 @@
     "continuity": "da-main",
     "studio_brand": "trick-weekes",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -691,9 +1015,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Patrick Weekes",
+        "qid": "Q16210019",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-last-flight",
@@ -704,6 +1037,7 @@
     "continuity": "da-main",
     "studio_brand": "liane-merciel",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -765,9 +1099,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Liane Merciel",
+        "qid": "Q6539948",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "dragon-age-tevinter-nights",
@@ -778,6 +1121,7 @@
     "continuity": "da-main",
     "studio_brand": "various",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -845,8 +1189,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "dragon-age-absolution",
@@ -857,6 +1200,7 @@
     "continuity": "da-main",
     "studio_brand": "red-dog-culture-house",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "netflix",
     "canon_tier": "core",
     "characters": [],
@@ -925,7 +1269,6 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   }
 ]

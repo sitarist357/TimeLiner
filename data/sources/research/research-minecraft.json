@@ -1,0 +1,48 @@
+{
+ "_meta": {
+  "universe": "minecraft",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below. Release dates from infoboxes and the Minecraft (franchise) article; novel dates from the franchise article's official-novels list.",
+  "continuity_split": "Five continuities: minecraft-games (Minecraft plus the spin-offs Wikipedia places in the same Overworld: Dungeons, Dungeons II, Legends, Earth; ordered by release), minecraft-story-mode (Telltale's own story), minecraft-film (the two live-action films), minecraft-animated (the announced Netflix series, 'an original story with new characters') and minecraft-novels (Max Brooks's Island trilogy). The games share a setting but no sourced story order.",
+  "not_included": [
+   "Minecraft: The Story of Mojang (2012 documentary about the company, not a story in the Minecraft world)",
+   "Minecraft Blast (mobile match-three puzzle game, soft-launched November 2025, no release date)",
+   "Minecraft Dungeons Arcade (2021), Minecraft Pocket Edition and other ports, Minecraft Education",
+   "Minecraft Mini-Series web series (2017-2018) and LEGO Minecraft web shorts",
+   "Other novels (The Crash 2018, The Lost Journals 2019, The End 2019, Stonesword Saga books, Gameknight999), Minecraft: The Manga, Dark Horse and other graphic novels: no own Wikipedia article read, not main-numbered entries",
+   "Tabletop games, Lego Minecraft, Minecraft World theme park, Minecraft Live events"
+  ],
+  "in_universe": "No in-universe years or story order are stated in the cited sources; every unit is relative/undated."
+  ,
+  "data_notes": "Minecraft (hand-written 2026-12-03, research-minecraft.json). Five continuities: the Overworld games (ordered by release), Telltale's Story Mode (two seasons), the live-action Minecraft films (A Minecraft Movie 2025; A Minecraft Movie Squared, scheduled 2027-07-23, filming began May 2026), the announced Netflix animated series (no title or date, so it is the one title left without a release date) and Max Brooks's Island novels. Nothing carries an in-universe year. Minecraft itself is dated 2009-05-17 (first public alpha) rather than the 2011-11-18 full release, because the franchise article says it was publicly available from 17 May 2009; Minecraft Earth is dated by its 2019-10-17 early access. A Minecraft Movie is dated by its 2025-04-04 US/Sweden release; the 2025-03-30 London premiere is not used. Dungeons II (2026-09-29) is already released.",
+  "questions": [
+   {"q": "Minecraft's first release: use the 2009-05-17 public alpha or the 2011-11-18 full release?", "default": "2009-05-17 (first publicly available, per the infobox footnote); change to 2011-11-18 if only 'full' releases should count."},
+   {"q": "Should Dungeons, Legends and Earth be split from the Minecraft game into their own continuities since they share only a setting?", "default": "Kept together in minecraft-games (Wikipedia says Dungeons and Legends are set in the same Overworld), ordered by release, tier adjacent for the spin-offs."},
+   {"q": "Add Minecraft Blast and the other novels (The Crash, The Lost Journals, The End) later?", "default": "No: Blast is undated, the other novels have no articles in the revisions read."},
+   {"q": "The Island trilogy (The Mountain, The Village) has no own articles; kept because the Island article names them as direct sequels. OK?", "default": "Kept with dates from the franchise article."}
+  ],
+  "cross_universe_links": [
+   "Minecraft appears in Super Smash Bros. Ultimate (Steve, Alex, Zombie, Enderman as fighters) and other crossover DLC - not added",
+   "Minecraft is also adapted by the LEGO Minecraft line (Lego universe in the dataset) - not added as a link",
+   "A Minecraft Movie shares producers Legendary Pictures and Vertigo Entertainment with other titles in the dataset - not a story link"
+  ]
+ },
+ "revisions": {
+  "Minecraft": 1389051572, "Minecraft (franchise)": 1388933180, "Minecraft Dungeons": 1385918852, "Minecraft Dungeons II": 1388829789,
+  "Minecraft Earth": 1383902440, "Minecraft Legends": 1386851698, "Minecraft: Story Mode": 1388927698, "A Minecraft Movie": 1389230373,
+  "A Minecraft Movie Squared": 1387133246, "Minecraft: The Island": 1384490977
+ },
+ "dates": [
+  {"title": "Minecraft", "release": "2009-05-17 (public alpha); 2011-11-18 (full)", "quote": "'Minecraft was first publicly available on 17 May 2009, and, following many developmental phases over the next two years, was fully released on 18 November 2011.'", "page": "Minecraft"},
+  {"title": "Story Mode S1", "release": "2015-10-13 to 2016-09-13", "quote": "start1A = 2015-10-13, end1A = 2016-09-13, episodes1 = 8", "page": "Minecraft: Story Mode"},
+  {"title": "Story Mode S2", "release": "2017-07-11 to 2017-12-19", "quote": "start2 = 2017-07-11, end2 = 2017-12-19, episodes2 = 5", "page": "Minecraft: Story Mode"},
+  {"title": "Minecraft Earth", "release": "2019-10-17 (early access)", "quote": "released = 17 October 2019 (early access)", "page": "Minecraft Earth"},
+  {"title": "Minecraft Dungeons", "release": "2020-05-26", "quote": "released = May 26, 2020; 'set in the same fictional world as Minecraft, known as the Overworld'", "page": "Minecraft Dungeons"},
+  {"title": "Minecraft Legends", "release": "2023-04-18", "quote": "released = April 18, 2023; 'set in the Minecraft Overworld'", "page": "Minecraft Legends"},
+  {"title": "Minecraft Dungeons II", "release": "2026-09-29", "quote": "released = September 29, 2026; 'announced on March 21, 2026'", "page": "Minecraft Dungeons II / Minecraft (franchise)"},
+  {"title": "A Minecraft Movie", "release": "2025-04-04", "quote": "'premiered in London on March 30, 2025, and was released in the United States and Sweden on April 4'", "page": "A Minecraft Movie"},
+  {"title": "A Minecraft Movie Squared", "release": "2027-07-23 (scheduled)", "quote": "'scheduled to be released in the United States on July 23, 2027, by Warner Bros. Pictures'; 'Filming began in May in New Zealand'", "page": "A Minecraft Movie Squared"},
+  {"title": "Animated series", "release": "unknown", "quote": "'it was announced that an animated series based on the video game franchise was being produced by WildBrain as well as Mojang ... set to be released on Netflix on an unknown date.'", "page": "Minecraft (franchise)"},
+  {"title": "The Island trilogy", "release": "2017-07-18; 2021-03-02; 2023-10-17", "quote": "official novels list: The Island 18 July 2017; The Mountain 2 March 2021; The Village October 17, 2023", "page": "Minecraft (franchise)"}
+ ]
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "id": "robotech-main",
+    "universe": "robotech",
+    "name": "Robotech (Harmony Gold chronology)",
+    "short_name": "Main chronology",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The chronology \"according to Harmony Gold\" (Wikipedia, Robotech, Fictional chronology): The Macross Saga 1999-2014, The Sentinels 2022, The Movie 2027, The Masters 2029-2030, The New Generation 2031-2044, The Shadow Chronicles 2044-. The Sentinels and The Movie are marked there as secondary continuity (\"their events exist in the continuity of Robotech, but don't count when conflicts arise\").",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Robotech&oldid=1387497928",
+      "https://en.wikipedia.org/w/index.php?title=Robotech_(TV_series)&oldid=1387869461"
+    ],
+    "notes": "Years are the plain years of Harmony Gold's table; no calendar of our own."
+  },
+  {
+    "id": "robotech-novels",
+    "universe": "robotech",
+    "name": "Robotech novels (Del Rey, Jack McKinney)",
+    "short_name": "Del Rey novels",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Jack McKinney novels use a chronology that \"slightly contradicts the cartoon itself\" (Second Robotech War 17 years after the first, not 15) and are listed by Wikipedia among material relegated to secondary continuity, so they are kept apart from the TV chronology.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Robotech&oldid=1387497928",
+      "https://en.wikipedia.org/w/index.php?title=Robotech_(novels)&oldid=1387497986"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "robotech-titan",
+    "universe": "robotech",
+    "name": "Robotech (Titan Comics reboot, 2017-2020)",
+    "short_name": "Titan reboot",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: Titan's Robotech (2017) \"marks the very first time the Robotech story has been rebooted, offering significant changes to events and characters\"; Robotech: Remix continues that line.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Robotech_(comics)&oldid=1379967935"
+    ],
+    "notes": ""
+  }
+]

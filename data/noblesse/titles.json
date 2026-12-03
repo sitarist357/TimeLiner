@@ -8,6 +8,7 @@
     "continuity": "nob-webtoon",
     "studio_brand": "son-je-ho",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -66,8 +67,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "noblesse-awakening",
@@ -78,6 +78,7 @@
     "continuity": "nob-anime",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "crunchyroll",
     "canon_tier": "core",
     "characters": [],
@@ -142,18 +143,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "noblesse-anime",
-    "title": "Noblesse (anime)",
+    "title": "Noblesse",
     "sort_title": null,
     "type": "animated-series",
     "universe": "noblesse",
     "continuity": "nob-anime",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "crunchyroll",
     "canon_tier": "core",
     "characters": [],
@@ -222,9 +223,18 @@
         "note": "Adapts the manhwa from its second volume; the story is relocated to Japan (\"In the original manhwa, the story takes place in South Korea\")."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Son Je-ho",
+        "qid": "Q12602746",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "noblesse-beginning-of-destruction",
@@ -235,6 +245,7 @@
     "continuity": "nob-2015-animation",
     "studio_brand": "studio-animal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "dvd",
     "canon_tier": "core",
     "characters": [],
@@ -299,7 +310,6 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   }
 ]

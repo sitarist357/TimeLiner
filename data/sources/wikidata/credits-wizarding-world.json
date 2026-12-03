@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T19:11:32.630Z",
+ "fetched_at": "2026-12-03T14:42:26.054Z",
  "license": "CC0",
  "credits": [
   {
@@ -177,6 +177,48 @@
     "author": [
      {
       "qid": "Q34660",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ]
+   }
+  },
+  {
+   "enwiki": "Harry Potter and the Cursed Child",
+   "qid": "Q20711488",
+   "roles": {
+    "author": [
+     {
+      "qid": "Q6115483",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     },
+     {
+      "qid": "Q34660",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     },
+     {
+      "qid": "Q6260836",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "cast": [
+     {
+      "qid": "Q547670",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "composer": [
+     {
+      "qid": "Q230484",
       "character_qids": [],
       "character_text": null,
       "role_qids": []
@@ -5309,6 +5351,10 @@
  ],
  "labels": {
   "Q34660": "J. K. Rowling",
+  "Q6115483": "Jack Thorne",
+  "Q6260836": "John Tiffany",
+  "Q547670": "Jamie Parker",
+  "Q230484": "Imogen Heap",
   "Q38119": "Daniel Radcliffe",
   "Q3244512": "Harry Potter",
   "Q19190": "Rupert Grint",

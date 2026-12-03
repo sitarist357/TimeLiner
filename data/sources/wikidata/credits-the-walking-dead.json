@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T19:10:17.600Z",
+ "fetched_at": "2026-12-03T15:08:38.643Z",
  "license": "CC0",
  "credits": [
   {
@@ -1534,6 +1534,66 @@
    "enwiki": "The Walking Dead: Destinies",
    "qid": "Q123135686",
    "roles": {}
+  },
+  {
+   "enwiki": "List of The Walking Dead episodes",
+   "qid": "Q135828",
+   "roles": {}
+  },
+  {
+   "enwiki": "The Walking Dead: Cold Storage",
+   "qid": "Q3523259",
+   "roles": {
+    "cast": [
+     {
+      "qid": "Q117415",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "director": [
+     {
+      "qid": "Q2633389",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "composer": [
+     {
+      "qid": "Q41633332",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ]
+   }
+  },
+  {
+   "enwiki": "The Walking Dead: The Oath",
+   "qid": "Q15974523",
+   "roles": {}
+  },
+  {
+   "enwiki": "Fear the Walking Dead: Flight 462",
+   "qid": "Q26964678",
+   "roles": {
+    "author": [
+     {
+      "qid": "Q27103622",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     },
+     {
+      "qid": "Q27103636",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ]
+   }
   }
  ],
  "labels": {
@@ -1764,6 +1824,11 @@
   "Q29906328": "Breeda Wool",
   "Q16163337": "Andrew Bachelor",
   "Q7441507": "Sean Vanaman",
-  "Q6159952": "Jared Emerson-Johnson"
+  "Q6159952": "Jared Emerson-Johnson",
+  "Q117415": "Josh Stewart",
+  "Q2633389": "Gregory Nicotero",
+  "Q41633332": "Kevin Blumenfeld",
+  "Q27103622": "Lauren Signorino",
+  "Q27103636": "Michael Zunic"
  }
 }

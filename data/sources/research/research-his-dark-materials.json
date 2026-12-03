@@ -1,0 +1,123 @@
+{
+ "_meta": {
+  "universe": "his-dark-materials",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below",
+  "continuity_split": "Four continuities: hdm-books (all of Pullman's novels and novellas in the Northern Lights universe, story order from the articles' own relations); hdm-golden-compass-film (2007 New Line film; sequels cancelled); hdm-bbc-hbo (BBC One/HBO series, three series units); hdm-national-theatre-play (Nicholas Wright's 2003-04 National Theatre play, which has its own article). Each screen/stage adaptation links to the book it adapts with an adapts link.",
+  "not_included": [
+   "The Collectors (2014 audio-only Audible short story): only a section in the His Dark Materials article, no article of its own",
+   "BBC Radio 4 (2003) and RTE radio dramatisations: sections of the His Dark Materials article, no articles of their own",
+   "Other stage productions and revivals not covered by the cited play article",
+   "Games, graphic novels and the Book of Dust companion volumes (no articles fetched)"
+  ],
+  "in_universe": "No source gives in-universe years. Positions are relations quoted from Wikipedia: La Belle Sauvage 'set twelve years before' His Dark Materials (the Book of Dust article also says 'around 11 years', so disputed); Lyra's Oxford 'two years after the end of the trilogy'; The Secret Commonwealth 'ten years after the conclusion' of the trilogy; The Rose Field 'immediately follows' The Secret Commonwealth; Serpentine 'after the events of His Dark Materials and before ... The Secret Commonwealth'.",
+  "data_notes": "His Dark Materials (hand-written 2026-12-03 from Wikipedia revisions in the research file; ids prefixed hdm-). Books continuity is ordered-only (no years); order: Once Upon a Time in the North, La Belle Sauvage, the trilogy, Lyra's Oxford, Serpentine, The Secret Commonwealth, The Rose Field. Two placements are inferences: Once Upon a Time in the North before La Belle Sauvage (it is a prequel whose events precede The Subtle Knife by about 35 years, while La Belle Sauvage is 12 years before Northern Lights), and Serpentine after Lyra's Oxford (both set when Lyra is a teenager; no source orders them). Release dates are article infobox first dates (UK where listed first). The Rose Field (2025-10-23) is already published, so there is no announced-but-unreleased volume; its page count is not in the cited revision. The 2007 film uses the UK release (2007-12-05); the London premiere (2007-11-27) is not counted. Series 3 of the TV series premiered on HBO first (2022-12-05).",
+  "questions": [
+   {
+    "q": "Is Once Upon a Time in the North really before La Belle Sauvage?",
+    "default": "Yes, as an inferred placement (see data_notes)."
+   },
+   {
+    "q": "Order of Lyra's Oxford vs Serpentine?",
+    "default": "Lyra's Oxford first (2 years after the trilogy, stated), Serpentine second (inferred)."
+   },
+   {
+    "q": "Include the BBC Radio 4 dramatisation and The Collectors audio story?",
+    "default": "No: neither has its own Wikipedia article."
+   }
+  ],
+  "cross_universe_links": [
+   "New Line Cinema is behind the 2007 film and co-produced the BBC series; no other dataset universe is directly related."
+  ]
+ },
+ "revisions": {
+  "His Dark Materials": 1388028480,
+  "Northern Lights (Pullman novel)": 1384229577,
+  "The Subtle Knife": 1384227570,
+  "The Amber Spyglass": 1384228936,
+  "The Book of Dust": 1380153256,
+  "La Belle Sauvage": 1384437508,
+  "The Secret Commonwealth": 1384379566,
+  "The Rose Field": 1384506630,
+  "Lyra's Oxford": 1384228939,
+  "Once Upon a Time in the North": 1384295293,
+  "Serpentine (book)": 1384469760,
+  "The Golden Compass (film)": 1387237818,
+  "His Dark Materials (TV series)": 1388597041,
+  "His Dark Materials (play)": 1360035231
+ },
+ "dates": [
+  {
+   "title": "Northern Lights",
+   "release": "1995-07-09",
+   "quote": "infobox publication_date = 9 July 1995",
+   "page": "Northern Lights (Pullman novel)"
+  },
+  {
+   "title": "The Subtle Knife",
+   "release": "1997-07-22",
+   "quote": "infobox publication_date = 22 July 1997",
+   "page": "The Subtle Knife"
+  },
+  {
+   "title": "The Amber Spyglass",
+   "release": "2000-10-10",
+   "quote": "infobox publication_date = 10 October 2000",
+   "page": "The Amber Spyglass"
+  },
+  {
+   "title": "Lyra's Oxford",
+   "release": "2003-10-28",
+   "quote": "infobox publication_date = 28 October 2003; 'set when Lyra Belacqua is 15, two years after the end of the trilogy'",
+   "page": "Lyra's Oxford"
+  },
+  {
+   "title": "Once Upon a Time in the North",
+   "release": "2008-04-03",
+   "quote": "infobox publication_date: United Kingdom 2008-04-03; US 2008-04-22; Australia 2008-05-01",
+   "page": "Once Upon a Time in the North"
+  },
+  {
+   "title": "La Belle Sauvage",
+   "release": "2017-10-19",
+   "quote": "is set twelve years before Pullman's His Dark Materials; infobox 19 October 2017",
+   "page": "La Belle Sauvage"
+  },
+  {
+   "title": "The Secret Commonwealth",
+   "release": "2019-10-03",
+   "quote": "set twenty years or so after the events of La Belle Sauvage and ten years after the conclusion of the His Dark Materials trilogy",
+   "page": "The Secret Commonwealth"
+  },
+  {
+   "title": "Serpentine",
+   "release": "2020-10-15",
+   "quote": "set after the events of his His Dark Materials trilogy and before the events of The Secret Commonwealth; infobox UK 2020-10-15",
+   "page": "Serpentine (book)"
+  },
+  {
+   "title": "The Rose Field",
+   "release": "2025-10-23",
+   "quote": "The book was published on 23 October 2025 ... The story immediately follows the events of the previous novel",
+   "page": "The Rose Field"
+  },
+  {
+   "title": "The Golden Compass (film)",
+   "release": "2007-12-05",
+   "quote": "released in the United Kingdom by Entertainment Film on 5 December and in the United States by New Line Cinema on 7 December; infobox Film date 2007-11-27 London premiere",
+   "page": "The Golden Compass (film)"
+  },
+  {
+   "title": "His Dark Materials TV series",
+   "release": "S1 2019-11-03 to 2019-12-22; S2 2020-11-08 to 2020-12-20; S3 2022-12-05 to 2022-12-26",
+   "quote": "Series overview: start1 2019-11-03 end1 2019-12-22 episodes1 8; start2 2020-11-08 end2 2020-12-20 episodes2 7; start3 2022-12-05 end3 2022-12-26 episodes3 8; 'The third series premiered first on HBO on 5 December 2022 ... released in full on BBC iPlayer on 18 December 2022'",
+   "page": "His Dark Materials (TV series)"
+  },
+  {
+   "title": "His Dark Materials (play)",
+   "release": "2003-12-20 to 2004-03-27",
+   "quote": "The original production ... ran from 20 December 2003 until 27 March 2004",
+   "page": "His Dark Materials (play)"
+  }
+ ]
+}

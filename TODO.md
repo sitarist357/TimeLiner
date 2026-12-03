@@ -159,7 +159,7 @@
 - [x] Details panel: full-window mode and keyboard shortcuts with a shortcuts dialog (R-82)
 - [x] Feedback dialog + GitHub issue forms (R-83)
 - [ ] Feedback: set FORM_ID once the Formspree form exists (needs the owner's account)
-- [ ] Cast & crew (npm run credits) for the wave 10/11 universes
+- [x] Cast & crew (npm run credits) for the wave 10/11 universes (full run 2026-12-03)
 - [ ] Volumes + events for more manga; arcs where fan wikis add ranges
 - [x] R-85 Marvel and DC comics: 216 events and 93 flagship series (642 units), imprints as labels
 - [x] R-86 comics: own Comics category; story-order timelines headed by era with the sliding timescale explained; Marvel Chronology Project years for 13 events
@@ -167,7 +167,7 @@
 - [x] R-90 batch A comics: Hellboy, The Boys, Invincible, TWD, TMNT
 - [x] R-90 batch B comics: Transformers, Godzilla, Star Trek, Doctor Who, Alien/Predator
 - [x] R-92 screen gaps: 96 titles (non-MCU Marvel, Scooby-Doo films, Doctor Who specials, Young Indy re-edit, Kamen Rider films, TWD web series)
-- [ ] Cast & crew for the R-92 titles (npm run credits); rerun the audit after the next universes
+- [x] Cast & crew for the R-92 titles (full run 2026-12-03); rerun the audit after the next universes
 - [ ] (done above) Screen gaps from the Wikidata audit (`tsx scripts/fetch/missing-titles.ts`, results in data/sources/research/missing-titles-2026-12-02.json): non-MCU Marvel films (Blade, Fox Fantastic Four, Ghost Rider, Daredevil/Elektra, Punisher, Hulk 2003, 1970s Spider-Man and Hulk TV), Scooby-Doo direct-to-video films (~45), Doctor Who 50th-anniversary specials, Young Indiana Jones TV films, Showa Kamen Rider films, TWD webisodes. The audit only finds what Wikidata groups under a franchise the site already covers.
 - [x] R-91 comics accuracy: continuity moves, DC pre-Crisis Earths, sourced story-order relations, 57 missing series
 - [ ] Comics story order from a reading-order source (Marvel Chronology Project character lists or CMRO; DC Database), so flashback and period stories sit where they happen
@@ -177,3 +177,26 @@
 - [x] R-89 DC comics gaps: 93 series incl. Justice League, Injustice, DCeased, WildStorm, Vertigo, Kingdom Come
 - [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
 - [ ] Studios still not stated: about 50 titles (no Wikipedia article, no infobox value, or distributor only)
+
+## Data audits (R-93, R-94; 2026-12-02)
+- [x] R-93 type filter opens a continuity that has that type; dropdowns wrap; `npm run lint:order`
+- [x] R-94 audit layers: lint on every push (--strict, data/lint-accepted.json), weekly source drift, monthly reference lists + Wikidata (issue, artifacts, audit-reports branch), optional LLM review
+- [ ] Reference coverage: 4 of 305 universes have a reference list. Add entries to data/references.json (`npm run check:refs -- --suggest 40` lists candidate pages; `-- --inspect "<page>"` shows a page's tables), starting with the universes outside reviewers flagged
+- [ ] Work through the remaining reference findings (`npm run check:refs`): Marvel 2099 one-shots, annuals and specials; Secret Wars 2099 and Timestorm 2009/2099 placement; event dates (Annihilation, Dark Reign, Avengers vs. X-Men, Batman: War Games: list vs infobox conventions differ); Fleming order vs Griswold (Diamonds Are Forever, On Her Majesty's Secret Service); Star Wars canon comics done 2026-12-03 (4 added, the rest minor or already present)
+- [x] D-96 major entries: 102 added (Marvel 52, DC 16, Bond 34), 233 minor ones in data/reference-ignore.json
+- [x] D-97 / R-96 films dated by first release anywhere (77 changed); D-99 open on festivals
+- [x] D-95 / R-97 LLM review free by default (Ollama on the runner); not yet run on GitHub
+- [x] D-90 screen tie-in comics (MCU 29, Arrowverse 7, Smallville 7; DCAU comics moved into the DCAU continuity)
+- [x] D-89 checked: no source states the Ultimate Universe's year; left undated with the quotes in a note
+- [x] D-98 new universes: Voltron, Robotech, Macross, Masters of the Universe, ThunderCats, G.I. Joe; Power Rangers gaps added to Super Sentai (10 titles, studios corrected)
+- [x] R-99 Upcoming cards: announced/in-production entries kept off timelines, shown with known / not known yet
+- [x] R-103: 23 more universes (games, tabletop, books, films, Japanese, Indian/British) and 4 Star Wars canon comic series
+- [x] Browser tests run on GitHub Actions (`npm run e2e:gh`, R-102)
+- [x] Cast and crew fetched for the 29 new universes and the universes that gained titles; shared-article rule now keeps credits on the owning series
+- [x] Full `npm run credits` run across all universes (2026-12-03), so the shared-article rule applies everywhere
+- [x] D-101: the 16 accidentally-written universes rebuilt with Wikidata (ids, runtimes); His Dark Materials enabled
+- [x] Wikipedia disambiguators like "(1997)" or "(2016 film)" stripped from 166 titles (the app adds [year]); same-year and same-continuity pairs kept (DATA_NOTES)
+- [x] Cross-universe links from the 2026-12-03 research: Lupin III/Conan, Spawn/Batman, MK11/Spawn, Doctor Who/Bridgerton, Street Fighter X Tekken (game added); the rest have no title on the other side (DATA_NOTES)
+- [ ] Frieren: Betsutan was due 2026-12-02: confirm it started, then mark it released (verify warns status-stale)
+- [ ] Power Rangers: RPM as an alternate reality, and the Turbo movie's continuity (defaults kept, see DATA_NOTES)
+- [ ] LEGO Movie shorts: find month dates so their place within 2014 and 2017 is sourced (accepted in data/lint-accepted.json until then)

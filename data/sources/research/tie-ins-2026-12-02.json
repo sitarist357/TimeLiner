@@ -1,0 +1,1600 @@
+{
+  "_meta": {
+    "created": "2026-12-02",
+    "purpose": "Official screen tie-in comics added to their screen continuity (D-90). Raw research for scripts/migrations/2026-12-02-screen-tie-in-comics.ts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics",
+      "https://en.wikipedia.org/wiki/Arrowverse",
+      "https://en.wikipedia.org/wiki/Arrow_(TV_series)",
+      "https://en.wikipedia.org/wiki/The_Flash_(2014_TV_series)",
+      "https://en.wikipedia.org/wiki/Supergirl_(TV_series)",
+      "https://en.wikipedia.org/wiki/Smallville",
+      "https://dc.fandom.com/wiki/Smallville_Season_11_Vol_1"
+    ],
+    "scope_notes": [
+      "MCU: only the tie-ins that tell their own story; plain film adaptations are left out (I Am Iron Man!, Marvel's Iron Man 2, Thor, Captain America: The First Avenger, The Avengers, and the Prelude volumes Wikipedia calls adaptations: Civil War Prelude, Guardians Vol. 2 Prelude, Homecoming Prelude, Ragnarok Prelude, Ant-Man and the Wasp Prelude, Endgame Prelude, Far From Home Prelude).",
+      "Wikipedia: since 2012 Marvel divides tie-ins into those inside MCU continuity and those merely inspired by the films; only the MCU-set table is used.",
+      "Arrowverse: Sister Act (4-page preview) left out. Smallville: Hollow and Titans interlude arcs have no dates in Wikipedia; Smallville: The Comic (2002) and the 2003-2005 ongoing have no sourced start dates in the Smallville article. All left out.",
+      "DCAU: the comics series already sit in the \"DC Animated Universe comics\" continuity with sourced dates; they are moved (ids, release dates and sources unchanged) into the screen continuity.",
+      "Smallville Season Eleven dates conflict between Wikipedia (cover dates) and the DC Database (print volume dates); both noted."
+    ]
+  },
+  "titles": [
+    {
+      "id_base": "iron-man-2-public-identity",
+      "title": "Iron Man 2: Public Identity",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 3,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2010-04-28",
+        "end_date": "2010-05-12",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2010-04-28, last issue 2010-05-12."
+      },
+      "anchor": {
+        "title": "iron-man"
+      },
+      "order": 115,
+      "relative": {
+        "after": "iron-man",
+        "before": "iron-man-2"
+      },
+      "place": {
+        "label": "Between Iron Man and Iron Man 2",
+        "confidence": "stated",
+        "note": "Wikipedia: \"The comic, set after Iron Man but before Iron Man 2 and The Incredible Hulk, was conceived to explain the post-credits scenes\".",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "iron-man-2-agents-of-shield",
+      "title": "Iron Man 2: Agents of S.H.I.E.L.D.",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2010-09-01",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2010-09-01."
+      },
+      "anchor": {
+        "title": "iron-man-2"
+      },
+      "order": 117,
+      "relative": null,
+      "place": {
+        "label": "Alongside Iron Man 2",
+        "confidence": "inferred",
+        "note": "Wikipedia: the story is \"a direct prequel / parallel story\" to the film Iron Man 2 (it ends on the film's Natasha Romanoff introduction scene). No date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": "Three 8-page stories (Fury, Coulson, Romanoff)."
+    },
+    {
+      "id_base": "captain-america-first-vengeance",
+      "title": "Captain America: First Vengeance",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 8,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2011-02-06",
+        "end_date": "2011-07-20",
+        "note": "Wikipedia: 8 digital issues from 2011-02-06 to 2011-07-20; also printed as 4 issues from 2011-05-04 to 2011-06-29."
+      },
+      "anchor": {
+        "title": "captain-america-the-first-avenger"
+      },
+      "order": 55,
+      "relative": null,
+      "place": {
+        "label": "Alongside Captain America: The First Avenger",
+        "confidence": "inferred",
+        "note": "Wikipedia: the story opens \"In 1944\" and recalls earlier lives, with \"some backstory to the film, some action running parallel to the film\". Placed beside the film; no single date applies.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "the-avengers-prelude-furys-big-week",
+      "title": "The Avengers Prelude: Fury's Big Week",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 8,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2012-02-05",
+        "end_date": "2012-03-26",
+        "note": "Wikipedia: 8 digital issues from 2012-02-05 to 2012-03-26; also printed as 4 issues from 2012-03-07 to 2012-04-18."
+      },
+      "anchor": {
+        "title": "the-avengers"
+      },
+      "order": 168,
+      "relative": null,
+      "place": {
+        "label": "Before The Avengers",
+        "confidence": "inferred",
+        "note": "Wikipedia: it \"retells the events of The Incredible Hulk, Iron Man 2, Thor, and Captain America: The First Avenger from the point-of-view of S.H.I.E.L.D., with extra scenes added to weave them all together\"; a prelude to The Avengers. Placed just before that film.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "the-avengers-black-widow-strikes",
+      "title": "The Avengers: Black Widow Strikes",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 3,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2012-05-02",
+        "end_date": "2012-06-06",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2012-05-02, last issue 2012-06-06."
+      },
+      "anchor": {
+        "title": "the-avengers"
+      },
+      "order": 166,
+      "relative": {
+        "after": "iron-man-2",
+        "before": "the-avengers"
+      },
+      "place": {
+        "label": "Between Iron Man 2 and The Avengers",
+        "confidence": "stated",
+        "note": "Wikipedia: \"Black Widow Strikes is set between Iron Man 2 and The Avengers\". No narrower spot is stated; placed just before The Avengers.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "iron-man-3-prelude",
+      "title": "Iron Man 3 Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2013-01-02",
+        "end_date": "2013-02-06",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2013-01-02, last issue 2013-02-06."
+      },
+      "anchor": {
+        "title": "the-avengers"
+      },
+      "order": 175,
+      "relative": null,
+      "place": {
+        "label": "After the Battle of New York, before Iron Man 3",
+        "confidence": "inferred",
+        "note": "Wikipedia summary: after ten months of skirmishes Rhodes \"returns to America in time to find the aftermath of the Battle of New York\"; a prelude to Iron Man 3.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "thor-the-dark-world-prelude",
+      "title": "Thor: The Dark World Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2013-06-05",
+        "end_date": "2013-07-10",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2013-06-05, last issue 2013-07-10."
+      },
+      "anchor": {
+        "title": "thor-the-dark-world"
+      },
+      "order": 185,
+      "relative": null,
+      "place": {
+        "label": "After the Battle of New York, before Thor: The Dark World",
+        "confidence": "inferred",
+        "note": "Wikipedia summary: \"Following the Battle of New York, Thor returns to Asgard with Loki and the Tesseract\"; a prelude to Thor: The Dark World.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "captain-america-the-winter-soldier-infinite-comic",
+      "title": "Captain America: The Winter Soldier Infinite Comic",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "Infinite Comic",
+      "release": {
+        "date": "2014-01-28",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2014-01-28."
+      },
+      "anchor": {
+        "title": "captain-america-the-winter-soldier"
+      },
+      "order": 225,
+      "relative": null,
+      "place": {
+        "label": "After the Battle of New York, before The Winter Soldier",
+        "confidence": "inferred",
+        "note": "Wikipedia summary: \"Following the Battle of New York, Steve Rogers is working with Natasha Romanoff and Brock Rumlow for S.H.I.E.L.D.\"; sets up the film.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "guardians-of-the-galaxy-infinite-comic-dangerous-prey",
+      "title": "Guardians of the Galaxy Infinite Comic: Dangerous Prey",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "Infinite Comic",
+      "release": {
+        "date": "2014-04-01",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2014-04-01."
+      },
+      "anchor": {
+        "title": "guardians-of-the-galaxy"
+      },
+      "order": 236,
+      "relative": null,
+      "place": {
+        "label": "Before Guardians of the Galaxy",
+        "confidence": "inferred",
+        "note": "Wikipedia: one of the tie-in comic preludes to the film Guardians of the Galaxy (Gamora is hired to retrieve the Orb). No date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "guardians-of-the-galaxy-prelude",
+      "title": "Guardians of the Galaxy Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2014-04-02",
+        "end_date": "2014-05-28",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2014-04-02, last issue 2014-05-28."
+      },
+      "anchor": {
+        "title": "guardians-of-the-galaxy"
+      },
+      "order": 238,
+      "relative": null,
+      "place": {
+        "label": "Before Guardians of the Galaxy",
+        "confidence": "inferred",
+        "note": "Wikipedia: \"intended to flesh out the history of the film characters\"; Rocket and Groot \"in the lead-up to Guardians of the Galaxy\". No date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "avengers-age-of-ultron-prelude-this-scepter-d-isle",
+      "title": "Avengers: Age of Ultron Prelude: This Scepter'd Isle",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2015-02-03",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2015-02-03."
+      },
+      "anchor": {
+        "title": "avengers-age-of-ultron"
+      },
+      "order": 305,
+      "relative": null,
+      "place": {
+        "label": "After the Battle of New York, before Avengers: Age of Ultron",
+        "confidence": "inferred",
+        "note": "Wikipedia summary: \"Following the Battle of New York\" Hydra steals Loki's scepter and experiments on the Maximoff twins; a prelude to the film.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "ant-man-prelude",
+      "title": "Ant-Man Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2015-02-04",
+        "end_date": "2015-03-04",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2015-02-04, last issue 2015-03-04."
+      },
+      "anchor": {
+        "title": "ant-man"
+      },
+      "order": 95,
+      "relative": null,
+      "place": {
+        "label": "Mid-1980s",
+        "confidence": "inferred",
+        "note": "Wikipedia: \"Though a specific year that the comic takes place in is never specified, Pilgrim explained that it is set in the mid-1980s\". No year is entered.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "ant-man-scott-lang-small-time",
+      "title": "Ant-Man: Scott Lang: Small Time",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "Infinite Comic",
+      "release": {
+        "date": "2015-03-03",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2015-03-03."
+      },
+      "anchor": {
+        "title": "ant-man"
+      },
+      "order": 318,
+      "relative": null,
+      "place": {
+        "label": "Before Ant-Man",
+        "confidence": "inferred",
+        "note": "Wikipedia: an Infinite Comic about Scott Lang's crime and imprisonment, released as a lead-up to the film Ant-Man. No date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "jessica-jones-one-shot",
+      "title": "Jessica Jones",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2015-10-07",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2015-10-07."
+      },
+      "anchor": {
+        "title": "jessica-jones"
+      },
+      "order": 295,
+      "relative": null,
+      "place": {
+        "label": "Before Jessica Jones",
+        "confidence": "inferred",
+        "note": "Wikipedia: Bendis \"explained that the one-shot is in the Marvel TV universe and it celebrates the new show\"; Daredevil appears. Placed just before the Jessica Jones series.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "captain-america-civil-war-prelude-infinite-comic-crossroads",
+      "title": "Captain America: Civil War Prelude Infinite Comic: Crossroads",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "Infinite Comic",
+      "release": {
+        "date": "2016-02-10",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2016-02-10."
+      },
+      "anchor": {
+        "title": "captain-america-civil-war"
+      },
+      "order": 375,
+      "relative": null,
+      "place": {
+        "label": "After The Winter Soldier and Age of Ultron, before Civil War",
+        "confidence": "inferred",
+        "note": "Wikipedia summary: starts after the defeat of Hydra at the Triskelion, then \"after the Battle of Sokovia years later\" Captain America finds Rumlow, now Crossbones, in Nigeria; a prelude to Civil War.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "doctor-strange-prelude",
+      "title": "Doctor Strange Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2016-07-06",
+        "end_date": "2016-08-24",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2016-07-06, last issue 2016-08-24."
+      },
+      "anchor": {
+        "title": "doctor-strange"
+      },
+      "order": 435,
+      "relative": null,
+      "place": {
+        "label": "Before Doctor Strange",
+        "confidence": "inferred",
+        "note": "Wikipedia: a prelude to the film showing the Masters of the Mystic Arts before the film. No date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "doctor-strange-prelude-infinite-comic-the-zealot",
+      "title": "Doctor Strange Prelude Infinite Comic: The Zealot",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "Infinite Comic",
+      "release": {
+        "date": "2016-09-07",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2016-09-07."
+      },
+      "anchor": {
+        "title": "doctor-strange"
+      },
+      "order": 437,
+      "relative": null,
+      "place": {
+        "label": "Before Doctor Strange",
+        "confidence": "inferred",
+        "note": "Wikipedia: \"This Prelude Infinite Comic, centered on Kaecilius\". No date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "black-panther-prelude",
+      "title": "Black Panther Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2017-10-18",
+        "end_date": "2017-11-15",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2017-10-18, last issue 2017-11-15."
+      },
+      "anchor": {
+        "title": "black-panther"
+      },
+      "order": 112,
+      "relative": null,
+      "place": {
+        "label": "Around the end of Iron Man",
+        "confidence": "stated",
+        "note": "Wikipedia: \"The comic is set nearly a decade before the film Black Panther, around the end of the first Iron Man film\".",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "avengers-infinity-war-prelude",
+      "title": "Avengers: Infinity War Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2017-12-18",
+        "end_date": "2018-02-28",
+        "note": "Wikipedia lists two start dates (2017-12-18 and 2018-01-24) and two end dates (2018-02-05 and 2018-02-28); the earliest start and latest end are used."
+      },
+      "anchor": {
+        "title": "avengers-infinity-war"
+      },
+      "order": 608,
+      "relative": null,
+      "place": {
+        "label": "After Civil War and Thor: Ragnarok, before Infinity War",
+        "confidence": "inferred",
+        "note": "Wikipedia: the first issue \"tells the present whereabouts of all the Avengers after the events of Civil War and Thor: Ragnarok\", the second the whereabouts of the Infinity Stones; leads to Infinity War.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "captain-marvel-prelude",
+      "title": "Captain Marvel Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2018-11-14",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2018-11-14."
+      },
+      "anchor": {
+        "title": "avengers-age-of-ultron"
+      },
+      "order": 604,
+      "relative": {
+        "after": "avengers-age-of-ultron",
+        "before": "avengers-infinity-war"
+      },
+      "place": {
+        "label": "Between Age of Ultron and Infinity War",
+        "confidence": "stated",
+        "note": "Wikipedia: the one-shot \"The Peacekeepers\" \"follows Nick Fury and Maria Hill between the events of Age of Ultron and Infinity War\". No narrower spot is stated.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "black-widow-prelude",
+      "title": "Black Widow Prelude",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2020-01-15",
+        "end_date": "2020-02-19",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2020-01-15, last issue 2020-02-19."
+      },
+      "anchor": {
+        "title": "black-widow"
+      },
+      "order": 399,
+      "relative": null,
+      "place": {
+        "label": "Before Black Widow",
+        "confidence": "inferred",
+        "note": "Wikipedia: retells Natasha Romanoff's history through Iron Man 2 to Civil War \"as told by Councilwoman Hawley and Secretary Thaddeus Ross\"; a prelude to the film Black Widow.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "eternals-the-500-year-war",
+      "title": "Eternals: The 500 Year War",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 7,
+      "unit_label": "Infinite Comic",
+      "release": {
+        "date": "2022-01-12",
+        "end_date": null,
+        "note": "Wikipedia: 7 issues, first released 2022-01-12 (Marvel Unlimited and WEBTOON only)."
+      },
+      "anchor": {
+        "title": "eternals"
+      },
+      "order": 745,
+      "relative": null,
+      "place": {
+        "label": "Flashbacks of Eternals",
+        "confidence": "inferred",
+        "note": "Wikipedia: \"a series of flashbacks set during Eternals (2021), set in 1520\". The sentence is ambiguous about whether 1520 is the comic's or the film's date, so no year is entered; placed beside the film.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "your-friendly-neighborhood-spider-man-prequel-comic",
+      "title": "Your Friendly Neighborhood Spider-Man (prequel comic)",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 5,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2024-12-11",
+        "end_date": "2025-04-23",
+        "note": "Wikipedia (MCU tie-in comics table): first issue 2024-12-11, last issue 2025-04-23."
+      },
+      "anchor": {
+        "title": "your-friendly-neighborhood-spider-man"
+      },
+      "order": 385,
+      "relative": null,
+      "place": {
+        "label": "Prequel to Your Friendly Neighborhood Spider-Man",
+        "confidence": "inferred",
+        "note": "Wikipedia: a five-issue \"comic book prequel series\" to the animated series, set in an alternate universe \"outside of the MCU's Sacred Timeline\" (the series sits on its own Earth in this dataset).",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": "Wikipedia flags the setting claim with \"better source needed\"."
+    },
+    {
+      "id_base": "your-friendly-neighborhood-spider-man-season-2-prequel-comic",
+      "title": "Your Friendly Neighborhood Spider-Man Season 2 (prequel comic)",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2026-12-09",
+        "end_date": null,
+        "note": "Wikipedia: four issues; the first is set to be released on 2026-12-09 (announced September 2026)."
+      },
+      "anchor": {
+        "title": "your-friendly-neighborhood-spider-man"
+      },
+      "order": 395,
+      "relative": {
+        "after": "your-friendly-neighborhood-spider-man-s1",
+        "before": "your-friendly-neighborhood-spider-man-s2"
+      },
+      "place": {
+        "label": "Between seasons 1 and 2",
+        "confidence": "stated",
+        "note": "Wikipedia: \"The series is set between the first and second season\" of Your Friendly Neighborhood Spider-Man.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "fantastic-four-first-steps",
+      "title": "Fantastic Four: First Steps (tie-in)",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2025-07-09",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2025-07-09."
+      },
+      "anchor": {
+        "title": "the-fantastic-four-first-steps"
+      },
+      "order": 91,
+      "relative": null,
+      "place": {
+        "label": "Beside The Fantastic Four: First Steps",
+        "confidence": "inferred",
+        "note": "Wikipedia: an in-universe comic \"published by the Future Foundation\" with \"the first-ever authorized retelling of the Fantastic Four's early adventures\". Placed beside the film; no year is given for the comic.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "fantastic-four-first-foes",
+      "title": "Fantastic Four: First Foes",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2026-03-25",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2026-03-25."
+      },
+      "anchor": {
+        "title": "the-fantastic-four-first-steps"
+      },
+      "order": 92,
+      "relative": null,
+      "place": {
+        "label": "Beside The Fantastic Four: First Steps",
+        "confidence": "inferred",
+        "note": "Wikipedia: an in-universe Future Foundation comic exploring \"an early adventure of the Fantastic Four facing off against René Rodin / Mad Thinker\". Placed beside the film; no date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "fantastic-four-first-foes-shalla-bal",
+      "title": "Fantastic Four: First Foes: Shalla-Bal",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2026-07-08",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics table): released 2026-07-08."
+      },
+      "anchor": {
+        "title": "the-fantastic-four-first-steps"
+      },
+      "order": 89,
+      "relative": null,
+      "place": {
+        "label": "Before The Fantastic Four: First Steps",
+        "confidence": "inferred",
+        "note": "Wikipedia: it \"focuses on how Shalla-Bal became Galactus's herald, the Silver Surfer, before the events of the film\". Placed just before the film; no date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "fantastic-four-first-foes-dragon-man",
+      "title": "Fantastic Four: First Foes: Dragon Man",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2026-09-30",
+        "end_date": null,
+        "note": "Wikipedia (MCU tie-in comics) gives 2026-09-30 as a scheduled date; not confirmed as released."
+      },
+      "anchor": {
+        "title": "the-fantastic-four-first-steps"
+      },
+      "order": 93,
+      "relative": null,
+      "place": {
+        "label": "Beside The Fantastic Four: First Steps",
+        "confidence": "inferred",
+        "note": "Wikipedia: an in-universe Future Foundation comic in which Ben Grimm meets Dragon Man. Placed beside the film; no date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "fantastic-four-first-foes-the-wizard",
+      "title": "Fantastic Four: First Foes: The Wizard",
+      "universe": "marvel",
+      "continuity": "mcu",
+      "studio": "marvel-comics",
+      "tier": "core",
+      "issues": 1,
+      "unit_label": "One-shot",
+      "release": {
+        "date": "2026-12-09",
+        "end_date": null,
+        "note": "Wikipedia: \"scheduled for release on December 9, 2026\"."
+      },
+      "anchor": {
+        "title": "the-fantastic-four-first-steps"
+      },
+      "order": 94,
+      "relative": null,
+      "place": {
+        "label": "Beside The Fantastic Four: First Steps",
+        "confidence": "inferred",
+        "note": "Wikipedia: an in-universe Future Foundation comic in which the team faces the Wizard and the Frightful Four. Placed beside the film; no date is given.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_tie-in_comics"
+      ],
+      "enwiki": "Marvel Cinematic Universe tie-in comics",
+      "notes": ""
+    },
+    {
+      "id_base": "arrow-2012",
+      "title": "Arrow (2012 tie-in comic)",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 13,
+      "unit_label": "Digital-first series",
+      "release": {
+        "date": "2012-10-10",
+        "end_date": "2013-10-23",
+        "note": "Wikipedia (Arrowverse comics table): 13 issues, 2012-10-10 to 2013-10-23 (36 digital chapters to June 2013, per the Arrow article)."
+      },
+      "anchor": {
+        "title": "arrow",
+        "unit": "arrow-s1"
+      },
+      "order": 15,
+      "relative": null,
+      "place": {
+        "label": "Alongside Arrow seasons 1 and 2",
+        "confidence": "inferred",
+        "note": "Wikipedia (Arrow): the weekly digital comic \"remained in continuity with the television series\" and ran from 2012-10-10; no in-universe date is given. It was released during seasons 1 and 2, so it is placed between them.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse",
+        "https://en.wikipedia.org/wiki/Arrow_(TV_series)"
+      ],
+      "enwiki": "Arrow (TV series)",
+      "notes": ""
+    },
+    {
+      "id_base": "arrow-season-2-5",
+      "title": "Arrow: Season 2.5",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 12,
+      "unit_label": "Digital-first series",
+      "release": {
+        "date": "2014-10-08",
+        "end_date": "2015-09-09",
+        "note": "Wikipedia (Arrowverse comics table): 12 print issues, 2014-10-08 to 2015-09-09; the digital release began 2014-09-01 (24 digital issues)."
+      },
+      "anchor": {
+        "title": "arrow",
+        "unit": "arrow-s2"
+      },
+      "order": 35,
+      "relative": {
+        "after": "arrow-s2",
+        "before": "arrow-s3"
+      },
+      "place": {
+        "label": "Between Arrow seasons 2 and 3",
+        "confidence": "stated",
+        "note": "Wikipedia (Arrow): \"Arrow: Season 2.5\" \"fits within the television narrative\", follows the season two finale, and Guggenheim said \"The goal is to end Season 2.5 basically five minutes before Season 3 begins\".",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse",
+        "https://en.wikipedia.org/wiki/Arrow_(TV_series)"
+      ],
+      "enwiki": "Arrow (TV series)",
+      "notes": ""
+    },
+    {
+      "id_base": "the-flash-season-zero",
+      "title": "The Flash: Season Zero",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 12,
+      "unit_label": "Digital-first series",
+      "release": {
+        "date": "2014-10-01",
+        "end_date": "2015-09-02",
+        "note": "Wikipedia (Arrowverse comics table): 12 print issues, 2014-10-01 to 2015-09-02; the digital release began 2014-09-08."
+      },
+      "anchor": {
+        "title": "the-flash-2014",
+        "unit": "the-flash-2014-s1"
+      },
+      "order": 31,
+      "relative": null,
+      "place": {
+        "label": "Season 1, between the pilot and episode 2",
+        "confidence": "stated",
+        "note": "Wikipedia (The Flash): Season Zero \"is intended to take place between the pilot episode and episode 2\".",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse",
+        "https://en.wikipedia.org/wiki/The_Flash_(2014_TV_series)"
+      ],
+      "enwiki": "The Flash (2014 TV series)",
+      "notes": ""
+    },
+    {
+      "id_base": "arrow-the-dark-archer",
+      "title": "Arrow: The Dark Archer",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 12,
+      "unit_label": "Digital-first series",
+      "release": {
+        "date": "2016-01-13",
+        "end_date": "2016-06-15",
+        "note": "Wikipedia (Arrowverse comics table): 12 issues, 2016-01-13 to 2016-06-15."
+      },
+      "anchor": {
+        "title": "arrow",
+        "unit": "arrow-s3"
+      },
+      "order": 78,
+      "relative": {
+        "after": "arrow-s3",
+        "before": "arrow-s4"
+      },
+      "place": {
+        "label": "Between Arrow seasons 3 and 4, then flashbacks",
+        "confidence": "stated",
+        "note": "Wikipedia (Arrow): \"initially set between seasons three and four of the show before flashing back\" to Malcolm Merlyn's past; the producers helped \"ensure the story would fit within the continuity of the series\".",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse",
+        "https://en.wikipedia.org/wiki/Arrow_(TV_series)"
+      ],
+      "enwiki": "Arrow (TV series)",
+      "notes": ""
+    },
+    {
+      "id_base": "adventures-of-supergirl",
+      "title": "Adventures of Supergirl",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "adjacent",
+      "issues": 6,
+      "unit_label": "Digital-first series",
+      "release": {
+        "date": "2016-05-11",
+        "end_date": "2016-07-20",
+        "note": "Wikipedia (Arrowverse comics table): 6 print issues, 2016-05-11 to 2016-07-20; the 13-issue digital release began in January 2016."
+      },
+      "anchor": {
+        "title": "supergirl-tv",
+        "unit": "supergirl-tv-s1"
+      },
+      "order": 95,
+      "relative": null,
+      "place": {
+        "label": "Beside Supergirl season 1",
+        "confidence": "inferred",
+        "note": "Wikipedia (Supergirl): the comic, \"while not directly tying into the show, tells stories set in the universe of the show\". No in-universe date is given; placed after season 1.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse",
+        "https://en.wikipedia.org/wiki/Supergirl_(TV_series)"
+      ],
+      "enwiki": "Supergirl (TV series)",
+      "notes": ""
+    },
+    {
+      "id_base": "crisis-on-infinite-earths-giant",
+      "title": "Crisis on Infinite Earths Giant",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 2,
+      "unit_label": "Giants",
+      "release": {
+        "date": "2019-12-15",
+        "end_date": "2020-01-19",
+        "note": "Wikipedia (Arrowverse comics table): 2 issues, 2019-12-15 to 2020-01-19."
+      },
+      "anchor": {
+        "title": "crisis-on-infinite-earths",
+        "unit": "crisis-on-infinite-earths"
+      },
+      "order": 395,
+      "relative": null,
+      "place": {
+        "label": "Beside Crisis on Infinite Earths",
+        "confidence": "inferred",
+        "note": "Wikipedia (Arrowverse comics table): the Walmart 100-page giant tied in to the crossover event. No in-universe date is given; placed after the crossover.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse"
+      ],
+      "enwiki": "Arrowverse",
+      "notes": ""
+    },
+    {
+      "id_base": "arrowverse-earth-prime",
+      "title": "Earth-Prime",
+      "universe": "dc",
+      "continuity": "arrowverse",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 6,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2022-04-05",
+        "end_date": "2022-06-21",
+        "note": "Wikipedia (Arrowverse comics table): 6 issues, 2022-04-05 to 2022-06-21."
+      },
+      "anchor": {
+        "title": "armageddon",
+        "unit": "armageddon"
+      },
+      "order": 525,
+      "relative": null,
+      "place": {
+        "label": "After Armageddon",
+        "confidence": "inferred",
+        "note": "Wikipedia (Arrowverse): the six-issue crossover event, \"with the stories approved by the producers and considered in-canon to the series\", covers Batwoman, Superman & Lois, Legends of Tomorrow, Stargirl and The Flash. No date is given; placed after the latest crossover event.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Arrowverse"
+      ],
+      "enwiki": "Arrowverse",
+      "notes": ""
+    },
+    {
+      "id_base": "smallville-season-11-comic",
+      "title": "Smallville Season 11",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 19,
+      "unit_label": "Digital-first series",
+      "release": {
+        "date": "2012-04-13",
+        "end_date": "2013-11",
+        "note": "Wikipedia: first digital issue 2012-04-13, first print issue 2012-05-02; #1-19 cover dates May 2012 to November 2013 (the DC Database gives July 2012 to December 2013, a conflict). The main series was cancelled after #19; the rest of Season Eleven continued as miniseries."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 110,
+      "relative": {
+        "after": "smallville-s10",
+        "before": null
+      },
+      "place": {
+        "label": "Six months after the series finale",
+        "confidence": "stated",
+        "note": "Wikipedia (Smallville): the comic is \"set six months after Darkseid's attack\" (the finale).",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville",
+        "https://dc.fandom.com/wiki/Smallville_Season_11_Vol_1"
+      ],
+      "enwiki": "Smallville",
+      "notes": "Arcs: Guardian, Detective, Haunted, Argo, Olympus."
+    },
+    {
+      "id_base": "smallville-season-11-effigy",
+      "title": "Smallville Season 11: Effigy",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Digital interlude arc",
+      "release": {
+        "date": "2013-01-04",
+        "end_date": "2013-03-08",
+        "note": "Wikipedia: four digital chapters, 2013-01-04 to 2013-03-08."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 112,
+      "relative": null,
+      "place": {
+        "label": "Parallel to the \"Haunted\" arc",
+        "confidence": "inferred",
+        "note": "Wikipedia (Smallville): the interlude arc is \"chronologically parallel to the story arc Haunted\" in the Season Eleven series.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville"
+      ],
+      "enwiki": "Smallville",
+      "notes": ""
+    },
+    {
+      "id_base": "smallville-season-11-valkyrie",
+      "title": "Smallville Season 11: Valkyrie",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Digital interlude arc",
+      "release": {
+        "date": "2013-04-05",
+        "end_date": "2013-06-07",
+        "note": "Wikipedia: four digital chapters, 2013-04-05 to 2013-06-07."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 114,
+      "relative": null,
+      "place": {
+        "label": "Parallel to the \"Argo\" arc",
+        "confidence": "inferred",
+        "note": "Wikipedia (Smallville): the interlude arc is \"chronologically parallel to the story arc Argo\" in the Season Eleven series.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville"
+      ],
+      "enwiki": "Smallville",
+      "notes": ""
+    },
+    {
+      "id_base": "smallville-season-11-alien",
+      "title": "Smallville Season 11: Alien",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2014-02",
+        "end_date": "2014-05",
+        "note": "DC Database (print volume dates; \"prints the original digital series\"). Wikipedia says Season Eleven concluded digitally in November 2014 with \"Continuity\", so these print dates trail the digital run."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 120,
+      "relative": null,
+      "place": {
+        "label": "After the main Season Eleven series",
+        "confidence": "inferred",
+        "note": "DC Database chains the Season Eleven miniseries in publication order (after the main Season Eleven series); no in-universe date is given, and the Season Eleven comic is set after the series finale.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville",
+        "https://dc.fandom.com/wiki/Smallville_Season_11:_Alien_Vol_1"
+      ],
+      "enwiki": "Smallville",
+      "notes": ""
+    },
+    {
+      "id_base": "smallville-lantern",
+      "title": "Smallville: Lantern",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2014-06",
+        "end_date": "2014-09",
+        "note": "DC Database (print volume dates; \"prints the original digital series\"). Wikipedia says Season Eleven concluded digitally in November 2014 with \"Continuity\", so these print dates trail the digital run."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 130,
+      "relative": null,
+      "place": {
+        "label": "After Smallville Season 11: Alien",
+        "confidence": "inferred",
+        "note": "DC Database chains the Season Eleven miniseries in publication order (after Smallville Season 11: Alien); no in-universe date is given, and the Season Eleven comic is set after the series finale.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville",
+        "https://dc.fandom.com/wiki/Smallville:_Lantern_Vol_1"
+      ],
+      "enwiki": "Smallville",
+      "notes": ""
+    },
+    {
+      "id_base": "smallville-season-11-chaos",
+      "title": "Smallville Season 11: Chaos",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2014-10",
+        "end_date": "2015-01",
+        "note": "DC Database (print volume dates; \"prints the original digital series\"). Wikipedia says Season Eleven concluded digitally in November 2014 with \"Continuity\", so these print dates trail the digital run."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 140,
+      "relative": null,
+      "place": {
+        "label": "After Smallville: Lantern",
+        "confidence": "inferred",
+        "note": "DC Database chains the Season Eleven miniseries in publication order (after Smallville: Lantern); no in-universe date is given, and the Season Eleven comic is set after the series finale.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville",
+        "https://dc.fandom.com/wiki/Smallville_Season_11:_Chaos_Vol_1"
+      ],
+      "enwiki": "Smallville",
+      "notes": ""
+    },
+    {
+      "id_base": "smallville-season-11-continuity",
+      "title": "Smallville Season 11: Continuity",
+      "universe": "dc",
+      "continuity": "smallville",
+      "studio": "dc-comics",
+      "tier": "core",
+      "issues": 4,
+      "unit_label": "Miniseries",
+      "release": {
+        "date": "2015-02",
+        "end_date": "2015-05",
+        "note": "DC Database (print volume dates; \"prints the original digital series\"). Wikipedia says Season Eleven concluded digitally in November 2014 with \"Continuity\", so these print dates trail the digital run."
+      },
+      "anchor": {
+        "title": "smallville",
+        "unit": "smallville-s10"
+      },
+      "order": 150,
+      "relative": null,
+      "place": {
+        "label": "After Smallville Season 11: Chaos",
+        "confidence": "inferred",
+        "note": "DC Database chains the Season Eleven miniseries in publication order (after Smallville Season 11: Chaos); no in-universe date is given, and the Season Eleven comic is set after the series finale.",
+        "precision": "relative",
+        "start": null,
+        "end": null
+      },
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Smallville",
+        "https://dc.fandom.com/wiki/Smallville_Season_11:_Continuity_Vol_1"
+      ],
+      "enwiki": "Smallville",
+      "notes": ""
+    }
+  ],
+  "dcau_copies": [
+    {
+      "from": "the-batman-adventures-comic",
+      "units": {
+        "the-batman-adventures-comic-vol-1": {
+          "order": 25,
+          "anchor": "batman-the-animated-series-s2",
+          "label": "After Batman: The Animated Series"
+        },
+        "the-batman-adventures-comic-vol-2": {
+          "order": 71,
+          "anchor": "the-new-batman-adventures-s1",
+          "label": "After The New Batman Adventures"
+        }
+      }
+    },
+    {
+      "from": "the-batman-and-robin-adventures-comic",
+      "units": {
+        "the-batman-and-robin-adventures-comic": {
+          "order": 26,
+          "anchor": "batman-the-animated-series-s2",
+          "label": "After Batman: The Animated Series"
+        }
+      }
+    },
+    {
+      "from": "superman-adventures-comic",
+      "units": {
+        "superman-adventures-comic": {
+          "order": 65,
+          "anchor": "superman-the-animated-series-s3",
+          "label": "After Superman: The Animated Series"
+        }
+      }
+    },
+    {
+      "from": "batman-gotham-adventures-comic",
+      "units": {
+        "batman-gotham-adventures-comic": {
+          "order": 75,
+          "anchor": "the-new-batman-adventures-s1",
+          "label": "After The New Batman Adventures"
+        }
+      }
+    },
+    {
+      "from": "justice-league-adventures-comic",
+      "units": {
+        "justice-league-adventures-comic": {
+          "order": 145,
+          "anchor": "justice-league-animated-s2",
+          "label": "After Justice League"
+        }
+      }
+    },
+    {
+      "from": "justice-league-unlimited-dcau-comic",
+      "units": {
+        "justice-league-unlimited-dcau-comic": {
+          "order": 185,
+          "anchor": "justice-league-unlimited-s3",
+          "label": "After Justice League Unlimited"
+        }
+      }
+    },
+    {
+      "from": "batman-beyond-dcau-comic",
+      "units": {
+        "batman-beyond-dcau-comic-1999-mini": {
+          "order": 212,
+          "anchor": "batman-beyond-s3",
+          "label": "After Batman Beyond"
+        },
+        "batman-beyond-dcau-comic-1999-ongoing": {
+          "order": 213,
+          "anchor": "batman-beyond-s3",
+          "label": "After Batman Beyond"
+        },
+        "batman-beyond-dcau-comic-2010": {
+          "order": 214,
+          "anchor": "batman-beyond-s3",
+          "label": "After Batman Beyond"
+        },
+        "batman-beyond-dcau-comic-2011": {
+          "order": 215,
+          "anchor": "batman-beyond-s3",
+          "label": "After Batman Beyond"
+        }
+      }
+    },
+    {
+      "from": "batman-beyond-unlimited-comic",
+      "units": {
+        "batman-beyond-unlimited-comic": {
+          "order": 216,
+          "anchor": "batman-beyond-s3",
+          "label": "After Batman Beyond"
+        }
+      }
+    },
+    {
+      "from": "batman-beyond-universe-comic",
+      "units": {
+        "batman-beyond-universe-comic": {
+          "order": 217,
+          "anchor": "batman-beyond-s3",
+          "label": "After Batman Beyond"
+        }
+      }
+    }
+  ]
+}

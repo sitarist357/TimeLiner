@@ -1,0 +1,80 @@
+{
+ "_meta": {
+  "universe": "warhammer-40k",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (Wikipedia), revisions below; infobox release fields and prose quoted in each unit's rel note",
+  "continuity_split": "Four continuities. wh40k-games (video games plus the Secret Level episode and the announced animated series that follow Space Marine 2), wh40k-black-library (Horus Heresy, Gaunt's Ghosts, Eisenhorn), wh40k-screen (Ultramarines film, Hammer and Bolter, Angels of Death), wh40k-amazon (announced live-action series). The setting has no single canon and Wikipedia gives no story links between most works, so the split by medium is a judgement call; screen adaptations do not adapt specific books here. Order in every continuity is release order, except that the Horus Heresy is first in Black Library because Wikipedia states it is set 10,000 years before the main setting.",
+  "not_included": [
+   "Tabletop editions and rulebooks (Rogue Trader 1987, 2nd to 11th editions): not titles, per the assignment",
+   "Dawn of War expansions (Winter Assault, Dark Crusade, Soulstorm), Dawn of War II expansions: no separate titles, mentioned in the base game's note",
+   "Astartes (Syama Pedersen web short): no standalone Wikipedia article was found (the title is missing), so no sourced release date",
+   "Eisenhorn live-action series (announced July 2019, Frank Spotnitz): no later status in the cited article; announcement only",
+   "Hammer and Bolter's spin-off shorts (The Exodite, Interrogator, Iron Within, Pariah Nexus, Broken Lance, The Tithes, Adepta Sororitas Penitence, Aeronautica Imperialis): listed in the Warhammer 40,000 article with dates but they have no articles of their own",
+   "Fan film Damnatus (2007): unlicensed, Games Workshop refused permission to show it",
+   "Games without a checked article: Space Hulk video games, Chaos Gate (1998), Eternal Crusade, Battlefleet Gothic, Necromunda, Kill Team, Sanctus Reach, Daemonhunters etc.",
+   "Black Library series beyond the three above, the Horus Heresy comics, audio dramas and the individual 65 Horus Heresy volumes (series-level entry only)",
+   "Magic: The Gathering Universes Beyond Warhammer 40,000 (card game collaboration)"
+  ],
+  "in_universe": "Only the Horus Heresy has a stated in-universe position: the 31st millennium, 10,000 years before the main setting (Wikipedia The Horus Heresy). The Warhammer 40,000 article says most fiction is set 'around 40,000 AD'. No article gives years for the games, films or the other novel series, so everything else is relative/undated. Calendars are ordered-only (no Gregorian year is implied by 'M41').",
+  "data_notes": "Warhammer 40,000 was hand-seeded on 2026-12-03 from Wikipedia revisions cited per unit, keeping to major entries only: main video games with their own articles, the screen works, and three Black Library series with articles. The setting is tabletop-based with no single canon, so works are grouped by medium into four continuities ordered by release; the Horus Heresy sits first in the Black Library continuity because Wikipedia states it is 10,000 years before the main setting (31st millennium, entered as a stated relative position, no year). Release dates are the first date in each infobox (e.g. Fire Warrior's German release); Boltgun's Nintendo Switch 2 date is a future one in the cited revision and is only in the note. Angels of Death and the two announced Amazon projects (live-action with Henry Cavill, animated series based on the Secret Level episode) have no dates in the source. Hammer and Bolter mixes 40K and Age of Sigmar.",
+  "questions": [
+   {"q": "Should the Secret Level episode and the announced animated series sit in the games continuity (after Space Marine 2) or in the screen continuity?", "default": "Games continuity, because Wikipedia says the episode 'takes place after the events of Space Marine 2'."},
+   {"q": "Should each Black Library series be expanded into per-volume units (the Horus Heresy has 65 volumes with a release-date table)?", "default": "No: series-level titles only, as the assignment allows."},
+   {"q": "Should the Dawn of War expansions (Winter Assault, Dark Crusade, Soulstorm) and the Space Marine Master Crafted Edition remaster be separate titles?", "default": "No: mentioned in the base game's note only."},
+   {"q": "Add Astartes and the short Warhammer+ series (The Exodite, Pariah Nexus etc.)?", "default": "No: Astartes has no Wikipedia article; the shorts have dates only in the Warhammer 40,000 article. Only Angels of Death (explicitly requested) was added."}
+  ],
+  "cross_universe_links": [
+   "Secret Level episode (wh40k-secret-level-episode) belongs to the Amazon Secret Level anthology; if a 'Secret Level' universe is ever added, link this episode to it (it is currently the only Secret Level episode in the dataset).",
+   "Warhammer Age of Sigmar / Warhammer Fantasy: Hammer and Bolter is based on both Warhammer 40,000 and Age of Sigmar; no Age of Sigmar universe exists in the dataset.",
+   "Dan Abnett wrote Ultramarines, Gaunt's Ghosts, Eisenhorn and the Horus Heresy opener and is a Darktide writer; no other dataset title depends on this."
+  ]
+ },
+ "revisions": {
+  "Warhammer 40,000": 1389370054,
+  "Ultramarines: A Warhammer 40,000 Movie": 1385194457,
+  "Hammer and Bolter": 1389144621,
+  "Secret Level": 1387497147,
+  "Warhammer 40,000: Dawn of War": 1384511088,
+  "Warhammer 40,000: Dawn of War II": 1376854562,
+  "Warhammer 40,000: Dawn of War III": 1384355597,
+  "Warhammer 40,000: Space Marine": 1378381927,
+  "Warhammer 40,000: Space Marine 2": 1378453632,
+  "Warhammer 40,000: Darktide": 1385811916,
+  "Warhammer 40,000: Rogue Trader (video game)": 1381469044,
+  "Warhammer 40,000: Mechanicus": 1355259357,
+  "Warhammer 40,000: Boltgun": 1388276466,
+  "Warhammer 40,000: Fire Warrior": 1376918456,
+  "Warhammer 40,000: Chaos Gate – Daemonhunters": 1360265588,
+  "Warhammer 40,000: Inquisitor – Martyr": 1371517951,
+  "Warhammer 40,000: Gladius – Relics of War": 1340692710,
+  "Warhammer 40,000: Battlesector": 1340645235,
+  "The Horus Heresy": 1365721398,
+  "Gaunt's Ghosts": 1384954254,
+  "Eisenhorn": 1380151346
+ },
+ "dates": [
+  {"title": "Fire Warrior", "release": "2003-09-24", "quote": "released = GER September 24, 2003 | EU September 26, 2003 | US November 17, 2003", "page": "Warhammer 40,000: Fire Warrior"},
+  {"title": "Dawn of War", "release": "2004-09-20", "quote": "Original release NA September 20, 2004; PAL September 24, 2004", "page": "Warhammer 40,000: Dawn of War"},
+  {"title": "Dawn of War II", "release": "2009-02-19", "quote": "Windows NA February 19, 2009", "page": "Warhammer 40,000: Dawn of War II"},
+  {"title": "Space Marine", "release": "2011-09-06", "quote": "NA September 6, 2011; AU September 8, 2011; EU September 9, 2011", "page": "Warhammer 40,000: Space Marine"},
+  {"title": "Dawn of War III", "release": "2017-04-27", "quote": "Windows April 27, 2017; macOS, Linux June 8, 2017", "page": "Warhammer 40,000: Dawn of War III"},
+  {"title": "Inquisitor - Martyr", "release": "2018-06-05", "quote": "Microsoft Windows June 5, 2018", "page": "Warhammer 40,000: Inquisitor – Martyr"},
+  {"title": "Gladius", "release": "2018-07-12", "quote": "released = July 12, 2018", "page": "Warhammer 40,000: Gladius – Relics of War"},
+  {"title": "Mechanicus", "release": "2018-11-15", "quote": "November 15, 2018 (PC); July 17, 2020 (PS4, Switch, Xbox One)", "page": "Warhammer 40,000: Mechanicus"},
+  {"title": "Battlesector", "release": "2021-07-22", "quote": "July 22, 2021 (Windows); December 2, 2021 (consoles)", "page": "Warhammer 40,000: Battlesector"},
+  {"title": "Chaos Gate - Daemonhunters", "release": "2022-05-05", "quote": "Windows 5 May 2022", "page": "Warhammer 40,000: Chaos Gate – Daemonhunters"},
+  {"title": "Darktide", "release": "2022-11-30", "quote": "Microsoft Windows 30 November 2022", "page": "Warhammer 40,000: Darktide"},
+  {"title": "Boltgun", "release": "2023-05-23", "quote": "released = 23 May 2023", "page": "Warhammer 40,000: Boltgun"},
+  {"title": "Rogue Trader", "release": "2023-12-07", "quote": "Win, macOS, PS5, XSX/S December 7, 2023", "page": "Warhammer 40,000: Rogue Trader (video game)"},
+  {"title": "Space Marine 2", "release": "2024-09-09", "quote": "released = 9 September 2024", "page": "Warhammer 40,000: Space Marine 2"},
+  {"title": "Secret Level episode", "release": "2024-12-10", "quote": "OriginalAirDate = Start date 2024-12-10 (Warhammer 40,000 episode); first_aired = 2024-12-10; 'takes place after the events of Space Marine 2' (Warhammer 40,000 article)", "page": "Secret Level"},
+  {"title": "Ultramarines film", "release": "2010-12-13", "quote": "released = Film date 2010-12-13", "page": "Ultramarines: A Warhammer 40,000 Movie"},
+  {"title": "Hammer and Bolter", "release": "2021-08-21 to 2025-01-22", "quote": "first_aired = 2021-08-21, last_aired = 2025-01-22, num_episodes = 16", "page": "Hammer and Bolter"},
+  {"title": "Angels of Death", "release": "2021-11-25", "quote": "Angels of Death released on Nov 25, 2021", "page": "Warhammer 40,000"},
+  {"title": "The Horus Heresy", "release": "2006-04 to 2024-01", "quote": "the first title released in April 2006 ... The End and the Death: Volume III, being released in January 2024; set 'in the 31st millennium, 10,000 years before the main setting of Warhammer 40,000'", "page": "The Horus Heresy"},
+  {"title": "Gaunt's Ghosts", "release": "1999 to 2022-12", "quote": "pub_date = 1999 – December 2022", "page": "Gaunt's Ghosts"},
+  {"title": "Eisenhorn", "release": "2001 to 2007 (Eisenhorn trilogy 2001-2002, Ravenor 2004-2007)", "quote": "Xenos (2001), Malleus (2001), Hereticus (2002); Ravenor (2004), Ravenor Returned (2005), Ravenor Rogue (2007)", "page": "Eisenhorn"},
+  {"title": "Amazon live-action series", "release": null, "quote": "In December 2022, Amazon MGM Studios acquired the TV and film rights ... Mike Flanagan would serve as a writer (July 2026)", "page": "Warhammer 40,000"},
+  {"title": "Animated series (announced)", "release": null, "quote": "In August 2026, it was announced that an animated series based on the Secret Level episode was in development", "page": "Warhammer 40,000"}
+ ]
+}

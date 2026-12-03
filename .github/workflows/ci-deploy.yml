@@ -27,6 +27,8 @@ jobs:
         run: npm run typecheck
       - name: Verify data (schema, integrity, drift vs cached sources)
         run: npm run verify
+      - name: Order and duplicate lint (fails on new findings; reviewed ones are in data/lint-accepted.json)
+        run: npm run lint:order -- --strict
       - name: Unit tests
         run: npm test
 

@@ -28,6 +28,8 @@ function Command({
         "flex size-full flex-col overflow-hidden rounded-none bg-popover text-popover-foreground",
         className
       )}
+      // TimeLiner: arrow keys wrap around (Up on the first option goes to the last, Down on the last to the first).
+      loop
       {...props}
     />
   )

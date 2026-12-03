@@ -1,0 +1,232 @@
+[
+  {
+    "id": "dnd-forgotten-realms",
+    "universe": "dungeons-and-dragons",
+    "name": "Forgotten Realms",
+    "short_name": "Forgotten Realms",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "era",
+      "before_label": "before DR",
+      "after_label": "DR",
+      "has_year_zero": false,
+      "label_position": "after",
+      "pad": 0,
+      "note": "Dale Reckoning (DR), the Forgotten Realms calendar. Years are taken from the Wikipedia articles for Baldur's Gate (1368 DR) and Baldur's Gate II (1369 DR)."
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Works Wikipedia places in the Forgotten Realms campaign setting: the Baldur's Gate, Icewind Dale, Neverwinter Nights and Dark Alliance games, Pool of Radiance, the Legend of Drizzt novels and the 2023 film Honor Among Thieves. These are separate stories in one setting, so there is no sourced story order beyond the two Baldur's Gate games' stated years; units run in release order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Forgotten_Realms&oldid=1386058714",
+      "https://en.wikipedia.org/w/index.php?title=Baldur's_Gate_(video_game)&oldid=1388610857",
+      "https://en.wikipedia.org/w/index.php?title=Baldur's_Gate_II:_Shadows_of_Amn&oldid=1389191192",
+      "https://en.wikipedia.org/w/index.php?title=Dungeons_&_Dragons:_Honor_Among_Thieves&oldid=1387149998"
+    ],
+    "notes": "Calendar: Dale Reckoning (DR). Only Baldur's Gate (1368 DR) and Baldur's Gate II (1369 DR) have years in the cited articles; everything else is relative. The film is set in the same campaign setting but \"has no connections to the previous Dungeons & Dragons films\" (Wikipedia), so it is not in the 2000 film continuity."
+  },
+  {
+    "id": "dnd-dragonlance",
+    "universe": "dungeons-and-dragons",
+    "name": "Dragonlance (novels)",
+    "short_name": "Dragonlance novels",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Dragonlance Chronicles and Legends novel trilogies by Margaret Weis and Tracy Hickman, set on the world of Krynn. Order follows the series: Legends is \"the sequel to the Dragonlance Chronicles\".",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dragonlance_Chronicles&oldid=1380131457",
+      "https://en.wikipedia.org/w/index.php?title=Dragonlance_Legends&oldid=1346903694",
+      "https://en.wikipedia.org/w/index.php?title=Dragonlance&oldid=1379356809"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dnd-dragonlance-film",
+    "universe": "dungeons-and-dragons",
+    "name": "Dragonlance: Dragons of Autumn Twilight (2008 film)",
+    "short_name": "Dragonlance film",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2008 animated film adapting the novel Dragons of Autumn Twilight. Screen adaptations stay separate from the novels and are connected by an adapts link.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dragonlance:_Dragons_of_Autumn_Twilight&oldid=1372705581"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dnd-greyhawk",
+    "universe": "dungeons-and-dragons",
+    "name": "Greyhawk",
+    "short_name": "Greyhawk",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Works set in the Greyhawk campaign setting; currently The Temple of Elemental Evil (2003), listed in Wikipedia's Greyhawk series.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Temple_of_Elemental_Evil_(video_game)&oldid=1386325097"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dnd-planescape",
+    "universe": "dungeons-and-dragons",
+    "name": "Planescape",
+    "short_name": "Planescape",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Works set in the Planescape campaign setting; currently Planescape: Torment (1999).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Planescape:_Torment&oldid=1384342232"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dnd-cartoon-1983",
+    "universe": "dungeons-and-dragons",
+    "name": "Dungeons & Dragons (1983 animated series)",
+    "short_name": "1983 cartoon",
+    "order": 6,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The CBS animated series (1983–85). Its main characters make live-action cameos in Honor Among Thieves, which is recorded as a link.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dungeons_&_Dragons_(TV_series)&oldid=1387206324"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "dnd-films-2000-2012",
+    "universe": "dungeons-and-dragons",
+    "name": "Dungeons & Dragons film series (2000–2012)",
+    "short_name": "2000-2012 films",
+    "order": 7,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2000 film and its two sequels: Wrath of the Dragon God (2005, \"a stand-alone sequel\") and The Book of Vile Darkness (2012, \"the third installment\"). Wikipedia says the 2023 Honor Among Thieves has no connections to these.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dungeons_&_Dragons_(2000_film)&oldid=1384295901",
+      "https://en.wikipedia.org/w/index.php?title=Dungeons_&_Dragons:_Wrath_of_the_Dragon_God&oldid=1384539297",
+      "https://en.wikipedia.org/w/index.php?title=Dungeons_&_Dragons_3:_The_Book_of_Vile_Darkness&oldid=1370994046"
+    ],
+    "notes": ""
+  }
+]

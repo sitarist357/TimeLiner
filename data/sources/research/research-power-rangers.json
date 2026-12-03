@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "universe": "power-rangers",
+    "researched": "2026-12-02",
+    "method": "MediaWiki API wikitext of the pages below; revision ids are the oldid values cited in the seed. Dates are the Wikipedia template values quoted per entry.",
+    "pages": {
+      "Power Rangers": 1387516761,
+      "List of Power Rangers television series": 1384743664,
+      "Power Rangers RPM": 1387717322,
+      "Mighty Morphin Power Rangers: The Movie": 1387388112,
+      "Turbo: A Power Rangers Movie": 1383822220,
+      "Power Rangers (film)": 1379020479,
+      "Mighty Morphin Power Rangers: Once & Always": 1387975485,
+      "Power Rangers (Boom! Studios)": 1387486711,
+      "List of Power Rangers (Boom! Studios) comics": 1387415449
+    },
+    "continuity_findings": {
+      "main": "Power Rangers: \"The first six seasons (beginning with Mighty Morphin Power Rangers and ending with In Space) followed an overarching, evolving storyline.\" ... \"Although the seventh season, Lost Galaxy, had ties with the preceding season, it was otherwise the first season to follow a self-contained story, as would later seasons of the show up until the seventeenth, RPM.\" ... \"The thirtieth season, Cosmic Fury, is a continuation of Dino Fury's story.\" ... \"Cosmic Fury was planned to be the final season set within the canon established since Mighty Morphin Power Rangers\".",
+      "rpm": "The Wikipedia article Power Rangers RPM carries Category:Television series about parallel universes (and post-apocalyptic categories); the prose does not say 'alternate reality'. The brief for this task said RPM is an alternate reality, so RPM is its own continuity: a judgement call, listed for DECISIONS.",
+      "film_1995": "Mighty Morphin Power Rangers: The Movie: \"The film is not part of the franchise continuity as the movie takes place in an alternate timeline.\"",
+      "turbo_movie": "Turbo: A Power Rangers Movie is \"a standalone sequel to Mighty Morphin Power Rangers: The Movie (1995)\"; its sets and costumes were reused in the Turbo TV season and its villain Maligore in In Space. Placed in the TV continuity (judgement).",
+      "once_and_always": "\"The film is a standalone sequel to Turbo: A Power Rangers Movie (1997) and Power Rangers Cosmic Fury (2023).\" Placed last in the TV continuity.",
+      "reboot_2017": "Power Rangers (film) is listed under 'Reboot' in the Power Rangers film table; \"the franchise was subsequently rebooted theatrically with Power Rangers in 2017.\"",
+      "boom": "Power Rangers (Boom! Studios): \"The whole event marked the conclusion of the original Power Rangers comic book continuity.\" Power Rangers Prime \"serves as a reboot to Boom!'s comic continuity\". A second reboot began in 2026."
+    }
+  },
+  "tv": [
+    {"title": "Mighty Morphin Power Rangers", "seasons": [["1", 60, "1993-08-28", "1994-05-23"], ["2", 52, "1994-07-21", "1995-05-20"], ["3", 33, "1995-09-02", "1995-11-27"]], "quote": "episodes1 = 60 | start1 = {{Start date|1993|8|28}} | end1 = {{End date|1994|5|23}}; episodes2 = 52 | 1994|7|21 .. 1995|5|20; episodes3 = 33 | 1995|9|2 .. 1995|11|27", "sentai": ["Kyoryu Sentai Zyuranger", "Gosei Sentai Dairanger", "Ninja Sentai Kakuranger"]},
+    {"title": "Mighty Morphin Alien Rangers", "eps": 10, "start": "1996-02-05", "end": "1996-02-17", "type": "miniseries", "sentai": ["Ninja Sentai Kakuranger"]},
+    {"title": "Power Rangers Zeo", "eps": 50, "start": "1996-04-20", "end": "1996-11-27", "sentai": ["Chouriki Sentai Ohranger"]},
+    {"title": "Power Rangers Turbo", "eps": 45, "start": "1997-04-19", "end": "1997-11-24", "sentai": ["Gekiso Sentai Carranger"]},
+    {"title": "Power Rangers in Space", "eps": 43, "start": "1998-02-06", "end": "1998-11-21", "sentai": ["Denji Sentai Megaranger"]},
+    {"title": "Power Rangers Lost Galaxy", "eps": 45, "start": "1999-02-06", "end": "1999-12-18", "sentai": ["Seijuu Sentai Gingaman"]},
+    {"title": "Power Rangers Lightspeed Rescue", "eps": 40, "start": "2000-02-12", "end": "2000-11-18", "sentai": ["Kyuukyuu Sentai GoGoFive"]},
+    {"title": "Power Rangers Time Force", "eps": 40, "start": "2001-02-03", "end": "2001-11-17", "sentai": ["Mirai Sentai Timeranger"]},
+    {"title": "Power Rangers Wild Force", "eps": 40, "start": "2002-02-09", "end": "2002-11-16", "sentai": ["Hyakujuu Sentai Gaoranger"]},
+    {"title": "Power Rangers Ninja Storm", "eps": 38, "start": "2003-02-15", "end": "2003-11-15", "sentai": ["Ninpuu Sentai Hurricaneger"]},
+    {"title": "Power Rangers Dino Thunder", "eps": 38, "start": "2004-02-14", "end": "2004-11-20", "sentai": ["Bakuryu Sentai Abaranger"]},
+    {"title": "Power Rangers S.P.D.", "eps": 38, "start": "2005-02-05", "end": "2005-11-14", "note": "list footnote: Episode 35 was aired later, on February 2, 2006", "sentai": ["Tokusou Sentai Dekaranger"]},
+    {"title": "Power Rangers Mystic Force", "eps": 32, "start": "2006-02-20", "end": "2006-11-13", "sentai": ["Maho Sentai Magiranger"]},
+    {"title": "Power Rangers Operation Overdrive", "eps": 32, "start": "2007-02-26", "end": "2007-11-12", "sentai": ["GoGo Sentai Boukenger"]},
+    {"title": "Power Rangers Jungle Fury", "eps": 32, "start": "2008-02-18", "end": "2008-11-03", "sentai": ["Juken Sentai Gekiranger"]},
+    {"title": "Power Rangers RPM", "eps": 32, "start": "2009-03-07", "end": "2009-12-26", "sentai": ["Engine Sentai Go-Onger"]},
+    {"title": "Mighty Morphin Power Rangers (re-version)", "eps": 32, "start": "2010-01-02", "end": "2010-08-28", "type": "re-edit"},
+    {"title": "Power Rangers Samurai / Super Samurai", "seasons": [["Samurai", 23, "2011-02-07", "2011-12-10"], ["Super Samurai", 22, "2012-02-18", "2012-12-15"]], "sentai": ["Samurai Sentai Shinkenger"]},
+    {"title": "Power Rangers Megaforce / Super Megaforce", "seasons": [["Megaforce", 22, "2013-02-02", "2013-12-07"], ["Super Megaforce", 20, "2014-02-15", "2014-11-22"]], "sentai": ["Tensou Sentai Goseiger", "Kaizoku Sentai Gokaiger"]},
+    {"title": "Power Rangers Dino Charge / Dino Super Charge", "seasons": [["Dino Charge", 22, "2015-02-07", "2015-12-12"], ["Dino Super Charge", 22, "2016-01-30", "2016-12-10"]], "sentai": ["Zyuden Sentai Kyoryuger"]},
+    {"title": "Power Rangers Ninja Steel / Super Ninja Steel", "seasons": [["Ninja Steel", 22, "2017-01-21", "2017-12-02"], ["Super Ninja Steel", 22, "2018-01-27", "2018-12-01"]], "sentai": ["Shuriken Sentai Ninninger"]},
+    {"title": "Power Rangers Beast Morphers", "seasons": [["1", 22, "2019-03-02", "2019-12-14"], ["2", 22, "2020-02-22", "2020-12-12"]], "sentai": ["Tokumei Sentai Go-Busters"]},
+    {"title": "Power Rangers Dino Fury", "seasons": [["1", 22, "2021-02-20", "2021-10-15"], ["2", 22, "2022-03-03", "2022-09-29"]], "note": "list: season 1 end 2021-10-15; footnote: complete season ended on December 18, 2021 on Nickelodeon; network Nickelodeon / Netflix, season 2 Netflix", "sentai": ["Kishiryu Sentai Ryusoulger"]},
+    {"title": "Power Rangers Cosmic Fury", "eps": 10, "start": "2023-09-29", "end": null, "note": "list: released1 = Start date 2023-9-29 (all episodes released that day)", "sentai": ["Uchu Sentai Kyuranger"]}
+  ],
+  "films": [
+    {"title": "Mighty Morphin Power Rangers: The Movie", "date": "1995-06-30", "quote": "film table: June 30, 1995; infobox released = {{Film date|1995|6|30}}"},
+    {"title": "Turbo: A Power Rangers Movie", "date": "1997-03-28", "quote": "film table: March 28, 1997; infobox {{Film date|1997|03|28}}"},
+    {"title": "Mighty Morphin Power Rangers: Once & Always", "date": "2023-04-19", "quote": "infobox released = {{Start date|2023|04|19}}"},
+    {"title": "Power Rangers (2017 film)", "date": "2017-03-24", "quote": "infobox {{Film date|2017|3|22|Regency Village Theater|2017|03|24|United States}}; the Power Rangers article also says it premiered in Berlin on March 17, 2017. The US release (March 24) is used because no cited source gives an earlier public release."}
+  ],
+  "comics_boom": [
+    ["Mighty Morphin Power Rangers (vol. 1)", "2016-01-13", "2020-10-21", "#0-55"],
+    ["Go Go Power Rangers", "2017-07-26", "2020-06-10", "#1-32; described as a prequel to MMPR"],
+    ["Mighty Morphin", "2020-11-04", "2022-08-03", "#1-22"],
+    ["Power Rangers", "2020-11-11", "2022-08-10", "#1-22"],
+    ["Mighty Morphin Power Rangers (vol. 2)", "2022-09-28", "2024-07-24", "#100-122"],
+    ["Power Rangers Unlimited: The Coinless", "2023-06-28", null, "limited series table"],
+    ["Power Rangers Unlimited: Hyperforce", "2023-07-19", null, "limited series table; 'The Hyperforce Rangers must protect the Morphin Grid from the armies of Mistress Vile.'"],
+    ["Power Rangers Prime", "2024-11-13", "2026-04-08", "#1-16; list table says Nov 13, 2024, main article text says Nov 14"],
+    ["Mighty Morphin Power Rangers: Once a Ranger", "2026-06-03", null, "#1- ongoing; second reboot"]
+  ],
+  "not_sourced": [
+    "In-universe years for every title: no cited source gives any.",
+    "TV specials (Secrets Revealed 1995-06-18 etc.) are in the Wikipedia specials index but left out of scope.",
+    "Sentai source mapping was taken from the dataset's existing super-sentai entries (which cite Wikipedia season articles); not re-read this run. Whether Cosmic Fury also adapts Ryusoulger footage (the existing entry says so) is not asserted here."
+  ]
+}

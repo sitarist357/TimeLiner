@@ -1,0 +1,98 @@
+[
+  {
+    "id": "reacher-books",
+    "universe": "jack-reacher",
+    "name": "Jack Reacher (novels and short story)",
+    "short_name": "Novels",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Lee Child's Jack Reacher novels (from 2020 co-written with his brother Andrew Child) plus the one short story with its own Wikipedia article. Order follows the in-story chronology list in the Wikipedia article on the novel series, which differs from publication order (Killing Floor, the first novel, is fifth in story order).",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Jack_Reacher_(novel_series)&oldid=1388880127",
+      "https://en.wikipedia.org/w/index.php?title=Jack_Reacher&oldid=1387756944"
+    ],
+    "notes": "Calendar: Gregorian. Only the first few entries have a story year in the Wikipedia list; the rest are ordered without years."
+  },
+  {
+    "id": "reacher-films",
+    "universe": "jack-reacher",
+    "name": "Jack Reacher (Tom Cruise films)",
+    "short_name": "Cruise films",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Jack Reacher (2012) and Jack Reacher: Never Go Back (2016) with Tom Cruise. Wikipedia describes the later Prime Video series as a reboot after these films, so it is a separate continuity.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Jack_Reacher_(film)&oldid=1387843810",
+      "https://en.wikipedia.org/w/index.php?title=Jack_Reacher:_Never_Go_Back&oldid=1384223320"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "reacher-prime-video",
+    "universe": "jack-reacher",
+    "name": "Reacher (Prime Video)",
+    "short_name": "Prime Video",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Amazon's Reacher series starring Alan Ritchson, and the spin-off Neagley. Season units run in release order; each season adapts one novel, but the show does not follow the novels' story order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Reacher_(TV_series)&oldid=1389231933",
+      "https://en.wikipedia.org/w/index.php?title=Neagley&oldid=1389271666"
+    ],
+    "notes": "No in-universe years are stated by the sources, so order is release order."
+  }
+]

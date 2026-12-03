@@ -1,0 +1,104 @@
+{
+ "_meta": {
+  "universe": "jack-reacher",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below; infobox and table values quoted per unit in the seed rel notes",
+  "continuity_split": "Three continuities: (1) reacher-books, the Lee Child / Andrew Child novels and the one short story with an article, in the story order given by the 'In-story chronology' list of the novel-series article; (2) reacher-films, the two Tom Cruise films (Jack Reacher, Never Go Back); (3) reacher-prime-video, the Alan Ritchson series and the Neagley spin-off. The Never Go Back article says the streaming series was 'a reboot', which is why the films and the series are separate. Books and screen are joined by adapts links (films and series seasons to the novels they adapt).",
+  "not_included": [
+   "Short stories without their own Wikipedia article: Deep Down (1986), Small Wars (1989), High Heat (novella, 1977), James Penney's New Identity, Guy Walks into a Bar, Everyone Talks, Not a Drill, No Room at the Motel, The Picture of the Lonely Diner, Maybe They Have a Tradition, Too Much Time, The Christmas Scorpion, The Fourth Man, Many Happy Returns, You Shook Me All Night Long, New Kid in Town (rule: short stories only if they have articles)",
+   "Crossover stories with other authors' characters (Good and Valuable Consideration with Nick Heller, Faking a Murderer with Temperance Brennan, Cleaning the Gold with Will Trent, Over Easy with Maggie Bird, Knowing You're Alive): no articles",
+   "No Middle Name: The Complete Collected Short Stories (collection, no article in the fetched text)",
+   "Audiobooks and the browser game mentioned in the Never Go Back article",
+   "Announced spin-offs other than Neagley: none found in the cited revisions"
+  ],
+  "in_universe": "The novel-series article's In-story chronology list gives story years for only: Second Son 1974, The Enemy 1990, The Secret 1992, Night School 1996, The Affair 1997. Killing Floor onward are listed in order without a year (the parenthetical years there are publication years, not story years). Films and TV articles give no in-universe years. Everything else is order-only or undated.",
+  "data_notes": "Jack Reacher (hand-written 2026-12-03 from Wikipedia revisions in the research file; ids prefixed reacher-). 31 book units in story order per the 'In-story chronology' list of the novel-series article (Second Son, The Enemy, The Secret, Night School, The Affair, then Killing Floor to Exit Strategy); story years only where that list gives them (1974, 1990, 1992, 1996, 1997), all other books order-only. Release dates are first-release dates from the article infoboxes (UK Bantam Press dates where the infobox lists UK first, e.g. 61 Hours 2010-03-18; A Wanted Man 2012-08-30 and Never Go Back 2013-08-29 differ from the series table's later US dates); for The Secret, Better Off Dead, No Plan B, In Too Deep and Exit Strategy no Wikipedia article was found, so the dates come from the novel-series table (full dates). The Midnight Line uses the table's 2017-11-07 (its infobox says only November 2017). Publisher is the UK Bantam Press for books whose infobox lists it, otherwise Delacorte Press. Films: premieres (2012-12-10 London, 2016-10-16 New Orleans) are not counted; first general release used. Reacher seasons 5 and 6 and Neagley season 2 are included as renewed with no date. Reacher season 4 and Neagley are dated 2026 in the cited revisions (both finished/premiered 2026-09-16).",
+  "questions": [
+   {
+    "q": "Should the short stories without their own Wikipedia article (Deep Down 1986, Small Wars 1989, High Heat 1977 novella, etc., most with story years in the Wikipedia list) be added?",
+    "default": "Excluded: the rule is short stories only if they have an article. Only Second Son is included."
+   },
+   {
+    "q": "Book publisher: use Bantam Press (UK, first-listed in infoboxes) or the US publisher (Putnam/Delacorte)?",
+    "default": "Bantam Press for books whose infobox lists it; Delacorte Press for later books whose infobox lists only Delacorte and for books taken from the series table."
+   },
+   {
+    "q": "Place Neagley relative to Reacher season 5?",
+    "default": "Release order (after season 4, before season 5): no source places it in story time."
+   }
+  ],
+  "cross_universe_links": [
+   "No existing dataset universe found for the author-crossover short stories (Nick Heller, Temperance Brennan/Bones, Will Trent, Maggie Bird), so none added."
+  ]
+ },
+ "revisions": {
+  "Jack Reacher": 1387756944,
+  "Jack Reacher (novel series)": 1388880127,
+  "Jack Reacher (film)": 1387843810,
+  "Jack Reacher: Never Go Back": 1384223320,
+  "Reacher (TV series)": 1389231933,
+  "Neagley": 1389271666,
+  "Second Son (short story)": 1384382193,
+  "Killing Floor (novel)": 1387677556,
+  "Die Trying (novel)": 1387677555,
+  "Tripwire (novel)": 1387677552,
+  "The Visitor (Child novel)": 1387677551,
+  "Echo Burning": 1387677547,
+  "Without Fail": 1387677542,
+  "Persuader (novel)": 1387677541,
+  "The Enemy (Child novel)": 1387677539,
+  "One Shot (novel)": 1387677534,
+  "The Hard Way (novel)": 1388063260,
+  "Bad Luck and Trouble": 1387677340,
+  "Nothing to Lose (novel)": 1387677336,
+  "Gone Tomorrow": 1387677334,
+  "61 Hours": 1387677331,
+  "Worth Dying For (novel)": 1387677328,
+  "The Affair (Child novel)": 1387677326,
+  "A Wanted Man": 1387677108,
+  "Never Go Back (novel)": 1387636365,
+  "Personal (novel)": 1387684759,
+  "Make Me (novel)": 1387677053,
+  "Night School (novel)": 1387676939,
+  "The Midnight Line": 1387684975,
+  "Past Tense (novel)": 1387676930,
+  "Blue Moon (Child novel)": 1387676860,
+  "The Sentinel (Child novel)": 1387636348
+ },
+ "dates": [
+  {
+   "title": "In-story chronology",
+   "quote": "1974 – Second Son (short story, 2011); 1990 – The Enemy (2004); 1992 – The Secret (2023); 1996 – Night School (2016); 1997 – The Affair (2011); Killing Floor (1997) ...",
+   "page": "Jack Reacher (novel series)"
+  },
+  {
+   "title": "Series table (publication)",
+   "quote": "Killing Floor March 1997 ... Better Off Dead 26 October 2021; No Plan B 25 October 2022; The Secret 24 October 2023; In Too Deep 21 October 2024; Exit Strategy 11 November 2025; Chrono. order column: The Enemy 1, The Secret 2, Night School 3, The Affair 4, Killing Floor 5 ... Exit Strategy 30",
+   "page": "Jack Reacher (novel series)"
+  },
+  {
+   "title": "Jack Reacher (film)",
+   "release": "2012-12-21",
+   "quote": "released in North America ... on December 21, 2012; infobox released = Film date 2012-12-10 Odeon Leicester Square / 2012-12-21 United States",
+   "page": "Jack Reacher (film)"
+  },
+  {
+   "title": "Never Go Back (film)",
+   "release": "2016-10-21",
+   "quote": "the film was released on October 21, 2016; 'released in 42 countries in conjunction with its United States and Canada debut'",
+   "page": "Jack Reacher: Never Go Back"
+  },
+  {
+   "title": "Reacher seasons",
+   "release": "S1 2022-02-04; S2 2023-12-15 to 2024-01-19; S3 2025-02-20 to 2025-03-27; S4 2026-08-12 to 2026-09-16",
+   "quote": "Series overview: released1 = 2022-02-04; start2 = 2023-12-15 end2 = 2024-01-19; start3 = 2025-02-20 end3 = 2025-03-27; start4 = 2026-08-12 end4 = 2026-09-16; 'renewed for a fifth season, based on the twentieth novel, Make Me, and a sixth season'; 'Principal photography for the fifth season began on July 20, 2026'",
+   "page": "Reacher (TV series)"
+  },
+  {
+   "title": "Neagley",
+   "release": "2026-09-16",
+   "quote": "The first season of Neagley premiered on September 16, 2026. In October 2026, the series was renewed for a second season.",
+   "page": "Neagley"
+  }
+ ]
+}

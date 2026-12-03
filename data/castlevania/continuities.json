@@ -1,0 +1,98 @@
+[
+  {
+    "id": "castlevania-original",
+    "universe": "castlevania",
+    "name": "Castlevania (original game chronology)",
+    "short_name": "Original games",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original Konami chronology. Story order follows the years on Wikipedia's Castlevania chronology template, which cites Konami's 2007 Japanese timeline page and the 2006 poster 'Castlevania The Timeline'. Four games (Legends, Circle of the Moon, the 1999 Nintendo 64 game and Legacy of Darkness) are marked there as retconned out of the official chronology; they stay here as adjacent entries with disputed years.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Template:Castlevania_chronology&oldid=1383841092",
+      "https://en.wikipedia.org/w/index.php?title=Castlevania&oldid=1388657878"
+    ],
+    "notes": "Games with no year in the chronology (Vampire Killer, Haunted Castle, Castlevania Chronicles, Dracula X, The Dracula X Chronicles, The Adventure ReBirth) are placed straight after the game they remake or re-imagine; that placement is a judgement call, not a sourced year."
+  },
+  {
+    "id": "castlevania-lords-of-shadow",
+    "universe": "castlevania",
+    "name": "Castlevania: Lords of Shadow (reboot)",
+    "short_name": "Lords of Shadow",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "MercurySteam's reboot trilogy. Wikipedia: Lords of Shadow \"is a reboot of the franchise\"; its own chronology on the Castlevania chronology template is separate from the original series.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Castlevania:_Lords_of_Shadow&oldid=1386309889",
+      "https://en.wikipedia.org/w/index.php?title=Template:Castlevania_chronology&oldid=1383841092"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "castlevania-netflix",
+    "universe": "castlevania",
+    "name": "Castlevania (Netflix animated series)",
+    "short_name": "Netflix series",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Netflix's adult animated Castlevania (2017-21), adapting Castlevania III: Dracula's Curse, and its sequel Castlevania: Nocturne (2023-), set 300 years later. Wikipedia describes them as an animated series 'based on' the games, so they are not part of the game chronology.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Castlevania_(TV_series)&oldid=1387197651",
+      "https://en.wikipedia.org/w/index.php?title=Castlevania:_Nocturne&oldid=1387197658"
+    ],
+    "notes": "Order: the original series, then Nocturne (a sequel set about 300 years later)."
+  }
+]

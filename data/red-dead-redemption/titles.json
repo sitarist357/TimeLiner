@@ -8,6 +8,7 @@
     "continuity": "rdr-revolver",
     "studio_brand": "rockstar-san-diego",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-2",
     "canon_tier": "core",
     "characters": [],
@@ -75,9 +76,18 @@
         "note": "Revolver characters appear in the Legends and Killers multiplayer pack of Redemption; Dan Houser says it is a separate universe"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Mario Migliardi",
+        "qid": "Q678441",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "red-dead-redemption",
@@ -88,6 +98,7 @@
     "continuity": "rdr-main",
     "studio_brand": "rockstar-san-diego",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-3",
     "canon_tier": "core",
     "characters": [],
@@ -160,9 +171,36 @@
         "note": "non-canon alternate-timeline expansion"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "John Hillcoat",
+        "qid": "Q552814",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Woody Jackson",
+        "qid": "Q55637894",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Bill Elm",
+        "qid": "Q96447975",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "red-dead-redemption-undead-nightmare",
@@ -173,6 +211,7 @@
     "continuity": "rdr-undead",
     "studio_brand": "rockstar-san-diego",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-3",
     "canon_tier": "core",
     "characters": [],
@@ -241,8 +280,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "red-dead-redemption-2",
@@ -253,6 +291,7 @@
     "continuity": "rdr-main",
     "studio_brand": "rockstar-games",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -325,9 +364,27 @@
         "note": "online component"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Dan Houser",
+        "qid": "Q935340",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Woody Jackson",
+        "qid": "Q55637894",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "red-dead-online",
@@ -338,6 +395,7 @@
     "continuity": "rdr-main",
     "studio_brand": "rockstar-games",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -405,8 +463,17 @@
         "note": "set one year before Redemption 2"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Dan Houser",
+        "qid": "Q935340",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

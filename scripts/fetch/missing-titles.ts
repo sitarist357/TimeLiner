@@ -35,7 +35,8 @@ for (const u of universes) {
 const file = `data/sources/research/missing-titles-${new Date().toISOString().slice(0, 10)}.json`;
 const resume: Record<string, any> = existsSync(file) ? read(file) : {};
 for (const id of only) delete resume[id];
-const out: Record<string, { groups: { qid: string; label: string; shared_by: number }[]; missing: { qid: string; label: string; type: string; date: string | null; enwiki: string | null }[] }> = {};
+type Cand = { qid: string; label: string; type: string; date: string | null; enwiki: string | null };
+const out: Record<string, { groups: { qid: string; label: string; shared_by: number }[]; missing: Cand[]; likely?: Cand[] }> = {};
 for (const u of universes) {
   if (only.length && !only.includes(u.id)) continue;
   const qids = [...new Set((all.get(u.id) ?? []).map((x: any) => x.external_ids?.wikidata).filter(Boolean))] as string[];
@@ -53,7 +54,14 @@ for (const u of universes) {
   const missing = m.map((b) => ({ qid: b.i.value.split('/').pop()!, label: b.iLabel?.value ?? '', type: b.type?.value ?? '', date: b.date?.value?.slice(0, 10) ?? null, enwiki: b.article?.value ?? null }))
     .filter((x) => !known.has(x.qid) && !/^Q\d+$/.test(x.label))
     .sort((a, b) => (a.date ?? '9999').localeCompare(b.date ?? '9999'));
-  out[u.id] = { groups, missing };
+  // "likely": the candidate's name shares a word with the universe or one of its franchise/series names, and no title
+  // of that name is in the universe already (many dataset titles have no Wikidata id). Drops list memberships such as
+  // "greatest films" lists that put unrelated films in a shared series.
+  const norm = (s: string) => s.toLowerCase().replace(/\(.*?\)|\[.*?\]/g, '').replace(/^(the|a|an) /, '').replace(/[^a-z0-9]+/g, '');
+  const names = new Set((all.get(u.id) ?? []).flatMap((x: any) => [norm(x.title), ...x.units.map((q: any) => norm(q.label ?? ''))]));
+  const words = new Set(`${u.name} ${groups.map((x) => x.label).join(' ')}`.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 3));
+  const likely = missing.filter((x) => !/short|video game/.test(x.type) && x.date && !names.has(norm(x.label)) && x.label.toLowerCase().split(/[^a-z0-9]+/).some((w: string) => words.has(w)));
+  out[u.id] = { groups, missing, likely };
   console.log(`${u.id}: ${missing.length} candidates (${groups.map((x) => x.label).join(', ')})`);
   } catch (e) { console.log(`${u.id}: query failed (${(e as Error).message}); rerun to retry`); }
   writeFileSync(file, JSON.stringify({ ...resume, ...out }, null, 1) + '\n');

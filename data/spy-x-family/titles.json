@@ -8,6 +8,7 @@
     "continuity": "spy-x-family-anime",
     "studio_brand": "wit-studio",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv-japan",
     "canon_tier": "core",
     "characters": [],
@@ -56,15 +57,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/List_of_Spy_%C3%97_Family_episodes",
-          "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Introduction Arc",
@@ -192,7 +184,16 @@
             "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
             "note": "The wiki lists episode 24 under both this arc and the Campbelldon Tennis Arc; it is kept with the earlier arc so segments do not overlap."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_Spy_%C3%97_Family_episodes",
+          "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-anime-s2",
@@ -224,15 +225,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "2"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/List_of_Spy_%C3%97_Family_episodes",
-          "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Imperial Scholars Mixer Arc",
@@ -276,7 +268,16 @@
             "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_Spy_%C3%97_Family_episodes",
+          "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-anime-s3",
@@ -308,15 +309,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "3"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/List_of_Spy_%C3%97_Family_episodes",
-          "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Loid's Past Arc",
@@ -374,7 +366,16 @@
             "source_url": "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935",
             "note": "The wiki lists episode 47 under both this arc and the Bus Hijacking Arc; it is kept with the earlier arc so segments do not overlap. The wiki shows \"4+\" episodes (47-50) at this revision; season 3 ended with episode 50."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/List_of_Spy_%C3%97_Family_episodes",
+          "https://spy-x-family.fandom.com/wiki/Story_Arcs?oldid=121935"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-anime-s4",
@@ -425,8 +426,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "spy-x-family-code-white",
@@ -437,6 +437,7 @@
     "continuity": "spy-x-family-anime",
     "studio_brand": "wit-studio",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -500,9 +501,27 @@
         "note": "original-story film with the TV cast"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Kazuhiro Furuhashi",
+        "qid": "Q377730",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Ichirō Ōkouchi",
+        "qid": "Q985992",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "spy-x-family-manga",
@@ -513,6 +532,7 @@
     "continuity": "spy-x-family-manga",
     "studio_brand": "tatsuya-endo",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "sho-nen-jump",
     "canon_tier": "core",
     "characters": [],
@@ -560,12 +580,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Introduction Arc",
@@ -617,7 +631,13 @@
             "n": 5,
             "title": "Mission 5"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v002",
@@ -649,12 +669,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Admissions Interview Arc",
@@ -724,7 +738,13 @@
             "n": 11,
             "title": "Mission 11"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v003",
@@ -756,12 +776,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Secret Police Arc",
@@ -817,7 +831,13 @@
             "n": 17,
             "title": "Mission 17"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v004",
@@ -849,12 +869,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Doggy Crisis Arc",
@@ -896,7 +910,13 @@
             "n": 23,
             "title": "Mission 23"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v005",
@@ -928,12 +948,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Midterm Exams Arc",
@@ -993,7 +1007,13 @@
             "n": 30,
             "title": "Mission 30"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v006",
@@ -1025,12 +1045,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Campbelldon Tennis Arc",
@@ -1090,7 +1104,13 @@
             "n": 37,
             "title": "Mission 37"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v007",
@@ -1122,12 +1142,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Imperial Scholars Mixer Arc",
@@ -1187,7 +1201,13 @@
             "n": 44,
             "title": "Mission 44"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v008",
@@ -1219,12 +1239,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Cruise Adventure Arc",
@@ -1278,7 +1292,13 @@
             "n": 53,
             "title": "Mission 53"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v009",
@@ -1310,12 +1330,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Cruise Adventure Arc",
@@ -1379,7 +1393,13 @@
             "n": 61,
             "title": "Mission 61"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v010",
@@ -1411,12 +1431,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Loid's Past Arc",
@@ -1468,7 +1482,13 @@
             "n": 66,
             "title": "Mission 66"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v011",
@@ -1500,12 +1520,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Friendship Schemes Arc",
@@ -1573,7 +1587,13 @@
             "n": 75,
             "title": "Mission 75"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v012",
@@ -1605,12 +1625,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Bus Hijacking Arc",
@@ -1678,7 +1692,13 @@
             "n": 84,
             "title": "Mission 84"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v013",
@@ -1710,12 +1730,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Wheeler Arc",
@@ -1779,7 +1793,13 @@
             "n": 92,
             "title": "Mission 92"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v014",
@@ -1811,12 +1831,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Term Finals Arc",
@@ -1876,7 +1890,13 @@
             "n": 99,
             "title": "Mission 99"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v015",
@@ -1908,12 +1928,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Love and War Arc",
@@ -1981,7 +1995,13 @@
             "n": 108,
             "title": "Mission 108"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v016",
@@ -2013,12 +2033,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Term Break Arc",
@@ -2104,7 +2118,13 @@
             "n": 118,
             "title": "Mission 118"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v017",
@@ -2136,12 +2156,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Poacher Hunting Arc",
@@ -2209,7 +2223,13 @@
             "n": 127,
             "title": "Mission 127"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-v018",
@@ -2241,12 +2261,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "TV Island Arc",
@@ -2332,7 +2346,13 @@
             "n": 137,
             "title": "Mission 137"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       },
       {
         "id": "spy-x-family-manga-uncollected",
@@ -2364,12 +2384,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Hospital Investigation Arc",
@@ -2429,12 +2443,27 @@
             "n": 144,
             "title": "Mission 144"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Spy_%C3%97_Family_chapters&oldid=1387133426"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Tatsuya Endō",
+        "qid": "Q3981526",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

@@ -1,0 +1,54 @@
+{
+ "_meta": {
+  "universe": "the-crow",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (Wikipedia), revisions below; infobox release fields and prose quoted in each unit's rel note",
+  "continuity_split": "Eight continuities. crow-comic-original (O'Barr's 1989 Caliber series), one each for the later comic runs where Wikipedia says each takes a new avatar or take (Kitchen Sink 1996-98 miniseries, London Night Crow/Razor 1998, Image 1999, IDW 2012-2020), crow-films-original (1994 film and its stand-alone sequels City of Angels, Salvation, Wicked Prayer, plus the 1997 City of Angels game), crow-tv-stairway-to-heaven (Wikipedia: 'an alternative sequel to the film' that 'ignores the film's sequels'), crow-2024-film (reboot). Wikipedia does not literally say each comic publisher's run is a separate continuity; splitting by publisher run is a judgement call based on 'a new avatar in each series' (Kitchen Sink) and 'yet another take' (Image).",
+  "not_included": [
+   "Sumerian Comics reprints (from October 2024, Dead Time #1-3): reprints, no new story dated in the cited text",
+   "Tundra reprints and the 1993 Kitchen Sink graphic novel, the Graphitti hardcover, 2002 Pocket Books and Gallery Books editions: reprints of the 1989 series",
+   "IDW one-shots The X-Files/The Crow: Conspiracy (2014) and Hark the Herald (2019); the Kitchen Sink one-shot (not named in the cited text)",
+   "The Crow novels 1995-2001 (the franchise article lists eight tie-in novels, including Wicked Prayer by Norman Partridge): tie-ins without articles checked",
+   "Soundtracks, the collectible card game by Heartbreaker Press and Target Games, and cancelled projects (The Crow: The Bride, The Crow: 2037, The Crow: Lazarus)",
+   "Caliber Presents #1 'Inertia' and the unpublished fifth issue 'Death': mentioned in the 1989 title's note"
+  ],
+  "in_universe": "No source gives an in-universe year for any Crow work; the 1994 film is set in Detroit on Devil's Night but no year is stated, so everything is relative/undated and ordered-only. Order is release order inside each continuity.",
+  "data_notes": "The Crow was hand-seeded on 2026-12-03 from Wikipedia revisions cited per unit. It has eight continuities: the original 1989 Caliber comic; four later comic runs, each a separate publisher run with its own avatar/take (Kitchen Sink 1996-98, London Night's Crow/Razor 1998, Image 1999, IDW 2012-2020), listed at series level with year-only dates from the franchise and comics articles; the 1994 film with City of Angels, Salvation, Wicked Prayer and the 1997 game as a loose film line (each is called a stand-alone sequel); the 1998 TV series, which ignores the film sequels; and the 2024 reboot. Release dates: Salvation uses the 2001-03-20 direct-to-video date (the 2000-09-15 Spokane test run is a venue release; the franchise article's January 23, 2000 is a conflicting date, not used); Wicked Prayer uses 2005-07-19 (the Seattle 2005-06-03 date is a festival); the 2024 film uses France 2024-08-21, the first release. Wicked Prayer is also an adaptation of Norman Partridge's 2000 novel (not in the dataset).",
+  "questions": [
+   {"q": "Should the Kitchen Sink miniseries each be their own continuity (each has a new avatar) rather than units of one title?", "default": "One continuity and one series-level title with five units, ordered by year."},
+   {"q": "Should the 1997 City of Angels game sit in the films continuity?", "default": "Yes, as an adjacent tie-in with an adapts link to the 1996 film."},
+   {"q": "Should the 1998 TV series be linked as a sequel to the 1994 film?", "default": "Yes, a sequel link to the 1994 film plus ignores links to the three film sequels, in its own continuity."},
+   {"q": "Add the Crow novels (1995-2001) or Sumerian reprints?", "default": "No: tie-ins without checked articles and reprints."}
+  ],
+  "cross_universe_links": [
+   "The Crow (2024 film): Lionsgate, Rupert Sanders; no dataset universe link added.",
+   "X-Files: IDW's 2014 one-shot The X-Files/The Crow: Conspiracy would cross over with an X-Files title if that universe exists; not added.",
+   "Mighty Morphin Power Rangers: Wikipedia notes a City of Angels cast member from it; no title-level link."
+  ]
+ },
+ "revisions": {
+  "The Crow (comics)": 1379649144,
+  "The Crow (franchise)": 1388608085,
+  "The Crow (1994 film)": 1387237363,
+  "The Crow: City of Angels": 1382959621,
+  "The Crow: Salvation": 1385981266,
+  "The Crow: Wicked Prayer": 1382363101,
+  "The Crow (2024 film)": 1386310915,
+  "The Crow: Stairway to Heaven": 1379649204,
+  "The Crow: City of Angels (video game)": 1382960147
+ },
+ "dates": [
+  {"title": "The Crow (1989 comic)", "release": "1989-02 to 1989-05", "quote": "The character's first limited series was The Crow #1-4 (February-May 1989)", "page": "The Crow (comics)"},
+  {"title": "Kitchen Sink miniseries", "release": "1996 to 1998", "quote": "From 1996-98, Kitchen Sink published five mini-series and a one-shot; franchise list: Dead Time (1996), Flesh & Blood (1996), City of Angels (1996), Wild Justice (1996), Waking Nightmares (1997-1998)", "page": "The Crow (comics) / The Crow (franchise)"},
+  {"title": "Crow/Razor: Kill the Pain", "release": "1998 to 1999-02", "quote": "London Night Studios published The Crow/Razor: Kill the Pain in 1998 ... 'The Lost Chapter' in February 1999", "page": "The Crow (comics)"},
+  {"title": "The Crow (Image)", "release": "1999 to 1999-11", "quote": "In 1999, Image Comics released a new Crow comic series ... ten issues, ending in November of that year", "page": "The Crow (comics)"},
+  {"title": "IDW series", "release": "2012-07; 2013; 2013; 2014; 2018; 2019; 2020", "quote": "In July 2012, IDW Publishing published a new five-issue Crow series, The Crow: Death and Rebirth ... Skinning the Wolves (2013), Curare (2013), Pestilence (2014), Memento Mori (2018), Hack/Slash (2019) and Lethe (2020)", "page": "The Crow (comics)"},
+  {"title": "The Crow (1994 film)", "release": "1994-05-13", "quote": "released = Film date 1994|05|13|United States", "page": "The Crow (1994 film)"},
+  {"title": "The Crow: City of Angels", "release": "1996-08-30", "quote": "released = Film date 1996|8|30; 'a stand-alone sequel'", "page": "The Crow: City of Angels"},
+  {"title": "City of Angels (game)", "release": "1997-02", "quote": "PlayStation NA February 26, 1997; Windows NA February 1997, EU April 1997", "page": "The Crow: City of Angels (video game)"},
+  {"title": "The Crow: Salvation", "release": "2001-03-20", "quote": "received a one week 'test run' theatrical release in Spokane, Washington on September 15, 2000 before going direct to video on March 20, 2001", "page": "The Crow: Salvation"},
+  {"title": "The Crow: Wicked Prayer", "release": "2005-07-19", "quote": "released = Film date 2005|06|03|Seattle|2005|07|19|United States", "page": "The Crow: Wicked Prayer"},
+  {"title": "The Crow: Stairway to Heaven", "release": "1998-09-25 to 1999-05-22", "quote": "originally aired from September 25, 1998, to May 22, 1999, consisting of 22 episodes", "page": "The Crow: Stairway to Heaven"},
+  {"title": "The Crow (2024 film)", "release": "2024-08-21", "quote": "released = Film date 2024|8|21|France|2024|8|23|United States and United Kingdom", "page": "The Crow (2024 film)"}
+ ]
+}

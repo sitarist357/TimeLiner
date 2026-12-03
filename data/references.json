@@ -1,0 +1,144 @@
+[
+ {
+  "id": "bond-eon-films",
+  "universe": "james-bond",
+  "continuities": ["bond-eon-classic", "bond-eon-craig"],
+  "types": ["film"],
+  "page": "List of James Bond films",
+  "extract": {
+   "kind": "table",
+   "title": "^Title$",
+   "date": "^Year$",
+   "section": "^Eon films$"
+  },
+  "checks": ["missing", "date", "placement", "order", "extra"],
+  "note": "Wikipedia's complete list of Eon Productions films, in release order (which is also the story order of both Eon continuities)."
+ },
+ {
+  "id": "bond-non-eon-films",
+  "universe": "james-bond",
+  "types": ["film", "special"],
+  "page": "List of James Bond films",
+  "extract": {
+   "kind": "table",
+   "title": "^Title$",
+   "date": "^Year$",
+   "section": "^Non-Eon films$"
+  },
+  "checks": ["missing", "date"],
+  "note": "Wikipedia's list of the non-Eon Bond films."
+ },
+ {
+  "id": "bond-fleming-books",
+  "universe": "james-bond",
+  "continuities": ["bond-fleming"],
+  "types": ["novel", "novella", "short-story", "anthology", "reference"],
+  "page": "List of James Bond novels and short stories",
+  "extract": {
+   "kind": "table",
+   "title": "^Title$",
+   "date": "^Date$",
+   "section": "^Books, by publication sequence$"
+  },
+  "checks": ["missing", "date", "placement"],
+  "note": "Fleming's own books, by publication."
+ },
+ {
+  "id": "bond-fleming-chronology",
+  "universe": "james-bond",
+  "continuities": ["bond-fleming"],
+  "types": ["novel", "novella", "short-story", "anthology", "reference"],
+  "page": "List of James Bond novels and short stories",
+  "extract": {
+   "kind": "table",
+   "title": "^Episode$",
+   "order": "^Griswold chronology$",
+   "section": "^Fictional chronologies$"
+  },
+  "checks": ["order"],
+  "note": "John Griswold's fictional chronology of the Fleming stories (years only; entries in the same year keep the page's order)."
+ },
+ {
+  "id": "bond-continuation-books",
+  "universe": "james-bond",
+  "types": ["novel", "novella", "short-story", "anthology", "reference"],
+  "page": "List of James Bond novels and short stories",
+  "extract": {
+   "kind": "table",
+   "title": "^Title$",
+   "date": "^Date$",
+   "section": "^(1968|1981|1996|2008|Young Bond|The Moneypenny|Double O|Felix Leiter|The Q Mysteries)"
+  },
+  "checks": ["missing", "date"],
+  "note": "Continuation and spin-off books after Fleming."
+ },
+ {
+  "id": "marvel-2099-titles",
+  "universe": "marvel",
+  "continuities": ["marvel-2099-comics", "marvel-2099-earth-2099", "marvel-knights-2099"],
+  "types": ["comic", "graphic-novel", "crossover-event", "one-shot"],
+  "page": "Marvel 2099",
+  "extract": {
+   "kind": "table",
+   "title": "^Title$",
+   "date": "^Date$"
+  },
+  "checks": ["missing", "date", "placement"],
+  "note": "The 2099 series and one-shots table of the Marvel 2099 article."
+ },
+ {
+  "id": "new-universe-titles",
+  "universe": "marvel",
+  "continuities": ["new-universe"],
+  "types": ["comic", "graphic-novel", "crossover-event", "one-shot"],
+  "page": "New Universe",
+  "extract": {
+   "kind": "list",
+   "section": "^Original titles$"
+  },
+  "checks": ["missing", "placement"],
+  "note": "The New Universe article's list of its original 1986 titles."
+ },
+ {
+  "id": "marvel-events",
+  "universe": "marvel",
+  "types": ["comic", "graphic-novel", "crossover-event", "one-shot"],
+  "page": "Publication history of Marvel Comics crossover events",
+  "extract": {
+   "kind": "table",
+   "title": "^Event$",
+   "date": "^Date$"
+  },
+  "checks": ["missing", "date"],
+  "note": "Wikipedia's tables of Marvel crossover events and limited-series events, by decade."
+ },
+ {
+  "id": "dc-events",
+  "universe": "dc",
+  "types": ["comic", "graphic-novel", "crossover-event", "one-shot"],
+  "page": "Publication history of DC Comics crossover events",
+  "extract": {
+   "kind": "table",
+   "title": "^Event$",
+   "date": "^Date$"
+  },
+  "checks": ["missing", "date"],
+  "note": "Wikipedia's tables of DC crossover events by era (intercompany crossovers are a separate table and not read)."
+ },
+ {
+  "id": "star-wars-canon-comics",
+  "universe": "star-wars",
+  "continuities": ["sw-canon"],
+  "types": ["comic", "graphic-novel", "crossover-event", "one-shot"],
+  "page": "List of Star Wars comic books",
+  "extract": {
+   "kind": "table",
+   "title": "^Title",
+   "date": "^Publishing Date",
+   "section": "^(The High Republic|Fall of the Jedi|Reign of the Empire|Age of Rebellion|The New Republic|Rise of the First Order)$"
+  },
+  "checks": ["missing", "date", "placement"],
+  "skip": "^(TBA|TBD)$",
+  "note": "Canon comics by story era (the Legends and adaptation tables are not read here)."
+ }
+]

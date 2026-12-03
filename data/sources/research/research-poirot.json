@@ -1,0 +1,539 @@
+{
+ "_meta": {
+  "universe": "poirot",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below",
+  "continuity_split": "poirot-christie-books (33 novels + 5 all-Poirot collections); poirot-hannah-books (Sophie Hannah's six authorised continuation novels, a judgement call: Wikipedia calls them 'continuation novels sanctioned by the estate of Agatha Christie' written by a different author, so they are kept apart and linked to the Christie novel they follow); poirot-itv-suchet (ITV's Agatha Christie's Poirot, 13 series); poirot-branagh-films (2017, 2022, 2023, each a sequel to the previous per Wikipedia); poirot-ustinov-films (six films 1978-1988, three cinema and three CBS TV films); poirot-finney-1974 (standalone); poirot-trevor-films (Austin Trevor 1931-34, three films); poirot-alphabet-murders-1965 (Tony Randall comedy, standalone). Each screen line is its own continuity; screen titles link to books with 'adapts'.",
+  "not_included": [
+   "Three Blind Mice and Other Stories, The Adventure of the Christmas Pudding, Double Sin and Other Stories, The Regatta Mystery, Problem at Pollensa Bay, Hercule Poirot's Casebook and other mixed or compilation collections: they mix Poirot with other detectives or reprint earlier stories",
+   "Individual Poirot short stories: not main entries",
+   "Black Coffee (play) and Charles Osborne's novelisations; other Christie plays",
+   "Zagadka Endkhauza (Anatoly Ravikovich, 1989) and A titokzatos stylesi eset (Pal Macsai, 2023): foreign one-off adaptations named in the Hercule Poirot article, not in the brief's list",
+   "Agatha Christie's Great Detectives Poirot and Marple (anime), BBC Radio and Audible productions, stage versions and video games: other media, not requested",
+   "The 2024-26 Branagh follow-up: no fourth film is announced (Wikipedia, Hercule Poirot film series: in October 2024 producer James Prichard 'hinted at possible future installments'; in September 2026 Branagh said he is open to returning and interested in Hercule Poirot's Christmas)",
+   "Miss Marple and other Christie detectives: out of scope"
+  ],
+  "in_universe": "Christie's novels are set contemporaneously with their writing (Wikipedia, Agatha Christie's Poirot) and she rarely states years, so book units are relative except The Mysterious Affair at Styles (16 July 1916, Hercule Poirot article, stated) and Murder in Mesopotamia (events 'three years earlier' than 1936, inferred 1933). Hannah's Monogram Murders is set in 1929 (stated). ITV series are set 'roughly in chronological order between 1935 and 1939' (inferred range recorded on every series unit). Screen films: Branagh 2017 1934, 2022 1937, 2023 1947 (plot text and categories); Ustinov Nile 1937, Evil Under the Sun 1941 (category); Finney 1935 (plot: December 1935). Other units relative.",
+  "data_notes": "Hercule Poirot (universe `poirot`): eight continuities. Book release dates are the first BOOK publication anywhere (US or UK edition; each note says which and gives the other), taken from the infobox and edition lists of each novel's article; where the source gives only a month or year the date is month- or year-precision (The Hollow 1946, The Labours of Hercules 1947 and The Under Dog 1951 are year only). Earlier magazine serialisations (often US, e.g. Saturday Evening Post, Collier's) are named in the notes but not used, because they are not books; Roger Ackroyd's 1925 London Evening News serialisation and The Murder on the Links' 1922 Grand Magazine serialisation would move those dates earlier. ITV series dates are the UK broadcast dates from the series overview. Screen release dates are general releases, not premieres (Branagh 2017: UK 3 Nov 2017, not the 2 Nov Royal Albert Hall premiere; Death on the Nile 2022: 11 Feb 2022 UK/US rather than the 9 Feb 2022 France/South Korea date that the article calls a world premiere; A Haunting in Venice: 15 Sep 2023 US rather than the 11 Sep Leicester Square premiere; 1974 film: 22 Nov 1974 UK from the text, the infobox says 21 Nov). The ITV series is linked to every Poirot book in the dataset because Wikipedia says it 'adapted every single novel and short story Christie had written about Poirot'. Hannah's last two novels (Silent Night 2023, The Last Death of the Year 2025) have no Wikipedia article in the cited revisions, so only the year from Sophie Hannah's article is used. The Hercule Poirot article writes the fourth novel as Kingfisher Hall, while its own article and the Sophie Hannah article use Kingfisher Hill.",
+  "questions": [
+   {
+    "q": "Release date basis: first BOOK publication versus first publication of any kind (magazine serialisation). Serialisations often come first (Ackroyd 1925, Links 1922-23, End House June 1931, Orient Express September 1933 and others).",
+    "default": "First book publication anywhere, with the serialisation noted on each title."
+   },
+   {
+    "q": "Sophie Hannah's novels as a separate continuity from Christie's: authorised continuations by another author, set inside Christie's timeline (Monogram Murders in 1929, between Blue Train and End House).",
+    "default": "Separate continuity poirot-hannah-books, linked to the Christie novel it follows with a 'continues' link."
+   },
+   {
+    "q": "No fourth Branagh Poirot film is announced as of the cited article (September 2026: Branagh open to returning, interested in Hercule Poirot's Christmas). Add an upcoming placeholder?",
+    "default": "No placeholder; add when a source announces one."
+   },
+   {
+    "q": "Extra screen lines added beyond the brief's list: Austin Trevor's 1931-34 films and Tony Randall's 1965 Alphabet Murders. Keep?",
+    "default": "Kept, each as its own continuity."
+   },
+   {
+    "q": "Peter Ustinov's three CBS television films (Thirteen at Dinner, Dead Man's Folly, Murder in Three Acts) are modelled as films in the Ustinov continuity.",
+    "default": "Kept in poirot-ustinov-films as film-type titles."
+   },
+   {
+    "q": "Should the ITV series be split into episodes (70) or the 13 series units with adapts links to every book?",
+    "default": "13 series units; episode-to-book mapping is not sourced in the cited articles."
+   },
+   {
+    "q": "Do the all-Poirot short-story collections belong with the novels as titles of type anthology?",
+    "default": "Yes, five all-Poirot collections are included as anthology titles in release order."
+   }
+  ],
+  "cross_universe_links": []
+ },
+ "revisions": {
+  "Hercule Poirot": 1388607940,
+  "The Mysterious Affair at Styles": 1384224398,
+  "The Murder on the Links": 1384853442,
+  "Poirot Investigates": 1384862683,
+  "The Murder of Roger Ackroyd": 1384224826,
+  "The Big Four (novel)": 1384449842,
+  "The Mystery of the Blue Train": 1387955735,
+  "Peril at End House": 1384227552,
+  "Lord Edgware Dies": 1384667359,
+  "Murder on the Orient Express": 1384708785,
+  "Three Act Tragedy": 1384246632,
+  "Death in the Clouds": 1384224389,
+  "The A.B.C. Murders": 1384698054,
+  "Murder in Mesopotamia": 1384246637,
+  "Cards on the Table": 1384223927,
+  "Murder in the Mews": 1384252651,
+  "Dumb Witness": 1384246641,
+  "Death on the Nile": 1384229482,
+  "Appointment with Death": 1384246383,
+  "Hercule Poirot's Christmas": 1384246642,
+  "Sad Cypress": 1384245209,
+  "One, Two, Buckle My Shoe (novel)": 1384270283,
+  "Evil Under the Sun": 1384234718,
+  "Five Little Pigs": 1384235766,
+  "The Hollow": 1384234238,
+  "The Labours of Hercules": 1385516304,
+  "Taken at the Flood": 1384247057,
+  "The Under Dog and Other Stories": 1386836239,
+  "Mrs McGinty's Dead": 1386909096,
+  "After the Funeral": 1384226598,
+  "Hickory Dickory Dock (novel)": 1384247077,
+  "Dead Man's Folly": 1384243752,
+  "Cat Among the Pigeons": 1384247187,
+  "The Clocks": 1384247198,
+  "Third Girl": 1384247201,
+  "Hallowe'en Party": 1386953412,
+  "Elephants Can Remember": 1384245439,
+  "Poirot's Early Cases": 1387007841,
+  "Curtain: Poirot's Last Case": 1387383198,
+  "The Monogram Murders": 1384427660,
+  "Closed Casket (novel)": 1388055259,
+  "The Mystery of Three Quarters": 1388666634,
+  "The Killings at Kingfisher Hill": 1388849944,
+  "Sophie Hannah": 1372991051,
+  "Agatha Christie's Poirot": 1387272715,
+  "Murder on the Orient Express (2017 film)": 1387850885,
+  "Death on the Nile (2022 film)": 1387869013,
+  "A Haunting in Venice": 1381195893,
+  "Death on the Nile (1978 film)": 1388343384,
+  "Evil Under the Sun (1982 film)": 1369258642,
+  "Thirteen at Dinner (film)": 1385200926,
+  "Dead Man's Folly (film)": 1370079388,
+  "Murder in Three Acts": 1388607013,
+  "Appointment with Death (film)": 1387208688,
+  "Murder on the Orient Express (1974 film)": 1388390908,
+  "Alibi (1931 film)": 1347583961,
+  "Black Coffee (1931 film)": 1356628903,
+  "Lord Edgware Dies (film)": 1372984418,
+  "The Alphabet Murders": 1375556117
+ },
+ "dates": [
+  {
+   "title": "The Mysterious Affair at Styles",
+   "release": "1920-10",
+   "quote": "Wikipedia The Mysterious Affair at Styles: first book publication anywhere. First Poirot novel (Christie's first book)",
+   "page": "The Mysterious Affair at Styles"
+  },
+  {
+   "title": "The Murder on the Links",
+   "release": "1923-03",
+   "quote": "Wikipedia The Murder on the Links: first book publication anywhere. Release date: Dodd, Mead (New York), March 1923; the Bodley Head (UK) edition followed in May 1923",
+   "page": "The Murder on the Links"
+  },
+  {
+   "title": "Poirot Investigates",
+   "release": "1924-03",
+   "quote": "Wikipedia Poirot Investigates: first book publication anywhere. Collection of eleven Poirot stories",
+   "page": "Poirot Investigates"
+  },
+  {
+   "title": "The Murder of Roger Ackroyd",
+   "release": "1926-06",
+   "quote": "Wikipedia The Murder of Roger Ackroyd: first book publication anywhere. Release date: William Collins first edition, June 1926 (the article gives only the month); Dodd, Mead (New York) published it on 19 June 1926",
+   "page": "The Murder of Roger Ackroyd"
+  },
+  {
+   "title": "The Big Four",
+   "release": "1927-01-27",
+   "quote": "Wikipedia The Big Four (novel): first book publication anywhere. Release date: William Collins and Sons (London), 27 January 1927 (infobox and edition list).",
+   "page": "The Big Four (novel)"
+  },
+  {
+   "title": "The Mystery of the Blue Train",
+   "release": "1928-03-29",
+   "quote": "Wikipedia The Mystery of the Blue Train: first book publication anywhere. Release date: William Collins and Sons (London), 29 March 1928 (infobox and edition list).",
+   "page": "The Mystery of the Blue Train"
+  },
+  {
+   "title": "Peril at End House",
+   "release": "1932-02",
+   "quote": "Wikipedia Peril at End House: first book publication anywhere. Release date: Dodd, Mead (New York), February 1932; the Collins Crime Club (UK) edition followed in March 1932",
+   "page": "Peril at End House"
+  },
+  {
+   "title": "Lord Edgware Dies",
+   "release": "1933-09",
+   "quote": "Wikipedia Lord Edgware Dies: first book publication anywhere. Release date: Collins Crime Club (London), September 1933 (infobox); the Dodd, Mead US edition is dated only 1933",
+   "page": "Lord Edgware Dies"
+  },
+  {
+   "title": "Murder on the Orient Express",
+   "release": "1934-01-01",
+   "quote": "Wikipedia Murder on the Orient Express: first book publication anywhere. Release date: Collins Crime Club (London), 1 January 1934 (edition list); the US Dodd, Mead edition is dated only 1934",
+   "page": "Murder on the Orient Express"
+  },
+  {
+   "title": "Three Act Tragedy",
+   "release": "1934-10",
+   "quote": "Wikipedia Three Act Tragedy: first book publication anywhere. Release date: Dodd, Mead (US), October 1934 (infobox); the Collins Crime Club (UK) edition followed in January 1935",
+   "page": "Three Act Tragedy"
+  },
+  {
+   "title": "Death in the Clouds",
+   "release": "1935-03-10",
+   "quote": "Wikipedia Death in the Clouds: first book publication anywhere. Release date: Dodd, Mead (New York), 10 March 1935, titled Death in the Air; the Collins Crime Club (UK) edition followed in July 1935.",
+   "page": "Death in the Clouds"
+  },
+  {
+   "title": "The A.B.C. Murders",
+   "release": "1936-01-06",
+   "quote": "Wikipedia The A.B.C. Murders: first book publication anywhere. Release date: Collins Crime Club (London), 6 January 1936; the Dodd, Mead US edition is dated 14 February 1936",
+   "page": "The A.B.C. Murders"
+  },
+  {
+   "title": "Murder in Mesopotamia",
+   "release": "1936-07-06",
+   "quote": "Wikipedia Murder in Mesopotamia: first book publication anywhere. Release date: Collins Crime Club (London), 6 July 1936; the US edition followed later in 1936",
+   "page": "Murder in Mesopotamia"
+  },
+  {
+   "title": "Cards on the Table",
+   "release": "1936-11-02",
+   "quote": "Wikipedia Cards on the Table: first book publication anywhere. Release date: Collins Crime Club (London), 2 November 1936; the US edition followed in 1937",
+   "page": "Cards on the Table"
+  },
+  {
+   "title": "Murder in the Mews and Other Stories",
+   "release": "1937-03-15",
+   "quote": "Wikipedia Murder in the Mews: first book publication anywhere. Collection of four Poirot novellas",
+   "page": "Murder in the Mews"
+  },
+  {
+   "title": "Dumb Witness",
+   "release": "1937-07-05",
+   "quote": "Wikipedia Dumb Witness: first book publication anywhere. Release date: Collins Crime Club (London), 5 July 1937; the US edition (Poirot Loses a Client) followed later in 1937",
+   "page": "Dumb Witness"
+  },
+  {
+   "title": "Death on the Nile",
+   "release": "1937-11-01",
+   "quote": "Wikipedia Death on the Nile: first book publication anywhere. Release date: Collins Crime Club (UK), 1 November 1937; the US Dodd, Mead edition followed the next year.",
+   "page": "Death on the Nile"
+  },
+  {
+   "title": "Appointment with Death",
+   "release": "1938-05-02",
+   "quote": "Wikipedia Appointment with Death: first book publication anywhere. Release date: Collins Crime Club (UK), 2 May 1938; the US edition followed later in 1938",
+   "page": "Appointment with Death"
+  },
+  {
+   "title": "Hercule Poirot's Christmas",
+   "release": "1938-12-19",
+   "quote": "Wikipedia Hercule Poirot's Christmas: first book publication anywhere. Release date: Collins Crime Club (UK), 19 December 1938 (copyright-dated 1939); US edition (Murder for Christmas) February 1939",
+   "page": "Hercule Poirot's Christmas"
+  },
+  {
+   "title": "Sad Cypress",
+   "release": "1940-03",
+   "quote": "Wikipedia Sad Cypress: first book publication anywhere. Release date: Collins Crime Club (UK), March 1940; the US edition followed later in 1940",
+   "page": "Sad Cypress"
+  },
+  {
+   "title": "One, Two, Buckle My Shoe",
+   "release": "1940-11",
+   "quote": "Wikipedia One, Two, Buckle My Shoe (novel): first book publication anywhere. Release date: Collins Crime Club (UK), November 1940; US edition (The Patriotic Murders) February 1941",
+   "page": "One, Two, Buckle My Shoe (novel)"
+  },
+  {
+   "title": "Evil Under the Sun",
+   "release": "1941-06",
+   "quote": "Wikipedia Evil Under the Sun: first book publication anywhere. Release date: Collins Crime Club (UK), June 1941; US edition October 1941",
+   "page": "Evil Under the Sun"
+  },
+  {
+   "title": "Five Little Pigs",
+   "release": "1942-05",
+   "quote": "Wikipedia Five Little Pigs: first book publication anywhere. Release date: Dodd, Mead (US), May 1942, titled Murder in Retrospect; the article calls this the \"true first\" edition",
+   "page": "Five Little Pigs"
+  },
+  {
+   "title": "The Hollow",
+   "release": "1946",
+   "quote": "Wikipedia The Hollow: first book publication anywhere. Release date: first published in the United States by Dodd, Mead in 1946 (the article gives no month); the UK Collins Crime Club edition followed in November 1946 (so the year is the most the source supports).",
+   "page": "The Hollow"
+  },
+  {
+   "title": "The Labours of Hercules",
+   "release": "1947",
+   "quote": "Wikipedia The Labours of Hercules: first book publication anywhere. Collection of twelve connected Poirot cases",
+   "page": "The Labours of Hercules"
+  },
+  {
+   "title": "Taken at the Flood",
+   "release": "1948-03",
+   "quote": "Wikipedia Taken at the Flood: first book publication anywhere. Release date: Dodd, Mead (US), March 1948, titled There Is a Tide...; the UK edition followed in November 1948.",
+   "page": "Taken at the Flood"
+  },
+  {
+   "title": "The Under Dog and Other Stories",
+   "release": "1951",
+   "quote": "Wikipedia The Under Dog and Other Stories: first book publication anywhere. Collection of Poirot stories",
+   "page": "The Under Dog and Other Stories"
+  },
+  {
+   "title": "Mrs McGinty's Dead",
+   "release": "1952-02",
+   "quote": "Wikipedia Mrs McGinty's Dead: first book publication anywhere. Release date: Dodd, Mead (US), February 1952; UK Collins Crime Club 3 March 1952",
+   "page": "Mrs McGinty's Dead"
+  },
+  {
+   "title": "After the Funeral",
+   "release": "1953-03",
+   "quote": "Wikipedia After the Funeral: first book publication anywhere. Release date: Dodd, Mead (US), March 1953, titled Funerals are Fatal; UK Collins Crime Club 18 May 1953",
+   "page": "After the Funeral"
+  },
+  {
+   "title": "Hickory Dickory Dock",
+   "release": "1955-10-31",
+   "quote": "Wikipedia Hickory Dickory Dock (novel): first book publication anywhere. Release date: Collins Crime Club (UK), 31 October 1955; US edition (Hickory Dickory Death) November 1955",
+   "page": "Hickory Dickory Dock (novel)"
+  },
+  {
+   "title": "Dead Man's Folly",
+   "release": "1956-10",
+   "quote": "Wikipedia Dead Man's Folly: first book publication anywhere. Release date: Dodd, Mead (US), October 1956; UK Collins Crime Club 5 November 1956",
+   "page": "Dead Man's Folly"
+  },
+  {
+   "title": "Cat Among the Pigeons",
+   "release": "1959-11-02",
+   "quote": "Wikipedia Cat Among the Pigeons: first book publication anywhere. Release date: Collins Crime Club (UK), 2 November 1959; US Dodd, Mead edition March 1960",
+   "page": "Cat Among the Pigeons"
+  },
+  {
+   "title": "The Clocks",
+   "release": "1963-11-07",
+   "quote": "Wikipedia The Clocks: first book publication anywhere. Release date: Collins Crime Club (UK), 7 November 1963; US edition 1964.",
+   "page": "The Clocks"
+  },
+  {
+   "title": "Third Girl",
+   "release": "1966-11",
+   "quote": "Wikipedia Third Girl: first book publication anywhere. Release date: Collins Crime Club (UK), November 1966; US edition 1967.",
+   "page": "Third Girl"
+  },
+  {
+   "title": "Hallowe'en Party",
+   "release": "1969-11",
+   "quote": "Wikipedia Hallowe'en Party: first book publication anywhere. Release date: Collins Crime Club (UK), November 1969; the US edition followed later in 1969",
+   "page": "Hallowe'en Party"
+  },
+  {
+   "title": "Elephants Can Remember",
+   "release": "1972-11",
+   "quote": "Wikipedia Elephants Can Remember: first book publication anywhere. Release date: Collins Crime Club (UK), November 1972 (the Dodd, Mead US edition is dated only 1972)",
+   "page": "Elephants Can Remember"
+  },
+  {
+   "title": "Poirot's Early Cases",
+   "release": "1974-09",
+   "quote": "Wikipedia Poirot's Early Cases: first book publication anywhere. Collection of Poirot stories first collected from earlier US volumes",
+   "page": "Poirot's Early Cases"
+  },
+  {
+   "title": "Curtain: Poirot's Last Case",
+   "release": "1975-09",
+   "quote": "Wikipedia Curtain: Poirot's Last Case: first book publication anywhere. Poirot's final case, written in the early 1940s but published last",
+   "page": "Curtain: Poirot's Last Case"
+  },
+  {
+   "title": "The Monogram Murders",
+   "release": "2014-09-09",
+   "quote": "Wikipedia The Monogram Murders: infobox published = September 9, 2014 (HarperCollins, UK).",
+   "page": "The Monogram Murders"
+  },
+  {
+   "title": "Closed Casket",
+   "release": "2016-09-06",
+   "quote": "Wikipedia Closed Casket (novel): infobox published = 6 September 2016 (HarperCollins).",
+   "page": "Closed Casket (novel)"
+  },
+  {
+   "title": "The Mystery of Three Quarters",
+   "release": "2018-08-23",
+   "quote": "Wikipedia The Mystery of Three Quarters: infobox published = August 23, 2018 (HarperCollins).",
+   "page": "The Mystery of Three Quarters"
+  },
+  {
+   "title": "The Killings at Kingfisher Hill",
+   "release": "2020-08-20",
+   "quote": "Wikipedia The Killings at Kingfisher Hill: published in the United Kingdom on 20 August 2020; US edition 15 September 2020.",
+   "page": "The Killings at Kingfisher Hill"
+  },
+  {
+   "title": "Hercule Poirot's Silent Night",
+   "release": "2023",
+   "quote": "Wikipedia Sophie Hannah, Fiction: Hercule Poirot mysteries list: year only (2023)",
+   "page": "Sophie Hannah"
+  },
+  {
+   "title": "The Last Death of the Year",
+   "release": "2025",
+   "quote": "Wikipedia Sophie Hannah, Fiction: Hercule Poirot mysteries list: year only (2025)",
+   "page": "Sophie Hannah"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 1",
+   "release": "1989-01-08 to 1989-03-19",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes1 = 10, start1 = 1989-01-08, end1 = 1989-03-19 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 2",
+   "release": "1990-01-07 to 1990-03-04",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes2 = 9, start2 = 1990-01-07, end2 = 1990-03-04 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 3",
+   "release": "1990-09-16 to 1991-03-10",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes3 = 11, start3 = 1990-09-16, end3 = 1991-03-10 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 4",
+   "release": "1992-01-05 to 1992-01-19",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes4 = 3, start4 = 1992-01-05, end4 = 1992-01-19 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 5",
+   "release": "1993-01-17 to 1993-03-07",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes5 = 8, start5 = 1993-01-17, end5 = 1993-03-07 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 6",
+   "release": "1995-01-01 to 1996-03-16",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes6 = 4, start6 = 1995-01-01, end6 = 1996-03-16 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 7",
+   "release": "2000-01-02 to 2000-02-19",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes7 = 2, start7 = 2000-01-02, end7 = 2000-02-19 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 8",
+   "release": "2001-04-20 to 2001-07-08",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes8 = 2, start8 = 2001-04-20, end8 = 2001-07-08 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 9",
+   "release": "2003-12-14 to 2004-04-26",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes9 = 4, start9 = 2003-12-14, end9 = 2004-04-26 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 10",
+   "release": "2005-12-11 to 2006-04-02",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes10 = 4, start10 = 2005-12-11, end10 = 2006-04-02 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 11",
+   "release": "2008-09-01 to 2008-09-22",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes11 = 4, start11 = 2008-09-01, end11 = 2008-09-22 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 12",
+   "release": "2009-12-30 to 2010-07-11",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes12 = 4, start12 = 2009-12-30, end12 = 2010-07-11 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Agatha Christie's Poirot Series 13",
+   "release": "2013-06-09 to 2013-11-13",
+   "quote": "Wikipedia Agatha Christie's Poirot, Series overview: episodes13 = 5, start13 = 2013-06-09, end13 = 2013-11-13 (UK ITV broadcast)",
+   "page": "Agatha Christie's Poirot"
+  },
+  {
+   "title": "Murder on the Orient Express",
+   "release": "2017-11-03",
+   "quote": "Wikipedia Murder on the Orient Express (2017 film): \"world premiere on November 2, 2017, at the Royal Albert Hall ... released theatrically in the United Kingdom on November 3, 2017, and in the United States on November 10, 2017\" (premiere not used)",
+   "page": "Murder on the Orient Express (2017 film)"
+  },
+  {
+   "title": "Death on the Nile",
+   "release": "2022-02-11",
+   "quote": "Wikipedia Death on the Nile (2022 film): \"released in the United Kingdom and the United States on February 11, 2022\"; the 9 February 2022 France and South Korea date is called a world premiere",
+   "page": "Death on the Nile (2022 film)"
+  },
+  {
+   "title": "A Haunting in Venice",
+   "release": "2023-09-15",
+   "quote": "Wikipedia A Haunting in Venice: \"released in the United States on 15 September\" (infobox also lists 2023-09-11 at Odeon Luxe Leicester Square, a premiere)",
+   "page": "A Haunting in Venice"
+  },
+  {
+   "title": "Death on the Nile",
+   "release": "1978-09-29",
+   "quote": "Wikipedia Death on the Nile (1978 film) infobox: released = Film date 1978|09|29 United States, 1978|10|23 United Kingdom",
+   "page": "Death on the Nile (1978 film)"
+  },
+  {
+   "title": "Evil Under the Sun",
+   "release": "1982-03-05",
+   "quote": "Wikipedia Evil Under the Sun (1982 film) infobox: released = Film date 1982|3|5 (country = United Kingdom)",
+   "page": "Evil Under the Sun (1982 film)"
+  },
+  {
+   "title": "Thirteen at Dinner",
+   "release": "1985-10-19",
+   "quote": "Wikipedia Thirteen at Dinner (film) infobox: released = Start date 1985|10|19",
+   "page": "Thirteen at Dinner (film)"
+  },
+  {
+   "title": "Dead Man's Folly",
+   "release": "1986-01-08",
+   "quote": "Wikipedia Dead Man's Folly (film) infobox: released = Start date 1986|01|08",
+   "page": "Dead Man's Folly (film)"
+  },
+  {
+   "title": "Murder in Three Acts",
+   "release": "1986-09-30",
+   "quote": "Wikipedia Murder in Three Acts infobox: released = Start date 1986|09|30",
+   "page": "Murder in Three Acts"
+  },
+  {
+   "title": "Appointment with Death",
+   "release": "1988-04-15",
+   "quote": "Wikipedia Appointment with Death (film) infobox: released = Film date 1988|04|15 US",
+   "page": "Appointment with Death (film)"
+  },
+  {
+   "title": "Murder on the Orient Express",
+   "release": "1974-11-22",
+   "quote": "Wikipedia Murder on the Orient Express (1974 film): \"released theatrically in the UK on 22 November 1974 and in the USA on 24 November 1974\" (infobox: 1974-11-21 UK)",
+   "page": "Murder on the Orient Express (1974 film)"
+  },
+  {
+   "title": "Alibi",
+   "release": "1931",
+   "quote": "Wikipedia Alibi (1931 film) infobox: released = Film date 1931 (year only)",
+   "page": "Alibi (1931 film)"
+  },
+  {
+   "title": "Black Coffee",
+   "release": "1931-12-14",
+   "quote": "Wikipedia Black Coffee (1931 film) infobox: released = film date 1931|12|14",
+   "page": "Black Coffee (1931 film)"
+  },
+  {
+   "title": "Lord Edgware Dies",
+   "release": "1934-08",
+   "quote": "Wikipedia Lord Edgware Dies (film) infobox: released = Film date 1934|08 (month only)",
+   "page": "Lord Edgware Dies (film)"
+  },
+  {
+   "title": "The Alphabet Murders",
+   "release": "1965-08",
+   "quote": "Wikipedia The Alphabet Murders infobox: released = Film date 1965|08 UK; 1966|05|17 U.S.",
+   "page": "The Alphabet Murders"
+  }
+ ]
+}

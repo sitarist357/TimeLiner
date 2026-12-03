@@ -1,0 +1,38 @@
+{
+ "_meta": {
+  "universe": "riddick",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below; infobox fields quoted. Riddick: Furya status also checked with one web search (not used for dates).",
+  "continuity_split": "One continuity (riddick-main). The franchise article treats the films, the animated short and both games as one storyline: Escape from Butcher Bay 'acts as a prequel to Pitch Black'; Assault on Dark Athena 'covers events between the previous game and Pitch Black'; Dark Fury 'acts as a bridge' between Pitch Black and The Chronicles of Riddick. Story order used: Butcher Bay, Dark Athena, Pitch Black, Dark Fury, Chronicles, Riddick, Furya (last by release; no source places it).",
+  "not_included": [
+   "Into Pitch Black (2000 Syfy special; Wikipedia calls it non-canonical)",
+   "Pitch Black: Slam City and Riddick: Blindsided (motion comics, no articles)",
+   "Novelizations of Pitch Black and The Chronicles of Riddick (no articles checked)",
+   "Riddick: The Merc Files (2013 mobile game, minor)",
+   "Merc City (announced TV series, Dec 2015; no later news in the cited article) and the Kyra TV pilot (2004 idea only)"
+  ],
+  "in_universe": "No in-universe years are stated in the cited articles (the franchise is set in the 28th century); all units are relative. Relations: The Chronicles of Riddick is five years after Pitch Black; Dark Fury is shortly after Pitch Black.",
+  "data_notes": "Riddick (added 2026-12-03, hand-written from Wikipedia). One continuity in story order from the franchise article's own descriptions (Butcher Bay and Dark Athena before Pitch Black). Dark Fury is dated by its DVD release (2004-06-15). Riddick: Furya is included as upcoming with no date: Wikipedia only says it was officially announced in February 2023 with Twohy writing and directing and Diesel returning. A web search found trade reports of a planned August 2024 production start in Germany, Spain and the UK, but no release date; that was not verified against a primary source and is not in the data.",
+  "questions": [
+   {"q": "Riddick: Furya: is the current status (filming reported in 2024, no release date) worth recording? Wikipedia's franchise article has nothing newer than the February 2023 announcement.", "default": "Upcoming, no date, note quotes the Wikipedia text only"},
+   {"q": "Should the Merc Files mobile game and motion comics be added?", "default": "No (minor, no articles)"},
+   {"q": "The Wikipedia article on Furya redirects to the franchise article, so the title's wiki field points at the franchise page.", "default": "Keep"}
+  ],
+  "cross_universe_links": [
+   {"from": "riddick-pitch-black", "to": "(none)", "note": "No links to titles in other universes. Vin Diesel's Fast & Furious tie is an actor link only (the 2006 Tokyo Drift cameo deal for the rights is in the Riddick film text); not a story link."}
+  ]
+ },
+ "revisions": {
+  "The Chronicles of Riddick (franchise)": 1370738187, "Pitch Black (film)": 1380579123, "The Chronicles of Riddick": 1384892278, "The Chronicles of Riddick: Dark Fury": 1361837824,
+  "Riddick (film)": 1381536154, "The Chronicles of Riddick: Escape from Butcher Bay": 1389252576, "The Chronicles of Riddick: Assault on Dark Athena": 1386321609
+ },
+ "dates": [
+  {"title": "Pitch Black", "release": "2000-02-18", "quote": "released = {{Film date|2000|02|18}}", "page": "Pitch Black (film)"},
+  {"title": "Escape from Butcher Bay", "release": "2004-06-01", "quote": "released = Xbox {{Video game release|NA|June 1, 2004|EU|August 13, 2004}} Windows {{...|EU|December 3, 2004|NA|December 8, 2004}}; 'acts as a prequel to Pitch Black'", "page": "The Chronicles of Riddick: Escape from Butcher Bay"},
+  {"title": "The Chronicles of Riddick", "release": "2004-06-11", "quote": "released = {{Film date|2004|06|11}}", "page": "The Chronicles of Riddick"},
+  {"title": "Dark Fury", "release": "2004-06-15", "quote": "released = {{Film date|2004|06|15}} (direct-to-video)", "page": "The Chronicles of Riddick: Dark Fury"},
+  {"title": "Assault on Dark Athena", "release": "2009-04-07", "quote": "released = Windows, PS3, X360 {{Video game release|NA|April 7, 2009|EU|April 24, 2009}}", "page": "The Chronicles of Riddick: Assault on Dark Athena"},
+  {"title": "Riddick", "release": "2013-09-06", "quote": "released = {{Film date|2013|09|6}}", "page": "Riddick (film)"},
+  {"title": "Riddick: Furya", "release": null, "quote": "The film was officially announced as Riddick: Furya in February 2023 with Twohy set to write and direct, and Diesel set to reprise his role. (franchise article, 'Riddick: Furya (TBA)')", "page": "The Chronicles of Riddick (franchise)"}
+ ]
+}

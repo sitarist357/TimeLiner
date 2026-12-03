@@ -12,6 +12,18 @@ test.describe('TimeLiner smoke', () => {
     await expect(page.locator('[data-unit="iron-man"]')).toBeVisible();
   });
 
+  test('upcoming entries are cards under the view, not on the timeline', async ({ page }) => {
+    await page.goto('/?u=star-wars&c=sw-canon');
+    const card = page.getByTestId('upcoming-card').filter({ hasText: 'Star Wars: Starfighter' });
+    await expect(card).toBeVisible({ timeout: 20_000 });
+    await expect(card).toContainText('Not known yet');
+    await expect(page.locator('ol [data-unit="star-wars-starfighter"]')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Show only upcoming' }).click();
+    await expect(page).toHaveURL(/status=/);
+    await expect(page.locator('ol [data-unit]')).toHaveCount(0);
+    await expect(card).toBeVisible();
+  });
+
   test('view switching updates the URL and supports back/forward', async ({ page }) => {
     await page.goto('/?u=marvel&c=mcu');
     for (const [view, check] of [
@@ -188,6 +200,28 @@ test.describe('TimeLiner smoke', () => {
     await expect(page.getByRole('checkbox', { name: 'Mark "A Game of Thrones" as read' })).toBeVisible();
     await page.goto('/?u=asoiaf&c=asoiaf-books&unit=a-game-of-thrones');
     await expect(page.getByRole('dialog').getByText('adapted as')).toBeVisible();
+  });
+
+  test('a type filter with nothing in the open continuity opens one that has it (James Bond: Books → Fleming)', async ({ page }) => {
+    await page.goto('/?u=james-bond&c=bond-eon-classic');
+    await page.getByTestId('result-count').waitFor({ state: 'attached' });
+    await page.getByRole('radio', { name: 'Books' }).click();
+    await expect(page).toHaveURL(/c=bond-fleming/);
+    await expect(page).toHaveURL(/quick=books/);
+  });
+
+  test('dropdown arrow keys wrap around (Sort order picker)', async ({ page }) => {
+    await page.goto('/?u=marvel&c=mcu');
+    await page.getByTestId('result-count').waitFor({ state: 'attached' });
+    // Sort order is a dropdown at every screen size (the View dropdown exists on phones only)
+    await page.getByRole('combobox', { name: 'Sort order' }).first().click();
+    const options = page.getByRole('option');
+    await options.first().focus();
+    await page.keyboard.press('ArrowUp');
+    await expect(options.last()).toBeFocused();
+    await page.keyboard.press('ArrowDown');
+    await expect(options.first()).toBeFocused();
+    await page.keyboard.press('Escape');
   });
 
   test('no WCAG A/AA violations on main views', async ({ page }) => {

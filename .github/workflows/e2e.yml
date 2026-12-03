@@ -1,0 +1,73 @@
+name: Browser tests (on demand)
+
+# Runs the Playwright suite on GitHub instead of a local PC. `npm run e2e:gh` pushes a snapshot of the local working
+# tree (uncommitted changes included) to a scratch branch under e2e/ and follows the run; nothing touches main.
+# A filter can be passed in the snapshot's commit message as a line "e2e-grep: <pattern>".
+
+on:
+  push:
+    branches: ['e2e/**']
+  workflow_dispatch:
+    inputs:
+      grep:
+        description: Only run tests whose title matches this pattern (empty = all)
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: e2e-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run verify
+      - run: npm run lint:order -- --strict
+      - run: npm test
+
+  e2e:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    name: e2e (${{ matrix.shard }}/8)
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps chromium
+      - name: End-to-end tests, part ${{ matrix.shard }} of 8
+        env:
+          INPUT_GREP: ${{ inputs.grep }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          grep="$INPUT_GREP"
+          if [ -z "$grep" ]; then grep="$(printf '%s\n' "$COMMIT_MESSAGE" | sed -n 's/^e2e-grep: *//p' | head -n1)"; fi
+          if [ -n "$grep" ]; then
+            echo "Only tests matching: $grep"
+            npx playwright test --shard=${{ matrix.shard }}/8 --grep "$grep" --pass-with-no-tests
+          else
+            npx playwright test --shard=${{ matrix.shard }}/8
+          fi
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-results-${{ matrix.shard }}
+          path: test-results/
+          retention-days: 7

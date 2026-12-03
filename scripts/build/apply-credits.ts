@@ -4,10 +4,11 @@
 // (usually billing order). Cameos: Wikidata has no cameo marker, so a cast credit is flagged as a cameo when
 // the title's Wikipedia article links that person, or that character, in a sentence about a cameo
 // (scripts/fetch/cameos.ts). Crew: up to 8 per role.
-// Titles whose Wikipedia article is shared with other titles get no credits (the article is a list page).
+// A Wikipedia article shared by several titles gives credits only to the title that owns it (scripts/fetch/credit-owner.ts).
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { TitlesFile, type Credit } from '../../src/domain/schema.ts';
 import type { Role, TitleCredits } from '../fetch/credits.ts';
+import { creditOwners } from '../fetch/credit-owner.ts';
 
 const CREW_LIMIT = 8;
 const ORDER: Role[] = ['author', 'creator', 'director', 'writer', 'producer', 'executive-producer', 'composer', 'cast'];
@@ -26,8 +27,9 @@ for (const u of process.argv.slice(2).length ? process.argv.slice(2) : dirs) {
   const file = `data/${u}/titles.json`;
   const titles = TitlesFile.parse(JSON.parse(await readFile(file, 'utf8')));
   let withCredits = 0;
+  const owners = creditOwners(titles);
   for (const t of titles) {
-    const c = t.external_ids.enwiki ? byWiki.get(t.external_ids.enwiki) : undefined;
+    const c = t.external_ids.enwiki && owners.get(t.external_ids.enwiki) === t.id ? byWiki.get(t.external_ids.enwiki) : undefined;
     const out: Credit[] = [];
     const cameoLinks = new Set((t.external_ids.enwiki ? cameoArticles[t.external_ids.enwiki]?.sentences ?? [] : []).flatMap((s) => s.links.map(norm)));
     for (const role of ORDER) {

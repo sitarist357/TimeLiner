@@ -76,6 +76,16 @@ function SelectContent({
         align={align}
         collisionPadding={collisionPadding}
         {...props}
+        // TimeLiner: arrow keys wrap around (Radix Select stops at the ends): Up on the first option goes to the
+        // last, Down on the last to the first. Radix highlights whichever option has focus.
+        onKeyDown={(e) => {
+          props.onKeyDown?.(e)
+          if (e.defaultPrevented || (e.key !== "ArrowDown" && e.key !== "ArrowUp")) return
+          const items = [...e.currentTarget.querySelectorAll<HTMLElement>('[role="option"]:not([data-disabled])')]
+          const i = items.indexOf(document.activeElement as HTMLElement)
+          const to = e.key === "ArrowDown" && i === items.length - 1 ? items[0] : e.key === "ArrowUp" && i === 0 ? items.at(-1) : undefined
+          if (to) { e.preventDefault(); e.stopPropagation(); to.focus() }
+        }}
       >
         <SelectScrollUpButton />
         <SelectPrimitive.Viewport

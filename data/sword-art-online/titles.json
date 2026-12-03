@@ -8,6 +8,7 @@
     "continuity": "sao-ln",
     "studio_brand": "reki-kawahara",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "dengeki-bunko",
     "canon_tier": "core",
     "characters": [],
@@ -60,14 +61,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online",
-          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online&oldid=1386048705",
-          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Aincrad",
@@ -293,23 +286,41 @@
             "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
             "note": "Volume numbers from 23 (\"Unital Ring II\"; volume 29 = \"Unital Ring VIII\", April 10, 2026). The arc is still running, so the end is open."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online&oldid=1386048705",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Reki Kawahara",
+        "qid": "Q1047108",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "sword-art-online-anime",
-    "title": "Sword Art Online (anime)",
+    "title": "Sword Art Online",
     "sort_title": null,
     "type": "animated-series",
     "universe": "sword-art-online",
     "continuity": "sao-anime",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tokyo-mx",
     "canon_tier": "core",
     "characters": [],
@@ -367,17 +378,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
-          "https://swordartonline.fandom.com/wiki/Aincrad_(story_arc)?oldid=190499",
-          "https://swordartonline.fandom.com/wiki/Fairy_Dance_(story_arc)?oldid=190500",
-          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Aincrad",
@@ -407,7 +407,18 @@
             "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
             "note": "Anime main page: \"Fairy Dance arc\" table, episodes 15-25."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Aincrad_(story_arc)?oldid=190499",
+          "https://swordartonline.fandom.com/wiki/Fairy_Dance_(story_arc)?oldid=190500",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532"
+        ],
+        "notes": ""
       },
       {
         "id": "sword-art-online-anime-s2",
@@ -443,17 +454,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "2"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
-          "https://swordartonline.fandom.com/wiki/Phantom_Bullet_(story_arc)?oldid=190508",
-          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930",
-          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Phantom Bullet",
@@ -497,7 +497,18 @@
             "source_url": "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847",
             "note": "Wikipedia: \"episodes 18 to 24 covering volume 7 of the novels, the Mother's Rosario arc\" (season numbers; overall 43-49). The wiki anime page agrees (18-24)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Phantom_Bullet_(story_arc)?oldid=190508",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930",
+          "https://en.wikipedia.org/w/index.php?title=Sword_Art_Online_(TV_series)&oldid=1386845847"
+        ],
+        "notes": ""
       },
       {
         "id": "sword-art-online-anime-s3",
@@ -533,15 +544,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "3"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
-          "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Alicization Beginning",
@@ -627,7 +629,16 @@
             "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
             "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here. Wikipedia: season 3 \"ended with episode 24 - completing the fourteenth volume of the novel, Alicization Uniting\"."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
+        ],
+        "notes": ""
       },
       {
         "id": "sword-art-online-anime-s4",
@@ -663,15 +674,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "4"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
-          "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Alicization Invading",
@@ -729,7 +731,16 @@
             "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
             "note": "Sword Art Online Wiki anime page numbers Alicization episodes 1-47 (and War of Underworld 25-47); +49 gives the overall numbers used here."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "4"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_(TV_series)",
+          "https://swordartonline.fandom.com/wiki/Alicization_(story_arc)?oldid=194474"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -739,9 +750,36 @@
         "note": "Adapts volumes 1-8 and 9-18."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Tomohiko Itō",
+        "qid": "Q11380185",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Manabu Ono",
+        "qid": "Q9130444",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Yuki Kajiura",
+        "qid": "Q132433",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "sword-art-online-extra-edition",
@@ -752,6 +790,7 @@
     "continuity": "sao-anime",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tokyo-mx",
     "canon_tier": "core",
     "characters": [],
@@ -820,8 +859,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "sword-art-online-ordinal-scale",
@@ -832,6 +870,7 @@
     "continuity": "sao-anime",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -901,9 +940,45 @@
         "note": "Follows season 2."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Tomohiko Itō",
+        "qid": "Q11380185",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Reki Kawahara",
+        "qid": "Q1047108",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Tomohiko Itō",
+        "qid": "Q11380185",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Yuki Kajiura",
+        "qid": "Q132433",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "sword-art-online-integral-domain",
@@ -914,6 +989,7 @@
     "continuity": "sao-anime",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -978,8 +1054,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "sword-art-online-progressive-aria-of-a-starless-night",
@@ -990,6 +1065,7 @@
     "continuity": "sao-progressive",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -1053,9 +1129,36 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Ayako Kōno",
+        "qid": "Q110552875",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Reki Kawahara",
+        "qid": "Q1047108",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Yuki Kajiura",
+        "qid": "Q132433",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "sword-art-online-progressive-scherzo-of-deep-night",
@@ -1066,6 +1169,7 @@
     "continuity": "sao-progressive",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -1135,9 +1239,27 @@
         "note": "Sequel to Aria of a Starless Night."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Ayako Kōno",
+        "qid": "Q110552875",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Yuki Kajiura",
+        "qid": "Q132433",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "sword-art-online-alternative-ggo-light-novel",
@@ -1148,6 +1270,7 @@
     "continuity": "sao-ggo-ln",
     "studio_brand": "keiichi-sigsawa",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "dengeki-bunko",
     "canon_tier": "core",
     "characters": [],
@@ -1199,13 +1322,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
-          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Squad Jam",
@@ -1319,7 +1435,14 @@
             "source_url": "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_light_novels&oldid=1387072001",
             "note": "Volume 14 \"Invitation from Vivi\" (a volume title, not a named arc)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -1330,18 +1453,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "sword-art-online-alternative-ggo-anime",
-    "title": "Sword Art Online Alternative: Gun Gale Online (anime)",
+    "title": "Sword Art Online Alternative: Gun Gale Online",
     "sort_title": null,
     "type": "animated-series",
     "universe": "sword-art-online",
     "continuity": "sao-ggo-anime",
     "studio_brand": "3hz",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tokyo-mx",
     "canon_tier": "core",
     "characters": [],
@@ -1394,16 +1517,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
-          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Squad Jam",
@@ -1433,7 +1546,17 @@
             "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
             "note": "\"2nd Squad Jam arc\" (episodes 6-12, plus recap 12.5)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
       },
       {
         "id": "sword-art-online-alternative-ggo-anime-s2",
@@ -1469,16 +1592,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "2"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
-          "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
-          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "3rd Squad Jam: Betrayers' Choice",
@@ -1508,7 +1621,17 @@
             "source_url": "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Anime_Main_Page?oldid=197532",
             "note": "\"One Summer Day arc\", season episodes 9-12 (overall 21-24)."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sword_Art_Online_Alternative:_Gun_Gale_Online",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Sword_Art_Online_Alternative:_Gun_Gale_Online_episodes&oldid=1373261708",
+          "https://swordartonline.fandom.com/wiki/Sword_Art_Online_Timeline?oldid=196930"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -1518,8 +1641,17 @@
         "note": "Adapts volumes 1-6."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Keiichi Sigsawa",
+        "qid": "Q1062830",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

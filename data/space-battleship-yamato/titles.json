@@ -1,0 +1,2184 @@
+[
+  {
+    "id": "yamato-1974-series",
+    "title": "Space Battleship Yamato",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "academy-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "nns",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato",
+      "wikidata": "Q4292",
+      "tmdb": "13339",
+      "imdb": "tt0140644"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Created by Yoshinobu Nishizaki and Leiji Matsumoto; 26 episodes on NNS (YTV). Aired in the US in a re-edit as Star Blazers, which has no separate content in this dataset. The story opens in 2199: \"In the year 2199, Earth is threatened by the Gamilons\", and the Yamato returns in 2200.",
+    "units": [
+      {
+        "id": "yamato-1974-series",
+        "label": "Series (26 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2200
+          },
+          "label": "2199–2200",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia Storyline: \"In the year 2199, Earth is threatened by the Gamilons\"; the Timeline section lists \"2199–2200: Space Battleship Yamato (1974–1975) / Yamato: The Movie (1977)\". The Earth-Gamilas war article text says the Yamato returned \"in late August-early September 2200\".",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1974-10-06",
+          "end_date": "1975-03-30",
+          "year": 1974,
+          "note": "Wikipedia Space Battleship Yamato, TV series infobox: first = October 6, 1974, last = March 30, 1975, episodes = 26"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-1977-film",
+    "title": "Space Battleship Yamato",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "academy-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato (1977 film)",
+      "wikidata": "Q3693349",
+      "tmdb": "48101",
+      "imdb": "tt0204704"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato_(1977_film)",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "The first series condensed into a feature film with some new animation; distributed by Toei. Wikipedia: \"The series was condensed into a 130-minute-long movie\"; the film article infobox gives a 145-minute runtime.",
+    "units": [
+      {
+        "id": "yamato-1977-film",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 145,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2200
+          },
+          "label": "2199–2200",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia Space Battleship Yamato, Timeline(s), Original continuity list: \"2199–2200: Space Battleship Yamato (1974–1975) / Yamato: The Movie (1977)\".",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1977-08-06",
+          "end_date": null,
+          "year": 1977,
+          "note": "Wikipedia Space Battleship Yamato (1977 film) infobox: released = Film date 1977-08-06; the franchise article agrees: \"released in Japan on August 6, 1977\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_(1977_film)&oldid=1380092345",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-1974-series",
+        "kind": "re-edit-of",
+        "note": "Condenses the first TV series into a film"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Eiichi Yamamoto",
+        "qid": "Q3049366",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-ii",
+    "title": "Space Battleship Yamato II",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "academy-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "nns",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato II",
+      "wikidata": "Q1093267",
+      "tmdb": null,
+      "imdb": "tt0140645"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato_II",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Second TV season, 26 episodes on NNS (YTV). Wikipedia: it \"retconned the film\" Farewell to Space Battleship Yamato and \"presented a slightly different plot against Emperor Zwordar ... and ended without killing off the Yamato\".",
+    "units": [
+      {
+        "id": "yamato-ii",
+        "label": "Series (26 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2201
+          },
+          "end": {
+            "y": 2201
+          },
+          "label": "2201",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"Like Arrivederci, the story is set in the year 2201\"; Timeline: \"2201: Arrivederci Yamato (1978) / Space Battleship Yamato II (1978–1979)\".",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1978-10-14",
+          "end_date": "1979-04-04",
+          "year": 1978,
+          "note": "Wikipedia Space Battleship Yamato II infobox: first = October 14, 1978, last = April 4, 1979, episodes = 26"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_II&oldid=1361073027",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-1974-series",
+        "kind": "sequel",
+        "note": "Sequel to the first series"
+      },
+      {
+        "to": "yamato-farewell-1978",
+        "kind": "remake",
+        "note": "Retells the Farewell story as an open-ended TV season; the film is regarded as an alternate timeline"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Noboru Ishiguro",
+        "qid": "Q1187981",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Keisuke Fujikawa",
+        "qid": "Q3814301",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Leiji Matsumoto",
+        "qid": "Q431443",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-new-voyage",
+    "title": "Yamato: The New Voyage",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "academy-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "fuji-tv",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Yamato: The New Voyage",
+      "wikidata": "Q2758389",
+      "tmdb": "51686",
+      "imdb": "tt0140647"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Yamato:_The_New_Voyage",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Television movie first broadcast on Fuji TV, later modified into a theatrical movie; the Black Nebula Empire destroys Gamilas and Dessler allies with the Yamato. The story opens in late 2201.",
+    "units": [
+      {
+        "id": "yamato-new-voyage",
+        "label": "Television film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 95,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2201
+          },
+          "end": {
+            "y": 2201
+          },
+          "label": "Late 2201",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"The story opens in late 2201\"; Timeline: \"2201: ... Yamato: The New Voyage (1979)\".",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1979-07-14",
+          "end_date": null,
+          "year": 1979,
+          "note": "Wikipedia Yamato: The New Voyage infobox: released = Start date 1979-07-14; article lead: \"first broadcast on Fuji TV\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Yamato:_The_New_Voyage&oldid=1380092406",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-ii",
+        "kind": "sequel",
+        "note": "Follows the second series"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Leiji Matsumoto",
+        "qid": "Q431443",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-be-forever",
+    "title": "Be Forever Yamato",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "tokyo-doga",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Be Forever Yamato",
+      "wikidata": "Q1093707",
+      "tmdb": "175066",
+      "imdb": "tt0140703"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Be_Forever_Yamato",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Theatrical film distributed by Toei; the Black Nebula Empire threatens Earth with a hyperon bomb.",
+    "units": [
+      {
+        "id": "yamato-be-forever",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 145,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2202
+          },
+          "end": {
+            "y": 2202
+          },
+          "label": "2202",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"set in the year 2202\"; Timeline: \"2202: Be Forever Yamato (1980)\".",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1980-08-02",
+          "end_date": null,
+          "year": 1980,
+          "note": "Wikipedia Be Forever Yamato infobox: released = Film date 1980-08-02"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Be_Forever_Yamato&oldid=1387317308",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-new-voyage",
+        "kind": "sequel",
+        "note": "Follows The New Voyage"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Leiji Matsumoto",
+        "qid": "Q431443",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Hideaki Yamamoto",
+        "qid": "Q11469334",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Keisuke Fujikawa",
+        "qid": "Q3814301",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kei Tomiyama",
+        "qid": "Q2703731",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Akira Kamiya",
+        "qid": "Q418762",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ichirō Nagai",
+        "qid": "Q2271226",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kazuo Hayashi",
+        "qid": "Q3548563",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Masatō Ibu",
+        "qid": "Q3543819",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Michio Hazama",
+        "qid": "Q2025964",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Miyuki Ueda",
+        "qid": "Q3859639",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Nachi Nozawa",
+        "qid": "Q1954570",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Osamu Kobayashi",
+        "qid": "Q2000425",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Taichirō Hirokawa",
+        "qid": "Q5806741",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Tōru Ōhira",
+        "qid": "Q2915317",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Yoshito Yasuhara",
+        "qid": "Q2778060",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Shūsei Nakamura",
+        "qid": "Q7506297",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Yōko Asagami",
+        "qid": "Q1750778",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Banjō Ginga",
+        "qid": "Q1100537",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Keiko Han",
+        "qid": "Q584678",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kenichi Ogata",
+        "qid": "Q2707888",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Mugihito",
+        "qid": "Q2462286",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Takeshi Aono",
+        "qid": "Q305233",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Tōru Furuya",
+        "qid": "Q917318",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-iii",
+    "title": "Space Battleship Yamato III",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "tokyo-doga",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "nns",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato III",
+      "wikidata": "Q1093397",
+      "tmdb": null,
+      "imdb": "tt0140646"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato_III",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Third TV season, 25 episodes (originally planned as 52, truncated by funding cuts); a stray proton missile accelerates the Sun and the Galman Empire turns out to be the forebears of the Gamilas.",
+    "units": [
+      {
+        "id": "yamato-iii",
+        "label": "Series (25 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 25,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2205
+          },
+          "end": {
+            "y": 2205
+          },
+          "label": "2205 or 2202–2203 (disputed)",
+          "precision": "year",
+          "confidence": "disputed",
+          "note": "The year is not stated in the broadcast. Design documents and industry publications cited 2205 (Wikipedia: \"cited the year 2205 as the time it takes place\"), but Final Yamato (1983) is set in 2203 and its opening narration mentions the Bolar/Galman conflict, \"implying that the date for Yamato III was to be regarded as some time between 2202 and 2203\". The story order is kept before Final Yamato.",
+          "order_index": 60,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1980-10-11",
+          "end_date": "1981-04-04",
+          "year": 1980,
+          "note": "Wikipedia Space Battleship Yamato III infobox: first = October 11, 1980, last = April 4, 1981, episodes = 25"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_III&oldid=1384983901",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-be-forever",
+        "kind": "sequel",
+        "note": "Follows Be Forever Yamato"
+      }
+    ],
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Hiroshi Miyagawa",
+        "qid": "Q11454713",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-final",
+    "title": "Final Yamato",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "west-cape-corporation",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Final Yamato",
+      "wikidata": "Q2077733",
+      "tmdb": "49734",
+      "imdb": "tt0140648"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Final_Yamato",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Theatrical film distributed by Toei; the Denguilu plan to flood Earth with the water planet Aquarius and Captain Okita returns and sacrifices himself. Intended as the finale. The infobox lists 35mm on 1983-03-19, 70mm on 1983-11-05 and a special edition on 1985-08-10; the first date is used.",
+    "units": [
+      {
+        "id": "yamato-final",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 163,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2203
+          },
+          "end": {
+            "y": 2203
+          },
+          "label": "2203",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"The story is set in the year 2203, contradicting earlier assumptions that its predecessor, Yamato III, took place in 2205\"; Timeline: \"2203: Space Battleship Yamato III (1980–1981), Final Yamato (1983)\".",
+          "order_index": 70,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1983-03-19",
+          "end_date": null,
+          "year": 1983,
+          "note": "Wikipedia Final Yamato infobox: released = Film date 1983-03-19 (35mm), 1983-11-05 (70mm), 1985-08-10 (Special Edition); franchise article: \"Premiering in Japanese theaters on March 19, 1983\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Final_Yamato&oldid=1380437268",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-iii",
+        "kind": "sequel",
+        "note": "Follows Yamato III"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Tomoharu Katsumata",
+        "qid": "Q1999778",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Leiji Matsumoto",
+        "qid": "Q431443",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Leiji Matsumoto",
+        "qid": "Q431443",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-resurrection",
+    "title": "Space Battleship Yamato: Resurrection",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-original",
+    "studio_brand": "enagio",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato: Resurrection",
+      "wikidata": "Q6143222",
+      "tmdb": "47556",
+      "imdb": "tt1442543"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato:_Resurrection",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Nishizaki's film, distributed by Toho: \"Set 17 years after the events of Final Yamato\" (franchise article). Planned as the first of a series, but no others followed.",
+    "units": [
+      {
+        "id": "yamato-resurrection",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 135,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2220
+          },
+          "end": {
+            "y": 2220
+          },
+          "label": "2220",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia Timeline: \"2220: Yamato: Resurrection (2009)\", and \"Set 17 years after the events of Final Yamato\" (2203 + 17 = 2220 agrees).",
+          "order_index": 80,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-12-12",
+          "end_date": null,
+          "year": 2009,
+          "note": "Wikipedia Space Battleship Yamato: Resurrection infobox: released = Film date 2009-12-12"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato:_Resurrection&oldid=1361074599",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-final",
+        "kind": "sequel",
+        "note": "Set 17 years after Final Yamato"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Yoshinobu Nishizaki",
+        "qid": "Q864278",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kentarō Haneda",
+        "qid": "Q1739054",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kōichi Yamadera",
+        "qid": "Q333194",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ayumi Fujimura",
+        "qid": "Q1370758",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ryoka Yuzuki",
+        "qid": "Q1325348",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-farewell-1978",
+    "title": "Farewell to Space Battleship Yamato",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-arrivederci",
+    "studio_brand": "academy-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Farewell to Space Battleship Yamato",
+      "wikidata": "Q2075958",
+      "tmdb": "65665",
+      "imdb": "tt0316540"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Farewell_to_Space_Battleship_Yamato",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Also called Arrivederci Yamato; distributed by Toei. The Yamato crew fights the White Comet Empire (Gatlantis) and the ship is lost in a suicide mission. Wikipedia: \"The film has been considered as a non-canonical, alternate timeline\"; Yamato II later retold the story.",
+    "units": [
+      {
+        "id": "yamato-farewell-1978",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 151,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2201
+          },
+          "end": {
+            "y": 2201
+          },
+          "label": "2201",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"set in the year 2201, shows the Yamato crew going up against the White Comet Empire\"; Timeline: \"2201: Arrivederci Yamato (1978)\".",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1978-07-14",
+          "end_date": null,
+          "year": 1978,
+          "note": "Wikipedia Farewell to Space Battleship Yamato infobox: released = Film date 1978-07-14"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Farewell_to_Space_Battleship_Yamato&oldid=1372183294",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-1977-film",
+        "kind": "sequel",
+        "note": "Sequel to the first film (in this alternate timeline)"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Leiji Matsumoto",
+        "qid": "Q431443",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Eiichi Yamamoto",
+        "qid": "Q3049366",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Toshio Masuda",
+        "qid": "Q3177199",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kei Tomiyama",
+        "qid": "Q2703731",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Yōko Asagami",
+        "qid": "Q1750778",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Shūsei Nakamura",
+        "qid": "Q7506297",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Akira Kamiya",
+        "qid": "Q418762",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Bin Shimada",
+        "qid": "Q1323728",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Chikao Ōtsuka",
+        "qid": "Q1207010",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Eken Mine",
+        "qid": "Q4295375",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Gorō Naya",
+        "qid": "Q2571077",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ichirō Murakoshi",
+        "qid": "Q4216294",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ichirō Nagai",
+        "qid": "Q2271226",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kazue Komiya",
+        "qid": "Q6381410",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kazuo Hayashi",
+        "qid": "Q3548563",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kazuyuki Sogabe",
+        "qid": "Q2447124",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kenichi Ogata",
+        "qid": "Q2707888",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kiyoshi Kobayashi",
+        "qid": "Q1469886",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kōji Yada",
+        "qid": "Q937306",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kōsei Tomita",
+        "qid": "Q1089571",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Mahito Tsujimura",
+        "qid": "Q6734129",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Masatō Ibu",
+        "qid": "Q3543819",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Michihiro Ikemizu",
+        "qid": "Q5368246",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Miyuki Ueda",
+        "qid": "Q3859639",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Osamu Saka",
+        "qid": "Q7105696",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Taichirō Hirokawa",
+        "qid": "Q5806741",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Takeshi Aono",
+        "qid": "Q305233",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Yoshito Yasuhara",
+        "qid": "Q2778060",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Isao Sasaki",
+        "qid": "Q1193064",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-2520",
+    "title": "Yamato 2520",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-2520",
+    "studio_brand": "west-cape-corporation",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-video",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Yamato 2520",
+      "wikidata": "Q4185522",
+      "tmdb": "44979",
+      "imdb": "tt0142997"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Yamato_2520",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Unfinished OVA by Nishizaki with concept art by Syd Mead, about the eighteenth ship to bear the name and its battle with the Seiren Federation. Only three of ten planned episodes were released (the infobox says 3 plus 2 extra) because of West Cape's bankruptcy and legal disputes over the copyrights.",
+    "units": [
+      {
+        "id": "yamato-2520",
+        "label": "OVA (3 episodes released)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 3,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2520
+          },
+          "end": {
+            "y": 2520
+          },
+          "label": "2520",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia Timeline: \"2520: Yamato 2520 (1995–1996) (unfinished)\"; the title and the sequel description (\"set hundreds of years after the original\") agree.",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "1994-12-17",
+          "end_date": "1996-08-25",
+          "year": 1994,
+          "note": "Wikipedia Yamato 2520 infobox: first = December 17, 1994, last = August 25, 1996 (home video). The franchise article heading says 1994–1996 while its timeline list says 1995–1996; the infobox dates are used."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Yamato_2520&oldid=1349257176",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-1974-series",
+        "kind": "ignores",
+        "note": "Wikipedia: much of the original series continuity is ignored"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "yamato-2010-live-action",
+    "title": "Space Battleship Yamato",
+    "sort_title": null,
+    "type": "film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-live-action",
+    "studio_brand": "robot-communications",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato (2010 film)",
+      "wikidata": "Q1191847",
+      "tmdb": "61984",
+      "imdb": "tt1477109"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato_(2010_film)",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_(2010_film)&oldid=1379275262"
+    ],
+    "notes": "The franchise's first live-action film, directed by Takashi Yamazaki with Takuya Kimura as Susumu Kodai; distributed by Toho. Its plot is based on the 1974 series.",
+    "units": [
+      {
+        "id": "yamato-2010-live-action",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 138,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "2199",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia film article: \"In 2199, after years of attacks by alien Gamilas...\"; Timeline Remakes list: \"2199: Space Battleship Yamato (2010, live action)\".",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2010-12-01",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia Space Battleship Yamato (2010 film) infobox: released = Film date 2010-12-01 Japan"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_(2010_film)&oldid=1379275262",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-1974-series",
+        "kind": "adapts",
+        "note": "Live-action version of the 1974 series"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Takashi Yamazaki",
+        "qid": "Q1052320",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Shimako Satō",
+        "qid": "Q740283",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Naoki Satō",
+        "qid": "Q1351571",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Takuya Kimura",
+        "qid": "Q362254",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Meisa Kuroki",
+        "qid": "Q270905",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Naoto Ogata",
+        "qid": "Q1053060",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Hiroyuki Ikeuchi",
+        "qid": "Q2699910",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Takumi Saito",
+        "qid": "Q1329116",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kenichi Ogata",
+        "qid": "Q2707888",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Tsutomu Yamazaki",
+        "qid": "Q1137049",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Reiko Takashima",
+        "qid": "Q1138326",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-2199",
+    "title": "Space Battleship Yamato 2199",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-2199-remake",
+    "studio_brand": "anime-international-company",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato 2199",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato_2199",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Remake of the 1974 series by AIC (episodes 1–10) and Xebec (11–26); released as seven theatrical films from 7 April 2012 (the first covering episodes 1–2) and as a 26-episode TV series (weekly from 7 April 2013). The TV infobox also records a Family Gekijo premiere on 6 April 2012, one day before the first film, which is the earliest date and is used here. A compilation film, A Voyage to Remember (2014), is not listed separately.",
+    "units": [
+      {
+        "id": "yamato-2199",
+        "label": "Series (26 episodes / 7 films)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "2199",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia Space Battleship Yamato, Timeline(s), Remakes list: \"2199: ... Yamato 2199 (2012–2013)\".",
+          "order_index": 10,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2012-04-06",
+          "end_date": "2013-09-29",
+          "year": 2012,
+          "note": "Wikipedia Space Battleship Yamato 2199, TV infobox: first = April 6, 2012 (premiere on Family Gekijo) and April 7, 2013; last = September 29, 2013; the film series ran 2012-04-07 to 2013-08-24"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_2199&oldid=1384637730",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-1974-series",
+        "kind": "remake",
+        "note": "Remake of the 1974 series"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "yamato-2199-odyssey",
+    "title": "Space Battleship Yamato 2199: Odyssey of the Celestial Ark",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-2199-remake",
+    "studio_brand": "xebec",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Space Battleship Yamato 2199: Odyssey of the Celestial Ark",
+      "wikidata": "Q19273872",
+      "tmdb": "267963",
+      "imdb": "tt3222236"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Space_Battleship_Yamato_2199:_Odyssey_of_the_Celestial_Ark",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Original film based on the 2199 series; distributed by Shochiku.",
+    "units": [
+      {
+        "id": "yamato-2199-odyssey",
+        "label": "Film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2199
+          },
+          "end": {
+            "y": 2199
+          },
+          "label": "2199",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia Space Battleship Yamato, Timeline(s), Remakes list: \"2199: ... Odyssey of the Celestial Ark (2014)\".",
+          "order_index": 20,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2014-12-06",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia Odyssey of the Celestial Ark infobox: released = Film date 2014-12-06"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_2199:_Odyssey_of_the_Celestial_Ark&oldid=1384983548",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-2199",
+        "kind": "sequel",
+        "note": "Original film set after the 2199 series"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Yutaka Izubuchi",
+        "qid": "Q2265036",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Yutaka Izubuchi",
+        "qid": "Q2265036",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Daisuke Ono",
+        "qid": "Q718358",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-2202",
+    "title": "Space Battleship Yamato 2202",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-2199-remake",
+    "studio_brand": "xebec",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Star Blazers: Space Battleship Yamato 2202",
+      "wikidata": "Q24864185",
+      "tmdb": "432133",
+      "imdb": "tt5592004"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Star_Blazers:_Space_Battleship_Yamato_2202",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Sequel to the 2199 remake and a remake of the second series, directed by Nobuyoshi Habara; seven films from 25 February 2017 and a 26-episode TV series on TXN (6 October 2018 to 30 March 2019).",
+    "units": [
+      {
+        "id": "yamato-2202",
+        "label": "Series (26 episodes / 7 films)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2202
+          },
+          "end": {
+            "y": 2203
+          },
+          "label": "2202–2203",
+          "precision": "range",
+          "confidence": "stated",
+          "note": "Wikipedia Space Battleship Yamato, Timeline(s), Remakes list: \"2202–2203: Space Battleship Yamato 2202 (2017–2019)\".",
+          "order_index": 30,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-02-25",
+          "end_date": "2019-03-30",
+          "year": 2017,
+          "note": "Wikipedia Star Blazers: Space Battleship Yamato 2202, infobox: films first = February 25, 2017, last = March 1, 2019; TV first = October 6, 2018, last = March 30, 2019, episodes = 26"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Star_Blazers:_Space_Battleship_Yamato_2202&oldid=1384692591",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-2199-odyssey",
+        "kind": "sequel",
+        "note": "Sequel to the first remake (heptalogy)"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Nobuyoshi Habara",
+        "qid": "Q11610056",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Harutoshi Fukui",
+        "qid": "Q9097430",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "yamato-2205",
+    "title": "Space Battleship Yamato 2205",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-2199-remake",
+    "studio_brand": "satelight",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Star Blazers: Space Battleship Yamato 2205",
+      "wikidata": "Q107348903",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Star_Blazers:_Space_Battleship_Yamato_2205",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Sequel to the 2202 remake and a remake of The New Voyage, directed by Kenji Yasuda; two films (8 October 2021 and 4 February 2022) and an 8-episode TV broadcast on BS11 (2 May to 19 June 2022).",
+    "units": [
+      {
+        "id": "yamato-2205",
+        "label": "Films and TV (2 films / 8 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 8,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2205
+          },
+          "end": {
+            "y": 2205
+          },
+          "label": "2205",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia Space Battleship Yamato, Timeline(s), Remakes list: \"2205: Space Battleship Yamato 2205 (2021–2022)\".",
+          "order_index": 40,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2021-10-08",
+          "end_date": "2022-06-19",
+          "year": 2021,
+          "note": "Wikipedia Star Blazers: Space Battleship Yamato 2205, infobox: film 1 released = 2021-10-08, film 2 = 2022-02-04, TV first = May 2, 2022, last = June 19, 2022, episodes = 8"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Star_Blazers:_Space_Battleship_Yamato_2205&oldid=1384694265",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-2202",
+        "kind": "sequel",
+        "note": "Sequel to the 2202 remake"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "yamato-3199",
+    "title": "Be Forever Yamato: Rebel 3199",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "space-battleship-yamato",
+    "continuity": "yamato-2199-remake",
+    "studio_brand": "studio-mother",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Star Blazers: Space Battleship Yamato 3199",
+      "wikidata": "Q131110955",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Star_Blazers:_Space_Battleship_Yamato_3199",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Sequel to the 2205 remake and a remake of both Be Forever Yamato and Yamato III; seven films released in theatres and on TV streaming simultaneously for 26 episodes, from 19 July 2024 to 30 October 2026 (Studio Mother films 1–3, Satelight films 4–7). The title says 3199, but Wikipedia's remake timeline places the story in 2207.",
+    "units": [
+      {
+        "id": "yamato-3199",
+        "label": "Series (26 episodes / 7 films)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": 26,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2207
+          },
+          "end": {
+            "y": 2207
+          },
+          "label": "2207",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia Space Battleship Yamato, Timeline(s), Remakes list: \"2207: Be Forever Yamato: Rebel 3199 (2024–2026)\". The \"3199\" in the title is not the story year.",
+          "order_index": 50,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2024-07-19",
+          "end_date": "2026-10-30",
+          "year": 2024,
+          "note": "Wikipedia Star Blazers: Space Battleship Yamato 3199, infobox: first = 2024-07-19, last = 2026-10-30, episodes = 26"
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Star_Blazers:_Space_Battleship_Yamato_3199&oldid=1387517128",
+          "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "yamato-2205",
+        "kind": "sequel",
+        "note": "Sequel to the 2205 remake"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  }
+]

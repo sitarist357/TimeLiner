@@ -1,13 +1,14 @@
 [
   {
     "id": "steins-gate-vn",
-    "title": "Steins;Gate (visual novel)",
+    "title": "Steins;Gate",
     "sort_title": null,
     "type": "video-game",
     "universe": "steins-gate",
     "continuity": "sg-main",
     "studio_brand": "5pb",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "xbox-360",
     "canon_tier": "core",
     "characters": [],
@@ -69,19 +70,29 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Takeshi Abo",
+        "qid": "Q1055081",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "steins-gate-anime",
-    "title": "Steins;Gate (TV series)",
+    "title": "Steins;Gate",
     "sort_title": null,
     "type": "animated-series",
     "universe": "steins-gate",
     "continuity": "sg-main",
     "studio_brand": "white-fox",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tokyo-mx",
     "canon_tier": "core",
     "characters": [],
@@ -149,9 +160,36 @@
         "note": "anime adaptation of the visual novel (same continuity)"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Yomi Sarachi",
+        "qid": "Q11268420",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "director",
+        "name": "Kanji Wakabayashi",
+        "qid": "Q11616501",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Jukki Hanada",
+        "qid": "Q1088019",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "steins-gate-load-region",
@@ -162,6 +200,7 @@
     "continuity": "sg-main",
     "studio_brand": "white-fox",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -229,19 +268,56 @@
         "note": "anime-original film sequel, one year later"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Kanji Wakabayashi",
+        "qid": "Q11616501",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Jukki Hanada",
+        "qid": "Q1088019",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Jun Murakami",
+        "qid": "Q11522876",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Takeshi Abo",
+        "qid": "Q1055081",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "steins-gate-0-vn",
-    "title": "Steins;Gate 0 (visual novel)",
+    "title": "Steins;Gate 0",
     "sort_title": null,
     "type": "video-game",
     "universe": "steins-gate",
     "continuity": "sg-zero",
     "studio_brand": "5pb",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-3",
     "canon_tier": "core",
     "characters": [],
@@ -309,19 +385,29 @@
         "note": "interquel: begins at the end scene of Steins;Gate and ends by setting up its true-end world line; a different world line, so a link, not shared ordering"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Takeshi Abo",
+        "qid": "Q1055081",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "steins-gate-0-anime",
-    "title": "Steins;Gate 0 (TV series)",
+    "title": "Steins;Gate 0",
     "sort_title": null,
     "type": "animated-series",
     "universe": "steins-gate",
     "continuity": "sg-zero",
     "studio_brand": "white-fox",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tokyo-mx",
     "canon_tier": "core",
     "characters": [],
@@ -389,8 +475,26 @@
         "note": "reconstructs the visual novel's routes into one story; the fan wiki says it takes place on separate world lines from the visual novel"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Jukki Hanada",
+        "qid": "Q1088019",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Takeshi Abo",
+        "qid": "Q1055081",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

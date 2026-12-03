@@ -189,5 +189,36 @@
       "https://en.wikipedia.org/w/index.php?title=Street_Fighter_Alpha:_The_Animation&oldid=1356060751"
     ],
     "notes": ""
+  },
+  {
+    "id": "sf-x-tekken",
+    "universe": "street-fighter",
+    "name": "Street Fighter X Tekken (crossover)",
+    "short_name": "Street Fighter X Tekken",
+    "order": 7,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2012 Capcom crossover game with the Tekken series. Kept as its own continuity: the sources checked do not place it in either series' story.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Street_Fighter_X_Tekken&oldid=1386321160"
+    ],
+    "notes": ""
   }
 ]

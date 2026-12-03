@@ -8,6 +8,7 @@
     "continuity": "fc-1",
     "studio_brand": "crytek",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -66,8 +67,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "far-cry-instincts",
@@ -78,6 +78,7 @@
     "continuity": "fc-instincts",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "xbox",
     "canon_tier": "core",
     "characters": [],
@@ -141,9 +142,18 @@
         "note": "remake of the original Windows version"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Paul Haslinger",
+        "qid": "Q78957",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-2",
@@ -154,6 +164,7 @@
     "continuity": "fc-2",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -218,8 +229,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "far-cry-3",
@@ -230,6 +240,7 @@
     "continuity": "fc-3",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-3",
     "canon_tier": "core",
     "characters": [],
@@ -297,9 +308,63 @@
         "note": "shared fictional universe, no shared plot"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Jeffrey Yohalem",
+        "qid": "Q6176365",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Dan Hay",
+        "qid": "Q14946442",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Brian Tyler",
+        "qid": "Q251144",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Gianpaolo Venuta",
+        "qid": "Q5558319",
+        "character": "Jason Brody",
+        "character_qid": "Q30642231",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Michael Mando",
+        "qid": "Q6832484",
+        "character": "Vaas Montenegro",
+        "character_qid": "Q35525972",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Julian Casey",
+        "qid": "Q1296804",
+        "character": "Buck Hughes",
+        "character_qid": "Q120197635",
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-blood-dragon",
@@ -310,6 +375,7 @@
     "continuity": "fc-blood-dragon",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-3",
     "canon_tier": "core",
     "characters": [],
@@ -377,9 +443,18 @@
         "note": "standalone expansion based on the world of Far Cry 3; does not continue its story"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Power Glove",
+        "qid": "Q16967536",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-4",
@@ -390,6 +465,7 @@
     "continuity": "fc-4",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -457,9 +533,18 @@
         "note": "not a narrative sequel"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Cliff Martinez",
+        "qid": "Q455964",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-primal",
@@ -470,6 +555,7 @@
     "continuity": "fc-primal",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -537,9 +623,18 @@
         "note": "a spin-off reskin of Far Cry 4's engine and systems"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Jason Graves",
+        "qid": "Q2245098",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-5",
@@ -550,6 +645,7 @@
     "continuity": "fc-5",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -617,9 +713,27 @@
         "note": "shared fictional universe, no shared plot"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Dan Hay",
+        "qid": "Q14946442",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Dan Romer",
+        "qid": "Q5214306",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-new-dawn",
@@ -630,6 +744,7 @@
     "continuity": "fc-5",
     "studio_brand": "ubisoft-montreal",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -697,9 +812,18 @@
         "note": "\"a spin-off and sequel to Far Cry 5\""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Tyler Bates",
+        "qid": "Q1345338",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "far-cry-6",
@@ -710,6 +834,7 @@
     "continuity": "fc-6",
     "studio_brand": "ubisoft-toronto",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-4",
     "canon_tier": "core",
     "characters": [],
@@ -777,8 +902,17 @@
         "note": "shared fictional universe, no shared plot"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Pedro Bromfman",
+        "qid": "Q10347363",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

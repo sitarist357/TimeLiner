@@ -1,0 +1,57 @@
+{
+ "_meta": {
+  "universe": "goosebumps",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below",
+  "continuity_split": "goosebumps-books (all R. L. Stine book series, one title per series, plus the Graphix comics), goosebumps-1995-tv (Fox Kids anthology), goosebumps-films (2015 and 2018 Jack Black films) and goosebumps-2023-tv (Disney+/Hulu series). Books and each screen line are separate continuities connected by 'adapts' links, per the data rules. The books are standalone stories with no in-universe order.",
+  "not_included": [
+   "Tales to Give You Goosebumps (6 books, 1994-97), Goosebumps Triple Header, Goosebumps Presents, Haunted Library, Hall of Horrors, Autobiography: spin-off lines mentioned in the Goosebumps article but without their own article or sourced date range in the cited revisions",
+   "Goosebumps Gold: announced but never released",
+   "Individual book titles (e.g. Welcome to Dead House): the brief asks for series-level titles",
+   "The video game series (Escape from Horrorland 1996, Attack of the Mutant 1997, HorrorLand 2011 and later): not treated as main entries; the Goosebumps (video game series) article lists many tie-in games",
+   "Goosebumps Presents (the 1996 TV spin-off section of the 1995 series article): a sub-series of the same show, not separately dated here",
+   "The Nightmare Room (separate Stine series): its own franchise",
+   "data/the-fable/titles.json 'Goosebumps Man': unrelated, ignored as instructed"
+  ],
+  "in_universe": "No in-universe years: each book has different characters and setting (Wikipedia: 'Each book features different child characters and settings'), and the TV series is an anthology. All units are relative/undated.",
+  "data_notes": "Goosebumps (universe `goosebumps`): four continuities. Books: one title per series with its first-book date as the release (original series July 1992 to Dec 1997, Give Yourself Goosebumps July 1995, Series 2000 December 1997 per its own table although the Goosebumps article says 1998, HorrorLand 2008-04-01, Most Wanted 2012-10-01, SlappyWorld 2017-02-28, House of Shivers 2024 year only, Graphix 2006-09-01). Series end dates are filled only where a cited article gives them (original 1997-12, GYG 2000, Series 2000 2000, Graphix 2019). The 1995 TV series has four season units from the episode list (US Fox Kids dates; first release 1995-10-27; YTV in Canada also began in 1995 with no date given, so the earliest dated release is used). Films: 2015-10-16 and 2018-10-12 (the 2018-10-08 Culver City red carpet is a premiere and not used). 2023 series: season 1 2023-10-13 and season 2 The Vanishing 2025-01-10; cancelled in August 2025 after two seasons per Wikipedia. The films and TV series link to the original series with 'adapts' (loosely for the films, whose book monsters appear in a fictional-Stine story).",
+  "questions": [
+   {"q": "Should the individual Goosebumps books (62 original, 25 Series 2000, etc.) be added as units or titles, now that series-level titles exist?", "default": "No; one title per book series."},
+   {"q": "Series 2000 start: the Goosebumps article says 1998-2000 but the Series 2000 article's own book table dates Cry of the Cat December 1997. Which to use?", "default": "December 1997 (the series article's table); the discrepancy is noted on the title."},
+   {"q": "Should the Goosebumps video games (1996-97 PC games, 2011 HorrorLand, etc.) get a games continuity?", "default": "No; not treated as main entries."},
+   {"q": "The 2015 and 2018 films feature a fictionalised R. L. Stine and book monsters rather than adapting one book. Is an 'adapts' link to the original series right, or should they stand alone?", "default": "Linked with 'adapts' (infobox: based on Goosebumps by R. L. Stine), noted as loose."},
+   {"q": "Goosebumps House of Shivers has no Wikipedia article in the cited revisions, so only its start year (2024) is known. Keep it?", "default": "Kept with year-only precision and a note."}
+  ],
+  "cross_universe_links": []
+ },
+ "revisions": {
+  "Goosebumps": 1388538304,
+  "List of Goosebumps books": 1384330895,
+  "Give Yourself Goosebumps": 1385877422,
+  "Goosebumps Series 2000": 1373589321,
+  "Goosebumps HorrorLand": 1380433492,
+  "Goosebumps Most Wanted": 1327566192,
+  "Goosebumps SlappyWorld": 1373589779,
+  "Goosebumps (comics)": 1384448668,
+  "Goosebumps (video game series)": 1379950618,
+  "Goosebumps (1995 TV series)": 1387913270,
+  "List of Goosebumps episodes": 1384669937,
+  "Goosebumps (film)": 1386999626,
+  "Goosebumps 2: Haunted Halloween": 1386315477,
+  "Goosebumps (2023 TV series)": 1387215964
+ },
+ "dates": [
+  {"title": "Goosebumps original series", "release": "1992-07 to 1997-12", "quote": "pub_date = Original series: July 1992 - December 1997; 'Since the release of its first novel, Welcome to Dead House, in July 1992'", "page": "Goosebumps"},
+  {"title": "Give Yourself Goosebumps", "release": "1995-07 to 2000", "quote": "Escape from the Carnival of Horrors publish_date = July 1995; '50 books ... were published between 1995 and 2000'", "page": "Give Yourself Goosebumps"},
+  {"title": "Goosebumps Series 2000", "release": "1997-12 to 2000", "quote": "Cry of the Cat publish_date = December 1997; Goosebumps article: 'From 1998 to 2000, 25 books in the series were published, beginning with Cry of the Cat'", "page": "Goosebumps Series 2000"},
+  {"title": "Goosebumps HorrorLand", "release": "2008-04-01", "quote": "Revenge of the Living Dummy publish_date = {{start date|2008|04|01}}", "page": "Goosebumps HorrorLand"},
+  {"title": "Goosebumps Most Wanted", "release": "2012-10-01", "quote": "publish_date = October 1, 2012; 'the new series launched in October 2012'", "page": "Goosebumps Most Wanted"},
+  {"title": "Goosebumps SlappyWorld", "release": "2017-02-28", "quote": "Slappy Birthday To You publish_date = February 28, 2017", "page": "Goosebumps SlappyWorld"},
+  {"title": "Goosebumps House of Shivers", "release": "2024", "quote": "'In 2024, the series Goosebumps House of Shivers started with the first book being: Scariest. Book. Ever.'", "page": "Goosebumps"},
+  {"title": "Goosebumps Graphix", "release": "2006-09-01 to 2019", "quote": "publication_date = September 1, 2006; 'From 2006 to 2019, several comic book adaptations have been printed'", "page": "Goosebumps (comics)"},
+  {"title": "Goosebumps (1995 TV series)", "release": "S1 1995-10-27..1996-05-17 (19 ep); S2 1996-05-11..1997-07-20 (25); S3 1997-09-06..1998-05-16 (22); S4 1998-09-14..1998-11-16 (8)", "quote": "Series overview start1-start4 / end1-end4; first_aired 1995-10-27, last_aired 1998-11-16, num_episodes 74", "page": "List of Goosebumps episodes"},
+  {"title": "Goosebumps (2015 film)", "release": "2015-10-16", "quote": "released = {{Film date|2015|10|16}}", "page": "Goosebumps (film)"},
+  {"title": "Goosebumps 2: Haunted Halloween", "release": "2018-10-12", "quote": "'was released in the United States on October 12, 2018'", "page": "Goosebumps 2: Haunted Halloween"},
+  {"title": "Goosebumps (2023 TV series)", "release": "S1 2023-10-13..2023-11-17 (10 ep); S2 2025-01-10 (8 ep)", "quote": "'Goosebumps was released on October 13, 2023, on Disney+ and Hulu'; season 2 'Goosebumps: The Vanishing, which premiered on Disney+ and Hulu on January 10, 2025'; 'In August 2025, the series was canceled after two seasons.'", "page": "Goosebumps (2023 TV series)"}
+ ]
+}

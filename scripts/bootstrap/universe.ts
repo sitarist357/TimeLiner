@@ -1,6 +1,7 @@
 // Generic one-time bootstrap for a universe: scripts/bootstrap/<id>.seed.ts + <id>.config.ts + cached sources
 // -> data/<id>/*.json, and appends the universe/registry entries to the shared files (never touches other universes).
-// Usage: tsx scripts/bootstrap/universe.ts <id> [--force] [--enable]
+// Usage: tsx scripts/bootstrap/universe.ts <id> [--force] [--enable] [--dry]
+// --dry builds and validates everything but writes nothing (safe to run while other universes are being added).
 //
 // <id>.config.ts must export: UNIVERSE, CONTINUITIES, STUDIOS, PLATFORMS, TAGS, and optionally
 //   SORT_BY_YEAR (continuity ids whose order is by start year then release, e.g. interleaved TV seasons)
@@ -20,7 +21,8 @@ import { PRINT_TYPES } from '../../src/domain/model.ts';
 const id = process.argv[2];
 if (!id || id.startsWith('--')) throw new Error('usage: universe.ts <id> [--force] [--enable]');
 const TODAY = process.env.TIMELINER_TODAY ?? new Date().toISOString().slice(0, 10);
-if (existsSync(`data/${id}/titles.json`) && !process.argv.includes('--force')) {
+const dry = process.argv.includes('--dry');
+if (existsSync(`data/${id}/titles.json`) && !process.argv.includes('--force') && !dry) {
   console.error(`data/${id}/titles.json exists. Bootstrap is one-time; pass --force to overwrite curated data.`);
   process.exit(1);
 }
@@ -151,16 +153,18 @@ for (const s of cfg.STUDIOS) if (!studios.some((x) => x.id === s.id)) studios.pu
 const platforms = PlatformsFile.parse(JSON.parse(await readFile('data/registry/platforms.json', 'utf8')));
 for (const p of cfg.PLATFORMS) if (!platforms.some((x) => x.id === p.id)) platforms.push(p);
 
-const w = (p: string, v: unknown) => writeFile(p, JSON.stringify(v, null, 2) + '\n', 'utf8');
-await mkdir(`data/${id}`, { recursive: true });
-await mkdir('data/candidates', { recursive: true });
+const w = async (p: string, v: unknown) => { if (!dry) await writeFile(p, JSON.stringify(v, null, 2) + '\n', 'utf8'); };
+if (!dry) {
+  await mkdir(`data/${id}`, { recursive: true });
+  await mkdir('data/candidates', { recursive: true });
+}
 await w('data/universes.json', UniversesFile.parse(universes));
 await w('data/registry/studios.json', StudiosFile.parse(studios));
 await w('data/registry/platforms.json', PlatformsFile.parse(platforms));
 await w(`data/${id}/continuities.json`, ContinuitiesFile.parse(cfg.CONTINUITIES));
 await w(`data/${id}/titles.json`, TitlesFile.parse(titles));
 await w(`data/${id}/tags.json`, TagsFile.parse(cfg.TAGS));
-if (!existsSync(`data/${id}/aliases.json`)) await w(`data/${id}/aliases.json`, {});
+if (!existsSync(`data/${id}/aliases.json`) && !dry) await w(`data/${id}/aliases.json`, {});
 await w(`data/candidates/${id}.bootstrap-report.json`, { generated_at: new Date().toISOString(), today: TODAY, report });
-console.log(`${id}: titles ${titles.length}, units ${titles.reduce((n, t) => n + t.units.length, 0)}, enabled=${enable}`);
+console.log(`${dry ? '[dry] ' : ''}${id}: titles ${titles.length}, units ${titles.reduce((n, t) => n + t.units.length, 0)}, enabled=${enable}`);
 if (report.length) console.log(report.join('\n'));

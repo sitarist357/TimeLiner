@@ -1,0 +1,52 @@
+{
+ "_meta": {
+  "universe": "tekken",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below. Game release dates are the earliest value in each game's infobox 'released' field (arcade first); film and series dates from infoboxes and release sections.",
+  "continuity_split": "Five continuities: tekken-games (numbered games plus the two Tag Tournament spin-offs, ordered by release which is also story order for the numbered games), tekken-ova-1998 (stated not canon), tekken-film-2009 (live-action film and its 2014 prequel), tekken-blood-vengeance (CGI film, 'an alternative story' between Tekken 5 and 6, explicitly unrelated to the 2009 film) and tekken-bloodline (Netflix, adapting Tekken 3). Every adaptation tells its own story, so none shares ordering with the games; links are adapts/references only.",
+  "not_included": [
+   "Tekken Tag Tournament-style sub-versions and updates: Tekken 5: Dark Resurrection (2005), Tekken 6: Bloodline Rebellion (2008), Tekken 7: Fated Retribution and Round 2, Tekken Hybrid (2011), Tekken Revolution (2013), Tekken Card Challenge / Tournament, Tekken Mobile, Tekken Bowl, Tekken Arena",
+   "Tekken Advance (2001, GBA port of Tekken 3), Tekken 3D: Prime Edition (2012), Death by Degrees (2005, Nina spin-off), Tekken Resolute (2010)",
+   "Pokken Tournament (2015, Nintendo/Bandai Namco crossover) and Galaga: TEKKEN Edition",
+   "Printed adaptations: Knightstone Tekken Saga and Tekken 2 (1997-98), Tekken Forever (Image) and other comics",
+   "Street Fighter X Tekken (2012, Capcom crossover): per the brief, crossovers go in cross_universe_links only"
+  ],
+  "in_universe": "The cited articles give no calendar years. Only relations are stated (Tekken 3 'takes place 19 years after Tekken 2'; Tekken 2's plot refers to events '2 years ago'; Blood Vengeance sits between Tekken 5 and 6; Kazuya's Revenge is a prequel). All units are relative/undated and the relations are in the notes."
+  ,
+  "data_notes": "Tekken (hand-written 2026-12-03, research-tekken.json). Five continuities: the games (order by release, the numbered games' canon story order), the 1998 anime OVA (stated non-canon), the 2009 live-action film with its 2014 prequel (the prequel first in story order), the CGI film Blood Vengeance (an alternative story between Tekken 5 and 6) and Netflix's Bloodline (adapting Tekken 3). No in-universe years exist in the sources, so all units are relative. Release dates are the earliest infobox date, usually the arcade release; Tekken 2 and 3 and Tag Tournament have only month precision in the sources (Tekken 2 has a conflicting June 21, 1995 US Copyright Office date in a footnote). The 2009 film is dated 2010-03-20 (Japan theatrical), not the 2009-11-05 American Film Market screening. Blood Vengeance is dated 2011-09-03 (Japan) because the 2011-07-26 US/Australia event was a one-off screening. Tekken Tag Tournament is non-placeable (Wikipedia: not canon to the main storyline); Tag Tournament 2 is adjacent because its canon status is not stated.",
+  "questions": [
+   {"q": "Should Tekken Tag Tournament 2 be treated as non-canon like the first Tag game?", "default": "Kept as adjacent; the revision read does not state its canon status."},
+   {"q": "Add the sub-versions with their own articles (Tekken 5: Dark Resurrection, Tekken 6: Bloodline Rebellion, Tekken 7: Fated Retribution) as separate units/titles?", "default": "No: main numbered games and Tag Tournament only."},
+   {"q": "Blood Vengeance first release: US one-off screening (2011-07-26) or Japan general release (2011-09-03)?", "default": "2011-09-03 (the US event is described as a special one-off screening)."},
+   {"q": "Should the Pokken Tournament crossover be added as a non-placeable title?", "default": "No: crossovers go in cross_universe_links only."}
+  ],
+  "cross_universe_links": [
+   "Street Fighter X Tekken (Capcom, 2012; PS3/Xbox 360 NA 2012-03-06 per its infobox) and the planned Tekken X Street Fighter - link to the existing street-fighter universe, not added",
+   "Pokken Tournament (2015) - Pokemon universe crossover, not added",
+   "Death by Degrees (2005, Namco spin-off starring Nina Williams) - own continuity possible later, not added"
+  ]
+ },
+ "revisions": {
+  "Tekken": 1388637703, "Tekken (video game)": 1385487198, "Tekken 2": 1385487203, "Tekken 3": 1389037997, "Tekken Tag Tournament": 1385487261,
+  "Tekken 4": 1387347905, "Tekken 5": 1387204026, "Tekken 6": 1386321498, "Tekken Tag Tournament 2": 1387417458, "Tekken 7": 1385487255, "Tekken 8": 1386231172,
+  "Tekken: The Motion Picture": 1389292606, "Tekken (2009 film)": 1381668631, "Tekken 2: Kazuya's Revenge": 1351877525,
+  "Tekken: Blood Vengeance": 1379864995, "Tekken: Bloodline": 1379511821
+ },
+ "dates": [
+  {"title": "Tekken", "release": "1994-12-09", "quote": "Arcade JP December 9, 1994; NA February 1995; WW May 12, 1995", "page": "Tekken (video game)"},
+  {"title": "Tekken 2", "release": "1995-08", "quote": "Arcade JP/NA August 1995 (US Copyright Office source gives June 21, 1995)", "page": "Tekken 2"},
+  {"title": "Tekken 3", "release": "1997-03", "quote": "Arcade JP/NA March 1997; 'the game takes place 19 years after Tekken 2'", "page": "Tekken 3"},
+  {"title": "Tekken Tag Tournament", "release": "1999-07", "quote": "Arcade JP July 1999; 'Not canon to the main storyline'", "page": "Tekken Tag Tournament"},
+  {"title": "Tekken 4", "release": "2001-08-01", "quote": "Arcade JP August 1, 2001", "page": "Tekken 4"},
+  {"title": "Tekken 5", "release": "2004-11-16", "quote": "Arcade JP November 16, 2004", "page": "Tekken 5"},
+  {"title": "Tekken 6", "release": "2007-11-26", "quote": "Arcade JP November 26, 2007", "page": "Tekken 6"},
+  {"title": "Tekken Tag Tournament 2", "release": "2011-09-14", "quote": "Arcade JP September 14, 2011", "page": "Tekken Tag Tournament 2"},
+  {"title": "Tekken 7", "release": "2015-03-18", "quote": "Arcade WW March 18, 2015", "page": "Tekken 7"},
+  {"title": "Tekken 8", "release": "2024-01-26", "quote": "released = January 26, 2024", "page": "Tekken 8"},
+  {"title": "1998 OVA", "release": "1998-01-21 to 1998-02-21", "quote": "first = January 21, 1998; last = February 21, 1998; 'The film's story is not canon'", "page": "Tekken: The Motion Picture"},
+  {"title": "Tekken (2009 film)", "release": "2010-03-20", "quote": "'It was released in Japan on March 20, 2010, by Warner Bros. Pictures'; AFM screening 2009-11-05; US DVD 2011-07-19", "page": "Tekken (2009 film)"},
+  {"title": "Kazuya's Revenge", "release": "2014-08-06", "quote": "Film date 2014-08-06 Philippines, 2014-08-12 United States; prequel to Tekken (2009)", "page": "Tekken 2: Kazuya's Revenge"},
+  {"title": "Blood Vengeance", "release": "2011-09-03", "quote": "'in a special exclusive one-off screening [US July 26, 2011]. It was released in Japan on September 3, 2011'; 'an alternative story that happens between the events of Tekken 5 and Tekken 6'", "page": "Tekken: Blood Vengeance"},
+  {"title": "Bloodline", "release": "2022-08-18", "quote": "released = August 18, 2022; episodes = 6", "page": "Tekken: Bloodline"}
+ ]
+}

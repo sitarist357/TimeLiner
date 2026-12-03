@@ -1,0 +1,191 @@
+[
+  {
+    "id": "doraemon-manga",
+    "universe": "doraemon",
+    "name": "Doraemon (manga, 1969–1996)",
+    "short_name": "Manga",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The original Fujiko F. Fujio manga, serialized in Shogakukan children's magazines and collected in 45 tankōbon volumes. The source of all later adaptations.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Doraemon&oldid=1387826464"
+    ],
+    "notes": "Calendar: none. The manga is set in \"20th century Tokyo\" (Wikipedia); no year is given, so the story has no placed units."
+  },
+  {
+    "id": "doraemon-anime-1973",
+    "universe": "doraemon",
+    "name": "Doraemon (1973 anime, Nippon Television)",
+    "short_name": "1973 anime",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The first anime adaptation, 26 episodes from Nippon TeleMovie Productions on Nippon Television, April–September 1973. Not connected to the 1979 series, which Wikipedia calls its \"successor\".",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Doraemon_(1973_TV_series)&oldid=1381893288",
+      "https://en.wikipedia.org/w/index.php?title=Doraemon_(1979_TV_series)&oldid=1381893447"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "doraemon-anime-1979",
+    "universe": "doraemon",
+    "name": "Doraemon (1979–2005 anime, TV Asahi)",
+    "short_name": "1979 anime",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The long-running TV Asahi series (1,787 episodes and 30 specials), sometimes called the Ōyama edition after its Doraemon voice actress. Wikipedia describes it as the successor to the 1973 series, not a continuation.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Doraemon_(1979_TV_series)&oldid=1381893447"
+    ],
+    "notes": "The sources give no per-period release data except two runtime formats (10-minute segments for episodes 1–617, 23–24 minutes after), so the series is kept as one unit."
+  },
+  {
+    "id": "doraemon-anime-2005",
+    "universe": "doraemon",
+    "name": "Doraemon (2005 anime, TV Asahi)",
+    "short_name": "2005 anime",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The ongoing TV Asahi series that replaced the 1979 series in April 2005 with a new voice cast; its own continuity.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Doraemon_(2005_TV_series)&oldid=1387814665"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "doraemon-films",
+    "universe": "doraemon",
+    "name": "Doraemon feature films (Toho, 1980–)",
+    "short_name": "Feature films",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The annual Doraemon feature films (one every year since 1980, the 46th scheduled for March 2027). Each film is a standalone story; the order is by Japanese release date, not a story order. The list article does not state how the films relate to each other or to the TV series.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Doraemon_films&oldid=1388934070"
+    ],
+    "notes": "Order = Japanese release order. The 2020 film was released in August instead of March; there was no film in 2005 (the list has no 2005 entry) and none in 2021 (the 2021 title came out in March 2022)."
+  },
+  {
+    "id": "doraemon-stand-by-me",
+    "universe": "doraemon",
+    "name": "Stand by Me Doraemon (3DCG films)",
+    "short_name": "Stand by Me (CG)",
+    "order": 6,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The two computer-animated \"special feature films\" Stand by Me Doraemon (2014) and its sequel (2020), kept apart from the annual 2D film series because the list article classes them as a separate group of special feature films.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Doraemon_films&oldid=1388934070",
+      "https://en.wikipedia.org/w/index.php?title=Stand_by_Me_Doraemon&oldid=1386648481",
+      "https://en.wikipedia.org/w/index.php?title=Stand_by_Me_Doraemon_2&oldid=1385535949"
+    ],
+    "notes": ""
+  }
+]

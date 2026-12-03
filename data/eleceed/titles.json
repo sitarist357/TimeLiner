@@ -8,6 +8,7 @@
     "continuity": "eleceed-webtoon",
     "studio_brand": "jeho-son",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -55,13 +56,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Eleceed",
-          "https://en.wikipedia.org/w/index.php?title=Eleceed&oldid=1384914158"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "The Beginning",
@@ -413,23 +407,30 @@
             "source_url": "https://eleceed.fandom.com/wiki/Story_Arcs?oldid=16851",
             "note": "Still running."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Eleceed",
+          "https://en.wikipedia.org/w/index.php?title=Eleceed&oldid=1384914158"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "eleceed-anime",
-    "title": "Eleceed (anime)",
+    "title": "Eleceed",
     "sort_title": null,
     "type": "animated-series",
     "universe": "eleceed",
     "continuity": "eleceed-anime",
     "studio_brand": "dandelion-animation-studio",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "crunchyroll",
     "canon_tier": "core",
     "characters": [],
@@ -493,8 +494,17 @@
         "note": "Wikipedia: \"An anime television series adaptation produced by Dandelion Animation Studio\" of the manhwa."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Son Je-ho",
+        "qid": "Q12602746",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

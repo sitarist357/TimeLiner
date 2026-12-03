@@ -6,6 +6,7 @@ import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { getJson, politePause } from './http.ts';
 import { SOURCES_DIR } from './mediawiki.ts';
+import { creditOwners } from './credit-owner.ts';
 
 const API = 'https://www.wikidata.org/w/api.php';
 /** Wikidata property → credit role stored in the data. */
@@ -62,11 +63,9 @@ async function fetchLabels(qids: string[]): Promise<Record<string, string>> {
 const dataDirs = (await readdir('data', { withFileTypes: true })).filter((d) => d.isDirectory() && !['sources', 'candidates', 'registry'].includes(d.name)).map((d) => d.name);
 const universes = process.argv.slice(2).length ? process.argv.slice(2) : dataDirs;
 for (const u of universes) {
-  const titles = JSON.parse(await readFile(`data/${u}/titles.json`, 'utf8')) as { external_ids: { enwiki: string | null } }[];
-  // An article shared by several titles (a list or franchise page) does not describe any one of them: skip it.
-  const count = new Map<string, number>();
-  for (const t of titles) if (t.external_ids.enwiki) count.set(t.external_ids.enwiki, (count.get(t.external_ids.enwiki) ?? 0) + 1);
-  const enwikis = [...count].filter(([, n]) => n === 1).map(([w]) => w);
+  const titles = JSON.parse(await readFile(`data/${u}/titles.json`, 'utf8')) as Parameters<typeof creditOwners>[0];
+  // An article shared by several titles (a list or franchise page) is skipped unless one title clearly owns it.
+  const enwikis = [...creditOwners(titles).keys()];
   const credits = await fetchCredits(enwikis);
   const qids = [...new Set(credits.flatMap((c) => Object.values(c.roles).flat().flatMap((p) => [p!.qid, ...p!.character_qids, ...(p!.role_qids ?? [])])))];
   const labels = await fetchLabels(qids);

@@ -1,0 +1,87 @@
+name: Data audit
+
+# Monthly (1st of the month, 05:00 UTC) and on demand: compare the dataset with the outside world. Checks that read
+# only our own data (schema, integrity, order/duplicate lint) run on every push in "CI and deploy" instead, because
+# their result only changes when the data does.
+#   1. Reference lists (scripts/check-references.ts --refetch): every page in data/references.json is read fresh
+#      from Wikipedia and compared with the dataset (missing titles, release dates, continuity placement, story
+#      order, titles a complete list does not have).
+#   2. Wikidata (scripts/fetch/missing-titles.ts): screen titles Wikidata files under a franchise we cover.
+# Free: GitHub-hosted runners cost nothing on a public repository. Results go to:
+#   - one open "Data quality report" issue (label data-audit), refreshed each run: the to-do list;
+#   - the run's artifacts (JSON and logs, kept 90 days);
+#   - the audit-reports branch, reports/<date>/ (kept for good, so months can be compared).
+# Never edits main: every fix needs a cited source and a human (CLAUDE.md).
+on:
+  schedule:
+    - cron: '0 5 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Reference lists (fresh from Wikipedia)
+        run: npx tsx scripts/check-references.ts --refetch --json references.json > references.log 2>&1 || true
+      - name: Missing screen titles (Wikidata)
+        run: |
+          npx tsx scripts/fetch/missing-titles.ts > missing.log 2>&1 || true
+          cp "data/sources/research/missing-titles-$(date -u +%F).json" missing.json 2>/dev/null || echo '{}' > missing.json
+      - name: Build the report
+        run: |
+          [ -f references.json ] || echo '{}' > references.json
+          node scripts/ci/audit-issue-body.mjs references.json missing.json "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: data-audit-${{ github.run_id }}
+          path: |
+            report.md
+            references.json
+            references.log
+            missing.json
+            missing.log
+          retention-days: 90
+      - name: Keep the reports on the audit-reports branch
+        run: |
+          d="reports/$(date -u +%F)"
+          mkdir -p "$RUNNER_TEMP/$d" && cp report.md references.json missing.json "$RUNNER_TEMP/$d/"
+          # the refreshed page cache and research file are not kept on main; drop them before switching branches
+          git reset --hard --quiet && git clean -fdq
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin audit-reports >/dev/null; then
+            git fetch --quiet origin audit-reports && git switch --quiet audit-reports
+          else
+            git switch --quiet --orphan audit-reports && git rm -rf --quiet . || true
+          fi
+          mkdir -p "$d" && cp "$RUNNER_TEMP/$d/"* "$d/"
+          git add reports && git commit --quiet -m "Data audit $(date -u +%F)" && git push --quiet origin audit-reports
+      - name: Open or update the report issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          d="$RUNNER_TEMP/reports/$(date -u +%F)"
+          gh label create data-audit --color 0E8A16 --description "Monthly data quality report" 2>/dev/null || true
+          num=$(gh issue list --state open --label data-audit --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --body-file "$d/report.md"
+            gh issue comment "$num" --body "Report refreshed by run ${{ github.run_id }}."
+          else
+            gh issue create --title "Data quality report" --label data-audit --body-file "$d/report.md"
+          fi

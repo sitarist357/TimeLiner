@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "universe": "gamera",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below. Release dates are the Japanese dates from each film's infobox.",
+  "continuity_split": "gamera-showa (eight Daiei-era films 1965-1980); gamera-heisei (the 1995 reboot and its two sequels); gamera-brave (Gamera the Brave, 'rebooted a second time'); gamera-rebirth (the 2023 Netflix ONA, 'a reboot of the Gamera franchise'). The Gamera article describes each of these as a reboot. Godzilla is a different franchise (godzilla-kong universe) and is not merged; the planned Gamera-Godzilla crossover never materialized.",
+  "not_included": [
+   "Gamera (2015 short film, Katsuhito Ishii): a proof-of-concept short shown at NYCC, not a general release",
+   "GAMERA 1999 (documentary) and Gamera: Council for gigantic organisms (1999 drama): not main entries",
+   "GAMERA 4-TRUTH (2003 independent film, no official status)",
+   "Novels, manga and video games (Gamera vs. Phoenix 1995 novel, Giant Monster Gamera 1994 manga, Gamera Rebirth Code Thyrsos manga 2023-24 etc.): minor tie-ins",
+   "Gamera appearances in other works (The Great Yokai War 2005, The Great Yokai War: Guardians 2021 novelization, Cosplay Warrior Cutie Knight, GigaBash DLC)",
+   "Gammera the Invincible and other US re-edits/dubs: no separate content"
+  ],
+  "in_universe": "Only two units state a year: Gamera Rebirth is set in summer 1989 (article text), and Gamera the Brave has a 1973 prologue with the story 33 years later (2006, derived). The Showa and Heisei films give none, so they are relative/undated and ordered by release.",
+  "data_notes": "Gamera (added 2026-12-03, hand-written seed from Wikipedia): four continuities (Showa films, Heisei trilogy, Gamera the Brave, Gamera Rebirth), each a reboot per the Gamera article. 13 units; Japanese release dates from each film's infobox. Gamera: Super Monster (1980) is kept in the Showa continuity though Wikipedia says its Gamera is 'potentially a different individual' and the film 'a new story'. The 1995 film's infobox gives its date without a country; the Japanese date is used. Gamera Rebirth's first release is Netflix on 2023-09-07 (NHK G later broadcast 12 episodes).",
+  "questions": [
+   {"q": "Is Gamera: Super Monster (1980) in the same continuity as the seven Daiei films?", "default": "Yes (the Gamera article lists it as the eighth Showa film), but a link note records that it is 'potentially a different individual'."},
+   {"q": "Should the 2015 proof-of-concept short be added as an undated/unreleased unit?", "default": "No: it was shown at a convention and never released."}
+  ],
+  "cross_universe_links": [
+   {"to": "godzilla-kong universe (Godzilla films)", "note": "Wikipedia: a Gamera-Godzilla crossover was proposed by Yasuyoshi Tokuma but 'didn't materialize'; no link added."}
+  ]
+ },
+ "revisions": {
+  "Gamera": 1387700006,
+  "Gamera, the Giant Monster": 1378935620,
+  "Gamera vs. Barugon": 1380425119,
+  "Gamera vs. Gyaos": 1359090267,
+  "Gamera vs. Viras": 1369238340,
+  "Gamera vs. Guiron": 1381468844,
+  "Gamera vs. Jiger": 1384768081,
+  "Gamera vs. Zigra": 1389040068,
+  "Gamera: Super Monster": 1389040075,
+  "Gamera: Guardian of the Universe": 1352454881,
+  "Gamera 2: Attack of Legion": 1350155311,
+  "Gamera 3: Revenge of Iris": 1388317583,
+  "Gamera the Brave": 1389039918,
+  "Gamera Rebirth": 1385893177
+ },
+ "dates": [
+  {"title": "Gamera, the Giant Monster", "release": "1965-11-27", "quote": "released = Film date 1965|11|27|Japan"},
+  {"title": "Gamera vs. Barugon", "release": "1966-04-17", "quote": "released = Film date 1966|4|17|Japan"},
+  {"title": "Gamera vs. Gyaos", "release": "1967-03-15", "quote": "released = Film date 1967|03|15|Japan"},
+  {"title": "Gamera vs. Viras", "release": "1968-03-20", "quote": "released = Film date 1968|3|20|Japan"},
+  {"title": "Gamera vs. Guiron", "release": "1969-03-21", "quote": "released = film date 1969|3|21|Japan"},
+  {"title": "Gamera vs. Jiger", "release": "1970-03-21", "quote": "released = Film date 1970|3|21|Japan"},
+  {"title": "Gamera vs. Zigra", "release": "1971-07-17", "quote": "released = Film date 1971|7|17|Japan"},
+  {"title": "Gamera: Super Monster", "release": "1980-03-20", "quote": "released = Film date 1980|3|20|Japan"},
+  {"title": "Gamera: Guardian of the Universe", "release": "1995-03-11", "quote": "released = film date 1995|3|11 (no country)"},
+  {"title": "Gamera 2: Attack of Legion", "release": "1996-07-13", "quote": "released = Film date 1996|7|13|Japan"},
+  {"title": "Gamera 3: Revenge of Iris", "release": "1999-03-06", "quote": "released = Film date 1999|3|6|Japan"},
+  {"title": "Gamera the Brave", "release": "2006-04-29", "quote": "released = Film date 2006|04|29|Japan"},
+  {"title": "Gamera Rebirth", "release": "2023-09-07", "quote": "released = September 7, 2023; episodes = 6 (Netflix)"}
+ ]
+}

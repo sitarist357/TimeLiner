@@ -8,6 +8,7 @@
     "continuity": "ptj-main",
     "studio_brand": "taejun-pak",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -66,8 +67,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "my-life-as-a-loser",
@@ -78,6 +78,7 @@
     "continuity": "ptj-main",
     "studio_brand": "taejun-pak",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -182,8 +183,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "viral-hit-webtoon",
@@ -194,6 +194,7 @@
     "continuity": "ptj-main",
     "studio_brand": "taejun-pak",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -263,8 +264,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "manager-kim",
@@ -275,6 +275,7 @@
     "continuity": "ptj-main",
     "studio_brand": "taejun-pak",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -337,8 +338,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "questism",
@@ -349,6 +349,7 @@
     "continuity": "ptj-main",
     "studio_brand": "taejun-pak",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -411,8 +412,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "juvenile-offender",
@@ -423,6 +423,7 @@
     "continuity": "ptj-main",
     "studio_brand": "taejun-pak",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -485,8 +486,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "lookism-netflix-anime",
@@ -497,6 +497,7 @@
     "continuity": "ptj-lookism-anime",
     "studio_brand": "studio-mir",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "netflix",
     "canon_tier": "core",
     "characters": [],
@@ -561,8 +562,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "lookism-tencent-series",
@@ -573,6 +573,7 @@
     "continuity": "ptj-lookism-cn",
     "studio_brand": "tencent",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tencent",
     "canon_tier": "core",
     "characters": [],
@@ -637,18 +638,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "viral-hit-anime",
-    "title": "Viral Hit (anime)",
+    "title": "Viral Hit",
     "sort_title": null,
     "type": "animated-series",
     "universe": "ptj-universe",
     "continuity": "ptj-viral-hit-anime",
     "studio_brand": "okuruto-noboru",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "fuji-tv",
     "canon_tier": "core",
     "characters": [],
@@ -712,9 +713,18 @@
         "note": "anime adaptation by Okuruto Noboru for Fuji TV (+Ultra); licensed by Crunchyroll"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Bak Tae Jun",
+        "qid": "Q28699920",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "viral-hit-live-action",
@@ -725,6 +735,7 @@
     "continuity": "ptj-viral-hit-live",
     "studio_brand": "myriagon-studio",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "netflix",
     "canon_tier": "core",
     "characters": [],
@@ -789,7 +800,6 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   }
 ]

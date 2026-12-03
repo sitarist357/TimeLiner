@@ -1,0 +1,129 @@
+[
+  {
+    "id": "goosebumps-books",
+    "universe": "goosebumps",
+    "name": "R. L. Stine's Goosebumps books",
+    "short_name": "Books",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Goosebumps original series (62 books, 1992-97) and the spin-off lines that have a Wikipedia article or are named in the Goosebumps article: Give Yourself Goosebumps (gamebooks), Series 2000, HorrorLand, Most Wanted, SlappyWorld and House of Shivers, plus the Goosebumps Graphix comic adaptations. One title per book series; the books are standalone stories, so there is no story order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Goosebumps&oldid=1388538304",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Goosebumps_books&oldid=1384330895"
+    ],
+    "notes": "No in-universe order: each book has its own characters and setting (Wikipedia: \"Each book features different child characters and settings\"). Order is by the date of each series' first book. Individual books are not listed."
+  },
+  {
+    "id": "goosebumps-1995-tv",
+    "universe": "goosebumps",
+    "name": "Goosebumps (1995 TV series)",
+    "short_name": "TV series (1995-98)",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Fox Kids live-action anthology adapting individual Goosebumps books, 4 seasons and 74 episodes (season 3 aired as Ultimate Goosebumps). Each episode is a standalone story.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Goosebumps_(1995_TV_series)&oldid=1387913270",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Goosebumps_episodes&oldid=1384669937"
+    ],
+    "notes": "Anthology: order is by season (release)."
+  },
+  {
+    "id": "goosebumps-films",
+    "universe": "goosebumps",
+    "name": "Goosebumps films (2015, 2018)",
+    "short_name": "Films",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Sony/Columbia films in which Jack Black plays a fictionalised R. L. Stine whose book monsters come to life; Goosebumps 2: Haunted Halloween is the sequel.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Goosebumps_(film)&oldid=1386999626",
+      "https://en.wikipedia.org/w/index.php?title=Goosebumps_2:_Haunted_Halloween&oldid=1386315477"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "goosebumps-2023-tv",
+    "universe": "goosebumps",
+    "name": "Goosebumps (2023 TV series)",
+    "short_name": "TV series (2023-25)",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Disney+/Hulu live-action horror-comedy series (season 1 in 2023, season 2 titled The Vanishing in 2025); cancelled after two seasons.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Goosebumps_(2023_TV_series)&oldid=1387215964"
+    ],
+    "notes": ""
+  }
+]

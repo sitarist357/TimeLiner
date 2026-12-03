@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "universe": "hotel-transylvania",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below; infobox and franchise-article fields quoted.",
+  "continuity_split": "hotel-transylvania-films (four films, shorts Puppy! and Monster Pets, announced fifth film and announced Netflix series Motel Transylvania) and hotel-transylvania-series (Hotel Transylvania: The Series). Wikipedia: the series 'is based on and serves as a prequel to the film Hotel Transylvania (2012), taking place before the events of the first film'; it is a separate production (Nelvana, Disney Channel) so it is its own continuity, linked to the first film.",
+  "not_included": [
+   "Goodnight Mr. Foot (2012 short): only screened at Regal cinemas before the first film (chain-exclusive, not a general release); the article says it takes place before the first film",
+   "Video games: Hotel Transylvania (2012 DS/3DS), Hotel Transylvania Social Game, Hotel Transylvania Dash, BooClips Deluxe, Monsters Overboard (2018) and Scary-Tale Adventures (2022) are minor/licensed tie-ins without articles checked",
+   "Graphic novels Kakieland Katastrophe (2017), My Little Monster-Sitter (2018), Motel Transylvania (2018)",
+   "Theme park rides (Motiongate Dubai, Dream Island Moscow)"
+  ],
+  "in_universe": "No in-universe years are stated in the cited articles. (The series article carries Wikipedia categories 'set in 2008' and 'set in the 2000s', but the text states no year, so none was used.)",
+  "data_notes": "Hotel Transylvania (added 2026-12-03, hand-written from Wikipedia). Films continuity is in release order, which is also story order; Puppy! sits between films 2 and 3 because the article calls it a sneak preview of the third film, and Monster Pets sits between films 3 and 4 by release only. Puppy! and Monster Pets have no Wikipedia article of their own; their dates come from the franchise article (Puppy! with The Emoji Movie on 2017-07-28; Monster Pets online 2021-04-09, the earlier Cinemark-exclusive screenings are not counted). The Series season 1 is dated by the first episode's release on the Disney Channel app/YouTube/VOD (2017-06-20), which preceded the TV premiere (2017-06-25). Announced titles: The Haunting of Hotel Transylvania (2027-10-08, confirmed July 2026) and the Netflix series Motel Transylvania (release pushed to 'sometime in 2027', year only); the latter is placed in the films continuity because it follows Dracula and Mavis, but no source says how it connects.",
+  "questions": [
+   {"q": "Motel Transylvania: continuation of the films' story or a separate reimagining? The article does not say.", "default": "Placed in hotel-transylvania-films, upcoming, year 2027"},
+   {"q": "Add Goodnight Mr. Foot (2012 Regal-exclusive short, set before film 1)?", "default": "Not added (chain-exclusive screening)"},
+   {"q": "Add the 2022 game Hotel Transylvania: Scary-Tale Adventures and other games?", "default": "No (minor tie-ins)"}
+  ],
+  "cross_universe_links": [
+   {"from": "hotel-transylvania-film", "to": "(none)", "note": "Characters Dracula, Van Helsing etc. are public-domain figures; no story links to other universes. A possible shares-characters link to the Universal Monsters universe was not added."}
+  ]
+ },
+ "revisions": {
+  "Hotel Transylvania": 1386625833, "Hotel Transylvania (film)": 1387842959, "Hotel Transylvania 2": 1388702137,
+  "Hotel Transylvania 3: Summer Vacation": 1389365251, "Hotel Transylvania: Transformania": 1388943659, "Hotel Transylvania: The Series": 1387221317
+ },
+ "dates": [
+  {"title": "Hotel Transylvania", "release": "2012-09-28", "quote": "released = {{Film date|2012|09|08|TIFF|2012|09|28|United States}}", "page": "Hotel Transylvania (film)"},
+  {"title": "Hotel Transylvania 2", "release": "2015-09-25", "quote": "released = {{Film date|2015|09|25}}", "page": "Hotel Transylvania 2"},
+  {"title": "Puppy!", "release": "2017-07-28", "quote": "was shown in theaters alongside The Emoji Movie, which was released in the United States on July 28, 2017", "page": "Hotel Transylvania (franchise)"},
+  {"title": "Hotel Transylvania: The Series S1", "release": "2017-06-20", "quote": "premiered on June 25, 2017, on Disney Channel in the United States, with the first episode released earlier on June 20, 2017, on the WATCH Disney Channel app, YouTube, and VOD", "page": "Hotel Transylvania: The Series"},
+  {"title": "Hotel Transylvania 3", "release": "2018-07-13", "quote": "released = {{film date|2018|06|13|Annecy|2018|7|13|United States}}", "page": "Hotel Transylvania 3: Summer Vacation"},
+  {"title": "Hotel Transylvania: The Series S2", "release": "2019-10-08 to 2020-10-29", "quote": "The second and final season premiered on October 8, 2019 and ran through October 29, 2020", "page": "Hotel Transylvania: The Series"},
+  {"title": "Monster Pets", "release": "2021-04-09", "quote": "played exclusively at Cinemark Theatres the weekend following April 1, 2021, ... and was released online on April 9, 2021", "page": "Hotel Transylvania"},
+  {"title": "Transformania", "release": "2022-01-14", "quote": "released = {{Film date|2022|1|14}}; released on streaming through Amazon Prime Video on January 14, 2022", "page": "Hotel Transylvania: Transformania"},
+  {"title": "The Haunting of Hotel Transylvania", "release": "2027-10-08", "quote": "In July 2026, a fifth film was confirmed to be in development ... The film will be released on October 8, 2027", "page": "Hotel Transylvania"},
+  {"title": "Motel Transylvania", "release": "2027", "quote": "On October 30, 2025, it was revealed that the release date of the series would be pushed back to sometime in 2027.", "page": "Hotel Transylvania"}
+ ]
+}

@@ -8,6 +8,7 @@
     "continuity": "jjk-anime",
     "studio_brand": "mappa",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -77,9 +78,72 @@
         "note": "prequel to the TV series (released between seasons 1 and 2)"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Sunghoo Park",
+        "qid": "Q99916671",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Hiroshi Seko",
+        "qid": "Q56346814",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Toshihiro Maeda",
+        "qid": "Q11397394",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Masaya Saito",
+        "qid": "Q111301538",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Hiroaki Matsutani",
+        "qid": "Q111301520",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Alisa Okehazama",
+        "qid": "Q120451210",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Hiroaki Tsutsumi",
+        "qid": "Q21019171",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "jujutsu-kaisen-tv",
@@ -90,6 +154,7 @@
     "continuity": "jjk-anime",
     "studio_brand": "mappa",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "mbs",
     "canon_tier": "core",
     "characters": [],
@@ -146,17 +211,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "1"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665",
-          "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_1&oldid=1385382628",
-          "https://jujutsu-kaisen.fandom.com/wiki/Cursed_Child_Arc?oldid=85064"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Fearsome Womb Arc",
@@ -214,7 +268,18 @@
             "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "1"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen&oldid=1387793665",
+          "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_1&oldid=1385382628",
+          "https://jujutsu-kaisen.fandom.com/wiki/Cursed_Child_Arc?oldid=85064"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-tv-s2",
@@ -250,16 +315,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "2"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_(TV_series)",
-          "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_2&oldid=1385779576",
-          "https://jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident_Arc?oldid=82436"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Gojo's Past Arc",
@@ -289,7 +344,17 @@
             "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Episode_30?oldid=77634",
             "note": "Episode 30 is split on the wiki: \"Death Painting Arc (1st Half) / Shibuya Incident Arc (2nd Half)\" (it adapts chapter 64 and chapters 79-80). It is put here with Shibuya so the Death Painting segment does not jump across Gojo's Past."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "2"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_(TV_series)",
+          "https://en.wikipedia.org/w/index.php?title=Jujutsu_Kaisen_season_2&oldid=1385779576",
+          "https://jujutsu-kaisen.fandom.com/wiki/Shibuya_Incident_Arc?oldid=82436"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-tv-s3",
@@ -325,15 +390,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {
-          "release-season": "3"
-        },
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_(TV_series)",
-          "https://jujutsu-kaisen.fandom.com/wiki/Culling_Game_Arc?oldid=88708"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -349,13 +405,40 @@
             "source_url": "https://jujutsu-kaisen.fandom.com/wiki/Story_Arcs?oldid=82539",
             "note": "Season 3 (The Culling Game: Part 1). The arc continues in the announced fourth season."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {
+          "release-season": "3"
+        },
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Jujutsu_Kaisen_(TV_series)",
+          "https://jujutsu-kaisen.fandom.com/wiki/Culling_Game_Arc?oldid=88708"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "writer",
+        "name": "Hiroshi Seko",
+        "qid": "Q56346814",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Hiroaki Tsutsumi",
+        "qid": "Q21019171",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "jujutsu-kaisen-0-manga",
@@ -366,6 +449,7 @@
     "continuity": "jjk-manga",
     "studio_brand": "gege-akutami",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "jump-giga",
     "canon_tier": "core",
     "characters": [],
@@ -429,9 +513,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Gege Akutami",
+        "qid": "Q60231010",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "jujutsu-kaisen-manga",
@@ -442,6 +535,7 @@
     "continuity": "jjk-manga",
     "studio_brand": "gege-akutami",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "weekly-sho-nen-jump",
     "canon_tier": "core",
     "characters": [],
@@ -494,12 +588,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Fearsome Womb Arc",
@@ -545,7 +633,13 @@
             "n": 7,
             "title": "Fearsome Womb, Part 2"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v002",
@@ -581,12 +675,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Fearsome Womb Arc",
@@ -640,7 +728,13 @@
             "n": 16,
             "title": "Affection"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v003",
@@ -676,12 +770,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Fearsome Womb Arc",
@@ -749,7 +837,13 @@
             "n": 25,
             "title": "Narrow-Minded"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v004",
@@ -785,12 +879,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Vs. Mahito Arc",
@@ -858,7 +946,13 @@
             "n": 34,
             "title": "Kyoto Sister-School Goodwill Event – Team Battle, Part 1"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v005",
@@ -894,12 +988,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Kyoto Goodwill Event Arc",
@@ -953,7 +1041,13 @@
             "n": 43,
             "title": "Kyoto Sister-School Goodwill Event – Team Battle, Part 10"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v006",
@@ -989,12 +1083,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Kyoto Goodwill Event Arc",
@@ -1048,7 +1136,13 @@
             "n": 52,
             "title": "Nonstandard"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v007",
@@ -1084,12 +1178,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Kyoto Goodwill Event Arc",
@@ -1157,7 +1245,13 @@
             "n": 61,
             "title": "The Origin of Obedience, Part 7"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v008",
@@ -1193,12 +1287,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Death Painting Arc",
@@ -1266,7 +1354,13 @@
             "n": 70,
             "title": "Hidden Inventory, Part 6"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v009",
@@ -1302,12 +1396,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Gojo's Past Arc",
@@ -1375,7 +1463,13 @@
             "n": 79,
             "title": "A Taste of Things to Come"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v010",
@@ -1411,12 +1505,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -1470,7 +1558,13 @@
             "n": 88,
             "title": "The Shibuya Incident, Part 6"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v011",
@@ -1506,12 +1600,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -1565,7 +1653,13 @@
             "n": 97,
             "title": "The Shibuya Incident, Part 15"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v012",
@@ -1601,12 +1695,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -1660,7 +1748,13 @@
             "n": 106,
             "title": "The Shibuya Incident, Part 24"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v013",
@@ -1696,12 +1790,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -1755,7 +1843,13 @@
             "n": 115,
             "title": "The Shibuya Incident, Part 33"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v014",
@@ -1791,12 +1885,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -1850,7 +1938,13 @@
             "n": 124,
             "title": "The Shibuya Incident, Part 42"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v015",
@@ -1886,12 +1980,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -1945,7 +2033,13 @@
             "n": 133,
             "title": "The Shibuya Incident, Part 50"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v016",
@@ -1981,12 +2075,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shibuya Incident Arc",
@@ -2054,7 +2142,13 @@
             "n": 142,
             "title": "A Big Brother's Back"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v017",
@@ -2090,12 +2184,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2153,7 +2241,13 @@
             "n": 152,
             "title": "Perfect Preparation, Epilogue"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v018",
@@ -2189,12 +2283,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2248,7 +2336,13 @@
             "n": 161,
             "title": "Tokyo No. 1 Colony, Part 1"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v019",
@@ -2284,12 +2378,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2347,7 +2435,13 @@
             "n": 171,
             "title": "Tokyo No. 1 Colony, Part 11"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v020",
@@ -2383,12 +2477,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2442,7 +2530,13 @@
             "n": 180,
             "title": "Sendai Colony, Part 7"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v021",
@@ -2478,12 +2572,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2541,7 +2629,13 @@
             "n": 190,
             "title": "Tokyo No. 2 Colony, Part 9"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v022",
@@ -2577,12 +2671,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2636,7 +2724,13 @@
             "n": 199,
             "title": "Resentful Names"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v023",
@@ -2672,12 +2766,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2731,7 +2819,13 @@
             "n": 208,
             "title": "Stars and Oil, Part 4"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v024",
@@ -2767,12 +2861,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2826,7 +2914,13 @@
             "n": 217,
             "title": "Bath, Part 2"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v025",
@@ -2862,12 +2956,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Culling Game Arc",
@@ -2939,7 +3027,13 @@
             "n": 227,
             "title": "Inhuman Makyo Shinjuku Showdown, Part 5"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v026",
@@ -2975,12 +3069,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shinjuku Showdown Arc",
@@ -3034,7 +3122,13 @@
             "n": 236,
             "title": "Heading South"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v027",
@@ -3070,12 +3164,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shinjuku Showdown Arc",
@@ -3129,7 +3217,13 @@
             "n": 245,
             "title": "Inhuman Makyo Shinjuku Showdown, Part 17"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v028",
@@ -3165,12 +3259,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shinjuku Showdown Arc",
@@ -3224,7 +3312,13 @@
             "n": 254,
             "title": "Inhuman Makyo Shinjuku Showdown, Part 26"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v029",
@@ -3260,12 +3354,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shinjuku Showdown Arc",
@@ -3319,7 +3407,13 @@
             "n": 263,
             "title": "Inhuman Makyo Shinjuku Showdown, Part 35"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       },
       {
         "id": "jujutsu-kaisen-manga-v030",
@@ -3355,12 +3449,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Shinjuku Showdown Arc",
@@ -3410,7 +3498,13 @@
             "n": 271,
             "title": "From Now On"
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Jujutsu_Kaisen_chapters&oldid=1385200707"
+        ],
+        "notes": ""
       }
     ],
     "links": [
@@ -3420,9 +3514,18 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Gege Akutami",
+        "qid": "Q60231010",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "jujutsu-kaisen-modulo",
@@ -3433,6 +3536,7 @@
     "continuity": "jjk-manga",
     "studio_brand": "gege-akutami",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "weekly-sho-nen-jump",
     "canon_tier": "core",
     "characters": [],
@@ -3500,8 +3604,17 @@
         "note": "spin-off sequel set 68 years later"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Gege Akutami",
+        "qid": "Q60231010",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

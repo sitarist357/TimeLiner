@@ -1,0 +1,195 @@
+[
+  {
+    "id": "macross-main",
+    "universe": "macross",
+    "name": "Macross: Studio Nue chronology",
+    "short_name": "Main chronology",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The works that \"use a chronology created by the Studio Nue creators\" (Wikipedia, Macross, Series chronology), ordered by the in-universe years in its \"fictional chronology\" table. In-universe years are stated by that table.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Macross&oldid=1384062283",
+      "https://en.wikipedia.org/w/index.php?title=Super_Dimension_Fortress_Macross&oldid=1380744475"
+    ],
+    "notes": "Calendar: the table gives plain years (1999 ... 2067) and the Macross Plus and Delta articles use the same year numbering, so the calendar is gregorian-style years; no calendar of our own was invented."
+  },
+  {
+    "id": "macross-ii",
+    "universe": "macross",
+    "name": "Macross II: Lovers Again (parallel world)",
+    "short_name": "Macross II",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: made \"without Studio Nue\" and considered an alternate universe by the studio (\"parallel\" world alternate continuity), set in 2092.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Macross&oldid=1384062283",
+      "https://en.wikipedia.org/w/index.php?title=Super_Dimensional_Fortress_Macross_II:_Lovers_Again&oldid=1385373119"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "macross-dyrl",
+    "universe": "macross",
+    "name": "Macross: Do You Remember Love? (retelling)",
+    "short_name": "Do You Remember Love?",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1984 film retells episodes 2 to 27 of the TV series (\"Alternate telling of the events\"; \"Canon in-universe as a fictional movie\"), with the 1987 OVA epilogue Flash Back 2012. Kept apart from the TV chronology because it is a different telling.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Macross&oldid=1384062283",
+      "https://en.wikipedia.org/w/index.php?title=Macross:_Do_You_Remember_Love%3F&oldid=1381941442",
+      "https://en.wikipedia.org/w/index.php?title=The_Super_Dimension_Fortress_Macross:_Flash_Back_2012&oldid=1364309054"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "macross-plus-movie",
+    "universe": "macross",
+    "name": "Macross Plus: Movie Edition (alternate version)",
+    "short_name": "Plus Movie Edition",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"Alternative movie version of the OVA, with different editing and additional scenes.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Macross&oldid=1384062283",
+      "https://en.wikipedia.org/w/index.php?title=Macross_Plus&oldid=1388411070"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "macross-frontier-films",
+    "universe": "macross",
+    "name": "Macross Frontier: theatrical films (retelling)",
+    "short_name": "Frontier films",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"Theatrical movie adaptation of the 2008 TV series\" and its sequel film; a retelling with changes, so kept apart from the TV series.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Macross&oldid=1384062283",
+      "https://en.wikipedia.org/w/index.php?title=Macross_Frontier&oldid=1388257140"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "macross-delta-films",
+    "universe": "macross",
+    "name": "Macross Delta: theatrical films (retelling and sequel)",
+    "short_name": "Delta films",
+    "order": 6,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Wikipedia: \"Compilation movie of Macross Delta, with some changes\" and its sequel Zettai Live!!!!!!.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Macross&oldid=1384062283",
+      "https://en.wikipedia.org/w/index.php?title=Macross_Delta&oldid=1381585643"
+    ],
+    "notes": ""
+  }
+]

@@ -8,6 +8,7 @@
     "continuity": "fate-vn",
     "studio_brand": "type-moon",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -70,18 +71,18 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-stay-night-2006",
-    "title": "Fate/stay night (2006)",
+    "title": "Fate/stay night",
     "sort_title": null,
     "type": "animated-series",
     "universe": "fate",
     "continuity": "fate-sn-2006",
     "studio_brand": "studio-deen",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -150,18 +151,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-stay-night-ubw-film",
-    "title": "Fate/stay night: Unlimited Blade Works (film)",
+    "title": "Fate/stay night: Unlimited Blade Works",
     "sort_title": null,
     "type": "animated-film",
     "universe": "fate",
     "continuity": "fate-ubw-film",
     "studio_brand": "studio-deen",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -229,19 +230,47 @@
         "note": "Unlimited Blade Works route"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Yūji Yamaguchi",
+        "qid": "Q4537535",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Takuya Satō",
+        "qid": "Q541864",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kenji Kawai",
+        "qid": "Q443712",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "fate-stay-night-ubw-tv",
-    "title": "Fate/stay night: Unlimited Blade Works (2014)",
+    "title": "Fate/stay night: Unlimited Blade Works",
     "sort_title": null,
     "type": "animated-series",
     "universe": "fate",
     "continuity": "fate-ubw-tv",
     "studio_brand": "ufotable",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -356,8 +385,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-stay-night-heavens-feel",
@@ -368,6 +396,7 @@
     "continuity": "fate-hf",
     "studio_brand": "ufotable",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -519,19 +548,29 @@
         "note": "Heaven's Feel route"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Yuki Kajiura",
+        "qid": "Q132433",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "fate-zero-novels",
-    "title": "Fate/Zero (novels)",
+    "title": "Fate/Zero",
     "sort_title": null,
     "type": "novel",
     "universe": "fate",
     "continuity": "fate-zero",
     "studio_brand": "type-moon",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -599,19 +638,29 @@
         "note": "prequel to all routes"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Gen Urobuchi",
+        "qid": "Q50038",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "fate-zero-anime",
-    "title": "Fate/Zero (anime)",
+    "title": "Fate/Zero",
     "sort_title": null,
     "type": "animated-series",
     "universe": "fate",
     "continuity": "fate-zero",
     "studio_brand": "ufotable",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -726,18 +775,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-apocrypha-novels",
-    "title": "Fate/Apocrypha (novels)",
+    "title": "Fate/Apocrypha",
     "sort_title": null,
     "type": "novel",
     "universe": "fate",
     "continuity": "fate-apocrypha",
     "studio_brand": "type-moon",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -800,18 +849,18 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-apocrypha-anime",
-    "title": "Fate/Apocrypha (anime)",
+    "title": "Fate/Apocrypha",
     "sort_title": null,
     "type": "animated-series",
     "universe": "fate",
     "continuity": "fate-apocrypha",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -879,9 +928,18 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Yūichirō Higashide",
+        "qid": "Q11526071",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "fate-extra-game",
@@ -892,6 +950,7 @@
     "continuity": "fate-extra",
     "studio_brand": "type-moon",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "playstation-portable",
     "canon_tier": "core",
     "characters": [],
@@ -954,8 +1013,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-extra-last-encore",
@@ -966,6 +1024,7 @@
     "continuity": "fate-extra-last-encore",
     "studio_brand": "shaft",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -1034,8 +1093,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-grand-order-game",
@@ -1046,6 +1104,7 @@
     "continuity": "fate-fgo",
     "studio_brand": "lasengle",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "android",
     "canon_tier": "core",
     "characters": [],
@@ -1108,8 +1167,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-grand-order-first-order",
@@ -1120,6 +1178,7 @@
     "continuity": "fate-fgo",
     "studio_brand": "lay-duce",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -1188,8 +1247,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-grand-order-camelot",
@@ -1200,6 +1258,7 @@
     "continuity": "fate-fgo",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -1308,8 +1367,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-grand-order-babylonia",
@@ -1320,6 +1378,7 @@
     "continuity": "fate-fgo",
     "studio_brand": "cloverworks",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -1388,8 +1447,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-grand-order-solomon",
@@ -1400,6 +1458,7 @@
     "continuity": "fate-fgo",
     "studio_brand": "cloverworks",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -1468,18 +1527,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-prisma-illya-manga",
-    "title": "Fate/kaleid liner Prisma Illya (manga)",
+    "title": "Fate/kaleid liner Prisma Illya",
     "sort_title": null,
     "type": "comic",
     "universe": "fate",
     "continuity": "fate-prisma",
     "studio_brand": "hiroshi-hiroyama",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -1538,18 +1597,18 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-prisma-illya-anime",
-    "title": "Fate/kaleid liner Prisma Illya (anime)",
+    "title": "Fate/kaleid liner Prisma Illya",
     "sort_title": null,
     "type": "animated-series",
     "universe": "fate",
     "continuity": "fate-prisma",
     "studio_brand": "silver-link",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -1776,8 +1835,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-prisma-illya-films",
@@ -1788,6 +1846,7 @@
     "continuity": "fate-prisma",
     "studio_brand": "silver-link",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -1928,18 +1987,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-case-files-novels",
-    "title": "The Case Files of Lord El-Melloi II (novels)",
-    "sort_title": "Case Files of Lord El-Melloi II (novels)",
+    "title": "The Case Files of Lord El-Melloi II",
+    "sort_title": "Case Files of Lord El-Melloi II",
     "type": "novel",
     "universe": "fate",
     "continuity": "fate-case-files",
     "studio_brand": "type-moon",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -2003,9 +2062,18 @@
         "note": "Waver Velvet took part in the Fourth Holy Grail War"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Makoto Sanda",
+        "qid": "Q10866483",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "fate-case-files-anime",
@@ -2016,6 +2084,7 @@
     "continuity": "fate-case-files",
     "studio_brand": "troyca",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -2080,18 +2149,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-strange-fake-novels",
-    "title": "Fate/strange Fake (novels)",
+    "title": "Fate/strange Fake",
     "sort_title": null,
     "type": "novel",
     "universe": "fate",
     "continuity": "fate-fake",
     "studio_brand": "type-moon",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-hardcover",
     "canon_tier": "core",
     "characters": [],
@@ -2154,8 +2223,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-strange-fake-whispers-of-dawn",
@@ -2166,6 +2234,7 @@
     "continuity": "fate-fake",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -2234,18 +2303,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "fate-strange-fake-anime",
-    "title": "Fate/strange Fake (anime)",
+    "title": "Fate/strange Fake",
     "sort_title": null,
     "type": "animated-series",
     "universe": "fate",
     "continuity": "fate-fake",
     "studio_brand": "a-1-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv",
     "canon_tier": "core",
     "characters": [],
@@ -2313,8 +2382,17 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Ryohgo Narita",
+        "qid": "Q1049096",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

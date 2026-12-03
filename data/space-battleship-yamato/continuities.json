@@ -1,0 +1,160 @@
+[
+  {
+    "id": "yamato-original",
+    "universe": "space-battleship-yamato",
+    "name": "Yamato: original series and sequels (1974–2009)",
+    "short_name": "Original",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1974 TV series, its 1977 film edition, Yamato II, The New Voyage, Be Forever Yamato, Yamato III, Final Yamato and Resurrection. Wikipedia's \"Original continuity\" list gives 2199–2200, 2201, 2202, 2203 and 2220. Farewell to Space Battleship Yamato (1978) is kept in its own continuity because Wikipedia calls it a \"non-canonical, alternate timeline\" that Yamato II retconned.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": "Calendar: Gregorian years as stated in the series. Yamato III has no stated year in the broadcast (see its unit note)."
+  },
+  {
+    "id": "yamato-arrivederci",
+    "universe": "space-battleship-yamato",
+    "name": "Farewell to Space Battleship Yamato (alternate timeline)",
+    "short_name": "Farewell (alt. timeline)",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1978 film Farewell to Space Battleship Yamato, whose ending kills the Yamato. Wikipedia: it \"has been considered as a non-canonical, alternate timeline\"; Yamato II retold the story with a different ending and \"retconned the film\".",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123",
+      "https://en.wikipedia.org/w/index.php?title=Farewell_to_Space_Battleship_Yamato&oldid=1372183294"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "yamato-2520",
+    "universe": "space-battleship-yamato",
+    "name": "Yamato 2520 (1994–1996, unfinished)",
+    "short_name": "Yamato 2520",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The unfinished OVA sequel set hundreds of years after the original; Wikipedia: \"Much of the continuity established in the original series ... is ignored in this sequel.\" Only three of ten planned episodes were released.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123",
+      "https://en.wikipedia.org/w/index.php?title=Yamato_2520&oldid=1349257176"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "yamato-live-action",
+    "universe": "space-battleship-yamato",
+    "name": "Space Battleship Yamato (2010 live-action film)",
+    "short_name": "Live-action (2010)",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2010 live-action film directed by Takashi Yamazaki, whose plot is based on the 1974 series. It is listed with the remakes in the franchise timeline.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123",
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato_(2010_film)&oldid=1379275262"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "yamato-2199-remake",
+    "universe": "space-battleship-yamato",
+    "name": "Yamato 2199 remake series (2012–2026)",
+    "short_name": "Yamato 2199 remake",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The remake line: Yamato 2199 (remake of the 1974 series) and its sequels 2202 (remake of the second series), 2205 (remake of The New Voyage) and Be Forever Yamato: Rebel 3199 (remake of Be Forever and Yamato III). Wikipedia's \"Remakes\" timeline lists them as 2199, 2202–2203, 2205 and 2207.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Space_Battleship_Yamato&oldid=1389353123"
+    ],
+    "notes": ""
+  }
+]

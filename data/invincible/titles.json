@@ -8,6 +8,7 @@
     "continuity": "invincible-tv",
     "studio_brand": "skybound-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "prime-video",
     "canon_tier": "core",
     "characters": [],
@@ -254,8 +255,7 @@
         "cameo_source": null
       }
     ],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "invincible-comic",
@@ -266,6 +266,7 @@
     "continuity": "invincible-comic",
     "studio_brand": "image-comics",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "print-comic",
     "canon_tier": "core",
     "characters": [],
@@ -322,8 +323,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "guarding-the-globe-comic",
@@ -342,7 +342,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Guarding the Globe",
-      "wikidata": null,
+      "wikidata": "Q131319816",
       "tmdb": null,
       "imdb": null
     },
@@ -427,8 +427,8 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [],
+    "constituents": []
   },
   {
     "id": "invincible-universe-battle-beast-comic",
@@ -495,8 +495,8 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [],
+    "constituents": []
   },
   {
     "id": "astounding-wolf-man-comic",
@@ -515,7 +515,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Astounding Wolf-Man",
-      "wikidata": null,
+      "wikidata": "Q3985723",
       "tmdb": null,
       "imdb": null
     },
@@ -563,8 +563,8 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [],
+    "constituents": []
   },
   {
     "id": "tech-jacket-comic",
@@ -583,7 +583,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "Tech Jacket",
-      "wikidata": null,
+      "wikidata": "Q7692165",
       "tmdb": null,
       "imdb": null
     },
@@ -631,8 +631,18 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Robert Kirkman",
+        "qid": "Q311891",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "the-pact-comic",
@@ -651,7 +661,7 @@
     "status": "released",
     "external_ids": {
       "enwiki": "The Pact (comics)",
-      "wikidata": null,
+      "wikidata": "Q7755875",
       "tmdb": null,
       "imdb": null
     },
@@ -699,7 +709,7 @@
       }
     ],
     "links": [],
-    "constituents": [],
-    "credits": []
+    "credits": [],
+    "constituents": []
   }
 ]

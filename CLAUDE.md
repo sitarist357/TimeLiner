@@ -24,12 +24,14 @@ Static React app (Vite + TypeScript + shadcn/ui + Tailwind v4) over one canonica
 - `scripts/bootstrap/`: one-time generators (seed + config). The JSON in `data/` is canonical after bootstrap, so **don't re-run the bootstrap with `--force`**.
 - `scripts/migrations/`: dated, idempotent scripts for data changes made after bootstrap.
 - `scripts/verify-data.ts`: schema + integrity (`src/domain/integrity.ts`), drift vs sources, and the reference-image diff. `--refetch` hits the network.
+- `scripts/lint-order.ts` (`npm run lint:order`, `--strict` in CI on every push): order, era, duplicate and prequel checks over our own data. Reviewed findings that are correct go in `data/lint-accepted.json` with a reason.
+- `scripts/check-references.ts` (`npm run check:refs`): compares the dataset with outside list pages named in `data/references.json` (pure logic in `scripts/references/lib.ts`; pages cached in `data/sources/references/`; reviewed differences in `data/reference-ignore.json`). Run monthly with `--refetch` by `.github/workflows/data-audit.yml`, together with `scripts/fetch/missing-titles.ts`. `.github/workflows/llm-review.yml` is an optional, on-demand LLM pass (needs secrets). All audits report; none edits data.
 - `src/domain/`: pure logic (model, filters + URL codec, per-view transforms in `views.ts`, dates). Unit-tested in `tests/`.
 - `src/app`, `src/views`, `src/components`: React UI. `src/components/ui` is shadcn-generated.
 - `e2e/`: Playwright smoke tests (desktop + mobile + axe).
 
 ## Commands
-`npm run dev | build | typecheck | test | e2e | verify`. On Windows, run from `C:\` with an upper-case drive letter, or Vitest breaks. Use `./node_modules/.bin/shadcn`, not `npx shadcn`, because of an npm allow-scripts quirk.
+`npm run dev | build | typecheck | test | e2e | e2e:gh | verify | lint:order | check:refs`. Run browser tests with `npm run e2e:gh` (GitHub Actions, on a snapshot of the working tree pushed to the scratch branch `e2e/wip`; `-- --grep <pattern>` to filter), not locally: the full suite is too heavy for this PC. On Windows, run from `C:\` with an upper-case drive letter, or Vitest breaks. Use `./node_modules/.bin/shadcn`, not `npx shadcn`, because of an npm allow-scripts quirk.
 
 ## UI text rules
 - Nothing internal reaches the UI: no raw ids, no `#e8` keys, no decision codes like "(D-21)". `e2e/layout.spec.ts` fails on these at four viewport sizes.

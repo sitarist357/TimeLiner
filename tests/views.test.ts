@@ -2,7 +2,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { loadDataset } from '../scripts/verify-data.ts';
 import { buildRows, releaseSortKey, type Dataset, type Row } from '../src/domain/model.ts';
 import { applyFilters, defaultState, fromQuery, toQuery } from '../src/domain/filters.ts';
-import { connectionsFor, describeConnection, connections, continuityLanes, dualAxis, groupings, nextUp, progress, releaseLanes, sortRows, spine, studioKey, swimlanes, tagIndex } from '../src/domain/views.ts';
+import { connectionsFor, describeConnection, connections, continuityLanes, dualAxis, groupings, nextUp, progress, isUpcoming, releaseLanes, sortRows, spine, studioKey, swimlanes, tagIndex, upcomingFacts } from '../src/domain/views.ts';
 import { formatYear, formatRelease } from '../src/domain/dates.ts';
 import { migrate, parseImport } from '../src/state/watched.ts';
 
@@ -164,6 +164,30 @@ describe('view transforms', () => {
     const w = new Set([ordered[0]!.key, ordered[1]!.key]);
     expect(progress(ordered, w).done).toBe(2);
     expect(nextUp(ordered, w)!.key).toBe(ordered[2]!.key);
+  });
+});
+
+describe('upcoming entries', () => {
+  const label = { platform: (id: string) => id, studio: (id: string) => id, type: (id: string) => id };
+  it('lists what is known and not known, without guessing', () => {
+    const winds = rows.find((r) => r.title.title === 'The Winds of Winter')!;
+    expect(isUpcoming(winds)).toBe(true);
+    const f = upcomingFacts(winds, label);
+    expect(f.release).toBe('No release date announced');
+    expect(f.unknown).toContain('Release date');
+    expect(f.unknown).toContain('Where it fits in the story');
+    const starfighter = rows.find((r) => r.title.title === 'Star Wars: Starfighter')!;
+    const s = upcomingFacts(starfighter, label);
+    expect(s.release).toBe(`Releases ${formatRelease(starfighter.unit.release.date)}`);
+    expect(s.known).toContain('Medium: film');
+  });
+  it('never counts a released entry as upcoming', () => {
+    expect(rows.filter((r) => r.unit.status === 'released').some((r) => isUpcoming(r))).toBe(false);
+  });
+  it('stops counting an entry as upcoming once its exact release date has passed', () => {
+    const starfighter = rows.find((r) => r.title.title === 'Star Wars: Starfighter')!;
+    expect(isUpcoming(starfighter, '2000-01-01')).toBe(true);
+    expect(isUpcoming(starfighter, '2999-01-01')).toBe(false);
   });
 });
 

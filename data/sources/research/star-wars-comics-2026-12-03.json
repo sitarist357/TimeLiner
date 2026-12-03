@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "page": "List of Star Wars comic books",
+    "revid": 1387161459,
+    "oldid_url": "https://en.wikipedia.org/w/index.php?title=List_of_Star_Wars_comic_books&oldid=1387161459",
+    "fetched_at": "2026-12-02T10:25:11.214Z (cache data/sources/references/List_of_Star_Wars_comic_books.html, manifest.json)",
+    "rule": "Major = own English Wikipedia article OR a series/miniseries/crossover with issue runs and dates in the list. Single issues (one-shots) without an article are minor (D-96) and go to data/reference-ignore.json. Screen-work heading rows (links, no date) are not comics."
+  },
+  "added": [
+    { "id": "vader-down-comic", "row": "Vader Down | Star Wars and Darth Vader crossover event. | November 2015 | Star Wars: Vader Down #1 Part I (one-shot), #2-#6 Parts II-VI (issues of Darth Vader and Star Wars) | 0 ABY | Jason Aaron and Kieron Gillen", "article": "Star Wars: Vader Down" },
+    { "id": "screaming-citadel-comic", "row": "The Screaming Citadel | Star Wars and Doctor Aphra crossover event. | May 2017 | Star Wars: The Screaming Citadel #1 Part I (one-shot) ... #5 Part V | 0-1 ABY | Jason Aaron and Kieron Gillen", "article": null },
+    { "id": "return-of-the-jedi-2023-comic", "row": "Return of the Jedi | March 2023-August 2023 | Jabba's Palace #1, Ewoks #1, Lando #1, The Empire #1, The Rebellion #1, Max Rebo #1 | 4 ABY | Marc Guggenheim, Jody Houser, Daniel Jose Older, Stephanie Phillips, Alex Segura", "article": null },
+    { "id": "c-3po-phantom-limb-comic", "row": "Star Wars Special: C-3PO: The Phantom Limb one-shot | April 2016 | c. 31-32 ABY | James Robinson", "article": "Star Wars: C-3PO" }
+  ],
+  "minor_ignored": [
+    "Beckett (one-shot, August 2018, 11-10 BBY)",
+    "Rogue One - Cassian & K-2SO Special (one-shot, August 2017)",
+    "The Last Jedi - Storms of Crait (one-shot, December 2017)",
+    "Empire Ascendant (one-shot, December 2019)",
+    "Life Day (one-shot, November 2021)",
+    "The Last Jedi - DJ: Most Wanted (one-shot, January 2018)"
+  ],
+  "false_positives": [
+    "Yoda #1-10 (November 2022-August 2023, 3 ABY): already in the dataset as Star Wars: Yoda (yoda-comic); the checker cannot match the list's bare title to the prefixed one.",
+    "War of the Bounty Hunters: already in the dataset (war-of-the-bounty-hunters-comic); the row's title was extracted with its description appended.",
+    "Screen-work heading rows (Episode I-III, V-IX, Solo, Rogue One, Obi-Wan Kenobi, Andor, Rebels, Resistance, Mandalorian, Boba Fett, Ahsoka, The Clone Wars): live-action/animation entries shown in the comics timeline table with no dates; they are films/series already in the dataset, not comics."
+  ]
+}

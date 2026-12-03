@@ -1,0 +1,64 @@
+{
+ "_meta": {
+  "universe": "space-battleship-yamato",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below. In-universe years come from the Timeline(s) section of the franchise article (Original continuity and Remakes lists) and the sequel descriptions; release dates are Japanese dates from the infoboxes.",
+  "continuity_split": "yamato-original (1974 series, 1977 film edition, Yamato II, The New Voyage, Be Forever, Yamato III, Final Yamato, Resurrection, in story order); yamato-arrivederci (Farewell to Space Battleship Yamato, which the article calls a 'non-canonical, alternate timeline' and which Yamato II retconned); yamato-2520 (ignores much of the original continuity); yamato-live-action (2010 film); yamato-2199-remake (2199, Odyssey of the Celestial Ark, 2202, 2205, 3199 - the franchise article lists the remakes together and calls each a sequel to the previous). The US adaptation Star Blazers has no separate content here and appears only in notes.",
+  "not_included": [
+   "Star Blazers (US dub/re-edit): no separate content",
+   "Great Yamato No. Zero (2004-2007 OVA): article calls it unofficial; set in 3199 and made outside the rights holders' line",
+   "New Space Battleship Yamato (2004, cancelled project)",
+   "Space Battleship Yamato 2199: A Voyage to Remember (2014 compilation film of the series)",
+   "Leiji Matsumoto's 1974-79 manga (Akita Shoten, 3 volumes), Great Yamato manga (2000) and the video games",
+   "Yamato 2520 extra episodes beyond the three released (the infobox says 3 plus 2 extra)"
+  ],
+  "in_universe": "Stated years (Wikipedia Timeline): original series and 1977 film 2199-2200; Farewell and Yamato II 2201; The New Voyage late 2201; Be Forever 2202; Yamato III is not stated in the broadcast (design documents say 2205; Final Yamato's 2203 narration implies 2202-2203, so it is marked disputed); Final Yamato 2203; Resurrection 2220 (17 years after Final Yamato); Yamato 2520 2520. Remake line: 2199 and Odyssey 2199, 2202 2202-2203, 2205 2205, Rebel 3199 2207; live-action film 2199.",
+  "data_notes": "Space Battleship Yamato (added 2026-12-03, hand-written seed from Wikipedia): five continuities (original line, Farewell alternate timeline, Yamato 2520, 2010 live-action film, 2199 remake line). Calendar is Gregorian because the series itself counts years as 2199 etc. Story order in the original line follows the franchise article's Timeline list; the 1977 film is a re-edit of the first series, Yamato III is placed before Final Yamato with a 'disputed' year (design documents 2205 vs. implied 2202-2203). The 2199 remake's first date is the Family Gekijo TV premiere on 2012-04-06, one day before the first cinema release (2012-04-07). Remake units cover films and TV together and use the earliest date and the TV end date. Yamato 2520's infobox says 1994-12-17 to 1996-08-25 while the article's timeline list says 1995-1996; the infobox is used.",
+  "questions": [
+   {"q": "Should Farewell to Space Battleship Yamato be a branch of the original continuity rather than a separate continuity?", "default": "Separate continuity (the article calls it a discardable alternate timeline); Yamato II links to it as a remake."},
+   {"q": "Should each 2199-line sequel (2202, 2205, 3199) be its own continuity?", "default": "No: the article describes them as sequels in one remake series, so one continuity."},
+   {"q": "The 2199 TV premiere on Family Gekijo (2012-04-06) vs the first cinema release (2012-04-07): which is the first release?", "default": "2012-04-06 (earliest general-release date given by the infobox)."},
+   {"q": "Should the 2199 compilation film A Voyage to Remember and Great Yamato No. Zero be added?", "default": "No (compilation of existing content; unofficial OVA)."}
+  ],
+  "cross_universe_links": [
+   {"to": "gundam / macross universes", "note": "Yamato's article says it influenced Gundam, Macross and Evangelion; influence only, no links added."},
+   {"to": "robotech universe", "note": "Not related to Yamato content (Robotech is built from Macross); no link."}
+  ]
+ },
+ "revisions": {
+  "Space Battleship Yamato": 1389353123,
+  "Space Battleship Yamato (1977 film)": 1380092345,
+  "Farewell to Space Battleship Yamato": 1372183294,
+  "Space Battleship Yamato II": 1361073027,
+  "Yamato: The New Voyage": 1380092406,
+  "Be Forever Yamato": 1387317308,
+  "Space Battleship Yamato III": 1384983901,
+  "Final Yamato": 1380437268,
+  "Space Battleship Yamato: Resurrection": 1361074599,
+  "Yamato 2520": 1349257176,
+  "Space Battleship Yamato (2010 film)": 1379275262,
+  "Space Battleship Yamato 2199": 1384637730,
+  "Space Battleship Yamato 2199: Odyssey of the Celestial Ark": 1384983548,
+  "Star Blazers: Space Battleship Yamato 2202": 1384692591,
+  "Star Blazers: Space Battleship Yamato 2205": 1384694265,
+  "Star Blazers: Space Battleship Yamato 3199": 1387517128
+ },
+ "dates": [
+  {"title": "Space Battleship Yamato (1974 series)", "release": "1974-10-06 to 1975-03-30", "quote": "TV infobox first = October 6, 1974, last = March 30, 1975, episodes = 26; Storyline: 'In the year 2199, Earth is threatened by the Gamilons'", "page": "Space Battleship Yamato"},
+  {"title": "Yamato (1977 film)", "release": "1977-08-06", "quote": "released = Film date 1977|08|06", "page": "Space Battleship Yamato (1977 film)"},
+  {"title": "Farewell to Space Battleship Yamato", "release": "1978-07-14", "quote": "released = Film date 1978|07|14; 'set in the year 2201'", "page": "Farewell to Space Battleship Yamato"},
+  {"title": "Space Battleship Yamato II", "release": "1978-10-14 to 1979-04-04", "quote": "first = October 14, 1978, last = April 4, 1979, episodes = 26", "page": "Space Battleship Yamato II"},
+  {"title": "Yamato: The New Voyage", "release": "1979-07-14", "quote": "released = Start date 1979|7|14; 'first broadcast on Fuji TV'", "page": "Yamato: The New Voyage"},
+  {"title": "Be Forever Yamato", "release": "1980-08-02", "quote": "released = Film date 1980|08|02; 'set in the year 2202'", "page": "Be Forever Yamato"},
+  {"title": "Space Battleship Yamato III", "release": "1980-10-11 to 1981-04-04", "quote": "first = October 11, 1980, last = April 4, 1981, episodes = 25", "page": "Space Battleship Yamato III"},
+  {"title": "Final Yamato", "release": "1983-03-19", "quote": "'Premiering in Japanese theaters on March 19, 1983'; 'set in the year 2203'", "page": "Final Yamato"},
+  {"title": "Yamato: Resurrection", "release": "2009-12-12", "quote": "released = film date 2009|12|12; 'Set 17 years after the events of Final Yamato'", "page": "Space Battleship Yamato: Resurrection"},
+  {"title": "Yamato 2520", "release": "1994-12-17 to 1996-08-25", "quote": "first = December 17, 1994, last = August 25, 1996, episodes = 3 (+2 extra)", "page": "Yamato 2520"},
+  {"title": "Space Battleship Yamato (2010 live action)", "release": "2010-12-01", "quote": "released = Film date 2010|12|1|Japan; 'In 2199, after years of attacks by alien Gamilas'", "page": "Space Battleship Yamato (2010 film)"},
+  {"title": "Yamato 2199", "release": "2012-04-06 to 2013-09-29", "quote": "TV infobox first = April 6, 2012 (premiere on Family Gekijo), April 7, 2013; last = September 29, 2013; first film opened April 7, 2012", "page": "Space Battleship Yamato 2199"},
+  {"title": "Odyssey of the Celestial Ark", "release": "2014-12-06", "quote": "released = Film date 2014|12|06", "page": "Space Battleship Yamato 2199: Odyssey of the Celestial Ark"},
+  {"title": "Yamato 2202", "release": "2017-02-25 to 2019-03-30", "quote": "films first = February 25, 2017; TV last = March 30, 2019, episodes = 26", "page": "Star Blazers: Space Battleship Yamato 2202"},
+  {"title": "Yamato 2205", "release": "2021-10-08 to 2022-06-19", "quote": "film 1 released 2021-10-08, TV last = June 19, 2022, episodes = 8", "page": "Star Blazers: Space Battleship Yamato 2205"},
+  {"title": "Rebel 3199", "release": "2024-07-19 to 2026-10-30", "quote": "first = 2024-07-19, last = 2026-10-30, episodes = 26", "page": "Star Blazers: Space Battleship Yamato 3199"}
+ ]
+}

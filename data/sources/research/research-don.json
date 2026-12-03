@@ -1,0 +1,33 @@
+{
+ "_meta": {
+  "universe": "don",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext (en.wikipedia.org), revisions below",
+  "continuity_split": "don-1978 (the 1978 Amitabh Bachchan film) and don-remake-line (Farhan Akhtar's 2006 remake, Don 2 and the announced Don 3). Wikipedia: the 2006 film is 'A remake of the 1978 film of the same title' and 'In 2006, the franchise was rebooted'; the remake line is a separate story, so it is linked to the 1978 film with a 'remake' link and never shares ordering.",
+  "not_included": [
+   "Yugandhar (1979, Telugu), Billa (1980, Tamil), Shobhraj (1986, Malayalam): South Indian remakes of the 1978 film; not part of the Hindi continuity and not asked for",
+   "Billa (2007), Billa II (2012), Billa (2009): South Indian remakes of the 2006 line",
+   "Video games (Don - The Social Mobsters Game, Don 2: The Game and its mobile spin-offs) and comics: tie-ins listed in the Don franchise article, not main entries"
+  ],
+  "in_universe": "No source gives in-universe years; all units are relative/undated. Don 2 is 'Set five years after the events of the first film' (Don 2 article), recorded as a relation in the note, not as a year.",
+  "data_notes": "Don (universe `don`): two continuities. `don-1978` holds the 1978 film (released 12 May 1978 in India per the infobox; no earlier release elsewhere is given). `don-remake-line` holds Don: The Chase Begins Again (20 Oct 2006), Don 2: The King Is Back (23 Dec 2011) and the announced Don 3 (no date; Ranveer Singh announced in 2023 but reportedly out by 2026 per the Wikipedia Don franchise article, so the cast in the notes is flagged as unconfirmed). The 2006 film links to the 1978 film as a `remake`; the continuities are never merged. Don 3 is described by the same article both as 'a second sequel' (lead) and 'A reboot' (section); it is placed in the remake line as a sequel link to Don 2 (default). Release dates are Indian releases (all three are India-first).",
+  "questions": [
+   {"q": "Is Don 3 a continuation of the 2006/2011 line or a reboot with its own continuity? Wikipedia's lead says 'A second sequel, Don 3, has been announced' while the Don 3 section says 'A reboot, Don 3 was announced in 2023'.", "default": "Kept in the remake line (don-remake-line) after Don 2 with a sequel link; revisit if release material says it restarts the story."},
+   {"q": "Should the South Indian remakes (Yugandhar, Billa and the 2007 and 2009 Billa remakes, Shobhraj) be added as their own continuities?", "default": "No; they are not in the dataset."},
+   {"q": "Don 3 status: Wikipedia says Ranveer Singh reportedly walked out in 2026 (Hollywood Reporter India, Hindustan Times). Treat the film as still in development?", "default": "Listed as upcoming with no date and the cast shown only as announced/reported in the notes."}
+  ],
+  "cross_universe_links": []
+ },
+ "revisions": {
+  "Don (franchise)": 1382295530,
+  "Don (1978 film)": 1389125909,
+  "Don (2006 Hindi film)": 1388000350,
+  "Don 2": 1387284944
+ },
+ "dates": [
+  {"title": "Don (1978)", "release": "1978-05-12", "quote": "released = {{Film date|1978|05|12|df=yes}}; country = India", "page": "Don (1978 film)"},
+  {"title": "Don: The Chase Begins Again", "release": "2006-10-20", "quote": "released = {{Film date|df=yes|2006|10|20}}; 'A remake of the 1978 film of the same title'", "page": "Don (2006 Hindi film)"},
+  {"title": "Don 2: The King Is Back", "release": "2011-12-23", "quote": "released = {{film date|df=yes|2011|12|23}}; 'Set five years after the events of the first film'", "page": "Don 2"},
+  {"title": "Don 3", "release": null, "quote": "Don 3 (TBA); 'A reboot, Don 3 was announced in 2023 by Excel Entertainment, with Ranveer Singh in the title role ... alongside actress Kriti Sanon, replacing Kiara Advani ... In January 2025, Vikrant Massey was confirmed to play the main villain. But by 2026, Singh reportedly walked out of the film'", "page": "Don (franchise)"}
+ ]
+}

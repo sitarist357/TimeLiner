@@ -1,0 +1,3875 @@
+{
+ "_meta": {
+  "date": "2026-12-02",
+  "decisions": [
+   "D-96",
+   "D-89"
+  ],
+  "major_definition": "An event or book is major if the list row links to an English Wikipedia article about that work itself: a direct article (not a redirect to a section of a larger article), whose title is the work, not a character, group, creator, film or list. Checked with the MediaWiki API (redirects=1) on 2026-12-02. Bond exception (D-96): official continuation novels by Fleming-estate authors named in the decision (Amis, Gardner, Benson, Faulks, Deaver, Boyd, Horowitz, Cumming) count even without an article (With a Mind to Kill, The Hook and the Eye). Film novelisations and short stories are minor: their link goes to the film or to the collected-stories article.",
+  "pages": {
+   "List of James Bond novels and short stories": {
+    "revid": 1383989865,
+    "url": "https://en.wikipedia.org/wiki/List_of_James_Bond_novels_and_short_stories",
+    "fetched_at": "2026-12-02T10:24:56.612Z"
+   },
+   "Publication history of DC Comics crossover events": {
+    "revid": 1385143394,
+    "url": "https://en.wikipedia.org/wiki/Publication_history_of_DC_Comics_crossover_events",
+    "fetched_at": "2026-12-02T10:25:08.118Z"
+   },
+   "Publication history of Marvel Comics crossover events": {
+    "revid": 1382167348,
+    "url": "https://en.wikipedia.org/wiki/Publication_history_of_Marvel_Comics_crossover_events",
+    "fetched_at": "2026-12-02T10:25:05.102Z"
+   }
+  },
+  "reference_counts_before": {
+   "bond-eon-films": 0,
+   "bond-non-eon-films": 0,
+   "bond-fleming-books": 0,
+   "bond-fleming-chronology": 0,
+   "bond-continuation-books": 54,
+   "marvel-2099-titles": 9,
+   "new-universe-titles": 0,
+   "marvel-events": 211,
+   "dc-events": 70,
+   "star-wars-canon-comics": 29
+  }
+ },
+ "ultimate_universe_d89": {
+  "question": "In which year is the Ultimate Universe (Earth-6160) line set?",
+  "conclusion": "No source checked states the year the line is set. Left undated.",
+  "evidence": [
+   {
+    "source": "Wikipedia, Ultimate Universe (the \"Ultimate Universe (2023)\" redirect), Premise, read 2026-12-02",
+    "quote": "Upon arrival in 1963, he uses his knowledge of future events and technology to seize control of the world",
+    "use": "Start of the Maker's rule (in-story 1963), not a date for the line."
+   },
+   {
+    "source": "same, Premise",
+    "quote": "By 2023, the Maker has fully transformed the world into a series of political spheres controlled by his political allies and their vassals",
+    "use": "Describes the world as of the 2023 Ultimate Invasion; does not say the monthly books are set in 2023, 2024 or 2025."
+   },
+   {
+    "source": "same, Publication history",
+    "quote": "with The City scheduled to open up in 24 months",
+    "use": "Countdown from the end of Ultimate Invasion; no calendar year, and no statement that the books run in real time."
+   },
+   {
+    "source": "same, Publication history",
+    "quote": "a one-shot comic titled One Year In, with a recap of everything that happened during the previous year in the Ultimate Universe",
+    "use": "Publication labels (One Year In Dec 2024, Two Years In Dec 2025) match the real-world gap, but the article does not state an in-story year."
+   },
+   {
+    "source": "Wikipedia, Ultimate Invasion",
+    "quote": "Two weeks have passed since The City was sealed.",
+    "use": "Relative timing only; no year."
+   },
+   {
+    "source": "Marvel Database (marvel.fandom.com/wiki/Earth-6160)",
+    "quote": null,
+    "use": "Not checked: the site answered HTTP 402 to the automated fetch. The 1963-2024 barrier claim in D-89 could not be confirmed or read in context."
+   }
+  ]
+ },
+ "entries": [
+  {
+   "reference": "bond-continuation-books",
+   "title": "James Bond: The Authorized Biography of 007",
+   "listed_date": "1973",
+   "section": "1968–1979",
+   "link": "James Bond: The Authorized Biography of 007",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (James Bond: The Authorized Biography of 007)",
+   "list_row": [
+    "James Bond: The Authorized Biography of 007",
+    "John Pearson",
+    "Sidgwick & Jackson",
+    "1973",
+    "317 pp",
+    "A fictional biography. Pearson begins the story with his discovery that James Bond exists; MI6 had assigned Ian Fleming to write novels based on the real agent. MI6 instructs Pearson to write 007's biography; he is introduced to a retired James Bond&#8212;who is in his fifties, yet healthy, sun-tanned, and with Honeychile Ryder , the heroine of Dr. No . Bond tells his life story to Pearson; this includes the death of Bond's parents, his first MI6 missions, and Bond's reaction to Fleming's books and the films about his adventures. References are made to most of the novels from Casino Royale up to and including Colonel Sun .",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "James Bond, the Spy Who Loved Me (novelisation)",
+   "listed_date": "1977-07",
+   "section": "1968–1979",
+   "link": "James Bond, the Spy Who Loved Me",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (James Bond, the Spy Who Loved Me)",
+   "list_row": [
+    "James Bond, the Spy Who Loved Me (novelisation)",
+    "Christopher Wood",
+    "Jonathan Cape",
+    "July 1977",
+    "222 pp",
+    "A novelisation of The Spy Who Loved Me . Bond investigates the disappearance of British , American and Soviet ballistic-missile submarines , with the help of KGB agent Major Anya Amasova . The pair identify the culprit as Sigmund Stromberg , a shipping tycoon, scientist and anarchist, whom they battle and beat in his undersea Atlantis base.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "James Bond and Moonraker (novelisation)",
+   "listed_date": "1979",
+   "section": "1968–1979",
+   "link": "James Bond and Moonraker",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (James Bond and Moonraker)",
+   "list_row": [
+    "James Bond and Moonraker (novelisation)",
+    "Christopher Wood",
+    "Jonathan Cape",
+    "1979",
+    "221 pp",
+    "A novelisation of Moonraker . Bond investigates the theft of a Space Shuttle , leading him to Hugo Drax, the owner of the shuttle's manufacturing firm. Along with space scientist Dr. Holly Goodhead , Bond follows the trail into outer space to prevent a plot to wipe out the world population and to re-create humanity with a master race .",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "For Special Services",
+   "listed_date": "1982-09",
+   "section": "1981–1996: John Gardner",
+   "link": "For Special Services",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (For Special Services)",
+   "list_row": [
+    "For Special Services",
+    "John Gardner",
+    "Jonathan Cape",
+    "September 1982",
+    "256 pp",
+    "Bond teams up with CIA agent Cedar Leiter, daughter of Felix, to investigate Markus Bismaquer, who is suspected of reviving SPECTRE . Bond establishes SPECTRE to take over the NORAD headquarters to gain control of America's military space satellite network. Bond foils the plot and finds that Bismaquer's wife, Nena, is the daughter of Blofeld and the head of SPECTRE.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Icebreaker",
+   "listed_date": "1983-07",
+   "section": "1981–1996: John Gardner",
+   "link": "Icebreaker (novel)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Icebreaker (novel))",
+   "list_row": [
+    "Icebreaker",
+    "John Gardner",
+    "Jonathan Cape",
+    "July 1983",
+    "256 pp",
+    "Bond is teamed with an alliance of agents from the CIA, the KGB, and Mossad to find and stop the leader of the National Socialist Action Army (NSAA), Count Konrad von Glöda, an ex- Nazi SS officer who now perceives himself as the new Adolf Hitler .",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Role of Honour",
+   "listed_date": "1984-10",
+   "section": "1981–1996: John Gardner",
+   "link": "Role of Honour",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Role of Honour)",
+   "list_row": [
+    "Role of Honour",
+    "John Gardner",
+    "Jonathan Cape",
+    "October 1984",
+    "224 pp",
+    "Bond is sacked from MI6 to go undercover and is subsequently hired by SPECTRE. He joins Jay Autem Holy, a SPECTRE agent, and becomes involved in a plot to destabilise the Soviet Union and the United States, by forcing them to rid the world of their nuclear weapons: a plot he foils with the help of Miss 'Percy' Proud, a CIA agent.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Nobody Lives for Ever",
+   "listed_date": "1986-06",
+   "section": "1981–1996: John Gardner",
+   "link": "Nobody Lives for Ever",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Nobody Lives for Ever)",
+   "list_row": [
+    "Nobody Lives for Ever",
+    "John Gardner",
+    "Jonathan Cape",
+    "June 1986",
+    "192 pp",
+    "A price is put on Bond's head by Tamil Rahani, the current leader of SPECTRE, who is dying from wounds received in Role of Honour . Bond's housekeeper, May, and Miss Moneypenny are both missing and Bond attempts to find them while avoiding the assassins who are attempting to kill him.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "No Deals, Mr. Bond",
+   "listed_date": "1987-05",
+   "section": "1981–1996: John Gardner",
+   "link": "No Deals, Mr. Bond",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (No Deals, Mr. Bond)",
+   "list_row": [
+    "No Deals, Mr. Bond",
+    "John Gardner",
+    "Jonathan Cape",
+    "May 1987",
+    "224 pp",
+    "Two women previously connected to a Cold War mission, are brutally murdered. Bond is subsequently sent by M, \"off the record\", to find the remaining members of the mission before they suffer the same fate.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Scorpius",
+   "listed_date": "1988-07",
+   "section": "1981–1996: John Gardner",
+   "link": "Scorpius (novel)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Scorpius (novel))",
+   "list_row": [
+    "Scorpius",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "July 1988",
+    "224 pp",
+    "Bond is threatened by a cult known as \"The Meek Ones\", who commit several acts of terrorism including multiple bombings and several assassinations of British politicians. Bond establishes the man behind the cult is an arms dealer, Vladimir Scorpius, who Bond locates and kills.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Win, Lose or Die",
+   "listed_date": "1989",
+   "section": "1981–1996: John Gardner",
+   "link": "Win, Lose or Die",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Win, Lose or Die)",
+   "list_row": [
+    "Win, Lose or Die",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "1989",
+    "220 pp",
+    "The Brotherhood of Anarchy and Secret Terrorism infiltrate and destroy a top-secret British Royal Navy aircraft carrier-based summit between American President George H. W. Bush , British Prime Minister Margaret Thatcher, and Soviet general secretary Mikhail Gorbachev : Bond breaks their hijack and rescues the three leaders.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Licence to Kill (novelisation)",
+   "listed_date": "1989",
+   "section": "1981–1996: John Gardner",
+   "link": "Licence to Kill",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work",
+   "list_row": [
+    "Licence to Kill (novelisation)",
+    "John Gardner",
+    "Coronet Books",
+    "1989",
+    "224 pp",
+    "A novelisation of Licence to Kill . The drug lord Franz Sanchez is caught by Bond and Felix Leiter, but escapes and ambushes Leiter and his wife Della: Leiter is maimed by a shark as Della is raped and killed. M orders Bond to a mission in Istanbul but Bond refuses and he is suspended and his 00 licence is revoked. Bond sets out on a revenge mission against Sanchez, surreptitiously helped by MI6 armourer Q",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Brokenclaw",
+   "listed_date": "1990-07",
+   "section": "1981–1996: John Gardner",
+   "link": "Brokenclaw",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Brokenclaw)",
+   "list_row": [
+    "Brokenclaw",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "July 1990",
+    "192 pp",
+    "Bond investigates Brokenclaw, a half- Blackfoot , half- Chinese philanthropist and economic terrorist who is trying to start a worldwide economic collapse by attacking the main global currencies. Bond is challenged by Brokenclaw to a torture ritual known as o-kee-pa and kills him using bow and arrows .",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "The Man from Barbarossa",
+   "listed_date": "1991-08",
+   "section": "1981–1996: John Gardner",
+   "link": "The Man from Barbarossa",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (The Man from Barbarossa)",
+   "list_row": [
+    "The Man from Barbarossa",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "August 1991",
+    "231 pp",
+    "Bond teams up with Mossad, the French Secret Service , and the KGB to infiltrate a Russian terrorist group called the \"Scales of Justice\" who are attempting to supply Iraq with nuclear weapons before the United Nations-led coalition invades.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Death Is Forever",
+   "listed_date": "1992-07",
+   "section": "1981–1996: John Gardner",
+   "link": "Death Is Forever",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Death Is Forever)",
+   "list_row": [
+    "Death Is Forever",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "July 1992",
+    "224 pp",
+    "James Bond and CIA agent Elizabeth Zara \"Easy\" St. John are assigned to track down the surviving members of \"Cabal\", a Cold War-era intelligence network that received a mysterious and unauthorised signal to disband.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Never Send Flowers",
+   "listed_date": "1993-07",
+   "section": "1981–1996: John Gardner",
+   "link": "Never Send Flowers",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Never Send Flowers)",
+   "list_row": [
+    "Never Send Flowers",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "July 1993",
+    "256 pp",
+    "Bond investigates the murder of a member of the Secret Service and connects the death to four political assassinations that take place within a week. Bond discovers a link with a former actor, David Dragonpol, who is responsible for the deaths.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "SeaFire",
+   "listed_date": "1994-08",
+   "section": "1981–1996: John Gardner",
+   "link": "SeaFire",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (SeaFire)",
+   "list_row": [
+    "SeaFire",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "August 1994",
+    "247 pp",
+    "Bond investigates Max Tarn, a billionaire business tycoon who is determined to reunite Germany under a new Fourth Reich . Tarn is also involved in eco-terrorism with a massive oil spill fire in Puerto Rico. Bond averts the ecological damage and kills Tarn.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "GoldenEye (novelisation)",
+   "listed_date": "1995-10",
+   "section": "1981–1996: John Gardner",
+   "link": "GoldenEye",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work",
+   "list_row": [
+    "GoldenEye (novelisation)",
+    "John Gardner",
+    "Coronet Books",
+    "October 1995",
+    "218 pp",
+    "A novelisation of GoldenEye . Nine years after a mission that saw the death of his colleague Alec Trevelyan 006, Bond investigates the theft of a prototype Eurocopter Tiger helicopter and its subsequent use in the attack on the Russian command bunker that controls the GoldenEye satellite weapon. Bond finds the crime syndicate behind the theft and attack is run by 006, who is trying to destroy London's financial centre which will cover a large-scale bank theft.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Cold",
+   "listed_date": "1996-05",
+   "section": "1981–1996: John Gardner",
+   "link": "Cold (novel)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Cold (novel))",
+   "list_row": [
+    "Cold",
+    "John Gardner",
+    "Hodder & Stoughton",
+    "May 1996",
+    "264 pp",
+    "The crash of a Boeing 747-400 at Dulles International Airport and the supposed death of Bond's friend and former lover, the Principessa Sukie Tempesta leads Bond on a personal revenge mission that uncovers a fanatical society, COLD: the Children of the Last Days.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Blast from the Past (short story)",
+   "listed_date": "1997-01",
+   "section": "1996–2002: Raymond Benson",
+   "link": "James Suzuki",
+   "redirect_to": "James Bond uncollected short stories#\"Blast from the Past\"",
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work"
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Zero Minus Ten",
+   "listed_date": "1997-04",
+   "section": "1996–2002: Raymond Benson",
+   "link": "Zero Minus Ten",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Zero Minus Ten)",
+   "list_row": [
+    "Zero Minus Ten",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "April 1997",
+    "259 pp",
+    "Ten days before Britain returns Hong Kong , a series of terrorist attacks occur. Bond establishes that behind them is wealthy shipping magnate Guy Thackeray, whose company is taken over by the Chinese. By way of revenge, Thackeray plans to detonate a nuclear weapon in Hong Kong: Bond disarms the bomb and kills Thackeray.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Tomorrow Never Dies (novelisation)",
+   "listed_date": "1997-11",
+   "section": "1996–2002: Raymond Benson",
+   "link": "Tomorrow Never Dies",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work",
+   "list_row": [
+    "Tomorrow Never Dies (novelisation)",
+    "Raymond Benson",
+    "Coronet Books",
+    "November 1997",
+    "213 pp",
+    "A novelisation of Tomorrow Never Dies . Bond investigates media baron Elliot Carver, who is trying to create news by causing a war between Britain and China, which would also allow him broadcasting rights in China. Bond joins forces with Wai Lin , a Chinese agent, to defeat Carver and avoid war.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "The Facts of Death",
+   "listed_date": "1998-05",
+   "section": "1996–2002: Raymond Benson",
+   "link": "The Facts of Death",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (The Facts of Death)",
+   "list_row": [
+    "The Facts of Death",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "May 1998",
+    "284 pp",
+    "Sinister organisation The Decada is behind a series of poisonings aimed at British and Turkish military personnel. Bond tracks the head of the organisation to Greece where he is trying to cause a war between Greece and Turkey, which Bond stops.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Midsummer Night's Doom (short story)",
+   "listed_date": "1999-01",
+   "section": "1996–2002: Raymond Benson",
+   "link": "James Bond uncollected short stories",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work"
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "High Time to Kill",
+   "listed_date": "1999-05",
+   "section": "1996–2002: Raymond Benson",
+   "link": "High Time to Kill",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (High Time to Kill)",
+   "list_row": [
+    "High Time to Kill",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "May 1999",
+    "304 pp",
+    "A top secret British formula hidden in microfilm, codenamed \"Skin 17\" was stolen by two traitors who plan to sell it to the terrorist organisation \"The Union\". The microfilm is on a plane that crashes in the Himalayas and Bond climbs Mount Kangchenjunga to retrieve it. He battles a traitor in the climbing team but retrieves the secret.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Live at Five (short story)",
+   "listed_date": "1999-11",
+   "section": "1996–2002: Raymond Benson",
+   "link": "James Bond uncollected short stories",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work"
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "The World Is Not Enough (novelisation)",
+   "listed_date": "1999-11",
+   "section": "1996–2002: Raymond Benson",
+   "link": "The World Is Not Enough (novel)",
+   "redirect_to": "The World Is Not Enough#Adaptations",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (The World Is Not Enough#Adaptations)",
+   "list_row": [
+    "The World Is Not Enough (novelisation)",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "November 1999",
+    "200 pp",
+    "A novelisation of The World Is Not Enough . Bond is tasked with protecting Elektra King after the murder of her father inside the MI6 building. Bond establishes a connection between her head of security and the international terrorist Renard, who is stealing plutonium to destroy Istanbul on behalf of Elektra. Bond kills both Renard and Elektra.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "DoubleShot",
+   "listed_date": "2000-05",
+   "section": "1996–2002: Raymond Benson",
+   "link": "DoubleShot",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (DoubleShot)",
+   "list_row": [
+    "DoubleShot",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "May 2000",
+    "320 pp",
+    "After he foiled their plans, the terrorist organisation The Union targets Bond with a plan to plunge Britain into war and destroy Bond's reputation in the process by having a Bond double kill the British Prime Minister and the Governor of Gibraltar. Bond uncovers the plan and kills the double, preventing the assassinations.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Never Dream of Dying",
+   "listed_date": "2001-11",
+   "section": "1996–2002: Raymond Benson",
+   "link": "Never Dream of Dying",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Never Dream of Dying)",
+   "list_row": [
+    "Never Dream of Dying",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "November 2001",
+    "320 pp",
+    "Bond is again in the hunt for The Union and is chasing Le Gérant, the Blind head of the organisation. After a police raid goes wrong René Mathis goes after Le Gérant, followed by Bond.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "The Man with the Red Tattoo",
+   "listed_date": "2002-05",
+   "section": "1996–2002: Raymond Benson",
+   "link": "The Man with the Red Tattoo",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (The Man with the Red Tattoo)",
+   "list_row": [
+    "The Man with the Red Tattoo",
+    "Raymond Benson",
+    "Hodder & Stoughton",
+    "May 2002",
+    "320 pp",
+    "Bond is in Japan to protect the prime minister at a conference and to investigate mysterious deaths in the McMahon family, who ran pharmaceutical giant CureLab. Bond reunites with Tiger Tanaka to pursue terrorist Goro Yoshida who is using biological weapons to punish Western society and plots an end to western domination. Bond kills him and negates any threats.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Die Another Day (novelisation)",
+   "listed_date": "2002-11",
+   "section": "1996–2002: Raymond Benson",
+   "link": "Die Another Day",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work",
+   "list_row": [
+    "Die Another Day (novelisation)",
+    "Raymond Benson",
+    "Coronet Books",
+    "November 2002",
+    "245 pp",
+    "A novelisation of Die Another Day . Bond investigates the North Korean Colonel Tan-Sun Moon and tracks his assistant Tang Lin Zao to the clinic where his appearance is altered. Bond finds diamonds on Zao bearing the crest of British billionaire Gustav Graves and establishes Graves is the facially-reconstructed Moon, who is attempting to reunite North and South Korea by force, which Bond stops, killing Moon in the process.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "With a Mind to Kill",
+   "listed_date": "2022-05",
+   "section": "2008–present",
+   "link": null,
+   "redirect_to": null,
+   "major": true,
+   "reason": "official continuation novel by a named Fleming-estate author (Anthony Horowitz); no article of its own",
+   "list_row": [
+    "With a Mind to Kill",
+    "Anthony Horowitz",
+    "Vintage Books",
+    "May 2022",
+    "288 pp",
+    "A sequel to Ian Fleming's The Man with the Golden Gun , where M has been murdered, and his assassin is in custody. James Bond infiltrates a crime ring of former SMERSH agents in an operation that could change the balance of world power.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "On His Majesty's Secret Service",
+   "listed_date": "2023-05",
+   "section": "2008–present",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "On His Majesty's Secret Service",
+    "Charlie Higson",
+    "Ian Fleming Publications",
+    "May 2023",
+    "176 pp",
+    "Bond is tasked with foiling an attempt to disrupt the coronation of King Charles III .",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "King Zero",
+   "listed_date": "2026-09",
+   "section": "2008–present",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "King Zero",
+    "Charlie Higson",
+    "Ian Fleming Publications",
+    "September 2026",
+    "400 pp",
+    "Bond investigates the murder of an agent in the Saudi desert.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "All In",
+   "listed_date": "2026-12",
+   "section": "2008–present",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "All In",
+    "Dan Jones",
+    "Ian Fleming Publications",
+    "December 2026",
+    "",
+    "Bond is on a mission in Ceylon in 1954 with Tiffany Case. Set between Diamonds are Forever and From Russia, With Love .",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "SilverFin",
+   "listed_date": "2005-03",
+   "section": "Young Bond series",
+   "link": "SilverFin",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (SilverFin)",
+   "list_row": [
+    "SilverFin",
+    "Charlie Higson",
+    "Puffin Books",
+    "March 2005",
+    "372 pp",
+    "Bond meets Lord Randolph Hellebore, an arms dealer and father of fellow Etonian George Hellebore; Hellebore has a castle near Bond's new home in Scotland and, while on holiday, Bond investigates the disappearance of a local boy Alfie Kelly. Bond soon finds out that Hellebore is involved in creating a pill to create better and stronger soldiers by manipulating the endocrine system and had tested this pill on Alfie, but Alfie had died. With help, Bond brings an end to the tests.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Blood Fever",
+   "listed_date": "2006-01",
+   "section": "Young Bond series",
+   "link": "Blood Fever",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Blood Fever)",
+   "list_row": [
+    "Blood Fever",
+    "Charlie Higson",
+    "Puffin Books",
+    "January 2006",
+    "384 pp",
+    "While on a school trip to Sardinia , Bond comes up against the Millenaria, a secret Italian society that has plans to restore the Roman Empire. Bond meets Count Ugo Carnifex, the head of the Millenaria who tortures him by using mosquitoes . Bond escapes, rescuing the sister of a fellow Etonian in the process, and Carnifex's castle is destroyed by an embittered employee.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Double or Die",
+   "listed_date": "2007-01",
+   "section": "Young Bond series",
+   "link": "Double or Die",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Double or Die)",
+   "list_row": [
+    "Double or Die",
+    "Charlie Higson",
+    "Puffin Books",
+    "January 2007",
+    "389 pp",
+    "A master from Eton is kidnapped and sends a letter back to his boys with cryptic clues about his kidnap. Bond's roommate Pritpal Nandra solves most of the clues while Bond and fellow school friend Perry Mandeville go in search of the missing master. Bond finds the master, who has been kidnapped by the Russians to build a prototype computer, and, with help, manages to rescue him.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Hurricane Gold",
+   "listed_date": "2007-09",
+   "section": "Young Bond series",
+   "link": "Hurricane Gold",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Hurricane Gold)",
+   "list_row": [
+    "Hurricane Gold",
+    "Charlie Higson",
+    "Puffin Books",
+    "September 2007",
+    "372 pp",
+    "Bond is on holiday with his aunt when the house in which he is staying is violently burgled and two children are kidnapped. Bond gives chase and is captured, but convinces them he is a local street thug and they allow him to join the gang. One of the children is ill and a villain has a change of heart and smuggles him away to a local hospital: Bond eventually rescues the second child. The pair then chase the one remaining gangster to an island retreat for villains where Bond runs La Avenida de Muerte to escape.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "By Royal Command",
+   "listed_date": "2008-09",
+   "section": "Young Bond series",
+   "link": "By Royal Command",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (By Royal Command)",
+   "list_row": [
+    "By Royal Command",
+    "Charlie Higson",
+    "Puffin Books",
+    "September 2008",
+    "354 pp",
+    "Bond travels to Kitzbühel , Austria on an Eton school trip, but is under surveillance for the journey. On his return to Eton Bond foils a plot to assassinate King George V . Still under surveillance, Bond falls in love with a communist maid at Eton and they are eventually forced to flee back to Austria, from where the plot originated.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "A Hard Man to Kill (short story)",
+   "listed_date": "2009-10",
+   "section": "Young Bond series",
+   "link": "James Bond uncollected short stories",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work"
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Shoot to Kill",
+   "listed_date": "2014-11",
+   "section": "Young Bond series",
+   "link": "Shoot to Kill (Cole novel)",
+   "redirect_to": "Shoot to Kill (novel)",
+   "major": true,
+   "reason": "has its own English Wikipedia article (Shoot to Kill (novel))",
+   "list_row": [
+    "Shoot to Kill",
+    "Steve Cole",
+    "Random House",
+    "November 2014",
+    "304 pp",
+    "After being thrown out of Eton, Bond must briefly attend Dartington Hall, a progressive school in Devon. Here he makes new friends and enemies before leaving the UK for a most extraordinary field trip by zeppelin to Hollywood, Los Angeles where deadly challenges await.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Heads You Die",
+   "listed_date": "2016-05",
+   "section": "Young Bond series",
+   "link": "Heads You Die",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Heads You Die)",
+   "list_row": [
+    "Heads You Die",
+    "Steve Cole",
+    "Random House",
+    "May 2016",
+    "320 pp",
+    "James' Cuban holiday finds him meeting up with old enemies and making new girlfriends as he works to prevent the deaths of thousands of innocent lives.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Strike Lightning",
+   "listed_date": "2016-09",
+   "section": "Young Bond series",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "Strike Lightning",
+    "Steve Cole",
+    "Random House",
+    "September 2016",
+    "288 pp",
+    "Bond is now enrolled at Fettes, in Scotland, and witnesses something that he believes is murder. Nobody believes him except some of his classmates, who agree to help, only to find themselves in mortal danger as well.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Red Nemesis",
+   "listed_date": "2017-05",
+   "section": "Young Bond series",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "Red Nemesis",
+    "Steve Cole",
+    "Random House",
+    "May 2017",
+    "320 pp",
+    "Bond has an opportunity to learn more about his parents, by way of an agent that knew them. Much confusion ensues, and he ends up alone in Moscow on the trail of truth.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Guardian Angel",
+   "listed_date": "2005-10-10",
+   "section": "The Moneypenny Diaries",
+   "link": "The Moneypenny Diaries: Guardian Angel",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (The Moneypenny Diaries: Guardian Angel)",
+   "list_row": [
+    "Guardian Angel",
+    "Samantha Weinberg",
+    "John Murray",
+    "10 October 2005",
+    "294 pp",
+    "The first diary fills in the gaps between a number of agent 007 's missions including the period between On Her Majesty's Secret Service and You Only Live Twice , but also includes an entire backstory for Moneypenny . For the first time since Ian Fleming introduced the character alongside Bond in Casino Royale , Moneypenny is given a first name: Jane."
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Secret Servant",
+   "listed_date": "2006-11-02",
+   "section": "The Moneypenny Diaries",
+   "link": "Secret Servant: The Moneypenny Diaries",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (Secret Servant: The Moneypenny Diaries)",
+   "list_row": [
+    "Secret Servant",
+    "Samantha Weinberg",
+    "John Murray",
+    "2 November 2006",
+    "324 pp",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Final Fling",
+   "listed_date": "2008-05-01",
+   "section": "The Moneypenny Diaries",
+   "link": "The Moneypenny Diaries: Final Fling",
+   "redirect_to": null,
+   "major": true,
+   "reason": "has its own English Wikipedia article (The Moneypenny Diaries: Final Fling)",
+   "list_row": [
+    "Final Fling",
+    "Samantha Weinberg",
+    "John Murray",
+    "1 May 2008",
+    "264 pp",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Secret Chapters",
+   "listed_date": "2020-09-10",
+   "section": "The Moneypenny Diaries",
+   "link": "James Bond uncollected short stories",
+   "redirect_to": null,
+   "major": false,
+   "reason": "its link goes to the film or the collected-stories article, not to an article about this work",
+   "list_row": [
+    "Secret Chapters",
+    "Samantha Weinberg",
+    "Ian Fleming Publications",
+    "10 September 2020",
+    "20 pp",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Double or Nothing",
+   "listed_date": "2022-09-01",
+   "section": "Double O trilogy",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "Double or Nothing",
+    "Kim Sherwood",
+    "HarperCollins",
+    "1 September 2022",
+    "432 pp",
+    "Bond has gone missing, so three newly minted 00 agents are charged with finding him.",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "A Spy Like Me",
+   "listed_date": "2024-04-25",
+   "section": "Double O trilogy",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "A Spy Like Me",
+    "Kim Sherwood",
+    "Ian Fleming Publications",
+    "25 April 2024",
+    "384 pp",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Hurricane Room",
+   "listed_date": "2026-05-26",
+   "section": "Double O trilogy",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "Hurricane Room",
+    "Kim Sherwood",
+    "Ian Fleming Publications",
+    "26 May 2026",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "The Hook and the Eye",
+   "listed_date": "2025-10-02",
+   "section": "Felix Leiter series",
+   "link": null,
+   "redirect_to": null,
+   "major": true,
+   "reason": "official continuation novel by a named Fleming-estate author (Raymond Benson); no article of its own",
+   "list_row": [
+    "The Hook and the Eye",
+    "Raymond Benson",
+    "Ian Fleming Publications",
+    "2 October 2025",
+    "292 pp",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "Quantum of Menace",
+   "listed_date": "2025-10-23",
+   "section": "The Q Mysteries",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "Quantum of Menace",
+    "Vaseem Khan",
+    "Ian Fleming Publications",
+    "23 October 2025",
+    "384 pp",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "bond-continuation-books",
+   "title": "The Man with the Golden Compass",
+   "listed_date": "2026-10-22",
+   "section": "The Q Mysteries",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no article of its own",
+   "list_row": [
+    "The Man with the Golden Compass",
+    "Vaseem Khan",
+    "Ian Fleming Publications",
+    "22 October 2026",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Queen in Black",
+   "listed_date": "2026-07",
+   "section": "2020s",
+   "link": "Queen in Black",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Queen in Black)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sub-Mariner's Quest for Krang",
+   "listed_date": "1966",
+   "section": "1960s",
+   "link": "Sub-Mariner",
+   "redirect_to": "Namor",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Namor)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Daredevil–Dr Doom Swap",
+   "listed_date": "1968",
+   "section": "1960s",
+   "link": "Dr Doom",
+   "redirect_to": "Doctor Doom",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Doctor Doom)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Terrible Trio",
+   "listed_date": "1969",
+   "section": "1960s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Formation of the Defenders",
+   "listed_date": "1969",
+   "section": "1960s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Mr. Kline War",
+   "listed_date": "1971",
+   "section": "1970s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Thanos War",
+   "listed_date": "1973",
+   "section": "1970s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "They Who Wield Power",
+   "listed_date": "1974",
+   "section": "1970s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Private War of Doctor Doom",
+   "listed_date": "1976",
+   "section": "1970s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Corporation",
+   "listed_date": "1977",
+   "section": "1970s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Saga of the Serpent Crown Atlantis Attacks",
+   "listed_date": "1989",
+   "section": "1980s",
+   "link": "Serpent Crown",
+   "redirect_to": "Namor#Powers and abilities",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Namor#Powers and abilities)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Kings of Pain",
+   "listed_date": "1991-06",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Return of the Defenders",
+   "listed_date": "1992-07",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Dead Man's Hand",
+   "listed_date": "1992-08",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Rise of the Midnight Sons",
+   "listed_date": "1992-08",
+   "section": "1990s",
+   "link": "Midnight Sons",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Midnight Sons), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "MyS-TECH Wars",
+   "listed_date": "1993-03",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "For Love Nor Money",
+   "listed_date": "1993-05",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Blood and Thunder",
+   "listed_date": "1993-11",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Starblast",
+   "listed_date": "1994-01",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Siege of Darkness",
+   "listed_date": "1993-12",
+   "section": "1990s",
+   "link": "Midnight Sons",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Midnight Sons), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Child's Play",
+   "listed_date": "1994-03",
+   "section": "1990s",
+   "link": "Child's Play (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Child's Play (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Hands of the Mandarin",
+   "listed_date": "1994-12",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Over the Edge",
+   "listed_date": "1995-08",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Flashback",
+   "listed_date": "1997-07",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Siege of Wundagore",
+   "listed_date": "1998-09",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Eighth Day",
+   "listed_date": "1999-08",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Contest of Champions II",
+   "listed_date": "1999-09",
+   "section": "1990s",
+   "link": "Contest of Champions II",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Contest of Champions II)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Infinity Abyss",
+   "listed_date": "2002-08",
+   "section": "2000s",
+   "link": "Infinity Abyss",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Infinity Abyss)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The End",
+   "listed_date": "2002",
+   "section": "2000s",
+   "link": "The End (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The End (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Enemy of the State",
+   "listed_date": "2004-12",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Wild Kingdom",
+   "listed_date": "2005-11",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Captain Universe",
+   "listed_date": "2006-01",
+   "section": "2000s",
+   "link": "Captain Universe",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Captain Universe), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Silent War",
+   "listed_date": "2007-03",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Mystic Arcana",
+   "listed_date": "2007-08",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Magnum Opus",
+   "listed_date": "2009-04",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "World War Hulks",
+   "listed_date": "2010-04",
+   "section": "2010s",
+   "link": "World War Hulks",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (World War Hulks)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Punishment",
+   "listed_date": "2010-07",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Escape from the Negative Zone",
+   "listed_date": "2011-03",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Exiled",
+   "listed_date": "2012-05",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Revolutionary War",
+   "listed_date": "2014-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Trial of Jean Grey",
+   "listed_date": "2014-01",
+   "section": "2010s",
+   "link": "All-New X-Men",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (All-New X-Men), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Black Vortex",
+   "listed_date": "2015-02",
+   "section": "2010s",
+   "link": "The Black Vortex",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Black Vortex)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Monsters Unleashed",
+   "listed_date": "2017-01",
+   "section": "2010s",
+   "link": "Monsters Unleashed (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Monsters Unleashed (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Weapons of Mutant Destruction",
+   "listed_date": "2017-06",
+   "section": "2010s",
+   "link": "Weapon X",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Weapon X), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Damnation",
+   "listed_date": "2018-02",
+   "section": "2010s",
+   "link": "Damnation (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Damnation (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Secret Warps",
+   "listed_date": "2019-07",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Acts of Evil",
+   "listed_date": "2019-07",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Annihilation Scourge",
+   "listed_date": "2019-11",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Iron Man 2020",
+   "listed_date": "2020-01",
+   "section": "2020s",
+   "link": "Iron Man 2020 (event)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Iron Man 2020 (event))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Infinite Destinies",
+   "listed_date": "2021-06",
+   "section": "2020s",
+   "link": "Infinite Destinies",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Infinite Destinies)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "United States of Captain America",
+   "listed_date": "2021-06",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Last Annihilation",
+   "listed_date": "2021-07",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Darkhold",
+   "listed_date": "2021-09",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Death of Doctor Strange",
+   "listed_date": "2021-09",
+   "section": "2020s",
+   "link": "Death of Doctor Strange",
+   "redirect_to": "List of Marvel Comics publications (D–E)",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (List of Marvel Comics publications (D–E))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Reckoning War",
+   "listed_date": "2022-02",
+   "section": "2020s",
+   "link": "Reckoning War",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Reckoning War)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Banner of War",
+   "listed_date": "2022-04",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Dark Web",
+   "listed_date": "2022-11",
+   "section": "2020s",
+   "link": "Dark Web (Marvel Comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Dark Web (Marvel Comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Contest of Chaos",
+   "listed_date": "2023-08",
+   "section": "2020s",
+   "link": "Contest of Chaos",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Contest of Chaos)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Weapons of Vengeance",
+   "listed_date": "2023-08",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Infinity Watch",
+   "listed_date": "2024-06",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venom War",
+   "listed_date": "2024-08",
+   "section": "2020s",
+   "link": "Venom War",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Venom War)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Imperial",
+   "listed_date": "2025-06",
+   "section": "2020s",
+   "link": "Imperial (2025 comic book)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Imperial (2025 comic book))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers/Defenders War",
+   "listed_date": "1973-09",
+   "section": "1970s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Korvac Saga",
+   "listed_date": "1978-01",
+   "section": "1970s",
+   "link": "The Korvac Saga",
+   "redirect_to": "Korvac",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Korvac)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Lost in Space–Time",
+   "listed_date": "1987-02",
+   "section": "1980s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Bloodties",
+   "listed_date": "1993-11",
+   "section": "1990s",
+   "link": "Bloodties (comics)",
+   "redirect_to": "Bloodties",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Bloodties)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Nefaria Protocols",
+   "listed_date": "2000-06",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Celestial Quest",
+   "listed_date": "2001-11",
+   "section": "2000s",
+   "link": "Avengers: Celestial Quest",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Avengers: Celestial Quest)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sidekicks",
+   "listed_date": "2005-04",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers: The Children's Crusade",
+   "listed_date": "2010-07",
+   "section": "2010s",
+   "link": "Avengers: The Children's Crusade",
+   "redirect_to": "Young Avengers#Avengers: The Children's Crusade",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Young Avengers#Avengers: The Children's Crusade)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers Origins",
+   "listed_date": "2012-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "End Times",
+   "listed_date": "2012-10",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers Arena",
+   "listed_date": "2012-12",
+   "section": "2010s",
+   "link": "Avengers Arena",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Avengers Arena)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Enemy Within",
+   "listed_date": "2013-05",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Time Runs Out",
+   "listed_date": "2014-09",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Ultron Forever",
+   "listed_date": "2015-04",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers: Rage of Ultron",
+   "listed_date": "2015-04",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Worlds Collide",
+   "listed_date": "2017-10",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers: No Surrender",
+   "listed_date": "2018-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers World Tour",
+   "listed_date": "2018-09",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers: Back To Basics",
+   "listed_date": "2018-03",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Avengers Assemble",
+   "listed_date": "2022-11",
+   "section": "2020s",
+   "link": "Avengers Assemble (event)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Avengers Assemble (event))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Tribulation Event",
+   "listed_date": "2023-05",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Dark Phoenix Saga",
+   "listed_date": "1980-01",
+   "section": "1980s",
+   "link": "The Dark Phoenix Saga",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Dark Phoenix Saga)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Days of Future Past",
+   "listed_date": "1981-01",
+   "section": "1980s",
+   "link": "Days of Future Past",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Days of Future Past)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Cross-Time Caper",
+   "listed_date": "1989-09",
+   "section": "1980s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Days of Future Present",
+   "listed_date": "1990-07",
+   "section": "1990s",
+   "link": "Days of Future Present",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Days of Future Present)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Legion Quest",
+   "listed_date": "1994",
+   "section": "1990s",
+   "link": "Legion Quest",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Legion Quest)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Hunt for Xavier",
+   "listed_date": "1998-12",
+   "section": "1990s",
+   "link": "The Hunt for Xavier",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Hunt for Xavier)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Blood Brothers",
+   "listed_date": "1998-12",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Magneto War",
+   "listed_date": "1999-03",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Shattering",
+   "listed_date": "1999-09",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Dream's End",
+   "listed_date": "2001-01",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Eve of Destruction",
+   "listed_date": "2001-04",
+   "section": "2000s",
+   "link": "X-Men: Eve of Destruction",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (X-Men: Eve of Destruction)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Riot at Xavier's",
+   "listed_date": "2003-02",
+   "section": "2000s",
+   "link": "Riot at Xavier's",
+   "redirect_to": "New X-Men (2001 series)#Story arcs",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (New X-Men (2001 series)#Story arcs)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Underground",
+   "listed_date": "2003-04",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Planet X",
+   "listed_date": "2003-11",
+   "section": "2000s",
+   "link": "Planet X (comics)",
+   "redirect_to": "New X-Men (2001 series)#Story arcs",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (New X-Men (2001 series)#Story arcs)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "District X",
+   "listed_date": "2004-07",
+   "section": "2000s",
+   "link": "District X",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (District X)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Gifted",
+   "listed_date": "2004-07",
+   "section": "2000s",
+   "link": "Astonishing X-Men",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Astonishing X-Men), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Phoenix Endsong",
+   "listed_date": "2005-01",
+   "section": "2000s",
+   "link": "Jean Grey",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Jean Grey), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Deadly Genesis",
+   "listed_date": "2005-11",
+   "section": "2000s",
+   "link": "X-Men: Deadly Genesis",
+   "redirect_to": "Decimation (comics)#X-Men: Deadly Genesis",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Decimation (comics)#X-Men: Deadly Genesis)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Rise & Fall of the Shi'ar Empire",
+   "listed_date": "2006-09",
+   "section": "2000s",
+   "link": "Vulcan (Marvel Comics)",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Vulcan (Marvel Comics)), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Endangered Species",
+   "listed_date": "2007-06",
+   "section": "2000s",
+   "link": "X-Men: Endangered Species",
+   "redirect_to": "Decimation (comics)#X-Men: Endangered Species",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Decimation (comics)#X-Men: Endangered Species)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Emperor Vulcan",
+   "listed_date": "2007-09",
+   "section": "2000s",
+   "link": "Vulcan (Marvel Comics)",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Vulcan (Marvel Comics)), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "X-Men: Original Sin",
+   "listed_date": "2008-11",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Reckoning",
+   "listed_date": "2010-03",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Curse of the Mutants",
+   "listed_date": "2010-06",
+   "section": "2010s",
+   "link": "Curse of the Mutants",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Curse of the Mutants)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Wolverine Goes to Hell",
+   "listed_date": "2010-09",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Collision",
+   "listed_date": "2011-05",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "X-Termination",
+   "listed_date": "2013-03",
+   "section": "2010s",
+   "link": "Age of Apocalypse",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Age of Apocalypse), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Battle of the Atom",
+   "listed_date": "2013-09",
+   "section": "2010s",
+   "link": "Battle of the Atom",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Battle of the Atom)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Vendetta",
+   "listed_date": "2014-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Apocalypse Wars",
+   "listed_date": "2016-03",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Return of Charles Xavier",
+   "listed_date": "2017-07",
+   "section": "2010s",
+   "link": "Charles Xavier",
+   "redirect_to": "Professor X",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Professor X)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Mojo World Wide",
+   "listed_date": "2017-10",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Phoenix Resurrection: The Return of Jean Grey",
+   "listed_date": "2017-12",
+   "section": "2010s",
+   "link": "Jean Grey",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Jean Grey), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Hate Machine",
+   "listed_date": "2018-02",
+   "section": "2010s",
+   "link": "Jean Grey",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Jean Grey), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Til Death Do Us Part",
+   "listed_date": "2018-04",
+   "section": "2010s",
+   "link": "X-Men Gold",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (X-Men Gold), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Extermination",
+   "listed_date": "2018-08",
+   "section": "2010s",
+   "link": "Extermination (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Extermination (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Degeneration",
+   "listed_date": "2018-10",
+   "section": "2010s",
+   "link": "X-Men Black",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (X-Men Black), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sins of the Past",
+   "listed_date": "2018-12",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "X-Men Disassembled",
+   "listed_date": "2018-11",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Age of X-Man",
+   "listed_date": "2019-01",
+   "section": "2010s",
+   "link": "Age of X-Man",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Age of X-Man)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Demon Days",
+   "listed_date": "2021-03",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Hellfire Gala",
+   "listed_date": "2021-06",
+   "section": "2020s",
+   "link": "Hellfire Gala",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Hellfire Gala)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Trial of Magneto",
+   "listed_date": "2021-08",
+   "section": "2020s",
+   "link": "Scarlet Witch",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Scarlet Witch), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Inferno",
+   "listed_date": "2021-09",
+   "section": "2020s",
+   "link": "Moira MacTaggert",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Moira MacTaggert), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "X Lives of Wolverine/X Deaths of Wolverine",
+   "listed_date": "2022-01",
+   "section": "2020s",
+   "link": "X Lives of Wolverine and X Deaths of Wolverine",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (X Lives of Wolverine and X Deaths of Wolverine)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Raid on Graymalkin",
+   "listed_date": "2024-12",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "X-Manhunt",
+   "listed_date": "2025-03",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Giant-Size X-Men",
+   "listed_date": "2025-05",
+   "section": "2020s",
+   "link": "Giant-Size X-Men",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Giant-Size X-Men), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "DNX",
+   "listed_date": "2026-09",
+   "section": "2020s",
+   "link": "DNX (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (DNX (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Six Arms Saga",
+   "listed_date": "1971-09",
+   "section": "1970s",
+   "link": "The Six Arms Saga",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Six Arms Saga)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Night Gwen Stacy Died",
+   "listed_date": "1973-06",
+   "section": "1970s",
+   "link": "The Night Gwen Stacy Died",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Night Gwen Stacy Died)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Death of Jean DeWolff",
+   "listed_date": "1985-10",
+   "section": "1980s",
+   "link": "The Death of Jean DeWolff",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Death of Jean DeWolff)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Kraven's Last Hunt",
+   "listed_date": "1987-10",
+   "section": "1980s",
+   "link": "Kraven's Last Hunt",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Kraven's Last Hunt)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Spider-Man: Return of the Sinister Six",
+   "listed_date": "1990-07",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Round Robin: The Sidekick's Revenge!",
+   "listed_date": "1991-11",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Revenge of the Sinister Six",
+   "listed_date": "1992-01",
+   "section": "1990s",
+   "link": "Sinister Six",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Sinister Six), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Hero Killers",
+   "listed_date": "1992-06",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Identity Crisis",
+   "listed_date": "1998-04",
+   "section": "1990s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Gathering of Five",
+   "listed_date": "1998-10",
+   "section": "1990s",
+   "link": "The Gathering of Five",
+   "redirect_to": "The Gathering of Five and The Final Chapter",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (The Gathering of Five and The Final Chapter)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sins Past",
+   "listed_date": "2004-08",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venom vs. Carnage",
+   "listed_date": "2004-09",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sins Remembered",
+   "listed_date": "2005-03",
+   "section": "2000s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Other: Evolve or Die",
+   "listed_date": "2005-12",
+   "section": "2000s",
+   "link": "Spider-Man: The Other",
+   "redirect_to": "The Other (comic book storyline)",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (The Other (comic book storyline))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Back in Black",
+   "listed_date": "2007-03",
+   "section": "2000s",
+   "link": "Spider-Man: Back in Black",
+   "redirect_to": "Back in Black (comics)",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Back in Black (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "One More Day",
+   "listed_date": "2007-09",
+   "section": "2000s",
+   "link": "One More Day (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (One More Day (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Brand New Day",
+   "listed_date": "2008-01",
+   "section": "2000s",
+   "link": "Brand New Day (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Brand New Day (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "New Ways to Die",
+   "listed_date": "2008-08",
+   "section": "2000s",
+   "link": "New Ways to Die",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (New Ways to Die)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Spider-Woman: Agent of S.W.O.R.D.",
+   "listed_date": "2009-09",
+   "section": "2000s",
+   "link": "Spider-Woman (2009 series)",
+   "redirect_to": "Spider-Woman: Agent of S.W.O.R.D.",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Spider-Woman: Agent of S.W.O.R.D.)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Gauntlet",
+   "listed_date": "2009-11",
+   "section": "2000s",
+   "link": "The Gauntlet and Grim Hunt",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Gauntlet and Grim Hunt)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Whatever a Spider Can",
+   "listed_date": "2010-02",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "One Moment in Time",
+   "listed_date": "2010-07",
+   "section": "2010s",
+   "link": "One Moment in Time (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (One Moment in Time (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Spider-Man: Big Time",
+   "listed_date": "2010-11",
+   "section": "2010s",
+   "link": "Spider-Man: Big Time",
+   "redirect_to": "Big Time (comics)",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Big Time (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Ends of the Earth",
+   "listed_date": "2012-03",
+   "section": "2010s",
+   "link": "Ends of the Earth (Marvel Comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Ends of the Earth (Marvel Comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Omega Effect",
+   "listed_date": "2012-04",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Minimum Carnage",
+   "listed_date": "2012-10",
+   "section": "2010s",
+   "link": "Cletus Kasady",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Cletus Kasady), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Dying Wish",
+   "listed_date": "2012-11",
+   "section": "2010s",
+   "link": "Dying Wish",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Dying Wish)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Goblin Nation",
+   "listed_date": "2014-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Parker Luck",
+   "listed_date": "2014-04",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Most Wanted?",
+   "listed_date": "2015",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Greater Power",
+   "listed_date": "2015-10",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Spider-Women",
+   "listed_date": "2016-04",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Isn't It Bromantic?",
+   "listed_date": "2016-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sitting In A Tree",
+   "listed_date": "2017-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Til Death Do Us...",
+   "listed_date": "2017-03",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venomverse",
+   "listed_date": "2017-09",
+   "section": "2010s",
+   "link": "Venomverse",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Venomverse)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Slingers Return",
+   "listed_date": "2017-09",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sinister Six Reborn",
+   "listed_date": "2017-11",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "L.M.Ds Saga",
+   "listed_date": "2017-11",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venom Inc.",
+   "listed_date": "2017-12",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Web of Venom",
+   "listed_date": "2018",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Threat Level: Red",
+   "listed_date": "2018-01",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venomized",
+   "listed_date": "2018-04",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Rex",
+   "listed_date": "2018-05",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Hunted",
+   "listed_date": "2019-02",
+   "section": "2010s",
+   "link": "Hunted (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Hunted (comics))"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Marvel's Spider-Man (Gamerverse)",
+   "listed_date": "2019",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Bloodline",
+   "listed_date": "2019-11",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Symbiote Spider-Man",
+   "listed_date": "2019",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venom Island",
+   "listed_date": "2019-12",
+   "section": "2010s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Twilight in Babylon",
+   "listed_date": "2020-03",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Venom Beyond",
+   "listed_date": "2020-07",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Sins Rising",
+   "listed_date": "2020-07",
+   "section": "2020s",
+   "link": "Sins Rising",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Sins Rising)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Last Remains",
+   "listed_date": "2020-10",
+   "section": "2020s",
+   "link": "Last Remains",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Last Remains)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The Clone Saga",
+   "listed_date": "2021-03",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "King's Ransom",
+   "listed_date": "2021-03",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Spider's Shadow",
+   "listed_date": "2021-04",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Chameleon Conspiracy",
+   "listed_date": "2021-06",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Extreme Carnage",
+   "listed_date": "2021-07",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Beyond",
+   "listed_date": "2021-10",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "End of the Spider-Verse",
+   "listed_date": "2022-10",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "What Did Peter Do?",
+   "listed_date": "2023-03",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Marvel's Spider-Man 2 (Gamerverse)",
+   "listed_date": "2023-05",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Carnage Reigns",
+   "listed_date": "2023-05",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Summer of Symbiotes",
+   "listed_date": "2023-05",
+   "section": "2020s",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "The 8 Deaths of Spider-Man",
+   "listed_date": "2024-11",
+   "section": "2020s",
+   "link": "The 8 Deaths of Spider-Man",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The 8 Deaths of Spider-Man)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Amazing Spider-Man/Venom: Death Spiral",
+   "listed_date": "2026-02",
+   "section": "2020s",
+   "link": "Amazing Spider-Man/Venom: Death Spiral",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Amazing Spider-Man/Venom: Death Spiral)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Fall of the Hammer",
+   "listed_date": "1994-02",
+   "section": "Marvel 2099",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "One Nation Under Doom",
+   "listed_date": "1995-05",
+   "section": "Marvel 2099",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Civil War 2099",
+   "listed_date": "2016-08",
+   "section": "Marvel 2099",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Marvel 2099",
+   "listed_date": "2019-10",
+   "section": "Marvel 2099",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Ultimate War",
+   "listed_date": "2002",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": "Ultimate War",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Ultimate War)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Ultimate Six",
+   "listed_date": "2003",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": "Ultimate Six",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Ultimate Six)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Ultimate X4",
+   "listed_date": "2005",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": "Ultimate X4",
+   "redirect_to": "Ultimate X-Men#Villains and supporting cast",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (Ultimate X-Men#Villains and supporting cast)"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Death of Spider-Man",
+   "listed_date": "2011",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": "List of Ultimate Comics: Spider-Man story arcs",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (List of Ultimate Comics: Spider-Man story arcs), not about this work"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Prowler",
+   "listed_date": "2012",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Divided We Fall",
+   "listed_date": "2012",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "United We Stand",
+   "listed_date": "2012",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Hunger",
+   "listed_date": "2013",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "marvel-events",
+   "title": "Cataclysm",
+   "listed_date": "2013",
+   "section": "Ultimate Marvel/Ultimate Universe",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Wonder Woman's Invisible Twin",
+   "listed_date": "1953",
+   "section": "Pre-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Flash of Two Worlds",
+   "listed_date": "1961",
+   "section": "Pre-Crisis",
+   "link": "Flash of Two Worlds",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Flash of Two Worlds)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Vengeance of the Immortal Villain!",
+   "listed_date": "1963",
+   "section": "Pre-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Crisis on Earth-One! and Crisis on Earth-Two!",
+   "listed_date": "1963",
+   "section": "Pre-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Crisis on Earth-Three",
+   "listed_date": "1964",
+   "section": "Pre-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "JLA: Zatanna's Search",
+   "listed_date": "1964",
+   "section": "Pre-Crisis",
+   "link": "Crossover (fiction)",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Crossover (fiction)), not about this work"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Green Lantern",
+   "listed_date": "1965",
+   "section": "Pre-Crisis",
+   "link": "Green Lantern (comic book)",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Green Lantern (comic book)), not about this work"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Green Lantern/Green Arrow: Snowbirds Don't Fly",
+   "listed_date": "1971",
+   "section": "Pre-Crisis",
+   "link": "Snowbirds Don't Fly",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Snowbirds Don't Fly)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Crisis on Earth Prime",
+   "listed_date": "1982",
+   "section": "Pre-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Whatever Happened to the Man of Tomorrow?",
+   "listed_date": "1986",
+   "section": "Pre-Crisis",
+   "link": "Superman: Whatever Happened to the Man of Tomorrow?",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Superman: Whatever Happened to the Man of Tomorrow?)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Cosmic Odyssey",
+   "listed_date": "1988",
+   "section": "Post-Crisis",
+   "link": "Cosmic Odyssey (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Cosmic Odyssey (comics))"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Suicide Squad: The Janus Directive",
+   "listed_date": "1989",
+   "section": "Post-Crisis",
+   "link": "Janus Directive",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Janus Directive)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Batman: A Lonely Place of Dying",
+   "listed_date": "1989",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "War of the Gods",
+   "listed_date": "1991",
+   "section": "Post-Crisis",
+   "link": "War of the Gods (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (War of the Gods (comics))"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Panic in the Sky",
+   "listed_date": "1992",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Trinity",
+   "listed_date": "1993",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "End of an Era",
+   "listed_date": "1994",
+   "section": "Post-Crisis",
+   "link": "End of an Era (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (End of an Era (comics))"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Fall of Metropolis (AKA Worlds Collide)",
+   "listed_date": "1994",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Way of the Warrior",
+   "listed_date": "1995",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Batman: Troika",
+   "listed_date": "1995",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Death of Clark Kent",
+   "listed_date": "1995",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Flash: Dead Heat",
+   "listed_date": "1995",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Siege of the Zi Charam",
+   "listed_date": "1995",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Brotherhood of the Fist",
+   "listed_date": "1998",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Behold! The Millennium Giants!",
+   "listed_date": "1998",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "JLA/Titans: The Technis Imperative",
+   "listed_date": "1999",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "JLApe: Gorilla Warfare!",
+   "listed_date": "1999",
+   "section": "Post-Crisis",
+   "link": "JLApe: Gorilla Warfare!",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (JLApe: Gorilla Warfare!)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Flash: Chain Lightning",
+   "listed_date": "1999",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Batman: Evolution",
+   "listed_date": "2000",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Sins of Youth",
+   "listed_date": "2000",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superboy: The Evil Factory",
+   "listed_date": "2000",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Return to Krypton",
+   "listed_date": "2001",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: President Lex",
+   "listed_date": "2001",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "World Without Young Justice",
+   "listed_date": "2002",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Ending Battle",
+   "listed_date": "2002",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "JSA: Black Reign",
+   "listed_date": "2003",
+   "section": "Post-Crisis",
+   "link": "Black Adam",
+   "redirect_to": null,
+   "major": false,
+   "reason": "link goes to an article about a character, group, list or other work (Black Adam), not about this work"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Up Up and Away",
+   "listed_date": "2006",
+   "section": "Post-Crisis",
+   "link": "Superman: Up, Up and Away!",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Superman: Up, Up and Away!)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Justice League: Rise and Fall",
+   "listed_date": "2010",
+   "section": "Post-Crisis",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Reign of Doomsday",
+   "listed_date": "2011",
+   "section": "Post-Crisis",
+   "link": "Reign of Doomsday",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Reign of Doomsday)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The New 52",
+   "listed_date": "2011",
+   "section": "Post-Flashpoint",
+   "link": "The New 52",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The New 52)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "I, Vampire: Rise of the Vampires",
+   "listed_date": "2012",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Culling: Rise of the Ravagers",
+   "listed_date": "2012",
+   "section": "Post-Flashpoint",
+   "link": "The Culling (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (The Culling (comics))"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Rotworld",
+   "listed_date": "2012-08",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Hawkman: Wanted",
+   "listed_date": "2012",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Black Diamond Probability",
+   "listed_date": "2012",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: H'El on Earth",
+   "listed_date": "2012",
+   "section": "Post-Flashpoint",
+   "link": "H'El on Earth",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (H'El on Earth)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Batman: Requiem",
+   "listed_date": "2013",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Superman: Psi War",
+   "listed_date": "2013",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Green Lantern: Lights Out",
+   "listed_date": "2013",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Supergirl: Red Daughter of Krypton",
+   "listed_date": "2013",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Batman: Gothtopia",
+   "listed_date": "2014",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Worlds' Finest: First Contact",
+   "listed_date": "2014",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Green Lantern: Uprising",
+   "listed_date": "2014",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Green Lanterns/New Gods: Godhead",
+   "listed_date": "2014",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Earth 2: World's End",
+   "listed_date": "2014",
+   "section": "Post-Flashpoint",
+   "link": "Earth-Two",
+   "redirect_to": "List of DC Multiverse worlds#Earth-Two",
+   "major": false,
+   "reason": "link is a redirect to a section of another article (List of DC Multiverse worlds#Earth-Two)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Truth",
+   "listed_date": "2015",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Darkseid War",
+   "listed_date": "2015",
+   "section": "Post-Flashpoint",
+   "link": "Darkseid War",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Darkseid War)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Savage Dawn",
+   "listed_date": "2016",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Final Days of Superman",
+   "listed_date": "2016",
+   "section": "Post-Flashpoint",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Super Sons of Tomorrow",
+   "listed_date": "2017",
+   "section": "Post-DC Rebirth",
+   "link": "Super Sons of Tomorrow",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Super Sons of Tomorrow)"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Sink Atlantis",
+   "listed_date": "2018",
+   "section": "Post-Dark Nights: Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Witching Hour",
+   "listed_date": "2018",
+   "section": "Post-Dark Nights: Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Drowned Earth",
+   "listed_date": "2018",
+   "section": "Post-Dark Nights: Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Leviathan Rising",
+   "listed_date": "2019",
+   "section": "Post-Dark Nights: Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "The Terminus Agenda",
+   "listed_date": "2019",
+   "section": "Post-Dark Nights: Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "City of Bane",
+   "listed_date": "2019",
+   "section": "Post-Dark Nights: Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Justice League vs. Legion of Super-Heroes",
+   "listed_date": "2022",
+   "section": "Post-Dark Nights: Death Metal",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Reign of the Superboys",
+   "listed_date": "2026",
+   "section": "Post-Dark Crisis on Infinite Earths",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  },
+  {
+   "reference": "dc-events",
+   "title": "Batman: Bad Seeds",
+   "listed_date": "2026",
+   "section": "Post-Dark Crisis on Infinite Earths",
+   "link": "Bad Seeds (comics)",
+   "redirect_to": null,
+   "major": true,
+   "reason": "row links to its own article (Bad Seeds (comics))"
+  },
+  {
+   "reference": "dc-events",
+   "title": "First Light",
+   "listed_date": "2026",
+   "section": "Post-Dark Crisis on Infinite Earths",
+   "link": null,
+   "redirect_to": null,
+   "major": false,
+   "reason": "no link in the list: no article of its own"
+  }
+ ]
+}

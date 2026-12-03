@@ -8,6 +8,7 @@
     "continuity": "wh-webtoon",
     "studio_brand": "seopass",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -55,13 +56,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Weak_Hero",
-          "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Byuksan Arc",
@@ -91,7 +85,14 @@
             "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Weak_Hero",
+          "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
+        ],
+        "notes": ""
       },
       {
         "id": "weak-hero-webtoon-s2",
@@ -123,13 +124,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Weak_Hero",
-          "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Daehyeon Arc",
@@ -145,7 +139,14 @@
             "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Weak_Hero",
+          "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
+        ],
+        "notes": ""
       },
       {
         "id": "weak-hero-webtoon-s3",
@@ -177,13 +178,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Weak_Hero",
-          "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Mok-Ha Duo Introduction Arc",
@@ -255,13 +249,19 @@
             "source_url": "https://weakhero.fandom.com/wiki/List_of_Chapters_By_Arc?oldid=8392",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Weak_Hero",
+          "https://en.wikipedia.org/w/index.php?title=Weak_Hero&oldid=1386579673"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "weak-hero-series",
@@ -272,6 +272,7 @@
     "continuity": "wh-series",
     "studio_brand": "playlist-studio",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "wavve",
     "canon_tier": "core",
     "characters": [],
@@ -377,8 +378,62 @@
         "note": "Wikipedia: \"It is based on the Naver webtoon Weak Hero by Seopass and Kim Jin-seok (Razen)\". Kept as a separate continuity."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Primary",
+        "qid": "Q12622125",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Park Ji-hoon",
+        "qid": "Q30114466",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Choi Hyun-wook",
+        "qid": "Q96625460",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Hong Kyung",
+        "qid": "Q55736058",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Lee Yeon",
+        "qid": "Q111594510",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Shin Seung-ho",
+        "qid": "Q61101085",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

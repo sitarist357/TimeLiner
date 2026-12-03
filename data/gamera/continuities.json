@@ -1,0 +1,127 @@
+[
+  {
+    "id": "gamera-showa",
+    "universe": "gamera",
+    "name": "Gamera: Shōwa era (1965–1980)",
+    "short_name": "Shōwa",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The eight Daiei-era films from Gamera, the Giant Monster (1965) to Gamera: Super Monster (1980). Wikipedia: Super Monster depicts a \"potentially a different individual\" and \"the film itself is a new story\", but it is part of the Shōwa-era filmography. No story order or in-universe years are sourced, so the order is by release.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Gamera&oldid=1387700006"
+    ],
+    "notes": "Calendar: none. Order = release order (no story order sourced)."
+  },
+  {
+    "id": "gamera-heisei",
+    "universe": "gamera",
+    "name": "Gamera: Heisei trilogy (1995–1999)",
+    "short_name": "Heisei",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 1995 reboot film Gamera: Guardian of the Universe and its two sequels, directed by Shusuke Kaneko. Wikipedia: the Heisei period \"began with the 1995 reboot film\", and gives Gamera a new Atlantean origin.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Gamera&oldid=1387700006"
+    ],
+    "notes": "Calendar: none. Order = release order."
+  },
+  {
+    "id": "gamera-brave",
+    "universe": "gamera",
+    "name": "Gamera the Brave (2006)",
+    "short_name": "The Brave",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2006 Kadokawa film Gamera the Brave, which the Gamera article calls the second reboot of the franchise; its opening is set in 1973 with the story proper 33 years later.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Gamera&oldid=1387700006",
+      "https://en.wikipedia.org/w/index.php?title=Gamera_the_Brave&oldid=1389039918"
+    ],
+    "notes": "Calendar: none. The film states only a 1973 prologue and \"33 years later\"."
+  },
+  {
+    "id": "gamera-rebirth",
+    "universe": "gamera",
+    "name": "Gamera Rebirth (2023)",
+    "short_name": "Rebirth",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The 2023 Netflix ONA series; Wikipedia: \"a reboot of the Gamera franchise\". Set in summer 1989 per the article text.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Gamera_Rebirth&oldid=1385893177"
+    ],
+    "notes": ""
+  }
+]

@@ -62,6 +62,17 @@ describe('Star Wars comics', () => {
   });
 });
 
+describe('type filter opens a continuity that has that type', () => {
+  it('James Bond: Books on the Eon films opens the Fleming novels; Games opens the games; staying put when it has matches', async () => {
+    const { continuityForQuick } = await import('../src/domain/filters.ts');
+    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', 'books')).toBe('bond-fleming');
+    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', 'games')).toBe('bond-games');
+    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', 'movies')).toBeNull();
+    expect(continuityForQuick(rows, 'james-bond', 'all', 'books')).toBeNull();
+    expect(continuityForQuick(rows, 'james-bond', 'bond-fleming', 'movies')).toBe('bond-eon-classic');
+  });
+});
+
 describe('Comics for comics-origin universes', () => {
   it('a split comic keeps its old unit id first (watched state survives) and volumes follow publication order', () => {
     const t = ds.titles.find((x) => x.id === 'the-boys-comic')!;
@@ -165,7 +176,8 @@ describe('Display titles (years in square brackets)', () => {
   it('moves parenthesised years into brackets and disambiguates same-name titles by year', async () => {
     const { displayTitles } = await import('../src/domain/model.ts');
     const names = displayTitles(ds.titles);
-    expect(names.get('spider-man-2017-animated')).toBe('Spider-Man (animated series) [2017]');
+    expect(names.get('halloween-2018')).toBe('Halloween (film) [2018]');
+    expect(names.get('spider-man-2017-animated')).toBe('Spider-Man [2017]'); // suffix removed from data; same-name rule adds the year
     const supermen = ds.titles.filter((t) => t.title === 'Superman').map((t) => names.get(t.id));
     expect(supermen).toEqual(expect.arrayContaining(['Superman [1978]', 'Superman [2025]']));
     for (const n of names.values()) expect(n).not.toMatch(/\(\d{4}/);

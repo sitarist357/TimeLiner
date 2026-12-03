@@ -8,6 +8,7 @@
     "continuity": "b10-classic",
     "studio_brand": "cartoon-network-studios",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "cartoon-network",
     "canon_tier": "core",
     "characters": [],
@@ -199,9 +200,27 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "creator",
+        "name": "Man of Action Studios",
+        "qid": "Q10323495",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Andy Sturmer",
+        "qid": "Q4761369",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "ben-10-alien-force",
@@ -212,6 +231,7 @@
     "continuity": "b10-classic",
     "studio_brand": "cartoon-network-studios",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "cartoon-network",
     "canon_tier": "core",
     "characters": [],
@@ -366,9 +386,27 @@
         "note": "Sequel to Ben 10 (2005) in the classic continuity"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "creator",
+        "name": "Man of Action Studios",
+        "qid": "Q10323495",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Parry Gripp",
+        "qid": "Q3366037",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "ben-10-ultimate-alien",
@@ -379,6 +417,7 @@
     "continuity": "b10-classic",
     "studio_brand": "cartoon-network-studios",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "cartoon-network",
     "canon_tier": "core",
     "characters": [],
@@ -533,9 +572,36 @@
         "note": "Sequel in the classic continuity"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "creator",
+        "name": "Man of Action Studios",
+        "qid": "Q10323495",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Brian A. Miller",
+        "qid": "Q4962920",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Lolita Ritmanis",
+        "qid": "Q512322",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "ben-10-omniverse",
@@ -546,6 +612,7 @@
     "continuity": "b10-classic",
     "studio_brand": "cartoon-network-studios",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "cartoon-network",
     "canon_tier": "core",
     "characters": [],
@@ -916,18 +983,18 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "ben-10-2016",
-    "title": "Ben 10 (2016)",
+    "title": "Ben 10",
     "sort_title": null,
     "type": "animated-series",
     "universe": "ben-10",
     "continuity": "b10-reboot",
     "studio_brand": "man-of-action-entertainment",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "cartoon-network",
     "canon_tier": "core",
     "characters": [],
@@ -1125,8 +1192,26 @@
         "note": "Lead: a reboot of the 2005 Cartoon Network series of the same name"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "creator",
+        "name": "Man of Action Studios",
+        "qid": "Q10323495",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kevin Manthei",
+        "qid": "Q4280641",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

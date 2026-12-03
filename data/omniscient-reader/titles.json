@@ -8,6 +8,7 @@
     "continuity": "orv-novel",
     "studio_brand": "sing-n-song",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "munpia",
     "canon_tier": "core",
     "characters": [],
@@ -60,13 +61,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Omniscient_Reader's_Viewpoint",
-          "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja?oldid=21281"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Intro",
@@ -432,7 +426,14 @@
             "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Omniscient_Reader's_Viewpoint",
+          "https://omniscient-readers-viewpoint.fandom.com/wiki/Kim_Dokja?oldid=21281"
+        ],
+        "notes": ""
       },
       {
         "id": "omniscient-readers-viewpoint-novel-side",
@@ -477,9 +478,18 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "singNsong",
+        "qid": "Q134440379",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "omniscient-readers-viewpoint-webtoon",
@@ -490,6 +500,7 @@
     "continuity": "orv-webtoon",
     "studio_brand": "redice-studio",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -537,13 +548,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/Omniscient_Reader's_Viewpoint",
-          "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Intro",
@@ -741,7 +745,14 @@
             "source_url": "https://omniscient-readers-viewpoint.fandom.com/wiki/Story_Arcs?oldid=20243",
             "note": ""
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Omniscient_Reader's_Viewpoint",
+          "https://omniscient-readers-viewpoint.fandom.com/wiki/Omniscient_Reader_Webtoon?oldid=21443"
+        ],
+        "notes": ""
       },
       {
         "id": "omniscient-readers-viewpoint-webtoon-s2",
@@ -790,8 +801,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "omniscient-reader-the-prophecy",
@@ -802,6 +812,7 @@
     "continuity": "orv-film",
     "studio_brand": "realies-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -865,8 +876,80 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Kim Byung-woo",
+        "qid": "Q21119985",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Lee Min-ho",
+        "qid": "Q80758",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ahn Hyo-seop",
+        "qid": "Q24000262",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Chae Soo-bin",
+        "qid": "Q18815764",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Shin Seung-ho",
+        "qid": "Q61101085",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Nana",
+        "qid": "Q491515",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Jisoo",
+        "qid": "Q27655361",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kwon Eun-seong",
+        "qid": "Q123329318",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

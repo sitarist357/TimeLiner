@@ -1,13 +1,14 @@
 [
   {
     "id": "gits-manga",
-    "title": "Ghost in the Shell (manga)",
+    "title": "Ghost in the Shell",
     "sort_title": null,
     "type": "comic",
     "universe": "ghost-in-the-shell",
     "continuity": "gits-manga",
     "studio_brand": "masamune-shirow",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "young-magazine-zo-kan-kaizokuban",
     "canon_tier": "core",
     "characters": [],
@@ -69,19 +70,29 @@
       }
     ],
     "links": [],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Masamune Shirow",
+        "qid": "Q442602",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-1995",
-    "title": "Ghost in the Shell (1995 film)",
+    "title": "Ghost in the Shell",
     "sort_title": null,
     "type": "animated-film",
     "universe": "ghost-in-the-shell",
     "continuity": "gits-oshii",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -149,9 +160,63 @@
         "note": "based on the manga; its own continuity"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Mamoru Oshii",
+        "qid": "Q285084",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Kazunori Itō",
+        "qid": "Q3814183",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Masamune Shirow",
+        "qid": "Q442602",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Mitsuhisa Ishikawa",
+        "qid": "Q6883235",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "executive-producer",
+        "name": "Andy Frain",
+        "qid": "Q4760681",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kenji Kawai",
+        "qid": "Q443712",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-innocence",
@@ -162,6 +227,7 @@
     "continuity": "gits-oshii",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -229,9 +295,63 @@
         "note": "standalone sequel to the 1995 film"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Mamoru Oshii",
+        "qid": "Q285084",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Mamoru Oshii",
+        "qid": "Q285084",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Masamune Shirow",
+        "qid": "Q442602",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Mitsuhisa Ishikawa",
+        "qid": "Q6883235",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Toshio Suzuki",
+        "qid": "Q713511",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Kenji Kawai",
+        "qid": "Q443712",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-sac",
@@ -242,6 +362,7 @@
     "continuity": "gits-sac",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "skyperfectv",
     "canon_tier": "core",
     "characters": [],
@@ -355,9 +476,18 @@
         "note": "based on Shirow's manga; its own continuity (the SAC sub-continuity)"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Kenji Kamiyama",
+        "qid": "Q2518786",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-sss",
@@ -368,6 +498,7 @@
     "continuity": "gits-sac",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "tv-film",
     "canon_tier": "core",
     "characters": [],
@@ -435,9 +566,36 @@
         "note": "TV-film sequel to the Stand Alone Complex series"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Kenji Kamiyama",
+        "qid": "Q2518786",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Mitsuhisa Ishikawa",
+        "qid": "Q6883235",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Yoko Kanno",
+        "qid": "Q224981",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-sac-2045",
@@ -448,6 +606,7 @@
     "continuity": "gits-sac",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "netflix",
     "canon_tier": "core",
     "characters": [],
@@ -561,9 +720,27 @@
         "note": "11 years after Solid State Society"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Kazuma Jinnouchi",
+        "qid": "Q21155204",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Nobuko Toda",
+        "qid": "Q11496549",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-arise",
@@ -574,6 +751,7 @@
     "continuity": "gits-arise",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "ova",
     "canon_tier": "core",
     "characters": [],
@@ -641,9 +819,18 @@
         "note": "a re-imagining / alternate-universe origin story of Shirow's manga"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Kazuchika Kise",
+        "qid": "Q11677791",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-new-movie",
@@ -654,6 +841,7 @@
     "continuity": "gits-arise",
     "studio_brand": "production-ig",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -720,19 +908,83 @@
         "note": "continues Pyrophoric Cult, the last Arise part"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Kazuchika Kise",
+        "qid": "Q11677791",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Tow Ubukata",
+        "qid": "Q727725",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Maaya Sakamoto",
+        "qid": "Q235216",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Shunsuke Sakuya",
+        "qid": "Q7505133",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Yōji Ueda",
+        "qid": "Q576142",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kazuya Nakai",
+        "qid": "Q540366",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Miyuki Sawashiro",
+        "qid": "Q49552",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-2017",
-    "title": "Ghost in the Shell (2017 film)",
+    "title": "Ghost in the Shell",
     "sort_title": null,
     "type": "film",
     "universe": "ghost-in-the-shell",
     "continuity": "gits-2017",
     "studio_brand": "paramount-pictures",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "theatrical",
     "canon_tier": "core",
     "characters": [],
@@ -799,19 +1051,137 @@
         "note": "live-action adaptation of the franchise; its own continuity"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Rupert Sanders",
+        "qid": "Q175062",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Jamie Moss",
+        "qid": "Q6147266",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "William Wheeler",
+        "qid": "Q24577220",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Ehren Kruger",
+        "qid": "Q534224",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Clint Mansell",
+        "qid": "Q297232",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "composer",
+        "name": "Lorne Balfe",
+        "qid": "Q608628",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Scarlett Johansson",
+        "qid": "Q34436",
+        "character": "Motoko Kusanagi",
+        "character_qid": "Q6918065",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Pilou Asbæk",
+        "qid": "Q117906",
+        "character": "Batou",
+        "character_qid": "Q4386763",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Michael Pitt",
+        "qid": "Q352540",
+        "character": "Hideo Kuze",
+        "character_qid": "Q4497486",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Takeshi Kitano",
+        "qid": "Q26372",
+        "character": "Daisuke Aramaki",
+        "character_qid": "Q11618641",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Juliette Binoche",
+        "qid": "Q106275",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Kaori Momoi",
+        "qid": "Q442924",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Chin Han",
+        "qid": "Q938855",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "gits-2026",
-    "title": "The Ghost in the Shell (2026 TV series)",
-    "sort_title": "Ghost in the Shell (2026 TV series)",
+    "title": "The Ghost in the Shell",
+    "sort_title": "Ghost in the Shell",
     "type": "animated-series",
     "universe": "ghost-in-the-shell",
     "continuity": "gits-saru",
     "studio_brand": "science-saru",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "kansai-tv",
     "canon_tier": "core",
     "characters": [],
@@ -879,8 +1249,26 @@
         "note": "\"based on the 1989-1990 manga of the same name by Masamune Shirow in its entirety\"; kept as its own continuity"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "director",
+        "name": "Moko-chan",
+        "qid": "Q119381198",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Toh Enjoe",
+        "qid": "Q5304181",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

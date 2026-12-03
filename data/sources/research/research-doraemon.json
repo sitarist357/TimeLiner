@@ -1,0 +1,43 @@
+{
+ "_meta": {
+  "universe": "doraemon",
+  "researched": "2026-12-03",
+  "method": "MediaWiki API wikitext, revisions below. Release dates are the Japanese dates (first release anywhere).",
+  "continuity_split": "doraemon-manga (the Fujiko F. Fujio manga); doraemon-anime-1973 (Nippon TV); doraemon-anime-1979 (TV Asahi, 1979-2005); doraemon-anime-2005 (TV Asahi, ongoing); doraemon-films (the annual Toho feature films, standalone stories ordered by release); doraemon-stand-by-me (the two 3DCG special feature films). Wikipedia calls the 1979 series the 'successor' to the 1973 series and the 2005 series a replacement, so each anime series is its own continuity; the sources do not say how the films relate to each other or to the TV series.",
+  "not_included": [
+   "Short films shown with the feature films (list article, Short films section, about 30; e.g. Doraemon: Ken-chan's Adventure 1981, 2112: The Birth of Doraemon 1995, Nobita's the Night Before a Wedding 1999): minor shorts, not main entries",
+   "F-Theater shorts (list article)",
+   "Doraemon's Long Tales (Dai-Chohen) manga and The Doraemons spin-off manga (listed in the manga infobox; no dates fetched)",
+   "Doraemon video games, soundtrack albums and the 1970s pilot/other media (no dates fetched)",
+   "Per-period units of the 1979 series (10-minute segments for episodes 1-617, 23-24 minutes after): no per-period dates in the cited article"
+  ],
+  "in_universe": "No source gives in-universe years. The manga and anime are set in '20th century Tokyo' (Wikipedia Doraemon, Synopsis) and Doraemon comes from the 22nd century; all units are relative/undated.",
+  "data_notes": "Doraemon (added 2026-12-03, hand-written seed from Wikipedia): six continuities (manga, 1973 anime, 1979 anime, 2005 anime, annual feature films, Stand by Me CG films). All release dates are the Japanese dates. The 46 feature films come from the Feature films table of 'List of Doraemon films' (rev 1388934070), one unit per film with id doraemon-film-<year>; the 46th (2027-03-05, Nobita's Steam-Powered Time Machine) is announced and so upcoming. The list article does not call any film a remake, so no remake links were added except film 45, whose own article says it 'serves as a remake of the 1983 film'. The 2020 film was released in August; there is no 2005 or 2021 film. The 2005 anime is ongoing (end date empty). Short films, F-Theater shorts, the Long Tales manga and video games are not included.",
+  "questions": [
+   {"q": "Should the films be linked as remakes where the title says so (e.g. Nobita's Dinosaur 2006, Nobita's New Great Adventure into the Underworld, Little Star Wars 2021)?", "default": "No: the list article does not state remakes; only film 45 is linked to the 1983 film because its own article says so. Add links if remake relations should be sourced from the individual film articles."},
+   {"q": "Are the Stand by Me CG films part of the main film continuity?", "default": "Kept as their own continuity (the list article puts them in a separate 'special feature films' section)."},
+   {"q": "Should the 1979 series be split into per-period units (10-minute format to episode 617, 23-24 minutes after)?", "default": "No: the cited article gives no per-period dates, so one unit 1979-04-02 to 2005-03-18."}
+  ],
+  "cross_universe_links": []
+ },
+ "revisions": {
+  "Doraemon": 1387826464,
+  "List of Doraemon films": 1388934070,
+  "Doraemon (1973 TV series)": 1381893288,
+  "Doraemon (1979 TV series)": 1381893447,
+  "Doraemon (2005 TV series)": 1387814665,
+  "Stand by Me Doraemon": 1386648481,
+  "Stand by Me Doraemon 2": 1385535949,
+  "Doraemon: New Nobita and the Castle of the Undersea Devil": 1389242991,
+  "Doraemon: Nobita's Steam-Powered Time Machine": 1387927977
+ },
+ "dates": [
+  {"title": "Doraemon (manga)", "release": "1969-12 to 1996", "quote": "In December 1969, the Doraemon manga appeared in six different children's monthly magazines published by Shogakukan; infobox first = 1969, last = 1996", "page": "Doraemon"},
+  {"title": "Doraemon (1973 TV series)", "release": "1973-04-01 to 1973-09-30", "quote": "first_aired = 1973-04-01, last_aired = 1973-09-30, num_episodes = 26", "page": "Doraemon (1973 TV series)"},
+  {"title": "Doraemon (1979 TV series)", "release": "1979-04-02 to 2005-03-18", "quote": "first_aired = 1979-04-02, last_aired = 2005-03-18, num_episodes = 1,787 + 30 specials", "page": "Doraemon (1979 TV series)"},
+  {"title": "Doraemon (2005 TV series)", "release": "2005-04-15 to present", "quote": "first_aired = 2005-04-15, last_aired = present", "page": "Doraemon (2005 TV series)"},
+  {"title": "Feature films 1-46", "release": "1980-03-15 (film 1) to 2027-03-05 (film 46, scheduled)", "quote": "List of Doraemon films, Feature films table, OriginalAirDate column; 'As of 2026, there are 45 feature films, 2 special feature films'", "page": "List of Doraemon films"},
+  {"title": "Stand by Me Doraemon", "release": "2014-08-08", "quote": "infobox released = Film date 2014-08-08 Japan", "page": "Stand by Me Doraemon"},
+  {"title": "Stand by Me Doraemon 2", "release": "2020-11-20", "quote": "infobox released = Film date 2020-11-20", "page": "Stand by Me Doraemon 2"}
+ ]
+}

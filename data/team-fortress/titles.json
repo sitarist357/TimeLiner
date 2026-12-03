@@ -8,6 +8,7 @@
     "continuity": "team-fortress-main",
     "studio_brand": "valve",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -70,8 +71,7 @@
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "team-fortress-2",
@@ -82,6 +82,7 @@
     "continuity": "team-fortress-main",
     "studio_brand": "valve",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "windows",
     "canon_tier": "core",
     "characters": [],
@@ -149,9 +150,18 @@
         "note": ""
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "composer",
+        "name": "Mike Morasky",
+        "qid": "Q6848094",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "team-fortress-2-update-comics",
@@ -162,6 +172,7 @@
     "continuity": "team-fortress-main",
     "studio_brand": "valve",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "web",
     "canon_tier": "core",
     "characters": [],
@@ -442,8 +453,7 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "team-fortress-comics",
@@ -454,6 +464,7 @@
     "continuity": "team-fortress-main",
     "studio_brand": "valve",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "web",
     "canon_tier": "core",
     "characters": [],
@@ -775,8 +786,35 @@
         "note": "after the Robot War"
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Erik Wolpaw",
+        "qid": "Q5388918",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "author",
+        "name": "Jay Pinkerton",
+        "qid": "Q6167044",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "creator",
+        "name": "Valve Corporation",
+        "qid": "Q193559",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   }
 ]

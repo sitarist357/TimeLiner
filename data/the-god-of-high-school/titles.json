@@ -8,6 +8,7 @@
     "continuity": "goh-webtoon",
     "studio_brand": "park-yongje",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-webtoon",
     "canon_tier": "core",
     "characters": [],
@@ -55,13 +56,6 @@
         },
         "status": "released",
         "groupings": {},
-        "platform_or_network": null,
-        "source_keys": {},
-        "source_urls": [
-          "https://en.wikipedia.org/wiki/The_God_of_High_School",
-          "https://en.wikipedia.org/w/index.php?title=The_God_of_High_School&oldid=1384918772"
-        ],
-        "notes": "",
         "segments": [
           {
             "label": "Introduction Arc",
@@ -343,23 +337,30 @@
             "source_url": "https://godofhighschool.fandom.com/wiki/Chapters_and_Volumes?oldid=40136",
             "note": "The wiki list stops at chapter 555; Naver's chapter list runs to 569, and chapters 556-569 are not assigned to an arc by the wiki."
           }
-        ]
+        ],
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/The_God_of_High_School",
+          "https://en.wikipedia.org/w/index.php?title=The_God_of_High_School&oldid=1384918772"
+        ],
+        "notes": ""
       }
     ],
     "links": [],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   },
   {
     "id": "the-god-of-high-school-anime",
-    "title": "The God of High School (anime)",
-    "sort_title": "God of High School (anime)",
+    "title": "The God of High School",
+    "sort_title": "God of High School",
     "type": "animated-series",
     "universe": "the-god-of-high-school",
     "continuity": "goh-anime",
     "studio_brand": "mappa",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "crunchyroll",
     "canon_tier": "core",
     "characters": [],
@@ -423,9 +424,18 @@
         "note": "Wikipedia: \"An anime television series adaptation was announced in February 2020.\" Separate continuity from the webtoon."
       }
     ],
-    "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "credits": [
+      {
+        "role": "author",
+        "name": "Park Yong-je",
+        "qid": "Q12596943",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
   },
   {
     "id": "the-god-of-high-school-eclipse-novel",
@@ -436,6 +446,7 @@
     "continuity": "goh-novel",
     "studio_brand": "bloody",
     "label": null,
+    "also_labels": [],
     "platform_or_network": "naver-novel",
     "canon_tier": "core",
     "characters": [],
@@ -500,7 +511,6 @@
       }
     ],
     "credits": [],
-    "constituents": [],
-    "also_labels": []
+    "constituents": []
   }
 ]

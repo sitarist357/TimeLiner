@@ -1,0 +1,159 @@
+[
+  {
+    "id": "tekken-games",
+    "universe": "tekken",
+    "name": "Tekken (games)",
+    "short_name": "Games",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The numbered Tekken games and the Tag Tournament spin-offs. Wikipedia says the character ending of each canon game determines the next protagonist, so the story runs in release order; Tag Tournament (1999) is stated to be non-canon to the main storyline.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Tekken&oldid=1388637703",
+      "https://en.wikipedia.org/w/index.php?title=Tekken_Tag_Tournament&oldid=1385487261"
+    ],
+    "notes": "Order is release order, which is also story order for the numbered games (Tekken 3 takes place 19 years after Tekken 2, per its article). No in-universe calendar years are given."
+  },
+  {
+    "id": "tekken-ova-1998",
+    "universe": "tekken",
+    "name": "Tekken: The Motion Picture (1998 anime)",
+    "short_name": "1998 anime",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Studio Deen's two-part OVA. Wikipedia: 'The film's story is not canon', loosely based on the first game and Tekken 2.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Tekken:_The_Motion_Picture&oldid=1389292606"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "tekken-film-2009",
+    "universe": "tekken",
+    "name": "Tekken (2009 live-action films)",
+    "short_name": "Live-action films",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Crystal Sky Pictures' live-action Tekken (2009/2010) and its prequel Tekken 2: Kazuya's Revenge (2014); the prequel is placed first in story order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Tekken_(2009_film)&oldid=1381668631",
+      "https://en.wikipedia.org/w/index.php?title=Tekken_2:_Kazuya's_Revenge&oldid=1351877525"
+    ],
+    "notes": "Story order puts the 2014 prequel before the 2009 film; release order is the reverse."
+  },
+  {
+    "id": "tekken-blood-vengeance",
+    "universe": "tekken",
+    "name": "Tekken: Blood Vengeance (CGI film)",
+    "short_name": "Blood Vengeance",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Digital Frontier's CGI film, 'an alternative story that happens between the events of Tekken 5 and Tekken 6' (Wikipedia), and explicitly unrelated to the 2009 live-action film. Kept separate from the games.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Tekken:_Blood_Vengeance&oldid=1379864995"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "tekken-bloodline",
+    "universe": "tekken",
+    "name": "Tekken: Bloodline (Netflix)",
+    "short_name": "Bloodline",
+    "order": 5,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Netflix's six-episode anime miniseries following Jin Kazama; Wikipedia says it adapts Tekken 3 faithfully. Kept separate from the games.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Tekken:_Bloodline&oldid=1379511821"
+    ],
+    "notes": ""
+  }
+]

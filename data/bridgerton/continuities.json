@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bridgerton-books",
+    "universe": "bridgerton",
+    "name": "Julia Quinn's Bridgerton novels",
+    "short_name": "Novels",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The eight Bridgerton novels (2000 to 2006), one per Bridgerton sibling, and the companion collection The Bridgertons: Happily Ever After. Wikipedia: 'Set between 1813 and 1827'. Order is publication order, which Wikipedia lists as the series order; story years are stated for only four of the novels.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Bridgerton_(novel_series)&oldid=1377616068",
+      "https://en.wikipedia.org/w/index.php?title=Julia_Quinn&oldid=1380129996"
+    ],
+    "notes": "Calendar: Gregorian (Regency England). Order is publication order (judgement call); the series article gives the overall span 1813-1827 and four novel articles give the opening year."
+  },
+  {
+    "id": "bridgerton-netflix",
+    "universe": "bridgerton",
+    "name": "Bridgerton (Netflix series, Queen Charlotte and tie-in)",
+    "short_name": "Netflix series",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Shondaland's Netflix series Bridgerton, its prequel limited series Queen Charlotte: A Bridgerton Story, the Quinn and Rhimes tie-in novel Queen Charlotte, and the announced Violet Bridgerton prequel. Story order is used where Wikipedia states a relation (Queen Charlotte is set between seasons 2 and 3), otherwise release order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Bridgerton&oldid=1389031053",
+      "https://en.wikipedia.org/w/index.php?title=Queen_Charlotte:_A_Bridgerton_Story&oldid=1387245490"
+    ],
+    "notes": "Calendar: Gregorian. Season 1 is stated as the 1813 season; seasons 2 and 3 are 1814 and 1815 only by inference from a footnote in the Queen Charlotte article."
+  }
+]
