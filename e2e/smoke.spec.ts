@@ -210,6 +210,19 @@ test.describe('TimeLiner smoke', () => {
     await expect(page).toHaveURL(/quick=books/);
   });
 
+  test('type buttons only offer what the universe has (James Bond: no series or animation)', async ({ page }) => {
+    await page.goto('/?u=james-bond&c=bond-eon-classic');
+    await page.getByTestId('result-count').waitFor({ state: 'attached' });
+    const types = page.getByRole('radiogroup', { name: 'Quick type filter' });
+    await expect(types.getByRole('radio', { name: 'Movies only' })).toBeVisible();
+    await expect(types.getByRole('radio', { name: 'Books' })).toBeVisible();
+    await expect(types.getByRole('radio', { name: 'Series only' })).toHaveCount(0);
+    await expect(types.getByRole('radio', { name: 'Animated' })).toHaveCount(0);
+    // A type picked from a link stays visible so it can be switched off, even when it matches nothing.
+    await page.goto('/?u=james-bond&c=bond-eon-classic&quick=series');
+    await expect(types.getByRole('radio', { name: 'Series only' })).toHaveAttribute('data-state', 'on');
+  });
+
   test('dropdown arrow keys wrap around (Sort order picker)', async ({ page }) => {
     await page.goto('/?u=marvel&c=mcu');
     await page.getByTestId('result-count').waitFor({ state: 'attached' });

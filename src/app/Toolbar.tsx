@@ -1,6 +1,6 @@
 import { useApp } from './context';
 import type { Row } from '@/domain/model';
-import { continuityForQuick, type Quick, type SortId } from '@/domain/filters';
+import { continuityForQuick, quickMatches, type Quick, type SortId } from '@/domain/filters';
 import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetDescription } from '@/components/ui/sheet';
@@ -22,7 +22,6 @@ const QUICK: { v: Quick; label: string; icon: React.ComponentType<{ className?: 
   { v: 'stage', label: 'Stage', icon: Theater, tip: 'Plays, musicals and live shows' },
   { v: 'games', label: 'Games', icon: Gamepad2, tip: 'Video games and expansions' },
 ];
-const QUICK_MEDIUM: Partial<Record<Quick, Row['medium']>> = { books: 'print', comics: 'comic', audio: 'audio', stage: 'stage', games: 'game' };
 
 export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
   sortOptions: { id: SortId; label: string; alt?: string }[];
@@ -32,8 +31,10 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
   filterPanel: React.ReactNode;
 }) {
   const { state, update, rows } = useApp();
-  // Medium toggles appear only when the current universe has titles in that medium.
-  const hasMedium = (m: Row['medium']) => rows.some((r) => r.medium === m && (state.u === 'all' || r.universe.id === state.u));
+  // A type button appears only when the current universe has something it would show (James Bond has no series, so
+  // no "Series only"). The selected one always stays, so a filter opened from a link can be switched off.
+  const inScope = rows.filter((r) => state.u === 'all' || r.universe.id === state.u);
+  const quickShown = QUICK.filter((q) => q.v === 'all' || q.v === state.quick || inScope.some((r) => quickMatches(r, q.v)));
   return (
     <div className="my-4 flex flex-col gap-4">
       {/* dashboard stats */}
@@ -68,13 +69,13 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
       </div>
       {/* controls */}
       <div className="flex flex-wrap items-center gap-2">
-        <ToggleGroup type="single" variant="outline" className="flex-wrap" value={state.quick} onValueChange={(v) => {
+        {quickShown.length > 1 && <ToggleGroup type="single" variant="outline" className="flex-wrap" value={state.quick} onValueChange={(v) => {
             const quick = (v || 'all') as Quick;
             // Open a continuity that has this type when the current one has none (e.g. Books on a films continuity).
             const c = continuityForQuick(rows, state.u, state.c, quick);
             update(c ? { quick, c, unit: null } : { quick });
           }} aria-label="Quick type filter">
-          {QUICK.filter((q) => !QUICK_MEDIUM[q.v] || hasMedium(QUICK_MEDIUM[q.v]!)).map((q) => (
+          {quickShown.map((q) => (
             <ToggleGroupItem key={q.v} value={q.v}>
               {/* tooltip on an inner span: a TooltipTrigger on the item itself would overwrite its data-state="on" */}
               <Tooltip>
@@ -83,7 +84,7 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
               </Tooltip>
             </ToggleGroupItem>
           ))}
-        </ToggleGroup>
+        </ToggleGroup>}
         <SortSelect sortOptions={sortOptions} />
         <Sheet>
           <SheetTrigger asChild>
