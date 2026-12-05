@@ -200,3 +200,6 @@
 - [ ] Frieren: Betsutan was due 2026-12-02: confirm it started, then mark it released (verify warns status-stale)
 - [ ] Power Rangers: RPM as an alternate reality, and the Turbo movie's continuity (defaults kept, see DATA_NOTES)
 - [ ] LEGO Movie shorts: find month dates so their place within 2014 and 2017 is sourced (accepted in data/lint-accepted.json until then)
+- [x] Community links per universe (subreddits, Discord servers, fan wikis) behind a Community button (2026-12-04)
+- [ ] Community research ran out of web searches: rerun it for the universes with no researched subreddit (list in data/sources/community/research-*.json, empty entries), then `tsx scripts/fetch/community-research.ts` and `tsx scripts/build/apply-community.ts`
+- [ ] Community links go stale: rerun `tsx scripts/fetch/community.ts` and `community-extra.ts` (and the research check) every few months, e.g. from the monthly data audit

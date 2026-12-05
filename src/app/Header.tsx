@@ -16,6 +16,7 @@ import { RowMarker } from '@/components/Marker';
 import { Tip } from '@/components/Tip';
 import { ShortcutsButton } from './Shortcuts';
 import { FeedbackButton } from '@/components/Feedback';
+import { CommunityButton } from '@/components/Community';
 
 /** Top bar: brand, universe + continuity pickers, filter-by-text, search palette, watched menu. */
 export function HeaderBar() {
@@ -40,6 +41,7 @@ export function HeaderBar() {
         <SearchPalette />
         <SpoilerToggle />
         <WatchedMenu />
+        <CommunityButton />
         <FeedbackButton />
         <ShortcutsButton />
       </div>

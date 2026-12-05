@@ -366,6 +366,30 @@ export const WorldMap = z.object({
   .refine((m) => (m.kind === 'galaxy') === !!m.galaxy, 'galaxy maps need galaxy; other maps must not have one');
 export const MapsFile = z.array(WorldMap);
 
+// ---------- Community (optional data/<universe>/community.json) ----------
+/** Where fans of the universe talk: subreddits, Discord servers, fan wikis. Written by scripts/build/apply-community.ts
+ *  from data/sources/community/ (Wikidata statements, fan wikis' own Discord pages), never by hand. */
+export const CommunityLink = z.object({
+  kind: z.enum(['discord', 'reddit', 'wiki', 'forum']),
+  label: z.string().min(1),
+  url,
+  /** true: run by the rights holder (a Discord-verified server); false: run by fans; null: not known. */
+  official: z.boolean().nullable(),
+  /** Who runs it, in plain words (e.g. "Wookieepedia (fan wiki)"); '' when not known. */
+  run_by: z.string().default(''),
+  /** What it covers when narrower than the whole universe (e.g. one series). */
+  about: z.string().default(''),
+  members: z.number().int().nonnegative().nullable().default(null),
+  articles: z.number().int().nonnegative().nullable().default(null),
+  questions: z.number().int().nonnegative().nullable().default(null), // Q&A sites (Stack Exchange tags)
+  /** Where the link comes from (Wikidata item, the wiki page that lists the invite). */
+  source: url,
+  /** When the link was last checked (Discord invites, wikis, Q&A tags and Steam live; subreddits as last seen by the Arctic Shift archive). */
+  checked: isoDate,
+});
+export type CommunityLink = z.infer<typeof CommunityLink>;
+export const CommunityFile = z.array(CommunityLink);
+
 /** Gazetteer (optional data/<universe>/places.json): the universe's places as a tree (sea > island > town …), each
  *  with a cited one-line description, its debut, and the grouping values (e.g. story arcs) set there. Map pins
  *  (MapPlace) with the same id link to it. */

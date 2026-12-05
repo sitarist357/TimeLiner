@@ -4,7 +4,7 @@
 // Validation (D-4): the data is validated against the Zod schema in CI (`npm run verify` and the
 // unit tests), so production builds skip runtime validation and Zod stays out of the bundle.
 // In `npm run dev` every file is still parsed, so a bad edit fails loudly while developing.
-import type { Continuity, Place, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
+import type { CommunityLink, Continuity, Place, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
 import type { Dataset } from '@/domain/model';
 import universesRaw from '../../data/universes.json';
 import studiosRaw from '../../data/registry/studios.json';
@@ -74,6 +74,22 @@ export async function loadMaps(id: string): Promise<WorldMap[]> {
   const raw = (await loader()).default;
   if (!import.meta.env.DEV) return raw as WorldMap[];
   return (await import('@/domain/schema')).MapsFile.parse(raw);
+}
+
+// Community links (optional data/<universe>/community.json) load when the Community dialog opens.
+const communityChunks = import.meta.glob<{ default: unknown }>('../../data/*/community.json');
+const communityKey = (id: string) => {
+  const u = universes.find((x) => x.id === id);
+  return u ? `../../data/${u.data_dir}/community.json` : '';
+};
+/** True when the universe has community links (known at build time, no fetch needed). */
+export const hasCommunity = (id: string): boolean => !!communityChunks[communityKey(id)];
+export async function loadCommunity(id: string): Promise<CommunityLink[]> {
+  const loader = communityChunks[communityKey(id)];
+  if (!loader) return [];
+  const raw = (await loader()).default;
+  if (!import.meta.env.DEV) return raw as CommunityLink[];
+  return (await import('@/domain/schema')).CommunityFile.parse(raw);
 }
 
 // Gazetteer (optional data/<universe>/places.json) loads with the Maps view.

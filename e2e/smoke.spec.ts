@@ -223,6 +223,21 @@ test.describe('TimeLiner smoke', () => {
     await expect(types.getByRole('radio', { name: 'Series only' })).toHaveAttribute('data-state', 'on');
   });
 
+  test('community links: button opens the universe\'s subreddits, Discord servers and wikis; none for all universes', async ({ page }) => {
+    await page.goto('/?u=star-wars&c=sw-canon');
+    await page.getByTestId('result-count').waitFor({ state: 'attached' });
+    await page.getByTestId('community-button').click();
+    const dialog = page.getByRole('dialog', { name: 'Star Wars communities' });
+    await expect(dialog.getByRole('region', { name: 'Reddit' }).getByRole('link', { name: /r\/StarWars/ })).toBeVisible();
+    await expect(dialog.getByRole('region', { name: 'Fan wikis' }).getByRole('link', { name: /Wookieepedia/ })).toBeVisible();
+    await expect(dialog.getByRole('region', { name: 'Reddit' })).toContainText('members'); // sizes from the Reddit archive check
+    await expect(dialog.getByRole('region', { name: 'Forums and Q&A' }).getByRole('link', { name: /discussions/ }).first()).toBeVisible();
+    await page.keyboard.press('Escape');
+    await page.goto('/?u=all&view=release');
+    await page.getByTestId('result-count').waitFor({ state: 'attached', timeout: 60_000 });
+    await expect(page.getByTestId('community-button')).toHaveCount(0);
+  });
+
   test('dropdown arrow keys wrap around (Sort order picker)', async ({ page }) => {
     await page.goto('/?u=marvel&c=mcu');
     await page.getByTestId('result-count').waitFor({ state: 'attached' });
