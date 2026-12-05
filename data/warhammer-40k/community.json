@@ -1,5 +1,31 @@
 [
   {
+    "kind": "reddit",
+    "label": "r/Warhammer40k",
+    "url": "https://www.reddit.com/r/Warhammer40k/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 1646900,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Warhammer40k",
+    "checked": "2026-11-24"
+  },
+  {
+    "kind": "wiki",
+    "label": "Warhammer 40k Wiki",
+    "url": "https://warhammer40k.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 7331,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Warhammer%2040%2C000&lang=en",
+    "checked": "2026-12-05"
+  },
+  {
     "kind": "forum",
     "label": "Warhammer 40,000: Space Marine 2 discussions",
     "url": "https://steamcommunity.com/app/2183900/discussions/",
@@ -10,7 +36,7 @@
     "articles": null,
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q110055360",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "kind": "forum",
@@ -23,6 +49,6 @@
     "articles": null,
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q97704226",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   }
 ]

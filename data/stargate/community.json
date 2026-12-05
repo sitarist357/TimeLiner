@@ -13,6 +13,19 @@
     "checked": "2026-11-23"
   },
   {
+    "kind": "reddit",
+    "label": "r/stargateuniverse",
+    "url": "https://www.reddit.com/r/stargateuniverse/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 1020,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=stargateuniverse",
+    "checked": "2026-11-25"
+  },
+  {
     "kind": "wiki",
     "label": "SGCommand",
     "url": "https://stargate.fandom.com/",
@@ -24,5 +37,18 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q11927",
     "checked": "2026-12-04"
+  },
+  {
+    "kind": "wiki",
+    "label": "Stargate Wiki",
+    "url": "https://stargate-sgc.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 618,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Stargate&lang=en",
+    "checked": "2026-12-05"
   }
 ]

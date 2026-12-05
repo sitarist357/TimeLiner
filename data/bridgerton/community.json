@@ -1,6 +1,19 @@
 [
   {
     "kind": "reddit",
+    "label": "r/Bridgerton",
+    "url": "https://www.reddit.com/r/Bridgerton/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 108213,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=Bridgerton",
+    "checked": "2026-11-26"
+  },
+  {
+    "kind": "reddit",
     "label": "r/BridgertonNetflix",
     "url": "https://www.reddit.com/r/BridgertonNetflix/",
     "official": null,
@@ -11,5 +24,18 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q85748936",
     "checked": "2026-11-26"
+  },
+  {
+    "kind": "wiki",
+    "label": "Bridgerton Wiki",
+    "url": "https://bridgerton.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 3036,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Bridgerton&lang=en",
+    "checked": "2026-12-05"
   }
 ]

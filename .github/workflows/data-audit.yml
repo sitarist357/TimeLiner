@@ -7,6 +7,7 @@ name: Data audit
 #      from Wikipedia and compared with the dataset (missing titles, release dates, continuity placement, story
 #      order, titles a complete list does not have).
 #   2. Wikidata (scripts/fetch/missing-titles.ts): screen titles Wikidata files under a franchise we cover.
+#   3. Community links (scripts/check-community.ts): Discord invites, subreddits, wikis and forums that went bad.
 # Free: GitHub-hosted runners cost nothing on a public repository. Results go to:
 #   - one open "Data quality report" issue (label data-audit), refreshed each run: the to-do list;
 #   - the run's artifacts (JSON and logs, kept 90 days);
@@ -42,10 +43,13 @@ jobs:
         run: |
           npx tsx scripts/fetch/missing-titles.ts > missing.log 2>&1 || true
           cp "data/sources/research/missing-titles-$(date -u +%F).json" missing.json 2>/dev/null || echo '{}' > missing.json
+      - name: Community links (Discord, Reddit archive, wikis, forums)
+        run: npx tsx scripts/check-community.ts --json community.json > community.log 2>&1 || true
       - name: Build the report
         run: |
           [ -f references.json ] || echo '{}' > references.json
-          node scripts/ci/audit-issue-body.mjs references.json missing.json "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > report.md
+          [ -f community.json ] || echo '{}' > community.json
+          node scripts/ci/audit-issue-body.mjs references.json missing.json "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" community.json > report.md
           cat report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v7
         with:
@@ -56,11 +60,13 @@ jobs:
             references.log
             missing.json
             missing.log
+            community.json
+            community.log
           retention-days: 90
       - name: Keep the reports on the audit-reports branch
         run: |
           d="reports/$(date -u +%F)"
-          mkdir -p "$RUNNER_TEMP/$d" && cp report.md references.json missing.json "$RUNNER_TEMP/$d/"
+          mkdir -p "$RUNNER_TEMP/$d" && cp report.md references.json missing.json community.json "$RUNNER_TEMP/$d/"
           # the refreshed page cache and research file are not kept on main; drop them before switching branches
           git reset --hard --quiet && git clean -fdq
           git config user.name "github-actions[bot]"

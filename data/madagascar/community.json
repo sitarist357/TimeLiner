@@ -1,5 +1,18 @@
 [
   {
+    "kind": "reddit",
+    "label": "r/MadagascarFranchise",
+    "url": "https://www.reddit.com/r/MadagascarFranchise/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 1533,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=MadagascarFranchise",
+    "checked": "2026-11-28"
+  },
+  {
     "kind": "wiki",
     "label": "Madagascar Wiki",
     "url": "https://madagascar.fandom.com/",
@@ -11,5 +24,18 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q2261392",
     "checked": "2026-12-04"
+  },
+  {
+    "kind": "wiki",
+    "label": "Madagascar FANDOM Wiki",
+    "url": "https://madagascar-fandom.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 1343,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Madagascar&lang=en",
+    "checked": "2026-12-05"
   }
 ]

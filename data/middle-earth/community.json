@@ -27,6 +27,19 @@
   },
   {
     "kind": "reddit",
+    "label": "r/MiddleEarth",
+    "url": "https://www.reddit.com/r/MiddleEarth/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 12268,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=MiddleEarth",
+    "checked": "2026-11-24"
+  },
+  {
+    "kind": "reddit",
     "label": "r/LOTR_on_Prime",
     "url": "https://www.reddit.com/r/LOTR_on_Prime/",
     "official": null,
@@ -39,17 +52,17 @@
     "checked": "2026-11-26"
   },
   {
-    "kind": "reddit",
-    "label": "r/shadowofmordor",
-    "url": "https://www.reddit.com/r/shadowofmordor/",
-    "official": null,
-    "run_by": "",
-    "about": "Middle-earth: Shadow of Mordor",
-    "members": 105363,
-    "articles": null,
+    "kind": "wiki",
+    "label": "Middle-Earth Films Wiki",
+    "url": "https://hobbitlotrtrilogy.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 1053,
     "questions": null,
-    "source": "https://www.wikidata.org/wiki/Q15709637",
-    "checked": "2026-11-25"
+    "source": "https://services.fandom.com/unified-search/community-search?query=Middle-earth&lang=en",
+    "checked": "2026-12-05"
   },
   {
     "kind": "forum",
@@ -62,7 +75,7 @@
     "articles": null,
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q28859887",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "kind": "forum",
@@ -75,6 +88,6 @@
     "articles": null,
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q15709637",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "universe": "kingdom-manga",
+  "researched": "2026-12-05",
+  "method": "MediaWiki API wikitext (Wikipedia revisions below); Kingdom Wiki (kingdom.fandom.com) Story Timeline and Story Arcs templates through its API",
+  "sources": {
+    "manga": "https://en.wikipedia.org/w/index.php?title=Kingdom_(manga)&oldid=1388745216",
+    "chapters": "https://en.wikipedia.org/w/index.php?title=List_of_Kingdom_chapters&oldid=1389570838",
+    "episodes": "https://en.wikipedia.org/w/index.php?title=List_of_Kingdom_(Japanese_TV_series)_episodes&oldid=1388810710",
+    "films": [
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_(2019_film)&oldid=1386176271",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_2:_Far_and_Away&oldid=1386176099",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_3:_The_Flame_of_Destiny&oldid=1386176140",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_4:_Return_of_the_Great_General&oldid=1386176182",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_5:_The_Clash_of_Souls&oldid=1386176213"
+    ],
+    "timeline": "https://kingdom.fandom.com/wiki/Story_Timeline?oldid=146982",
+    "arcs": "https://kingdom.fandom.com/wiki/Story_Arcs?oldid=147281"
+  },
+  "titles": [
+    { "id": "kingdom-hara-manga", "release": "2006-01-26 to present (81 volumes, chapters 1-889 collected, 890-895 not yet)", "quote": "has been serialized in Shueisha's seinen manga magazine Weekly Young Jump since January 26, 2006", "in_universe": "245 B.C. (chapter 1) to 229 B.C. (\"The current year is 229 B.C.\", Story Timeline)" },
+    { "id": "kingdom-hara-anime", "release": "S1 2012-06-04..2013-02-25 (38); S2 2013-06-08..2014-03-01 (39); S3 2020-04-06..2021-10-18 (26); S4 2022-04-10..2022-10-02 (26); S5 2024-01-13..2024-03-30 (13); S6 2025-10-05..2025-12-27 (13)", "conflict": "Season 6 end: 2025-12-27 (episode list) vs December 28 (manga article: \"aired from October 5 to December 28\"); episode list used" },
+    { "id": "kingdom-film-2019", "release": "2019-04-19", "arc": "Sei Kyou's Rebellion (245 B.C.)" },
+    { "id": "kingdom-2-far-and-away", "release": "2022-07-15", "arc": "Keiyou Campaign / Battle at Dakan Plains (245 B.C.)" },
+    { "id": "kingdom-3-flame-of-destiny", "release": "2023-07-28", "arc": "Escape from Zhao flashback (251 B.C.) and the start of the Battle of Bayou (244 B.C.)" },
+    { "id": "kingdom-4-return-of-the-great-general", "release": "2024-07-12", "arc": "Battle of Bayou (244 B.C.)" },
+    { "id": "kingdom-5-clash-of-souls", "release": "2026-07-17", "arc": "Coalition Invasion (241 B.C.)" }
+  ],
+  "arc_map": "Arc → chapters / episodes from the Story Arcs templates: Keiyou 48-73 / 16-22; Escape from Zhao 74-81 / 44-47; Training 101-107 / 23-24; Bayou 108-173 / 25-38; Alliance 174-182 / 39-43; Third Faction 183-188 / 43-48; Sanyou 189-243 / 49-72; Sanyou Aftermath 244-256 / 72-77; Coalition 257-375 / 78-102; Kyou Kai's Revenge 357-365 / 102-103; Conspiracy 366-378 / 104-108; Fire Dragons 379-401 / 109-116; State of Ai 402-437 / 116-128; Koku You 438-484 / 129-142; Bureaucrats 485-495 / 142-144; Western Zhao Invasion 496-642 / 144-155",
+  "not_sourced": [
+    "The 2016 live-action promotional short (posted online by Shueisha) is left out: a promotional short, not a release.",
+    "Video games (Wikipedia lists them) are left out for now: no release-date research done."
+  ]
+}

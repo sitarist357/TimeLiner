@@ -1,5 +1,18 @@
 [
   {
+    "kind": "discord",
+    "label": "The Maze Runner Wiki",
+    "url": "https://discord.gg/2Shmf3G",
+    "official": null,
+    "run_by": "Linked from The Maze Runner Wiki",
+    "about": "",
+    "members": 477,
+    "articles": null,
+    "questions": null,
+    "source": "https://mazerunner.fandom.com/wiki/The_Maze_Runner_Wiki",
+    "checked": "2026-12-05"
+  },
+  {
     "kind": "reddit",
     "label": "r/MazeRunner",
     "url": "https://www.reddit.com/r/MazeRunner/",
@@ -9,7 +22,20 @@
     "members": 20761,
     "articles": null,
     "questions": null,
-    "source": "https://www.wikidata.org/wiki/Q18669965",
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=MazeRunner",
     "checked": "2026-11-24"
+  },
+  {
+    "kind": "wiki",
+    "label": "The Maze Runner Wiki",
+    "url": "https://mazerunner.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 397,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Maze%20Runner&lang=en",
+    "checked": "2026-12-05"
   }
 ]

@@ -27,6 +27,32 @@
   },
   {
     "kind": "reddit",
+    "label": "r/starwarscomics",
+    "url": "https://www.reddit.com/r/starwarscomics/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 56517,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=starwarscomics",
+    "checked": "2026-11-25"
+  },
+  {
+    "kind": "reddit",
+    "label": "r/starwarsbooks",
+    "url": "https://www.reddit.com/r/starwarsbooks/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 46869,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=starwarsbooks",
+    "checked": "2026-11-25"
+  },
+  {
+    "kind": "reddit",
     "label": "r/TheMandalorianTV",
     "url": "https://www.reddit.com/r/TheMandalorianTV/",
     "official": null,
@@ -37,32 +63,6 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q56876444",
     "checked": "2026-11-26"
-  },
-  {
-    "kind": "reddit",
-    "label": "r/legostarwars",
-    "url": "https://www.reddit.com/r/legostarwars/",
-    "official": null,
-    "run_by": "",
-    "about": "Lego Star Wars: The Mandalorian",
-    "members": 505874,
-    "articles": null,
-    "questions": null,
-    "source": "https://www.wikidata.org/wiki/Q1191068",
-    "checked": "2026-11-24"
-  },
-  {
-    "kind": "reddit",
-    "label": "r/swtor",
-    "url": "https://www.reddit.com/r/swtor/",
-    "official": null,
-    "run_by": "",
-    "about": "Star Wars: The Old Republic",
-    "members": 275364,
-    "articles": null,
-    "questions": null,
-    "source": "https://www.wikidata.org/wiki/Q737308",
-    "checked": "2026-11-23"
   },
   {
     "kind": "wiki",
@@ -114,7 +114,7 @@
     "articles": null,
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q55449345",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   {
     "kind": "forum",
@@ -127,6 +127,6 @@
     "articles": null,
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q29154231",
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   }
 ]

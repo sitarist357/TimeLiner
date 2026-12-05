@@ -12384,7 +12384,7 @@
   },
   {
     "id": "kingdom",
-    "name": "Kingdom",
+    "name": "Kingdom (Netflix)",
     "short_name": "Kingdom",
     "order": 261,
     "enabled": true,
@@ -14324,5 +14324,198 @@
     "data_dir": "goosebumps",
     "description": "R. L. Stine's children's horror brand: the Goosebumps book series and its spin-off lines, the 1995 TV anthology, the Jack Black films (2015, 2018) and the 2023 Disney+/Hulu series. The books and each screen line are separate continuities linked by adaptation.",
     "last_verified": "2026-12-03"
+  },
+  {
+    "id": "kingdom-manga",
+    "name": "Kingdom (Yasuhisa Hara)",
+    "short_name": "Kingdom",
+    "order": 340,
+    "enabled": true,
+    "accent": {
+      "primary": "#8E1B1B",
+      "secondary": "#C9A227"
+    },
+    "default_continuity": "kingdom-manga-main",
+    "grouping_schemes": [
+      {
+        "id": "arc",
+        "label": "Arc",
+        "parent_scheme": null,
+        "values": [
+          {
+            "id": "sei-kyous-rebellion-arc",
+            "label": "Sei Kyou's Rebellion Arc",
+            "order": 1,
+            "parent": null
+          },
+          {
+            "id": "keiyou-campaign-arc",
+            "label": "Keiyou Campaign Arc",
+            "order": 2,
+            "parent": null
+          },
+          {
+            "id": "escape-from-zhao-arc",
+            "label": "Escape from Zhao Arc",
+            "order": 3,
+            "parent": null
+          },
+          {
+            "id": "assassination-plot-arc",
+            "label": "Assassination Plot Arc",
+            "order": 4,
+            "parent": null
+          },
+          {
+            "id": "training-arc",
+            "label": "Training Arc",
+            "order": 5,
+            "parent": null
+          },
+          {
+            "id": "battle-of-bayou-arc",
+            "label": "Battle of Bayou Arc",
+            "order": 6,
+            "parent": null
+          },
+          {
+            "id": "alliance-arc",
+            "label": "Alliance Arc",
+            "order": 7,
+            "parent": null
+          },
+          {
+            "id": "third-faction-arc",
+            "label": "Third Faction Arc",
+            "order": 8,
+            "parent": null
+          },
+          {
+            "id": "sanyou-campaign-arc",
+            "label": "Sanyou Campaign Arc",
+            "order": 9,
+            "parent": null
+          },
+          {
+            "id": "sanyou-aftermath-arc",
+            "label": "Sanyou Aftermath Arc",
+            "order": 10,
+            "parent": null
+          },
+          {
+            "id": "coalition-invasion-arc",
+            "label": "Coalition Invasion Arc",
+            "order": 11,
+            "parent": null
+          },
+          {
+            "id": "kyou-kais-revenge-arc",
+            "label": "Kyou Kai's Revenge Arc",
+            "order": 12,
+            "parent": null
+          },
+          {
+            "id": "conspiracy-in-the-court-arc",
+            "label": "Conspiracy in the Court Arc",
+            "order": 13,
+            "parent": null
+          },
+          {
+            "id": "fire-dragons-of-wei-arc",
+            "label": "Fire Dragons of Wei Arc",
+            "order": 14,
+            "parent": null
+          },
+          {
+            "id": "state-of-ai-arc",
+            "label": "State of Ai Arc",
+            "order": 15,
+            "parent": null
+          },
+          {
+            "id": "koku-you-campaign-arc",
+            "label": "Koku You Campaign Arc",
+            "order": 16,
+            "parent": null
+          },
+          {
+            "id": "bureaucrats-job-arc",
+            "label": "Bureaucrats Job Arc",
+            "order": 17,
+            "parent": null
+          },
+          {
+            "id": "western-zhao-invasion-arc",
+            "label": "Western Zhao Invasion Arc",
+            "order": 18,
+            "parent": null
+          },
+          {
+            "id": "zhao-crisis-arc",
+            "label": "Zhao Crisis Arc",
+            "order": 19,
+            "parent": null
+          },
+          {
+            "id": "war-of-the-three-states-arc",
+            "label": "War of the Three States Arc",
+            "order": 20,
+            "parent": null
+          },
+          {
+            "id": "shiyuu-conflict-arc",
+            "label": "Shiyuu Conflict Arc",
+            "order": 21,
+            "parent": null
+          },
+          {
+            "id": "battle-of-eikyuu-arc",
+            "label": "Battle of Eikyuu Arc",
+            "order": 22,
+            "parent": null
+          },
+          {
+            "id": "zhaos-retaliation-arc",
+            "label": "Zhao's Retaliation Arc",
+            "order": 23,
+            "parent": null
+          },
+          {
+            "id": "nature-of-humanity-arc",
+            "label": "Nature of Humanity Arc",
+            "order": 24,
+            "parent": null
+          },
+          {
+            "id": "hango-campaign-arc",
+            "label": "Hango Campaign Arc",
+            "order": 25,
+            "parent": null
+          },
+          {
+            "id": "three-pillars-arc",
+            "label": "Three Pillars Arc",
+            "order": 26,
+            "parent": null
+          },
+          {
+            "id": "conquest-of-han-arc",
+            "label": "Conquest of Han Arc",
+            "order": 27,
+            "parent": null
+          },
+          {
+            "id": "the-great-qin-zhao-war",
+            "label": "The Great Qin-Zhao War",
+            "order": 28,
+            "parent": null
+          }
+        ]
+      }
+    ],
+    "data_dir": "kingdom-manga",
+    "category": "Anime & tokusatsu",
+    "description": "Yasuhisa Hara's manga about the war orphan Xin and King Ying Zheng of Qin in China's Warring States period, from 245 BC, with its six-season anime and five live-action films.",
+    "last_verified": "2026-12-05"
   }
 ]

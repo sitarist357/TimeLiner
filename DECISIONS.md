@@ -6,9 +6,7 @@ Work continues stage to stage without stopping (user instruction, 2026-11-26). O
 
 Defaults are in use until you answer. Answered items are under Resolved.
 
-| # | Question | Default being used |
-|---|---|---|
-| | Nothing open right now. | |
+None open.
 
 ## Resolved
 
@@ -119,3 +117,5 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-103 | data | D-98/D-99 follow-up | 23 more franchises added on request ("add these all"): Castlevania, Five Nights at Freddy's, Minecraft, Tekken, Warhammer 40,000, Dungeons & Dragons, The Crow, Jack Reacher, His Dark Materials, Paddington, Bridgerton, Tron, Riddick, Hotel Transylvania, Spawn, Doraemon, Gamera, Space Battleship Yamato, Lupin III, Don, The Family Man, Poirot, Goosebumps; plus 4 Star Wars canon comic series. |
 | R-104 | data | D-100 judgement calls | Defaults accepted (2026-12-03; the user said they can't judge most of them). The full list stays in DATA_NOTES under "Judgement calls in the 2026-12-03 universes" for later review. |
 | R-105 | data | D-101 rebuild | Allowed once: the 16 universes written by the faulty dry run were rebuilt with `--force` after fetching Wikidata (ids, runtimes); His Dark Materials is now enabled. The first-release pass was re-run afterwards (no changes). |
+| R-106 | data | D-102 Kingdom naming | Yes (2026-12-05): Netflix's universe is shown as "Kingdom (Netflix)"; the manga universe stays "Kingdom (Yasuhisa Hara)". |
+| R-107 | data | D-103 Kingdom arcs and games | Yes (2026-12-05): the 28 Kingdom Wiki arcs are on the manga and the anime, and the three video games are in their own continuity (`scripts/migrations/2026-11-29-arcs.ts`, `2026-12-05-kingdom-games.ts`). |
