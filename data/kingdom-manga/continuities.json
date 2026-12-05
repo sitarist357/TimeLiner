@@ -1,0 +1,137 @@
+[
+  {
+    "id": "kingdom-manga-main",
+    "universe": "kingdom-manga",
+    "name": "Kingdom (manga)",
+    "short_name": "Manga",
+    "order": 1,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "Yasuhisa Hara's manga in Weekly Young Jump since 2006. Gregorian years, BC. Wikipedia: \"a fictional adaptation of the Chinese history period known as the Warring States period, which ended in 221 BC\". Kingdom Wiki, Story Timeline: chapter 1 falls in 245 B.C.; \"The current year is 229 B.C.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_(manga)&oldid=1388745216",
+      "https://kingdom.fandom.com/wiki/Story_Timeline?oldid=146982"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "kingdom-manga-anime",
+    "universe": "kingdom-manga",
+    "name": "Kingdom (anime)",
+    "short_name": "Anime",
+    "order": 2,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [
+      "arc"
+    ],
+    "alt_orders": [],
+    "description": "The NHK anime (Pierrot, then Studio Signpost), six seasons from 2012. It adapts the manga in order, though the Kingdom Wiki (Story Arcs) notes that \"the Season 1 and Season 2 have reordered the contents of the relevant arcs\". Gregorian years, BC.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Kingdom_(Japanese_TV_series)_episodes&oldid=1388810710",
+      "https://kingdom.fandom.com/wiki/Story_Arcs?oldid=147281",
+      "https://kingdom.fandom.com/wiki/Story_Timeline?oldid=146982"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "kingdom-manga-films",
+    "universe": "kingdom-manga",
+    "name": "Kingdom (live-action films)",
+    "short_name": "Films",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Shinsuke Sato's five live-action films (2019–2026), each a sequel to the one before (\"Kingdom 2: Far and Away is the sequel to Kingdom (2019)\"). Gregorian years, BC.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_(2019_film)&oldid=1386176271",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_2:_Far_and_Away&oldid=1386176099",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_3:_The_Flame_of_Destiny&oldid=1386176140",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_4:_Return_of_the_Great_General&oldid=1386176182",
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_5:_The_Clash_of_Souls&oldid=1386176213"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "kingdom-manga-games",
+    "universe": "kingdom-manga",
+    "name": "Kingdom (video games)",
+    "short_name": "Games",
+    "order": 4,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Games based on the manga: one for PlayStation Portable (2010) and two free-to-play mobile games (2016, 2018). The sources checked do not place them in the story, so they are listed in release order.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kingdom_(manga)&oldid=1388745216"
+    ],
+    "notes": ""
+  }
+]

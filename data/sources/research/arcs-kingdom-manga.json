@@ -1,0 +1,848 @@
+{
+ "universe": "kingdom-manga",
+ "schemes": [
+  {
+   "id": "arc",
+   "label": "Arc",
+   "parent_scheme": null,
+   "values": [
+    {
+     "id": "sei-kyous-rebellion-arc",
+     "label": "Sei Kyou's Rebellion Arc",
+     "order": 1,
+     "parent": null
+    },
+    {
+     "id": "keiyou-campaign-arc",
+     "label": "Keiyou Campaign Arc",
+     "order": 2,
+     "parent": null
+    },
+    {
+     "id": "escape-from-zhao-arc",
+     "label": "Escape from Zhao Arc",
+     "order": 3,
+     "parent": null
+    },
+    {
+     "id": "assassination-plot-arc",
+     "label": "Assassination Plot Arc",
+     "order": 4,
+     "parent": null
+    },
+    {
+     "id": "training-arc",
+     "label": "Training Arc",
+     "order": 5,
+     "parent": null
+    },
+    {
+     "id": "battle-of-bayou-arc",
+     "label": "Battle of Bayou Arc",
+     "order": 6,
+     "parent": null
+    },
+    {
+     "id": "alliance-arc",
+     "label": "Alliance Arc",
+     "order": 7,
+     "parent": null
+    },
+    {
+     "id": "third-faction-arc",
+     "label": "Third Faction Arc",
+     "order": 8,
+     "parent": null
+    },
+    {
+     "id": "sanyou-campaign-arc",
+     "label": "Sanyou Campaign Arc",
+     "order": 9,
+     "parent": null
+    },
+    {
+     "id": "sanyou-aftermath-arc",
+     "label": "Sanyou Aftermath Arc",
+     "order": 10,
+     "parent": null
+    },
+    {
+     "id": "coalition-invasion-arc",
+     "label": "Coalition Invasion Arc",
+     "order": 11,
+     "parent": null
+    },
+    {
+     "id": "kyou-kais-revenge-arc",
+     "label": "Kyou Kai's Revenge Arc",
+     "order": 12,
+     "parent": null
+    },
+    {
+     "id": "conspiracy-in-the-court-arc",
+     "label": "Conspiracy in the Court Arc",
+     "order": 13,
+     "parent": null
+    },
+    {
+     "id": "fire-dragons-of-wei-arc",
+     "label": "Fire Dragons of Wei Arc",
+     "order": 14,
+     "parent": null
+    },
+    {
+     "id": "state-of-ai-arc",
+     "label": "State of Ai Arc",
+     "order": 15,
+     "parent": null
+    },
+    {
+     "id": "koku-you-campaign-arc",
+     "label": "Koku You Campaign Arc",
+     "order": 16,
+     "parent": null
+    },
+    {
+     "id": "bureaucrats-job-arc",
+     "label": "Bureaucrats Job Arc",
+     "order": 17,
+     "parent": null
+    },
+    {
+     "id": "western-zhao-invasion-arc",
+     "label": "Western Zhao Invasion Arc",
+     "order": 18,
+     "parent": null
+    },
+    {
+     "id": "zhao-crisis-arc",
+     "label": "Zhao Crisis Arc",
+     "order": 19,
+     "parent": null
+    },
+    {
+     "id": "war-of-the-three-states-arc",
+     "label": "War of the Three States Arc",
+     "order": 20,
+     "parent": null
+    },
+    {
+     "id": "shiyuu-conflict-arc",
+     "label": "Shiyuu Conflict Arc",
+     "order": 21,
+     "parent": null
+    },
+    {
+     "id": "battle-of-eikyuu-arc",
+     "label": "Battle of Eikyuu Arc",
+     "order": 22,
+     "parent": null
+    },
+    {
+     "id": "zhaos-retaliation-arc",
+     "label": "Zhao's Retaliation Arc",
+     "order": 23,
+     "parent": null
+    },
+    {
+     "id": "nature-of-humanity-arc",
+     "label": "Nature of Humanity Arc",
+     "order": 24,
+     "parent": null
+    },
+    {
+     "id": "hango-campaign-arc",
+     "label": "Hango Campaign Arc",
+     "order": 25,
+     "parent": null
+    },
+    {
+     "id": "three-pillars-arc",
+     "label": "Three Pillars Arc",
+     "order": 26,
+     "parent": null
+    },
+    {
+     "id": "conquest-of-han-arc",
+     "label": "Conquest of Han Arc",
+     "order": 27,
+     "parent": null
+    },
+    {
+     "id": "the-great-qin-zhao-war",
+     "label": "The Great Qin-Zhao War",
+     "order": 28,
+     "parent": null
+    }
+   ]
+  }
+ ],
+ "continuity_schemes": {
+  "kingdom-manga-main": [
+   "arc"
+  ],
+  "kingdom-manga-anime": [
+   "arc"
+  ]
+ },
+ "segments": {
+  "kingdom-hara-manga": [
+   {
+    "label": "Sei Kyou's Rebellion Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 1,
+     "to": 47
+    },
+    "groupings": {
+     "arc": "sei-kyous-rebellion-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Cheng_Jiao's_Rebellion_Arc?oldid=147128",
+    "note": ""
+   },
+   {
+    "label": "Keiyou Campaign Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 48,
+     "to": 73
+    },
+    "groupings": {
+     "arc": "keiyou-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Keiyou_Campaign_Arc?oldid=131527",
+    "note": ""
+   },
+   {
+    "label": "Escape from Zhao Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 74,
+     "to": 81
+    },
+    "groupings": {
+     "arc": "escape-from-zhao-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Escape_from_Zhao_Arc?oldid=131526",
+    "note": ""
+   },
+   {
+    "label": "Assassination Plot Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 82,
+     "to": 100
+    },
+    "groupings": {
+     "arc": "assassination-plot-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Assassination_Plot_Arc?oldid=131524",
+    "note": ""
+   },
+   {
+    "label": "Training Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 101,
+     "to": 107
+    },
+    "groupings": {
+     "arc": "training-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Training_Arc?oldid=131513",
+    "note": ""
+   },
+   {
+    "label": "Battle of Bayou Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 108,
+     "to": 173
+    },
+    "groupings": {
+     "arc": "battle-of-bayou-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Battle_of_Bayou_Arc?oldid=131525",
+    "note": ""
+   },
+   {
+    "label": "Alliance Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 174,
+     "to": 182
+    },
+    "groupings": {
+     "arc": "alliance-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Alliance_Arc?oldid=131515",
+    "note": ""
+   },
+   {
+    "label": "Third Faction Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 183,
+     "to": 188
+    },
+    "groupings": {
+     "arc": "third-faction-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Third_Faction_Arc?oldid=131523",
+    "note": ""
+   },
+   {
+    "label": "Sanyou Campaign Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 189,
+     "to": 243
+    },
+    "groupings": {
+     "arc": "sanyou-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Sanyou_Campaign_Arc?oldid=131528",
+    "note": ""
+   },
+   {
+    "label": "Sanyou Aftermath Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 244,
+     "to": 256
+    },
+    "groupings": {
+     "arc": "sanyou-aftermath-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Sanyou_Aftermath_Arc?oldid=131521",
+    "note": ""
+   },
+   {
+    "label": "Coalition Invasion Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 257,
+     "to": 356
+    },
+    "groupings": {
+     "arc": "coalition-invasion-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Coalition_Invasion_Arc?oldid=131529",
+    "note": "The arc page lists chapters 257–375; the range here ends where the next arc starts (chapter 357)."
+   },
+   {
+    "label": "Kyou Kai's Revenge Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 357,
+     "to": 365
+    },
+    "groupings": {
+     "arc": "kyou-kais-revenge-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Kyou_Kai's_Revenge_Arc?oldid=131530",
+    "note": ""
+   },
+   {
+    "label": "Conspiracy in the Court Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 366,
+     "to": 378
+    },
+    "groupings": {
+     "arc": "conspiracy-in-the-court-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Conspiracy_in_the_Court_Arc?oldid=131531",
+    "note": ""
+   },
+   {
+    "label": "Fire Dragons of Wei Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 379,
+     "to": 401
+    },
+    "groupings": {
+     "arc": "fire-dragons-of-wei-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Fire_Dragons_of_Wei_Arc?oldid=131533",
+    "note": ""
+   },
+   {
+    "label": "State of Ai Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 402,
+     "to": 437
+    },
+    "groupings": {
+     "arc": "state-of-ai-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/State_of_Ai_Arc?oldid=131534",
+    "note": ""
+   },
+   {
+    "label": "Koku You Campaign Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 438,
+     "to": 484
+    },
+    "groupings": {
+     "arc": "koku-you-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Koku_You_Campaign_Arc?oldid=131537",
+    "note": ""
+   },
+   {
+    "label": "Bureaucrats Job Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 485,
+     "to": 495
+    },
+    "groupings": {
+     "arc": "bureaucrats-job-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Bureaucrats_Job_Arc?oldid=138231",
+    "note": ""
+   },
+   {
+    "label": "Western Zhao Invasion Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 496,
+     "to": 642
+    },
+    "groupings": {
+     "arc": "western-zhao-invasion-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Western_Zhao_Invasion_Arc?oldid=142873",
+    "note": ""
+   },
+   {
+    "label": "Zhao Crisis Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 643,
+     "to": 648
+    },
+    "groupings": {
+     "arc": "zhao-crisis-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Zhao_Crisis_Arc?oldid=131541",
+    "note": ""
+   },
+   {
+    "label": "War of the Three States Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 649,
+     "to": 661
+    },
+    "groupings": {
+     "arc": "war-of-the-three-states-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/War_of_the_Three_States_Arc?oldid=131542",
+    "note": ""
+   },
+   {
+    "label": "Shiyuu Conflict Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 662,
+     "to": 670
+    },
+    "groupings": {
+     "arc": "shiyuu-conflict-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Shiyuu_Conflict_Arc?oldid=131543",
+    "note": ""
+   },
+   {
+    "label": "Battle of Eikyuu Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 671,
+     "to": 701
+    },
+    "groupings": {
+     "arc": "battle-of-eikyuu-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Battle_of_Eikyuu_Arc?oldid=134775",
+    "note": ""
+   },
+   {
+    "label": "Zhao's Retaliation Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 702,
+     "to": 755
+    },
+    "groupings": {
+     "arc": "zhaos-retaliation-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Zhao's_Retaliation_Arc?oldid=131545",
+    "note": ""
+   },
+   {
+    "label": "Nature of Humanity Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 756,
+     "to": 768
+    },
+    "groupings": {
+     "arc": "nature-of-humanity-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Nature_of_Humanity_Arc?oldid=135827",
+    "note": ""
+   },
+   {
+    "label": "Hango Campaign Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 769,
+     "to": 799
+    },
+    "groupings": {
+     "arc": "hango-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Hango_Campaign_Arc?oldid=131547",
+    "note": ""
+   },
+   {
+    "label": "Three Pillars Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 800,
+     "to": 812
+    },
+    "groupings": {
+     "arc": "three-pillars-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Three_Pillars_Arc?oldid=131548",
+    "note": ""
+   },
+   {
+    "label": "Conquest of Han Arc",
+    "range": {
+     "kind": "chapter",
+     "from": 813,
+     "to": 844
+    },
+    "groupings": {
+     "arc": "conquest-of-han-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Conquest_of_Han_Arc?oldid=134645",
+    "note": ""
+   },
+   {
+    "label": "The Great Qin-Zhao War",
+    "range": {
+     "kind": "chapter",
+     "from": 845,
+     "to": null
+    },
+    "groupings": {
+     "arc": "the-great-qin-zhao-war"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Story_Arcs?oldid=147281",
+    "note": "Ongoing (Kingdom Wiki, Story Arcs: \"Arc is ongoing\")."
+   }
+  ],
+  "kingdom-hara-anime-s1": [
+   {
+    "label": "Sei Kyou's Rebellion Arc",
+    "range": {
+     "kind": "episode",
+     "from": 1,
+     "to": 15
+    },
+    "groupings": {
+     "arc": "sei-kyous-rebellion-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Cheng_Jiao's_Rebellion_Arc?oldid=147128",
+    "note": ""
+   },
+   {
+    "label": "Keiyou Campaign Arc",
+    "range": {
+     "kind": "episode",
+     "from": 16,
+     "to": 22
+    },
+    "groupings": {
+     "arc": "keiyou-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Keiyou_Campaign_Arc?oldid=131527",
+    "note": ""
+   },
+   {
+    "label": "Training Arc",
+    "range": {
+     "kind": "episode",
+     "from": 23,
+     "to": 24
+    },
+    "groupings": {
+     "arc": "training-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Training_Arc?oldid=131513",
+    "note": ""
+   },
+   {
+    "label": "Battle of Bayou Arc",
+    "range": {
+     "kind": "episode",
+     "from": 25,
+     "to": 38
+    },
+    "groupings": {
+     "arc": "battle-of-bayou-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Battle_of_Bayou_Arc?oldid=131525",
+    "note": ""
+   }
+  ],
+  "kingdom-hara-anime-s2": [
+   {
+    "label": "Alliance Arc",
+    "range": {
+     "kind": "episode",
+     "from": 39,
+     "to": 43
+    },
+    "groupings": {
+     "arc": "alliance-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Alliance_Arc?oldid=131515",
+    "note": ""
+   },
+   {
+    "label": "Escape from Zhao Arc",
+    "range": {
+     "kind": "episode",
+     "from": 44,
+     "to": 47
+    },
+    "groupings": {
+     "arc": "escape-from-zhao-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Escape_from_Zhao_Arc?oldid=131526",
+    "note": ""
+   },
+   {
+    "label": "Third Faction Arc",
+    "range": {
+     "kind": "episode",
+     "from": 48,
+     "to": 48
+    },
+    "groupings": {
+     "arc": "third-faction-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Third_Faction_Arc?oldid=131523",
+    "note": "The arc page also lists episodes 43, 44, which are counted in the arc listed first in story order."
+   },
+   {
+    "label": "Sanyou Campaign Arc",
+    "range": {
+     "kind": "episode",
+     "from": 49,
+     "to": 72
+    },
+    "groupings": {
+     "arc": "sanyou-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Sanyou_Campaign_Arc?oldid=131528",
+    "note": ""
+   },
+   {
+    "label": "Sanyou Aftermath Arc",
+    "range": {
+     "kind": "episode",
+     "from": 73,
+     "to": 77
+    },
+    "groupings": {
+     "arc": "sanyou-aftermath-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Sanyou_Aftermath_Arc?oldid=131521",
+    "note": "The arc page also lists episode 72, which is counted in the arc listed first in story order."
+   }
+  ],
+  "kingdom-hara-anime-s3": [
+   {
+    "label": "Coalition Invasion Arc",
+    "range": {
+     "kind": "episode",
+     "from": 78,
+     "to": 102
+    },
+    "groupings": {
+     "arc": "coalition-invasion-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Coalition_Invasion_Arc?oldid=131529",
+    "note": ""
+   },
+   {
+    "label": "Kyou Kai's Revenge Arc",
+    "range": {
+     "kind": "episode",
+     "from": 103,
+     "to": 103
+    },
+    "groupings": {
+     "arc": "kyou-kais-revenge-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Kyou_Kai's_Revenge_Arc?oldid=131530",
+    "note": "The arc page also lists episode 102, which is counted in the arc listed first in story order."
+   }
+  ],
+  "kingdom-hara-anime-s4": [
+   {
+    "label": "Conspiracy in the Court Arc",
+    "range": {
+     "kind": "episode",
+     "from": 104,
+     "to": 108
+    },
+    "groupings": {
+     "arc": "conspiracy-in-the-court-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Conspiracy_in_the_Court_Arc?oldid=131531",
+    "note": ""
+   },
+   {
+    "label": "Fire Dragons of Wei Arc",
+    "range": {
+     "kind": "episode",
+     "from": 109,
+     "to": 116
+    },
+    "groupings": {
+     "arc": "fire-dragons-of-wei-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Fire_Dragons_of_Wei_Arc?oldid=131533",
+    "note": ""
+   },
+   {
+    "label": "State of Ai Arc",
+    "range": {
+     "kind": "episode",
+     "from": 117,
+     "to": 128
+    },
+    "groupings": {
+     "arc": "state-of-ai-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/State_of_Ai_Arc?oldid=131534",
+    "note": "The arc page also lists episode 116, which is counted in the arc listed first in story order."
+   },
+   {
+    "label": "Koku You Campaign Arc",
+    "range": {
+     "kind": "episode",
+     "from": 129,
+     "to": 129
+    },
+    "groupings": {
+     "arc": "koku-you-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Koku_You_Campaign_Arc?oldid=131537",
+    "note": ""
+   }
+  ],
+  "kingdom-hara-anime-s5": [
+   {
+    "label": "Koku You Campaign Arc",
+    "range": {
+     "kind": "episode",
+     "from": 130,
+     "to": 142
+    },
+    "groupings": {
+     "arc": "koku-you-campaign-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Koku_You_Campaign_Arc?oldid=131537",
+    "note": ""
+   }
+  ],
+  "kingdom-hara-anime-s6": [
+   {
+    "label": "Bureaucrats Job Arc",
+    "range": {
+     "kind": "episode",
+     "from": 143,
+     "to": 144
+    },
+    "groupings": {
+     "arc": "bureaucrats-job-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Bureaucrats_Job_Arc?oldid=138231",
+    "note": ""
+   },
+   {
+    "label": "Western Zhao Invasion Arc",
+    "range": {
+     "kind": "episode",
+     "from": 145,
+     "to": 155
+    },
+    "groupings": {
+     "arc": "western-zhao-invasion-arc"
+    },
+    "filler": false,
+    "source_url": "https://kingdom.fandom.com/wiki/Template:Story_Arcs/Western_Zhao_Invasion_Arc?oldid=142873",
+    "note": "The arc page also lists episode 144, which is counted in the arc listed first in story order."
+   }
+  ]
+ }
+}
