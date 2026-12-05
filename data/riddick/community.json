@@ -1,5 +1,18 @@
 [
   {
+    "kind": "reddit",
+    "label": "r/riddick",
+    "url": "https://www.reddit.com/r/riddick/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 5647,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=riddick",
+    "checked": "2026-11-24"
+  },
+  {
     "kind": "wiki",
     "label": "Riddick Wiki",
     "url": "https://riddick.fandom.com/",
@@ -11,5 +24,18 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q1965349",
     "checked": "2026-12-04"
+  },
+  {
+    "kind": "wiki",
+    "label": "The Chronicles of Riddick Wiki",
+    "url": "https://thechroniclesofriddick.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 171,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Riddick&lang=en",
+    "checked": "2026-12-05"
   }
 ]

@@ -1,6 +1,19 @@
 [
   {
     "kind": "reddit",
+    "label": "r/EvilDead",
+    "url": "https://www.reddit.com/r/EvilDead/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 74035,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=EvilDead",
+    "checked": "2026-11-24"
+  },
+  {
+    "kind": "reddit",
     "label": "r/AshVsEvilDead",
     "url": "https://www.reddit.com/r/AshVsEvilDead/",
     "official": null,
@@ -11,5 +24,18 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q19952911",
     "checked": "2026-11-25"
+  },
+  {
+    "kind": "wiki",
+    "label": "Evil Dead Wiki",
+    "url": "https://evildead.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 613,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Evil%20Dead&lang=en",
+    "checked": "2026-12-05"
   }
 ]

@@ -1,10 +1,10 @@
 // Builds the "Data quality report" (issue body and job summary) from the monthly audit outputs.
-// Usage: node scripts/ci/audit-issue-body.mjs <references.json> <missing-titles.json> <run-url> > report.md
+// Usage: node scripts/ci/audit-issue-body.mjs <references.json> <missing-titles.json> <run-url> [community.json] > report.md
 // GitHub issue bodies are limited to 65,536 characters, so long lists are cut; the full JSON is in the run's
 // artifacts and on the audit-reports branch.
 import { readFileSync, existsSync } from 'node:fs';
 
-const [refFile, missingFile, runUrl] = process.argv.slice(2);
+const [refFile, missingFile, runUrl, communityFile] = process.argv.slice(2);
 const read = (f) => (f && existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {});
 const refs = read(refFile);
 const missing = read(missingFile);
@@ -56,6 +56,19 @@ if (uni.length) {
   for (const [u, m] of uni) out.push(`- **${u}** (${m.length}): ${m.slice(0, 15).map((x) => `${x.label} (${x.date.slice(0, 4)})`).join('; ')}${m.length > 15 ? '; …' : ''}`);
   out.push('\n</details>');
 } else out.push('\nNo candidates.');
+
+// ---------------------------------------------------------------- community links
+const community = read(communityFile);
+out.push('\n## Community links (`scripts/check-community.ts`)');
+if (community.checked === undefined) out.push('\nThe community check did not produce a report; see `community.log` in the artifacts.');
+else {
+  out.push(`${community.checked} links checked; ${community.problems.length} went bad; ${community.unreachable} could not be checked this time. Fix: refresh with \`scripts/fetch/community*.ts\` and \`scripts/build/apply-community.ts\`, or reject a link in \`data/community-reject.json\` with a reason.`);
+  if (community.problems.length) {
+    out.push('\n<details><summary>Links that went bad</summary>\n');
+    for (const p of community.problems) out.push(`- **${p.universe}** (${p.kind}) [${p.label}](${p.url}): ${p.problem}`);
+    out.push('\n</details>');
+  }
+}
 
 let body = out.join('\n');
 if (body.length > LIMIT) body = body.slice(0, LIMIT).replace(/\n[^\n]*$/, '') + '\n\n…cut to fit GitHub\'s issue size limit; the full report is in the run\'s artifacts.\n</details>';

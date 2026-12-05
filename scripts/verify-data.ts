@@ -79,6 +79,8 @@ export async function loadDataset(issues: Issue[]): Promise<Dataset | null> {
       (ds.maps ??= []).push(...(m ?? []));
     }
   }
+  // reviewed false community links (scripts/build/apply-community.ts): each needs a reason
+  if (existsSync('data/community-reject.json')) await readJson('data/community-reject.json', z.array(z.object({ url: z.string().url(), universe: z.string().optional(), reason: z.string().min(10) }).strict()), issues);
   return ds;
 }
 

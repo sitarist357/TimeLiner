@@ -20,6 +20,8 @@ import { CommunityFile, type CommunityLink } from '../../src/domain/schema.ts';
 import type { Entry } from '../fetch/community.ts';
 import type { Checked } from '../fetch/community-research.ts';
 import type { Extra, ExtraEntry } from '../fetch/community-extra.ts';
+import { CONTEXT, MOVED, NOISE, nameFits, related, wikiNameFits } from '../fetch/community-lib.ts';
+import type { Discovered, FoundSub, FoundWiki } from '../fetch/community-discover.ts';
 
 const MIN_ARTICLES = 100;
 const MIN_MEMBERS = 100, MIN_QUESTIONS = 10, MAX = { discord: 3, reddit: 4, wiki: 3, se: 2, steam: 2 };
@@ -34,17 +36,36 @@ const extra: Extra = existsSync(extraFile) ? read(extraFile) : { checked_at: '',
 const decode = (s: string) => s.replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"');
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
 const universes = read('data/universes.json') as { id: string; name: string; short_name: string; data_dir: string }[];
-const GENERIC = new Set(['wiki', 'wikis', 'fandom', 'official', 'discord', 'server', 'community', 'universe', 'the', 'chat', 'fans', 'central', 'series', 'franchise', 'hub', 'world']);
-const PLATFORM = new Set(['wiki', 'wikis', 'fandom', 'official', 'discord', 'server', 'community', 'chat', 'fans', 'central', 'hub']);
 const only = process.argv.slice(2);
 const wd = (q: string) => `https://www.wikidata.org/wiki/${q}`;
+const discoveredFile = 'data/sources/community/discovered.json';
+const discovered: Record<string, Discovered> = existsSync(discoveredFile) ? read(discoveredFile).universes : {};
+// Reviewed false matches (any kind of link), each with a reason: data/community-reject.json. An entry with `universe`
+// applies to that universe only (r/Kingdom is wrong for Netflix's Kingdom but right for the manga).
+const rejectList = (existsSync('data/community-reject.json') ? read('data/community-reject.json') : []) as { url: string; universe?: string }[];
+
+// Discovery by name (community-discover.ts) finds look-alikes (r/cars, the car enthusiasts; r/yellowstone, the park), so
+// it is strict (rules in community-lib.ts): the name must be a form of the universe's name, alone or with an ending like
+// TV / Series / Books ("DuneTV"); joke, trade and adult ones are out, and those that only point to another subreddit;
+// it needs MIN_DISCOVERED_MEMBERS subscribers; and its title or description must speak of a film, series, book, game etc.
+const MIN_DISCOVERED_MEMBERS = 1000, MAX_DISCOVERED = { reddit: 2, wiki: 1 };
+function discoveredSubOk(s: FoundSub) {
+  return ['public', 'restricted'].includes(s.type ?? '') && !s.nsfw && !s.quarantine && (s.subscribers ?? 0) >= MIN_DISCOVERED_MEMBERS
+    && !NOISE.test(s.name) && nameFits(s.name, s.prefix) && CONTEXT.test(`${s.title} ${s.description}`) && !MOVED.test(`${s.title} ${s.description}`);
+}
+function discoveredWikiOk(w: FoundWiki, prefixes: string[]) {
+  return w.ok && w.lang === 'en' && (w.articles ?? 0) >= MIN_ARTICLES && wikiNameFits(w.name, w.hub, prefixes);
+}
 
 let written = 0, removed = 0;
 for (const u of universes) {
   if (only.length && !only.includes(u.id)) continue;
   const e: Entry = cache[u.id] ?? { fetched_at: '', groups: [], subreddits: [], wikis: [], invites: [] };
   const r: Checked = research[u.id] ?? { subreddits: [], invites: [], forums: [] };
-  if (!cache[u.id] && !research[u.id]) continue;
+  if (!cache[u.id] && !research[u.id] && !discovered[u.id]) continue;
+  const rejected = new Set(rejectList.filter((x) => !x.universe || x.universe === u.id).map((x) => x.url.toLowerCase()));
+  const d: Discovered = discovered[u.id] ?? { fetched_at: '', prefixes: [], subreddits: [], wikis: [], invites: [] };
+  const discSource = (q: string) => `https://services.fandom.com/unified-search/community-search?query=${encodeURIComponent(q)}&lang=en`;
   const titles = read(`data/${u.data_dir}/titles.json`) as { title: string; units: unknown[]; external_ids: { wikidata: string | null } }[];
   const weight = new Map<string, number>();
   for (const t of titles) if (t.external_ids.wikidata) weight.set(t.external_ids.wikidata, (weight.get(t.external_ids.wikidata) ?? 0) + t.units.length);
@@ -57,26 +78,12 @@ for (const u of universes) {
   };
   const reach = (q: string) => group.get(q)?.shared_by ?? weight.get(q) ?? 0;
   // Relevance by name: a significant word (4+ letters, not a generic one) or the acronym of a name ("MCU", "FGO").
-  const keys = (name: string) => {
-    const words = name.toLowerCase().normalize('NFKD').split(/[^a-z0-9]+/).filter(Boolean);
-    const sig = words.filter((w) => w.length >= 4 && !GENERIC.has(w));
-    const small = ['of', 'the', 'and', 'a'];
-    // without generic words, and without platform words only: "Marvel Cinematic Universe Wiki" gives "mc" and "mcu"
-    const acros = [words.filter((w) => !GENERIC.has(w) && !small.includes(w)), words.filter((w) => !PLATFORM.has(w) && !small.includes(w))]
-      .map((ws) => ws.map((w) => w[0]).join('')).filter((x) => x.length >= 2);
-    return { sig, acros };
-  };
-  const compact = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
-  // a significant word anywhere in the label ("starwarsfans"); an acronym only as a whole word ("MCU Hub", not "transfoRMation")
-  const related = (label: string, ...names: string[]) => {
-    const words = label.toLowerCase().normalize('NFKD').split(/[^a-z0-9]+/);
-    return names.map(keys).some(({ sig, acros }) => sig.some((k) => compact(label).includes(k)) || acros.some((x) => words.includes(x)));
-  };
   const uniKeys = [u.name, u.short_name];
   const out: CommunityLink[] = [];
 
   // Discord
-  const wikiOf = (page: string) => e.wikis.find((w) => w.ok && page.startsWith(w.url.replace(/\/$/, '')));
+  const discWikis = d.wikis.filter((w) => discoveredWikiOk(w, d.prefixes));
+  const wikiOf = (page: string) => [...e.wikis, ...discWikis.map((w) => ({ ...w, item: '' }))].find((w) => w.ok && page.startsWith(w.url.replace(/\/$/, '')));
   const seenGuild = new Set<string>();
   type Cand = { code: string; name: string; members: number | null; official: boolean | null; run_by: string; about: string; source: string; checked: string };
   const cands: Cand[] = [];
@@ -85,12 +92,12 @@ for (const u of universes) {
     cands.push({ code: i.code, name: i.name!, members: i.members, official: official ? true : null,
       run_by: i.verified ? 'Official server (verified by Discord)' : i.claimed_official ? `Official server (linked from ${host(i.evidence)})` : '', about: '', source: i.evidence, checked: i.checked });
   }
-  for (const i of e.invites.filter((x) => x.ok)) {
+  for (const i of [...e.invites, ...d.invites.filter((v) => discWikis.some((w) => v.found_on.startsWith(w.url.replace(/\/$/, ''))))].filter((x) => x.ok)) {
     const wiki = i.via === 'wiki' ? wikiOf(i.found_on) : undefined;
     // A wiki's Discord page can also list clans, role-play and partner servers; keep only a server named for the
     // universe or the wiki. Same for Wikidata invites (e.g. a streaming service's general server on an anime item).
     if (!related(i.name!, ...uniKeys, ...(wiki ? [wiki.name!] : []))) continue;
-    const about = wiki && !related(wiki.name!, ...uniKeys) ? aboutOf(wiki.item) : '';
+    const about = wiki && wiki.item && !related(wiki.name!, ...uniKeys) ? aboutOf(wiki.item) : '';
     cands.push({ code: i.code, name: i.name!, members: i.members, official: i.verified ? true : null,
       run_by: i.verified ? 'Official server (verified by Discord)' : wiki ? `Linked from ${wiki.name}` : '', about, source: i.found_on, checked: i.checked });
   }
@@ -124,8 +131,17 @@ for (const u of universes) {
     seenSub.add(k);
     pushSub(s.name, s.about && s.about.toLowerCase() !== u.name.toLowerCase() ? s.about : '', s.evidence, RESEARCH_DATE);
   }
+  // then those found by name in the archive (largest first)
+  let found = 0;
+  for (const s of d.subreddits.filter(discoveredSubOk).sort((a, b) => (b.subscribers ?? 0) - (a.subscribers ?? 0))) {
+    const k = s.name.toLowerCase();
+    if (seenSub.has(k) || redditFull() || found >= MAX_DISCOVERED.reddit || rejected.has(`https://www.reddit.com/r/${s.name}/`.toLowerCase())) continue;
+    seenSub.add(k); found++;
+    out.push({ kind: 'reddit', label: `r/${s.name}`, url: `https://www.reddit.com/r/${s.name}/`, official: null, run_by: '', about: '',
+      members: s.subscribers, articles: null, questions: null, source: `https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=${s.name}`, checked: s.seen ?? d.fetched_at });
+  }
   const subsOf = (name: string) => extra.subreddits[name.toLowerCase()]?.subscribers ?? -1;
-  const subs = e.subreddits.filter((s) => !s.characteristic && (!s.language || s.language === ENGLISH))
+  const subs = e.subreddits.filter((s) => !s.characteristic && !NOISE.test(s.name) && (!s.language || s.language === ENGLISH))
     .sort((a, b) => subsOf(b.name) - subsOf(a.name) || Number(b.level === 'franchise') - Number(a.level === 'franchise') || reach(b.item) - reach(a.item));
   const subItems = new Set<string>(); // one subreddit per Wikidata item (an item can list an old and a new one)
   for (const s of subs) {
@@ -143,12 +159,21 @@ for (const u of universes) {
     ...x.wikis.filter((w) => w.name && related(w.name, ...uniKeys, titleName.get(w.item) ?? group.get(w.item)?.label ?? ''))
       .map((w) => ({ ...w, farm: w.via === 'wiki.gg' ? 'wiki.gg' : 'Miraheze', checked: extra.checked_at })),
   ];
+  // found by Fandom's search: after the Wikidata-linked ones, at most MAX_DISCOVERED.wiki, largest first
+  const discAll = discWikis.filter((w) => !allWikis.some((y) => y.url === w.url) && !rejected.has(w.url.toLowerCase()))
+    .sort((a, b) => (b.articles ?? 0) - (a.articles ?? 0)).slice(0, MAX_DISCOVERED.wiki);
   const wikis = allWikis.filter((w) => w.ok && w.lang === 'en' && (w.articles ?? 0) >= MIN_ARTICLES)
     .sort((a, b) => Number(b.level === 'franchise') - Number(a.level === 'franchise') || (b.articles ?? 0) - (a.articles ?? 0));
   const wikiNames = new Set<string>(); // two wikis can share a name (an old and a new one, or a Fandom wiki and its wiki.gg move); keep the larger
   for (const w of wikis.filter((y) => !wikiNames.has(y.name!.toLowerCase()) && wikiNames.add(y.name!.toLowerCase())).slice(0, MAX.wiki)) {
     out.push({ kind: 'wiki', label: w.name!, url: w.url, official: w.farm === 'Fandom' ? false : null, run_by: `Fans (${w.farm})`,
       about: related(w.name!, ...uniKeys) ? '' : aboutOf(w.item), members: null, articles: w.articles, questions: null, source: wd(w.item), checked: w.checked });
+  }
+  for (const w of discAll) {
+    if (out.filter((y) => y.kind === 'wiki').length >= MAX.wiki || wikiNames.has(w.name.toLowerCase())) continue;
+    wikiNames.add(w.name.toLowerCase());
+    out.push({ kind: 'wiki', label: w.name, url: w.url, official: false, run_by: 'Fans (Fandom)', about: '', members: null, articles: w.articles, questions: null,
+      source: discSource(w.search), checked: d.fetched_at });
   }
 
   // Forums: the research's forums, Stack Exchange tags (Q&A), Steam community hubs (games)
@@ -165,6 +190,8 @@ for (const u of universes) {
       about: '', members: null, articles: null, questions: null, source: wd(s.item), checked: extra.checked_at });
   }
 
+  const kept = out.filter((l) => !rejected.has(l.url.toLowerCase()));
+  out.length = 0; out.push(...kept);
   const file = `data/${u.data_dir}/community.json`;
   if (!out.length) { if (existsSync(file)) { rmSync(file); removed++; } continue; }
   writeFileSync(file, JSON.stringify(CommunityFile.parse(out), null, 2) + '\n', 'utf8');

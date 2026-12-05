@@ -1,4 +1,4 @@
-// Usage: tsx scripts/fetch/community-extra.ts [--only=reddit|wikidata]
+// Usage: tsx scripts/fetch/community-extra.ts [--only=reddit|wikidata] [universe…]
 // Second pass over the fan-community sources, after scripts/fetch/community.ts and community-research.ts:
 //  - Subreddit check. Reddit refuses unauthenticated requests, so every subreddit we list (from Wikidata or the web
 //    research) is looked up in Arctic Shift (arctic-shift.photon-reddit.com), a public archive of Reddit that keeps
@@ -21,6 +21,7 @@ const today = new Date().toISOString().slice(0, 10);
 const dir = 'data/sources/community';
 const out = `${dir}/extra.json`;
 const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
+const onlyUniverses = process.argv.slice(2).filter((a) => !a.startsWith('--')); // limit the Wikidata pass to these universes
 
 export interface SubCheck { name: string; found: boolean | null; display_name: string | null; subscribers: number | null; type: string | null; nsfw: boolean; quarantine: boolean; seen: string | null; checked: string }
 export interface ExtraWiki { host: string; item: string; level: 'franchise' | 'title'; ok: boolean; name: string | null; lang: string | null; articles: number | null; url: string; via: 'wiki.gg' | 'miraheze' }
@@ -117,7 +118,7 @@ async function seSiteName(site: string) {
 
 if (only !== 'reddit') {
   for (const u of universes) {
-    if (!u.enabled || !existsSync(`data/${u.data_dir}/titles.json`)) continue;
+    if (!u.enabled || !existsSync(`data/${u.data_dir}/titles.json`) || (onlyUniverses.length && !onlyUniverses.includes(u.id))) continue;
     const groups = cache[u.id]?.groups ?? [];
     const tq = [...new Set((read(`data/${u.data_dir}/titles.json`) as any[]).map((t) => t.external_ids?.wikidata).filter(Boolean))] as string[];
     const level = (q: string): 'franchise' | 'title' => (groups.some((g) => g.qid === q) ? 'franchise' : 'title');

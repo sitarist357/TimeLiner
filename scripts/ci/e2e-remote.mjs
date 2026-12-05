@@ -29,6 +29,16 @@ const run = (cmd, argv, opts = {}) => {
 };
 const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
 
+// Act as the repository's owner without switching gh's active account (other sessions on this PC rely on it):
+// GH_TOKEN is read by every gh call below and by `gh auth git-credential` for the push. Uses the token gh stores
+// for the account named like the owner in the origin URL, when gh has it; otherwise gh's active account as before.
+if (!process.env.GH_TOKEN) {
+  const owner = run('git', ['remote', 'get-url', 'origin']).match(/github\.com[/:]([^/]+)\//)?.[1];
+  const token = owner ? spawnSync('gh', ['auth', 'token', '--user', owner], { encoding: 'utf8' }).stdout?.trim() : '';
+  if (token) process.env.GH_TOKEN = token;
+  console.log(`GitHub account: ${token ? owner : 'gh active account'} (gh's active account is not changed)`);
+}
+
 // 1. Snapshot the working tree with a throwaway index.
 const dir = mkdtempSync(join(tmpdir(), 'e2e-index-'));
 const env = { ...process.env, GIT_INDEX_FILE: join(dir, 'index') };

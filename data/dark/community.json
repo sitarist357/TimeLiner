@@ -1,5 +1,18 @@
 [
   {
+    "kind": "reddit",
+    "label": "r/DarK",
+    "url": "https://www.reddit.com/r/DarK/",
+    "official": null,
+    "run_by": "",
+    "about": "",
+    "members": 226922,
+    "articles": null,
+    "questions": null,
+    "source": "https://arctic-shift.photon-reddit.com/api/subreddits/search?subreddit=DarK",
+    "checked": "2026-11-23"
+  },
+  {
     "kind": "wiki",
     "label": "Dark Wiki",
     "url": "https://dark-netflix.fandom.com/",
@@ -11,5 +24,18 @@
     "questions": null,
     "source": "https://www.wikidata.org/wiki/Q28443710",
     "checked": "2026-12-04"
+  },
+  {
+    "kind": "wiki",
+    "label": "Dark Series Wiki",
+    "url": "https://darkseries.fandom.com/",
+    "official": false,
+    "run_by": "Fans (Fandom)",
+    "about": "",
+    "members": null,
+    "articles": 770,
+    "questions": null,
+    "source": "https://services.fandom.com/unified-search/community-search?query=Dark&lang=en",
+    "checked": "2026-12-05"
   }
 ]
