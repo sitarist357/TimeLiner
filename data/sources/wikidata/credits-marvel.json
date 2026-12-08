@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T15:08:03.584Z",
+ "fetched_at": "2026-12-08T15:20:19.817Z",
  "license": "CC0",
  "credits": [
   {
@@ -12025,7 +12025,7 @@
      {
       "qid": "Q164730",
       "character_qids": [
-       "Q2532044"
+       "Q142401719"
       ],
       "character_text": null,
       "role_qids": []
@@ -14874,7 +14874,7 @@
      {
       "qid": "Q232072",
       "character_qids": [
-       "Q3553620"
+       "Q142401692"
       ],
       "character_text": null,
       "role_qids": []
@@ -14882,7 +14882,7 @@
      {
       "qid": "Q164730",
       "character_qids": [
-       "Q2532044"
+       "Q142401719"
       ],
       "character_text": null,
       "role_qids": []
@@ -15566,6 +15566,14 @@
      {
       "qid": "Q70003",
       "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     },
+     {
+      "qid": "Q161916",
+      "character_qids": [
+       "Q142401445"
+      ],
       "character_text": null,
       "role_qids": []
      }
@@ -16398,7 +16406,7 @@
      {
       "qid": "Q5137263",
       "character_qids": [
-       "Q1168463"
+       "Q142401675"
       ],
       "character_text": null,
       "role_qids": []
@@ -16412,7 +16420,7 @@
      {
       "qid": "Q953908",
       "character_qids": [
-       "Q3155104"
+       "Q142401683"
       ],
       "character_text": null,
       "role_qids": []
@@ -16442,7 +16450,7 @@
      {
       "qid": "Q232072",
       "character_qids": [
-       "Q3553620"
+       "Q142401692"
       ],
       "character_text": null,
       "role_qids": []
@@ -16506,7 +16514,7 @@
      {
       "qid": "Q161916",
       "character_qids": [
-       "Q106706981"
+       "Q142401445"
       ],
       "character_text": null,
       "role_qids": []
@@ -33601,7 +33609,7 @@
    "enwiki": "Contest of Champions II",
    "qid": "Q5165151",
    "roles": {
-    "author": [
+    "writer": [
      {
       "qid": "Q631369",
       "character_qids": [],
@@ -33996,6 +34004,80 @@
     "author": [
      {
       "qid": "Q720012",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ]
+   }
+  },
+  {
+   "enwiki": "Team Thor",
+   "qid": "Q50649511",
+   "roles": {
+    "director": [
+     {
+      "qid": "Q2388576",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "writer": [
+     {
+      "qid": "Q2388576",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "producer": [
+     {
+      "qid": "Q515161",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ]
+   }
+  },
+  {
+   "enwiki": "No Good Deed (2017 film)",
+   "qid": "Q30544658",
+   "roles": {
+    "cast": [
+     {
+      "qid": "Q192682",
+      "character_qids": [
+       "Q113485245"
+      ],
+      "character_text": null,
+      "role_qids": []
+     },
+     {
+      "qid": "Q181900",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "director": [
+     {
+      "qid": "Q5236475",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     }
+    ],
+    "writer": [
+     {
+      "qid": "Q7320469",
+      "character_qids": [],
+      "character_text": null,
+      "role_qids": []
+     },
+     {
+      "qid": "Q7154302",
       "character_qids": [],
       "character_text": null,
       "role_qids": []
@@ -35597,7 +35679,7 @@
   "Q99485567": "Joakim Skarli",
   "Q104416100": "Simona Brown-Zivkovska",
   "Q164730": "Olga Kurylenko",
-  "Q2532044": "Taskmaster",
+  "Q142401719": "Taskmaster",
   "Q65031068": "Olivier Richters",
   "Q3552470": "Ursa Major",
   "Q111487225": "Yuuki Luna",
@@ -35938,7 +36020,7 @@
   "Q106520157": "Dalan Musson",
   "Q113514867": "Peter Glanz",
   "Q232072": "Julia Louis-Dreyfus",
-  "Q3553620": "Valentina Allegra de Fontaine",
+  "Q142401692": "Valentina Allegra de Fontaine",
   "Q15542608": "Wyatt Russell",
   "Q66817198": "John Walker",
   "Q4009216": "Yelena Belova",
@@ -35997,6 +36079,8 @@
   "Q231726": "Hailee Steinfeld",
   "Q111385820": "Kate Bishop",
   "Q70003": "Sandra Hüller",
+  "Q161916": "Owen Wilson",
+  "Q142401445": "Mobius M. Mobius",
   "Q236578": "Lizzy Caplan",
   "Q53519878": "Claire Weiss",
   "Q437693": "Titus Welliver",
@@ -36033,12 +36117,11 @@
   "Q54349360": "Erin Kellyman",
   "Q4331816": "Adepero Oduye",
   "Q5137263": "Clé Bennett",
-  "Q1168463": "Battlestar",
+  "Q142401675": "Battlestar",
   "Q1190241": "Noah Mills",
+  "Q142401683": "Isaiah Bradley",
   "Q2556703": "Amy Aquino",
   "Q2067792": "Kari Skogland",
-  "Q161916": "Owen Wilson",
-  "Q106706981": "Mobius M. Mobius",
   "Q3119298": "Gugu Mbatha-Raw",
   "Q7562868": "Sophia Di Martino",
   "Q107723311": "Sylvie",
@@ -37521,6 +37604,7 @@
   "Q5386149": "Eric Blakeney",
   "Q649502": "J. Peter Robinson",
   "Q239576": "Lisa Rinna",
+  "Q3553620": "Valentina Allegra de Fontaine",
   "Q115785": "Sandra Hess",
   "Q54833756": "Andrea von Strucker",
   "Q2160854": "Rod Hardy",

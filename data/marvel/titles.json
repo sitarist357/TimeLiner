@@ -18006,7 +18006,7 @@
         "name": "Olga Kurylenko",
         "qid": "Q164730",
         "character": "Taskmaster",
-        "character_qid": "Q2532044",
+        "character_qid": "Q142401719",
         "cameo": false,
         "cameo_source": null
       },
@@ -22827,7 +22827,7 @@
         "name": "Julia Louis-Dreyfus",
         "qid": "Q232072",
         "character": "Valentina Allegra de Fontaine",
-        "character_qid": "Q3553620",
+        "character_qid": "Q142401692",
         "cameo": false,
         "cameo_source": null
       },
@@ -22836,7 +22836,7 @@
         "name": "Olga Kurylenko",
         "qid": "Q164730",
         "character": "Taskmaster",
-        "character_qid": "Q2532044",
+        "character_qid": "Q142401719",
         "cameo": false,
         "cameo_source": null
       },
@@ -23973,6 +23973,15 @@
         "character_qid": null,
         "cameo": true,
         "cameo_source": "https://en.wikipedia.org/w/index.php?oldid=1388227399"
+      },
+      {
+        "role": "cast",
+        "name": "Owen Wilson",
+        "qid": "Q161916",
+        "character": "Mobius M. Mobius",
+        "character_qid": "Q142401445",
+        "cameo": false,
+        "cameo_source": null
       }
     ],
     "constituents": []
@@ -26083,7 +26092,7 @@
         "name": "Clé Bennett",
         "qid": "Q5137263",
         "character": "Battlestar",
-        "character_qid": "Q1168463",
+        "character_qid": "Q142401675",
         "cameo": false,
         "cameo_source": null
       },
@@ -26101,7 +26110,7 @@
         "name": "Carl Lumbly",
         "qid": "Q953908",
         "character": "Isaiah Bradley",
-        "character_qid": "Q3155104",
+        "character_qid": "Q142401683",
         "cameo": false,
         "cameo_source": null
       },
@@ -26137,7 +26146,7 @@
         "name": "Julia Louis-Dreyfus",
         "qid": "Q232072",
         "character": "Valentina Allegra de Fontaine",
-        "character_qid": "Q3553620",
+        "character_qid": "Q142401692",
         "cameo": false,
         "cameo_source": null
       }
@@ -26325,7 +26334,7 @@
         "name": "Owen Wilson",
         "qid": "Q161916",
         "character": "Mobius M. Mobius",
-        "character_qid": "Q106706981",
+        "character_qid": "Q142401445",
         "cameo": false,
         "cameo_source": null
       },
@@ -97781,7 +97790,7 @@
     "links": [],
     "credits": [
       {
-        "role": "author",
+        "role": "writer",
         "name": "Chris Claremont",
         "qid": "Q631369",
         "character": null,
@@ -103564,6 +103573,407 @@
     ],
     "links": [],
     "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "team-thor",
+    "title": "Team Thor",
+    "sort_title": null,
+    "type": "one-shot",
+    "universe": "marvel",
+    "continuity": "mcu",
+    "studio_brand": "marvel-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [
+      "avengers"
+    ],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Team Thor",
+      "wikidata": "Q50649511",
+      "tmdb": "413279",
+      "imdb": "tt6016776"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Team_Thor&oldid=1389457582"
+    ],
+    "notes": "Mockumentary written and directed by Taika Waititi. Also known as While You Were Fighting: A Thor Mockumentary; called Team Thor: Part 1 on Disney+. First screened at San Diego Comic-Con 2016.",
+    "units": [
+      {
+        "id": "team-thor",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "sacred-timeline",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2016
+          },
+          "end": {
+            "y": 2016
+          },
+          "label": "2016",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Wikipedia (Team Thor): Thor \"moves in with a new roommate, Darryl Jacobson … during the events of Captain America: Civil War (2016)\"; Thor emails Stark and Rogers \"concerning their conflict\". Year from Civil War (2016 in this dataset).",
+          "order_index": 381,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2016-08-28",
+          "end_date": null,
+          "year": 2016,
+          "note": "Wikipedia: \"released online on August 28, 2016\"; digital home media of Captain America: Civil War 2016-09-13 (release table)."
+        },
+        "status": "released",
+        "groupings": {
+          "phase": null,
+          "saga": null
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Team_Thor&oldid=1389457582"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "captain-america-civil-war",
+        "kind": "feeds-into",
+        "note": "Released as a bonus feature on this film's home media"
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "Taika Waititi",
+        "qid": "Q2388576",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Taika Waititi",
+        "qid": "Q2388576",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "producer",
+        "name": "Kevin Feige",
+        "qid": "Q515161",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
+    "constituents": []
+  },
+  {
+    "id": "team-thor-part-2",
+    "title": "Team Thor: Part 2",
+    "sort_title": null,
+    "type": "one-shot",
+    "universe": "marvel",
+    "continuity": "mcu",
+    "studio_brand": "marvel-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [
+      "avengers"
+    ],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Team Thor",
+      "wikidata": "Q60737518",
+      "tmdb": "441829",
+      "imdb": "tt6599818"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Team_Thor&oldid=1389457582"
+    ],
+    "notes": "Mockumentary written and directed by Taika Waititi. Also known as Team Thor: Part 2, Where Are They Now?",
+    "units": [
+      {
+        "id": "team-thor-part-2",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "sacred-timeline",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2016
+          },
+          "end": {
+            "y": 2016
+          },
+          "label": "2016",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "Wikipedia (Team Thor): \"Continuing from the first mockumentary, Thor and his roommate Darryl …\"; Thor is still living in Australia, so it follows Team Thor in 2016. No year is stated.",
+          "order_index": 382,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2017-02-14",
+          "end_date": null,
+          "year": 2017,
+          "note": "Wikipedia release table: digital 2017-02-14, physical 2017-02-28, on the home media of Doctor Strange."
+        },
+        "status": "released",
+        "groupings": {
+          "phase": null,
+          "saga": null
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Team_Thor&oldid=1389457582"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "doctor-strange",
+        "kind": "feeds-into",
+        "note": "Released as a bonus feature on this film's home media"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "team-darryl",
+    "title": "Team Darryl",
+    "sort_title": null,
+    "type": "one-shot",
+    "universe": "marvel",
+    "continuity": "mcu",
+    "studio_brand": "marvel-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [
+      "avengers"
+    ],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Team Thor",
+      "wikidata": "Q104771053",
+      "tmdb": "505945",
+      "imdb": "tt8023090"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Team_Thor&oldid=1389457582"
+    ],
+    "notes": "Mockumentary written and directed by Taika Waititi; Darryl lives with the Grandmaster in Los Angeles.",
+    "units": [
+      {
+        "id": "team-darryl",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 6,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "sacred-timeline",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Thor: Ragnarok",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia (Team Thor): \"It is set after the events of Thor: Ragnarok and is a continuation from the film's post-credits scene.\" No year is stated.",
+          "order_index": 501,
+          "relative_to": {
+            "after": "thor-ragnarok",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2018-02-20",
+          "end_date": null,
+          "year": 2018,
+          "note": "Wikipedia: released on digital download for Thor: Ragnarok on February 20, 2018, and on Blu-ray on March 6."
+        },
+        "status": "released",
+        "groupings": {
+          "phase": null,
+          "saga": null
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Team_Thor&oldid=1389457582"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "thor-ragnarok",
+        "kind": "feeds-into",
+        "note": "Released as a bonus feature on this film's home media"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "no-good-deed",
+    "title": "No Good Deed",
+    "sort_title": null,
+    "type": "film",
+    "universe": "marvel",
+    "continuity": "fox-x-men",
+    "studio_brand": "20th-century-fox",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "theatrical",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [
+      "x-men"
+    ],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "No Good Deed (2017 film)",
+      "wikidata": "Q30544658",
+      "tmdb": "558144",
+      "imdb": "tt6612630"
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=No_Good_Deed_(2017_film)&oldid=1388622785"
+    ],
+    "notes": "Directed by David Leitch, written by Rhett Reese and Paul Wernick; Ryan Reynolds as Deadpool. Studio Maximum Effort, distributed by 20th Century Fox. Shown before Logan; an alternate version (with a Stan Lee cameo) was released online the next day. Wikipedia: \"serves as a tease for the feature film Deadpool 2, but is not a trailer for that film\".",
+    "units": [
+      {
+        "id": "no-good-deed",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 4,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "revised",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between Deadpool and Deadpool 2 (not stated)",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "No source places it. Wikipedia calls it a standalone \"tonal tease\" for Deadpool 2 \"based on an absurd premise that would not work in a feature film\", with fourth-wall jokes about Logan. Placed between the two Deadpool films only because it was made between them.",
+          "order_index": 105,
+          "relative_to": {
+            "after": "deadpool",
+            "before": "deadpool-2"
+          }
+        },
+        "release": {
+          "date": "2017-03-03",
+          "end_date": null,
+          "year": 2017,
+          "note": "Wikipedia: \"shown in front of Logan in North American theaters beginning March 3, 2017\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=No_Good_Deed_(2017_film)&oldid=1388622785"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "deadpool-2",
+        "kind": "feeds-into",
+        "note": "A tease for Deadpool 2 (not a trailer; none of its footage is in the film)."
+      }
+    ],
+    "credits": [
+      {
+        "role": "director",
+        "name": "David Leitch",
+        "qid": "Q5236475",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Rhett Reese",
+        "qid": "Q7320469",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "writer",
+        "name": "Paul Wernick",
+        "qid": "Q7154302",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Ryan Reynolds",
+        "qid": "Q192682",
+        "character": "Wade Wilson",
+        "character_qid": "Q113485245",
+        "cameo": false,
+        "cameo_source": null
+      },
+      {
+        "role": "cast",
+        "name": "Stan Lee",
+        "qid": "Q181900",
+        "character": null,
+        "character_qid": null,
+        "cameo": false,
+        "cameo_source": null
+      }
+    ],
     "constituents": []
   }
 ]
