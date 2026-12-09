@@ -40,14 +40,20 @@ export function effectiveLength(r: Row): number {
 
 // ---------------------------------------------------------------- 1. spine (in-universe, one continuity)
 export interface SpineSection { id: string; label: string; startY: number | null; rows: Row[]; events?: StoryEvent[] }
-export interface SpineResult { sections: SpineSection[]; unplaced: { lane: string; label: string; rows: Row[] }[] }
+export interface SpineResult {
+  sections: SpineSection[];
+  unplaced: { lane: string; label: string; rows: Row[] }[];
+  /** Alternate orders: entries the selected order does not list, shown beside their nearest neighbour. */
+  notInOrder?: Set<string>;
+}
 
-/** A unit sits on the spine if it has a calendar date, OR it is undated but its story position is known:
- *  released and on a placeable branch, in an order-only continuity or with explicit relative anchors. */
+/** A unit sits on the in-universe spine if it has a calendar date, OR it is released and on a placeable branch:
+ *  `order_index` is always the in-universe sequence, so an undated unit still has a story position (it is headed
+ *  by its own label, e.g. "Before Doctor Strange" or "No year given"). Only units with no story position at all
+ *  stay off: non-placeable branches (multiverse, outside time) and undated unreleased units. */
 export function onSpine(r: Row): boolean {
   if (r.placed) return true;
-  if (!r.branch.placeable || r.unit.status !== 'released') return false;
-  return r.continuity.calendar.kind === 'ordered-only' || r.unit.in_universe.relative_to !== null;
+  return r.branch.placeable && r.unit.status === 'released';
 }
 
 /** Heading for an entry of an ordered-only continuity whose calendar names a grouping scheme for headings (e.g. comics
@@ -61,8 +67,10 @@ export function orderedHeading(r: Row): string | null {
 
 export function spine(rows: Row[], sort: SortId, opts: { altOrder?: string[]; watched?: Set<string>; alt?: AltSpineOpts } = {}): SpineResult {
   if (sort === 'alt' && opts.altOrder) return altSpine(rows, opts.altOrder, opts.alt);
-  const placed = rows.filter(onSpine);
-  const unplacedRows = rows.filter((r) => !onSpine(r));
+  // Story placement only matters for in-universe order: release, title and length sorts list every entry.
+  const storyOrder = sort === 'in-universe' || sort === 'unwatched';
+  const placed = storyOrder ? rows.filter(onSpine) : rows;
+  const unplacedRows = storyOrder ? rows.filter((r) => !onSpine(r)) : [];
   const sections: SpineSection[] = [];
   if (sort === 'in-universe' || sort === 'unwatched') {
     for (const r of sortRows(placed, 'in-universe')) {
@@ -195,17 +203,36 @@ export function altSpine(rows: Row[], altOrder: string[], o: AltSpineOpts = {}):
   const skip = (r: Row) => Boolean(o.essentialsOnly && o.optional?.has(r.key));
   const byPos = (a: Row, b: Row) => pos.get(a.key)! - pos.get(b.key)!;
   const inList = rows.filter((r) => pos.has(r.key) && !skip(r)).sort(byPos);
+  // Released entries the order does not list still belong on the timeline: each goes right after its nearest
+  // earlier neighbour in the list (story order, or release order for release-based orders), marked as not in the
+  // order and never numbered. Unreleased ones (and all of them under "Essentials only") stay in a lane below.
+  const outside = rows.filter((r) => !pos.has(r.key));
+  const extras = o.essentialsOnly ? [] : outside.filter((r) => r.unit.status === 'released');
+  const rest = sortRows(outside.filter((r) => !extras.includes(r)), 'in-universe');
+  const cmp = o.headings === 'release' ? byRelease : byInUniverse;
+  const after = new Map<string, Row[]>(); // anchor key ('' = before the first entry) -> extras, in order
+  for (const r of [...extras].sort(cmp)) {
+    let anchor: Row | undefined;
+    for (const x of inList) if (cmp(x, r) < 0 && (!anchor || cmp(x, anchor) > 0)) anchor = x;
+    const k = anchor?.key ?? '';
+    after.set(k, [...(after.get(k) ?? []), r]);
+  }
+  const headingOf = (r: Row) => o.headings === 'release' ? (r.unit.release.year !== null ? `Released ${r.unit.release.year}` : 'Release date unknown')
+    : r.placed ? r.unit.in_universe.label.replace(/\s*\(.*\)$/, '') : !r.branch.placeable ? r.branch.label : r.unit.in_universe.label.replace(/\s*\(.*\)$/, '').trim() || 'No year given';
   const sections: SpineSection[] = [];
-  for (const r of inList) {
-    const label = o.headings === 'release' ? (r.unit.release.year !== null ? `Released ${r.unit.release.year}` : 'Release date unknown')
-      : r.placed ? r.unit.in_universe.label.replace(/\s*\(.*\)$/, '') : !r.branch.placeable ? r.branch.label : 'No confirmed placement';
+  const add = (r: Row, label: string) => {
     const last = sections.at(-1);
     if (last && last.label === label) last.rows.push(r);
     else sections.push({ id: `a${sections.length}`, label, startY: r.unit.in_universe.start?.y ?? null, rows: [r] });
+  };
+  for (const r of after.get('') ?? []) add(r, headingOf(r));
+  for (const r of inList) {
+    const label = headingOf(r);
+    add(r, label);
+    for (const x of after.get(r.key) ?? []) add(x, label); // an extra joins its neighbour's section
   }
   const optionalRows = rows.filter((r) => pos.has(r.key) && skip(r)).sort(byPos);
-  const rest = sortRows(rows.filter((r) => !pos.has(r.key)), 'in-universe');
-  return { sections, unplaced: [
+  return { sections, notInOrder: new Set(extras.map((r) => r.key)), unplaced: [
     ...(optionalRows.length ? [{ lane: 'optional', label: 'Optional (hidden by "Essentials only")', rows: optionalRows }] : []),
     ...(rest.length ? [{ lane: 'not-in-order', label: 'Not part of this order', rows: rest }] : []),
   ] };

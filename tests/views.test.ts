@@ -88,6 +88,18 @@ describe('view transforms', () => {
     const lanes = Object.fromEntries(res.unplaced.map((l) => [l.lane, l.rows.map((r) => r.key)]));
     expect(lanes['outside-time']).toEqual(['loki-s1', 'loki-s2']);
     expect(lanes['upcoming']).toContain('avengers-doomsday');
+    // undated but released units keep their story position (order_index) on the spine
+    expect(order).toContain('doctor-strange-prelude-tie-in-comic');
+    expect(order.indexOf('doctor-strange-prelude-tie-in-comic')).toBeLessThan(order.indexOf('doctor-strange'));
+    expect(Object.values(lanes).flat()).not.toContain('doctor-strange-prelude-tie-in-comic');
+  });
+  it('spine: release order lists every entry, placed or not', () => {
+    const scoped = applyFilters(rows, { ...defaultState('marvel', 'mcu'), tiers: [] }, { scopeContinuity: true, scopeUniverse: true });
+    const res = spine(scoped, 'release');
+    expect(res.unplaced).toEqual([]);
+    const flat = res.sections.flatMap((s) => s.rows.map((r) => r.key));
+    expect(flat.length).toBe(scoped.length);
+    expect(flat).toContain('loki-s1');
   });
   it('spine with alternate (Disney+) order', () => {
     const alt = ds.continuities.find((c) => c.id === 'mcu')!.alt_orders[0]!.unit_ids;
@@ -98,11 +110,17 @@ describe('view transforms', () => {
     const alt = ds.continuities.find((c) => c.id === 'mcu')!.alt_orders[0]!.unit_ids;
     const res = spine(mcu(), 'alt', { altOrder: alt });
     const flat = res.sections.flatMap((s) => s.rows.map((r) => r.key));
-    expect(flat).toEqual(alt.filter((id) => flat.includes(id)));
+    const listed = flat.filter((k) => !res.notInOrder!.has(k));
+    expect(listed).toEqual(alt.filter((id) => listed.includes(id)));
+    // released entries the order leaves out are shown beside their story-order neighbour, never numbered
+    expect(alt).not.toContain('team-thor');
+    expect(res.notInOrder!.has('team-thor')).toBe(true);
+    expect(flat).toContain('team-thor');
     expect(res.sections[0]!.label).toBe('1260 BC');
     expect(res.sections.some((s) => s.label === 'Outside time (TVA)')).toBe(true);
     expect(res.unplaced[0]?.lane).toBe('not-in-order');
-    expect(res.unplaced[0]!.rows.some((r) => r.key === 'spider-man-brand-new-day')).toBe(true);
+    expect(res.unplaced[0]!.rows.some((r) => r.key === 'avengers-doomsday')).toBe(true); // unreleased: not interleaved
+    expect(res.notInOrder!.has('spider-man-brand-new-day')).toBe(true); // released 2026, not on the list yet
   });
   it('spine never mixes continuities', () => {
     const res = spine(mcu(), 'in-universe');

@@ -73,7 +73,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
               </ul>
             ) : null}
             <ul className="mt-1 space-y-0.5">
-              {s.rows.map((r) => <SpineEntry key={r.key} row={r} position={altPosition(state.sort === 'alt' ? altOrder : undefined, r.key)} optional={optional.has(r.key)} support={support(r.key)} />)}
+              {s.rows.map((r) => <SpineEntry key={r.key} row={r} position={altPosition(state.sort === 'alt' ? altOrder : undefined, r.key)} optional={optional.has(r.key)} support={res.notInOrder?.has(r.key) ? undefined : support(r.key)} notInOrder={res.notInOrder?.has(r.key) ? (alt?.kind === 'recommended' ? 'release' : 'story') : null} />)}
             </ul>
           </li>
         ))}
@@ -81,7 +81,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
       {res.unplaced.map((lane) => (
         <section key={lane.lane} aria-labelledby={`lane-${cont?.id ?? ''}-${lane.lane}`} className="border border-dashed border-border p-4">
           <h3 id={`lane-${cont?.id ?? ''}-${lane.lane}`} className="font-heading text-base font-semibold text-muted-foreground">{lane.label}</h3>
-          <p className="mb-2 text-xs text-muted-foreground">{lane.lane === 'not-in-order' ? 'These entries do not appear in the selected order (for example titles not available on that service).' : lane.lane === 'optional' ? 'The guides behind this order treat these as optional on a first watch. They are listed in order.' : 'No fixed point on this timeline. Shown in relative order where sources give one.'}</p>
+          <p className="mb-2 text-xs text-muted-foreground">{lane.lane === 'not-in-order' ? (state.ess ? 'These entries do not appear in the selected order (for example titles not available on that service).' : 'Unreleased entries that the selected order does not list yet.') : lane.lane === 'optional' ? 'The guides behind this order treat these as optional on a first watch. They are listed in order.' : 'No fixed point on this timeline. Shown in relative order where sources give one.'}</p>
           <ul className="space-y-0.5">{lane.rows.map((r) => <SpineEntry key={r.key} row={r} position={lane.lane === 'optional' ? altPosition(altOrder, r.key) : null} optional={lane.lane === 'optional'} support={support(r.key)} />)}</ul>
         </section>
       ))}
@@ -112,7 +112,7 @@ function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
 
 const host = (url: string) => new URL(url).hostname.replace(/^www\./, '');
 
-function SpineEntry({ row, position = null, optional = false, support }: { row: Row; position?: number | null; optional?: boolean; support?: string }) {
+function SpineEntry({ row, position = null, optional = false, support, notInOrder = null }: { row: Row; position?: number | null; optional?: boolean; support?: string; notInOrder?: 'story' | 'release' | null }) {
   const [open, setOpen] = useState(false);
   const iu = row.unit.in_universe;
   const kind = optional ? 'Optional' : 'Essential';
@@ -125,6 +125,7 @@ function SpineEntry({ row, position = null, optional = false, support }: { row: 
             : <Badge variant="secondary" className="mr-1 mt-0.5 min-w-9 justify-center tabular-nums" aria-label={`Position ${position}`}>#{position}</Badge>)}
           <ul className="min-w-0 flex-1"><UnitItem row={row} meta="both" /></ul>
           {optional && <Tip content={support ? `Optional on a first watch. ${support}` : 'Optional on a first watch, per the guides behind this order'}><Badge variant="outline" className="ml-1 mt-0.5 shrink-0 text-muted-foreground">Optional</Badge></Tip>}
+          {notInOrder && <Tip content={`The selected order does not list this entry. It is shown after the nearest entry before it in ${notInOrder === 'release' ? 'release' : 'story'} order.`}><Badge variant="outline" className="ml-1 mt-0.5 shrink-0 cursor-help text-muted-foreground">Not in this order</Badge></Tip>}
           <CollapsibleTrigger className="ml-1 rounded p-1 text-muted-foreground hover:text-foreground" aria-label={`${open ? 'Hide' : 'Show'} details for ${row.name}`}>
             <ChevronDown className={`size-4 transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden />
           </CollapsibleTrigger>
