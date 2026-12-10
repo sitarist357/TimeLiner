@@ -91,7 +91,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
 
 /** A story event on the timeline: not a unit (no done checkbox); the label is hidden in spoiler-safe mode until the
  *  volume or season that shows it is done. */
-function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
+export function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
   const { update } = useApp();
   const reveal = eventRevealUnit(e, rows);
   const where = [e.chapters.length ? `ch. ${e.chapters.slice(0, 3).join(', ')}${e.chapters.length > 3 ? '…' : ''}` : '', e.episodes.length ? `ep. ${e.episodes.slice(0, 3).join(', ')}${e.episodes.length > 3 ? '…' : ''}` : ''].filter(Boolean).join(' · ');

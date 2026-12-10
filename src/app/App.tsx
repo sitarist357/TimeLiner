@@ -24,6 +24,7 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 import { AllContinuities, SpineView } from '@/views/SpineView';
 import { AppearancesView } from '@/views/AppearancesView';
 // Secondary views are split into lazy chunks (D-4); the default story view stays in the main bundle.
+const EventsView = lazy(() => import('@/views/EventsView').then((m) => ({ default: m.EventsView })));
 const ReleaseView = lazy(() => import('@/views/ReleaseView').then((m) => ({ default: m.ReleaseView })));
 const lanes = () => import('@/views/LaneViews');
 const PlatformView = lazy(() => lanes().then((m) => ({ default: m.PlatformView })));
@@ -39,7 +40,7 @@ const ConnectionsView = lazy(() => charts().then((m) => ({ default: m.Connection
 const MapsView = lazy(() => import('@/views/MapsView').then((m) => ({ default: m.MapsView })));
 
 export const VIEW_LABELS: Record<ViewId, string> = {
-  spine: 'In-universe', release: 'Release order', platform: 'Platform', studio: 'Studio', groupings: 'Phase / Saga',
+  spine: 'In-universe', release: 'Release order', events: 'Events & scenes', platform: 'Platform', studio: 'Studio', groupings: 'Phase / Saga',
   tags: 'Characters', continuities: 'Continuities', dual: 'Dual axis', connections: 'Connections', maps: 'Atlas',
 };
 const CONTINUITY_SCOPED: ViewId[] = CONTINUITY_VIEWS;
@@ -152,7 +153,9 @@ export function App() {
   const atlas = state.view === 'maps';
   const allConts = state.c === 'all' && !crossScope;
   // The Atlas (maps) view is offered only for universes that have maps (data/<universe>/maps.json).
-  const views = VIEWS.filter((v) => v !== 'maps' || hasMaps(state.u));
+  // Events & scenes is offered only when the loaded universe has story events or credit scenes (R-112).
+  const hasStory = (ds.events?.length ?? 0) > 0 || ds.titles.some((t) => t.units.some((u) => u.credit_scenes?.scenes.length));
+  const views = VIEWS.filter((v) => (v !== 'maps' || hasMaps(state.u)) && (v !== 'events' || hasStory));
   const changeView = (v: string) => {
     const view = v as ViewId;
     const sort: SortId = CONTINUITY_SCOPED.includes(view) ? (state.sort === 'release' || state.sort === 'in-universe' ? 'in-universe' : state.sort) : (state.sort === 'in-universe' || state.sort === 'alt' ? 'release' : state.sort);
@@ -199,6 +202,7 @@ export function App() {
                       <Suspense fallback={<p className="p-6 text-sm text-muted-foreground" role="status">Loading view…</p>}>
                         {v === 'spine' && (crossScope || ctx.multiUniverse ? <AppearancesView rows={filtered} /> : allConts ? <AllContinuities rows={filtered} /> : <SpineView rows={filtered} />)}
                         {v === 'release' && <ReleaseView rows={filtered} />}
+                        {v === 'events' && <EventsView rows={filtered} />}
                         {v === 'platform' && <PlatformView rows={filtered} />}
                         {v === 'studio' && <StudioView rows={filtered} />}
                         {v === 'groupings' && <GroupingsView rows={filtered} />}

@@ -73,7 +73,9 @@ for (const vp of VIEWPORTS) {
         test.setTimeout(180_000);
         const problems: string[] = [];
         // the Maps view exists only for universes with data/<universe>/maps.json
-        for (const v of existsSync(`data/${u}/maps.json`) ? [...VIEWS, 'maps'] : VIEWS) {
+        // Events & scenes exists only where there are story events or credit scenes.
+        const story = existsSync(`data/${u}/events.json`) || readFileSync(`data/${u}/titles.json`, 'utf8').includes('"credit_scenes"');
+        for (const v of [...VIEWS, ...(story ? ['events'] : []), ...(existsSync(`data/${u}/maps.json`) ? ['maps'] : [])]) {
           await page.goto(`./?u=${u}${v === 'spine' ? '' : `&view=${v}`}`);
           await page.locator('main').waitFor();
           if (v === 'maps') {

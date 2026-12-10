@@ -14,7 +14,8 @@ import { openFeedback } from './Feedback';
 import { ConfidenceBadge } from './Badges';
 import { RowMarker, markerMeaning } from './Marker';
 import { CreditScenesSection } from './CreditScenes';
-import { creditSceneSources } from '@/domain/creditScenes';
+import { creditSceneSources, SCENE_KIND_LABEL } from '@/domain/creditScenes';
+import { setUpBy } from '@/domain/storyTimeline';
 import { SpoilerText } from './SpoilerText';
 import { Credits } from './Credits';
 import { PlatformReleases } from './PlatformReleases';
@@ -139,6 +140,8 @@ export function DetailDrawer() {
   });
 
   const conns = useMemo(() => (row ? connectionsFor(row.title.id, ds) : []), [row, ds]);
+  // Credit scenes elsewhere that say they are followed up here (R-112).
+  const setUp = useMemo(() => (row ? setUpBy(row.title.id, rows) : []), [row, rows]);
   const studio = row ? ds.studios.find((s) => s.id === row.studio) : undefined;
   const lbls = (row?.labels ?? []).map((id) => ds.studios.find((s) => s.id === id)).filter((s) => s !== undefined);
   const iu = row?.unit.in_universe;
@@ -243,6 +246,19 @@ export function DetailDrawer() {
               {row.unit.credit_scenes && (
                 <Section title={row.unit.credit_scenes.scenes.length ? `Credit scenes (${row.unit.credit_scenes.scenes.length})` : 'Credit scenes'}>
                   <CreditScenesSection row={row} cite={cite} go={go} />
+                </Section>
+              )}
+              {setUp.length > 0 && (
+                <Section title="Set up by credit scenes">
+                  <ul className="space-y-1 text-sm">
+                    {setUp.map(({ row: r, scene }, i) => (
+                      <li key={i}>
+                        <span className="text-muted-foreground">{SCENE_KIND_LABEL[scene.kind]} scene of </span>
+                        <button type="button" className="font-medium underline" onClick={() => go(r.key)}>{r.titleName}</button>
+                        <span className="block text-xs text-muted-foreground"><SpoilerText unitKey={r.key} always what="credit scene">{scene.summary}</SpoilerText></span>
+                      </li>
+                    ))}
+                  </ul>
                 </Section>
               )}
               {conns.length > 0 && (

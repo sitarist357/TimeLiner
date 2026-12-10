@@ -81,6 +81,24 @@ test.describe('TimeLiner smoke', () => {
     await expect(drawer.getByText(/Avenger Initiative/)).toBeVisible();
   });
 
+  test('Events & scenes: credit scenes in story order, filters, hidden summaries, set-up links (R-112)', async ({ page }) => {
+    await page.goto('/?u=marvel&c=mcu&view=events');
+    const fury = page.locator('[data-scene="iron-man-post-credits-1"]');
+    await expect(fury).toBeVisible();
+    await expect(fury.getByText(/Avenger Initiative/)).toHaveCount(0);
+    await fury.getByRole('button', { name: /Hidden until you mark this done/ }).click();
+    await expect(fury.getByText(/Avenger Initiative/)).toBeVisible();
+    // Story order: The First Avenger's scene (1940s film) comes before Iron Man's.
+    const keys = await page.locator('[data-scene]').evaluateAll((els) => els.map((e) => e.getAttribute('data-scene')));
+    expect(keys.indexOf('captain-america-the-first-avenger-post-credits-1')).toBeLessThan(keys.indexOf('iron-man-post-credits-1'));
+    await page.getByRole('button', { name: /^Post-credits scenes/ }).click();
+    await expect(page.locator('[data-scene="iron-man-post-credits-1"]')).toHaveCount(0);
+    await expect(page.locator('[data-scene^="thor-ragnarok-mid-credits"]')).toBeVisible();
+    // The payoff title lists the scene that set it up.
+    await page.goto('/?u=marvel&c=mcu&unit=thor');
+    await expect(page.getByRole('dialog').getByRole('heading', { name: 'Set up by credit scenes' })).toBeVisible();
+  });
+
   test('details expand to the full window and back; shortcuts work and are listed', async ({ page, isMobile }) => {
     test.skip(isMobile, 'phones have no keyboard shortcuts and the panel is already full width');
     await page.goto('/?u=marvel&c=mcu&unit=iron-man');

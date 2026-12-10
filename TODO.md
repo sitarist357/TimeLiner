@@ -208,6 +208,7 @@
 - [x] A: `credit_scenes` on units, integrity, drawer section, "stay for the credits" marker, spoiler hiding, tab order
 - [x] B (start): MCU films and specials
 - [ ] B: other franchises with credit scenes (Sony Spider-Man, Fox X-Men, DCEU/DCU, Pixar, Fast & Furious, MonsterVerse, Transformers, Marvel Disney+ series episodes…)
-- [ ] C: Events & scenes tab (in-universe axis, filters, setup → payoff threads, "still waiting")
+- [x] C: Events & scenes tab (story order, filters by kind/character/text, hidden summaries, "followed up in" and "set up by" links)
+- [ ] C follow-up: "still waiting" list (needs a sourced payoff status per scene: followed up / not yet / dropped); threads in the Connections view
 - [ ] D: events data beyond One Piece
 - [ ] Blade Runner: community links (`scripts/fetch/community*.ts`)

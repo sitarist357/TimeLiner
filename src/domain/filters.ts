@@ -4,7 +4,7 @@ import type { CanonTier, Status, TitleType } from './schema.ts';
 import type { Row } from './model.ts';
 
 // Tab order: most used first (R-112).
-export const VIEWS = ['spine', 'release', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps'] as const;
+export const VIEWS = ['spine', 'release', 'events', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps'] as const;
 export type ViewId = (typeof VIEWS)[number];
 export type Quick = 'all' | 'movies' | 'series' | 'animated' | 'books' | 'comics' | 'audio' | 'stage' | 'games';
 export type SortId = 'in-universe' | 'release' | 'release-desc' | 'alt' | 'title' | 'runtime' | 'unwatched';
