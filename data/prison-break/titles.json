@@ -917,5 +917,76 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "prison-break-proof-of-innocence",
+    "title": "Prison Break: Proof of Innocence",
+    "sort_title": null,
+    "type": "series",
+    "universe": "prison-break",
+    "continuity": "pb-main",
+    "studio_brand": "fox",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Prison Break: Proof of Innocence",
+      "wikidata": "Q2527124",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Prison_Break:_Proof_of_Innocence&oldid=1370037941"
+    ],
+    "notes": "Low-budget mobile spin-off sponsored by Toyota (Yaris), 26 episodes of about 2 minutes. Wikipedia: it \"does not feature any of the actors or writers from the TV series, and the TV series does not acknowledge the events of this spin-off\"; Amber McCall tries to uncover evidence to exonerate L.J. Burrows. Tier adjacent. The page says episodes were published on Toyota's Prison Break page and on Fox Mobile.",
+    "units": [
+      {
+        "id": "prison-break-proof-of-innocence",
+        "label": "Mobile series (26 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 2,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Around season 1 (release order)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The source gives no in-universe placement. Released 2006-05-08, after season 1 (2005-08-29 to 2006-05-15); placed after season 1 as a release-order guess.",
+          "order_index": 15,
+          "relative_to": {
+            "after": "prison-break-s1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2006-05-08",
+          "end_date": null,
+          "year": 2006,
+          "note": "Wikipedia: \"its first episode was published on May 8, 2006\"; also \"published in 26 episodes ... on May 8, 2006\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Prison_Break:_Proof_of_Innocence&oldid=1370037941"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

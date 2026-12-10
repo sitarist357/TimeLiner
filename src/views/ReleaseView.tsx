@@ -25,9 +25,9 @@ export function ReleaseView({ rows }: { rows: Row[] }) {
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-4">
         {schemes.length > 0 && (
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <span className="text-sm text-muted-foreground">Group by</span>
-            <ToggleGroup type="single" variant="outline" value={groupBy} onValueChange={(v) => v && setGroupBy(v)} aria-label="Group release order by">
+            <ToggleGroup type="single" variant="outline" className="flex-wrap" value={groupBy} onValueChange={(v) => v && setGroupBy(v)} aria-label="Group release order by">
               <ToggleGroupItem value="year">Year</ToggleGroupItem>
               {schemes.map((s) => <ToggleGroupItem key={s.id} value={s.id}>{s.label}</ToggleGroupItem>)}
             </ToggleGroup>

@@ -105238,5 +105238,135 @@
     ],
     "credits": [],
     "constituents": []
+  },
+  {
+    "id": "the-daily-bugle-web-series",
+    "title": "The Daily Bugle",
+    "sort_title": null,
+    "type": "series",
+    "universe": "marvel",
+    "continuity": "mcu",
+    "studio_brand": "sony",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "youtube",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [
+      "spider-man-franchise"
+    ],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Daily Bugle (web series)",
+      "wikidata": "Q109068722",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Daily_Bugle_(web_series)&oldid=1389457546"
+    ],
+    "notes": "Published at TheDailyBugle.net. Faux current-affairs web series by Sony Pictures with Marvel Studios, a viral marketing campaign (J. K. Simmons as J. Jonah Jameson). Wikipedia infobox: 29 episodes in 3 seasons. Only the first two seasons, which deal with MCU films, are listed here. The third season (4 TikTok videos, 2022-03-18 to 2022-03-31) is a Morbius campaign that Wikipedia says takes place in Sony's Spider-Man Universe, so it is left out of the MCU continuity. Wikipedia names no canon status; tier adjacent (promotional). Dates differ inside Wikipedia: the infobox first_aired is 2019-10-19, but the series overview and episode table start on 2019-10-23; the episode-table dates are used. Platform: YouTube, with season 2 primarily on TikTok.",
+    "units": [
+      {
+        "id": "the-daily-bugle-s1",
+        "label": "Season 1: Far From Home campaign (6 videos)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "sacred-timeline",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "2019, right after Far From Home",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: the first season is \"set immediately after the events of Far From Home\" (the Mysterio / Tower Bridge fallout). The source gives no in-universe date, so the placement follows the film.",
+          "order_index": 735,
+          "relative_to": {
+            "after": "spider-man-far-from-home",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-10-23",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia series overview and episode table: 6 videos, 2019-10-23 to 2019-11-20, on YouTube. The article adds that the videos were released \"from October to November 2019, focusing on the immediate aftermath of Spider-Man: Far From Home\"."
+        },
+        "status": "released",
+        "groupings": {
+          "phase": "phase-3",
+          "saga": "infinity-saga"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Daily_Bugle_(web_series)&oldid=1389457546"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "the-daily-bugle-s2",
+        "label": "Season 2: No Way Home campaign (19 videos)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "sacred-timeline",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Leading up to No Way Home",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: the second season is the \"buildup to Spider-Man: No Way Home\" and \"the No Way Home videos are released in a non-chronological order relative to the events of the film\". Placed just before the film; the source gives no date.",
+          "order_index": 747.5,
+          "relative_to": {
+            "after": null,
+            "before": "spider-man-no-way-home"
+          }
+        },
+        "release": {
+          "date": "2021-11-24",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia series overview: 19 videos, 2021-11-24 to 2022-04-29, YouTube and TikTok. Wikipedia: four videos were bonus features on the 2022-03-15 digital release of No Way Home, with more in April 2022."
+        },
+        "status": "released",
+        "groupings": {
+          "phase": "phase-4",
+          "saga": "multiverse-saga"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Daily_Bugle_(web_series)&oldid=1389457546"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "spider-man-far-from-home",
+        "kind": "feeds-into",
+        "note": "Season 1 follows the film"
+      },
+      {
+        "to": "spider-man-no-way-home",
+        "kind": "feeds-into",
+        "note": "Season 2 is the film's viral marketing"
+      }
+    ],
+    "credits": [],
+    "constituents": []
   }
 ]

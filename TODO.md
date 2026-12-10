@@ -211,5 +211,7 @@
 - [x] C: Events & scenes tab (story order, filters by kind/character/text, hidden summaries, "followed up in" and "set up by" links)
 - [ ] C follow-up: "still waiting" list (needs a sourced payoff status per scene: followed up / not yet / dropped); threads in the Connections view
 - [x] D (batch 1): events for Star Wars, The Witcher, Middle-earth, A Song of Ice and Fire, Wizarding World, MCU, Star Trek, Halo, Dune, Avatar (700 events; `shown_in` links events to the films and series that show them)
-- [ ] D (next): more universes (DC, MonsterVerse, Fallout, Mass Effect, Doctor Who, …); Halo has only 33 (the wiki timeline is a stub); MCU Phase 5-6 years
+- [x] D (batch 2): Fallout, Mass Effect, MonsterVerse, Terminator, Alien/Predator, Assassin's Creed, Elder Scrolls, Resident Evil, Metal Gear, Gundam UC, Doctor Who (621 events)
+- [ ] D (next): DCEU/DCU (needs an event-level source), more universes; short sets to deepen: Halo 33, MonsterVerse 19, Doctor Who 27; MCU Phase 5-6 years
+- [ ] Branch-scoped events (Terminator's Judgment Day dates per branch)
 - [ ] Blade Runner: community links (`scripts/fetch/community*.ts`)

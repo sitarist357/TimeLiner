@@ -54,8 +54,19 @@ async function audit(page: Page) {
       if (el.closest('[data-slot="tooltip-trigger"]') || el.matches('[data-slot="tabs-list"], .leaflet-container')) continue;
       clipped.push(`${el.tagName.toLowerCase()}.${el.className.toString().slice(0, 60)}: "${el.textContent.trim().slice(0, 50)}"`);
     }
+    // Name the innermost elements that stick out past the right edge, so an overflow failure says what to fix.
+    const wide: string[] = [];
+    if (overflowX > 1) {
+      for (const el of Array.from(document.querySelectorAll<HTMLElement>('main *'))) {
+        const r = el.getBoundingClientRect();
+        if (r.right <= window.innerWidth + 1 || !el.textContent?.trim()) continue;
+        if (Array.from(el.children).some((c) => c.getBoundingClientRect().right > window.innerWidth + 1)) continue;
+        wide.push(`${el.tagName.toLowerCase()}: "${el.textContent.trim().slice(0, 60)}"`);
+        if (wide.length >= 3) break;
+      }
+    }
     const text = document.body.innerText;
-    return { overflowX, clipped: clipped.slice(0, 15), text };
+    return { overflowX, wide, clipped: clipped.slice(0, 15), text };
   });
 }
 
@@ -90,7 +101,7 @@ for (const vp of VIEWPORTS) {
           }
           await page.waitForTimeout(150);
           const r = await audit(page);
-          if (r.overflowX > 1) problems.push(`${v}: page scrolls horizontally by ${r.overflowX}px`);
+          if (r.overflowX > 1) problems.push(`${v}: page scrolls horizontally by ${r.overflowX}px (${r.wide.join('; ')})`);
           for (const c of r.clipped) problems.push(`${v}: clipped without tooltip: ${c}`);
           for (const [name, re] of LEAKS) { const m = re.exec(r.text); if (m) problems.push(`${v}: leaked ${name}: "${m[0]}"`); }
           const id = leakedId(r.text);

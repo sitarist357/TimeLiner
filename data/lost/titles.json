@@ -1297,5 +1297,76 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "lost-missing-pieces",
+    "title": "Lost: Missing Pieces",
+    "sort_title": null,
+    "type": "series",
+    "universe": "lost",
+    "continuity": "lost-main",
+    "studio_brand": "abc-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Lost: Missing Pieces",
+      "wikidata": "Q2707595",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Lost:_Missing_Pieces&oldid=1354671857"
+    ],
+    "notes": "Thirteen mobisodes of one to four minutes, released on Verizon V CAST and a week later on ABC.com. Wikipedia: \"produced by the same crew with the same cast as the television series; thus, all content is considered to be canonical\". Each clip is a separate scene set on a stated day of the island timeline (day 1 is 2004-09-22), from 'So It Begins' (day 1) to 'Operation: Sleeper' (day 86), plus 'The Watch', which is set years before the crash. Production order differs from air order. Kept as one unit because seasons 1 to 3 are single units in this dataset.",
+    "units": [
+      {
+        "id": "lost-missing-pieces",
+        "label": "Mobisodes (13)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Scenes from days 1 to 86, aired between season 3 and season 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: the mobisodes \"aired during the hiatus between the third and fourth seasons\" and each is dated by day of the crash (day 1 is 2004-09-22). The scenes are spread over seasons 1 to 3, so no single place is exact. Placed after season 3 as a release-order guess.",
+          "order_index": 45,
+          "relative_to": {
+            "after": "lost-s3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2007-11-07",
+          "end_date": null,
+          "year": 2007,
+          "note": "Wikipedia infobox and episode table: first mobisode (\"The Watch\") 2007-11-07, last (\"So It Begins\") 2008-01-28; 13 episodes."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Lost:_Missing_Pieces&oldid=1354671857"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

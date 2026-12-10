@@ -779,5 +779,149 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "heroes-evolutions",
+    "title": "Heroes Evolutions",
+    "sort_title": null,
+    "type": "special",
+    "universe": "heroes",
+    "continuity": "heroes-main",
+    "studio_brand": "tailwind-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Heroes (American TV series)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1390534548"
+    ],
+    "notes": "Wikipedia: \"a digital extension of the series that explores the Heroes universe and provides clues to the show's mythology. It was titled Heroes 360 Experience throughout the first season and rebranded for the second season.\" It is an online extension (not a set of episodes) and states no canon status; tier adjacent.",
+    "units": [
+      {
+        "id": "heroes-evolutions",
+        "label": "Digital extension",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Season 1 era (release order)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia gives no in-universe placement. Released during season 1's run (2006-09-25 onward), which is a single unit; placed after season 1 as a release-order guess.",
+          "order_index": 15,
+          "relative_to": {
+            "after": "heroes-s1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2007-01-19",
+          "end_date": null,
+          "year": 2007,
+          "note": "Wikipedia: \"Heroes Evolutions, released on January 19, 2007\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1390534548"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "heroes-destiny",
+    "title": "Heroes: Destiny",
+    "sort_title": null,
+    "type": "series",
+    "universe": "heroes",
+    "continuity": "heroes-main",
+    "studio_brand": "tailwind-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "List of Heroes episodes",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=List_of_Heroes_episodes&oldid=1387224645",
+      "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1390534548"
+    ],
+    "notes": "Live-action web series on NBC.com from the Create Your Hero promotion: the first hero chosen by fans, Santiago, has enhanced probability and superhuman speed. The Wikipedia episode list shows four episodes, 2008-11-10 to 2008-12-01. Wikipedia states no canon status and no in-universe placement; tier adjacent.",
+    "units": [
+      {
+        "id": "heroes-destiny",
+        "label": "Web series (4 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Season 3 era (release order)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia gives no in-universe placement. Released during season 3 (began 2008-09-22), a single unit; placed after season 3 as a release-order guess.",
+          "order_index": 35,
+          "relative_to": {
+            "after": "heroes-s3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2008-11-10",
+          "end_date": null,
+          "year": 2008,
+          "note": "Wikipedia (Heroes): Santiago \"began appearing in the live-action web series, Heroes: Destiny, on November 10, 2008\"; the episode list dates the first episode (Let Us Pray) 2008-11-10 and the fourth 2008-12-01."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=List_of_Heroes_episodes&oldid=1387224645",
+          "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1390534548"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

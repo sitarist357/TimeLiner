@@ -2107,5 +2107,116 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "dexter-early-cuts",
+    "title": "Dexter: Early Cuts",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "dexter",
+    "continuity": "dexter-tv",
+    "studio_brand": "the-colleton-company",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Dexter (TV series)",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Dexter_(TV_series)&oldid=1390229214"
+    ],
+    "notes": "Animated web series (2.5D, voiced by Michael C. Hall) from Showtime, produced by KTV Media International and Bullseye Art. Wikipedia: season 1 \"precedes the narrative of the show\" and has Dexter hunting the three victims he mentions in season 1 episode 6, \"Return to Sender\"; season 2, Early Cuts: Dark Echo, \"begins immediately following Dexter's adoptive father Harry's death\". A third season about Dexter's first encounter with a pair of killers is also described, but the Wikipedia page gives no date for it, so it is not added. Wikipedia states no canon status; tier adjacent.",
+    "units": [
+      {
+        "id": "dexter-early-cuts-s1",
+        "label": "Season 1 (three stories, four 2-minute chapters each)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Before Dexter season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"The first web series precedes the narrative of the show and revolves around Dexter hunting down the three victims that he mentions in the sixth episode of season one\". No year is given.",
+          "order_index": 15,
+          "relative_to": {
+            "after": null,
+            "before": "dexter-s1"
+          }
+        },
+        "release": {
+          "date": "2009-10-25",
+          "end_date": null,
+          "year": 2009,
+          "note": "Wikipedia: \"Dexter: Early Cuts is an animated web series that premiered on October 25, 2009.\" Created and written by Lauren Gussis."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Dexter_(TV_series)&oldid=1390229214"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "dexter-early-cuts-dark-echo",
+        "label": "Season 2: Dark Echo (six chapters)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Just after Harry's death, before Dexter season 1",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"The story begins immediately following Dexter's adoptive father Harry's death.\" No year is given. Placed before season 1, after season 1 of Early Cuts.",
+          "order_index": 17.5,
+          "relative_to": {
+            "after": null,
+            "before": "dexter-s1"
+          }
+        },
+        "release": {
+          "date": "2010-10-25",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: \"A second season of the web series titled Dexter: Early Cuts: Dark Echo, one story in six chapters, premiered on October 25, 2010.\" Written by Tim Schlattmann."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Dexter_(TV_series)&oldid=1390229214"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

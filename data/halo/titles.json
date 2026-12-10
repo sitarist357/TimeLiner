@@ -2077,5 +2077,285 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "halo-landfall",
+    "title": "Halo: Landfall",
+    "sort_title": null,
+    "type": "series",
+    "universe": "halo",
+    "continuity": "halo-core",
+    "studio_brand": "bungie",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://www.halopedia.org/index.php?title=Halo:_Landfall&oldid=1793767"
+    ],
+    "notes": "Three live-action promotional shorts for Halo 3 made by Bungie with Neill Blomkamp, WETA Workshop and Origami Digital: Arms Race, Combat and Last One Standing. On 2007-10-26 they were edited into a seven-minute mini-movie, also called Halo: Landfall, on Bungie.net and Xbox Live Marketplace. Halopedia: Combat and Last One Standing follow two ODSTs during the Battle of Earth, and the last one ends with the fireball descent that opens Halo 3. Halopedia does not state a canon status; tier adjacent.",
+    "units": [
+      {
+        "id": "halo-landfall-arms-race",
+        "label": "Arms Race",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Before Halo 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "The short shows characters and props but no stated story moment; placed before Halo 3 with the other shorts.",
+          "order_index": 55,
+          "relative_to": {
+            "after": null,
+            "before": "halo-3"
+          }
+        },
+        "release": {
+          "date": "2007-07-10",
+          "end_date": null,
+          "year": 2007,
+          "note": "Halopedia: released on 2007-07-10 on the front page of Bungie.net; also shown at E3 2007. A live-action trailer with little action."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://www.halopedia.org/index.php?title=Halo:_Landfall&oldid=1793767"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "halo-landfall-combat",
+        "label": "Combat",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Battle of Earth, before Halo 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Halopedia: two ODSTs fight Brutes \"during the Battle of Earth\" while retrieving a targeting laser.",
+          "order_index": 57.5,
+          "relative_to": {
+            "after": null,
+            "before": "halo-3"
+          }
+        },
+        "release": {
+          "date": "2007-08",
+          "end_date": null,
+          "year": 2007,
+          "note": "Halopedia: \"released on WETA's website in August 2007\"; the exact day is not stated."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://www.halopedia.org/index.php?title=Halo:_Landfall&oldid=1793767"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "halo-landfall-last-one-standing",
+        "label": "Last One Standing",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Battle of Earth, just before Halo 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Halopedia: ends with the fireball descent that is also the beginning of Halo 3.",
+          "order_index": 58.75,
+          "relative_to": {
+            "after": null,
+            "before": "halo-3"
+          }
+        },
+        "release": {
+          "date": "2007-09-24",
+          "end_date": null,
+          "year": 2007,
+          "note": "Halopedia: \"released on September 24, just hours before the release of Halo 3\", first on the Discovery Channel website. The three shorts were compiled into one film on 2007-10-26."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://www.halopedia.org/index.php?title=Halo:_Landfall&oldid=1793767"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "halo-3",
+        "kind": "feeds-into",
+        "note": "Promotional shorts leading into the game"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "halo-hunt-the-truth",
+    "title": "Hunt the Truth",
+    "sort_title": null,
+    "type": "podcast",
+    "universe": "halo",
+    "continuity": "halo-core",
+    "studio_brand": "343-industries",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "podcast-platforms",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://www.halopedia.org/index.php?title=Hunt_the_Truth&oldid=1761218",
+      "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_1&oldid=1755782",
+      "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_2&oldid=1734516"
+    ],
+    "notes": "In-universe audio drama for Halo 5: Guardians, a marketing campaign by the Ayzenberg Group. Season 1 follows journalist Benjamin Giraud investigating the story of John-117 for ONI; season 2 follows FERO (Maya Sankar). Halopedia lists 14 episodes in season 1 (numbered 0 to 13, 2015-03-23 to 2015-06-14) and 8 in season 2 (2015-09-22 to 2015-10-26). Halopedia states no canon status and no in-universe date; tier adjacent and placement by release only.",
+    "units": [
+      {
+        "id": "halo-hunt-the-truth-s1",
+        "label": "Season 1 (14 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Before Halo 5: Guardians (release order)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe date is given; placed before Halo 5.",
+          "order_index": 105,
+          "relative_to": {
+            "after": null,
+            "before": "halo-5"
+          }
+        },
+        "release": {
+          "date": "2015-03-22",
+          "end_date": null,
+          "year": 2015,
+          "note": "Halopedia: Season 1 \"started on March 22, 2015 and concluded on June 14\"; the episode table dates the first episode (Episode 00: Primer) 2015-03-23."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://www.halopedia.org/index.php?title=Hunt_the_Truth&oldid=1761218",
+          "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_1&oldid=1755782",
+          "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_2&oldid=1734516"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "halo-hunt-the-truth-s2",
+        "label": "Season 2: FERO (8 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Before Halo 5: Guardians (release order)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe date is given; placed before Halo 5.",
+          "order_index": 107.5,
+          "relative_to": {
+            "after": null,
+            "before": "halo-5"
+          }
+        },
+        "release": {
+          "date": "2015-09-22",
+          "end_date": null,
+          "year": 2015,
+          "note": "Halopedia: Season 2 \"began on September 22, 2015\"; the episode table runs to 2015-10-26."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://www.halopedia.org/index.php?title=Hunt_the_Truth&oldid=1761218",
+          "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_1&oldid=1755782",
+          "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_2&oldid=1734516"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "halo-5",
+        "kind": "feeds-into",
+        "note": "Marketing audio drama for the game"
+      }
+    ],
+    "credits": [],
+    "constituents": []
   }
 ]

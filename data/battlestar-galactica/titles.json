@@ -2550,5 +2550,147 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "bsg-the-resistance",
+    "title": "Battlestar Galactica: The Resistance",
+    "sort_title": null,
+    "type": "series",
+    "universe": "battlestar-galactica",
+    "continuity": "bsg-reimagined",
+    "studio_brand": "david-eick-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Battlestar Galactica: The Resistance",
+      "wikidata": "Q621360",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_The_Resistance&oldid=1369856982"
+    ],
+    "notes": "Ten two- to five-minute webisodes on the Sci Fi Channel website, released 2006-09-05 to 2006-10-05 to lead into season 3. Wikipedia calls it a promotional event; it states no canon status, so tier adjacent. The story begins on the 67th day of the Cylon occupation of New Caprica.",
+    "units": [
+      {
+        "id": "bsg-the-resistance",
+        "label": "Web series (10 webisodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between season 2 and season 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: the story \"follows events that occur between the close of season 2 and the beginning of season 3\" and \"begins on the 67th day of Cylon occupation\". No in-universe year is given. Placed after season 2 of the 2004 series.",
+          "order_index": 55,
+          "relative_to": {
+            "after": "bsg-2004-s2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2006-09-05",
+          "end_date": null,
+          "year": 2006,
+          "note": "Wikipedia infobox: first aired 2006-09-05, last aired 2006-10-05, 10 episodes. Text: \"The first webisode was released on September 5, 2006, with two subsequent webisodes posted to the site each week through October 5\"."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_The_Resistance&oldid=1369856982"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "bsg-the-face-of-the-enemy",
+    "title": "Battlestar Galactica: The Face of the Enemy",
+    "sort_title": null,
+    "type": "series",
+    "universe": "battlestar-galactica",
+    "continuity": "bsg-reimagined",
+    "studio_brand": "david-eick-productions",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Battlestar Galactica: The Face of the Enemy",
+      "wikidata": "Q2891860",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_The_Face_of_the_Enemy&oldid=1369856821"
+    ],
+    "notes": "Ten-part webisode series of 3 to 6 minutes (written by Jane Espenson and Seamus Kevin Fahey) released on Sci Fi.com during the mid-season break of season 4. Wikipedia states no canon status, so tier adjacent. Season 4 is a single unit in this dataset, so the placement sits after it; the story itself falls in the middle of the season.",
+    "units": [
+      {
+        "id": "bsg-the-face-of-the-enemy",
+        "label": "Web series (10 webisodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Mid season 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: the episodes \"are set in between 'Sometimes a Great Notion' and the following episode, 'A Disquiet Follows My Soul'\", nine days after the discovery of Earth. Season 4 is one unit here, so it is placed after that unit as a release-order guess.",
+          "order_index": 100,
+          "relative_to": {
+            "after": "bsg-2004-s4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2008-12-12",
+          "end_date": null,
+          "year": 2008,
+          "note": "Wikipedia infobox: first aired 2008-12-12, last aired 2009-01-12, 10 episodes."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_The_Face_of_the_Enemy&oldid=1369856821"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

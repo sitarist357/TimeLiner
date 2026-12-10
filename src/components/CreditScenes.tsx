@@ -15,7 +15,9 @@ export function StayMarker({ unit }: { unit: Unit }) {
   return (
     <Tip content={`Stay for the credits: ${stayForText(unit)} Open the details to read them.`}>
       <Badge variant="outline" className="h-5 shrink-0 cursor-help gap-1 px-1.5 text-[0.7rem] font-normal text-muted-foreground" data-credit-scenes={s}>
-        <Popcorn aria-hidden className="size-3" />{STAY_SHORT[s]}
+        <Popcorn aria-hidden className="size-3" />
+        {/* Icon only on phones: the row's other badges already fill the width there. */}
+        <span className="sr-only sm:not-sr-only">{STAY_SHORT[s]}</span>
       </Badge>
     </Tip>
   );

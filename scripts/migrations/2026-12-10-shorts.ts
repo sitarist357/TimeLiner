@@ -26,7 +26,7 @@ interface Spec {
 const arg = (k: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const DRY = process.argv.includes('--dry');
 // The second list (R-109) adds shorts that needed new continuities; it carries those and new platforms too.
-const SPECS = arg('--spec') ? [arg('--spec')!] : ['data/sources/research/shorts-2026-12-10.json', 'data/sources/research/shorts-d104-2026-12-10.json', 'data/sources/research/shorts-whih-2026-12-10.json'];
+const SPECS = arg('--spec') ? [arg('--spec')!] : ['data/sources/research/shorts-2026-12-10.json', 'data/sources/research/shorts-d104-2026-12-10.json', 'data/sources/research/shorts-whih-2026-12-10.json', 'data/sources/research/shorts-extras-2026-12-10.json'];
 for (const SPEC of SPECS) {
 const spec: { new_studios: any[]; new_platforms?: any[]; new_continuities?: any[]; shorts: Spec[] } = read(SPEC);
 

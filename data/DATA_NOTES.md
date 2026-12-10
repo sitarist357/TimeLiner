@@ -1465,3 +1465,33 @@ Source archives are `data/sources/research/events-<universe>.json`, applied by `
 - **Halo** (33, halo-core): Halopedia "Timeline", a stub page. Its only 33 dated items are all used, and nothing was filled in from other pages.
 - **Dune** (87, dune-books): Dune Wiki "Timeline (Original Dune)" and "Timeline (Expanded Dune)". BG is stored negative, with no year zero; the "1 BG/AG" Guild founding is stored as 1 AG. Shaddam IV's birth is `disputed` (10119 vs the Almanak's 10134). The Battle of Corrin is 88 BG, the end of the existing Battle of Corrin entry's 108–88 BG range. The Lynch film's continuity is left out.
 - **Avatar** (85, avatarverse): Avatar Wiki "History of the World of Avatar", Timeline section. 0 AG is the genocide year, as on the page. The 2010 film and the Netflix series are ordered-only, so they have no events.
+
+## Story events, stage D batch 2 (2026-12-10)
+These come from the same pipeline as batch 1: `data/sources/research/events-<universe>.json` and `scripts/migrations/2026-12-10-story-events.ts`.
+- **Fallout** (87, fallout-main): Fallout Wiki era timeline subpages, because the Timeline hub is only an index. Three events are `disputed`, with both values given: Eckhart's election (2082/2083), the Fall of Shady Sands (2277 vs 2283), and Skyline Valley (2105 vs 2106).
+- **Mass Effect** (54, me-main): Mass Effect Wiki "Timeline". Its "c." dates are back-calculated from "years ago" statements, so they are stored as `approx`/`inferred`.
+- **MonsterVerse** (19): Wikizilla pages for Monarch, Godzilla: Awakening, Monarch: Legacy of Monsters and King of the Monsters. Monarch's founding year is `disputed` (1946 vs the 1954 in the 2014 film). Wikizilla has no MonsterVerse timeline page, so the set is short.
+- **Terminator** (42): the Terminator Wiki's per-film timelines, each event on its own continuity (main 33, Genisys 7, Zero 3). Judgment Day is a separate `disputed` event for each date the films and The Sarah Connor Chronicles give (1997, 2003/2004, 2011). Events cannot be tied to a branch, so these all sit on the main continuity, and their notes say which film each comes from.
+- **Alien / Predator** (34): Xenopedia "Timeline", using only the film-sourced rows, each on its own continuity (alien 25, predator 4, avp 5). The five Weyland marketing-site rows are cited as such.
+- **Assassin's Creed** (93, ac-main): Assassin's Creed Wiki "Timeline". BC years are negative. Isu-era and undated entries are skipped.
+- **The Elder Scrolls** (70, tes-main): UESP era pages. Years use the dataset's continuous count: 1E n = n, 2E n = 2920 + n, 3E n = 3816 + n, 4E n = 4249 + n (3E 389 = 4205 and 4E 201 = 4450, which match the units). Year-0 entries are skipped. The Soulburst is `disputed` (2E 578/579).
+- **Resident Evil** (52, re-games): Resident Evil Wiki "Timeline by media" and its year pages.
+- **Metal Gear** (43, metal-gear-main): Metal Gear Wiki decade pages. Outer Heaven's founding is `disputed` (1995 vs the "late 1980s").
+- **Gundam** (100, gundam-uc): Gundam Wiki "Universal Century" and "Late Universal Century". U.C. years are stored as plain numbers (0079 = 79).
+- **Doctor Who** (27, whoniverse): story "setting" fields and articles on the TARDIS wiki. Only events with an explicit date are included. The well-known UNIT-dating and other contradictions are `disputed`, with both values given. Parallel-world events are skipped.
+- **Left out: the DCEU.** The DCEU Wiki timeline only lists works under year headings and does not describe events. A draft wrote event labels from memory and took one year (WW84) from a film title, which breaks the "never invent" rule, so it was dropped. No sourced DCU timeline exists yet.
+
+## In-universe web series and promo extras (2026-12-10)
+A gap check followed WHIH Newsfront. The spec is `data/sources/research/shorts-extras-2026-12-10.json`, applied by `scripts/migrations/2026-12-10-shorts.ts`. It adds 21 titles:
+- **MCU:** TheDailyBugle.net seasons 1–2. Season 3 is left out, because it is a Morbius campaign that Wikipedia places in Sony's Spider-Man Universe.
+- **Battlestar Galactica:** The Resistance and The Face of the Enemy.
+- **Lost:** Missing Pieces, which is `core` because Wikipedia: "all content is considered to be canonical".
+- **The Office:** 9 webisode series.
+- **Breaking Bad:** the Original Minisodes, in three batches. Batches 2 and 3 are dated by year only, as the source gives.
+- **Dexter:** Early Cuts.
+- **Prison Break:** Proof of Innocence (`adjacent`, because the series does not acknowledge it).
+- **The Dark Knight:** Gotham Tonight, whose dates come only from TheTVDB; the note flags this.
+- **Halo:** Landfall and Hunt the Truth.
+- **Heroes:** Evolutions and Destiny.
+
+Where a source gives no story placement, the extra is placed in release order, and its note says so. Checked but not added: Cloverfield viral sites (websites, not media), Stark Expo videos (fan-wiki only), BSG Razor Flashbacks and Walking Dead Red Machete (unverified), and Dexter Early Cuts season 3 (undated).

@@ -1,0 +1,864 @@
+{
+  "new_studios": [
+    {
+      "id": "abc-studios",
+      "label": "ABC Studios",
+      "short_label": null,
+      "kind": "studio",
+      "parent": null,
+      "group": null,
+      "active": null,
+      "note": "Wikipedia (Lost: Missing Pieces): the mobisodes were produced by ABC Studios."
+    }
+  ],
+  "shorts": [
+    {
+      "universe": "marvel",
+      "id": "the-daily-bugle-web-series",
+      "title": "The Daily Bugle",
+      "type": "series",
+      "continuity": "mcu",
+      "studio": "sony",
+      "platform": "youtube",
+      "canon_tier": "adjacent",
+      "franchises": [
+        "spider-man-franchise"
+      ],
+      "enwiki": "The Daily Bugle (web series)",
+      "wikidata": "Q109068722",
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=The_Daily_Bugle_(web_series)&oldid=1389457546"
+      ],
+      "notes": "Published at TheDailyBugle.net. Faux current-affairs web series by Sony Pictures with Marvel Studios, a viral marketing campaign (J. K. Simmons as J. Jonah Jameson). Wikipedia infobox: 29 episodes in 3 seasons. Only the first two seasons, which deal with MCU films, are listed here. The third season (4 TikTok videos, 2022-03-18 to 2022-03-31) is a Morbius campaign that Wikipedia says takes place in Sony's Spider-Man Universe, so it is left out of the MCU continuity. Wikipedia names no canon status; tier adjacent (promotional). Dates differ inside Wikipedia: the infobox first_aired is 2019-10-19, but the series overview and episode table start on 2019-10-23; the episode-table dates are used. Platform: YouTube, with season 2 primarily on TikTok.",
+      "in_universe": {
+        "label": "After Spider-Man: Far From Home",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia: the series is \"set immediately after the events of Far From Home\".",
+        "after": "spider-man-far-from-home"
+      },
+      "units": [
+        {
+          "id": "the-daily-bugle-s1",
+          "label": "Season 1: Far From Home campaign (6 videos)",
+          "date": "2019-10-23",
+          "year": 2019,
+          "runtime_min": null,
+          "note": "Wikipedia series overview and episode table: 6 videos, 2019-10-23 to 2019-11-20, on YouTube. The article adds that the videos were released \"from October to November 2019, focusing on the immediate aftermath of Spider-Man: Far From Home\".",
+          "in_universe": {
+            "label": "2019, right after Far From Home",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Wikipedia: the first season is \"set immediately after the events of Far From Home\" (the Mysterio / Tower Bridge fallout). The source gives no in-universe date, so the placement follows the film.",
+            "after": "spider-man-far-from-home"
+          }
+        },
+        {
+          "id": "the-daily-bugle-s2",
+          "label": "Season 2: No Way Home campaign (19 videos)",
+          "date": "2021-11-24",
+          "year": 2021,
+          "runtime_min": null,
+          "note": "Wikipedia series overview: 19 videos, 2021-11-24 to 2022-04-29, YouTube and TikTok. Wikipedia: four videos were bonus features on the 2022-03-15 digital release of No Way Home, with more in April 2022.",
+          "in_universe": {
+            "label": "Leading up to No Way Home",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Wikipedia: the second season is the \"buildup to Spider-Man: No Way Home\" and \"the No Way Home videos are released in a non-chronological order relative to the events of the film\". Placed just before the film; the source gives no date.",
+            "before": "spider-man-no-way-home"
+          }
+        }
+      ],
+      "links": [
+        {
+          "to": "spider-man-far-from-home",
+          "kind": "feeds-into",
+          "note": "Season 1 follows the film"
+        },
+        {
+          "to": "spider-man-no-way-home",
+          "kind": "feeds-into",
+          "note": "Season 2 is the film's viral marketing"
+        }
+      ]
+    },
+    {
+      "universe": "battlestar-galactica",
+      "id": "bsg-the-resistance",
+      "title": "Battlestar Galactica: The Resistance",
+      "type": "series",
+      "continuity": "bsg-reimagined",
+      "studio": "david-eick-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "Battlestar Galactica: The Resistance",
+      "wikidata": "Q621360",
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_The_Resistance&oldid=1369856982"
+      ],
+      "notes": "Ten two- to five-minute webisodes on the Sci Fi Channel website, released 2006-09-05 to 2006-10-05 to lead into season 3. Wikipedia calls it a promotional event; it states no canon status, so tier adjacent. The story begins on the 67th day of the Cylon occupation of New Caprica.",
+      "runtime_min": null,
+      "release": {
+        "date": "2006-09-05",
+        "year": 2006,
+        "note": "Wikipedia infobox: first aired 2006-09-05, last aired 2006-10-05, 10 episodes. Text: \"The first webisode was released on September 5, 2006, with two subsequent webisodes posted to the site each week through October 5\"."
+      },
+      "in_universe": {
+        "label": "Between season 2 and season 3",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia: the story \"follows events that occur between the close of season 2 and the beginning of season 3\" and \"begins on the 67th day of Cylon occupation\". No in-universe year is given. Placed after season 2 of the 2004 series.",
+        "after": "bsg-2004-s2"
+      },
+      "label": "Web series (10 webisodes)"
+    },
+    {
+      "universe": "battlestar-galactica",
+      "id": "bsg-the-face-of-the-enemy",
+      "title": "Battlestar Galactica: The Face of the Enemy",
+      "type": "series",
+      "continuity": "bsg-reimagined",
+      "studio": "david-eick-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "Battlestar Galactica: The Face of the Enemy",
+      "wikidata": "Q2891860",
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=Battlestar_Galactica:_The_Face_of_the_Enemy&oldid=1369856821"
+      ],
+      "notes": "Ten-part webisode series of 3 to 6 minutes (written by Jane Espenson and Seamus Kevin Fahey) released on Sci Fi.com during the mid-season break of season 4. Wikipedia states no canon status, so tier adjacent. Season 4 is a single unit in this dataset, so the placement sits after it; the story itself falls in the middle of the season.",
+      "runtime_min": null,
+      "release": {
+        "date": "2008-12-12",
+        "year": 2008,
+        "note": "Wikipedia infobox: first aired 2008-12-12, last aired 2009-01-12, 10 episodes."
+      },
+      "in_universe": {
+        "label": "Mid season 4",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia: the episodes \"are set in between 'Sometimes a Great Notion' and the following episode, 'A Disquiet Follows My Soul'\", nine days after the discovery of Earth. Season 4 is one unit here, so it is placed after that unit as a release-order guess.",
+        "after": "bsg-2004-s4"
+      },
+      "label": "Web series (10 webisodes)"
+    },
+    {
+      "universe": "lost",
+      "id": "lost-missing-pieces",
+      "title": "Lost: Missing Pieces",
+      "type": "series",
+      "continuity": "lost-main",
+      "studio": "abc-studios",
+      "platform": "web",
+      "canon_tier": "core",
+      "franchises": [],
+      "enwiki": "Lost: Missing Pieces",
+      "wikidata": "Q2707595",
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=Lost:_Missing_Pieces&oldid=1354671857"
+      ],
+      "notes": "Thirteen mobisodes of one to four minutes, released on Verizon V CAST and a week later on ABC.com. Wikipedia: \"produced by the same crew with the same cast as the television series; thus, all content is considered to be canonical\". Each clip is a separate scene set on a stated day of the island timeline (day 1 is 2004-09-22), from 'So It Begins' (day 1) to 'Operation: Sleeper' (day 86), plus 'The Watch', which is set years before the crash. Production order differs from air order. Kept as one unit because seasons 1 to 3 are single units in this dataset.",
+      "runtime_min": null,
+      "release": {
+        "date": "2007-11-07",
+        "year": 2007,
+        "note": "Wikipedia infobox and episode table: first mobisode (\"The Watch\") 2007-11-07, last (\"So It Begins\") 2008-01-28; 13 episodes."
+      },
+      "in_universe": {
+        "label": "Scenes from days 1 to 86, aired between season 3 and season 4",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia: the mobisodes \"aired during the hiatus between the third and fourth seasons\" and each is dated by day of the crash (day 1 is 2004-09-22). The scenes are spread over seasons 1 to 3, so no single place is exact. Placed after season 3 as a release-order guess.",
+        "after": "lost-s3"
+      },
+      "label": "Mobisodes (13)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-accountants",
+      "title": "The Office: The Accountants (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2006: 10 webisodes, 2006-07-13 to 2006-09-07 on NBC.com. Wikipedia: Michael, Jim and Pam do not appear; the focus is Oscar, Angela and Kevin trying to find $3000 missing from the office budget. Won a Daytime Emmy for Outstanding Broadband Program - Comedy. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2006-07-13",
+        "year": 2006,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2006-07-13; 10 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 2",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released over the summer of 2006, between season 2 (ended May 2006) and season 3 (began 2006-09-21). The source gives no story placement or year.",
+        "after": "the-office-us-s2"
+      },
+      "label": "Webisodes (10)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-kevins-loan",
+      "title": "The Office: Kevin's Loan (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2008: 4 webisodes, 2008-07-10 to 2008-07-31 on NBC.com. Kevin pursues a unique solution to pay back his gambling debts; Oscar, Stanley and Darryl also appear. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2008-07-10",
+        "year": 2008,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2008-07-10; 4 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 4",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released in summer 2008, between season 4 and season 5 (began 2008-09-25). The source gives no story placement or year.",
+        "after": "the-office-us-s4"
+      },
+      "label": "Webisodes (4)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-the-outburst",
+      "title": "The Office: The Outburst (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2008: 4 webisodes from 2008-11-20 (2008-11-20, 11-26, 12-04, 12-11 per the episode table). Oscar has an outburst in the office and his coworkers investigate; Michael, Pam, Jim, Dwight and Ryan do not appear. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2008-11-20",
+        "year": 2008,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2008-11-20; 4 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 5",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released during the season 5 run (2008-09-25 to 2009-05-14); season 5 is one unit, so it is placed after it. The source gives no story placement or year.",
+        "after": "the-office-us-s5"
+      },
+      "label": "Webisodes (4)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-blackmail",
+      "title": "The Office: Blackmail (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2009: 4 webisodes, 2009-05-07 to 2009-05-28. Creed takes up blackmail and targets Oscar, Andy, Kelly, Angela and Meredith. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2009-05-07",
+        "year": 2009,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2009-05-07; 4 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 5",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released in May 2009 at the end of season 5; placed after season 5. The source gives no story placement or year.",
+        "after": "the-office-us-s5"
+      },
+      "label": "Webisodes (4)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-subtle-sexuality",
+      "title": "The Office: Subtle Sexuality (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2009: 3 webisodes, all dated 2009-10-29. Kelly and Erin form a girl group, Subtle Sexuality, and make their first music video with Ryan and Andy. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2009-10-29",
+        "year": 2009,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2009-10-29; 3 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 6",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released during season 6 (2009-09-17 to 2010-05-20); placed after season 6. The source gives no story placement or year.",
+        "after": "the-office-us-s6"
+      },
+      "label": "Webisodes (3)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-the-mentor",
+      "title": "The Office: The Mentor (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2010: 4 webisodes, all dated 2010-03-04. Erin wants a career change and finds Angela as a mentor. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2010-03-04",
+        "year": 2010,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2010-03-04; 4 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 6",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released during season 6; placed after season 6. The source gives no story placement or year.",
+        "after": "the-office-us-s6"
+      },
+      "label": "Webisodes (4)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-the-3rd-floor",
+      "title": "The Office: The 3rd Floor (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2010: 3 webisodes, all dated 2010-10-28. Ryan tries to make a horror film at Dunder Mifflin with Kelly, Erin, Gabe, Kevin and Meredith as actors. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2010-10-28",
+        "year": 2010,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2010-10-28; 3 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 7",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released during season 7 (2010-09-23 to 2011-05-19); placed after season 7. The source gives no story placement or year.",
+        "after": "the-office-us-s7"
+      },
+      "label": "Webisodes (3)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-the-podcast",
+      "title": "The Office: The Podcast (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2011: 3 webisodes, all dated 2011-01-20 on NBC.com (Wikipedia adds they were earlier on a DVD release). Gabe records a podcast in the office about the Sabre website to impress corporate. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2011-01-20",
+        "year": 2011,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2011-01-20; 3 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 7",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released during season 7; placed after season 7. The source gives no story placement or year.",
+        "after": "the-office-us-s7"
+      },
+      "label": "Webisodes (3)"
+    },
+    {
+      "universe": "the-office",
+      "id": "the-office-us-the-girl-next-door",
+      "title": "The Office: The Girl Next Door (webisodes)",
+      "type": "series",
+      "continuity": "office-us",
+      "studio": "deedle-dee-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of The Office (American TV series) episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_The_Office_(American_TV_series)_episodes&oldid=1388670072"
+      ],
+      "notes": "NBC.com webisode series (one of nine; 37 webisodes in all). 2011: 2 webisodes, both dated 2011-05-04 on NBC.com: the making of Subtle Sexuality's second single and its music video, featuring Ryan. Wikipedia's webisode section states no in-universe placement and no canon status, so tier adjacent and placement is by release window only.",
+      "runtime_min": null,
+      "release": {
+        "date": "2011-05-04",
+        "year": 2011,
+        "note": "Wikipedia list of episodes, Webisodes section: first episode dated 2011-05-04; 2 webisodes."
+      },
+      "in_universe": {
+        "label": "Release window, after season 7",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Released in May 2011, at the end of season 7; placed after season 7. The source gives no story placement or year.",
+        "after": "the-office-us-s7"
+      },
+      "label": "Webisodes (2)"
+    },
+    {
+      "universe": "breaking-bad",
+      "id": "breaking-bad-original-minisodes",
+      "title": "Breaking Bad: Original Minisodes",
+      "type": "series",
+      "continuity": "breaking-bad-main",
+      "studio": "high-bridge-entertainment",
+      "platform": "amc-com",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of Breaking Bad episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_Breaking_Bad_episodes&oldid=1365345495"
+      ],
+      "notes": "Wikipedia: \"a web series based on the television series Breaking Bad\"; 17 one- to five-minute \"minisodes\", \"more comedy-oriented than most full episodes\", released over three years (2009-2011). Three batches: 5, 10 and 2. Wikipedia states no canon status and no in-universe placement; tier adjacent, each batch placed after the preceding season as a release-order guess.",
+      "in_universe": {
+        "label": "Between seasons (release order)",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia gives only the release gaps (before seasons 2, 3 and 4); no story placement.",
+        "after": "breaking-bad-series-s1"
+      },
+      "units": [
+        {
+          "id": "breaking-bad-original-minisodes-1",
+          "label": "Minisodes batch 1 (5 minisodes)",
+          "date": "2009-02-17",
+          "year": 2009,
+          "runtime_min": null,
+          "note": "Wikipedia: \"On February 17, 2009, five 'mini-episodes' were made available online before the premiere of the show's second season.\" Later included with the season 2 home release.",
+          "in_universe": {
+            "label": "Before season 2 (release order)",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Released before season 2 premiered (2009-03-08); the source gives no story placement.",
+            "after": "breaking-bad-series-s1"
+          }
+        },
+        {
+          "id": "breaking-bad-original-minisodes-2",
+          "label": "Minisodes batch 2 (10 webisodes, mostly Saul Goodman)",
+          "date": "2010",
+          "year": 2010,
+          "runtime_min": null,
+          "note": "Wikipedia: \"Before Breaking Bad's third season, ten more webisodes were released, each mostly focused on Saul Goodman.\" Season 3 premiered 2010-03-21; Wikipedia gives only the year (2010) for the batch.",
+          "in_universe": {
+            "label": "Before season 3 (release order)",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Released before season 3 premiered (2010-03-21); the source gives no story placement.",
+            "after": "breaking-bad-series-s2"
+          }
+        },
+        {
+          "id": "breaking-bad-original-minisodes-3",
+          "label": "Minisodes batch 3 (2 minisodes)",
+          "date": "2011",
+          "year": 2011,
+          "runtime_min": null,
+          "note": "Wikipedia: \"Additional minisodes were produced before the premiere of Breaking Bad's fourth season; two would eventually be released.\" Season 4 premiered 2011-07-17; Wikipedia gives only the year (2011) for the batch.",
+          "in_universe": {
+            "label": "Before season 4 (release order)",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Released before season 4 premiered (2011-07-17); the source gives no story placement.",
+            "after": "breaking-bad-series-s3"
+          }
+        }
+      ]
+    },
+    {
+      "universe": "dexter",
+      "id": "dexter-early-cuts",
+      "title": "Dexter: Early Cuts",
+      "type": "animated-series",
+      "continuity": "dexter-tv",
+      "studio": "the-colleton-company",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "Dexter (TV series)",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=Dexter_(TV_series)&oldid=1390229214"
+      ],
+      "notes": "Animated web series (2.5D, voiced by Michael C. Hall) from Showtime, produced by KTV Media International and Bullseye Art. Wikipedia: season 1 \"precedes the narrative of the show\" and has Dexter hunting the three victims he mentions in season 1 episode 6, \"Return to Sender\"; season 2, Early Cuts: Dark Echo, \"begins immediately following Dexter's adoptive father Harry's death\". A third season about Dexter's first encounter with a pair of killers is also described, but the Wikipedia page gives no date for it, so it is not added. Wikipedia states no canon status; tier adjacent.",
+      "in_universe": {
+        "label": "Before Dexter season 1",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia: the first web series \"precedes the narrative of the show\"; the second begins right after Harry's death. No in-universe year is given. Placed before season 1.",
+        "before": "dexter-s1"
+      },
+      "units": [
+        {
+          "id": "dexter-early-cuts-s1",
+          "label": "Season 1 (three stories, four 2-minute chapters each)",
+          "date": "2009-10-25",
+          "year": 2009,
+          "runtime_min": null,
+          "note": "Wikipedia: \"Dexter: Early Cuts is an animated web series that premiered on October 25, 2009.\" Created and written by Lauren Gussis.",
+          "in_universe": {
+            "label": "Before Dexter season 1",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Wikipedia: \"The first web series precedes the narrative of the show and revolves around Dexter hunting down the three victims that he mentions in the sixth episode of season one\". No year is given.",
+            "before": "dexter-s1"
+          }
+        },
+        {
+          "id": "dexter-early-cuts-dark-echo",
+          "label": "Season 2: Dark Echo (six chapters)",
+          "date": "2010-10-25",
+          "year": 2010,
+          "runtime_min": null,
+          "note": "Wikipedia: \"A second season of the web series titled Dexter: Early Cuts: Dark Echo, one story in six chapters, premiered on October 25, 2010.\" Written by Tim Schlattmann.",
+          "in_universe": {
+            "label": "Just after Harry's death, before Dexter season 1",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Wikipedia: \"The story begins immediately following Dexter's adoptive father Harry's death.\" No year is given. Placed before season 1, after season 1 of Early Cuts.",
+            "before": "dexter-s1"
+          }
+        }
+      ]
+    },
+    {
+      "universe": "prison-break",
+      "id": "prison-break-proof-of-innocence",
+      "title": "Prison Break: Proof of Innocence",
+      "type": "series",
+      "continuity": "pb-main",
+      "studio": "fox",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "Prison Break: Proof of Innocence",
+      "wikidata": "Q2527124",
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=Prison_Break:_Proof_of_Innocence&oldid=1370037941"
+      ],
+      "notes": "Low-budget mobile spin-off sponsored by Toyota (Yaris), 26 episodes of about 2 minutes. Wikipedia: it \"does not feature any of the actors or writers from the TV series, and the TV series does not acknowledge the events of this spin-off\"; Amber McCall tries to uncover evidence to exonerate L.J. Burrows. Tier adjacent. The page says episodes were published on Toyota's Prison Break page and on Fox Mobile.",
+      "runtime_min": 2,
+      "release": {
+        "date": "2006-05-08",
+        "year": 2006,
+        "note": "Wikipedia: \"its first episode was published on May 8, 2006\"; also \"published in 26 episodes ... on May 8, 2006\"."
+      },
+      "in_universe": {
+        "label": "Around season 1 (release order)",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "The source gives no in-universe placement. Released 2006-05-08, after season 1 (2005-08-29 to 2006-05-15); placed after season 1 as a release-order guess.",
+        "after": "prison-break-s1"
+      },
+      "label": "Mobile series (26 episodes)"
+    },
+    {
+      "universe": "dc",
+      "id": "gotham-tonight",
+      "title": "Gotham Tonight",
+      "type": "series",
+      "continuity": "nolan-dark-knight",
+      "studio": "warner-bros-pictures",
+      "platform": "video-on-demand",
+      "canon_tier": "adjacent",
+      "franchises": [
+        "batman-franchise"
+      ],
+      "enwiki": null,
+      "wikidata": null,
+      "source_urls": [
+        "https://chrisnolan.fandom.com/index.php?title=Gotham_Tonight_(Docuseries)&oldid=11637",
+        "https://thetvdb.com/series/gotham-tonight",
+        "https://en.wikipedia.org/w/index.php?title=The_Dark_Knight_(film)&oldid=1389256557"
+      ],
+      "notes": "Six-episode in-world news talk show (host Mike Engel, played by Anthony Michael Hall) tied to The Dark Knight; originally on Comcast On Demand and later on the film's home video release. Fandom: \"a precursor and a leading up to the 2008 film\"; TheTVDB: \"a talk show featuring guests from 'The Dark Knight' leading up to the release of the 2008 film\". Wikipedia (The Dark Knight) confirms the DVD and Blu-ray include \"six episodes of the fictional news program Gotham Tonight\". The fandom page names Christopher Nolan as creator; that is not confirmed by Wikipedia, so it is not stated here. Dates come only from TheTVDB (a user-edited database): first aired 2008-06-13, last 2008-07-10; other sites give a later finale date, so treat the end date as uncertain. Tier adjacent.",
+      "runtime_min": 8,
+      "release": {
+        "date": "2008-06-13",
+        "year": 2008,
+        "note": "TheTVDB series page: first aired June 13, 2008, last July 10, 2008, 6 episodes, average runtime 8 minutes."
+      },
+      "in_universe": {
+        "label": "Leading up to The Dark Knight",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Fandom: the series \"acted as a precursor and a leading up to the 2008 film\". The source gives no date; placed just before the film.",
+        "before": "the-dark-knight"
+      },
+      "label": "In-world series (6 episodes)",
+      "links": [
+        {
+          "to": "the-dark-knight",
+          "kind": "feeds-into",
+          "note": "In-world lead-up to the film"
+        }
+      ]
+    },
+    {
+      "universe": "halo",
+      "id": "halo-landfall",
+      "title": "Halo: Landfall",
+      "type": "series",
+      "continuity": "halo-core",
+      "studio": "bungie",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": null,
+      "wikidata": null,
+      "source_urls": [
+        "https://www.halopedia.org/index.php?title=Halo:_Landfall&oldid=1793767"
+      ],
+      "notes": "Three live-action promotional shorts for Halo 3 made by Bungie with Neill Blomkamp, WETA Workshop and Origami Digital: Arms Race, Combat and Last One Standing. On 2007-10-26 they were edited into a seven-minute mini-movie, also called Halo: Landfall, on Bungie.net and Xbox Live Marketplace. Halopedia: Combat and Last One Standing follow two ODSTs during the Battle of Earth, and the last one ends with the fireball descent that opens Halo 3. Halopedia does not state a canon status; tier adjacent.",
+      "in_universe": {
+        "label": "Battle of Earth, just before Halo 3",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Halopedia: Combat shows two ODSTs \"during the Battle of Earth\", and Last One Standing ends with \"a fireball descending into the atmosphere, a scene which is also the beginning of Halo 3\". No year is given. Placed before Halo 3.",
+        "before": "halo-3"
+      },
+      "units": [
+        {
+          "id": "halo-landfall-arms-race",
+          "label": "Arms Race",
+          "date": "2007-07-10",
+          "year": 2007,
+          "runtime_min": null,
+          "note": "Halopedia: released on 2007-07-10 on the front page of Bungie.net; also shown at E3 2007. A live-action trailer with little action.",
+          "in_universe": {
+            "label": "Before Halo 3",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "The short shows characters and props but no stated story moment; placed before Halo 3 with the other shorts.",
+            "before": "halo-3"
+          }
+        },
+        {
+          "id": "halo-landfall-combat",
+          "label": "Combat",
+          "date": "2007-08",
+          "year": 2007,
+          "runtime_min": null,
+          "note": "Halopedia: \"released on WETA's website in August 2007\"; the exact day is not stated.",
+          "in_universe": {
+            "label": "Battle of Earth, before Halo 3",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Halopedia: two ODSTs fight Brutes \"during the Battle of Earth\" while retrieving a targeting laser.",
+            "before": "halo-3"
+          }
+        },
+        {
+          "id": "halo-landfall-last-one-standing",
+          "label": "Last One Standing",
+          "date": "2007-09-24",
+          "year": 2007,
+          "runtime_min": null,
+          "note": "Halopedia: \"released on September 24, just hours before the release of Halo 3\", first on the Discovery Channel website. The three shorts were compiled into one film on 2007-10-26.",
+          "in_universe": {
+            "label": "Battle of Earth, just before Halo 3",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "Halopedia: ends with the fireball descent that is also the beginning of Halo 3.",
+            "before": "halo-3"
+          }
+        }
+      ],
+      "links": [
+        {
+          "to": "halo-3",
+          "kind": "feeds-into",
+          "note": "Promotional shorts leading into the game"
+        }
+      ]
+    },
+    {
+      "universe": "halo",
+      "id": "halo-hunt-the-truth",
+      "title": "Hunt the Truth",
+      "type": "podcast",
+      "continuity": "halo-core",
+      "studio": "343-industries",
+      "platform": "podcast-platforms",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": null,
+      "wikidata": null,
+      "source_urls": [
+        "https://www.halopedia.org/index.php?title=Hunt_the_Truth&oldid=1761218",
+        "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_1&oldid=1755782",
+        "https://www.halopedia.org/index.php?title=Hunt_the_Truth_Season_2&oldid=1734516"
+      ],
+      "notes": "In-universe audio drama for Halo 5: Guardians, a marketing campaign by the Ayzenberg Group. Season 1 follows journalist Benjamin Giraud investigating the story of John-117 for ONI; season 2 follows FERO (Maya Sankar). Halopedia lists 14 episodes in season 1 (numbered 0 to 13, 2015-03-23 to 2015-06-14) and 8 in season 2 (2015-09-22 to 2015-10-26). Halopedia states no canon status and no in-universe date; tier adjacent and placement by release only.",
+      "in_universe": {
+        "label": "Before Halo 5: Guardians (release order)",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Halopedia describes the campaign as made \"for the release of Halo 5: Guardians\" and gives no in-universe date. Placed before Halo 5 as a release-order guess.",
+        "before": "halo-5"
+      },
+      "units": [
+        {
+          "id": "halo-hunt-the-truth-s1",
+          "label": "Season 1 (14 episodes)",
+          "date": "2015-03-22",
+          "year": 2015,
+          "runtime_min": null,
+          "note": "Halopedia: Season 1 \"started on March 22, 2015 and concluded on June 14\"; the episode table dates the first episode (Episode 00: Primer) 2015-03-23.",
+          "in_universe": {
+            "label": "Before Halo 5: Guardians (release order)",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "No in-universe date is given; placed before Halo 5.",
+            "before": "halo-5"
+          }
+        },
+        {
+          "id": "halo-hunt-the-truth-s2",
+          "label": "Season 2: FERO (8 episodes)",
+          "date": "2015-09-22",
+          "year": 2015,
+          "runtime_min": null,
+          "note": "Halopedia: Season 2 \"began on September 22, 2015\"; the episode table runs to 2015-10-26.",
+          "in_universe": {
+            "label": "Before Halo 5: Guardians (release order)",
+            "precision": "relative",
+            "confidence": "inferred",
+            "note": "No in-universe date is given; placed before Halo 5.",
+            "before": "halo-5"
+          }
+        }
+      ],
+      "links": [
+        {
+          "to": "halo-5",
+          "kind": "feeds-into",
+          "note": "Marketing audio drama for the game"
+        }
+      ]
+    },
+    {
+      "universe": "heroes",
+      "id": "heroes-evolutions",
+      "title": "Heroes Evolutions",
+      "type": "special",
+      "continuity": "heroes-main",
+      "studio": "tailwind-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "Heroes (American TV series)",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1390534548"
+      ],
+      "notes": "Wikipedia: \"a digital extension of the series that explores the Heroes universe and provides clues to the show's mythology. It was titled Heroes 360 Experience throughout the first season and rebranded for the second season.\" It is an online extension (not a set of episodes) and states no canon status; tier adjacent.",
+      "runtime_min": null,
+      "release": {
+        "date": "2007-01-19",
+        "year": 2007,
+        "note": "Wikipedia: \"Heroes Evolutions, released on January 19, 2007\"."
+      },
+      "in_universe": {
+        "label": "Season 1 era (release order)",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia gives no in-universe placement. Released during season 1's run (2006-09-25 onward), which is a single unit; placed after season 1 as a release-order guess.",
+        "after": "heroes-s1"
+      },
+      "label": "Digital extension"
+    },
+    {
+      "universe": "heroes",
+      "id": "heroes-destiny",
+      "title": "Heroes: Destiny",
+      "type": "series",
+      "continuity": "heroes-main",
+      "studio": "tailwind-productions",
+      "platform": "web",
+      "canon_tier": "adjacent",
+      "franchises": [],
+      "enwiki": "List of Heroes episodes",
+      "wikidata": null,
+      "source_urls": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_Heroes_episodes&oldid=1387224645",
+        "https://en.wikipedia.org/w/index.php?title=Heroes_(American_TV_series)&oldid=1390534548"
+      ],
+      "notes": "Live-action web series on NBC.com from the Create Your Hero promotion: the first hero chosen by fans, Santiago, has enhanced probability and superhuman speed. The Wikipedia episode list shows four episodes, 2008-11-10 to 2008-12-01. Wikipedia states no canon status and no in-universe placement; tier adjacent.",
+      "runtime_min": null,
+      "release": {
+        "date": "2008-11-10",
+        "year": 2008,
+        "note": "Wikipedia (Heroes): Santiago \"began appearing in the live-action web series, Heroes: Destiny, on November 10, 2008\"; the episode list dates the first episode (Let Us Pray) 2008-11-10 and the fourth 2008-12-01."
+      },
+      "in_universe": {
+        "label": "Season 3 era (release order)",
+        "precision": "relative",
+        "confidence": "inferred",
+        "note": "Wikipedia gives no in-universe placement. Released during season 3 (began 2008-09-22), a single unit; placed after season 3 as a release-order guess.",
+        "after": "heroes-s3"
+      },
+      "label": "Web series (4 episodes)"
+    }
+  ]
+}

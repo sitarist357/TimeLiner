@@ -113453,5 +113453,88 @@
     "links": [],
     "credits": [],
     "constituents": []
+  },
+  {
+    "id": "gotham-tonight",
+    "title": "Gotham Tonight",
+    "sort_title": null,
+    "type": "series",
+    "universe": "dc",
+    "continuity": "nolan-dark-knight",
+    "studio_brand": "warner-bros-pictures",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "video-on-demand",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [
+      "batman-franchise"
+    ],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://chrisnolan.fandom.com/index.php?title=Gotham_Tonight_(Docuseries)&oldid=11637",
+      "https://thetvdb.com/series/gotham-tonight",
+      "https://en.wikipedia.org/w/index.php?title=The_Dark_Knight_(film)&oldid=1389256557"
+    ],
+    "notes": "Six-episode in-world news talk show (host Mike Engel, played by Anthony Michael Hall) tied to The Dark Knight; originally on Comcast On Demand and later on the film's home video release. Fandom: \"a precursor and a leading up to the 2008 film\"; TheTVDB: \"a talk show featuring guests from 'The Dark Knight' leading up to the release of the 2008 film\". Wikipedia (The Dark Knight) confirms the DVD and Blu-ray include \"six episodes of the fictional news program Gotham Tonight\". The fandom page names Christopher Nolan as creator; that is not confirmed by Wikipedia, so it is not stated here. Dates come only from TheTVDB (a user-edited database): first aired 2008-06-13, last 2008-07-10; other sites give a later finale date, so treat the end date as uncertain. Tier adjacent.",
+    "units": [
+      {
+        "id": "gotham-tonight",
+        "label": "In-world series (6 episodes)",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 8,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Leading up to The Dark Knight",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Fandom: the series \"acted as a precursor and a leading up to the 2008 film\". The source gives no date; placed just before the film.",
+          "order_index": 17.5,
+          "relative_to": {
+            "after": null,
+            "before": "the-dark-knight"
+          }
+        },
+        "release": {
+          "date": "2008-06-13",
+          "end_date": null,
+          "year": 2008,
+          "note": "TheTVDB series page: first aired June 13, 2008, last July 10, 2008, 6 episodes, average runtime 8 minutes."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://chrisnolan.fandom.com/index.php?title=Gotham_Tonight_(Docuseries)&oldid=11637",
+          "https://thetvdb.com/series/gotham-tonight",
+          "https://en.wikipedia.org/w/index.php?title=The_Dark_Knight_(film)&oldid=1389256557"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "the-dark-knight",
+        "kind": "feeds-into",
+        "note": "In-world lead-up to the film"
+      }
+    ],
+    "credits": [],
+    "constituents": []
   }
 ]
