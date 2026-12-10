@@ -94,7 +94,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
 export function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
   const { update } = useApp();
   const reveal = eventRevealUnit(e, rows);
-  const where = [e.chapters.length ? `ch. ${e.chapters.slice(0, 3).join(', ')}${e.chapters.length > 3 ? '…' : ''}` : '', e.episodes.length ? `ep. ${e.episodes.slice(0, 3).join(', ')}${e.episodes.length > 3 ? '…' : ''}` : ''].filter(Boolean).join(' · ');
+  const where = [e.chapters.length ? `ch. ${e.chapters.slice(0, 3).join(', ')}${e.chapters.length > 3 ? '…' : ''}` : '', e.episodes.length ? `ep. ${e.episodes.slice(0, 3).join(', ')}${e.episodes.length > 3 ? '…' : ''}` : '', !e.chapters.length && !e.episodes.length && reveal ? `in ${reveal.name}` : ''].filter(Boolean).join(' · ');
   return (
     <li className="flex flex-wrap items-baseline gap-x-2 px-1 py-0.5 text-sm" data-event={e.id}>
       <span aria-hidden className="inline-block size-2.5 rotate-45 self-center" style={{ background: 'var(--u-primary)' }} />

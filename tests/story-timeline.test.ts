@@ -38,9 +38,15 @@ describe('Events & scenes', () => {
     expect(filterStory(secs, { ...ALL, q: 'shawarma' }).flatMap((s) => s.items)).toHaveLength(1);
   });
   it('shows story events at their year where a universe has them', () => {
-    const cont = ds.continuities.find((c) => (ds.events ?? []).some((e) => e.continuities.includes(c.id)))!;
-    const secs = storyTimeline(rows.filter((r) => r.continuity.id === cont.id), ds.events ?? [], cont);
-    expect(storyCounts(secs).event).toBeGreaterThan(100);
+    for (const [id, min] of [['one-piece-manga', 100], ['mcu', 50], ['sw-canon', 80]] as const) {
+      const cont = ds.continuities.find((c) => c.id === id)!;
+      const secs = storyTimeline(rows.filter((r) => r.continuity.id === id), ds.events ?? [], cont);
+      expect(storyCounts(secs).event, id).toBeGreaterThan(min);
+    }
+  });
+  it('links film and series events to the entries that show them', () => {
+    const wakanda = (ds.events ?? []).find((e) => e.id === 'mcu-wakanda-founded')!;
+    expect(wakanda.shown_in).toContain('black-panther');
   });
   it('finds the credit scenes that set up a title', () => {
     expect(setUpBy('thor', rows).map((x) => x.row.title.id)).toContain('iron-man-2');

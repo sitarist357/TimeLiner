@@ -446,6 +446,9 @@ export const StoryEvent = z.object({
   episodes: z.array(z.number().int().min(0)).default([]),
   groupings: z.record(z.string(), slug).default({}),
   place: z.string().nullable().default(null),
+  /** Units (ids) that show the event, for films and series without chapter/episode numbers (R-112 stage D). Spoiler-safe
+   *  mode hides the event until the first of them is done, and the event links to them. */
+  shown_in: z.array(slug).optional(),
   source_url: url,
 });
 export const EventsFile = z.array(StoryEvent);

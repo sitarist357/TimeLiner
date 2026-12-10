@@ -235,6 +235,11 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
       const u = universes.get(c.universe);
       for (const [k, v] of Object.entries(e.groupings)) if (!u?.grouping_schemes.find((g) => g.id === k)?.values.some((x) => x.id === v)) err('ref-grouping-value', w, `"${v}" not a value of ${k}`);
     }
+    for (const uid of e.shown_in ?? []) {
+      const x = units.get(uid);
+      if (!x) err('ref-unit', w, `shown_in unit "${uid}" missing`);
+      else if (!e.continuities.includes(x.t.continuity)) err('ref-unit', w, `shown_in unit "${uid}" is in ${x.t.continuity}, not one of the event's continuities`);
+    }
     if (e.end.y < e.start.y) err('iu-order', w, 'end before start');
     if (e.precision === 'year' && e.start.y !== e.end.y) err('iu-precision', w, 'precision "year" but start/end differ');
     if (e.confidence !== 'stated' && !e.note.trim()) err('iu-note', w, `confidence "${e.confidence}" requires an explanatory note`);

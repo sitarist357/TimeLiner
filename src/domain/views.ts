@@ -127,6 +127,8 @@ export function withEvents(sections: SpineSection[], events: StoryEvent[], cont:
  *  episode (overall numbering, from the episode counts of the title's earlier units). Spoiler-safe mode hides the
  *  event until that unit is done. */
 export function eventRevealUnit(e: StoryEvent, rows: Row[]): Row | undefined {
+  const shown = e.shown_in?.length ? rows.filter((r) => e.shown_in!.includes(r.unit.id)).sort(byRelease)[0] : undefined;
+  if (shown) return shown;
   const ch = e.chapters.length ? unitForChapter(rows, Math.min(...e.chapters)) : undefined;
   return ch ?? (e.episodes.length ? unitForEpisode(rows, Math.min(...e.episodes)) : undefined);
 }
