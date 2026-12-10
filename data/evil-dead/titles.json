@@ -1489,5 +1489,76 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "within-the-woods",
+    "title": "Within the Woods",
+    "sort_title": null,
+    "type": "special",
+    "universe": "evil-dead",
+    "continuity": "evil-dead-ash",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "platform-not-stated",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Within the Woods",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Evil_Dead_(franchise)&oldid=1390230812"
+    ],
+    "notes": "Sam Raimi's micro-budget prototype short made to raise money for the first feature; the franchise infobox lists it as the origin. Kept as adjacent.",
+    "units": [
+      {
+        "id": "within-the-woods",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Prototype of the first film",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Wikipedia: \"A prototype short film, Within the Woods, was produced by Sam Raimi on a micro-budget to market his concept and acquire funding from producers and studios for a feature-length film.\" Not a story event, so it is anchored before the first film.",
+          "order_index": 5,
+          "relative_to": {
+            "after": null,
+            "before": "the-evil-dead"
+          }
+        },
+        "release": {
+          "date": "1979",
+          "end_date": null,
+          "year": 1979,
+          "note": "Wikipedia short-films table: Within the Woods | U.S. release date \"1979\" (year only)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Evil_Dead_(franchise)&oldid=1390230812"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

@@ -1610,5 +1610,76 @@
     "links": [],
     "credits": [],
     "constituents": []
+  },
+  {
+    "id": "kfp-panda-paws",
+    "title": "Kung Fu Panda: Panda Paws",
+    "sort_title": null,
+    "type": "special",
+    "universe": "kung-fu-panda",
+    "continuity": "kfp-main",
+    "studio_brand": "dreamworks-animation",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda&oldid=1389641855"
+    ],
+    "notes": "Short in which Mei Mei competes with Bao at the Spring Festival, released with Kung Fu Panda 3 home media; an earlier version with Rebel Wilson ran before Home in 2015.",
+    "units": [
+      {
+        "id": "kfp-panda-paws",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Kung Fu Panda 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe placement is stated. It features Mei Mei and Bao from Kung Fu Panda 3 and shipped with that film, so it follows it.",
+          "order_index": 105,
+          "relative_to": {
+            "after": "kung-fu-panda-3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2016",
+          "end_date": null,
+          "year": 2016,
+          "note": "Wikipedia: \"Panda Paws is a short film that was released with the home media of Kung Fu Panda 3.\" Heading \"(2016)\"; the page gives no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Kung_Fu_Panda&oldid=1389641855"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

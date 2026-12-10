@@ -1568,5 +1568,153 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "butcher-a-short-film",
+    "title": "Butcher: A Short Film",
+    "sort_title": null,
+    "type": "special",
+    "universe": "the-boys",
+    "continuity": "the-boys-tv",
+    "studio_brand": "kripke-enterprises",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "prime-video",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Boys_(TV_series)&oldid=1390436376"
+    ],
+    "notes": "Companion short film with Karl Urban as Butcher, also a bonus feature on the season 2 home-media release.",
+    "units": [
+      {
+        "id": "butcher-a-short-film",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between seasons 1 and 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"set between the first and second seasons\". No year is given.",
+          "order_index": 25,
+          "relative_to": {
+            "after": "the-boys-tv-s1",
+            "before": "the-boys-tv-s2"
+          }
+        },
+        "release": {
+          "date": "2020-09-10",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia: \"A companion short film (titled Butcher: A Short Film), set between the first and second seasons, was released on September 10, 2020, with Urban reprising his role as Butcher.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Boys_(TV_series)&oldid=1390436376"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [
+      {
+        "to": "the-boys-tv",
+        "kind": "feeds-into",
+        "note": "Bonus content on the season 2 home-media release"
+      }
+    ],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "seven-on-7",
+    "title": "Seven on 7",
+    "sort_title": null,
+    "type": "series",
+    "universe": "the-boys",
+    "continuity": "the-boys-tv",
+    "studio_brand": "kripke-enterprises",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "youtube",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Seven on 7",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Boys_(TV_series)&oldid=1390436376"
+    ],
+    "notes": "In-universe Vought News Network web series with anchor Cameron Coleman, seven monthly segments that tease the next season and introduce new cast.",
+    "units": [
+      {
+        "id": "seven-on-7",
+        "label": "Web short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between seasons 2 and 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"Acting as an interlude between seasons two and three\". Marked adjacent because it is in-universe promotion.",
+          "order_index": 35,
+          "relative_to": {
+            "after": "the-boys-tv-s2",
+            "before": "the-boys-tv-s3"
+          }
+        },
+        "release": {
+          "date": "2021-07-07",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: \"the video segments were released on the seventh day of each month over a period of seven months starting on July 7, 2021, and concluding on January 7, 2022.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Boys_(TV_series)&oldid=1390436376"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

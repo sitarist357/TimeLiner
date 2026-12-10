@@ -2051,5 +2051,147 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "eva-3-0-minus-46h",
+    "title": "Evangelion: 3.0 (-46h)",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "evangelion",
+    "continuity": "eva-rebuild",
+    "studio_brand": "studio-khara",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Rebuild_of_Evangelion&oldid=1389048184"
+    ],
+    "notes": "Studio Khara OVA bundled with the 3.0+1.0 home media release.",
+    "units": [
+      {
+        "id": "eva-3-0-minus-46h",
+        "label": "OVA",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between 2.0 and 3.0 (the time-skip)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"Both take place in the time-skip between\" 2.0 \"and the\" 3.0. Placed before the 3.0 film; the title counts down 46 hours to it, so it precedes the (-120min.) short. The exact date is not stated.",
+          "order_index": 25,
+          "relative_to": {
+            "after": "eva-rebuild-2-0",
+            "before": "eva-rebuild-3-0"
+          }
+        },
+        "release": {
+          "date": "2023-03-08",
+          "end_date": null,
+          "year": 2023,
+          "note": "Wikipedia (Rebuild of Evangelion): \"home media release on March 8, 2023\", with these two bonus videos."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Rebuild_of_Evangelion&oldid=1389048184"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "eva-3-0-minus-120min",
+    "title": "Evangelion: 3.0 (-120min.)",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "evangelion",
+    "continuity": "eva-rebuild",
+    "studio_brand": "studio-khara",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Rebuild_of_Evangelion&oldid=1389048184"
+    ],
+    "notes": "17-page manga first issued with a theatrical re-release of 3.0+1.0, then released as a fully voiced video on the home media release.",
+    "units": [
+      {
+        "id": "eva-3-0-minus-120min",
+        "label": "Short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between 2.0 and 3.0 (the time-skip)",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"Both take place in the time-skip between\" 2.0 \"and the\" 3.0. Placed after the (-46h) OVA and before the 3.0 film because the title counts down 120 minutes to it; the exact date is not stated.",
+          "order_index": 27.5,
+          "relative_to": {
+            "after": "eva-3-0-minus-46h",
+            "before": "eva-rebuild-3-0"
+          }
+        },
+        "release": {
+          "date": "2023-03-08",
+          "end_date": null,
+          "year": 2023,
+          "note": "Wikipedia (Rebuild of Evangelion): \"home media release on March 8, 2023\", with these two bonus videos."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Rebuild_of_Evangelion&oldid=1389048184"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

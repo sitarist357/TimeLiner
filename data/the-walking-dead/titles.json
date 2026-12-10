@@ -5394,5 +5394,76 @@
     "links": [],
     "credits": [],
     "constituents": []
+  },
+  {
+    "id": "twd-red-machete",
+    "title": "The Walking Dead: Red Machete",
+    "sort_title": null,
+    "type": "series",
+    "universe": "the-walking-dead",
+    "continuity": "twd-tv",
+    "studio_brand": "amc-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "amc-com",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Walking Dead: Red Machete",
+      "wikidata": "Q48743920",
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Walking_Dead:_Red_Machete&oldid=1380591683"
+    ],
+    "notes": "Sixteen-episode web series spinoff of The Walking Dead distributed by AMC, following survivors in a separate story.",
+    "units": [
+      {
+        "id": "twd-red-machete",
+        "label": "Web short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "During the main series",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "The page gives no in-universe placement; anchored after Season 8, which premiered the same day (22 October 2017 in this dataset).",
+          "order_index": 135,
+          "relative_to": {
+            "after": "twd-tv-series-s8",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2017-10-22",
+          "end_date": null,
+          "year": 2017,
+          "note": "Wikipedia (The Walking Dead: Red Machete): \"AMC ran for 16 episodes from October 22, 2017 to April 15, 2018\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Walking_Dead:_Red_Machete&oldid=1380591683"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

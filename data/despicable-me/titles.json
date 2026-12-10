@@ -1091,5 +1091,738 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "minion-mini-movies",
+    "title": "Minion Mini-Movies",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "despicable-me",
+    "continuity": "dm-main",
+    "studio_brand": "illumination",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "home-media",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+    ],
+    "notes": "Illumination mini-movies released with the Despicable Me, Minions and related home media, plus one theatrical short.",
+    "units": [
+      {
+        "id": "mm-home-makeover",
+        "label": "Home Makeover",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Despicable Me",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"After the events of Despicable Me, the Minions help Margo, Edith, and Agnes renovate Gru's house\". No year is given.",
+          "order_index": 35,
+          "relative_to": {
+            "after": "despicable-me-1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2010",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: \"Three short films based on Despicable Me were released in December 2010 on the film's DVD and Blu-ray.\" Month only, no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-orientation-day",
+        "label": "Orientation Day",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Despicable Me",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Released on the Despicable Me DVD; no in-universe placement is stated, so it follows the film.",
+          "order_index": 37.5,
+          "relative_to": {
+            "after": "despicable-me-1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2010",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: \"Three short films based on Despicable Me were released in December 2010 on the film's DVD and Blu-ray.\" Month only, no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-banana",
+        "label": "Banana",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Despicable Me",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Released on the Despicable Me DVD; no in-universe placement is stated, so it follows the film.",
+          "order_index": 38.75,
+          "relative_to": {
+            "after": "despicable-me-1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2010",
+          "end_date": null,
+          "year": 2010,
+          "note": "Wikipedia: \"Three short films based on Despicable Me were released in December 2010 on the film's DVD and Blu-ray.\" Month only, no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-puppy",
+        "label": "Puppy",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Despicable Me 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Released on the Despicable Me 2 DVD; no in-universe placement is stated, so it follows the film.",
+          "order_index": 45,
+          "relative_to": {
+            "after": "despicable-me-2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2013",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: \"The Despicable Me 2 DVD and Blu-ray, released in December 2013, included another three short films.\" Month only, no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-panic-in-the-mailroom",
+        "label": "Panic in the Mailroom",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Despicable Me 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"a package containing expired PX-41 (the serum that El Macho used to transform the Minions and himself in Despicable Me 2)\", so it follows that film.",
+          "order_index": 47.5,
+          "relative_to": {
+            "after": "despicable-me-2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2013",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: \"The Despicable Me 2 DVD and Blu-ray, released in December 2013, included another three short films.\" Month only, no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-training-wheels",
+        "label": "Training Wheels",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Despicable Me 2",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Released on the Despicable Me 2 DVD; no in-universe placement is stated, so it follows the film.",
+          "order_index": 48.75,
+          "relative_to": {
+            "after": "despicable-me-2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2013",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: \"The Despicable Me 2 DVD and Blu-ray, released in December 2013, included another three short films.\" Month only, no day."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-cro-minion",
+        "label": "Cro Minion",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Minions",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Released on the Minions DVD; the caveman setting does not fix a place in the story, so it only follows the film as a release-order guess.",
+          "order_index": 15,
+          "relative_to": {
+            "after": "minions",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2015",
+          "end_date": null,
+          "year": 2015,
+          "note": "Wikipedia: \"Three short films were released in 2015 on the Blu-ray and DVD of Minions\" Heading \"(2015)\"; the page marks this entry citation-needed."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-competition",
+        "label": "Competition",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Minions",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Released on the Minions DVD; no in-universe placement is stated, so it only follows the film as a release-order guess.",
+          "order_index": 17.5,
+          "relative_to": {
+            "after": "minions",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2015",
+          "end_date": null,
+          "year": 2015,
+          "note": "Wikipedia: \"Three short films were released in 2015 on the Blu-ray and DVD of Minions\" Heading \"(2015)\"; the page marks this entry citation-needed."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-binky-nelson-unpacified",
+        "label": "Binky Nelson Unpacified",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Minions",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"The Nelsons' youngest son Binky, having lost his pacifier after a successful robbery at a museum, sets out on a mission to retrieve it\". The Nelsons are from Minions, so it follows that film.",
+          "order_index": 18.75,
+          "relative_to": {
+            "after": "minions",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2015",
+          "end_date": null,
+          "year": 2015,
+          "note": "Wikipedia: \"Three short films were released in 2015 on the Blu-ray and DVD of Minions\" Heading \"(2015)\"; the page marks this entry citation-needed."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-mower-minions",
+        "label": "Mower Minions",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Unplaced (after Despicable Me 2 by release order)",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Shown with The Secret Life of Pets, which is not in this continuity, and no placement is stated. Release order puts it between Despicable Me 2 (2013) and Despicable Me 3 (2017).",
+          "order_index": 49.375,
+          "relative_to": {
+            "after": "despicable-me-2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2016",
+          "end_date": null,
+          "year": 2016,
+          "note": "Wikipedia: \"A short film titled Mower Minions was released in 2016 with The Secret Life of Pets, being the first short film to be released theatrically.\" No day given."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-santas-little-helpers",
+        "label": "Santa's Little Helpers",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Unplaced (after Despicable Me 3 by release order)",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Shipped with The Grinch, which is not in this continuity, and no placement is stated. Release order puts it after Despicable Me 3 (2017).",
+          "order_index": 55,
+          "relative_to": {
+            "after": "despicable-me-3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia heading \"(2019)\": \"Released on The Grinch DVD and Blu-ray.\" Month and day not given."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-minion-scouts",
+        "label": "Minion Scouts",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Unplaced (after Despicable Me 3 by release order)",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Wikipedia: \"When Margo, Agnes and Edith return from a scout camp, a group of Minions are entranced by the girls' merit badges\". No placement is stated, so it follows Despicable Me 3 as a release-order guess.",
+          "order_index": 57.5,
+          "relative_to": {
+            "after": "despicable-me-3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia heading \"(2019)\": \"Released on The Secret Life of Pets 2 DVD and Blu-ray.\" Month and day not given."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-minions-and-monsters",
+        "label": "Minions & Monsters",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Minions: The Rise of Gru",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "The Minions play a tabletop role-playing game; no placement is stated. It came with the Minions: The Rise of Gru home release, so it follows that film.",
+          "order_index": 25,
+          "relative_to": {
+            "after": "minions-rise-of-gru",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2021-06-11",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: \"Aired on NBC on June 11, 2021, and included in the Minions: The Rise of Gru DVD and Blu-ray.\" The page marks the air date citation-needed. This is the 2021 short, not the 2026 feature film."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mm-post-modern-minion",
+        "label": "Post Modern Minion",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Minions: The Rise of Gru",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "No in-universe placement is stated. It came with the Minions: The Rise of Gru home release, so it follows that film.",
+          "order_index": 27.5,
+          "relative_to": {
+            "after": "minions-rise-of-gru",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2022",
+          "end_date": null,
+          "year": 2022,
+          "note": "Wikipedia heading \"(2022)\": \"Released on the Minions: The Rise of Gru DVD and Blu-ray.\" Month and day not given."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "minions-holiday-special",
+    "title": "Minions Holiday Special",
+    "sort_title": null,
+    "type": "special",
+    "universe": "despicable-me",
+    "continuity": "dm-main",
+    "studio_brand": "illumination",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "nbc",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Minions_(film_series)&oldid=1390170431"
+    ],
+    "notes": "Half-hour NBC compilation of four Minion mini-movies with holiday interstitials featuring characters from The Secret Life of Pets and Sing.",
+    "units": [
+      {
+        "id": "minions-holiday-special",
+        "label": "Special",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Compilation of earlier mini-movies",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "A compilation of shorts that already have their own placement, with interstitials from other franchises. Placed after Despicable Me 3 as a release-order guess only.",
+          "order_index": 58.75,
+          "relative_to": {
+            "after": "despicable-me-3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2020-11-27",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia: \"The special aired on NBC on November 27, 2020.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Minions_(film_series)&oldid=1390170431"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "saturday-morning-minions",
+    "title": "Saturday Morning Minions",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "despicable-me",
+    "continuity": "dm-main",
+    "studio_brand": "illumination",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+    ],
+    "notes": "Slapstick 2D web cartoon of 40 episodes released weekly on Illumination's social media.",
+    "units": [
+      {
+        "id": "saturday-morning-minions",
+        "label": "Web short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Unplaced web series",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "A comedy slapstick cartoon with no story placement in the source. Placed after Despicable Me 3 as a release-order guess only.",
+          "order_index": 59.375,
+          "relative_to": {
+            "after": "despicable-me-3",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2021-06-09",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: \"Saturday Morning Minions is a comedy slapstick cartoon. It debuted in the United States on Illumination's social media on June 9, 2021, released weekly on Saturdays, and consists of 40 episodes.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Despicable_Me&oldid=1389854255"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

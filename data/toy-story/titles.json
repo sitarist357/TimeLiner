@@ -1517,5 +1517,733 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "lamp-life",
+    "title": "Lamp Life",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "toy-story",
+    "continuity": "toy-story-main",
+    "studio_brand": "pixar-animation-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "disney-plus",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Lamp Life",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186"
+    ],
+    "notes": "Pixar short that follows Bo Peep after she leaves Andy's house. Released on Disney+.",
+    "units": [
+      {
+        "id": "lamp-life",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between Toy Story 2 and Toy Story 3",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"Lamp Life reveals Bo Peep's fate after she left Andy's house, between the events of Toy Story 2 and Toy Story 3\". The source states the order but gives no year.",
+          "order_index": 25,
+          "relative_to": {
+            "after": "toy-story-2",
+            "before": "toy-story-3"
+          }
+        },
+        "release": {
+          "date": "2020-01-31",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia: \"It was released on Disney+ on January 31, 2020.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "forky-asks-a-question",
+    "title": "Forky Asks a Question",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "toy-story",
+    "continuity": "toy-story-main",
+    "studio_brand": "pixar-animation-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "disney-plus",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Forky Asks a Question",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+    ],
+    "notes": "Ten short episodes released weekly on Disney+, starring Forky from Toy Story 4.",
+    "units": [
+      {
+        "id": "forky-asks-a-question-e1",
+        "label": "Episode 1: What Is Money?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 95,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-11-12",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is Money?\", original air date 2019-11-12."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e2",
+        "label": "Episode 2: What Is a Friend?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 97.5,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-11-15",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is a Friend?\", original air date 2019-11-15."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e3",
+        "label": "Episode 3: What Is Art?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 98.75,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-11-22",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is Art?\", original air date 2019-11-22."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e4",
+        "label": "Episode 4: What Is Time?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.375,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-11-29",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is Time?\", original air date 2019-11-29."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e5",
+        "label": "Episode 5: What Is Love?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.688,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-12-06",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is Love?\", original air date 2019-12-06."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e6",
+        "label": "Episode 6: What Is a Computer?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.844,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-12-13",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is a Computer?\", original air date 2019-12-13."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e7",
+        "label": "Episode 7: What Is a Leader?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.922,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-12-20",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is a Leader?\", original air date 2019-12-20."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e8",
+        "label": "Episode 8: What Is a Pet?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.961,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2019-12-27",
+          "end_date": null,
+          "year": 2019,
+          "note": "Wikipedia episode table: \"What Is a Pet?\", original air date 2019-12-27."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e9",
+        "label": "Episode 9: What Is Cheese?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.981,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2020-01-03",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia episode table: \"What Is Cheese?\", original air date 2020-01-03."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "forky-asks-a-question-e10",
+        "label": "Episode 10: What Is Reading?",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"is set after the events of Toy Story 4\". No year is given.",
+          "order_index": 99.991,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2020-01-10",
+          "end_date": null,
+          "year": 2020,
+          "note": "Wikipedia episode table: \"What Is Reading?\", original air date 2020-01-10."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Forky_Asks_a_Question&oldid=1377108033"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "pixar-popcorn-toy-story",
+    "title": "Pixar Popcorn: Toy Story shorts",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "toy-story",
+    "continuity": "toy-story-main",
+    "studio_brand": "pixar-animation-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "disney-plus",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186",
+      "https://en.wikipedia.org/w/index.php?title=List_of_Pixar_shorts&oldid=1390512979"
+    ],
+    "notes": "Three Toy Story shorts in the Disney+ Pixar Popcorn series: one with the main toys and two Fluffy Stuff with Ducky and Bunny shorts.",
+    "units": [
+      {
+        "id": "pixar-popcorn-to-fitness-and-beyond",
+        "label": "To Fitness and Beyond",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "List of Pixar shorts names Toy Story 4 as the associated feature film for these shorts; no in-universe placement is stated, so they follow Toy Story 4.",
+          "order_index": 99.996,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2021",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: \"Pixar Popcorn features three Toy Story shorts, \"To Fitness and Beyond\", and two Fluffy Stuff with Ducky and Bunny shorts, \"Three Heads\" and \"Love\". They were released on January 21, 2021.\" The Cars article says January 22, 2021, so the day is left out."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Pixar_shorts&oldid=1390512979"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "pixar-popcorn-fluffy-stuff-three-heads",
+        "label": "Fluffy Stuff with Ducky and Bunny: Three Heads",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "List of Pixar shorts names Toy Story 4 as the associated feature film for these shorts; no in-universe placement is stated, so they follow Toy Story 4.",
+          "order_index": 99.998,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2021",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: \"Pixar Popcorn features three Toy Story shorts, \"To Fitness and Beyond\", and two Fluffy Stuff with Ducky and Bunny shorts, \"Three Heads\" and \"Love\". They were released on January 21, 2021.\" The Cars article says January 22, 2021, so the day is left out."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Pixar_shorts&oldid=1390512979"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "pixar-popcorn-fluffy-stuff-love",
+        "label": "Fluffy Stuff with Ducky and Bunny: Love",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 4",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "List of Pixar shorts names Toy Story 4 as the associated feature film for these shorts; no in-universe placement is stated, so they follow Toy Story 4.",
+          "order_index": 99.999,
+          "relative_to": {
+            "after": "toy-story-4",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2021",
+          "end_date": null,
+          "year": 2021,
+          "note": "Wikipedia: \"Pixar Popcorn features three Toy Story shorts, \"To Fitness and Beyond\", and two Fluffy Stuff with Ducky and Bunny shorts, \"Three Heads\" and \"Love\". They were released on January 21, 2021.\" The Cars article says January 22, 2021, so the day is left out."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186",
+          "https://en.wikipedia.org/w/index.php?title=List_of_Pixar_shorts&oldid=1390512979"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "toy-story-lunchbox-disaster",
+    "title": "Toy Story Back-to-School Lunchbox Disaster!",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "toy-story",
+    "continuity": "toy-story-main",
+    "studio_brand": "pixar-animation-studios",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "disney-plus",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186"
+    ],
+    "notes": "Three-minute Toy Story short released on Disney+ and the Disney Kids YouTube channel.",
+    "units": [
+      {
+        "id": "toy-story-lunchbox-disaster",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 3,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Toy Story 5",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "The source gives no in-universe placement. Placed after the latest Toy Story film as a release-order guess.",
+          "order_index": 110,
+          "relative_to": {
+            "after": "toy-story-5",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2026-08-10",
+          "end_date": null,
+          "year": 2026,
+          "note": "Wikipedia: \"Toy Story Back-to-School Lunchbox Disaster! is a three-minute short film released on Disney+ and the Disney Kids YouTube channel on August 10, 2026.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Toy_Story_(franchise)&oldid=1388825186"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

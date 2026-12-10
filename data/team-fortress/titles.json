@@ -816,5 +816,76 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "team-fortress-expiration-date",
+    "title": "Expiration Date",
+    "sort_title": null,
+    "type": "animated-film",
+    "universe": "team-fortress",
+    "continuity": "team-fortress-main",
+    "studio_brand": "valve",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "platform-not-stated",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Team_Fortress_2&oldid=1390455277"
+    ],
+    "notes": "Fifteen-minute animated short by Valve featuring the Engineer, a companion to Team Fortress 2.",
+    "units": [
+      {
+        "id": "team-fortress-expiration-date",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": 15,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "After Team Fortress 2",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "Wikipedia gives no in-universe placement; anchored after the game it is a companion to.",
+          "order_index": 35,
+          "relative_to": {
+            "after": "team-fortress-2",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2014-06-17",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia (Team Fortress 2): \"A fifteen-minute short, \"Expiration Date\", was released on June 17, 2014.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Team_Fortress_2&oldid=1390455277"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

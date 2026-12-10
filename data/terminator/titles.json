@@ -2826,5 +2826,148 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "terminator-salvation-machinima-series",
+    "title": "Terminator Salvation: The Machinima Series",
+    "sort_title": null,
+    "type": "animated-series",
+    "universe": "terminator",
+    "continuity": "terminator-main",
+    "studio_brand": "machinima",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "machinima",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Terminator Salvation: The Machinima Series",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Terminator_(franchise)&oldid=1389999471"
+    ],
+    "notes": "Six-episode Machinima web series (showrunner Andy Shapiro) following Blair Williams in Los Angeles in the war against the machines; it sits between Terminator 3 and Terminator Salvation in the franchise continuity chart.",
+    "units": [
+      {
+        "id": "terminator-salvation-machinima-series",
+        "label": "Web short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 2016
+          },
+          "end": {
+            "y": 2016
+          },
+          "label": "2016",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia: \"Set in 2016, years after Judgment Day\". The continuity chart lists it between Terminator 3 and Terminator Salvation.",
+          "order_index": 45,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2009-05-18",
+          "end_date": null,
+          "year": 2009,
+          "note": "Wikipedia web-series table: first released 2009-05-18, last released 2009-06-24, 6 episodes (Machinima)."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Terminator_(franchise)&oldid=1389999471"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "terminator-genisys-youtube-chronicles",
+    "title": "Terminator Genisys: The YouTube Chronicles",
+    "sort_title": null,
+    "type": "series",
+    "universe": "terminator",
+    "continuity": "terminator-genisys",
+    "studio_brand": "studio-not-stated",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "youtube",
+    "canon_tier": "adjacent",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": null,
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Terminator_(franchise)&oldid=1389999471"
+    ],
+    "notes": "Three-part promotional web series for Terminator Genisys in which YouTube stars stand with Arnold Schwarzenegger's T-800 against a T-360; made by Heresy, written by Jay Bushman.",
+    "units": [
+      {
+        "id": "terminator-genisys-youtube-chronicles",
+        "label": "Web short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Promotional (no story placement)",
+          "precision": "relative",
+          "confidence": "disputed",
+          "note": "A promotional comedy tie-in; Wikipedia gives no story position, so it is anchored after the film it promoted.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "terminator-genisys",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2015-06-22",
+          "end_date": null,
+          "year": 2015,
+          "note": "Wikipedia: \"Terminator Genisys: The YouTube Chronicles was released in three parts on June 22, 2015 to promote the fifth film, produced by Heresy.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Terminator_(franchise)&oldid=1389999471"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

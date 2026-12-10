@@ -3138,5 +3138,76 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "before-the-dawn-of-the-apes",
+    "title": "Before the Dawn of the Apes",
+    "sort_title": null,
+    "type": "series",
+    "universe": "planet-of-the-apes",
+    "continuity": "apes-reboot",
+    "studio_brand": "fox",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "youtube",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Before the Dawn of the Apes",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Planet_of_the_Apes&oldid=1388428373"
+    ],
+    "notes": "Three-part YouTube mini-series made to promote Dawn of the Planet of the Apes.",
+    "units": [
+      {
+        "id": "before-the-dawn-of-the-apes",
+        "label": "Web short",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Between Rise and Dawn",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"takes place between the 10 year time span from Rise of the Planet of the Apes to Dawn of the Planet of the Apes\". The page gives no year, so the placement is relative.",
+          "order_index": 15,
+          "relative_to": {
+            "after": "rise-of-the-planet-of-the-apes",
+            "before": "dawn-of-the-planet-of-the-apes"
+          }
+        },
+        "release": {
+          "date": "2014-07-01",
+          "end_date": null,
+          "year": 2014,
+          "note": "Wikipedia: \"Before the Dawn of the Apes is a three-part YouTube mini-series released in July 1, 2014 that takes place between the 10 year time span from Rise of the Planet of the Apes to Dawn of the Planet of the Apes, created in promotion of the latter.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Planet_of_the_Apes&oldid=1388428373"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]
