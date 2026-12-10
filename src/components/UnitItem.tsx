@@ -5,6 +5,7 @@ import { Checkbox } from '@/components/ui/checkbox';
 import { cn } from '@/lib/utils';
 import { RowMarker, markerMeaning } from './Marker';
 import { ConfidenceBadge } from './Badges';
+import { StayMarker } from './CreditScenes';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { connectionsFor, describeConnection } from '@/domain/views';
 import { Link2 } from 'lucide-react';
@@ -69,6 +70,7 @@ export function UnitItem({ row, meta = 'release', compact = false, part }: { row
           </TooltipContent>
         </Tooltip>
       )}
+      {!compact && <StayMarker unit={row.unit} />}
       {!compact && iu.confidence !== 'stated' && meta !== 'release' && <ConfidenceBadge c={iu.confidence} small note={iu.note} unitKey={row.key} />}
       {!compact && <span className="hidden text-xs text-muted-foreground md:inline">{label.platform(row.platform)}</span>}
     </li>

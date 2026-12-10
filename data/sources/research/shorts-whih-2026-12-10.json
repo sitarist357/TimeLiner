@@ -1,0 +1,47 @@
+{
+ "new_studios": [],
+ "shorts": [
+  {
+   "universe": "marvel",
+   "id": "whih-newsfront",
+   "title": "WHIH Newsfront",
+   "type": "series",
+   "continuity": "mcu",
+   "studio": "marvel-studios",
+   "platform": "youtube",
+   "canon_tier": "core",
+   "franchises": ["avengers"],
+   "enwiki": "WHIH Newsfront",
+   "wikidata": null,
+   "source_urls": ["https://en.wikipedia.org/w/index.php?title=WHIH_Newsfront&oldid=1389457517"],
+   "notes": "In-universe news web series by Marvel Studios (with Google), made as viral marketing for Ant-Man and Captain America: Civil War. Leslie Bibb returns as Christine Everhart; Al Madrigal plays Will Adams. Wikipedia: the videos \"deal with major events depicted in the MCU's films and television series\". 10 videos.",
+   "in_universe": { "label": "2015", "note": "", "after": "avengers-age-of-ultron" },
+   "units": [
+    {
+     "id": "whih-newsfront-ant-man-campaign",
+     "label": "Ant-Man campaign (5 videos)",
+     "date": "2015-07-02",
+     "note": "Wikipedia episode table: first video (\"WHIH Newsfront Promo\") 2015-07-02, last (\"WHIH EXCLUSIVE: Scott Lang Interview\") 2015-07-16, on YouTube.",
+     "runtime_min": null,
+     "in_universe": { "label": "2015, between Age of Ultron and Ant-Man", "precision": "year", "confidence": "inferred", "start": { "y": 2015 },
+       "note": "Wikipedia: the 2015 videos focus \"on the immediate aftermath of Avengers: Age of Ultron, while leading up to the events of Ant-Man\" (Sokovia relief, Scott Lang's coming release). Year from those films (2015 in this dataset).",
+       "after": "avengers-age-of-ultron", "before": "ant-man-scott-lang-small-time-tie-in-comic" }
+    },
+    {
+     "id": "whih-newsfront-civil-war-campaign",
+     "label": "Civil War campaign (5 videos)",
+     "date": "2016-04-22",
+     "note": "Wikipedia episode table: first video (\"AVENGERS IMPACT: A WHIH Newsfront Special Report\") 2016-04-22, last two (President Ellis interview; \"Attack in Lagos\") 2016-05-03, on YouTube.",
+     "runtime_min": null,
+     "in_universe": { "label": "2016, just before Civil War", "precision": "year", "confidence": "inferred", "start": { "y": 2016 },
+       "note": "Wikipedia: the 2016 videos focus \"on the Avengers and the political issues surrounding them\" for Captain America: Civil War; the last one breaks the news of the attack in Lagos, \"as depicted in Captain America: Civil War\". Placed just before the film; year from the film (2016).",
+       "after": "the-defenders-s1", "before": "captain-america-civil-war-prelude-infinite-comic-crossroads-tie-in-comic" }
+    }
+   ],
+   "links": [
+    { "to": "ant-man", "kind": "feeds-into", "note": "Viral marketing for this film" },
+    { "to": "captain-america-civil-war", "kind": "feeds-into", "note": "Viral marketing for this film; the last video is the film's Lagos attack" }
+   ]
+  }
+ ]
+}

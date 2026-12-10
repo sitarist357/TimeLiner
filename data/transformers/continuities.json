@@ -400,5 +400,70 @@
     "description": "2021 series is a fresh restart; not stated to be in-continuity with the TV series or the 2006 IDW miniseries.",
     "source_urls": [],
     "notes": ""
+  },
+  {
+    "id": "tf-prime-wars",
+    "universe": "transformers",
+    "name": "Prime Wars Trilogy (Combiner Wars, Titans Return, Power of the Primes)",
+    "short_name": "Prime Wars Trilogy",
+    "order": 14,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The three web series of the Prime Wars Trilogy as one continuing story. Wikipedia: \"The main story line is set in an alternate Transformers: Generation 1 continuity.\" Kept apart from the G1 cartoon continuity.",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Transformers%3A_Prime_Wars_Trilogy&oldid=1383771330",
+      "https://en.wikipedia.org/w/index.php?title=Transformers%3A_Combiner_Wars&oldid=1377107939",
+      "https://en.wikipedia.org/w/index.php?title=Transformers%3A_Titans_Return&oldid=1377107971",
+      "https://en.wikipedia.org/w/index.php?title=Power_of_the_Primes&oldid=1372478655"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "tf-cyberworld",
+    "universe": "transformers",
+    "name": "Transformers: Cyberworld (2025-)",
+    "short_name": "Transformers: Cyberworld",
+    "order": 15,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The Transformers: Cyberworld web series on YouTube, its own setting apart from other Transformers continuities. Wikipedia: \"Autobots and Decepticons alike find themselves flung into the mysterious and unknown Cyberworld.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Transformers%3A_Cyberworld&oldid=1389982514"
+    ],
+    "notes": ""
   }
 ]

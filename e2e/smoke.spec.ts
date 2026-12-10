@@ -69,6 +69,18 @@ test.describe('TimeLiner smoke', () => {
     await expect(drawer.getByText(/Official Timeline/)).toBeVisible();
   });
 
+  test('credit scenes: marker on the entry, scenes hidden in the details until revealed (R-112)', async ({ page }) => {
+    await page.goto('/?u=marvel&c=mcu');
+    await expect(page.locator('[data-unit="thor-ragnarok"] [data-credit-scenes="both"]')).toBeVisible();
+    await page.goto('/?u=marvel&c=mcu&unit=iron-man');
+    const drawer = page.getByRole('dialog');
+    await expect(drawer.getByRole('heading', { name: 'Credit scenes (1)' })).toBeVisible();
+    await expect(drawer.getByText('1 post-credits scene.')).toBeVisible();
+    await expect(drawer.getByText(/Avenger Initiative/)).toHaveCount(0);
+    await drawer.getByRole('button', { name: /Hidden until you mark this done/ }).click();
+    await expect(drawer.getByText(/Avenger Initiative/)).toBeVisible();
+  });
+
   test('details expand to the full window and back; shortcuts work and are listed', async ({ page, isMobile }) => {
     test.skip(isMobile, 'phones have no keyboard shortcuts and the panel is already full width');
     await page.goto('/?u=marvel&c=mcu&unit=iron-man');

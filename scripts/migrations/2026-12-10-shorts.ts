@@ -25,8 +25,23 @@ interface Spec {
 // --spec <file> applies another list; --dry checks it against the dataset without writing (used while reviewing).
 const arg = (k: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const DRY = process.argv.includes('--dry');
-const SPEC = arg('--spec') ?? 'data/sources/research/shorts-2026-12-10.json';
-const spec: { new_studios: any[]; shorts: Spec[] } = read(SPEC);
+// The second list (R-109) adds shorts that needed new continuities; it carries those and new platforms too.
+const SPECS = arg('--spec') ? [arg('--spec')!] : ['data/sources/research/shorts-2026-12-10.json', 'data/sources/research/shorts-d104-2026-12-10.json', 'data/sources/research/shorts-whih-2026-12-10.json'];
+for (const SPEC of SPECS) {
+const spec: { new_studios: any[]; new_platforms?: any[]; new_continuities?: any[]; shorts: Spec[] } = read(SPEC);
+
+const platformsFile = 'data/registry/platforms.json';
+const platformList: any[] = read(platformsFile);
+const newPlatforms = (spec.new_platforms ?? []).filter((p) => !platformList.some((x) => x.id === p.id));
+if (newPlatforms.length) save(platformsFile, [...platformList, ...newPlatforms]);
+const dirOf0 = new Map<string, string>((read('data/universes.json') as any[]).map((u) => [u.id, u.data_dir]));
+for (const c of spec.new_continuities ?? []) {
+  const cfile = `data/${dirOf0.get(c.universe) ?? c.universe}/continuities.json`;
+  const raw = read(cfile); const list: any[] = Array.isArray(raw) ? raw : raw.continuities;
+  if (list.some((x) => x.id === c.id)) continue;
+  list.push(c);
+  save(cfile, Array.isArray(raw) ? list : { ...raw, continuities: list });
+}
 
 const studiosFile = 'data/registry/studios.json';
 const studios: any[] = read(studiosFile);
@@ -110,4 +125,5 @@ for (const [u, list] of byUniverse) {
   }
   if (changed) save(tfile, Array.isArray(raw) ? titles : { ...raw, titles });
 }
-console.log(`${DRY ? '[dry] ' : ''}studios added: ${studiosAdded}; shorts added: ${added}`);
+console.log(`${DRY ? '[dry] ' : ''}${SPEC}: studios added: ${studiosAdded}; shorts added: ${added}`);
+}

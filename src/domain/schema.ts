@@ -197,6 +197,26 @@ export const Segment = z.object({
   note: z.string().default(''),
 });
 
+/** A scene during or after the end credits (R-112). The summary is a spoiler: the UI hides it until the unit is done. */
+export const CreditSceneKind = z.enum(['mid-credits', 'post-credits']);
+export const CreditScene = z.object({
+  kind: CreditSceneKind,
+  summary: z.string().min(1),
+  /** Tag ids (characters) seen in the scene. */
+  characters: z.array(slug),
+  /** Title ids where the scene is followed up, as the source says. */
+  pays_off: z.array(slug),
+  note: z.string(),
+  /** Only when it differs from the unit's credit_scenes.source_url. */
+  source_url: url.nullable(),
+});
+export const CreditScenes = z.object({
+  /** In screen order. Empty = the source says there are none (absent field = not checked yet). */
+  scenes: z.array(CreditScene),
+  source_url: url,
+  note: z.string(),
+});
+
 export const Unit = z.object({
   id: slug,
   label: z.string(), // e.g. "Film", "Season 1", "Season 1, ep. 1"
@@ -221,6 +241,8 @@ export const Unit = z.object({
   }),
   status: Status,
   groupings: z.record(z.string(), slug.nullable()).default({}),
+  /** Mid- and post-credits scenes (R-112). Absent = not checked; `scenes: []` = checked, none. */
+  credit_scenes: CreditScenes.optional(),
   /** Arcs (or other sub-ranges) inside this unit, in order. Optional: absent = none. */
   segments: z.array(Segment).optional(),
   /** Print: the chapters this volume collects, in order, as the cited chapter list gives them. */
@@ -449,6 +471,8 @@ export type TitleType = z.infer<typeof TitleType>;
 export type Money = z.infer<typeof Money>;
 export type Status = z.infer<typeof Status>;
 export type Credit = z.infer<typeof Credit>;
+export type CreditScene = z.infer<typeof CreditScene>;
+export type CreditScenes = z.infer<typeof CreditScenes>;
 export type CreditRole = z.infer<typeof CreditRole>;
 export type WorldMap = z.infer<typeof WorldMap>;
 export type MapPlace = z.infer<typeof MapPlace>;

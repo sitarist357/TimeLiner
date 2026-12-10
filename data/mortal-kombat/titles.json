@@ -2915,5 +2915,116 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "mk-legacy",
+    "title": "Mortal Kombat: Legacy",
+    "sort_title": null,
+    "type": "series",
+    "universe": "mortal-kombat",
+    "continuity": "mk-legacy",
+    "studio_brand": "warner-premiere",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "youtube",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Mortal Kombat: Legacy",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy&oldid=1388431051"
+    ],
+    "notes": "Live-action web series directed by Kevin Tancharoen, first released on Machinima.com's YouTube channel; season 1 is a set of character prequels, season 2 covers the tournament.",
+    "units": [
+      {
+        "id": "mk-legacy-s1",
+        "label": "Season 1",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Before the first game's tournament",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"The first season of Mortal Kombat: Legacy is a prequel to the original game\" with nonlinear episodes; no calendar date is given.",
+          "order_index": 10,
+          "relative_to": {
+            "after": null,
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2011-04-11",
+          "end_date": null,
+          "year": 2011,
+          "note": "Wikipedia: \"It debuted on Machinima.com's YouTube channel on April 11, 2011.\" Season 1 final episode: July 24, 2011."
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy&oldid=1388431051"
+        ],
+        "notes": ""
+      },
+      {
+        "id": "mk-legacy-s2",
+        "label": "Season 2",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "The tournament itself",
+          "precision": "relative",
+          "confidence": "inferred",
+          "note": "Wikipedia: \"The second season covers the tournament itself\" so it follows season 1, which is the build-up. No calendar date is given.",
+          "order_index": 20,
+          "relative_to": {
+            "after": "mk-legacy-s1",
+            "before": null
+          }
+        },
+        "release": {
+          "date": "2013-09-26",
+          "end_date": null,
+          "year": 2013,
+          "note": "Wikipedia: \"The second season was released in its entirety on September 26, 2013.\""
+        },
+        "status": "released",
+        "groupings": {},
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy&oldid=1388431051"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

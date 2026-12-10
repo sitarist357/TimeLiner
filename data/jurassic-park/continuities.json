@@ -61,5 +61,37 @@
       "https://en.wikipedia.org/w/index.php?title=Jurassic_Park_(franchise)&oldid=1388102810"
     ],
     "notes": ""
+  },
+  {
+    "id": "jp-lego",
+    "universe": "jurassic-park",
+    "name": "LEGO Jurassic World (special and miniseries)",
+    "short_name": "LEGO Jurassic World",
+    "order": 3,
+    "kind": "shared",
+    "calendar": {
+      "kind": "gregorian"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "The animated LEGO Jurassic World special and miniseries, kept apart from the films' own timeline. Wikipedia: \"Set in 2012 and inspired by the Lego toyline, the show is a direct followup to the Lego Jurassic World: The Secret Exhibit television special\".",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Lego_Jurassic_World%3A_The_Secret_Exhibit&oldid=1387230228",
+      "https://en.wikipedia.org/w/index.php?title=Lego_Jurassic_World%3A_Legend_of_Isla_Nublar&oldid=1387230224"
+    ],
+    "notes": ""
   }
 ]

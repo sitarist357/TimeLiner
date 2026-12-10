@@ -203,3 +203,11 @@
 - [x] Community links per universe (subreddits, Discord servers, fan wikis) behind a Community button (2026-12-04)
 - [x] Community research ran out of web searches: replaced by discovery by name (scripts/fetch/community-discover.ts: Reddit archive prefix lookup and Fandom search), no web searches needed
 - [x] Community links go stale: scripts/check-community.ts reports bad links in the monthly data audit; refresh with scripts/fetch/community*.ts then scripts/build/apply-community.ts
+
+## Credit scenes and events (R-112, design: docs/superpowers/specs/2026-12-10-credit-scenes-events-design.md)
+- [x] A: `credit_scenes` on units, integrity, drawer section, "stay for the credits" marker, spoiler hiding, tab order
+- [x] B (start): MCU films and specials
+- [ ] B: other franchises with credit scenes (Sony Spider-Man, Fox X-Men, DCEU/DCU, Pixar, Fast & Furious, MonsterVerse, Transformers, Marvel Disney+ series episodes…)
+- [ ] C: Events & scenes tab (in-universe axis, filters, setup → payoff threads, "still waiting")
+- [ ] D: events data beyond One Piece
+- [ ] Blade Runner: community links (`scripts/fetch/community*.ts`)

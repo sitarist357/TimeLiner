@@ -283,5 +283,36 @@
       "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat_Legends:_Snow_Blind&oldid=1354705567"
     ],
     "notes": ""
+  },
+  {
+    "id": "mk-legacy",
+    "universe": "mortal-kombat",
+    "name": "Mortal Kombat: Legacy (web series)",
+    "short_name": "Mortal Kombat: Legacy",
+    "order": 10,
+    "kind": "shared",
+    "calendar": {
+      "kind": "ordered-only"
+    },
+    "branches": [
+      {
+        "id": "main",
+        "label": "Main",
+        "marker": "dot",
+        "description": "",
+        "placeable": true,
+        "parent": null,
+        "diverges_at": null,
+        "merges_into": null,
+        "is_main": true
+      }
+    ],
+    "grouping_schemes": [],
+    "alt_orders": [],
+    "description": "Kevin Tancharoen's Mortal Kombat: Legacy web series (2011 and 2013), a separate telling from the games and films. Wikipedia: \"Mortal Kombat: Legacy is an American web series adapted from the Mortal Kombat video game franchise.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=Mortal_Kombat%3A_Legacy&oldid=1388431051"
+    ],
+    "notes": ""
   }
 ]

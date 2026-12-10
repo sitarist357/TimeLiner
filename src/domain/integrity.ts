@@ -166,6 +166,18 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
         if (!c.grouping_schemes.includes(k)) err('ref-grouping', w, `grouping "${k}" not used by continuity ${c.id}`);
         else if (v && !u?.grouping_schemes.find((g) => g.id === k)?.values.some((x) => x.id === v)) err('ref-grouping-value', w, `"${v}" not a value of ${k}`);
       }
+      // credit scenes (R-112): known characters and payoff titles; mid-credits scenes come before post-credits ones
+      if (unit.credit_scenes) {
+        let post = false;
+        unit.credit_scenes.scenes.forEach((sc, i) => {
+          const sw = `${w} credit scene ${i + 1}`;
+          for (const ch of sc.characters) if (!tags.has(ch)) err('ref-character', sw, `character "${ch}" unknown`);
+          for (const p of sc.pays_off) if (!titles.has(p)) err('ref-link', sw, `pays off in unknown title "${p}"`);
+          if (sc.kind === 'post-credits') post = true;
+          else if (post) err('credit-scene-order', sw, 'mid-credits scene listed after a post-credits scene');
+        });
+        if (unit.status !== 'released' && unit.credit_scenes.scenes.length) warn('credit-scene-unreleased', w, 'credit scenes on an unreleased unit');
+      }
       // segments (arcs inside a unit): known schemes and values, ordered ranges, inside the unit's episode span
       if (unit.segments?.length) {
         // Overall episode numbers: this unit covers (sum of earlier units' episode counts) + 1 ... + its own count.

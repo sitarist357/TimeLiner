@@ -13,6 +13,8 @@ import { isTyping } from '@/app/Shortcuts';
 import { openFeedback } from './Feedback';
 import { ConfidenceBadge } from './Badges';
 import { RowMarker, markerMeaning } from './Marker';
+import { CreditScenesSection } from './CreditScenes';
+import { creditSceneSources } from '@/domain/creditScenes';
 import { SpoilerText } from './SpoilerText';
 import { Credits } from './Credits';
 import { PlatformReleases } from './PlatformReleases';
@@ -145,7 +147,7 @@ export function DetailDrawer() {
   const Verb = verb[0]!.toUpperCase() + verb.slice(1);
   const isPrint = row ? isPrintMedium(row.medium) : false;
   // Numbered source list; facts with their own source (e.g. word counts) cite it Wikipedia-style: [n].
-  const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...(row.unit.segments ?? []).map((x) => x.source_url), ...row.title.source_urls])] : [];
+  const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...(row.unit.segments ?? []).map((x) => x.source_url), ...creditSceneSources(row.unit), ...row.title.source_urls])] : [];
   const cite = (url: string | null) => {
     const n = url ? sources.indexOf(url) + 1 : 0;
     if (!row || !n) return null;
@@ -238,6 +240,11 @@ export function DetailDrawer() {
               </dl>
               <PlatformReleases releases={row.unit.platform_releases ?? []} cite={cite} />
               <Viewership unit={row.unit} unitKey={row.key} cite={cite} />
+              {row.unit.credit_scenes && (
+                <Section title={row.unit.credit_scenes.scenes.length ? `Credit scenes (${row.unit.credit_scenes.scenes.length})` : 'Credit scenes'}>
+                  <CreditScenesSection row={row} cite={cite} go={go} />
+                </Section>
+              )}
               {conns.length > 0 && (
                 <Section title={`Connections (${conns.length})`}>
                   <ul className="space-y-1.5 text-sm">
