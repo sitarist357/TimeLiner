@@ -1542,3 +1542,34 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
   - King Kong 1933 and Shin Godzilla state no years.
 - **Tokyo Ghoul** (69, manga): Tokyo Ghoul Wiki "Timeline". Years count from the Steel Beam Incident (0 = SBI, before negative), as the units do.
 - **Not added:** Jack Ryan (the source lists novels under years without describing events), the Dark Tower (5 events, no timeline page), TMNT and Digimon (no dated timeline pages).
+
+## Date fixes from the event research (2026-12-11)
+`scripts/migrations/2026-12-11-date-fixes.ts`:
+- **JoJo manga volumes:** all 80 sat on the whole saga's 1880–2011 range, so every volume started at 1880. Each volume now has its own part's setting. Volume → part comes from Wikipedia "List of JoJo's Bizarre Adventure volumes" (the part articles' volume tables; Stone Ocean is numbered "1 (64)"–"17 (80)"):
+  - Parts 1–2: 1880s; 1938–39.
+  - Part 3: 1987–88, `disputed`. The article: "In Japan, 1987", later "changed to 1988"; the JoJo Wiki says 1988–89.
+  - Parts 4–6: 1999; 2001; 2011–12.
+- **Stardust Crusaders anime season (jojo-anime-s2):** stays at 1987, but its confidence changes from stated to `disputed` because of the same retcon.
+- **The Lost World (novel):** stays at 1993 (Wikipedia: the opening lecture), and becomes `disputed`. The Jurassic Park Wiki dates the incident to March 1995, and both are cited.
+- **The Mystery Knight:** no change. It is already `disputed`: its wiki page says 212 AC, the wiki timeline 211.
+
+## Deeper event sets and more credit scenes (2026-12-11)
+**Events, added to existing sets** (merged into the same `events-<universe>.json` archives):
+- **Halo:** 33 → 126, from Halopedia year pages 2160–2559 and battle pages. Three earlier events from the stub timeline are now `disputed`, with the newer pages cited:
+  - The war's start: first contact on 11 Feb 2525.
+  - The end of the Harvest campaign: 2531.
+  - Harvest's glassing: during the 2525 assault.
+- **Doctor Who:** 27 → 73, from TARDIS Wiki story settings and the "UNIT dating controversy" page. About 15 events are `disputed`, with both values given.
+- **MonsterVerse:** 19 → 55, from Wikizilla film, series, episode and comic pages. Arithmetic-derived years are `inferred`. The Skull Island series (1992 or 1993) is `disputed`.
+- **Fate:** 24 → 51: FGO Lostbelt and singularity times, Chaldea history, and the Moon Cell (`disputed`, 1973 vs 2032). Shimosa's Kan'ei-era date and the unclear Lostbelt years are skipped.
+- **Cosmere:** 21 → 58, from more Coppermind Roshar pages. Year only, because Rosharan months and days don't fit the date fields.
+
+**Credit scenes, stage B** (84 → 136 units): `data/sources/research/credit-scenes-*.json`; second files (`-2`) for universes that already had one.
+- **Marvel:** Disney+ series seasons, from Wikipedia's "Mid-credits and post-credits scenes in the MCU". Each scene is listed under its season, with the episode named. The source doesn't say mid or post for TV, so these are recorded as post-credits. Also Daredevil (2003) and The Amazing Spider-Man.
+- **DC:** Suicide Squad (2016).
+- **Godzilla (Toho):** four films.
+- **Live-action:** Ghostbusters, Kingsman, Sonic, Hellboy (2019), Evil Dead, Insidious, Scream VI, Resident Evil and Saw X.
+- **Animated:** Despicable Me, Kung Fu Panda, Ice Age, Mario, Minecraft, Frozen, Puss in Boots, Toy Story and Cars 3.
+- **Sources:** Wikipedia's plot guideline usually leaves credit scenes out, so many animated entries cite fan wikis (with oldid).
+- **Credits backdrops left out:** sequences played over the credits are not scenes, so Cars' car spoofs, Toy Story 3's Sunnyside epilogue and Cars 2's world tour are not listed. Toy Story 2's blooper reel is kept.
+- **Unchecked:** units with no source describing a scene stay unchecked. None was recorded as "no scenes" without an explicit statement.

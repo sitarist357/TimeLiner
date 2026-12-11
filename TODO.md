@@ -207,17 +207,19 @@
 ## Credit scenes and events (R-112, design: docs/superpowers/specs/2026-12-10-credit-scenes-events-design.md)
 - [x] A: `credit_scenes` on units, integrity, drawer section, "stay for the credits" marker, spoiler hiding, tab order
 - [x] B (start): MCU films and specials
-- [ ] B: other franchises with credit scenes (Sony Spider-Man, Fox X-Men, DCEU/DCU, Pixar, Fast & Furious, MonsterVerse, Transformers, Marvel Disney+ series episodes…)
+- [x] B (2026-12-11): Marvel Disney+ series, Sonic, Ghostbusters, Kingsman, Toho Godzilla, horror franchises, Illumination/DreamWorks/Pixar films (136 units in all)
+- [ ] B (next): films whose Wikipedia pages are silent (Fox X-Men, Raimi Spider-Man, DCU Superman/Peacemaker, Transformers, MIB, TMNT); needs another source (fan wikis or a curated list)
 - [x] C: Events & scenes tab (story order, filters by kind/character/text, hidden summaries, "followed up in" and "set up by" links)
 - [ ] C follow-up: "still waiting" list (needs a sourced payoff status per scene: followed up / not yet / dropped); threads in the Connections view
 - [x] D (batch 1): events for Star Wars, The Witcher, Middle-earth, A Song of Ice and Fire, Wizarding World, MCU, Star Trek, Halo, Dune, Avatar (700 events; `shown_in` links events to the films and series that show them)
 - [x] D (batch 2): Fallout, Mass Effect, MonsterVerse, Terminator, Alien/Predator, Assassin's Creed, Elder Scrolls, Resident Evil, Metal Gear, Gundam UC, Doctor Who (621 events)
-- [ ] D (next): DCEU/DCU (needs an event-level source), more universes; short sets to deepen: Halo 33, MonsterVerse 19, Doctor Who 27; MCU Phase 5-6 years
+- [x] D (deepen, 2026-12-11): Halo 126, Doctor Who 73, MonsterVerse 55, Fate 51, Cosmere 58
+- [ ] D (next): MCU Phase 5-6 years; Hellboy (6) needs a dated source
 - [x] D (batch 3): Dragon Ball, FMA, Attack on Titan, JoJo, Castlevania, Vinland Saga, Outlander, Kingdom, Cosmere, Final Fantasy, Transformers, Hellboy (669 events)
 - [x] D (batch 4): Bleach, Jujutsu Kaisen, Planet of the Apes, Matrix, Jurassic Park, Dr. Stone, Riordanverse, Sherlock Holmes, Fate, Hunter x Hunter (556 events)
 - [x] D (batch 5): DC (Arrowverse, Smallville, Watchmen HBO/2009, Dark Knight trilogy), Godzilla Toho eras, Tokyo Ghoul (304 events)
 - [ ] Events still without a usable dated source: DCEU/DCU, The Batman, Demon Slayer, Sailor Moon, Jack Ryan, Dark Tower, TMNT, Digimon
-- [ ] Jurassic Park: The Lost World novel unit at 1993 vs the wiki's March 1995; re-check
-- [ ] JoJo: manga units all sit at 1880, and the Stardust Crusaders anime unit is at 1987 vs the wiki's 1988-89; re-check the in-universe placement
+- [x] Jurassic Park: The Lost World novel 1993 vs 1995, now disputed with both sources (2026-12-11)
+- [x] JoJo: manga volumes placed per part; Stardust Crusaders disputed (1987 vs the 1988 retcon) (2026-12-11)
 - [ ] Branch-scoped events (Terminator's Judgment Day dates per branch)
 - [ ] Blade Runner: community links (`scripts/fetch/community*.ts`)
