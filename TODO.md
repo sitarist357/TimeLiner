@@ -102,7 +102,7 @@
   Stage 12 superhero (The Boys, Spider-Verse, Invincible, Hellboy); Stage 13 horror; anime/tokusatsu; books B4+.
 - [x] Recommended watch orders for the newer universes (Riordan, Middle-earth, Bond, F&F, Arrowverse, Wheel of Time).
 - [ ] Bond continuation novels beyond Licence Renewed / Carte Blanche (D-45).
-- [ ] Per-season split for Guardians of the Galaxy (2015) and Spider-Man (2017) animated (episode lists not found yet).
+- [x] Per-season split for Guardians of the Galaxy (2015) and Spider-Man (2017) animated (2026-12-11; per-episode viewership still empty).
 - [ ] TV cameos at episode level (fan wikis record them on episode pages).
 - [ ] Cameo-only characters from fan wikis in the Characters picker (they have no Wikidata id yet).
 - [ ] DC not yet researched: motion comics, small web series, unaired pilots.
@@ -176,7 +176,7 @@
 - [x] R-88 Marvel comics gaps: 70 series incl. 2099, MC2, New Universe, 1602, Earth X
 - [x] R-89 DC comics gaps: 93 series incl. Justice League, Injustice, DCeased, WildStorm, Vertigo, Kingdom Come
 - [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
-- [ ] Studios still not stated: about 50 titles (no Wikipedia article, no infobox value, or distributor only)
+- [ ] Studios still not stated: 34 titles after the 2026-12-11 pass (47 filled; list with reasons under "unresolved" in data/sources/research/studio-fill-2026-12-11.json). Bourne novels: Open Library may settle them.
 
 ## Data audits (R-93, R-94; 2026-12-02)
 - [x] R-93 type filter opens a continuity that has that type; dropdowns wrap; `npm run lint:order`
@@ -218,8 +218,11 @@
 - [x] D (batch 3): Dragon Ball, FMA, Attack on Titan, JoJo, Castlevania, Vinland Saga, Outlander, Kingdom, Cosmere, Final Fantasy, Transformers, Hellboy (669 events)
 - [x] D (batch 4): Bleach, Jujutsu Kaisen, Planet of the Apes, Matrix, Jurassic Park, Dr. Stone, Riordanverse, Sherlock Holmes, Fate, Hunter x Hunter (556 events)
 - [x] D (batch 5): DC (Arrowverse, Smallville, Watchmen HBO/2009, Dark Knight trilogy), Godzilla Toho eras, Tokyo Ghoul (304 events)
-- [ ] Events still without a usable dated source: DCEU/DCU, The Batman, Demon Slayer, Sailor Moon, Jack Ryan, Dark Tower, TMNT, Digimon
+- [ ] Events still without a usable dated source: The Batman (Reeves), Demon Slayer, Jack Ryan, Dark Tower, TMNT, Digimon (DCEU, DCU, Sailor Moon done 2026-12-11)
 - [x] Jurassic Park: The Lost World novel 1993 vs 1995, now disputed with both sources (2026-12-11)
 - [x] JoJo: manga volumes placed per part; Stardust Crusaders disputed (1987 vs the 1988 retcon) (2026-12-11)
-- [ ] Branch-scoped events (Terminator's Judgment Day dates per branch)
-- [ ] Blade Runner: community links (`scripts/fetch/community*.ts`)
+- [x] Branch-scoped events (Terminator's Judgment Day dates per branch) (2026-12-11)
+- [x] Blade Runner: community links (r/bladerunner, Off-world wiki; 2026-12-11)
+- [ ] Wheel of Time short works not in the data: New Spring novella (Legends, 1998-08-25), "River of Souls" (Unfettered, 2013-06-21), "The Strike at Shayol Ghul" (1996); Winter Dragon's day still unconfirmed
+- [x] Unaired DC pilots (R-114): "unaired" status, kept off timelines (2026-12-11)
+- [ ] Viewership per episode for the new Guardians (2015) and Spider-Man (2017) season units

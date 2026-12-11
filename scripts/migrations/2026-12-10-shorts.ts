@@ -21,12 +21,14 @@ interface Spec {
   source_urls: string[]; notes: string; runtime_min?: number | null;
   release?: { date: string | null; year?: number; note: string }; in_universe: Placement; units?: UnitSpec[];
   links?: { to: string; kind: string; note: string }[];
+  /** Default released. "unaired": made but never released (e.g. unsold pilots); kept off every timeline. */
+  status?: 'released' | 'unaired';
 }
 // --spec <file> applies another list; --dry checks it against the dataset without writing (used while reviewing).
 const arg = (k: string) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };
 const DRY = process.argv.includes('--dry');
 // The second list (R-109) adds shorts that needed new continuities; it carries those and new platforms too.
-const SPECS = arg('--spec') ? [arg('--spec')!] : ['data/sources/research/shorts-2026-12-10.json', 'data/sources/research/shorts-d104-2026-12-10.json', 'data/sources/research/shorts-whih-2026-12-10.json', 'data/sources/research/shorts-extras-2026-12-10.json'];
+const SPECS = arg('--spec') ? [arg('--spec')!] : ['data/sources/research/shorts-2026-12-10.json', 'data/sources/research/shorts-d104-2026-12-10.json', 'data/sources/research/shorts-whih-2026-12-10.json', 'data/sources/research/shorts-extras-2026-12-10.json', 'data/sources/research/shorts-dc-extras-2026-12-11.json', 'data/sources/research/unaired-dc-pilots-2026-12-11.json'];
 for (const SPEC of SPECS) {
 const spec: { new_studios: any[]; new_platforms?: any[]; new_continuities?: any[]; shorts: Spec[] } = read(SPEC);
 
@@ -101,7 +103,7 @@ for (const [u, list] of byUniverse) {
         confidence: p.confidence ?? 'inferred', note: p.note, order_index: pos.order, relative_to: rel,
       },
       release: { date, end_date: null, year: yearOf(date, year), note },
-      status: 'released', groupings: pos.groupings, platform_or_network: null, source_keys: {}, source_urls: s.source_urls, notes: '',
+      status: s.status ?? 'released', groupings: pos.groupings, platform_or_network: null, source_keys: {}, source_urls: s.source_urls, notes: '',
     };
   };
   for (const s of list) {
@@ -114,7 +116,7 @@ for (const [u, list] of byUniverse) {
     const title = {
       id: s.id, title: s.title, sort_title: null, type: s.type, universe: u, continuity: s.continuity, studio_brand: s.studio,
       label: null, also_labels: [], platform_or_network: s.platform, canon_tier: s.canon_tier ?? 'core', characters: [],
-      franchises: s.franchises ?? [], status: 'released',
+      franchises: s.franchises ?? [], status: s.status ?? 'released',
       external_ids: { enwiki: s.enwiki ?? null, wikidata: s.wikidata ?? null, tmdb: null, imdb: null },
       source_urls: s.source_urls, notes: s.notes, units: [] as any[], links: s.links ?? [], credits: [], constituents: [],
     };

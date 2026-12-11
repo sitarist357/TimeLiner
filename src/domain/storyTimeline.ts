@@ -22,10 +22,10 @@ const scenesOf = (r: Row): StoryItem[] => {
 
 /** Sections in story order holding the continuity's events and its entries' credit scenes; empty sections dropped.
  *  Entries with scenes but no story position go in a last "No fixed point" section. */
-export function storyTimeline(rows: Row[], events: StoryEvent[], cont: Continuity): StorySection[] {
+export function storyTimeline(rows: Row[], events: StoryEvent[], cont: Continuity, branches: string[] = []): StorySection[] {
   const mine = rows.filter((r) => r.continuity.id === cont.id);
   const base = spine(mine, 'in-universe');
-  const sections = withEvents(base.sections, events, cont);
+  const sections = withEvents(base.sections, events, cont, branches);
   const out: StorySection[] = sections.map((s) => ({
     id: s.id, label: s.label,
     items: [...(s.events ?? []).map((event): StoryItem => ({ kind: 'event', event })), ...s.rows.flatMap(scenesOf)],

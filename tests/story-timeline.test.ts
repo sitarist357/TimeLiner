@@ -2,6 +2,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { loadDataset } from '../scripts/verify-data.ts';
 import { buildRows, type Dataset, type Row } from '../src/domain/model.ts';
 import { applyFilters, defaultState } from '../src/domain/filters.ts';
+import { altSpine, isUnaired } from '../src/domain/views.ts';
 import { filterStory, setUpBy, storyCharacters, storyCounts, storyTimeline } from '../src/domain/storyTimeline.ts';
 
 let ds: Dataset;
@@ -47,6 +48,35 @@ describe('Events & scenes', () => {
   it('links film and series events to the entries that show them', () => {
     const wakanda = (ds.events ?? []).find((e) => e.id === 'mcu-wakanda-founded')!;
     expect(wakanda.shown_in).toContain('black-panther');
+  });
+  it('keeps branch-only events to their branch under the branch filter', () => {
+    const id = 'terminator-main';
+    const cont = ds.continuities.find((c) => c.id === id)!;
+    const ids = (branches: string[]) => storyTimeline(rows.filter((r) => r.continuity.id === id), ds.events ?? [], cont, branches)
+      .flatMap((s) => s.items).flatMap((it) => (it.kind === 'event' ? [it.event.id] : []));
+    const all = ids([]);
+    expect(all).toContain('term-tscc-judgment-day-2011');
+    expect(all).toContain('term-dark-fate-legion-2020s');
+    const df = ids(['dark-fate']);
+    expect(df).toContain('term-dark-fate-legion-2020s');
+    expect(df).not.toContain('term-tscc-judgment-day-2011');
+    expect(df).toContain('term-t800-kyle-arrive-1984'); // no branch: shared history
+  });
+  it('puts entries outside a release-based order under their own release year', () => {
+    const cont = ds.continuities.find((c) => c.id === 'mcu')!;
+    const alt = cont.alt_orders.find((a) => a.kind === 'recommended')!;
+    const res = altSpine(scoped('marvel', 'mcu'), alt.unit_ids, { headings: 'release' });
+    const extras = res.sections.flatMap((s) => s.rows.filter((r) => res.notInOrder!.has(r.key)).map((r) => [s.label, r] as const));
+    expect(extras.length).toBeGreaterThan(10);
+    for (const [label, r] of extras) expect(label, r.name).toBe(r.unit.release.year !== null ? `Released ${r.unit.release.year}` : 'Release date unknown');
+    const cap = extras.find(([, r]) => r.unit.id.startsWith('captain-america-first-vengeance'));
+    if (cap) expect(cap[0]).toBe('Released 2011');
+  });
+  it('keeps never-released pilots apart from the timeline', () => {
+    const pilot = rows.find((r) => r.unit.id === 'scalped-pilot')!;
+    expect(pilot.unit.status).toBe('unaired');
+    expect(isUnaired(pilot)).toBe(true);
+    expect(isUnaired(rows.find((r) => r.unit.id === 'the-adventures-of-superpup')!)).toBe(false); // released on Blu-ray
   });
   it('finds the credit scenes that set up a title', () => {
     expect(setUpBy('thor', rows).map((x) => x.row.title.id)).toContain('iron-man-2');

@@ -208,6 +208,7 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
       if (unit.status === 'released' && (!d || d > today)) err('status-released', w, `status released but date ${d ?? 'null'} is not in the past (today ${today})`);
       if ((unit.status === 'upcoming' || unit.status === 'in-production') && d && d.length === 10 && d <= today) warn('status-stale', w, `status ${unit.status} but release date ${d} has passed`);
       if (!d && unit.status === 'released') err('release-missing', w, 'released unit without release date');
+      if (unit.status === 'unaired' && !unit.release.note.trim()) err('unaired-note', w, 'unaired unit needs a release note saying what happened to it');
       if (!unit.source_urls.length) warn('unit-sources', w, 'unit has no source_urls (inherits title sources)');
       if (unit.episode_range) {
         const { from, to } = unit.episode_range;
@@ -240,6 +241,7 @@ export function checkIntegrity(ds: Dataset, today: string): Issue[] {
       if (!x) err('ref-unit', w, `shown_in unit "${uid}" missing`);
       else if (!e.continuities.includes(x.t.continuity)) err('ref-unit', w, `shown_in unit "${uid}" is in ${x.t.continuity}, not one of the event's continuities`);
     }
+    for (const b of e.branches ?? []) if (!e.continuities.some((cid) => conts.get(cid)?.branches.some((x) => x.id === b))) err('ref-branch', w, `branch "${b}" is not a branch of the event's continuities`);
     if (e.end.y < e.start.y) err('iu-order', w, 'end before start');
     if (e.precision === 'year' && e.start.y !== e.end.y) err('iu-precision', w, 'precision "year" but start/end differ');
     if (e.confidence !== 'stated' && !e.note.trim()) err('iu-note', w, `confidence "${e.confidence}" requires an explanatory note`);

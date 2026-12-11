@@ -107,8 +107,8 @@ export function spine(rows: Row[], sort: SortId, opts: { altOrder?: string[]; wa
 
 /** Story events of one continuity placed on its in-universe spine: an event joins the first section starting in its
  *  year, or gets its own section before the first later one. Events never move units. */
-export function withEvents(sections: SpineSection[], events: StoryEvent[], cont: Continuity): SpineSection[] {
-  const mine = events.filter((e) => e.continuities.includes(cont.id))
+export function withEvents(sections: SpineSection[], events: StoryEvent[], cont: Continuity, branches: string[] = []): SpineSection[] {
+  const mine = events.filter((e) => e.continuities.includes(cont.id) && eventOnBranches(e, branches))
     .sort((a, b) => a.start.y - b.start.y || a.end.y - b.end.y || a.label.localeCompare(b.label));
   if (!mine.length) return sections;
   const out: SpineSection[] = sections.map((s) => ({ ...s, events: [...(s.events ?? [])] }));
@@ -121,6 +121,18 @@ export function withEvents(sections: SpineSection[], events: StoryEvent[], cont:
     if (at < 0) out.push(section); else out.splice(at, 0, section);
   }
   return out;
+}
+
+/** Whether an event passes the branch filter (none chosen = all; an event without branches is on every branch). */
+export function eventOnBranches(e: StoryEvent, branches: string[]): boolean {
+  return !branches.length || !e.branches?.length || e.branches.some((b) => branches.includes(b));
+}
+
+/** Labels of the branches an event is limited to, for display ("Dark Fate timeline"). */
+export function eventBranchLabels(e: StoryEvent, conts: Continuity[]): string[] {
+  if (!e.branches?.length) return [];
+  const all = conts.filter((c) => e.continuities.includes(c.id)).flatMap((c) => c.branches);
+  return e.branches.map((b) => all.find((x) => x.id === b)?.label).filter((x): x is string => !!x);
 }
 
 /** The unit where the story shows an event: the volume holding its first chapter, or the season holding its first
@@ -231,7 +243,9 @@ export function altSpine(rows: Row[], altOrder: string[], o: AltSpineOpts = {}):
   for (const r of inList) {
     const label = headingOf(r);
     add(r, label);
-    for (const x of after.get(r.key) ?? []) add(x, label); // an extra joins its neighbour's section
+    // An extra joins its neighbour's section, except under release-year headings: there it goes under its own
+    // year (a Feb 2011 comic after the last 2010 entry opens "Released 2011" rather than ending 2010).
+    for (const x of after.get(r.key) ?? []) add(x, o.headings === 'release' ? headingOf(x) : label);
   }
   const optionalRows = rows.filter((r) => pos.has(r.key) && skip(r)).sort(byPos);
   return { sections, notInOrder: new Set(extras.map((r) => r.key)), unplaced: [
@@ -423,6 +437,9 @@ export const isUpcoming = (r: Row, today: string = new Date().toISOString().slic
   const d = r.unit.release.date; // an exact release date that has passed: out, even before the data is updated
   return !(d && d.length === 10 && d <= today);
 };
+
+/** Made but never released (status "unaired", e.g. unsold pilots): never on a timeline, chart or count; listed apart. */
+export const isUnaired = (r: Row) => r.unit.status === 'unaired';
 
 const NOT_STATED = new Set(['platform-not-stated', 'studio-not-stated', 'publisher-not-stated', 'not-stated', '']);
 export interface UpcomingFacts { status: string; release: string; known: string[]; unknown: string[] }

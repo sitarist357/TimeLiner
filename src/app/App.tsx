@@ -6,8 +6,8 @@ import { usePrefs } from '@/state/prefs';
 import { hasMaps, loadDataset, universes as allUniverses } from '@/state/data';
 import { buildRows, type Dataset } from '@/domain/model';
 import { applyFilters, CONTINUITY_VIEWS, VIEWS, type ViewId, type SortId } from '@/domain/filters';
-import { isUpcoming, nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
-import { UpcomingSection } from '@/views/UpcomingView';
+import { isUnaired, isUpcoming, nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
+import { UnairedSection, UpcomingSection } from '@/views/UpcomingView';
 import { HeaderBar } from './Header';
 import { HeaderSelect } from './HeaderSelect';
 import { Toolbar } from './Toolbar';
@@ -122,13 +122,14 @@ export function App() {
     return rows.filter((r) => (state.u === 'all' || r.universe.id === state.u) && (!continuityScoped || !state.c || state.c === 'all' || r.continuity.id === state.c));
   }, [rows, state.u, state.c, state.view, crossScope]);
   const allFiltered = useMemo(() => applyFilters(scoped, state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
-  // Upcoming entries are never on a timeline or chart: they are listed as separate cards below every view.
-  const filtered = useMemo(() => allFiltered.filter((r) => !isUpcoming(r)), [allFiltered]);
+  // Upcoming and never-released entries are never on a timeline or chart: they are listed as separate cards below every view.
+  const filtered = useMemo(() => allFiltered.filter((r) => !isUpcoming(r) && !isUnaired(r)), [allFiltered]);
   const upcoming = useMemo(() => allFiltered.filter((r) => isUpcoming(r)), [allFiltered]);
+  const unaired = useMemo(() => allFiltered.filter((r) => isUnaired(r)), [allFiltered]);
   // Connections inside one continuity also show the titles it links to elsewhere in the universe.
   const connRows = useMemo(() => {
     if (state.view !== 'connections' || crossScope || !state.c || state.c === 'all' || !ds) return filtered;
-    const universeRows = applyFilters(rows.filter((r) => r.universe.id === state.u && !isUpcoming(r)), state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set });
+    const universeRows = applyFilters(rows.filter((r) => r.universe.id === state.u && !isUpcoming(r) && !isUnaired(r)), state, { scopeContinuity: false, scopeUniverse: false, watched: watched.set });
     return withLinkedTitles(filtered, universeRows, ds);
   }, [state, crossScope, filtered, rows, ds, watched.set]);
   const tagScoped = useMemo(() => applyFilters(scoped, { ...state, tags: [] }, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
@@ -198,7 +199,7 @@ export function App() {
                 <p className="sr-only" aria-live="polite" data-testid="result-count">{allFiltered.length} of {scoped.length} entries</p>
                 {VIEWS.map((v) => (
                   <TabsContent key={v} value={v} tabIndex={-1}>
-                    {state.view === v && !(filtered.length === 0 && upcoming.length > 0 && !atlas) && (
+                    {state.view === v && !(filtered.length === 0 && (upcoming.length > 0 || unaired.length > 0) && !atlas) && (
                       <Suspense fallback={<p className="p-6 text-sm text-muted-foreground" role="status">Loading view…</p>}>
                         {v === 'spine' && (crossScope || ctx.multiUniverse ? <AppearancesView rows={filtered} /> : allConts ? <AllContinuities rows={filtered} /> : <SpineView rows={filtered} />)}
                         {v === 'release' && <ReleaseView rows={filtered} />}
@@ -220,6 +221,7 @@ export function App() {
                   </TabsContent>
                 ))}
                 {!atlas && <UpcomingSection rows={upcoming} />}
+                {!atlas && <UnairedSection rows={unaired} />}
                 {!atlas && <Legend rows={filtered} />}
               </main>
             </div>

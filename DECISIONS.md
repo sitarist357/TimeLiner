@@ -124,4 +124,5 @@ None open.
 | R-110 | data | D-105 The Lego Batman Movie and Blade Runner | Yes (2026-12-10): add both (Blade Runner as a new universe). |
 | R-111 | data | D-106 Promotional / pitch shorts listed by Wikipedia | Keep, tier adjacent (2026-12-10). |
 | R-112 | ui | Credit scenes, events timeline, tab order (stages A–D) | Yes (2026-12-10, "you got the idea right"): start with stage A. |
+| R-114 | data | D-108 Unaired DC pilots | Add with a new "unaired" status, kept off every timeline (2026-12-11). Listed under "Never released". Superpup counts as released (2011 Blu-ray bonus). |
 | R-113 | data | D-107 Blade Runner comics | Canon (2026-12-10, "since called set in film universe let it be canon"): Titan's comics are in the films' timeline. |

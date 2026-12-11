@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { loadDataset } from '../scripts/verify-data.ts';
 import { checkIntegrity, type Dataset, type Issue } from '../src/domain/integrity.ts';
 
-const TODAY = '2026-11-26';
+const TODAY = '2026-12-11';
 async function fresh(): Promise<Dataset> {
   const issues: Issue[] = [];
   const ds = await loadDataset(issues);

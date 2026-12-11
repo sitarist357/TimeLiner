@@ -14,7 +14,35 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # A push to main whose exact file tree already passed the full on-demand run (`npm run e2e:gh`: the same checks and
+  # all browser tests) skips both again and goes straight to deploy. Saves ~9 runner jobs per push.
+  tested:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      skip: ${{ steps.find.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: find
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = push ]; then
+            tree=$(git rev-parse 'HEAD^{tree}')
+            for sha in $(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/e2e.yml/runs?status=success&event=push&per_page=30" --jq '.workflow_runs[].head_sha' || true); do
+              # Only a full run counts: a snapshot whose message carries "e2e-grep:" ran a subset.
+              got=$(gh api "repos/$GITHUB_REPOSITORY/git/commits/$sha" --jq '.tree.sha + " " + (.message | contains("e2e-grep:") | tostring)' 2>/dev/null || true)
+              if [ "$got" = "$tree false" ]; then skip=true; echo "Tree $tree passed in e2e run of $sha"; break; fi
+            done
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+
   checks:
+    needs: tested
+    if: needs.tested.outputs.skip != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -34,6 +62,8 @@ jobs:
 
   # The browser tests (desktop + mobile, axe WCAG AA, layout per universe) run in 8 even parts at once.
   e2e:
+    needs: tested
+    if: needs.tested.outputs.skip != 'true'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -48,7 +78,13 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Install Playwright browser
-        run: npx playwright install --with-deps chromium
+        # apt mirrors fail now and then ("exited with code: 100"); retry before failing the shard.
+        run: |
+          for i in 1 2 3; do
+            npx playwright install --with-deps chromium && exit 0
+            echo "Install attempt $i failed; retrying"; sleep 20
+          done
+          exit 1
       - name: End-to-end tests, part ${{ matrix.shard }} of 8
         run: npx playwright test --shard=${{ matrix.shard }}/8
       - uses: actions/upload-artifact@v7
@@ -59,8 +95,13 @@ jobs:
           retention-days: 7
 
   deploy:
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
-    needs: [checks, e2e]
+    # Runs when checks and e2e passed, or were skipped because this tree already passed (job "tested").
+    if: >-
+      always() && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+      && needs.tested.result == 'success'
+      && (needs.checks.result == 'success' || (needs.checks.result == 'skipped' && needs.tested.outputs.skip == 'true'))
+      && (needs.e2e.result == 'success' || (needs.e2e.result == 'skipped' && needs.tested.outputs.skip == 'true'))
+    needs: [tested, checks, e2e]
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -68,7 +109,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.first.outputs.page_url || steps.deployment.outputs.page_url }}
     concurrency:
       group: pages
       cancel-in-progress: false
@@ -87,5 +128,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+      # deploy-pages sometimes reports "No artifacts named github-pages" right after the upload (a GitHub-side
+      # glitch); one retry after a pause has always been enough.
+      - id: first
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - if: steps.first.outcome == 'failure'
+        run: sleep 60
       - id: deployment
+        if: steps.first.outcome == 'failure'
         uses: actions/deploy-pages@v5

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useApp } from '@/app/context';
-import { altPosition, eventRevealUnit, spine, withEvents } from '@/domain/views';
+import { altPosition, eventBranchLabels, eventRevealUnit, spine, withEvents } from '@/domain/views';
 import { ReadingMapCard } from './ReadingMap';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -35,7 +35,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
   // Story events sit at their year on the in-universe timeline (never on release or alternate orders).
   const contEvents = cont ? (ds.events ?? []).filter((e) => e.continuities.includes(cont.id)) : [];
   const [showEvents, setShowEvents] = useState(true);
-  const res = cont && state.sort === 'in-universe' && showEvents && contEvents.length ? { ...res0, sections: withEvents(res0.sections, contEvents, cont) } : res0;
+  const res = cont && state.sort === 'in-universe' && showEvents && contEvents.length ? { ...res0, sections: withEvents(res0.sections, contEvents, cont, state.branches) } : res0;
   const hasChapters = rows.some((r) => r.unit.chapters?.length);
   const calendarless = cont?.calendar.kind === 'ordered-only';
   // Ages calendars (e.g. Tolkien): explain an "T.A. 2941"-style heading on hover (R-47).
@@ -92,8 +92,9 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
 /** A story event on the timeline: not a unit (no done checkbox); the label is hidden in spoiler-safe mode until the
  *  volume or season that shows it is done. */
 export function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
-  const { update } = useApp();
+  const { update, ds } = useApp();
   const reveal = eventRevealUnit(e, rows);
+  const branchLabels = eventBranchLabels(e, ds.continuities);
   const where = [e.chapters.length ? `ch. ${e.chapters.slice(0, 3).join(', ')}${e.chapters.length > 3 ? '…' : ''}` : '', e.episodes.length ? `ep. ${e.episodes.slice(0, 3).join(', ')}${e.episodes.length > 3 ? '…' : ''}` : '', !e.chapters.length && !e.episodes.length && reveal ? `in ${reveal.name}` : ''].filter(Boolean).join(' · ');
   return (
     <li className="flex flex-wrap items-baseline gap-x-2 px-1 py-0.5 text-sm" data-event={e.id}>
@@ -101,6 +102,7 @@ export function EventItem({ e, rows }: { e: StoryEvent; rows: Row[] }) {
       <span className="sr-only">Story event:</span>
       <span className="italic">{reveal ? <SpoilerText unitKey={reveal.key}>{e.label}</SpoilerText> : e.label}</span>
       {e.place && <span className="text-xs text-muted-foreground">{e.place}</span>}
+      {branchLabels.length > 0 && <Badge variant="outline" className="text-xs font-normal text-muted-foreground">{branchLabels.join(' / ')}</Badge>}
       {where && (reveal
         ? <button type="button" className="text-xs text-muted-foreground underline" onClick={() => update({ unit: reveal.key })}>{where}</button>
         : <span className="text-xs text-muted-foreground">{where}</span>)}

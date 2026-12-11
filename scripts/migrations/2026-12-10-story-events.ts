@@ -20,7 +20,7 @@ for (const id of wanted.length ? wanted : all) {
     start: e.start, end: e.end ?? e.start, precision: e.precision, confidence: e.confidence,
     note: plainWikitext(e.note ?? ''), chapters: e.chapters ?? [], episodes: e.episodes ?? [],
     groupings: e.groupings ?? {}, place: e.place ?? null,
-    ...(e.shown_in?.length ? { shown_in: e.shown_in } : {}), source_url: e.source_url,
+    ...(e.shown_in?.length ? { shown_in: e.shown_in } : {}), ...(e.branches?.length ? { branches: e.branches } : {}), source_url: e.source_url,
   })));
   writeFileSync(`data/${u.data_dir}/events.json`, JSON.stringify(out, null, 2) + '\n');
   console.log(`${id}: ${out.length} events`);

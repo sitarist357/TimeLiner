@@ -5,7 +5,7 @@ import type { Status } from '@/domain/schema';
 import { typeText } from '@/domain/labels';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { CalendarClock } from 'lucide-react';
+import { Archive, CalendarClock } from 'lucide-react';
 
 /** Announced and in-production entries: separate cards, never on a timeline (they have no settled place until they
  *  are released). Each card says what is known and what is not known yet. */
@@ -52,6 +52,36 @@ export function UpcomingSection({ rows }: { rows: Row[] }) {
             </li>
           );
         })}
+      </ul>
+    </section>
+  );
+}
+
+/** Entries that were made but never released (status "unaired", e.g. unsold pilots): not on any timeline, since
+ *  nobody could watch them in order; listed with what happened to them. */
+export function UnairedSection({ rows }: { rows: Row[] }) {
+  const { update, multiUniverse } = useApp();
+  if (!rows.length) return null;
+  const sorted = sortRows(rows, 'release');
+  return (
+    <section aria-labelledby="unaired-heading" className="mt-8 border-t border-border pt-6" data-testid="unaired-section">
+      <div className="mb-3">
+        <h2 id="unaired-heading" className="font-heading flex items-center gap-2 text-lg font-bold" style={{ color: 'var(--u-primary)' }}>
+          <Archive className="size-5" aria-hidden />Never released ({rows.length})
+        </h2>
+        <p className="text-sm text-muted-foreground">Made but never officially released, such as unsold pilots, so not placed on the timeline.</p>
+      </div>
+      <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+        {sorted.map((r) => (
+          <li key={r.key} className="flex flex-col border border-dashed border-border bg-card p-3" data-testid="unaired-card">
+            <div className="flex items-start justify-between gap-2">
+              <button type="button" className="text-left font-semibold hover:underline" onClick={() => update({ unit: r.key })}>{r.name}</button>
+              <Badge variant="secondary" className="shrink-0">Unaired</Badge>
+            </div>
+            <p className="text-xs text-muted-foreground">{multiUniverse ? `${r.universe.name} · ` : ''}{r.continuity.name}{r.unit.release.year ? ` · made ${r.unit.release.year}` : ''}</p>
+            {r.unit.release.note && <p className="mt-2 text-xs text-muted-foreground">{r.unit.release.note}</p>}
+          </li>
+        ))}
       </ul>
     </section>
   );

@@ -132,7 +132,7 @@ export function FilterPanel({ scoped, sortOptions }: { scoped: Row[]; sortOption
       platforms: ds.platforms.filter((p) => platforms.has(p.id)).map((p) => ({ id: p.id, label: p.label, count: platforms.get(p.id)! })),
       studios: studioOpts,
       groupingBoxes,
-      status: ['released', 'upcoming', 'in-production', 'cancelled'].filter((s) => status.has(s)).map((s) => ({ id: s, label: s[0]!.toUpperCase() + s.slice(1), count: status.get(s)! })),
+      status: ['released', 'upcoming', 'in-production', 'cancelled', 'unaired'].filter((s) => status.has(s)).map((s) => ({ id: s, label: s[0]!.toUpperCase() + s.slice(1), count: status.get(s)! })),
       conf: ['stated', 'inferred', 'disputed'].filter((s) => conf.has(s)).map((s) => ({ id: s, label: s[0]!.toUpperCase() + s.slice(1), count: conf.get(s)! })),
       branches: (cont?.branches ?? []).filter((b) => branches.has(b.id)).map((b) => ({ id: b.id, label: b.label, count: branches.get(b.id)! })),
       iuYears: scoped.flatMap((r) => (r.unit.in_universe.start ? [r.unit.in_universe.start.y, r.unit.in_universe.end!.y] : [])),

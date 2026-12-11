@@ -51,8 +51,8 @@ export function EventsView({ rows }: { rows: Row[] }) {
 }
 
 function StoryTimeline({ rows, cont }: { rows: Row[]; cont: Continuity }) {
-  const { ds, label } = useApp();
-  const all = useMemo(() => storyTimeline(rows, ds.events ?? [], cont), [rows, ds.events, cont]);
+  const { ds, label, state } = useApp();
+  const all = useMemo(() => storyTimeline(rows, ds.events ?? [], cont, state.branches), [rows, ds.events, cont, state.branches]);
   const counts = storyCounts(all);
   const chars = storyCharacters(all);
   const [kinds, setKinds] = useState<Set<StoryKind>>(new Set(['event', 'mid-credits', 'post-credits']));
