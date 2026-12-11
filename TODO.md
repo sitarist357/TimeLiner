@@ -215,7 +215,8 @@
 - [ ] D (next): DCEU/DCU (needs an event-level source), more universes; short sets to deepen: Halo 33, MonsterVerse 19, Doctor Who 27; MCU Phase 5-6 years
 - [x] D (batch 3): Dragon Ball, FMA, Attack on Titan, JoJo, Castlevania, Vinland Saga, Outlander, Kingdom, Cosmere, Final Fantasy, Transformers, Hellboy (669 events)
 - [x] D (batch 4): Bleach, Jujutsu Kaisen, Planet of the Apes, Matrix, Jurassic Park, Dr. Stone, Riordanverse, Sherlock Holmes, Fate, Hunter x Hunter (556 events)
-- [ ] Events still without a usable dated source: DCEU/DCU, Demon Slayer, Sailor Moon
+- [x] D (batch 5): DC (Arrowverse, Smallville, Watchmen HBO/2009, Dark Knight trilogy), Godzilla Toho eras, Tokyo Ghoul (304 events)
+- [ ] Events still without a usable dated source: DCEU/DCU, The Batman, Demon Slayer, Sailor Moon, Jack Ryan, Dark Tower, TMNT, Digimon
 - [ ] Jurassic Park: The Lost World novel unit at 1993 vs the wiki's March 1995; re-check
 - [ ] JoJo: manga units all sit at 1880, and the Stardust Crusaders anime unit is at 1987 vs the wiki's 1988-89; re-check the in-universe placement
 - [ ] Branch-scoped events (Terminator's Judgment Day dates per branch)

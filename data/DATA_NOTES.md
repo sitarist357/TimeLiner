@@ -1524,3 +1524,21 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
 - **Fate** (24): TYPE-MOON Wiki pages for the Holy Grail Wars and individual series (the Timeline page is about world-lines and has no dates). The Fourth War (1994) is shared by the stay night routes and Fate/Zero; the wiki calls Zero a "subtly different parallel world", so the sharing is a judgement call. The Fifth War (2004) is on the stay night routes only. Fate/Grand Order, Extra and strange Fake each have their own events.
 - **Hunter × Hunter** (64): Hunter × Hunter Wiki "Timeline" and the arc templates. Years are in-world (Hunter Exam 1999). Events go on the manga and the 2011 anime; Kakin and Succession events are manga only. The page's "possibly" Chimera Ant days are `inferred`.
 - **Not added:** Demon Slayer and Sailor Moon. Neither wiki has a timeline page, and the drafts were 5 and 3 events made of approximate or century-wide years.
+
+## Story events, stage D batch 5 (2026-12-11)
+These come from the same pipeline: `data/sources/research/events-<universe>.json` and `scripts/migrations/2026-12-10-story-events.ts`.
+- **DC** (194). Each event sits only on its own continuity:
+  - **Arrowverse** (40): Arrowverse Wiki "Timeline of Earth-Prime", Original Timeline section. The Earth-1 page is split across erased and Flashpoint timelines, so it is not used. Where the wiki's year differs from our season years (particle accelerator 2013, Slade's invasion 2014, Zoom 2016), the wiki's year is kept and noted.
+  - **Smallville** (36): Smallville Wiki "Timeline".
+  - **Watchmen (HBO)** (81): the wiki's HBO decade timelines, which include the comic-era history as the series' backstory.
+  - **Watchmen (2009 film)** (17): the "Snyder Timeline" pages, which exist only for three decades.
+  - **The Dark Knight trilogy** (20): the Batman Wiki's trilogy page. The Batman Begins and Dark Knight Rises years are `disputed`, because the page gives both the release-year and the intended-year reckoning.
+  - The Arrowverse and Smallville `shown_in` season links are a judgement call: the timeline pages do not name seasons.
+  - Still without events: the DCEU (no event-level source), the DCU, and The Batman (no in-world years).
+- **Godzilla, Toho eras** (41, added to the 19 MonsterVerse events): Wikizilla film plot and trivia sections, each cited by oldid.
+  - Per continuity: Shōwa 3, Heisei 12, Kiryu 8, GMK 3, Minus One/Zero 7, standalones 6, King Kong 1976 2.
+  - Years worked out by arithmetic are `inferred`, with the sum in the note.
+  - In `godzilla-standalone`, events from different films name their own timeline in the label.
+  - King Kong 1933 and Shin Godzilla state no years.
+- **Tokyo Ghoul** (69, manga): Tokyo Ghoul Wiki "Timeline". Years count from the Steel Beam Incident (0 = SBI, before negative), as the units do.
+- **Not added:** Jack Ryan (the source lists novels under years without describing events), the Dark Tower (5 events, no timeline page), TMNT and Digimon (no dated timeline pages).
