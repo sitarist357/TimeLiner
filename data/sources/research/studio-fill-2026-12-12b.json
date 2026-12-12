@@ -1,0 +1,127 @@
+{
+  "new_studios": [
+    {
+      "id": "big-blue-bubble",
+      "label": "Big Blue Bubble",
+      "short_label": null,
+      "kind": "studio",
+      "parent": null,
+      "group": null,
+      "active": null,
+      "note": "Canadian mobile/video game developer."
+    },
+    {
+      "id": "norman-twain-productions",
+      "label": "Norman Twain Productions",
+      "short_label": null,
+      "kind": "studio",
+      "parent": null,
+      "group": null,
+      "active": null,
+      "note": "US television production company (Norman Twain)."
+    }
+  ],
+  "titles": [
+    {
+      "universe": "bourne",
+      "title": "the-bourne-evolution",
+      "studio": "g-p-putnams-sons",
+      "source_url": "https://openlibrary.org/books/OL28372002M",
+      "quote": "Open Library edition OL28372002M: publishers = G.P. Putnam's Sons; publish_date = Jul 28, 2020; isbn_13 9780525542599; hardcover"
+    },
+    {
+      "universe": "bourne",
+      "title": "the-bourne-treachery",
+      "studio": "g-p-putnams-sons",
+      "source_url": "https://openlibrary.org/books/OL32062251M",
+      "quote": "Open Library edition OL32062251M: publishers = G.P. Putnam's Sons; publish_date = Jul 27, 2021; isbn_13 9780525542650; hardcover"
+    },
+    {
+      "universe": "dc",
+      "title": "its-a-bird-1975",
+      "studio": "norman-twain-productions",
+      "source_url": "https://collections.libraries.indiana.edu/iulibraries/s/operatv/item/22066",
+      "quote": "Production company: Norman Twain Productions; Producer: Twain, Norman (executive producer); 2/21/75 (Indiana University Libraries Moving Image Archive record)"
+    },
+    {
+      "universe": "macross",
+      "title": "macross-the-first",
+      "studio": "kadokawa-shoten",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=Super_Dimension_Fortress_Macross&oldid=1390591728",
+      "quote": "Infobox animanga/Print | type = manga | title = Macross: The First | author = Haruhiko Mikimoto | publisher = Kadokawa Shoten | magazine = Macross Ace (2009-2011)"
+    },
+    {
+      "universe": "robotech",
+      "title": "robotech-the-new-generation-mobile",
+      "studio": "big-blue-bubble",
+      "source_url": "https://en.wikipedia.org/w/index.php?title=Robotech:_The_New_Generation&oldid=1340984465",
+      "quote": "developer = Big Blue Bubble | publisher = Airborne Entertainment ... a mobile video game developed by Big Blue Bubble and released by Airborne Entertainment for mobile phones. (also use airborne-entertainment as publisher if the dataset records one)",
+      "also": [
+        "airborne-entertainment"
+      ]
+    },
+    {
+      "universe": "the-dark-tower",
+      "title": "the-little-sisters-of-eluria",
+      "studio": "tor-books",
+      "source_url": "https://openlibrary.org/books/OL363356M",
+      "quote": "Open Library OL363356M, 'Legends: short novels by the masters of modern fantasy', 1st ed., publishers = ['Tor'], publish_places New York, publish_date 1998, isbn_10 0312867875, lccn 98023593, notes 'A Tom Doherty Associates book.', TOC item 1 'The Little Sisters of Eluria' p.19",
+      "note": "Wikipedia 'Legends (anthology)' oldid 1384246500 infobox says 'published = August 25, 1998 | publisher = Voyager Books | isbn = 0-312-86787-5' but 0-312 is the Tor/St Martin's prefix and the Library of Congress-sourced record (LCCN 98023593, 'A Tom Doherty Associates book') names Tor for the US first edition; HarperCollins Voyager was the UK edition. The story's first release is the US Tor hardcover (Aug 25, 1998 per Wikipedia)."
+    },
+    {
+      "universe": "the-exorcist",
+      "title": "exorcist-ii-the-heretic",
+      "studio": "warner-bros-pictures",
+      "source_url": "http://www.dfi.dk/viden-om-film/filmdatabasen/film/15148",
+      "quote": "Produktionsselskab: Warner Bros. (Danish Film Institute film database, 'Eksorcisten II: Kaetteren')",
+      "note": "Wikipedia infobox only gives distributor = Warner Bros. (oldid 1390244433). Search summary of AFI catalog (403 on fetch) also says 'Production Company: Warner Bros., Inc.' - not verified verbatim. Moderate confidence; Warner financed and produced in-house (Burbank Studios per Wikipedia)."
+    }
+  ],
+  "unresolved": [
+    {
+      "universe": "bourne",
+      "title": "the-bourne-revenge",
+      "why": "Only Open Library edition OL61863804M (9781035920068) names 'Allen & Unwin Aotearoa New Zealand' (regional); no source naming original publisher found. Not searched further."
+    },
+    {
+      "universe": "dc",
+      "title": "supermans-50th-anniversary",
+      "why": "Wikipedia (oldid 1327950932) infobox company field blank; producer Lorne Michaels (person), CBS network. Search found nothing naming Broadway Video or another company. TCM/IMDb company pages not retrievable."
+    },
+    {
+      "universe": "evil-dead",
+      "title": "within-the-woods",
+      "why": "Wikipedia (oldid 1386650305): producer Rob Tapert, no company. Searches found no company credit (Renaissance Pictures not supported by any source)."
+    },
+    {
+      "universe": "law-and-order",
+      "title": "paris-enquetes-criminelles",
+      "why": "fr.wikipedia (oldid 239125151) infobox producteur empty; en.wikipedia (oldid 1370177553) no company. A web-search summary says Unifrance lists coproducers 'Alma Productions, Wolf Steps Films' and IMDb lists 'Alma Productions; NBC Universal Television (in association with); Wolf Films (in association with)', but Unifrance/IMDb returned 403 so not verified verbatim. Candidate: Alma Productions (new studio) - needs manual check at https://www.unifrance.org/film/63172/paris-enquetes-criminelles. Allocine and Annuseries pages name no company."
+    },
+    {
+      "universe": "overgeared",
+      "title": "overgeared-webtoon-2017",
+      "why": "Redice Studio is credited for the 2020 webtoon (Overgeared fandom oldid 44184 infobox illustrator = 'REDICE Studio, Team Argo'; ANN: 'South Korean webtoon studio REDICE Studio ... its Overgeared webtoon'; Korean press: 템빨 웹툰 제작은 REDICE STUDIO), not the cancelled July-Sept 2017 version. No source names a producer of the 2017 version. Do not use redice-studio for it."
+    },
+    {
+      "universe": "saw",
+      "title": "saw-2003-short-film",
+      "why": "Wikipedia 'Saw (2004 film)' oldid 1390201302 Funding and short film section: no production company for the short (mentions only Whannell/Wan, ABC cameramen); Twisted Pictures was formed after, not credited."
+    },
+    {
+      "universe": "stranger-things",
+      "title": "other-worlds-a-stranger-things-adventure",
+      "why": "Netflix is the platform only. Wikipedia article is tagged AI-generated and redirects to the franchise page. A web-search summary (not verifiable by fetch; TV Insider 403) says exec producers include Matt and Ross Duffer (Upside Down Pictures) and Shawn Levy (21 Laps Entertainment); Dexerto names Shawn Levy as EP and Kate Trefry quote 'With the support of Netflix and 21 Laps' but not Upside Down. 21 Laps (existing id 21-laps-entertainment) is the best-supported candidate; recommend verifying via Netflix Tudum/Deadline before applying."
+    },
+    {
+      "universe": "yellowstone",
+      "title": "yellowstone-1944",
+      "why": "Only a weak or regional source (According to The Billings Gazette, Tom Prince, executive vice president of production at 101 Studios [said 1944 is in de)"
+    },
+    {
+      "universe": "riordan",
+      "title": "the-rite-of-aphrodite",
+      "why": "Only a weak or regional source (Imprint: Puffin ... Published: 30/03/2027 ... ISBN: 9780241840757)"
+    }
+  ]
+}

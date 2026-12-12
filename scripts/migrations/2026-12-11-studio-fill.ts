@@ -11,7 +11,7 @@ const write = (f: string, v: unknown) => writeFileSync(f, JSON.stringify(v, null
 
 // Second file (2026-12-12): the first pass's unresolved titles, from Open Library edition records, stage production
 // credits (Playbill, production press releases) and Wikipedia.
-const FILES = ['data/sources/research/studio-fill-2026-12-11.json', 'data/sources/research/studio-fill-2026-12-12.json'];
+const FILES = ['data/sources/research/studio-fill-2026-12-11.json', 'data/sources/research/studio-fill-2026-12-12.json', 'data/sources/research/studio-fill-2026-12-12b.json'];
 const specs: { new_studios: any[]; titles: { universe: string; title: string; studio: string; source_url: string; quote: string }[] }[] = FILES.map(read);
 const spec = { new_studios: specs.flatMap((x) => x.new_studios), titles: specs.flatMap((x) => x.titles) };
 const studios: any[] = read('data/registry/studios.json');

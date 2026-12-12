@@ -1619,3 +1619,20 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
   - **Dark Tower** (13): the Tet Corporation years, Calvin Tower and King's 1999 accident on the novels' Earth, plus the linked King novels (It, The Stand `disputed` 1980/1990, Hearts in Atlantis).
 
   Years that rest only on a Wikipedia "set in" category are `inferred` (The Shining, 'Salem's Lot, Adventure 02). TMNT (4 events) and Demon Slayer (2) are still too thin to add, and The Batman (Reeves) still has no stated year.
+
+## Small event sets, last checks (2026-12-12)
+- **TMNT** (4) and **Demon Slayer** (4) now have events, although the sets are small; every event is sourced.
+  - TMNT: TMNT III's 1603. The film's present day is `disputed`: its plot says 1991, its category says 1993. Also the 2003 series' 2105 season and Rise: The Movie's 2044.
+  - Demon Slayer: the Taishō-era opening (1912–1926) in the anime and the manga. Yoriichi and Kokushibo are placed in the Sengoku era as a range, `disputed`, because the wiki's "nearly 500 years ago" only partly fits the era's dates.
+- **The Batman (Reeves)** stays without events: its pages give months and days but never a year.
+- **Winter Dragon** aired at 1:30 a.m. ET on 2015-02-09 (Grantland, CinemaBlend and Gizmodo all name 9 February). The fan wiki's 8 February is the evening of that broadcast night.
+- **Doom Breaker season 3** has started: WEBTOON lists the season 3 premiere (episode 102) on 2026-12-11.
+- **Studios, last pass** (`studio-fill-2026-12-12b.json`):
+  - Bourne: The Bourne Evolution and The Bourne Treachery (Putnam, from Open Library edition records).
+  - DC: It's a Bird… (Norman Twain Productions, from a university archive's production record).
+  - Macross: Macross: The First (Kadokawa Shoten).
+  - Robotech: the New Generation mobile game (developer Big Blue Bubble).
+  - Dark Tower: The Little Sisters of Eluria (Tor, first US edition of Legends, 1998; Voyager published the UK edition).
+  - The Exorcist: Exorcist II (Warner Bros., from the Danish Film Institute's production record).
+
+  Not used: a secondhand quote for Yellowstone 1944, and the UK imprint for The Rite of Aphrodite. 9 titles stay "not stated", with reasons in the research file.

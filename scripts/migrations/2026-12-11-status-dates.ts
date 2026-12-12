@@ -20,6 +20,12 @@ const FIXES: Record<string, Fix[]> = {
   dc: [
     { unit: 'batman-bad-seeds-event', status: 'released', note: 'Wikipedia (Batman: Bad Seeds, oldid 1390866817): published August to November 2026. Also listed in "Publication history of DC Comics crossover events" under 2026.' },
   ],
+  'wheel-of-time': [
+    { unit: 'winter-dragon', date: '2015-02-09', note: 'Aired once on FXX at 1:30 a.m. ET on 9 February 2015. Grantland: "In the small hours of February 9 — 1:30 a.m. ET to be exact — something very strange occurred." The Wheel of Time fan wiki gives February 8, the evening of that broadcast night.' },
+  ],
+  'doom-breaker': [
+    { unit: 'doom-breaker-s3', status: 'released', date: '2026-12-11', note: 'WEBTOON (English) lists "(S3) Episode 102 (Season 3 Premiere)" on Dec 11, 2026; MangaUpdates now shows season 3 ongoing from chapter 102. Earlier announced as returning December 12, 2026 (Korean time).' },
+  ],
   lego: [
     ...['batmans-a-true-artist', 'history-cops', 'enter-the-ninjago'].map((s) => ({ unit: `the-lego-movie-shorts-${s}`, date: '2014-06-17', note: 'Included on the home media release of The Lego Movie (franchise article, oldid 1384701014), released for digital download, DVD and Blu-ray on 17 June 2014 (The Lego Movie, oldid 1388603991).' + (s === 'enter-the-ninjago' ? ' The franchise article also cites a YouTube upload dated 21 May 2014.' : '') })),
     ...['dark-hoser', 'batman-is-just-not-that-into-you', 'cooking-with-alfred', 'movie-sound-effects'].map((s) => ({ unit: `the-lego-movie-shorts-${s}`, date: '2017-05-19', note: 'Included on the home media release of The Lego Batman Movie: Digital HD on May 19, 2017, DVD and Blu-ray on June 13, 2017 (The Lego Batman Movie, oldid 1387552515). The franchise article also cites a YouTube upload dated 21 May 2017.' })),

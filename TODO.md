@@ -176,7 +176,7 @@
 - [x] R-88 Marvel comics gaps: 70 series incl. 2099, MC2, New Universe, 1602, Earth X
 - [x] R-89 DC comics gaps: 93 series incl. Justice League, Injustice, DCeased, WildStorm, Vertigo, Kingdom Come
 - [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
-- [ ] Studios still not stated: 16 titles after the 2026-12-12 pass (reasons in data/sources/research/studio-fill-2026-12-12.json "unresolved"; mostly no company named anywhere, or still in development)
+- [ ] Studios still not stated: 9 titles (reasons in data/sources/research/studio-fill-2026-12-12b.json "unresolved": no company named anywhere, or only unverifiable candidates such as Alma Productions for Paris enquêtes criminelles)
 
 ## Data audits (R-93, R-94; 2026-12-02)
 - [x] R-93 type filter opens a continuity that has that type; dropdowns wrap; `npm run lint:order`
@@ -218,11 +218,11 @@
 - [x] D (batch 3): Dragon Ball, FMA, Attack on Titan, JoJo, Castlevania, Vinland Saga, Outlander, Kingdom, Cosmere, Final Fantasy, Transformers, Hellboy (669 events)
 - [x] D (batch 4): Bleach, Jujutsu Kaisen, Planet of the Apes, Matrix, Jurassic Park, Dr. Stone, Riordanverse, Sherlock Holmes, Fate, Hunter x Hunter (556 events)
 - [x] D (batch 5): DC (Arrowverse, Smallville, Watchmen HBO/2009, Dark Knight trilogy), Godzilla Toho eras, Tokyo Ghoul (304 events)
-- [ ] Events still without a usable dated source: The Batman (Reeves; no year anywhere), Demon Slayer (2 dated events), TMNT (4). Digimon, Jack Ryan, Dark Tower done 2026-12-12; DCEU, DCU, Sailor Moon 2026-12-11
+- [ ] Events: The Batman (Reeves) has no stated year anywhere (left empty on purpose). TMNT and Demon Slayer added 2026-12-12. Digimon, Jack Ryan, Dark Tower done 2026-12-12; DCEU, DCU, Sailor Moon 2026-12-11
 - [x] Jurassic Park: The Lost World novel 1993 vs 1995, now disputed with both sources (2026-12-11)
 - [x] JoJo: manga volumes placed per part; Stardust Crusaders disputed (1987 vs the 1988 retcon) (2026-12-11)
 - [x] Branch-scoped events (Terminator's Judgment Day dates per branch) (2026-12-11)
 - [x] Blade Runner: community links (r/bladerunner, Off-world wiki; 2026-12-11)
-- [x] Wheel of Time short works: River of Souls and The Strike at Shayol Ghul added; the 1998 New Spring novella is the first form of New Spring (2026-12-12). Winter Dragon's day still unconfirmed
+- [x] Wheel of Time short works: River of Souls and The Strike at Shayol Ghul added; the 1998 New Spring novella is the first form of New Spring (2026-12-12). Winter Dragon dated 2015-02-09
 - [x] Unaired DC pilots (R-114): "unaired" status, kept off timelines (2026-12-11)
 - [x] Viewers for the new Guardians (S1–2) and Spider-Man (S2–3) seasons; Guardians S3 has no figures and Spider-Man S1 mixes in the Origins shorts (2026-12-12)

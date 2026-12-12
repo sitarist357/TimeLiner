@@ -30,7 +30,7 @@ describe('credit scenes: stay for the credits', () => {
 });
 
 describe('credit scenes: integrity', () => {
-  const TODAY = '2026-12-10';
+  const TODAY = '2026-12-12';
   const fresh = async (): Promise<Dataset> => { const issues: Issue[] = []; const ds = await loadDataset(issues); return structuredClone(ds!); };
   const codes = (ds: Dataset) => checkIntegrity(ds, TODAY).filter((i) => i.level === 'error').map((i) => i.code);
   it('checks payoff titles, characters and scene order', async () => {
