@@ -2147,5 +2147,154 @@
       }
     ],
     "constituents": []
+  },
+  {
+    "id": "river-of-souls",
+    "title": "River of Souls",
+    "sort_title": null,
+    "type": "short-story",
+    "universe": "wheel-of-time",
+    "continuity": "wot-books",
+    "studio_brand": "grim-oak-press",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "print-anthology",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "Unfettered",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Wheel_of_Time&oldid=1390333901",
+      "https://en.wikipedia.org/w/index.php?title=Unfettered&oldid=1384417811"
+    ],
+    "notes": "Wikipedia (The Wheel of Time): \"River of Souls, a canonical segment removed from the published book due to pacing, was released in the first volume [of Unfettered] in 2013.\" By Brandon Sanderson.",
+    "units": [
+      {
+        "id": "river-of-souls",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": {
+            "y": 1000
+          },
+          "end": {
+            "y": 1000
+          },
+          "label": "1000 NE (during A Memory of Light)",
+          "precision": "year",
+          "confidence": "inferred",
+          "note": "A segment cut from A Memory of Light, so set during that book (1000 NE in this dataset).",
+          "order_index": 155,
+          "relative_to": null
+        },
+        "release": {
+          "date": "2013-06-21",
+          "end_date": null,
+          "year": 2013,
+          "note": "Unfettered: \"published 21 June 2013 by Grim Oak Press (US)\" (infobox)."
+        },
+        "status": "released",
+        "groupings": {
+          "author": "jordan-sanderson"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Wheel_of_Time&oldid=1390333901",
+          "https://en.wikipedia.org/w/index.php?title=Unfettered&oldid=1384417811"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
+  },
+  {
+    "id": "the-strike-at-shayol-ghul",
+    "title": "The Strike at Shayol Ghul",
+    "sort_title": null,
+    "type": "short-story",
+    "universe": "wheel-of-time",
+    "continuity": "wot-books",
+    "studio_brand": "publisher-not-stated",
+    "label": null,
+    "also_labels": [],
+    "platform_or_network": "web",
+    "canon_tier": "core",
+    "characters": [],
+    "franchises": [],
+    "status": "released",
+    "external_ids": {
+      "enwiki": "The Wheel of Time",
+      "wikidata": null,
+      "tmdb": null,
+      "imdb": null
+    },
+    "source_urls": [
+      "https://en.wikipedia.org/w/index.php?title=The_Wheel_of_Time&oldid=1390333901"
+    ],
+    "notes": "Wikipedia (The Wheel of Time): the short story \"The Strike at Shayol Ghul\" \"predates the main series by several thousand years. It was made available on the Internet and was later published in The World of Robert Jordan's The Wheel of Time.\" By Robert Jordan.",
+    "units": [
+      {
+        "id": "the-strike-at-shayol-ghul",
+        "label": "Short film",
+        "season": null,
+        "episode_range": null,
+        "episode_count": null,
+        "runtime_min": null,
+        "pages": null,
+        "word_count": null,
+        "word_count_source": null,
+        "timeline_branch": "main",
+        "canon_tier": null,
+        "in_universe": {
+          "start": null,
+          "end": null,
+          "label": "Thousands of years before the series",
+          "precision": "relative",
+          "confidence": "stated",
+          "note": "Wikipedia: \"predates the main series by several thousand years\"; no year given.",
+          "order_index": 5,
+          "relative_to": {
+            "after": null,
+            "before": "new-spring"
+          }
+        },
+        "release": {
+          "date": "1996",
+          "end_date": null,
+          "year": 1996,
+          "note": "Wikipedia cites it as Jordan, 1996, published online; no exact date."
+        },
+        "status": "released",
+        "groupings": {
+          "author": "jordan"
+        },
+        "platform_or_network": null,
+        "source_keys": {},
+        "source_urls": [
+          "https://en.wikipedia.org/w/index.php?title=The_Wheel_of_Time&oldid=1390333901"
+        ],
+        "notes": ""
+      }
+    ],
+    "links": [],
+    "credits": [],
+    "constituents": []
   }
 ]

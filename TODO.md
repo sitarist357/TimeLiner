@@ -106,7 +106,7 @@
 - [ ] TV cameos at episode level (fan wikis record them on episode pages).
 - [ ] Cameo-only characters from fan wikis in the Characters picker (they have no Wikidata id yet).
 - [ ] DC not yet researched: motion comics, small web series, unaired pilots.
-- [ ] Wheel of Time short stories (no publication dates found yet).
+- [x] Wheel of Time short stories: added 2026-12-12 (see below).
 - [x] Layout audit to cover every universe (currently Marvel, ASOIAF, Star Wars).
 - [x] CI: move workflow actions off deprecated Node 20.
 
@@ -176,7 +176,7 @@
 - [x] R-88 Marvel comics gaps: 70 series incl. 2099, MC2, New Universe, 1602, Earth X
 - [x] R-89 DC comics gaps: 93 series incl. Justice League, Injustice, DCeased, WildStorm, Vertigo, Kingdom Come
 - [ ] Comics gaps: series with no dated Wikipedia source (list in DATA_NOTES, "Marvel and DC comics"); adaptation links comics ↔ screen
-- [ ] Studios still not stated: 34 titles after the 2026-12-11 pass (47 filled; list with reasons under "unresolved" in data/sources/research/studio-fill-2026-12-11.json). Bourne novels: Open Library may settle them.
+- [ ] Studios still not stated: 16 titles after the 2026-12-12 pass (reasons in data/sources/research/studio-fill-2026-12-12.json "unresolved"; mostly no company named anywhere, or still in development)
 
 ## Data audits (R-93, R-94; 2026-12-02)
 - [x] R-93 type filter opens a continuity that has that type; dropdowns wrap; `npm run lint:order`
@@ -218,11 +218,11 @@
 - [x] D (batch 3): Dragon Ball, FMA, Attack on Titan, JoJo, Castlevania, Vinland Saga, Outlander, Kingdom, Cosmere, Final Fantasy, Transformers, Hellboy (669 events)
 - [x] D (batch 4): Bleach, Jujutsu Kaisen, Planet of the Apes, Matrix, Jurassic Park, Dr. Stone, Riordanverse, Sherlock Holmes, Fate, Hunter x Hunter (556 events)
 - [x] D (batch 5): DC (Arrowverse, Smallville, Watchmen HBO/2009, Dark Knight trilogy), Godzilla Toho eras, Tokyo Ghoul (304 events)
-- [ ] Events still without a usable dated source: The Batman (Reeves), Demon Slayer, Jack Ryan, Dark Tower, TMNT, Digimon (DCEU, DCU, Sailor Moon done 2026-12-11)
+- [ ] Events still without a usable dated source: The Batman (Reeves; no year anywhere), Demon Slayer (2 dated events), TMNT (4). Digimon, Jack Ryan, Dark Tower done 2026-12-12; DCEU, DCU, Sailor Moon 2026-12-11
 - [x] Jurassic Park: The Lost World novel 1993 vs 1995, now disputed with both sources (2026-12-11)
 - [x] JoJo: manga volumes placed per part; Stardust Crusaders disputed (1987 vs the 1988 retcon) (2026-12-11)
 - [x] Branch-scoped events (Terminator's Judgment Day dates per branch) (2026-12-11)
 - [x] Blade Runner: community links (r/bladerunner, Off-world wiki; 2026-12-11)
-- [ ] Wheel of Time short works not in the data: New Spring novella (Legends, 1998-08-25), "River of Souls" (Unfettered, 2013-06-21), "The Strike at Shayol Ghul" (1996); Winter Dragon's day still unconfirmed
+- [x] Wheel of Time short works: River of Souls and The Strike at Shayol Ghul added; the 1998 New Spring novella is the first form of New Spring (2026-12-12). Winter Dragon's day still unconfirmed
 - [x] Unaired DC pilots (R-114): "unaired" status, kept off timelines (2026-12-11)
-- [ ] Viewership per episode for the new Guardians (2015) and Spider-Man (2017) season units
+- [x] Viewers for the new Guardians (S1–2) and Spider-Man (S2–3) seasons; Guardians S3 has no figures and Spider-Man S1 mixes in the Origins shorts (2026-12-12)

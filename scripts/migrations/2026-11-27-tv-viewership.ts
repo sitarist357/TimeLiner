@@ -11,7 +11,10 @@ const universes = UniversesFile.parse(JSON.parse(await readFile('data/universes.
 const seen = new Set<string>();
 for (const uni of universes) {
   const file = `data/${uni.data_dir}/titles.json`;
-  const titles = TitlesFile.parse(JSON.parse(await readFile(file, 'utf8')));
+  // Raw JSON, not the parsed schema: parsing would rewrite every file in schema key order. Validated below per unit.
+  const raw = JSON.parse(await readFile(file, 'utf8'));
+  TitlesFile.parse(raw);
+  const titles = raw as { units: { id: string; viewership?: unknown; source_urls: string[] }[] }[];
   let n = 0;
   for (const t of titles) for (const u of t.units) {
     const c = cache.units[u.id];
@@ -21,7 +24,7 @@ for (const uni of universes) {
     if (JSON.stringify(u.viewership) !== JSON.stringify(v)) { u.viewership = v; n++; }
     for (const url of [v!.source_url, v!.average_source_url]) if (url && !u.source_urls.includes(url)) u.source_urls.push(url);
   }
-  await writeFile(file, JSON.stringify(titles, null, 2) + '\n');
+  if (n) await writeFile(file, JSON.stringify(titles, null, 2) + '\n'); // only files that changed
   if (n) console.log(`${uni.id}: ${n} unit(s) with viewership`);
 }
 const orphans = Object.keys(cache.units).filter((id) => !seen.has(id));

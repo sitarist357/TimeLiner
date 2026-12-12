@@ -1,0 +1,23 @@
+{
+  "new_studios": [
+    { "id": "grim-oak-press", "label": "Grim Oak Press", "short_label": "Grim Oak Press", "kind": "publisher", "parent": null, "group": null, "active": null, "note": "" }
+  ],
+  "shorts": [
+    {
+      "universe": "wheel-of-time", "id": "river-of-souls", "title": "River of Souls", "type": "short-story", "continuity": "wot-books",
+      "studio": "grim-oak-press", "platform": "print-anthology", "canon_tier": "core", "enwiki": "Unfettered", "wikidata": null,
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=The_Wheel_of_Time&oldid=1390333901", "https://en.wikipedia.org/w/index.php?title=Unfettered&oldid=1384417811"],
+      "notes": "Wikipedia (The Wheel of Time): \"River of Souls, a canonical segment removed from the published book due to pacing, was released in the first volume [of Unfettered] in 2013.\" By Brandon Sanderson.",
+      "release": { "date": "2013-06-21", "note": "Unfettered: \"published 21 June 2013 by Grim Oak Press (US)\" (infobox)." },
+      "in_universe": { "label": "1000 NE (during A Memory of Light)", "start": { "y": 1000 }, "end": { "y": 1000 }, "precision": "year", "confidence": "inferred", "note": "A segment cut from A Memory of Light, so set during that book (1000 NE in this dataset).", "after": "a-memory-of-light" }
+    },
+    {
+      "universe": "wheel-of-time", "id": "the-strike-at-shayol-ghul", "title": "The Strike at Shayol Ghul", "type": "short-story", "continuity": "wot-books",
+      "studio": "publisher-not-stated", "platform": "web", "canon_tier": "core", "enwiki": "The Wheel of Time", "wikidata": null,
+      "source_urls": ["https://en.wikipedia.org/w/index.php?title=The_Wheel_of_Time&oldid=1390333901"],
+      "notes": "Wikipedia (The Wheel of Time): the short story \"The Strike at Shayol Ghul\" \"predates the main series by several thousand years. It was made available on the Internet and was later published in The World of Robert Jordan's The Wheel of Time.\" By Robert Jordan.",
+      "release": { "date": "1996", "note": "Wikipedia cites it as Jordan, 1996, published online; no exact date." },
+      "in_universe": { "label": "Thousands of years before the series", "precision": "relative", "confidence": "stated", "note": "Wikipedia: \"predates the main series by several thousand years\"; no year given.", "before": "new-spring" }
+    }
+  ]
+}

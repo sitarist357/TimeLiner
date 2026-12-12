@@ -9,8 +9,11 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const read = (f: string) => JSON.parse(readFileSync(f, 'utf8'));
 const write = (f: string, v: unknown) => writeFileSync(f, JSON.stringify(v, null, 2) + '\n');
 
-const spec: { new_studios: any[]; titles: { universe: string; title: string; studio: string; source_url: string; quote: string }[] } =
-  read('data/sources/research/studio-fill-2026-12-11.json');
+// Second file (2026-12-12): the first pass's unresolved titles, from Open Library edition records, stage production
+// credits (Playbill, production press releases) and Wikipedia.
+const FILES = ['data/sources/research/studio-fill-2026-12-11.json', 'data/sources/research/studio-fill-2026-12-12.json'];
+const specs: { new_studios: any[]; titles: { universe: string; title: string; studio: string; source_url: string; quote: string }[] }[] = FILES.map(read);
+const spec = { new_studios: specs.flatMap((x) => x.new_studios), titles: specs.flatMap((x) => x.titles) };
 const studios: any[] = read('data/registry/studios.json');
 for (const s of spec.new_studios) if (!studios.some((x) => x.id === s.id)) studios.push(s);
 const has = (id: string) => studios.some((x) => x.id === id);
