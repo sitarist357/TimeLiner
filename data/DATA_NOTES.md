@@ -1599,3 +1599,23 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
 - **Hellboy: The Crooked Man** (+2): from the Wikipedia plot ("In 1959…").
 - **Demon Slayer** still has none: the only dated fact found is the Taishō era (1912–1926) of the opening, one event.
 - **Studios, second pass** (`scripts/migrations/2026-12-11-studio-fill.ts`): 47 of 81 "not stated" titles filled, with 16 new registry entries (Audible, NPR, Feld Entertainment, Kodansha, Activision, Macross game developers…). Each title's note quotes the source. Rules: the first company in the Wikipedia infobox, never a distributor alone; Republic's serials count because the article says Republic produced them. The Riordan companion books and graphic novels use the series infobox (Disney Hyperion) backed by each item's Open Library record. The other 34 stay "not stated"; reasons are in the research file.
+
+## Studios (third pass), Wheel of Time short works, viewers for the split seasons (2026-12-12)
+- **Studios:** 18 more of the 34 left (`data/sources/research/studio-fill-2026-12-12.json`, same migration):
+  - Bourne novels from Open Library edition records (Putnam; Penguin Publishing Group where the record names only that);
+  - stage shows from Playbill and production press releases (the producing company, never a person);
+  - Star Trek: Khan, Terminator Genisys YouTube Chronicles and the Indonesian Drishyam remake from Wikipedia.
+
+  Two Bourne novels stay unset: only a work-level record listing several publishers was found. Spider-Man: Turn Off the Dark uses Hello Entertainment, the original lead producer, not the first of its 20-odd listed producers. 16 titles remain "not stated", with reasons in the research file.
+- **Wheel of Time:** two short works added.
+  - "River of Souls" (Sanderson): a canon segment cut from A Memory of Light, published in Unfettered on 2013-06-21 by Grim Oak Press. Placed at 1000 NE (`inferred`, from the book it was cut from).
+  - "The Strike at Shayol Ghul" (Jordan, online, 1996): Wikipedia says it "predates the main series by several thousand years", so it is placed first with no year.
+  - The 1998 New Spring novella is not separate: it is the first, shorter form of New Spring, whose release note records it.
+- **Viewers:** Guardians of the Galaxy seasons 1–2 and Spider-Man seasons 2–3 now have per-episode US viewers from the Wikipedia episode lists. Guardians season 3 has no figures there. Spider-Man season 1's table begins with the Origins shorts, so its rows don't match the season and it is left empty.
+- The viewership migration now writes only the files it changes, in their raw form. Before, it rewrote every titles file in schema key order.
+- **Events for three more universes:**
+  - **Digimon** (12): Adventure through tri (2005), Kizuna (2010) and the 02 epilogue (`disputed`: 2027 from "twenty-five years later" vs 2028 in the Kizuna article), plus Adventure 2020, App Monsters (2045) and Beatbreak (2029–2050).
+  - **Jack Ryan** (11): the novels (Ryan born 1950, Red Rabbit 1982, the Denver crisis 1991–92) and the three film reboots.
+  - **Dark Tower** (13): the Tet Corporation years, Calvin Tower and King's 1999 accident on the novels' Earth, plus the linked King novels (It, The Stand `disputed` 1980/1990, Hearts in Atlantis).
+
+  Years that rest only on a Wikipedia "set in" category are `inferred` (The Shining, 'Salem's Lot, Adventure 02). TMNT (4 events) and Demon Slayer (2) are still too thin to add, and The Batman (Reeves) still has no stated year.
