@@ -6,7 +6,10 @@ Work continues stage to stage without stopping (user instruction, 2026-11-26). O
 
 Defaults are in use until you answer. Answered items are under Resolved.
 
-None open.
+| ID | Area | Question | Default in use |
+|---|---|---|---|
+| D-109 | data | Directors & producers: whose work is listed? TimeLiner only holds franchise titles, so a person's standalone films (Nolan's *Inception*, Cameron's *Titanic*) are not there, and Scorsese and Tarantino have no franchise credits at all. Add full filmographies (a new kind of data, outside the franchise scope)? | No: only titles already in TimeLiner. "Other titles" holds their one-offs inside franchises. |
+| D-110 | ui | Directors & producers: which roles, and what counts as a series? | Director, producer and executive producer (from the Wikidata credits). A series is a continuity in which they have two or more titles. The second picker starts on "All titles", with "Other titles" next and then the series, grouped by franchise. |
 
 ## Resolved
 

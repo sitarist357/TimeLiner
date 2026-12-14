@@ -348,6 +348,16 @@ export function tagIndex(rows: Row[], ds: Dataset): { id: string; label: string;
 
 // ---------------------------------------------------------------- 7. continuities overview
 export interface ContinuityLane { id: string; label: string; universe: string; branches: (Pick<Branch, 'id' | 'label' | 'marker' | 'placeable' | 'description' | 'parent' | 'diverges_at' | 'merges_into'> & { rows: Row[] })[]; first: number | null; last: number | null; count: number }
+/** A continuity's branches with the given rows on each (branches without rows are left out). */
+export function branchLanes(c: Continuity, rows: Row[]) {
+  return c.branches.map((b) => ({ id: b.id, label: b.label, marker: b.marker, placeable: b.placeable, description: b.description, parent: b.parent, diverges_at: b.diverges_at, merges_into: b.merges_into, rows: rows.filter((r) => r.continuity.id === c.id && r.branch.id === b.id) })).filter((b) => b.rows.length);
+}
+
+/** True when a continuity's branches split off or merge (worth drawing as a branch graph). */
+export function branchesConnect(lanes: ReturnType<typeof branchLanes>): boolean {
+  return lanes.some((b) => (b.parent && lanes.some((t) => t.id === b.parent)) || (b.merges_into && lanes.some((t) => t.id === b.merges_into!.branch)));
+}
+
 export function continuityLanes(rows: Row[], ds: Dataset): ContinuityLane[] {
   return ds.continuities
     .map((c) => {
@@ -355,7 +365,7 @@ export function continuityLanes(rows: Row[], ds: Dataset): ContinuityLane[] {
       const years = rs.map((r) => r.unit.release.year).filter((y): y is number => y !== null);
       return {
         id: c.id, label: c.name, universe: c.universe,
-        branches: c.branches.map((b) => ({ id: b.id, label: b.label, marker: b.marker, placeable: b.placeable, description: b.description, parent: b.parent, diverges_at: b.diverges_at, merges_into: b.merges_into, rows: rs.filter((r) => r.branch.id === b.id) })).filter((b) => b.rows.length),
+        branches: branchLanes(c, rs),
         first: years.length ? Math.min(...years) : null, last: years.length ? Math.max(...years) : null, count: rs.length,
       };
     })

@@ -31,9 +31,9 @@ export function CommunityButton() {
   return (
     <>
       <Tip content={`Fan communities for ${name}: Discord servers, subreddits and fan wikis`}>
-        {/* icon only on narrower screens (like Feedback), so the crowded header row keeps its layout */}
-        <Button type="button" variant="outline" onClick={() => setOpen(true)} data-testid="community-button">
-          <UsersRound aria-hidden className="size-4" /><span className="max-xl:sr-only">Community</span>
+        {/* icon only, like the other header tools; the tooltip names it */}
+        <Button type="button" variant="outline" size="icon" onClick={() => setOpen(true)} aria-label="Community" data-testid="community-button">
+          <UsersRound aria-hidden className="size-4" />
         </Button>
       </Tip>
       <Dialog open={open} onOpenChange={setOpen}>

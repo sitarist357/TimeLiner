@@ -104,25 +104,30 @@ export function TagsView({ rows, allScoped }: { rows: Row[]; allScoped: Row[] })
   );
 }
 
-type LaneBranch = ReturnType<typeof continuityLanes>[number]['branches'][number];
+export type LaneBranch = ReturnType<typeof continuityLanes>[number]['branches'][number];
 const when = (d: { y: number; m?: number } | null | undefined) => (d ? `${d.m ? new Date(2000, d.m - 1).toLocaleString('en-US', { month: 'short' }) + ' ' : ''}${d.y}` : '');
 
 /** Interactive graph of how a continuity's branches relate (drawn only when branches split or merge): one lane
  *  per placeable branch, each title a mark at its place in story order (so marks never overlap), year labels
  *  underneath, and curves where a branch splits off or merges. Hover or focus shows a summary; click pins it.
- *  The sentences below say the same in words. */
-export function BranchMap({ branches, calendar }: { branches: LaneBranch[]; calendar?: Continuity['calendar'] }) {
+ *  The sentences below say the same in words.
+ *  `always` draws it even when branches neither split nor merge (a one-lane story strip, e.g. comics with a sliding
+ *  timescale); `tickFor` then labels the axis (e.g. by era) instead of by in-universe year. */
+export function BranchMap({ branches, calendar, always = false, tickFor, caption }: {
+  branches: LaneBranch[]; calendar?: Continuity['calendar']; always?: boolean; tickFor?: (r: Row) => string | undefined; caption?: string;
+}) {
   const tip = usePinnedTip<{ row?: Row; text?: ReactNode }>();
   const { update } = useApp();
   const merging = branches.filter((b) => b.merges_into && branches.some((t) => t.id === b.merges_into!.branch));
   const splitting = branches.filter((b) => b.parent && branches.some((t) => t.id === b.parent));
-  if (!merging.length && !splitting.length) return null;
   const lanes = branches.filter((b) => b.placeable && b.rows.length);
+  if (!merging.length && !splitting.length && !(always && lanes.length)) return null;
   const unplaced = branches.filter((b) => !b.placeable);
   const pts = lanes.flatMap((b) => b.rows.map((r) => ({ r, lane: b.id }))).sort((a, b) => a.r.unit.in_universe.order_index - b.r.unit.in_universe.order_index);
   const rank = new Map(pts.map((p, i) => [p.r.key, i]));
-  const L = 168, step = 30, rowH = 44, top = 22;
-  const W = Math.max(640, L + pts.length * step + 24), H = top + lanes.length * rowH + 34;
+  // long timelines (hundreds of comics) get a tighter step so the strip stays scrollable, not endless
+  const L = 168, step = pts.length > 120 ? 16 : pts.length > 60 ? 22 : 30, rowH = 44, top = 22;
+  const W = Math.max(640, L + pts.length * step + 48), H = top + lanes.length * rowH + 34;
   const x = (i: number) => L + i * step + step / 2;
   const laneY = (id: string) => top + lanes.findIndex((b) => b.id === id) * rowH;
   const year = (y: number) => (calendar ? formatYear(y, calendar) : String(y));
@@ -137,15 +142,17 @@ export function BranchMap({ branches, calendar }: { branches: LaneBranch[]; cale
     const sx = splitX.get(b.id); if (sx !== undefined && b.parent && reach.has(b.parent)) { const [a, c] = reach.get(b.parent)!; reach.set(b.parent, [Math.min(a, sx - 20), Math.max(c, sx - 20)]); }
     const mx = mergeX.get(b.id); if (mx !== undefined && reach.has(b.merges_into!.branch)) { const t = b.merges_into!.branch; const [a, c] = reach.get(t)!; reach.set(t, [Math.min(a, mx), Math.max(c, mx)]); }
   }
-  // year labels under the axis wherever the year changes, spaced so they never collide
+  // axis labels wherever the year (or the `tickFor` label) changes, spaced so they never collide
   const ticks: { x: number; label: string }[] = [];
-  let lastY: number | null = null, lastX = -Infinity;
+  let lastLabel: string | null = null, lastX = -Infinity, lastW = 0;
   pts.forEach((p, i) => {
     const y = p.r.unit.in_universe.start?.y;
-    if (y === undefined || y === lastY) return;
-    lastY = y;
-    if (x(i) - lastX < 46) return;
-    ticks.push({ x: x(i), label: year(y) }); lastX = x(i);
+    const label = tickFor ? tickFor(p.r) : y === undefined ? undefined : year(y);
+    if (label === undefined || label === lastLabel) return;
+    lastLabel = label;
+    const w = Math.max(40, label.length * 6);
+    if (x(i) - lastX < (w + lastW) / 2 + 6) return;
+    ticks.push({ x: x(i), label }); lastX = x(i); lastW = w;
   });
   const desc = [
     ...merging.map((b) => { const t = branches.find((x) => x.id === b.merges_into!.branch)!; const m = b.merges_into!; return `${b.label} merges into ${t.label}${m.at ? ` (${when(m.at)})` : ''}${m.note ? `: ${m.note}` : ''}.`; }),
@@ -162,7 +169,7 @@ export function BranchMap({ branches, calendar }: { branches: LaneBranch[]; cale
   const color = (b: LaneBranch, i: number) => (i === 0 ? 'var(--marker-main)' : 'var(--u-secondary)');
   return (
     <figure className="mb-3 min-w-0 rounded-md border border-dashed border-border p-2" data-testid="branch-graph">
-      <figcaption className="mb-1 text-sm font-semibold">How the branches connect <span className="font-normal text-muted-foreground">(story order, left to right; hover a mark for a summary, click to keep it open)</span></figcaption>
+      <figcaption className="mb-1 text-sm font-semibold">{caption ?? (merging.length || splitting.length ? 'How the branches connect' : 'Story order at a glance')} <span className="font-normal text-muted-foreground">(story order, left to right; hover a mark for a summary, click to keep it open)</span></figcaption>
       <div className="overflow-x-auto">
         <div className="relative" style={{ width: W }}>
           <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} role="group" aria-label={`Branch graph. ${desc.join(' ')}`}>

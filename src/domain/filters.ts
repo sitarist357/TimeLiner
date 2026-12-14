@@ -4,7 +4,7 @@ import type { CanonTier, Status, TitleType } from './schema.ts';
 import type { Row } from './model.ts';
 
 // Tab order: most used first (R-112).
-export const VIEWS = ['spine', 'release', 'events', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps'] as const;
+export const VIEWS = ['spine', 'release', 'events', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps', 'creators'] as const;
 export type ViewId = (typeof VIEWS)[number];
 export type Quick = 'all' | 'movies' | 'series' | 'animated' | 'books' | 'comics' | 'audio' | 'stage' | 'games';
 export type SortId = 'in-universe' | 'release' | 'release-desc' | 'alt' | 'title' | 'runtime' | 'unwatched';
@@ -37,6 +37,8 @@ export interface FilterState {
   ess: boolean; // alternate order: essentials only (hide the order's optional units)
   unit: string | null; // open detail drawer
   full: boolean | null; // detail panel expanded to the full window (null: the viewer's saved preference)
+  who: string | null; // Directors & producers view: the person (Wikidata id)
+  set: string | null; // Directors & producers view: one of their series (continuity id), 'rest' for the others, null = all
 }
 
 /** Empty = every tier (user decision R-13: every title, incl. non-placeable and adjacent, is visible by default). */
@@ -46,7 +48,7 @@ export function defaultState(u: string, c: string | null): FilterState {
   return {
     u, c, view: 'spine', sort: 'in-universe', alt: null, quick: 'all', q: '',
     types: [], tiers: [...DEFAULT_TIERS], platforms: [], studios: [], groupings: [], status: [],
-    tags: [], people: [], xu: [], chars: [], conf: [], branches: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null, full: null,
+    tags: [], people: [], xu: [], chars: [], conf: [], branches: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null, full: null, who: null, set: null,
   };
 }
 
@@ -77,6 +79,8 @@ export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): stri
   if (s.ess) p.set('ess', '1');
   if (s.unit) p.set('unit', s.unit);
   if (s.unit && s.full !== null) p.set('full', s.full ? '1' : '0');
+  if (s.view === 'creators' && s.who) p.set('who', s.who);
+  if (s.view === 'creators' && s.who && s.set) p.set('set', s.set);
   return p.toString();
 }
 
@@ -116,6 +120,8 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
   s.unit = p.get('unit');
   const full = p.get('full');
   s.full = s.unit && (full === '1' || full === '0') ? full === '1' : null;
+  const who = p.get('who');
+  if (s.view === 'creators' && who && /^Q\d+$/.test(who)) { s.who = who; s.set = p.get('set') || null; }
   // A story-order sort only exists in continuity views; elsewhere fall back to release order.
   if (!CONTINUITY_VIEWS.includes(s.view) && (s.sort === 'in-universe' || s.sort === 'alt')) { s.sort = 'release'; s.alt = null; }
   return s;

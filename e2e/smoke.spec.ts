@@ -729,3 +729,66 @@ test('all continuities: every continuity in its own card, for the timeline and d
   expect(await overflowOf(page)).toBeLessThanOrEqual(1);
   expect(await titlesIn(page)).toEqual([]);
 });
+
+test('header: one row on a laptop-width screen; pickers as wide as the current choice', async ({ page, isMobile }) => {
+  test.skip(isMobile, 'phones wrap the header by design');
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('/?u=marvel&c=mcu');
+  await page.getByTestId('result-count').waitFor({ state: 'attached' });
+  const top = async (loc: ReturnType<typeof page.locator>) => (await loc.boundingBox())!.y;
+  const brand = await top(page.getByLabel('TimeLiner home'));
+  expect(Math.abs((await top(page.getByTestId('feedback-button'))) - brand)).toBeLessThan(16);
+  // icon-only tools
+  for (const id of ['atlas-button', 'creators-button', 'community-button', 'feedback-button']) {
+    await expect(page.getByTestId(id)).toHaveText('');
+  }
+  // the continuity picker is not as wide as its longest option
+  const before = (await page.getByRole('combobox', { name: 'Continuity' }).boundingBox())!.width;
+  expect(before).toBeLessThan(320);
+});
+
+test('search dialog fills the window with a 10% margin', async ({ page }) => {
+  await page.goto('/?u=marvel&c=mcu');
+  await page.getByTestId('result-count').waitFor({ state: 'attached' });
+  await page.keyboard.press('Control+k');
+  const dialog = page.getByRole('dialog');
+  await expect(dialog).toBeVisible();
+  const vp = page.viewportSize()!;
+  await expect.poll(async () => (await dialog.boundingBox())!.width).toBeGreaterThan(vp.width * 0.78);
+  const box = (await dialog.boundingBox())!;
+  expect(box.width).toBeLessThan(vp.width * 0.82);
+  expect(box.height).toBeGreaterThan(vp.height * 0.78);
+  expect(box.x).toBeGreaterThan(vp.width * 0.08);
+  expect(box.y).toBeGreaterThan(vp.height * 0.08);
+});
+
+test('in-universe timeline graphic: X-Men branch graph and the comics story strip', async ({ page }) => {
+  await page.goto('/?u=marvel&c=fox-x-men');
+  const graph = page.getByTestId('timeline-graphic');
+  await expect(graph).toContainText('How the branches connect', { timeout: 20_000 });
+  await expect(graph).toContainText('Revised timeline');
+  await page.goto('/?u=marvel&c=marvel-616-comics');
+  await expect(page.getByTestId('timeline-graphic')).toContainText('Story order at a glance', { timeout: 20_000 });
+  // a title mark (the lane line itself has no height, so it is not a visible target)
+  await expect(page.getByTestId('timeline-graphic').locator('g[role="button"]:has(circle)').first()).toBeVisible();
+});
+
+test('directors & producers: pick a person, then one of their series', async ({ page }) => {
+  await page.goto('/?u=marvel&c=mcu');
+  await page.getByTestId('creators-button').click();
+  await expect(page).toHaveURL(/view=creators/);
+  await expect(page.getByTestId('creators-view')).toBeVisible();
+  await page.getByRole('combobox', { name: 'Director or producer' }).click();
+  await page.getByPlaceholder(/Search \d+ people/).fill('Sam Raimi');
+  await page.getByRole('option', { name: /^Sam Raimi/ }).first().click();
+  await expect(page).toHaveURL(/who=Q275402/);
+  await expect(page.getByTestId('creators-view').getByRole('heading', { name: 'Sam Raimi' })).toBeVisible();
+  const sections = page.getByTestId('creator-section');
+  expect(await sections.count()).toBeGreaterThan(1);
+  await page.getByRole('combobox', { name: 'Series' }).click();
+  await page.getByRole('option', { name: /^Spider-Man trilogy \(Raimi\)/ }).click();
+  await expect(page).toHaveURL(/set=raimi-spider-man/);
+  await expect(sections).toHaveCount(1);
+  await expect(sections.first()).toContainText('director');
+  expect(await titlesIn(page)).toEqual([]);
+});

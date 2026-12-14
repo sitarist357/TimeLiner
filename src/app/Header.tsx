@@ -17,6 +17,7 @@ import { Tip } from '@/components/Tip';
 import { ShortcutsButton } from './Shortcuts';
 import { FeedbackButton } from '@/components/Feedback';
 import { CommunityButton } from '@/components/Community';
+import { CreatorPickers, CreatorsButton } from './CreatorPickers';
 
 /** Top bar: brand, universe + continuity pickers, filter-by-text, search palette, watched menu. */
 export function HeaderBar() {
@@ -28,13 +29,17 @@ export function HeaderBar() {
       <a href={import.meta.env.BASE_URL} className="mr-1 flex items-baseline gap-2" aria-label="TimeLiner home">
         <span className="font-heading text-xl font-bold tracking-widest" style={{ color: 'var(--u-primary)' }}>TIMELINER</span>
       </a>
+      <CreatorsButton />
       <AtlasButton />
-      <div className="flex min-w-0 flex-[1_1_auto] items-center gap-2">
+      {/* basis 0: the pickers shrink (ellipsis) before the row wraps; the row wraps only when even their minimum doesn't fit */}
+      <div className="flex min-w-[13rem] flex-[1_1_0%] items-center gap-2">
+        {state.view === 'creators' ? <CreatorPickers /> : <>
         <SearchablePicker label="Universe" hint="Franchise universe. Type to search." noun="universes" pinned={['all']} value={state.u}
           options={[...(universes.length > 1 ? [{ value: 'all', label: 'All universes' }] : []), ...universes.map((u) => ({ value: u.id, label: u.name, color: u.accent.primary, group: u.category || 'Other', detail: u.description }))]}
           onChange={(u) => { const uni = allUniverses.find((x) => x.id === u); update({ u, c: uni ? uni.default_continuity : state.c, unit: null }, true); }} />
         <ContinuityPicker ds={ds} conts={conts} value={state.u === 'all' ? '' : state.c ?? ''} disabled={state.u === 'all'}
           placeholder={state.u === 'all' ? 'All continuities' : 'Continuity'} onChange={(c) => update({ c, unit: null }, true)} />
+        </>}
       </div>
       <div className="ml-auto flex min-w-0 max-w-full flex-[1_1_auto] flex-wrap items-center justify-end gap-2 sm:flex-none">
         <FilterBox />
@@ -101,10 +106,12 @@ function SearchPalette() {
         </TooltipTrigger>
         <TooltipContent>Jump to any title or character (Ctrl+K / ⌘K)</TooltipContent>
       </Tooltip>
-      <CommandDialog open={open} onOpenChange={setOpen} title="Search titles and characters" description="Type to find a title; Enter opens its details.">
+      {/* 80% of the window each way, so a 10% margin on every side (user request) */}
+      <CommandDialog open={open} onOpenChange={setOpen} title="Search titles and characters" description="Type to find a title; Enter opens its details."
+        className="top-[10dvh] h-[80dvh] w-[80vw] max-w-[80vw] grid-rows-[minmax(0,1fr)] sm:max-w-[80vw]">
         <Command>
           <CommandInput placeholder="Search titles, characters, teams…" />
-          <CommandList>
+          <CommandList className="max-h-none min-h-0 flex-1" data-testid="search-list">
             <CommandEmpty>No results.</CommandEmpty>
             <CommandGroup heading="Titles">
               {inUniverse.map((r) => (
@@ -188,9 +195,9 @@ function AtlasButton() {
     <Tip content={hint}>
       {/* a span keeps the tooltip working while the button is disabled */}
       <span className="inline-flex">
-        <Button type="button" size="sm" variant={active ? 'default' : 'outline'} aria-pressed={active} disabled={!available} onClick={open}
-          className="gap-1.5" data-testid="atlas-button">
-          <MapIcon aria-hidden className="size-4" />Atlas
+        <Button type="button" size="icon" variant={active ? 'default' : 'outline'} aria-pressed={active} aria-label="Atlas" disabled={!available} onClick={open}
+          data-testid="atlas-button">
+          <MapIcon aria-hidden className="size-4" />
         </Button>
       </span>
     </Tip>

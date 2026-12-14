@@ -26,8 +26,8 @@ function pickerFilter(value: string, search: string, keywords?: string[]): numbe
  * tooltip timing and keyboard behaviour as HeaderSelect. `pinned` options (e.g. "All universes") stay on top;
  * the rest are grouped like the Continuity picker when options carry a `group`.
  */
-export function SearchablePicker({ label, hint, value, options, onChange, pinned = [], noun }: {
-  label: string; hint: string; value: string; options: PickerOption[]; onChange: (v: string) => void; pinned?: string[]; noun: string;
+export function SearchablePicker({ label, hint, value, options, onChange, pinned = [], noun, placeholder, testId }: {
+  label: string; hint: string; value: string; options: PickerOption[]; onChange: (v: string) => void; pinned?: string[]; noun: string; placeholder?: string; testId?: string;
 }) {
   const [open, setOpen] = useState(false);
   const [hover, setHover] = useState(false);
@@ -54,7 +54,7 @@ export function SearchablePicker({ label, hint, value, options, onChange, pinned
     <Tooltip open={(hover || kbd) && !open} onOpenChange={(o) => { if (!o) { setHover(false); setKbd(false); } }}>
       <Popover open={open} onOpenChange={(o) => { setOpen(o); setHover(false); setKbd(false); if (!o) closedAt.current = Date.now(); }}>
         <TooltipTrigger asChild>
-          <div className="min-w-0 shrink" style={{ minWidth: '8rem' }}
+          <div className="min-w-0 shrink" style={{ minWidth: '6rem' }} data-testid={testId}
             onPointerEnter={() => { window.clearTimeout(timer.current); timer.current = window.setTimeout(() => setHover(true), 350); }}
             onPointerLeave={() => { window.clearTimeout(timer.current); setHover(false); }}
             onPointerDown={() => { window.clearTimeout(timer.current); setHover(false); }}
@@ -64,10 +64,8 @@ export function SearchablePicker({ label, hint, value, options, onChange, pinned
               <button type="button" role="combobox" aria-expanded={open} aria-label={label}
                 className="flex h-8 w-full min-w-0 items-center justify-between gap-1.5 border border-input bg-transparent py-2 pr-2 pl-2.5 text-xs outline-none focus-visible:ring-1 focus-visible:ring-ring">
                 <Swatch color={current?.color} />
-                {/* All labels stacked in one cell: natural width = the longest, so the button doesn't jump. */}
-                <span className="grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)] text-left">
-                  {options.map((o) => <span key={o.value} aria-hidden={o.value !== value} className={`col-start-1 row-start-1 truncate ${o.value === value ? '' : 'invisible'}`}>{o.label}</span>)}
-                </span>
+                {/* Only the current label: the button is as wide as the current choice (user request), and ellipsises when the row is crowded. */}
+                <span className="min-w-0 flex-1 truncate text-left">{current?.label ?? placeholder ?? ''}</span>
                 <ChevronDown aria-hidden className="size-4 shrink-0 text-muted-foreground" />
               </button>
             </PopoverTrigger>

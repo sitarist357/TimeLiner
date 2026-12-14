@@ -86,8 +86,9 @@ for (const vp of VIEWPORTS) {
         // the Maps view exists only for universes with data/<universe>/maps.json
         // Events & scenes exists only where there are story events or credit scenes.
         const story = existsSync(`data/${u}/events.json`) || readFileSync(`data/${u}/titles.json`, 'utf8').includes('"credit_scenes"');
-        for (const v of [...VIEWS, ...(story ? ['events'] : []), ...(existsSync(`data/${u}/maps.json`) ? ['maps'] : [])]) {
-          await page.goto(`./?u=${u}${v === 'spine' ? '' : `&view=${v}`}`);
+        // Directors & producers spans every universe, so it is checked once (from Marvel), with a person picked.
+        for (const v of [...VIEWS, ...(story ? ['events'] : []), ...(existsSync(`data/${u}/maps.json`) ? ['maps'] : []), ...(u === 'marvel' ? ['creators'] : [])]) {
+          await page.goto(`./?u=${u}${v === 'spine' ? '' : `&view=${v}`}${v === 'creators' ? '&who=Q275402' : ''}`);
           await page.locator('main').waitFor();
           if (v === 'maps') {
             // A universe can open on an embedded external atlas: check that state, then switch to its own maps.

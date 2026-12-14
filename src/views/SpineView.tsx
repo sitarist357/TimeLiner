@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { useApp } from '@/app/context';
-import { altPosition, eventBranchLabels, eventRevealUnit, spine, withEvents } from '@/domain/views';
+import { altPosition, branchesConnect, branchLanes, eventBranchLabels, eventRevealUnit, spine, withEvents } from '@/domain/views';
+import { BranchMap } from './LaneViews';
 import { ReadingMapCard } from './ReadingMap';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
@@ -44,10 +45,21 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
     const age = cont.calendar.ages.find((a) => label.startsWith(`${a.label} `));
     return age ? `${age.name} (${age.label}): years are counted from the start of each Age${age.length ? `, which lasted ${age.length} years` : ''}.` : null;
   };
+  // The timeline as a graphic above the list: branched continuities (e.g. Fox X-Men's revised timeline) as a branch
+  // graph, and continuities without a calendar (comics' sliding timescale) as a story strip labelled by section.
+  const lanes = cont && state.sort === 'in-universe' ? branchLanes(cont, rows) : [];
+  const connected = branchesConnect(lanes);
+  const sectionOf = new Map<string, string>();
+  if (calendarless) for (const s of res0.sections) for (const r of s.rows) if (s.label) sectionOf.set(r.key, s.label);
   if (!rows.length) return <Empty />;
   return (
     <div className="space-y-8">
       {!only && <WatchOrderCard />}
+      {cont && (connected || (calendarless && lanes.length > 0)) && (
+        <div data-testid="timeline-graphic">
+          <BranchMap branches={lanes} calendar={cont.calendar} always={calendarless} tickFor={calendarless ? (r) => sectionOf.get(r.key) : undefined} />
+        </div>
+      )}
       {cont && hasChapters && <ReadingMapCard rows={rows} cont={cont} />}
       {cont && state.sort === 'in-universe' && contEvents.length > 0 && (
         <label className="flex w-fit items-center gap-2 text-sm">

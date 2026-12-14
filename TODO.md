@@ -226,3 +226,7 @@
 - [x] Wheel of Time short works: River of Souls and The Strike at Shayol Ghul added; the 1998 New Spring novella is the first form of New Spring (2026-12-12). Winter Dragon dated 2015-02-09
 - [x] Unaired DC pilots (R-114): "unaired" status, kept off timelines (2026-12-11)
 - [x] Viewers for the new Guardians (S1–2) and Spider-Man (S2–3) seasons; Guardians S3 has no figures and Spider-Man S1 mixes in the Origins shorts (2026-12-12)
+- [x] Header on one row unless the screen is narrow: pickers as wide as the current choice; Atlas, Community and Feedback icon only (2026-12-14)
+- [x] Search dialog: 80% of the window, 10% margin on every side (2026-12-14)
+- [x] Timeline graphic on the In-universe view: branch graph for branched continuities (Fox X-Men), story strip by era for continuities without a calendar (comics' sliding timescale) (2026-12-14)
+- [x] Directors & producers view (header clapperboard button): person picker, then their series (D-109, D-110 defaults) (2026-12-14)

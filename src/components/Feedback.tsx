@@ -169,13 +169,13 @@ export function FeedbackDialog() {
   );
 }
 
-/** Header button. Icon only on phones. */
+/** Header button: icon only, the tooltip names it. */
 export function FeedbackButton() {
   return (
     <Tooltip>
       <TooltipTrigger asChild>
-        <Button variant="outline" onClick={() => openFeedback()} aria-label="Feedback and suggestions" data-testid="feedback-button">
-          <MessageSquarePlus aria-hidden className="size-4" /><span className="max-lg:sr-only">Feedback</span>
+        <Button variant="outline" size="icon" onClick={() => openFeedback()} aria-label="Feedback and suggestions" data-testid="feedback-button">
+          <MessageSquarePlus aria-hidden className="size-4" />
         </Button>
       </TooltipTrigger>
       <TooltipContent>Suggest a feature or franchise, or report a problem</TooltipContent>

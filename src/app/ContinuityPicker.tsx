@@ -52,7 +52,7 @@ export function ContinuityPicker({ ds, conts, value, onChange, disabled, placeho
     <Tooltip open={(hover || kbd) && !open} onOpenChange={(o) => { if (!o) { setHover(false); setKbd(false); } }}>
       <Popover open={open} onOpenChange={(o) => { setOpen(o); setHover(false); setKbd(false); if (!o) closedAt.current = Date.now(); }}>
         <TooltipTrigger asChild>
-          <div className="min-w-0 shrink" style={{ minWidth: '9rem' }}
+          <div className="min-w-0 shrink" style={{ minWidth: '6rem' }}
             onPointerEnter={() => { window.clearTimeout(timer.current); timer.current = window.setTimeout(() => setHover(true), 350); }}
             onPointerLeave={() => { window.clearTimeout(timer.current); setHover(false); }}
             onPointerDown={() => { window.clearTimeout(timer.current); setHover(false); }}
@@ -61,12 +61,10 @@ export function ContinuityPicker({ ds, conts, value, onChange, disabled, placeho
             <PopoverTrigger asChild>
               <button type="button" role="combobox" aria-expanded={open} aria-label="Continuity" disabled={disabled}
                 className="flex h-8 w-full min-w-0 items-center justify-between gap-1.5 border border-input bg-transparent py-2 pr-2 pl-2.5 text-xs outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:cursor-not-allowed disabled:opacity-50">
-                {/* All names stacked in one cell: natural width = the longest, so the button doesn't jump. */}
-                <span className="grid min-w-0 flex-1 grid-cols-[minmax(0,1fr)] text-left">
-                  {infos.map((i) => <span key={i.c.id} aria-hidden={i.c.id !== value} className={`col-start-1 row-start-1 truncate ${i.c.id === value ? '' : 'invisible'}`}>{i.c.name}</span>)}
-                  {all && <span aria-hidden={value !== 'all'} className={`col-start-1 row-start-1 truncate ${value === 'all' ? '' : 'invisible'}`}>All continuities</span>}
-                  {!current && !(all && value === 'all') && <span className="col-start-1 row-start-1 truncate text-muted-foreground">{placeholder}</span>}
-                </span>
+                {/* Only the current name: the button is as wide as the current choice (user request), and ellipsises when the row is crowded. */}
+                {current ? <span className="min-w-0 flex-1 truncate text-left">{current.c.name}</span>
+                  : all && value === 'all' ? <span className="min-w-0 flex-1 truncate text-left">All continuities</span>
+                  : <span className="min-w-0 flex-1 truncate text-left text-muted-foreground">{placeholder}</span>}
                 <ChevronDown aria-hidden className="size-4 shrink-0 text-muted-foreground" />
               </button>
             </PopoverTrigger>
