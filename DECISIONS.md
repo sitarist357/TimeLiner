@@ -8,8 +8,6 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | ID | Area | Question | Default in use |
 |---|---|---|---|
-| D-109 | data | Directors & producers: whose work is listed? TimeLiner only holds franchise titles, so a person's standalone films (Nolan's *Inception*, Cameron's *Titanic*) are not there, and Scorsese and Tarantino have no franchise credits at all. Add full filmographies (a new kind of data, outside the franchise scope)? | No: only titles already in TimeLiner. "Other titles" holds their one-offs inside franchises. |
-| D-110 | ui | Directors & producers: which roles, and what counts as a series? | Director, producer and executive producer (from the Wikidata credits). A series is a continuity in which they have two or more titles. The second picker starts on "All titles", with "Other titles" next and then the series, grouped by franchise. |
 
 ## Resolved
 
@@ -129,3 +127,9 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-112 | ui | Credit scenes, events timeline, tab order (stages A–D) | Yes (2026-12-10, "you got the idea right"): start with stage A. |
 | R-114 | data | D-108 Unaired DC pilots | Add with a new "unaired" status, kept off every timeline (2026-12-11). Listed under "Never released". Superpup counts as released (2011 Blu-ray bonus). |
 | R-113 | data | D-107 Blade Runner comics | Canon (2026-12-10, "since called set in film universe let it be canon"): Titan's comics are in the films' timeline. |
+| R-115 | data | D-109 Directors & producers: whose work | All of it (2026-12-15, "this view has to have each and every"): a person's complete director and producer filmography from Wikidata. Works outside TimeLiner's franchises appear only in that view, never on a timeline. TV episodes are folded into their series; franchise items, albums and ceremonies are left out; years only. |
+| R-116 | ui | D-110 Directors & producers roles and series | OK (2026-12-15): director, producer, executive producer; a series is two or more titles in one continuity (or one Wikidata series for other works); "All titles" first, then "Other titles", then the series. |
+| R-117 | data | D-111 Who is listed beyond TimeLiner's credits | Major directors (2026-12-15): Academy Award for Best Director nominees and winners, directors of films grossing at least the D-112 bar worldwide, and directors of Indian films grossing ₹100 crore or more (from Wikipedia's highest-grossing lists, because Wikidata has box office for only a few dozen Indian films). Bar revised by R-118. |
+| R-118 | data | D-112 Box-office bar, records, and an Actors view | 2026-12-15: US$50 million worldwide adjusted for inflation for everyone, and ₹50 crore adjusted for Indian films, for directors too. Record breakers qualify whatever they grossed: all-time record holders (worldwide and per Indian industry), the top film of each year, footfall (tickets sold) records and the inflation-adjusted all-time lists. From the oldest films on (1915). A new Actors view uses the same films: the top 10 billed cast of each (see D-113). Films show their box office, the amount in 2025 money and their records in both views. |
+| R-119 | data | D-113 Which cast counts for the Actors view | Both (2026-12-15, "basically entire main cast need to be there"): the first 10 Wikidata cast statements plus everyone linked from the film's Wikipedia infobox "Starring" list. |
+

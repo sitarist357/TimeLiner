@@ -485,3 +485,53 @@ export type WorldMap = z.infer<typeof WorldMap>;
 export type MapPlace = z.infer<typeof MapPlace>;
 export type MapCredit = z.infer<typeof MapCredit>;
 export type Place = z.infer<typeof Place>;
+
+// ---------- Directors & producers (data/registry/creators/, built by scripts/build/creator-works.ts from Wikidata) ----------
+// A person's complete director / producer filmography (D-109). Works outside TimeLiner's franchises appear only in
+// the Directors & producers view, never on a timeline. Year only: Wikidata often stores year-precision dates as 1 January.
+const wdId = z.string().regex(/^Q\d+$/);
+export const CreatorRole = z.enum(['director', 'producer', 'executive-producer', 'actor']);
+export const CreatorWorkKind = z.enum(['film', 'series', 'episodes', 'special', 'game', 'music-video', 'other']);
+export const CreatorWork = z.object({
+  qid: wdId, // the work (for 'episodes': the series the episodes belong to)
+  title: z.string().min(1),
+  year: z.number().int().nullable(),
+  kind: CreatorWorkKind,
+  roles: z.array(CreatorRole).min(1),
+  series: z.object({ qid: wdId, label: z.string().min(1) }).nullable(), // Wikidata "part of the series" (P179)
+  episodes: z.number().int().positive().nullable(), // 'episodes' only: how many of its episodes or seasons they worked on
+  enwiki: z.string().nullable(),
+  title_id: slug.nullable(), // set when the work is a TimeLiner title the person has no credit on yet
+});
+export const CreatorWorksFile = z.record(wdId, z.array(CreatorWork));
+export const CreatorIndexEntry = z.object({
+  qid: wdId,
+  name: z.string().min(1),
+  count: z.number().int().nonnegative(), // TimeLiner titles + other works
+  roles: z.partialRecord(CreatorRole, z.number().int().positive()),
+});
+export const CreatorIndexFile = z.array(CreatorIndexEntry);
+export type CreatorWork = z.infer<typeof CreatorWork>;
+export type CreatorIndexEntry = z.infer<typeof CreatorIndexEntry>;
+export type CreatorRole = z.infer<typeof CreatorRole>;
+
+// ---------- Major films (data/registry/major-films.json, built by scripts/fetch/major-films.ts; R-118) ----------
+// Films that qualify a director or actor for the people views: box office adjusted for inflation to `base_year` of at
+// least US$50 million or ₹50 crore, or a record breaker. Shown with their box office and records in those views.
+export const MajorFilm = z.object({
+  qid: wdId,
+  title: z.string().min(1),
+  year: z.number().int().nullable(),
+  enwiki: z.string().nullable(),
+  usd: z.object({ gross: z.number().nonnegative(), adjusted: z.number().nonnegative().nullable() }).nullable(), // Wikidata box office (P2142)
+  inr: z.object({ crore: z.number().nonnegative(), adjusted: z.number().nonnegative().nullable() }).nullable(), // Wikipedia lists, lower figure of a range
+  records: z.array(z.string().min(1)),
+});
+export const MajorFilmsFile = z.object({
+  fetched: z.string(),
+  base_year: z.object({ usd: z.number().int(), inr: z.number().int() }),
+  min: z.object({ usd: z.number(), crore: z.number() }),
+  pages: z.record(z.string(), z.number().int()),
+  films: z.array(MajorFilm),
+});
+export type MajorFilm = z.infer<typeof MajorFilm>;

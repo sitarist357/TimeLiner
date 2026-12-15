@@ -5,7 +5,7 @@ import { useWatched } from '@/state/watched';
 import { usePrefs } from '@/state/prefs';
 import { hasMaps, loadDataset, universes as allUniverses } from '@/state/data';
 import { buildRows, type Dataset } from '@/domain/model';
-import { applyFilters, CONTINUITY_VIEWS, VIEWS, type ViewId, type SortId } from '@/domain/filters';
+import { applyFilters, CONTINUITY_VIEWS, isPeopleView, VIEWS, type ViewId, type SortId } from '@/domain/filters';
 import { isUnaired, isUpcoming, nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
 import { UnairedSection, UpcomingSection } from '@/views/UpcomingView';
 import { HeaderBar } from './Header';
@@ -42,11 +42,11 @@ const MapsView = lazy(() => import('@/views/MapsView').then((m) => ({ default: m
 
 export const VIEW_LABELS: Record<ViewId, string> = {
   spine: 'In-universe', release: 'Release order', events: 'Events & scenes', platform: 'Platform', studio: 'Studio', groupings: 'Phase / Saga',
-  tags: 'Characters', continuities: 'Continuities', dual: 'Dual axis', connections: 'Connections', maps: 'Atlas', creators: 'Directors & producers',
+  tags: 'Characters', continuities: 'Continuities', dual: 'Dual axis', connections: 'Connections', maps: 'Atlas', creators: 'Directors & producers', actors: 'Actors',
 };
 const CONTINUITY_SCOPED: ViewId[] = CONTINUITY_VIEWS;
 // Views about the universe as a whole ignore the continuity picker; every other view lists the picked continuity only.
-const UNIVERSE_WIDE: ViewId[] = ['continuities', 'maps', 'creators'];
+const UNIVERSE_WIDE: ViewId[] = ['continuities', 'maps', 'creators', 'actors'];
 /** Universe's default continuity ("all" uses the first enabled universe's). Module-level so it is a stable reference. */
 const defaultContinuityFor = (u: string) => (allUniverses.find((x) => x.id === u) ?? allUniverses.find((x) => x.enabled))?.default_continuity ?? null;
 
@@ -153,13 +153,13 @@ export function App() {
   ];
 
   // The Atlas and Directors & producers are pages of their own: no title-list toolbar, filters or legend.
-  const atlas = state.view === 'maps' || state.view === 'creators';
+  const atlas = state.view === 'maps' || isPeopleView(state.view);
   const allConts = state.c === 'all' && !crossScope;
   // The Atlas (maps) view is offered only for universes that have maps (data/<universe>/maps.json).
   // Events & scenes is offered only when the loaded universe has story events or credit scenes (R-112).
   const hasStory = (ds.events?.length ?? 0) > 0 || ds.titles.some((t) => t.units.some((u) => u.credit_scenes?.scenes.length));
   // Directors & producers spans every universe: it opens from its header button, not the per-universe tabs.
-  const views = VIEWS.filter((v) => v !== 'creators' && (v !== 'maps' || hasMaps(state.u)) && (v !== 'events' || hasStory));
+  const views = VIEWS.filter((v) => !isPeopleView(v) && (v !== 'maps' || hasMaps(state.u)) && (v !== 'events' || hasStory));
   const changeView = (v: string) => {
     const view = v as ViewId;
     const sort: SortId = CONTINUITY_SCOPED.includes(view) ? (state.sort === 'release' || state.sort === 'in-universe' ? 'in-universe' : state.sort) : (state.sort === 'in-universe' || state.sort === 'alt' ? 'release' : state.sort);
@@ -216,7 +216,7 @@ export function App() {
                           ? <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">The dual-axis chart compares release dates with in-universe dates inside one continuity (calendars differ between continuities and are never merged). Pick a single universe and continuity{state.people.length || state.chars.length ? ', or clear the person / character filter,' : ''} to see it.</p>
                           : <DualAxisView rows={filtered} />)}
                         {v === 'connections' && <ConnectionsView rows={connRows} />}
-                        {v === 'creators' && <CreatorsView />}
+                        {isPeopleView(v) && <CreatorsView />}
                         {v === 'maps' && (hasMaps(state.u)
                           ? <MapsView universe={state.u} />
                           : <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">There are no maps for {state.u === 'all' ? 'all universes at once. Pick a single universe' : 'this universe yet. Pick another view'} to continue.</p>)}
