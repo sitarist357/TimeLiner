@@ -739,7 +739,7 @@ test('header: one row on a laptop-width screen; pickers as wide as the current c
   const brand = await top(page.getByLabel('TimeLiner home'));
   expect(Math.abs((await top(page.getByTestId('feedback-button'))) - brand)).toBeLessThan(16);
   // icon-only tools
-  for (const id of ['atlas-button', 'creators-button', 'community-button', 'feedback-button']) {
+  for (const id of ['atlas-button', 'creators-button', 'actors-button', 'community-button', 'feedback-button']) {
     await expect(page.getByTestId(id)).toHaveText('');
   }
   // the continuity picker is not as wide as its longest option
@@ -791,4 +791,33 @@ test('directors & producers: pick a person, then one of their series', async ({ 
   await expect(sections).toHaveCount(1);
   await expect(sections.first()).toContainText('director');
   expect(await titlesIn(page)).toEqual([]);
+});
+
+test('directors & producers: someone with no franchise titles, with a series outside TimeLiner', async ({ page }) => {
+  await page.goto('/?u=marvel&view=creators&who=Q3772');
+  const view = page.getByTestId('creators-view');
+  await expect(view.getByRole('heading', { name: 'Quentin Tarantino' })).toBeVisible({ timeout: 20_000 });
+  await expect(view.getByRole('link', { name: /^Pulp Fiction/ })).toBeVisible();
+  await page.getByRole('combobox', { name: 'Series' }).click();
+  await page.getByRole('option', { name: /^Kill Bill/ }).first().click();
+  await expect(page.getByTestId('creator-section')).toHaveCount(1);
+  await expect(page.getByTestId('creator-section')).toContainText('Kill Bill: Volume 2');
+  // box office of a major film, with the inflation-adjusted figure
+  await page.getByRole('combobox', { name: 'Series' }).click();
+  await page.getByRole('option', { name: /^All titles/ }).click();
+  await expect(view.locator('[data-work] [data-testid="box-office"]').first()).toContainText(/money\)/);
+});
+
+test('actors: pick an actor; their films show box office and records', async ({ page }) => {
+  await page.goto('/?u=marvel&c=mcu');
+  await page.getByTestId('actors-button').click();
+  await expect(page).toHaveURL(/view=actors/);
+  await page.getByRole('combobox', { name: 'Actor' }).click();
+  await page.getByPlaceholder(/Search \d+ people/).fill('Clark Gable');
+  await page.getByRole('option', { name: /^Clark Gable/ }).first().click();
+  const view = page.getByTestId('creators-view');
+  await expect(view.getByRole('heading', { name: 'Clark Gable' })).toBeVisible({ timeout: 20_000 });
+  const gwtw = view.locator('li[data-work]', { hasText: 'Gone with the Wind' });
+  await expect(gwtw.getByTestId('box-office')).toContainText(/billion in \d{4} money/);
+  await expect(gwtw.getByTestId('record').first()).toBeVisible();
 });

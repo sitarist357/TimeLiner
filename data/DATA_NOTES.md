@@ -1636,3 +1636,24 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
   - The Exorcist: Exorcist II (Warner Bros., from the Danish Film Institute's production record).
 
   Not used: a secondhand quote for Yellowstone 1944, and the UK imprint for The Rite of Aphrodite. 9 titles stay "not stated", with reasons in the research file.
+
+## Directors & producers filmographies (2026-12-15, R-115, D-111)
+- Source: Wikidata director (P57), producer (P162) and executive producer (P1431) statements, fetched by `scripts/fetch/creator-works.ts` (cache `data/sources/wikidata/creator-works.json`) and built into `data/registry/creators/` by `scripts/build/creator-works.ts`. Shown only in the Directors & producers view, never on a timeline.
+- People: everyone with one of those credits on a TimeLiner title, plus major directors (R-117, R-118), listed with their reasons in `data/sources/wikidata/creator-extra.json` by `scripts/fetch/creator-extra.ts`:
+  - nominated for or awarded the Academy Award for Best Director;
+  - directed a major film (below).
+
+## Major films, box office and inflation (2026-12-15, R-118)
+- `scripts/fetch/major-films.ts` writes `data/registry/major-films.json` (films with box office, inflation-adjusted amounts and records) and `data/sources/wikidata/major-films-people.json` (their directors and top 10 cast). Both people views read it.
+- Sources: Wikidata worldwide box office (P2142 in US dollars), and Wikipedia's highest-grossing lists (worldwide, all-India, 100 Crore Club, Hindi, Telugu, Tamil, Malayalam, Kannada, Marathi, Bengali, Punjabi; revisions in the file). Wikidata has Indian grosses for only about 60 films, so Indian figures come from the lists. A range ("₹614–702 crore") counts at its lower figure.
+- A film qualifies with US$50 million or ₹50 crore in 2025 money, or with any record. Records: the all-time record timeline (worldwide and per list), the top film of each year (the year is the film's release year, not a re-release), footfall (tickets sold) tables, box-office milestones and the inflation-adjusted all-time tables. Per-market, opening, weekend, day, month, overseas and franchise tables are ignored.
+- Inflation: `scripts/fetch/inflation.ts` writes `data/registry/inflation.json`. Dollars use the US CPI-U annual average (BLS series CUUR0000SA0, 1913 on), rupees India's consumer price index (World Bank FP.CPI.TOTL, 1960 on). The 2025 US value (321.943) was entered by hand from the BLS annual average because the BLS daily query limit was reached and its October 2025 monthly value is missing (federal shutdown).
+- Not adjusted: Indian films before 1960 (no index), so they qualify only on records or on their nominal figure; a film released after the base year is shown as is. US-dollar grosses earned over decades (re-releases) are adjusted from the first release year, which overstates them slightly; the lists' own inflation-adjusted tables are shown as records, not used as amounts.
+- The lists stop at about the top 50 per language, so an Indian film at ₹50 crore adjusted that is on no list is missed.
+- Actors (data/registry/actors/, `--actors` on both creator-works scripts): the main cast of each major film (R-119): the first ten cast statements (P161) in Wikidata's order, plus everyone linked from the English Wikipedia infobox "Starring" list. A Starring link counts when the person is in the film's Wikidata cast or is a human on Wikidata (links to characters or "ensemble cast" are dropped); unlinked names cannot be matched and are left out. Their full cast filmographies from Wikidata, same kinds and rules as above, in 64 shards. Voice and cameo roles are not told apart.
+
+## Filmography rules (Directors & producers and Actors views)
+- Years only: Wikidata stores year-precision dates as 1 January, so a full date would invent a day. "Unknown value" dates and series are ignored.
+- Kinds from "instance of": TV episodes and seasons are folded into their series with a count; video games and music videos are kept. Left out: franchise and film-series items, announced or abandoned film projects, albums and singles, award ceremonies, and fictional or hoax films (Goncharov).
+- "Part of the series" values that are lists or rankings ("BBC's 100 Greatest Films of the 21st Century", "list of Pixar films") are not treated as series.
+- Works already credited to the person in TimeLiner are listed from TimeLiner's own data, not twice.

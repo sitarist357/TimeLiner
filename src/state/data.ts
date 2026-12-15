@@ -4,7 +4,7 @@
 // Validation (D-4): the data is validated against the Zod schema in CI (`npm run verify` and the
 // unit tests), so production builds skip runtime validation and Zod stays out of the bundle.
 // In `npm run dev` every file is still parsed, so a bad edit fails loudly while developing.
-import type { CommunityLink, Continuity, Place, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
+import type { CommunityLink, Continuity, CreatorIndexEntry, CreatorWork, MajorFilm, Place, Platform, Studio, StoryEvent, Tag, Title, Universe, WorldMap } from '@/domain/schema';
 import type { Dataset } from '@/domain/model';
 import universesRaw from '../../data/universes.json';
 import studiosRaw from '../../data/registry/studios.json';
@@ -101,4 +101,33 @@ export async function loadPlaces(id: string): Promise<Place[]> {
   const raw = (await loader()).default;
   if (!import.meta.env.DEV) return raw as Place[];
   return (await import('@/domain/schema')).PlacesFile.parse(raw);
+}
+
+// Directors & producers and Actors (data/registry/{creators,actors}/): the people index and each person's other works
+// load only in those views, as does the major-films list (box office, inflation-adjusted figures and records).
+export type PeopleMode = 'creators' | 'actors';
+const peopleIndexChunks = import.meta.glob<{ default: unknown }>('../../data/registry/{creators,actors}/index.json');
+const peopleWorkChunks = import.meta.glob<{ default: unknown }>('../../data/registry/{creators,actors}/works-*.json');
+const majorFilmsChunk = import.meta.glob<{ default: unknown }>('../../data/registry/major-films.json');
+const peopleIndex = new Map<PeopleMode, Promise<CreatorIndexEntry[]>>();
+export function loadCreatorIndex(mode: PeopleMode = 'creators'): Promise<CreatorIndexEntry[]> {
+  if (!peopleIndex.has(mode)) {
+    const load = peopleIndexChunks[`../../data/registry/${mode}/index.json`];
+    peopleIndex.set(mode, load ? load().then((m) => m.default as CreatorIndexEntry[]) : Promise.resolve([]));
+  }
+  return peopleIndex.get(mode)!;
+}
+export async function loadCreatorWorks(qid: string, shard: string, mode: PeopleMode = 'creators'): Promise<CreatorWork[]> {
+  const load = peopleWorkChunks[`../../data/registry/${mode}/works-${shard}.json`];
+  if (!load) return [];
+  return ((await load()).default as Record<string, CreatorWork[]>)[qid] ?? [];
+}
+export interface MajorFilms { baseYear: { usd: number; inr: number }; byQid: Map<string, MajorFilm> }
+let majorFilms: Promise<MajorFilms> | null = null;
+export function loadMajorFilms(): Promise<MajorFilms> {
+  const load = majorFilmsChunk['../../data/registry/major-films.json'];
+  majorFilms ??= load
+    ? load().then((m) => { const f = m.default as { base_year: { usd: number; inr: number }; films: MajorFilm[] }; return { baseYear: f.base_year, byQid: new Map(f.films.map((x) => [x.qid, x])) }; })
+    : Promise.resolve({ baseYear: { usd: 0, inr: 0 }, byQid: new Map() });
+  return majorFilms;
 }

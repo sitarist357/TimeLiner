@@ -230,3 +230,6 @@
 - [x] Search dialog: 80% of the window, 10% margin on every side (2026-12-14)
 - [x] Timeline graphic on the In-universe view: branch graph for branched continuities (Fox X-Men), story strip by era for continuities without a calendar (comics' sliding timescale) (2026-12-14)
 - [x] Directors & producers view (header clapperboard button): person picker, then their series (D-109, D-110 defaults) (2026-12-14)
+- [x] Full filmographies, major directors at $50M / ₹50 crore in 2025 money or record breakers, box office with inflation-adjusted amounts and records, Actors view (main cast: top 10 billed plus Wikipedia "Starring") (R-115–R-119) (2026-12-15)
+- [ ] Re-fetch the 2025 US price index properly (`npx tsx scripts/fetch/inflation.ts`) once the BLS daily query limit has reset, replacing the hand-entered 321.943; then re-run major-films and the people builds if it changed
+- [ ] Refresh `inflation.json` each January (BLS annual averages) and re-run major-films, creator-extra and both creator-works builds

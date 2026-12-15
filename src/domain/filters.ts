@@ -4,7 +4,9 @@ import type { CanonTier, Status, TitleType } from './schema.ts';
 import type { Row } from './model.ts';
 
 // Tab order: most used first (R-112).
-export const VIEWS = ['spine', 'release', 'events', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps', 'creators'] as const;
+/** The people views (Directors & producers, Actors): universe-independent, keyed by a person's Wikidata id. */
+export const isPeopleView = (v: string): v is 'creators' | 'actors' => v === 'creators' || v === 'actors';
+export const VIEWS = ['spine', 'release', 'events', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps', 'creators', 'actors'] as const;
 export type ViewId = (typeof VIEWS)[number];
 export type Quick = 'all' | 'movies' | 'series' | 'animated' | 'books' | 'comics' | 'audio' | 'stage' | 'games';
 export type SortId = 'in-universe' | 'release' | 'release-desc' | 'alt' | 'title' | 'runtime' | 'unwatched';
@@ -79,8 +81,8 @@ export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): stri
   if (s.ess) p.set('ess', '1');
   if (s.unit) p.set('unit', s.unit);
   if (s.unit && s.full !== null) p.set('full', s.full ? '1' : '0');
-  if (s.view === 'creators' && s.who) p.set('who', s.who);
-  if (s.view === 'creators' && s.who && s.set) p.set('set', s.set);
+  if (isPeopleView(s.view) && s.who) p.set('who', s.who);
+  if (isPeopleView(s.view) && s.who && s.set) p.set('set', s.set);
   return p.toString();
 }
 
@@ -121,7 +123,7 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
   const full = p.get('full');
   s.full = s.unit && (full === '1' || full === '0') ? full === '1' : null;
   const who = p.get('who');
-  if (s.view === 'creators' && who && /^Q\d+$/.test(who)) { s.who = who; s.set = p.get('set') || null; }
+  if (isPeopleView(s.view) && who && /^Q\d+$/.test(who)) { s.who = who; s.set = p.get('set') || null; }
   // A story-order sort only exists in continuity views; elsewhere fall back to release order.
   if (!CONTINUITY_VIEWS.includes(s.view) && (s.sort === 'in-universe' || s.sort === 'alt')) { s.sort = 'release'; s.alt = null; }
   return s;

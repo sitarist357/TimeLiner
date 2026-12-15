@@ -17,7 +17,8 @@ import { Tip } from '@/components/Tip';
 import { ShortcutsButton } from './Shortcuts';
 import { FeedbackButton } from '@/components/Feedback';
 import { CommunityButton } from '@/components/Community';
-import { CreatorPickers, CreatorsButton } from './CreatorPickers';
+import { ActorsButton, CreatorPickers, CreatorsButton } from './CreatorPickers';
+import { isPeopleView } from '@/domain/filters';
 
 /** Top bar: brand, universe + continuity pickers, filter-by-text, search palette, watched menu. */
 export function HeaderBar() {
@@ -30,10 +31,11 @@ export function HeaderBar() {
         <span className="font-heading text-xl font-bold tracking-widest" style={{ color: 'var(--u-primary)' }}>TIMELINER</span>
       </a>
       <CreatorsButton />
+      <ActorsButton />
       <AtlasButton />
       {/* basis 0: the pickers shrink (ellipsis) before the row wraps; the row wraps only when even their minimum doesn't fit */}
       <div className="flex min-w-[13rem] flex-[1_1_0%] items-center gap-2">
-        {state.view === 'creators' ? <CreatorPickers /> : <>
+        {isPeopleView(state.view) ? <CreatorPickers /> : <>
         <SearchablePicker label="Universe" hint="Franchise universe. Type to search." noun="universes" pinned={['all']} value={state.u}
           options={[...(universes.length > 1 ? [{ value: 'all', label: 'All universes' }] : []), ...universes.map((u) => ({ value: u.id, label: u.name, color: u.accent.primary, group: u.category || 'Other', detail: u.description }))]}
           onChange={(u) => { const uni = allUniverses.find((x) => x.id === u); update({ u, c: uni ? uni.default_continuity : state.c, unit: null }, true); }} />
