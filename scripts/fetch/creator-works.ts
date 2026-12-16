@@ -66,8 +66,22 @@ async function majorActors(): Promise<Map<string, string>> {
   const ids = [...new Set(Object.values(people).flatMap((p) => p.cast))];
   const names = new Map<string, string>();
   for (let i = 0; i < ids.length; i += 50) {
-    const j: any = await getJson(`https://www.wikidata.org/w/api.php?${new URLSearchParams({ action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels', languages: 'en', languagefallback: '1', format: 'json' })}`);
-    for (const [q, e] of Object.entries<any>(j.entities ?? {})) if (e.labels?.en?.value && !/^Q\d+$/.test(e.labels.en.value)) names.set(q, e.labels.en.value);
+    const j: any = await getJson(`https://www.wikidata.org/w/api.php?${new URLSearchParams({ action: 'wbgetentities', ids: ids.slice(i, i + 50).join('|'), props: 'labels|sitelinks', languages: 'en', languagefallback: '1', sitefilter: 'enwiki', format: 'json' })}`);
+    for (const [q, e] of Object.entries<any>(j.entities ?? {})) {
+      // no English label: the English Wikipedia title without its "(actor)" qualifier (e.g. Nassar)
+      const name = e.labels?.en?.value ?? String(e.sitelinks?.enwiki?.title ?? '').replace(/\s*\([^)]*\)$/, '');
+      if (name && !/^Q\d+$/.test(name)) names.set(q, name);
+    }
+    await politePause(500);
+  }
+  // still unnamed: a name in any language written in Latin script; people with no name at all are left out
+  const rest = ids.filter((q) => !names.has(q));
+  for (let i = 0; i < rest.length; i += 50) {
+    const j: any = await getJson(`https://www.wikidata.org/w/api.php?${new URLSearchParams({ action: 'wbgetentities', ids: rest.slice(i, i + 50).join('|'), props: 'labels', format: 'json' })}`);
+    for (const [q, e] of Object.entries<any>(j.entities ?? {})) {
+      const name = Object.values<any>(e.labels ?? {}).map((l) => String(l.value)).find((v) => /^[\p{Script=Latin}\s.'-]+$/u.test(v) && !/^Q\d+$/.test(v));
+      if (name) names.set(q, name);
+    }
     await politePause(500);
   }
   return names;
