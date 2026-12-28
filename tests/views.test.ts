@@ -87,7 +87,7 @@ describe('view transforms', () => {
     expect(order.indexOf('daredevil-born-again-s1-e1')).toBeLessThan(order.indexOf('daredevil-born-again-s1-e2-9'));
     const lanes = Object.fromEntries(res.unplaced.map((l) => [l.lane, l.rows.map((r) => r.key)]));
     expect(lanes['outside-time']).toEqual(['loki-s1', 'loki-s2']);
-    expect(lanes['upcoming']).toContain('avengers-doomsday');
+    expect(lanes['upcoming']).toContain('avengers-secret-wars');
     // undated but released units keep their story position (order_index) on the spine
     expect(order).toContain('doctor-strange-prelude-tie-in-comic');
     expect(order.indexOf('doctor-strange-prelude-tie-in-comic')).toBeLessThan(order.indexOf('doctor-strange'));
@@ -119,7 +119,7 @@ describe('view transforms', () => {
     expect(res.sections[0]!.label).toBe('1260 BC');
     expect(res.sections.some((s) => s.label === 'Outside time (TVA)')).toBe(true);
     expect(res.unplaced[0]?.lane).toBe('not-in-order');
-    expect(res.unplaced[0]!.rows.some((r) => r.key === 'avengers-doomsday')).toBe(true); // unreleased: not interleaved
+    expect(res.unplaced[0]!.rows.some((r) => r.key === 'avengers-secret-wars')).toBe(true); // unreleased: not interleaved
     expect(res.notInOrder!.has('spider-man-brand-new-day')).toBe(true); // released 2026, not on the list yet
   });
   it('spine never mixes continuities', () => {
@@ -157,7 +157,7 @@ describe('view transforms', () => {
   });
   it('dual axis excludes undated units and spans ranges', () => {
     const d = dualAxis(mcu());
-    expect(d.excluded.some((r) => r.key === 'avengers-doomsday')).toBe(true);
+    expect(d.excluded.some((r) => r.key === 'avengers-secret-wars')).toBe(true);
     const cafa = d.points.find((p) => p.row.key === 'captain-america-the-first-avenger')!;
     expect(cafa.y0).toBe(1943);
     expect(cafa.y1).toBeGreaterThan(1945);

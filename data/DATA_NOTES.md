@@ -1657,3 +1657,11 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
 - Kinds from "instance of": TV episodes and seasons are folded into their series with a count; video games and music videos are kept. Left out: franchise and film-series items, announced or abandoned film projects, albums and singles, award ceremonies, and fictional or hoax films (Goncharov).
 - "Part of the series" values that are lists or rankings ("BBC's 100 Greatest Films of the 21st Century", "list of Pixar films") are not treated as series.
 - Works already credited to the person in TimeLiner are listed from TimeLiner's own data, not twice.
+
+## December 2026 releases (2026-12-28, `scripts/migrations/2026-12-28-december-releases.ts`)
+- Avengers: Doomsday: released 2026-12-18 (US; premiere 14 December not counted, as for every film). Placed in 2028, stated: the MCU timeline article says it "will also be set in 2028, 14 months after the end of Thunderbolts*, and after Brand New Day", and the diagram now lists it in the 2028 row after Brand New Day and VisionQuest. Its existing order (after VisionQuest, before the later Phase Six entries) already matches. Runtime 150 minutes.
+- The diagram now labels The Punisher: One Last Kill as "One Last Kill" (same 2027 row): drift key updated only.
+- Dune: Part Three: released 2026-12-18. In-universe gap now disputed, label "17–19 years after Part Two": pre-release coverage said 17 years, the released film's plot summary says "Nineteen years after seizing power". Order unchanged.
+- Batman: Knightfall – Part 2: Knightquest: released 2026-12-15, as scheduled.
+- Harry Potter (HBO) season 1: premiered 2026-12-25 as scheduled; still airing (two of eight episodes out on 2026-12-28), so no end date yet.
+- The weekly drift issue now also lists every entry whose release date has passed while still marked upcoming (verify's status-stale warning), in all universes; before, only Marvel's list pages produced such an item.

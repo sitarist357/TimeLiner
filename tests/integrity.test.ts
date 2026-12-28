@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { loadDataset } from '../scripts/verify-data.ts';
 import { checkIntegrity, type Dataset, type Issue } from '../src/domain/integrity.ts';
 
-const TODAY = '2026-12-11';
+const TODAY = '2026-12-28';
 async function fresh(): Promise<Dataset> {
   const issues: Issue[] = [];
   const ds = await loadDataset(issues);
@@ -45,7 +45,7 @@ describe('dataset integrity', () => {
   });
   it('flags a "released" unit whose date is in the future', async () => {
     const ds = await fresh();
-    const u = ds.titles.find((t) => t.id === 'avengers-doomsday')!.units[0]!;
+    const u = ds.titles.find((t) => t.id === 'avengers-secret-wars')!.units[0]!;
     u.status = 'released';
     expect(codes(ds)).toContain('status-released');
   });

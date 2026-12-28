@@ -24403,7 +24403,7 @@
       "fantastic-four",
       "x-men"
     ],
-    "status": "upcoming",
+    "status": "released",
     "external_ids": {
       "enwiki": "Avengers: Doomsday",
       "wikidata": "Q113244839",
@@ -24423,19 +24423,23 @@
         "season": null,
         "episode_range": null,
         "episode_count": null,
-        "runtime_min": null,
+        "runtime_min": 150,
         "pages": null,
         "word_count": null,
         "word_count_source": null,
         "timeline_branch": "sacred-timeline",
         "canon_tier": null,
         "in_universe": {
-          "start": null,
-          "end": null,
-          "label": "Not yet placed (unreleased)",
-          "precision": "relative",
-          "confidence": "disputed",
-          "note": "Wikipedia's diagram keeps a 2028 row for it commented out until release; the reference image showed 2028.",
+          "start": {
+            "y": 2028
+          },
+          "end": {
+            "y": 2028
+          },
+          "label": "2028",
+          "precision": "year",
+          "confidence": "stated",
+          "note": "Wikipedia (Marvel Cinematic Universe timeline, oldid 1393606881): \"Avengers: Doomsday will also be set in 2028, 14 months after the end of Thunderbolts*, and after Brand New Day.\" The timeline diagram lists it in the 2028 row after Brand New Day and VisionQuest.",
           "order_index": 1040,
           "relative_to": null
         },
@@ -24443,15 +24447,17 @@
           "date": "2026-12-18",
           "end_date": null,
           "year": 2026,
-          "note": ""
+          "note": "Wikipedia (Avengers: Doomsday, oldid 1393668979): \"premiered at the Intuit Dome in Los Angeles on December 14, 2026, and was released in the United States on December 18\". Runtime 150 minutes (infobox, citing Total Film)."
         },
-        "status": "upcoming",
+        "status": "released",
         "groupings": {
           "phase": "phase-6",
           "saga": "multiverse-saga"
         },
         "platform_or_network": null,
-        "source_keys": {},
+        "source_keys": {
+          "mcu-timeline-diagram": "Doomsday"
+        },
         "source_urls": [
           "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
           "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe_timeline"
@@ -26342,7 +26348,7 @@
         },
         "platform_or_network": null,
         "source_keys": {
-          "mcu-timeline-diagram": "The Punisher: One Last Kill",
+          "mcu-timeline-diagram": "One Last Kill",
           "disney-plus-order": "The Punisher: One Last Kill"
         },
         "source_urls": [

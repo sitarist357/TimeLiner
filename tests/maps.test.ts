@@ -6,7 +6,7 @@ import { MapsFile, WorldMap } from '../src/domain/schema.ts';
 import { locationsToMap, STORY_MAP_ID } from '../scripts/build/apply-locations.ts';
 import { parsePoint } from '../scripts/fetch/narrative-locations.ts';
 
-const TODAY = '2026-12-11';
+const TODAY = '2026-12-28';
 async function fresh(): Promise<Dataset> {
   const issues: Issue[] = [];
   const ds = await loadDataset(issues);
