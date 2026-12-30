@@ -48,7 +48,7 @@ test.describe('TimeLiner smoke', () => {
     await page.goto('/?u=marvel&c=mcu&view=release');
     const count = page.getByTestId('result-count');
     const before = await count.textContent();
-    await page.getByRole('radio', { name: 'Movies only' }).click();
+    await page.getByRole('group', { name: 'Quick type filter' }).getByRole('button', { name: 'Movies', exact: true }).click();
     await expect(page).toHaveURL(/quick=movies/);
     await expect(count).not.toHaveText(before!);
     await expect(page.locator('[data-unit="daredevil-s1"]')).toHaveCount(0);
@@ -58,7 +58,7 @@ test.describe('TimeLiner smoke', () => {
     await expect(page).toHaveURL(/tier=adjacent/);
     // reload: state restored from URL
     await page.reload();
-    await expect(page.getByRole('radio', { name: 'Movies only' })).toHaveAttribute('data-state', 'on');
+    await expect(page.getByRole('group', { name: 'Quick type filter' }).getByRole('button', { name: 'Movies', exact: true })).toHaveAttribute('aria-pressed', 'true');
   });
 
   test('shared link opens the detail drawer', async ({ page }) => {
@@ -225,7 +225,7 @@ test.describe('TimeLiner smoke', () => {
   test('books universe: Books toggle, read wording, adapts links', async ({ page }) => {
     await page.goto('/?u=asoiaf&c=asoiaf-books');
     await expect(page.locator('[data-unit="a-game-of-thrones"]')).toBeVisible();
-    await page.getByRole('radio', { name: 'Books' }).click();
+    await page.getByRole('group', { name: 'Quick type filter' }).getByRole('button', { name: 'Books', exact: true }).click();
     await expect(page).toHaveURL(/quick=books/);
     await expect(page.getByRole('checkbox', { name: 'Mark "A Game of Thrones" as read' })).toBeVisible();
     await page.goto('/?u=asoiaf&c=asoiaf-books&unit=a-game-of-thrones');
@@ -235,7 +235,7 @@ test.describe('TimeLiner smoke', () => {
   test('a type filter with nothing in the open continuity opens one that has it (James Bond: Books → Fleming)', async ({ page }) => {
     await page.goto('/?u=james-bond&c=bond-eon-classic');
     await page.getByTestId('result-count').waitFor({ state: 'attached' });
-    await page.getByRole('radio', { name: 'Books' }).click();
+    await page.getByRole('group', { name: 'Quick type filter' }).getByRole('button', { name: 'Books', exact: true }).click();
     await expect(page).toHaveURL(/c=bond-fleming/);
     await expect(page).toHaveURL(/quick=books/);
   });
@@ -243,14 +243,14 @@ test.describe('TimeLiner smoke', () => {
   test('type buttons only offer what the universe has (James Bond: no series or animation)', async ({ page }) => {
     await page.goto('/?u=james-bond&c=bond-eon-classic');
     await page.getByTestId('result-count').waitFor({ state: 'attached' });
-    const types = page.getByRole('radiogroup', { name: 'Quick type filter' });
-    await expect(types.getByRole('radio', { name: 'Movies only' })).toBeVisible();
-    await expect(types.getByRole('radio', { name: 'Books' })).toBeVisible();
-    await expect(types.getByRole('radio', { name: 'Series only' })).toHaveCount(0);
-    await expect(types.getByRole('radio', { name: 'Animated' })).toHaveCount(0);
+    const types = page.getByRole('group', { name: 'Quick type filter' });
+    await expect(types.getByRole('button', { name: 'Movies', exact: true })).toBeVisible();
+    await expect(types.getByRole('button', { name: 'Books', exact: true })).toBeVisible();
+    await expect(types.getByRole('button', { name: 'Series', exact: true })).toHaveCount(0);
+    await expect(types.getByRole('button', { name: 'Animated', exact: true })).toHaveCount(0);
     // A type picked from a link stays visible so it can be switched off, even when it matches nothing.
     await page.goto('/?u=james-bond&c=bond-eon-classic&quick=series');
-    await expect(types.getByRole('radio', { name: 'Series only' })).toHaveAttribute('data-state', 'on');
+    await expect(types.getByRole('button', { name: 'Series', exact: true })).toHaveAttribute('aria-pressed', 'true');
   });
 
   test('community links: button opens the universe\'s subreddits, Discord servers and wikis; none for all universes', async ({ page }) => {
@@ -501,6 +501,29 @@ test('filters: long checkbox lists get a search box', async ({ page, isMobile })
   await expect(studios.getByRole('checkbox').first()).toBeVisible();
   await expect(studios.getByText(/Sony Pictures/).first()).toBeVisible();
   await expect(studios.getByText(/Marvel Studios/)).toHaveCount(0);
+});
+
+test('include several types and exclude one; exclude a studio with one click', async ({ page, isMobile }) => {
+  await page.goto('/?u=marvel&c=all&view=release');
+  await page.getByTestId('result-count').waitFor({ state: 'attached' });
+  const types = page.getByRole('group', { name: 'Quick type filter' });
+  await types.getByRole('button', { name: 'Movies', exact: true }).click();
+  await types.getByRole('button', { name: 'Series', exact: true }).click();
+  await types.getByRole('button', { name: 'Exclude Animated' }).click();
+  await expect(page).toHaveURL(/quick=movies(%2C|,)series(%2C|,)(%21|!)animated/);
+  await expect(types.getByRole('button', { name: 'Exclude Animated' })).toHaveAttribute('aria-pressed', 'true');
+  const chips = page.getByLabel('Active filters');
+  await expect(chips.getByText('Kind: not Animated')).toBeVisible();
+  if (isMobile) await page.getByRole('button', { name: 'Filters' }).click();
+  const scope = isMobile ? page.getByRole('dialog') : page.getByRole('complementary', { name: 'Filters sidebar' });
+  const studios = scope.getByRole('group', { name: 'Studio / label' });
+  await scope.getByRole('searchbox', { name: 'Search studio / label' }).fill('sony');
+  await studios.getByRole('button', { name: /^Exclude Sony Pictures/ }).first().click();
+  await expect(page).toHaveURL(/st=(%21|!)/);
+  await expect(studios.getByRole('button', { name: /^Exclude Sony Pictures/ }).first()).toHaveAttribute('aria-pressed', 'true');
+  // "Clear" empties just that list
+  await studios.getByRole('button', { name: 'Clear studio / label' }).click();
+  await expect(page).not.toHaveURL(/st=/);
 });
 
 test.describe('maps', () => {

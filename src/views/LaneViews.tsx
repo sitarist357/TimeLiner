@@ -1,5 +1,6 @@
 // Swimlane-style views: platform, studio, phase/saga, characters, continuities overview.
 import { useApp } from '@/app/context';
+import { optionState, setOption } from '@/domain/filters';
 import { continuityLanes, groupings, studioKey, swimlanes, tagIndex, sortRows, type GroupNode } from '@/domain/views';
 import type { Row } from '@/domain/model';
 import { UnitItem } from '@/components/UnitItem';
@@ -82,9 +83,9 @@ export function TagsView({ rows, allScoped }: { rows: Row[]; allScoped: Row[] })
         <h2 className="mb-2 text-sm font-semibold">Pick characters, teams or franchises <span className="font-normal text-muted-foreground">(any match)</span></h2>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Characters and franchises">
           {index.map((t) => {
-            const on = selected.includes(t.id);
+            const on = optionState(selected, t.id) === 'in';
             return (
-              <button key={t.id} type="button" aria-pressed={on} onClick={() => update({ tags: on ? selected.filter((x) => x !== t.id) : [...selected, t.id] })}>
+              <button key={t.id} type="button" aria-pressed={on} onClick={() => update({ tags: setOption(selected, t.id, on ? 'off' : 'in') })}>
                 <Badge variant={on ? 'default' : 'outline'} className="cursor-pointer">{t.kind !== 'character' ? '◆ ' : ''}{t.label} <span className="opacity-70">{t.count}</span></Badge>
               </button>
             );

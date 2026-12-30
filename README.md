@@ -23,8 +23,8 @@ All nine views are derived from the same data. The view, filters and sort live i
 | Connections | Which titles feed into which (sequels, spin-offs, crossovers), drawn as an arc diagram plus a list. |
 
 On every view:
-- quick toggles: **Movies only / Series only / Animated**;
-- filters: type, platform, studio/label, phase/saga, canon tier, branch, status, date confidence, watched, and in-universe/release year ranges;
+- type buttons (**Movies / Series / Animated / Books / Comics / Audio / Stage / Games**): choose several at once, or press **−** to hide one;
+- filters: type, platform, studio/label, phase/saga, canon tier, branch, status, date confidence, characters, cast & crew, watched, and in-universe/release year ranges. Every option can be included (tick), excluded (**−**) or picked alone (**only**), and each list has **Clear**;
 - search (⌘K / Ctrl+K);
 - a detail drawer for each title (in-universe date with a confidence badge and note, release, platform, runtime, continuity, sources);
 - **watched tracking** stored in your browser (localStorage), with JSON export/import, a progress bar, and "What's next".

@@ -2,6 +2,7 @@
 // every mid-/post-credits scene with the entry it follows. One continuity at a time (continuities are never merged).
 // All data (events.json, units' credit_scenes); nothing franchise-specific.
 import { useMemo, useState } from 'react';
+import { included } from '@/domain/filters';
 import { Popcorn } from 'lucide-react';
 import { useApp } from '@/app/context';
 import { HeaderSelect } from '@/app/HeaderSelect';
@@ -52,7 +53,7 @@ export function EventsView({ rows }: { rows: Row[] }) {
 
 function StoryTimeline({ rows, cont }: { rows: Row[]; cont: Continuity }) {
   const { ds, label, state } = useApp();
-  const all = useMemo(() => storyTimeline(rows, ds.events ?? [], cont, state.branches), [rows, ds.events, cont, state.branches]);
+  const all = useMemo(() => storyTimeline(rows, ds.events ?? [], cont, included(state.branches)), [rows, ds.events, cont, state.branches]);
   const counts = storyCounts(all);
   const chars = storyCharacters(all);
   const [kinds, setKinds] = useState<Set<StoryKind>>(new Set(['event', 'mid-credits', 'post-credits']));

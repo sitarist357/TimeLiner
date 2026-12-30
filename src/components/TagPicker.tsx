@@ -5,16 +5,19 @@ import { tagIndex } from '@/domain/views';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { Check, ChevronsUpDown, X } from 'lucide-react';
+import { Check, ChevronsUpDown, Minus } from 'lucide-react';
+import { optionState, setOption, type OptionState } from '@/domain/filters';
+import { PickedBadges, PickMode } from './IncludeExclude';
 
 /** Searchable multi-select for characters / teams / franchises. Applies to every view (it is a filter). */
 export function TagPicker({ scoped }: { scoped: Row[] }) {
   const { ds, state, update, label } = useApp();
   const [open, setOpen] = useState(false);
+  const [mode, setMode] = useState<'in' | 'out'>('in');
+  const pick = (list: string[], id: string): string[] => setOption(list, id, (optionState(list, id) === mode ? 'off' : mode) as OptionState);
   const index = useMemo(() => tagIndex(scoped, ds), [scoped, ds]);
   const selected = state.tags;
-  const toggle = (id: string) => update({ tags: selected.includes(id) ? selected.filter((x) => x !== id) : [...selected, id] });
+  const toggle = (id: string) => update({ tags: pick(selected, id) });
   // Characters named in the titles' cast lists (Wikidata), incl. cameos: the same character id matches across
   // titles and universes. Kept separate from the curated tags above.
   const castChars = useMemo(() => {
@@ -27,7 +30,7 @@ export function TagPicker({ scoped }: { scoped: Row[] }) {
     return [...m.values()].map((e) => ({ ...e, count: e.titles.size })).sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
   }, [scoped]);
   const chars = state.chars;
-  const toggleChar = (qid: string) => update({ chars: chars.includes(qid) ? chars.filter((x) => x !== qid) : [...chars, qid] });
+  const toggleChar = (qid: string) => update({ chars: pick(chars, qid) });
   const total = selected.length + chars.length;
   const groups = [
     { kind: 'character', heading: 'Characters' },
@@ -37,7 +40,7 @@ export function TagPicker({ scoped }: { scoped: Row[] }) {
   return (
     <fieldset className="space-y-2">
       <legend className="mb-1 text-sm font-semibold">Characters &amp; teams</legend>
-      <p className="text-xs text-muted-foreground">Shows titles featuring any of the selected. Applies to every view.</p>
+      <p className="text-xs text-muted-foreground">Shows titles featuring any of the included, and none of the excluded. Applies to every view.</p>
       <Popover open={open} onOpenChange={setOpen}>
         <PopoverTrigger asChild>
           <Button variant="outline" role="combobox" aria-expanded={open} aria-label={`Characters and teams: ${total ? `${total} selected` : "none selected"}`} className="w-full justify-between">
@@ -46,6 +49,7 @@ export function TagPicker({ scoped }: { scoped: Row[] }) {
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-72 p-0" align="start">
+          <PickMode value={mode} onChange={setMode} />
           <Command>
             <CommandInput placeholder="Search characters or teams…" />
             <CommandList>
@@ -57,7 +61,7 @@ export function TagPicker({ scoped }: { scoped: Row[] }) {
                   <CommandGroup key={g.kind} heading={g.heading}>
                     {items.map((t) => (
                       <CommandItem key={t.id} value={`${t.label} ${ds.tags.find((x) => x.id === t.id)?.aliases.join(' ') ?? ''}`} onSelect={() => toggle(t.id)}>
-                        <Check aria-hidden className={`size-4 ${selected.includes(t.id) ? 'opacity-100' : 'opacity-0'}`} />
+                        {optionState(selected, t.id) === 'out' ? <Minus aria-hidden className="size-4 text-destructive" /> : <Check aria-hidden className={`size-4 ${optionState(selected, t.id) === 'in' ? 'opacity-100' : 'opacity-0'}`} />}
                         <span>{t.label}</span>
                         <span className="ml-auto text-muted-foreground">{t.count}</span>
                       </CommandItem>
@@ -69,7 +73,7 @@ export function TagPicker({ scoped }: { scoped: Row[] }) {
                 <CommandGroup heading="From cast lists (Wikidata, incl. cameos)">
                   {castChars.map((c) => (
                     <CommandItem key={c.qid} value={`${c.name} ${c.qid}`} onSelect={() => toggleChar(c.qid)}>
-                      <Check aria-hidden className={`size-4 ${chars.includes(c.qid) ? 'opacity-100' : 'opacity-0'}`} />
+                      {optionState(chars, c.qid) === 'out' ? <Minus aria-hidden className="size-4 text-destructive" /> : <Check aria-hidden className={`size-4 ${optionState(chars, c.qid) === 'in' ? 'opacity-100' : 'opacity-0'}`} />}
                       <span className="[overflow-wrap:anywhere]">{c.name}</span>
                       <span className="ml-auto text-muted-foreground">{c.count}</span>
                     </CommandItem>
@@ -80,22 +84,8 @@ export function TagPicker({ scoped }: { scoped: Row[] }) {
           </Command>
         </PopoverContent>
       </Popover>
-      {total > 0 && (
-        <div className="flex flex-wrap gap-1">
-          {chars.map((qid) => (
-            <Badge key={qid} variant="secondary" className="gap-1">
-              {label.character(qid)}
-              <button type="button" onClick={() => toggleChar(qid)} aria-label={`Remove ${label.character(qid)}`} className="opacity-70 hover:opacity-100"><X className="size-3" aria-hidden /></button>
-            </Badge>
-          ))}
-          {selected.map((id) => (
-            <Badge key={id} variant="secondary" className="gap-1">
-              {label.tag(id)}
-              <button type="button" onClick={() => toggle(id)} aria-label={`Remove ${label.tag(id)}`} className="opacity-70 hover:opacity-100"><X className="size-3" aria-hidden /></button>
-            </Badge>
-          ))}
-        </div>
-      )}
+      <PickedBadges list={chars} label={label.character} onChange={(v) => update({ chars: v })} />
+      <PickedBadges list={selected} label={label.tag} onChange={(v) => update({ tags: v })} />
     </fieldset>
   );
 }

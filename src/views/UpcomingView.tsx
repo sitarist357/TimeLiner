@@ -1,4 +1,5 @@
 import { useApp } from '@/app/context';
+import { included } from '@/domain/filters';
 import { sortRows, upcomingFacts } from '@/domain/views';
 import type { Row } from '@/domain/model';
 import type { Status } from '@/domain/schema';
@@ -12,7 +13,7 @@ import { Archive, CalendarClock } from 'lucide-react';
 export function UpcomingSection({ rows }: { rows: Row[] }) {
   const { state, update, label, multiUniverse } = useApp();
   if (!rows.length) return null;
-  const onlyUpcoming = state.status.length > 0 && state.status.every((s) => s === 'upcoming' || s === 'in-production');
+  const onlyUpcoming = included(state.status).length > 0 && included(state.status).every((s) => s === 'upcoming' || s === 'in-production');
   const sorted = sortRows(rows, 'release');
   return (
     <section aria-labelledby="upcoming-heading" className="mt-8 border-t border-border pt-6" data-testid="upcoming-section">

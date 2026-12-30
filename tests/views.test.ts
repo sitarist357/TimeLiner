@@ -18,7 +18,7 @@ const mcu = () => applyFilters(rows, defaultState('marvel', 'mcu'), { scopeConti
 
 describe('URL state', () => {
   it('round-trips through the query string', () => {
-    const s = { ...defaultState('marvel', 'mcu'), view: 'release' as const, sort: 'release-desc' as const, quick: 'movies' as const, q: 'spider', tags: ['spider-man'], iu: [2010, 2020] as [number, number], unit: 'iron-man' };
+    const s = { ...defaultState('marvel', 'mcu'), view: 'release' as const, sort: 'release-desc' as const, quick: ['movies', 'series', '!animated'], q: 'spider', tags: ['spider-man'], iu: [2010, 2020] as [number, number], unit: 'iron-man' };
     expect(fromQuery(toQuery(s), 'marvel', 'mcu')).toEqual(s);
   });
   it('omits defaults to keep links short', () => {
@@ -54,9 +54,16 @@ describe('filters', () => {
   it('quick toggles: movies / series / animated', () => {
     const base = { ...defaultState('marvel', 'mcu'), tiers: [] };
     const o = { scopeContinuity: true, scopeUniverse: true };
-    expect(applyFilters(rows, { ...base, quick: 'movies' }, o).every((r) => ['film', 'one-shot', 'special', 'animated-film'].includes(r.type))).toBe(true);
-    expect(applyFilters(rows, { ...base, quick: 'series' }, o).some((r) => r.type === 'film')).toBe(false);
-    expect(applyFilters(rows, { ...base, quick: 'animated' }, o).every((r) => r.animated)).toBe(true);
+    expect(applyFilters(rows, { ...base, quick: ['movies'] }, o).every((r) => ['film', 'one-shot', 'special', 'animated-film'].includes(r.type))).toBe(true);
+    expect(applyFilters(rows, { ...base, quick: ['series'] }, o).some((r) => r.type === 'film')).toBe(false);
+    expect(applyFilters(rows, { ...base, quick: ['animated'] }, o).every((r) => r.animated)).toBe(true);
+    // several at once, minus one: live-action movies and series
+    const mix = applyFilters(rows, { ...base, quick: ['movies', 'series', '!animated'] }, o);
+    expect(mix.some((r) => r.type === 'film') && mix.some((r) => r.type === 'series')).toBe(true);
+    expect(mix.some((r) => r.animated)).toBe(false);
+    // exclusion only: everything but the excluded kind
+    const noAnim = applyFilters(rows, { ...base, quick: ['!animated'] }, o);
+    expect(noAnim.length).toBe(applyFilters(rows, base, o).filter((r) => !r.animated).length);
   });
   it('studio filter matches labels and keeps the two Marvel Televisions apart', () => {
     const o = { scopeContinuity: false, scopeUniverse: true };

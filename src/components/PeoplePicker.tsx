@@ -5,8 +5,9 @@ import type { CreditRole } from '@/domain/schema';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from '@/components/ui/command';
 import { Button } from '@/components/ui/button';
-import { Badge } from '@/components/ui/badge';
-import { Check, ChevronsUpDown, X } from 'lucide-react';
+import { Check, ChevronsUpDown, Minus } from 'lucide-react';
+import { optionState, setOption, type OptionState } from '@/domain/filters';
+import { PickedBadges, PickMode } from './IncludeExclude';
 
 const ROLE_WORD: Record<CreditRole, string> = { author: 'author', creator: 'creator', director: 'director', writer: 'writer', producer: 'producer', 'executive-producer': 'exec. producer', composer: 'composer', cast: 'cast' };
 
@@ -26,14 +27,15 @@ export function peopleIndex(rows: Row[]) {
 export function PeoplePicker({ scoped }: { scoped: Row[] }) {
   const { state, update, label } = useApp();
   const [open, setOpen] = useState(false);
+  const [mode, setMode] = useState<'in' | 'out'>('in');
   const index = useMemo(() => peopleIndex(scoped), [scoped]);
   const selected = state.people;
-  const toggle = (qid: string) => update({ people: selected.includes(qid) ? selected.filter((x) => x !== qid) : [...selected, qid] });
+  const toggle = (qid: string) => update({ people: setOption(selected, qid, (optionState(selected, qid) === mode ? 'off' : mode) as OptionState) });
   if (!index.length && !selected.length) return null;
   return (
     <fieldset className="space-y-2">
       <legend className="mb-1 text-sm font-semibold">Cast &amp; crew</legend>
-      <p className="text-xs text-muted-foreground">Shows titles with any of the selected people (from Wikidata).</p>
+      <p className="text-xs text-muted-foreground">Shows titles with any of the included people and none of the excluded (from Wikidata).</p>
       <Popover open={open} onOpenChange={setOpen}>
         <PopoverTrigger asChild>
           <Button variant="outline" role="combobox" aria-expanded={open} aria-label={`Cast and crew: ${selected.length ? `${selected.length} selected` : 'none selected'}`} className="w-full justify-between">
@@ -42,6 +44,7 @@ export function PeoplePicker({ scoped }: { scoped: Row[] }) {
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-80 p-0" align="start">
+          <PickMode value={mode} onChange={setMode} />
           <Command>
             <CommandInput placeholder="Search actors, directors, authors…" />
             <CommandList>
@@ -49,7 +52,7 @@ export function PeoplePicker({ scoped }: { scoped: Row[] }) {
               <CommandGroup heading={`${index.length} people`}>
                 {index.map((p) => (
                   <CommandItem key={p.qid} value={`${p.name} ${p.qid}`} onSelect={() => toggle(p.qid)}>
-                    <Check aria-hidden className={`size-4 ${selected.includes(p.qid) ? 'opacity-100' : 'opacity-0'}`} />
+                    {optionState(selected, p.qid) === 'out' ? <Minus aria-hidden className="size-4 text-destructive" /> : <Check aria-hidden className={`size-4 ${optionState(selected, p.qid) === 'in' ? 'opacity-100' : 'opacity-0'}`} />}
                     <span className="min-w-0 flex-1">
                       <span className="block [overflow-wrap:anywhere]">{p.name}</span>
                       <span className="block text-xs text-muted-foreground">{p.roles.map((r) => ROLE_WORD[r]).join(', ')}</span>
@@ -62,16 +65,7 @@ export function PeoplePicker({ scoped }: { scoped: Row[] }) {
           </Command>
         </PopoverContent>
       </Popover>
-      {selected.length > 0 && (
-        <div className="flex flex-wrap gap-1">
-          {selected.map((qid) => (
-            <Badge key={qid} variant="secondary" className="gap-1">
-              {label.person(qid)}
-              <button type="button" onClick={() => toggle(qid)} aria-label={`Remove ${label.person(qid)}`} className="opacity-70 hover:opacity-100"><X className="size-3" aria-hidden /></button>
-            </Badge>
-          ))}
-        </div>
-      )}
+      <PickedBadges list={selected} label={label.person} onChange={(v) => update({ people: v })} />
     </fieldset>
   );
 }

@@ -14,15 +14,12 @@ import { TIER_TEXT, TYPE_TEXT } from '@/domain/labels';
 import { Separator } from '@/components/ui/separator';
 import { Input } from '@/components/ui/input';
 import { isDescendant, unitGroupValues } from '@/domain/groupings';
+import { onlyOption, optionState, setOption } from '@/domain/filters';
+import { ExcludeButton, OnlyButton, excludedText } from './IncludeExclude';
 
 /** Lists longer than this get a search box and scroll inside a fixed height (studios across all universes run to hundreds). */
 const SEARCH_FROM = 10;
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-
-
-function toggleIn<T>(list: T[], v: T, on: boolean): T[] {
-  return on ? [...new Set([...list, v])] : list.filter((x) => x !== v);
-}
 
 function CheckGroup({ legend, options, value, onChange, hint }: {
   legend: string; options: { id: string; label: string; count: number; help?: string; indent?: boolean | number }[]; value: string[]; onChange: (v: string[]) => void; hint?: string;
@@ -33,10 +30,15 @@ function CheckGroup({ legend, options, value, onChange, hint }: {
   const searchable = options.length > SEARCH_FROM;
   const q = fold(query.trim());
   // Ticked options stay visible while searching, so they can always be unticked.
-  const shown = q ? options.filter((o) => value.includes(o.id) || fold(o.label).includes(q)) : options;
+  const shown = q ? options.filter((o) => optionState(value, o.id) !== 'off' || fold(o.label).includes(q)) : options;
+  const ids = options.map((o) => o.id);
   return (
-    <fieldset className="space-y-1.5">
-      <legend className="mb-1 text-sm font-semibold">{legend}</legend>
+    <div role="group" aria-labelledby={`${uid}-legend`} className="space-y-1.5">
+      <div className="mb-1 flex items-baseline justify-between gap-2">
+        <span id={`${uid}-legend`} className="text-sm font-semibold">{legend}</span>
+        {value.length > 0 && <button type="button" onClick={() => onChange([])} aria-label={`Clear ${legend.toLowerCase()}`}
+          className="text-xs text-muted-foreground underline-offset-2 hover:text-foreground hover:underline">Clear</button>}
+      </div>
       {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
       {searchable && (
         <Input type="search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`Search ${options.length}…`}
@@ -46,20 +48,24 @@ function CheckGroup({ legend, options, value, onChange, hint }: {
       {searchable && !shown.length && <p className="text-xs text-muted-foreground">No matches.</p>}
       {shown.map((o) => {
         const id = `${uid}-${o.id}`.replace(/[^\w-]+/g, '-');
+        const st = optionState(value, o.id);
         return (
-          <div key={o.id} className="flex items-start gap-2" style={o.indent ? { paddingLeft: `${1.25 * Number(o.indent)}rem` } : undefined}>
-            <Checkbox id={id} aria-describedby={o.help ? id + "-help" : undefined} className="mt-0.5" checked={value.includes(o.id)} onCheckedChange={(c) => onChange(toggleIn(value, o.id, c === true))} />
-            <div className="min-w-0">
-              <Label htmlFor={id} className="inline text-sm font-normal leading-tight">
-                {o.label} <span className="text-muted-foreground">({o.count})</span>
+          <div key={o.id} className="group flex items-start gap-2" style={o.indent ? { paddingLeft: `${1.25 * Number(o.indent)}rem` } : undefined}>
+            <Checkbox id={id} aria-describedby={o.help ? id + "-help" : undefined} className="mt-0.5" checked={st === 'in'}
+              onCheckedChange={(c) => onChange(setOption(value, o.id, c === true ? 'in' : 'off'))} />
+            <div className="min-w-0 flex-1">
+              <Label htmlFor={id} className={`inline text-sm font-normal leading-tight ${excludedText(st)}`}>
+                {o.label} <span className="text-muted-foreground">({o.count})</span>{st === 'out' && <span className="sr-only"> (excluded)</span>}
               </Label>
               {o.help && <p id={id + "-help"} className="text-xs leading-snug text-muted-foreground">{o.help}</p>}
             </div>
+            <OnlyButton label={o.label} onPick={() => onChange(onlyOption(value, o.id, ids))} />
+            <ExcludeButton label={o.label} state={st} onToggle={() => onChange(setOption(value, o.id, st === 'out' ? 'off' : 'out'))} />
           </div>
         );
       })}
       </div>
-    </fieldset>
+    </div>
   );
 }
 
@@ -160,15 +166,16 @@ export function FilterPanel({ scoped, sortOptions }: { scoped: Row[]; sortOption
       <PeoplePicker scoped={scoped} />
       <Separator />
       <CheckGroup legend="Canon tier" value={state.tiers} onChange={(v) => set({ tiers: v as FilterState['tiers'] })} options={opts.tiers}
-        hint="All tiers are shown by default. Tick one or more to narrow the list." />
+        hint="All tiers are shown by default. Tick to show only those, or press − to hide one." />
       <Separator />
       <CheckGroup legend="Type" value={state.types} onChange={(v) => set({ types: v as FilterState['types'] })} options={opts.types} />
       <CheckGroup legend="Original platform" value={state.platforms} onChange={(platforms) => set({ platforms })} options={opts.platforms} />
       <CheckGroup legend="Studio / label" value={state.studios} onChange={(studios) => set({ studios })} options={opts.studios} />
       {opts.groupingBoxes.map((b) => {
         const ids = new Set(b.options.map((o) => o.id));
-        return <CheckGroup key={b.id} legend={b.legend} value={state.groupings.filter((g) => ids.has(g))}
-          onChange={(v) => set({ groupings: [...state.groupings.filter((g) => !ids.has(g)), ...v] })} options={b.options} />;
+        const mine = (g: string) => ids.has(g.replace(/^!/, ''));
+        return <CheckGroup key={b.id} legend={b.legend} value={state.groupings.filter(mine)}
+          onChange={(v) => set({ groupings: [...state.groupings.filter((g) => !mine(g)), ...v] })} options={b.options} />;
       })}
       {opts.branches.length > 1 && <CheckGroup legend="Branch / reality" value={state.branches} onChange={(branches) => set({ branches })} options={opts.branches} />}
       <CheckGroup legend="Status" value={state.status} onChange={(v) => set({ status: v as FilterState['status'] })} options={opts.status} />

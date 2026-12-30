@@ -1,7 +1,7 @@
 import { useApp } from './context';
 import type { Row } from '@/domain/model';
-import { continuityForQuick, quickMatches, type Quick, type SortId } from '@/domain/filters';
-import { ToggleGroup, ToggleGroupItem } from '@/components/ui/toggle-group';
+import { continuityForQuick, optionState, quickMatches, setOption, type Quick, type SortId } from '@/domain/filters';
+import { ExcludeButton } from '@/components/IncludeExclude';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger, SheetDescription } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
@@ -12,10 +12,10 @@ import { SlidersHorizontal, Film, Tv, Sparkles, LayoutList, ArrowRight, BookOpen
 import { formatRelease } from '@/domain/dates';
 
 const QUICK: { v: Quick; label: string; icon: React.ComponentType<{ className?: string }>; tip: string }[] = [
-  { v: 'all', label: 'All', icon: LayoutList, tip: 'Show every type' },
-  { v: 'movies', label: 'Movies only', icon: Film, tip: 'Films, one-shots and specials' },
-  { v: 'series', label: 'Series only', icon: Tv, tip: 'Series seasons, episode ranges and crossover events' },
-  { v: 'animated', label: 'Animated', icon: Sparkles, tip: 'Animated series and films only' },
+  { v: 'all', label: 'All', icon: LayoutList, tip: 'Show every type (clears the type buttons)' },
+  { v: 'movies', label: 'Movies', icon: Film, tip: 'Films, one-shots and specials' },
+  { v: 'series', label: 'Series', icon: Tv, tip: 'Series seasons, episode ranges and crossover events' },
+  { v: 'animated', label: 'Animated', icon: Sparkles, tip: 'Animated series and films' },
   { v: 'books', label: 'Books', icon: BookOpen, tip: 'Novels, novellas, short stories and other prose' },
   { v: 'comics', label: 'Comics', icon: BookImage, tip: 'Comics, manga and graphic novels' },
   { v: 'audio', label: 'Audio', icon: Radio, tip: 'Radio dramas, audio dramas and podcasts' },
@@ -34,7 +34,12 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
   // A type button appears only when the current universe has something it would show (James Bond has no series, so
   // no "Series only"). The selected one always stays, so a filter opened from a link can be switched off.
   const inScope = rows.filter((r) => state.u === 'all' || r.universe.id === state.u);
-  const quickShown = QUICK.filter((q) => q.v === 'all' || q.v === state.quick || inScope.some((r) => quickMatches(r, q.v)));
+  const quickShown = QUICK.filter((q) => q.v === 'all' || optionState(state.quick, q.v) !== 'off' || inScope.some((r) => quickMatches(r, q.v)));
+  const setQuick = (quick: string[]) => {
+    // Open a continuity that has these types when the current one has none (e.g. Books on a films continuity).
+    const c = continuityForQuick(rows, state.u, state.c, quick);
+    update(c ? { quick, c, unit: null } : { quick });
+  };
   return (
     <div className="my-4 flex flex-col gap-4">
       {/* dashboard stats */}
@@ -69,22 +74,27 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
       </div>
       {/* controls */}
       <div className="flex flex-wrap items-center gap-2">
-        {quickShown.length > 1 && <ToggleGroup type="single" variant="outline" className="flex-wrap" value={state.quick} onValueChange={(v) => {
-            const quick = (v || 'all') as Quick;
-            // Open a continuity that has this type when the current one has none (e.g. Books on a films continuity).
-            const c = continuityForQuick(rows, state.u, state.c, quick);
-            update(c ? { quick, c, unit: null } : { quick });
-          }} aria-label="Quick type filter">
-          {quickShown.map((q) => (
-            <ToggleGroupItem key={q.v} value={q.v}>
-              {/* tooltip on an inner span: a TooltipTrigger on the item itself would overwrite its data-state="on" */}
-              <Tooltip>
-                <TooltipTrigger asChild><span className="inline-flex items-center gap-1"><q.icon className="size-4" aria-hidden />{q.label}</span></TooltipTrigger>
-                <TooltipContent>{q.tip}</TooltipContent>
-              </Tooltip>
-            </ToggleGroupItem>
-          ))}
-        </ToggleGroup>}
+        {quickShown.length > 1 && <div role="group" aria-label="Quick type filter" className="flex flex-wrap gap-1">
+          {quickShown.map((q) => {
+            const st = q.v === 'all' ? (state.quick.length ? 'off' : 'in') : optionState(state.quick, q.v);
+            const press = () => setQuick(q.v === 'all' ? [] : setOption(state.quick, q.v, st === 'in' ? 'off' : 'in'));
+            return (
+              <div key={q.v} className={`group inline-flex items-stretch border ${st === 'in' ? 'border-[var(--u-primary)] bg-accent' : st === 'out' ? 'border-destructive' : 'border-border'}`}>
+                {/* tooltip on an inner span, so the pressed state stays on the button */}
+                <button type="button" aria-pressed={st === 'in'} onClick={press} data-state={st === 'in' ? 'on' : 'off'}
+                  className={`inline-flex h-8 items-center gap-1 px-2.5 text-sm hover:bg-muted ${st === 'in' ? 'font-medium' : ''} ${st === 'out' ? 'text-destructive line-through decoration-destructive/70' : ''}`}>
+                  <Tooltip>
+                    <TooltipTrigger asChild><span className="inline-flex items-center gap-1"><q.icon className="size-4" aria-hidden />{q.label}</span></TooltipTrigger>
+                    <TooltipContent>{q.tip}</TooltipContent>
+                  </Tooltip>
+                  {st === 'out' && <span className="sr-only">(excluded)</span>}
+                </button>
+                {q.v !== 'all' && <ExcludeButton label={q.label} state={st} reveal={false} className="my-1.5 mr-1.5 self-center opacity-70 hover:opacity-100"
+                  onToggle={() => setQuick(setOption(state.quick, q.v, st === 'out' ? 'off' : 'out'))} />}
+              </div>
+            );
+          })}
+        </div>}
         <SortSelect sortOptions={sortOptions} />
         <Sheet>
           <SheetTrigger asChild>

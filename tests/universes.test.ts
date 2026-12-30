@@ -65,11 +65,11 @@ describe('Star Wars comics', () => {
 describe('type filter opens a continuity that has that type', () => {
   it('James Bond: Books on the Eon films opens the Fleming novels; Games opens the games; staying put when it has matches', async () => {
     const { continuityForQuick } = await import('../src/domain/filters.ts');
-    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', 'books')).toBe('bond-fleming');
-    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', 'games')).toBe('bond-games');
-    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', 'movies')).toBeNull();
-    expect(continuityForQuick(rows, 'james-bond', 'all', 'books')).toBeNull();
-    expect(continuityForQuick(rows, 'james-bond', 'bond-fleming', 'movies')).toBe('bond-eon-classic');
+    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', ['books'])).toBe('bond-fleming');
+    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', ['games'])).toBe('bond-games');
+    expect(continuityForQuick(rows, 'james-bond', 'bond-eon-classic', ['movies'])).toBeNull();
+    expect(continuityForQuick(rows, 'james-bond', 'all', ['books'])).toBeNull();
+    expect(continuityForQuick(rows, 'james-bond', 'bond-fleming', ['movies'])).toBe('bond-eon-classic');
   });
 });
 
@@ -110,7 +110,7 @@ describe('A Song of Ice and Fire (books pilot)', () => {
     expect(formatYear(-2, cal)).toBe('2 BC');
   });
   it('Books quick toggle returns only print titles', () => {
-    const r = scoped('asoiaf', null, { quick: 'books' });
+    const r = scoped('asoiaf', null, { quick: ['books'] });
     expect(r.length).toBeGreaterThan(10);
     expect(r.every((x) => x.medium === 'print')).toBe(true);
   });

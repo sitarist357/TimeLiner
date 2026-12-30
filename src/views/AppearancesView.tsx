@@ -1,6 +1,7 @@
 // Shown instead of the in-universe timeline when the results span more than one universe: in-universe order
 // only exists inside one continuity, so a cross-universe list (one entry per title, by release) is shown instead.
 import { useApp } from '@/app/context';
+import { included } from '@/domain/filters';
 import type { Row } from '@/domain/model';
 import type { Credit } from '@/domain/schema';
 import { Tip } from '@/components/Tip';
@@ -48,15 +49,15 @@ export function AppearancesView({ rows }: { rows: Row[] }) {
   const { state, label } = useApp();
   if (!rows.length) return <Empty />;
   const sections: { key: string; heading: string; entries: Entry[] }[] = [];
-  for (const qid of state.people) {
+  for (const qid of included(state.people)) {
     const rs = rows.filter((r) => r.title.credits.some((c) => c.qid === qid));
     sections.push({ key: `p-${qid}`, heading: label.person(qid), entries: byTitle(rs, (r) => r.title.credits.filter((c) => c.qid === qid).map((c) => (c.role === 'cast' ? castText(c) : ROLE[c.role]!))) });
   }
-  for (const qid of state.chars) {
+  for (const qid of included(state.chars)) {
     const rs = rows.filter((r) => r.title.credits.some((c) => c.character_qid === qid));
     sections.push({ key: `c-${qid}`, heading: label.character(qid), entries: byTitle(rs, (r) => r.title.credits.filter((c) => c.character_qid === qid).map((c) => `played by ${c.name}${c.cameo ? ' (cameo)' : ''}`)) });
   }
-  for (const id of state.tags) {
+  for (const id of included(state.tags)) {
     sections.push({ key: `t-${id}`, heading: label.tag(id), entries: byTitle(rows.filter((r) => r.title.characters.includes(id) || r.title.franchises.includes(id))) });
   }
   if (!sections.length) {

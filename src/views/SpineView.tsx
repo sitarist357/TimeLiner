@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { included } from '@/domain/filters';
 import { useApp } from '@/app/context';
 import { altPosition, branchesConnect, branchLanes, eventBranchLabels, eventRevealUnit, spine, withEvents } from '@/domain/views';
 import { BranchMap } from './LaneViews';
@@ -36,7 +37,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
   // Story events sit at their year on the in-universe timeline (never on release or alternate orders).
   const contEvents = cont ? (ds.events ?? []).filter((e) => e.continuities.includes(cont.id)) : [];
   const [showEvents, setShowEvents] = useState(true);
-  const res = cont && state.sort === 'in-universe' && showEvents && contEvents.length ? { ...res0, sections: withEvents(res0.sections, contEvents, cont, state.branches) } : res0;
+  const res = cont && state.sort === 'in-universe' && showEvents && contEvents.length ? { ...res0, sections: withEvents(res0.sections, contEvents, cont, included(state.branches)) } : res0;
   const hasChapters = rows.some((r) => r.unit.chapters?.length);
   const calendarless = cont?.calendar.kind === 'ordered-only';
   // Ages calendars (e.g. Tolkien): explain an "T.A. 2941"-style heading on hover (R-47).

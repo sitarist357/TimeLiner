@@ -9,6 +9,8 @@ export const isPeopleView = (v: string): v is 'creators' | 'actors' => v === 'cr
 export const VIEWS = ['spine', 'release', 'events', 'groupings', 'tags', 'connections', 'continuities', 'platform', 'studio', 'dual', 'maps', 'creators', 'actors'] as const;
 export type ViewId = (typeof VIEWS)[number];
 export type Quick = 'all' | 'movies' | 'series' | 'animated' | 'books' | 'comics' | 'audio' | 'stage' | 'games';
+/** The quick type buttons, in toolbar order ('all' is "nothing chosen", not a value). */
+export const QUICK_KINDS = ['movies', 'series', 'animated', 'books', 'comics', 'audio', 'stage', 'games'] as const;
 export type SortId = 'in-universe' | 'release' | 'release-desc' | 'alt' | 'title' | 'runtime' | 'unwatched';
 export type WatchedFilter = 'all' | 'unwatched' | 'watched';
 
@@ -18,19 +20,20 @@ export interface FilterState {
   view: ViewId;
   sort: SortId;
   alt: string | null; // alternate order id when sort === 'alt'
-  quick: Quick;
+  quick: string[]; // quick type buttons; '!x' = excluded (like every list filter)
   q: string;
-  types: TitleType[];
-  tiers: CanonTier[];
+  // List filters: values from the data; '!value' = excluded (see matchList).
+  types: string[];
+  tiers: string[];
   platforms: string[];
   studios: string[]; // matches studio_brand OR label
   groupings: string[]; // grouping value ids (any scheme)
-  status: Status[];
+  status: string[];
   tags: string[];
   people: string[]; // Wikidata person ids (credits)
   xu: string[]; // "All universes": universes switched off
   chars: string[]; // characters from cast lists (Wikidata character ids); match across titles and universes
-  conf: ('stated' | 'inferred' | 'disputed')[];
+  conf: string[];
   branches: string[];
   watched: WatchedFilter;
   iu: [number, number] | null; // in-universe year range
@@ -48,7 +51,7 @@ export const DEFAULT_TIERS: CanonTier[] = [];
 
 export function defaultState(u: string, c: string | null): FilterState {
   return {
-    u, c, view: 'spine', sort: 'in-universe', alt: null, quick: 'all', q: '',
+    u, c, view: 'spine', sort: 'in-universe', alt: null, quick: [], q: '',
     types: [], tiers: [...DEFAULT_TIERS], platforms: [], studios: [], groupings: [], status: [],
     tags: [], people: [], xu: [], chars: [], conf: [], branches: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null, full: null, who: null, set: null,
   };
@@ -56,6 +59,7 @@ export function defaultState(u: string, c: string | null): FilterState {
 
 // ---- URL codec: short keys, omit defaults so links stay short.
 const LIST_KEYS: [keyof FilterState, string][] = [
+  ['quick', 'quick'],
   ['types', 'type'], ['tiers', 'tier'], ['platforms', 'pf'], ['studios', 'st'], ['groupings', 'grp'],
   ['status', 'status'], ['tags', 'tag'], ['people', 'ppl'], ['xu', 'xu'], ['chars', 'chr'], ['conf', 'conf'], ['branches', 'br'],
 ];
@@ -67,7 +71,6 @@ export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): stri
   if (s.view !== 'spine') p.set('view', s.view);
   if (s.sort !== defaults.sort) p.set('sort', s.sort);
   if (s.alt) p.set('alt', s.alt);
-  if (s.quick !== 'all') p.set('quick', s.quick);
   if (s.q) p.set('q', s.q);
   for (const [k, name] of LIST_KEYS) {
     const v = s[k] as string[];
@@ -105,14 +108,14 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
   const sort = p.get('sort');
   if (sort && ['in-universe', 'release', 'release-desc', 'alt', 'title', 'runtime', 'unwatched'].includes(sort)) s.sort = sort as SortId;
   s.alt = p.get('alt');
-  const quick = p.get('quick');
-  if (quick && ['all', 'movies', 'series', 'animated', 'books', 'comics', 'audio', 'stage', 'games'].includes(quick)) s.quick = quick as Quick;
   s.q = p.get('q') ?? '';
   for (const [k, name] of LIST_KEYS) {
     const v = p.get(name);
     if (v === null) continue;
     (s as unknown as Record<string, string[]>)[k] = v === '-' || v === '' ? [] : v.split(',').filter(Boolean);
   }
+  // Old links used one quick value, incl. 'all'; keep only known kinds, once each.
+  s.quick = [...new Set(s.quick.filter((v) => (QUICK_KINDS as readonly string[]).includes(v.replace(/^!/, ''))))];
   const w = p.get('w');
   if (w === 'watched' || w === 'unwatched') s.watched = w;
   s.iu = range(p.get('iu'));
@@ -129,6 +132,30 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
   return s;
 }
 
+// ---- include / exclude lists. Every list filter holds included values as-is and excluded ones prefixed with NOT.
+export const NOT = '!';
+export type OptionState = 'off' | 'in' | 'out';
+export const included = (list: readonly string[]): string[] => list.filter((v) => !v.startsWith(NOT));
+export const excluded = (list: readonly string[]): string[] => list.filter((v) => v.startsWith(NOT)).map((v) => v.slice(1));
+export const optionState = (list: readonly string[], v: string): OptionState => (list.includes(NOT + v) ? 'out' : list.includes(v) ? 'in' : 'off');
+/** Puts v into one state, dropping its other one (a value is never both included and excluded). */
+export function setOption(list: readonly string[], v: string, to: OptionState): string[] {
+  const rest = list.filter((x) => x !== v && x !== NOT + v);
+  return to === 'off' ? rest : [...rest, to === 'in' ? v : NOT + v];
+}
+/** "Only": v becomes the single choice among ids (one filter box); values of other boxes sharing the list stay. */
+export function onlyOption(list: readonly string[], v: string, ids: readonly string[]): string[] {
+  const mine = new Set(ids.flatMap((x) => [x, NOT + x]));
+  return [...list.filter((x) => !mine.has(x)), v];
+}
+/** A row passes when it has none of the excluded values and, if anything is included, at least one included value. */
+export function matchList(list: readonly string[], rowValues: readonly (string | null | undefined)[]): boolean {
+  if (!list.length) return true;
+  const inc = included(list), exc = excluded(list);
+  if (exc.some((x) => rowValues.includes(x))) return false;
+  return !inc.length || inc.some((x) => rowValues.includes(x));
+}
+
 // ---- predicate
 const MOVIE_TYPES: TitleType[] = ['film', 'one-shot', 'special', 'animated-film', 're-edit'];
 const SERIES_TYPES: TitleType[] = ['series', 'animated-series', 'motion-comic', 'crossover-event'];
@@ -136,15 +163,18 @@ const SERIES_TYPES: TitleType[] = ['series', 'animated-series', 'motion-comic', 
 /** Choosing a type filter (Books, Comics, Movies…) while the open continuity has nothing of that type would show an
  *  empty timeline (e.g. James Bond opens on the Eon films, whose continuity has no novels). Returns the continuity of
  *  that universe with the most matching entries (ties: the earlier one in the picker), or null to stay where we are:
- *  when the filter is "all", the view spans all continuities or universes, or the current one already has matches. */
-export function continuityForQuick(rows: Row[], universe: string, current: string | null, q: Quick): string | null {
-  if (q === 'all' || universe === 'all' || !current || current === 'all') return null;
-  const hits = rows.filter((r) => r.universe.id === universe && quickMatches(r, q));
+ *  when nothing is included, the view spans all continuities or universes, or the current one already has matches. */
+export function continuityForQuick(rows: Row[], universe: string, current: string | null, quick: string[]): string | null {
+  if (!included(quick).length || universe === 'all' || !current || current === 'all') return null;
+  const hits = rows.filter((r) => r.universe.id === universe && matchList(quick, quickKinds(r)));
   if (!hits.length || hits.some((r) => r.continuity.id === current)) return null;
   const count = new Map<string, { n: number; order: number }>();
   for (const r of hits) { const c = count.get(r.continuity.id) ?? { n: 0, order: r.continuity.order }; c.n++; count.set(r.continuity.id, c); }
   return [...count.entries()].sort((a, b) => b[1].n - a[1].n || a[1].order - b[1].order)[0]![0];
 }
+
+/** Every quick type a row counts as (a cartoon film is both 'movies' and 'animated'). */
+export const quickKinds = (r: Row): Quick[] => QUICK_KINDS.filter((q) => quickMatches(r, q));
 
 export function quickMatches(r: Row, q: Quick): boolean {
   if (q === 'movies') return MOVIE_TYPES.includes(r.type);
@@ -170,18 +200,18 @@ export function applyFilters(rows: Row[], s: FilterState, o: FilterOptions): Row
     if (o.scopeUniverse && s.u !== 'all' && r.universe.id !== s.u) return false;
     if (s.u === 'all' && s.xu.includes(r.universe.id)) return false;
     if (o.scopeContinuity && s.c && r.continuity.id !== s.c) return false;
-    if (!quickMatches(r, s.quick)) return false;
-    if (s.types.length && !s.types.includes(r.type)) return false;
-    if (s.tiers.length && !s.tiers.includes(r.tier)) return false;
-    if (s.platforms.length && !s.platforms.includes(r.platform)) return false;
-    if (s.studios.length && !s.studios.includes(r.studio) && !r.labels.some((l) => s.studios.includes(l))) return false;
-    if (s.groupings.length) { const g = unitGroupValues(r.unit, r.universe.grouping_schemes); if (!s.groupings.some((v) => g.has(v))) return false; }
-    if (s.status.length && !s.status.includes(r.unit.status)) return false;
-    if (s.tags.length && !s.tags.some((t) => r.title.characters.includes(t) || r.title.franchises.includes(t))) return false;
-    if (s.people.length && !r.title.credits.some((c) => c.qid && s.people.includes(c.qid))) return false;
-    if (s.chars.length && !r.title.credits.some((c) => c.character_qid && s.chars.includes(c.character_qid))) return false;
-    if (s.conf.length && !s.conf.includes(r.unit.in_universe.confidence)) return false;
-    if (s.branches.length && !s.branches.includes(r.branch.id)) return false;
+    if (!matchList(s.quick, quickKinds(r))) return false;
+    if (!matchList(s.types, [r.type])) return false;
+    if (!matchList(s.tiers, [r.tier])) return false;
+    if (!matchList(s.platforms, [r.platform])) return false;
+    if (!matchList(s.studios, [r.studio, ...r.labels])) return false;
+    if (s.groupings.length && !matchList(s.groupings, [...unitGroupValues(r.unit, r.universe.grouping_schemes)])) return false;
+    if (!matchList(s.status, [r.unit.status])) return false;
+    if (s.tags.length && !matchList(s.tags, [...r.title.characters, ...r.title.franchises])) return false;
+    if (s.people.length && !matchList(s.people, r.title.credits.map((c) => c.qid))) return false;
+    if (s.chars.length && !matchList(s.chars, r.title.credits.map((c) => c.character_qid))) return false;
+    if (!matchList(s.conf, [r.unit.in_universe.confidence])) return false;
+    if (!matchList(s.branches, [r.branch.id])) return false;
     if (s.iu) {
       const st = r.unit.in_universe.start, en = r.unit.in_universe.end;
       if (!st || !en || en.y < s.iu[0] || st.y > s.iu[1]) return false;

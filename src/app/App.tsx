@@ -5,7 +5,7 @@ import { useWatched } from '@/state/watched';
 import { usePrefs } from '@/state/prefs';
 import { hasMaps, loadDataset, universes as allUniverses } from '@/state/data';
 import { buildRows, type Dataset } from '@/domain/model';
-import { applyFilters, CONTINUITY_VIEWS, isPeopleView, VIEWS, type ViewId, type SortId } from '@/domain/filters';
+import { applyFilters, CONTINUITY_VIEWS, included, isPeopleView, VIEWS, type ViewId, type SortId } from '@/domain/filters';
 import { isUnaired, isUpcoming, nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
 import { UnairedSection, UpcomingSection } from '@/views/UpcomingView';
 import { HeaderBar } from './Header';
@@ -116,7 +116,7 @@ export function App() {
 
   // Cross-scope: "All universes", or a person / cast-character filter. In-universe order only exists inside one
   // continuity, so the timeline tab then lists appearances across continuities and universes instead.
-  const crossScope = state.u === 'all' || state.people.length > 0 || state.chars.length > 0;
+  const crossScope = state.u === 'all' || included(state.people).length > 0 || included(state.chars).length > 0;
   const scoped = useMemo(() => {
     const continuityScoped = !UNIVERSE_WIDE.includes(state.view) && !crossScope;
     // scope only (universe/continuity), for filter option counts
@@ -213,7 +213,7 @@ export function App() {
                         {v === 'tags' && <TagsView rows={filtered} allScoped={tagScoped} />}
                         {v === 'continuities' && <ContinuitiesView rows={filtered} />}
                         {v === 'dual' && (allConts ? <AllDualAxisView rows={filtered} /> : crossScope || new Set(filtered.map((r) => r.continuity.id)).size > 1
-                          ? <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">The dual-axis chart compares release dates with in-universe dates inside one continuity (calendars differ between continuities and are never merged). Pick a single universe and continuity{state.people.length || state.chars.length ? ', or clear the person / character filter,' : ''} to see it.</p>
+                          ? <p className="border border-border bg-muted/40 p-4 text-sm text-muted-foreground">The dual-axis chart compares release dates with in-universe dates inside one continuity (calendars differ between continuities and are never merged). Pick a single universe and continuity{included(state.people).length || included(state.chars).length ? ', or clear the person / character filter,' : ''} to see it.</p>
                           : <DualAxisView rows={filtered} />)}
                         {v === 'connections' && <ConnectionsView rows={connRows} />}
                         {isPeopleView(v) && <CreatorsView />}

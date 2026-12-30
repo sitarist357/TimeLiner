@@ -28,6 +28,8 @@ export function UniverseChips() {
   );
 }
 
+const QUICK_LABEL: Record<string, string> = { movies: 'Movies', series: 'Series', animated: 'Animated', books: 'Books', comics: 'Comics', audio: 'Audio', stage: 'Stage', games: 'Games' };
+
 /** Removable chips for every non-default filter, shown above the results so it's always clear what applies. */
 export function ActiveFilters() {
   const { state, update, label, ds } = useApp();
@@ -35,10 +37,13 @@ export function ActiveFilters() {
   const chips: { key: string; text: string; clear: Partial<FilterState> }[] = [];
   const list = <K extends keyof FilterState>(k: K, name: string, fmt: (v: string) => string = (v) => v) => {
     const v = state[k] as unknown as string[];
-    for (const x of v) chips.push({ key: `${String(k)}:${x}`, text: `${name}: ${fmt(x)}`, clear: { [k]: v.filter((y) => y !== x) } as Partial<FilterState> });
+    for (const x of v) {
+      const out = x.startsWith('!');
+      chips.push({ key: `${String(k)}:${x}`, text: `${name}: ${out ? 'not ' : ''}${fmt(out ? x.slice(1) : x)}`, clear: { [k]: v.filter((y) => y !== x) } as Partial<FilterState> });
+    }
   };
   if (state.q) chips.push({ key: 'q', text: `Text: “${state.q}”`, clear: { q: '' } });
-  if (state.quick !== 'all') chips.push({ key: 'quick', text: { movies: 'Movies only', series: 'Series only', animated: 'Animated', books: 'Books', comics: 'Comics', audio: 'Audio', stage: 'Stage', games: 'Games' }[state.quick as 'movies'], clear: { quick: 'all' } });
+  list('quick', 'Kind', (q) => QUICK_LABEL[q] ?? q);
   list('tags', 'Character', label.tag);
   list('people', 'Person', label.person);
   list('chars', 'Character', label.character);
