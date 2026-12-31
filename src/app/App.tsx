@@ -6,7 +6,7 @@ import { usePrefs } from '@/state/prefs';
 import { hasMaps, loadDataset, universes as allUniverses } from '@/state/data';
 import { buildRows, type Dataset } from '@/domain/model';
 import { applyFilters, CONTINUITY_VIEWS, included, isPeopleView, VIEWS, type ViewId, type SortId } from '@/domain/filters';
-import { isUnaired, isUpcoming, nextUp, orderedForView, progress, withLinkedTitles } from '@/domain/views';
+import { isUnaired, isUpcoming, nextUp, orderedForView, progress, remaining, withLinkedTitles } from '@/domain/views';
 import { UnairedSection, UpcomingSection } from '@/views/UpcomingView';
 import { HeaderBar } from './Header';
 import { HeaderSelect } from './HeaderSelect';
@@ -136,6 +136,7 @@ export function App() {
   const tagScoped = useMemo(() => applyFilters(scoped, { ...state, tags: [] }, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
   const ordered = useMemo(() => orderedForView(filtered, state, altOrder, watched.set), [filtered, state, altOrder, watched.set]);
   const prog = progress(filtered, watched.set);
+  const left = remaining(filtered, watched.set);
   const next = nextUp(ordered, watched.set);
 
   if (error) return <main className="p-8 text-destructive">Failed to load data: {error}</main>;
@@ -188,7 +189,7 @@ export function App() {
           </header>
           <div className="mx-auto max-w-7xl px-4 2xl:max-w-[110rem]">
             {/* The Atlas shows maps, not the title list: no progress cards or filters, the map gets the full width. */}
-            {!atlas && <Toolbar sortOptions={sortOptions} prog={prog} next={next} counts={{ shown: allFiltered.length, total: scoped.length, released: allFiltered.filter((r) => r.unit.status === 'released').length }} filterPanel={<FilterPanel scoped={scoped} sortOptions={sortOptions} />} />}
+            {!atlas && <Toolbar sortOptions={sortOptions} prog={prog} left={left} next={next} counts={{ shown: allFiltered.length, total: scoped.length, released: allFiltered.filter((r) => r.unit.status === 'released').length }} filterPanel={<FilterPanel scoped={scoped} sortOptions={sortOptions} />} />}
             <div className={atlas ? 'grid gap-6 pt-4' : 'grid gap-6 lg:grid-cols-[19rem_1fr]'}>
               <aside className={atlas ? 'hidden' : 'hidden lg:block'} aria-label="Filters sidebar">
                 <div className="sticky overflow-y-auto border border-sidebar-border bg-sidebar p-4 text-sidebar-foreground" style={{ top: 'calc(var(--header-h, 0px) + 1rem)', maxHeight: 'calc(100dvh - var(--header-h, 0px) - 2rem)' }}>

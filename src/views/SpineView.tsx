@@ -19,6 +19,7 @@ import { Switch } from '@/components/ui/switch';
 import { Tip } from '@/components/Tip';
 import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
+import { CompareOrders } from '@/components/CompareOrders';
 import type { Continuity, StoryEvent } from '@/domain/schema';
 
 /** In-universe chronology of one continuity, drawn as a vertical spine (as in the reference image). With
@@ -55,7 +56,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
   if (!rows.length) return <Empty />;
   return (
     <div className="space-y-8">
-      {!only && <WatchOrderCard />}
+      {!only && <WatchOrderCard rows={rows} />}
       {cont && (connected || (calendarless && lanes.length > 0)) && (
         <div data-testid="timeline-graphic">
           <BranchMap branches={lanes} calendar={cont.calendar} always={calendarless} tickFor={calendarless ? (r) => sectionOf.get(r.key) : undefined} />
@@ -77,9 +78,12 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
         {res.sections.map((s) => (
           <li key={s.id} className="relative mb-4">
             <span aria-hidden className="absolute -left-[33px] top-1 size-4 rounded-full border-2 bg-background" style={{ borderColor: 'var(--u-secondary)' }} />
-            {s.label && (ageHint(s.label)
-              ? <Tip content={ageHint(s.label)!}><h3 className="font-heading w-fit cursor-help text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{s.label}</h3></Tip>
-              : <h3 className="font-heading text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{s.label}</h3>)}
+            <div className="flex flex-wrap items-baseline gap-x-3">
+              {s.label && (ageHint(s.label)
+                ? <Tip content={ageHint(s.label)!}><h3 className="font-heading w-fit cursor-help text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{s.label}</h3></Tip>
+                : <h3 className="font-heading text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{s.label}</h3>)}
+              <MarkAllDone rows={s.rows} what={s.label || 'this section'} />
+            </div>
             {s.events?.length ? (
               <ul className="mt-1 space-y-0.5" aria-label="Story events">
                 {s.events.map((e) => <EventItem key={e.id} e={e} rows={rows} />)}
@@ -95,6 +99,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
         <section key={lane.lane} aria-labelledby={`lane-${cont?.id ?? ''}-${lane.lane}`} className="border border-dashed border-border p-4">
           <h3 id={`lane-${cont?.id ?? ''}-${lane.lane}`} className="font-heading text-base font-semibold text-muted-foreground">{lane.label}</h3>
           <p className="mb-2 text-xs text-muted-foreground">{lane.lane === 'not-in-order' ? (state.ess ? 'These entries do not appear in the selected order (for example titles not available on that service).' : 'Unreleased entries that the selected order does not list yet.') : lane.lane === 'optional' ? 'The guides behind this order treat these as optional on a first watch. They are listed in order.' : 'No fixed point on this timeline. Shown in relative order where sources give one.'}</p>
+          <MarkAllDone rows={lane.rows} what={lane.label} />
           <ul className="space-y-0.5">{lane.rows.map((r) => <SpineEntry key={r.key} row={r} position={lane.lane === 'optional' ? altPosition(altOrder, r.key) : null} optional={lane.lane === 'optional'} support={support(r.key)} />)}</ul>
         </section>
       ))}
@@ -187,12 +192,28 @@ export function AllContinuities({ rows, render }: { rows: Row[]; render?: (rows:
   );
 }
 
+/** One click marks every released entry of a section done (or, when all are, not done). */
+export function MarkAllDone({ rows, what }: { rows: Row[]; what: string }) {
+  const { watched } = useApp();
+  const keys = rows.filter((r) => r.unit.status === 'released').map((r) => r.key);
+  if (keys.length < 2) return null;
+  const left = keys.filter((k) => !watched.set.has(k)).length;
+  const allDone = left === 0;
+  const verb = rows.every((r) => r.medium === 'print' || r.medium === 'comic') ? 'read' : rows.some((r) => r.medium === 'print' || r.medium === 'comic') ? 'done' : 'watched';
+  return (
+    <button type="button" onClick={() => watched.setMany(keys, !allDone)}
+      className="text-xs text-muted-foreground underline-offset-2 hover:text-foreground hover:underline">
+      {allDone ? <>All {verb}, undo<span className="sr-only"> for {what}</span></> : <>Mark all {verb} ({left})<span className="sr-only"> in {what}</span></>}
+    </button>
+  );
+}
+
 export function Empty() {
   return <p className="py-12 text-center text-muted-foreground">Nothing matches the current filters.</p>;
 }
 
 /** Watch-order chooser: story order, release order and any official orders the continuity defines (with sources). */
-function WatchOrderCard() {
+function WatchOrderCard({ rows }: { rows?: Row[] }) {
   const { state, update, ds } = useApp();
   const cont = ds.continuities.find((c) => c.id === state.c);
   const alts = cont?.alt_orders ?? [];
@@ -237,6 +258,7 @@ function WatchOrderCard() {
           <ToggleGroupItem value="release">Release</ToggleGroupItem>
           {alts.map((a) => <ToggleGroupItem key={a.id} value={`alt:${a.id}`}>{a.label}</ToggleGroupItem>)}
         </ToggleGroup>
+        {cont && rows && rows.length > 1 && <div className="mt-3"><CompareOrders rows={rows} cont={cont} /></div>}
         {current && current.optional_unit_ids.length > 0 && (
           <div className="mt-3 flex items-center gap-2">
             <Switch id="essentials-only" checked={state.ess} onCheckedChange={(v) => update({ ess: v })} />

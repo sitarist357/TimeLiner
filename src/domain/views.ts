@@ -482,6 +482,53 @@ export function progress(rows: Row[], watched: Set<string>): { done: number; tot
   const done = rows.filter((r) => watched.has(r.key)).length;
   return { done, total, pct: total ? Math.round((done / total) * 100) : 0 };
 }
+/** What is left to watch or read among released entries. Runtime and pages are summed only where the data has them
+ *  (D-117): `timed` / `paged` say how many entries that covers, so the UI never presents a partial sum as a total. */
+export interface Remaining { entries: number; minutes: number; timed: number; episodes: number; pages: number; paged: number }
+export function remaining(rows: Row[], watched: Set<string>): Remaining {
+  const out: Remaining = { entries: 0, minutes: 0, timed: 0, episodes: 0, pages: 0, paged: 0 };
+  for (const r of rows) {
+    if (watched.has(r.key) || r.unit.status !== 'released') continue;
+    out.entries++;
+    if (r.unit.runtime_min) { out.minutes += r.unit.runtime_min; out.timed++; }
+    if (r.unit.episode_count) out.episodes += r.unit.episode_count;
+    if (r.unit.pages) { out.pages += r.unit.pages; out.paged++; }
+  }
+  return out;
+}
+/** Finish date at `perWeek` entries a week, from `today` (ISO date). Null when nothing is left or the pace is not positive. */
+export function finishDate(entries: number, perWeek: number, today: string): string | null {
+  if (entries <= 0 || !(perWeek > 0)) return null;
+  const d = new Date(`${today}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + Math.ceil((entries / perWeek) * 7));
+  return d.toISOString().slice(0, 10);
+}
+
+/** "More like this": other titles sharing characters or franchises (3 points each), directors, creators or authors
+ *  (2 each) and cast (1 each). One entry per title (its first released unit), best first, with the shared names. */
+export interface Similar { row: Row; score: number; shared: { tags: string[]; people: string[] } }
+export function similarTitles(row: Row, rows: Row[], limit = 6): Similar[] {
+  const tags = new Set([...row.title.characters, ...row.title.franchises]);
+  const makers = new Map<string, string>(), cast = new Map<string, string>();
+  for (const c of row.title.credits) if (c.qid) (c.role === 'cast' ? cast : ['director', 'creator', 'author'].includes(c.role) ? makers : null)?.set(c.qid, c.name);
+  const byTitle = new Map<string, Similar>();
+  for (const r of rows) {
+    if (r.title.id === row.title.id || byTitle.has(r.title.id)) continue;
+    const sharedTags = [...r.title.characters, ...r.title.franchises].filter((t, i, a) => tags.has(t) && a.indexOf(t) === i);
+    const people = new Map<string, { name: string; pts: number }>();
+    for (const c of r.title.credits) {
+      if (!c.qid) continue;
+      const pts = makers.has(c.qid) && ['director', 'creator', 'author'].includes(c.role) ? 2 : cast.has(c.qid) && c.role === 'cast' ? 1 : 0;
+      if (pts > (people.get(c.qid)?.pts ?? 0)) people.set(c.qid, { name: c.name, pts });
+    }
+    const score = sharedTags.length * 3 + [...people.values()].reduce((n, p) => n + p.pts, 0);
+    if (!score) continue;
+    const first = rows.find((x) => x.title.id === r.title.id && x.unit.status === 'released') ?? r;
+    byTitle.set(r.title.id, { row: first, score, shared: { tags: sharedTags, people: [...people.values()].sort((a, b) => b.pts - a.pts).map((p) => p.name) } });
+  }
+  return [...byTitle.values()].sort((a, b) => b.score - a.score || (a.row.unit.release.date ?? '').localeCompare(b.row.unit.release.date ?? '')).slice(0, limit);
+}
+
 export function nextUp(ordered: Row[], watched: Set<string>): Row | null {
   return ordered.find((r) => !watched.has(r.key) && r.unit.status === 'released') ?? null;
 }
@@ -493,6 +540,17 @@ export function orderedForView(rows: Row[], s: FilterState, altOrder?: string[],
     return sortRows(rows, sort, { altOrder, watched });
   }
   return sortRows(rows, s.sort === 'in-universe' ? 'release' : s.sort, { altOrder, watched });
+}
+
+/** Two orders of the same entries side by side: each entry's position in A and B (null when B leaves it out) and
+ *  how far it moves (positive = later in B). Listed in A's order, then B-only entries. */
+export interface OrderDiff { row: Row; a: number | null; b: number | null; moved: number }
+export function compareOrders(a: Row[], b: Row[]): OrderDiff[] {
+  const posB = new Map(b.map((r, i) => [r.key, i + 1]));
+  const inA = new Set(a.map((r) => r.key));
+  const out: OrderDiff[] = a.map((r, i) => { const pb = posB.get(r.key) ?? null; return { row: r, a: i + 1, b: pb, moved: pb === null ? 0 : pb - (i + 1) }; });
+  for (const r of b) if (!inA.has(r.key)) out.push({ row: r, a: null, b: posB.get(r.key)!, moved: 0 });
+  return out;
 }
 
 // ---------------------------------------------------------------- per-title connections (both directions)

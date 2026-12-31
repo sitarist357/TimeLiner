@@ -18,6 +18,7 @@ import { creditSceneSources, SCENE_KIND_LABEL } from '@/domain/creditScenes';
 import { setUpBy } from '@/domain/storyTimeline';
 import { SpoilerText } from './SpoilerText';
 import { Credits } from './Credits';
+import { MoreLikeThis, MyNote, useSimilar, WhereToWatch } from './Personal';
 import { PlatformReleases } from './PlatformReleases';
 import { FilmStats, filmStatSources, formatRuntime } from './FilmStats';
 import { Viewership } from './Viewership';
@@ -101,6 +102,12 @@ function Section({ title, children }: { title: string; children: React.ReactNode
       {children}
     </section>
   );
+}
+
+function MoreLikeThisSection({ row, go }: { row: Row; go: (key: string) => void }) {
+  const list = useSimilar(row);
+  if (!list.length) return null;
+  return <Section title="More like this"><MoreLikeThis row={row} list={list} go={go} /></Section>;
 }
 
 export function DetailDrawer() {
@@ -210,6 +217,7 @@ export function DetailDrawer() {
                     <SkipForward className="size-4" aria-hidden />{Verb}, go to next
                   </Button>
                 )}
+                <span className="self-center"><WhereToWatch row={row} /></span>
               </div>
               </div>
             </SheetHeader>
@@ -311,6 +319,10 @@ export function DetailDrawer() {
                 </Section>
               )}
 
+              <Section title="My rating & notes">
+                <MyNote row={row} />
+              </Section>
+
               </div>
               <div className={cn('min-w-0', full && 'lg:[&>section:first-child>[data-slot=separator]]:hidden')}>
               <Segments row={row} cite={cite} />
@@ -350,6 +362,8 @@ export function DetailDrawer() {
                   </ul>
                 </Section>
               )}
+
+              <MoreLikeThisSection row={row} go={go} />
 
               {(row.title.notes || row.unit.notes) && (
                 <Section title="Notes">

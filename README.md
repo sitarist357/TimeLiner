@@ -28,6 +28,13 @@ On every view:
 - search (⌘K / Ctrl+K);
 - a detail drawer for each title (in-universe date with a confidence badge and note, release, platform, runtime, continuity, sources);
 - **watched tracking** stored in your browser (localStorage), with JSON export/import, a progress bar, and "What's next".
+- one-click presets (live action, screen only, reading only, released only, main line only, not done yet) and your own **saved filter sets**;
+- a planner: what is left (known hours, episodes, pages) and a finish date at your pace; **Mark all done** per timeline section;
+- your own star rating and notes per title (kept in the browser, included in export), **More like this**, and an outside *Find where to watch* (JustWatch) or *Find in a library* (WorldCat) search;
+- **Compare orders** side by side (story, release and any official or recommended order);
+- **Add to calendar**: an .ics file of upcoming releases that have an exact day;
+- **Share progress** as a picture made in your browser, and **Copy link** for the current view;
+- keyboard shortcuts for the type buttons (M, V, A, B, G; Shift to hide).
 
 Markers are shape-coded, never colour alone:
 

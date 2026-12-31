@@ -5,6 +5,7 @@ import { formatYear } from '@/domain/dates';
 import { SortSelect } from '@/app/Toolbar';
 import { TagPicker } from './TagPicker';
 import { PeoplePicker } from './PeoplePicker';
+import { QuickSets } from './QuickSets';
 import type { Row } from '@/domain/model';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Label } from '@/components/ui/label';
@@ -162,6 +163,7 @@ export function FilterPanel({ scoped, sortOptions }: { scoped: Row[]; sortOption
         <legend className="mb-1 text-sm font-semibold">Sort</legend>
         <SortSelect sortOptions={sortOptions} className="w-full" />
       </fieldset>
+      <QuickSets scoped={scoped} />
       <TagPicker scoped={scoped} />
       <PeoplePicker scoped={scoped} />
       <Separator />

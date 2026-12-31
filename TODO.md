@@ -233,3 +233,8 @@
 - [x] Full filmographies, major directors at $50M / ₹50 crore in 2025 money or record breakers, box office with inflation-adjusted amounts and records, Actors view (main cast: top 10 billed plus Wikipedia "Starring") (R-115–R-119) (2026-12-15)
 - [x] Re-fetch the 2025 US price index from BLS (replaced the hand-entered 321.943; same value, no rebuild needed) (2026-12-17)
 - [ ] Refresh `inflation.json` each January (BLS annual averages) and re-run major-films, creator-extra and both creator-works builds
+
+## Viewer features (2026-12-31)
+- [x] Include / exclude filters everywhere; multi-select type buttons
+- [x] Presets, saved filter sets, type shortcuts, planner, mark section done, notes & ratings, more like this, where to watch (D-114), compare orders, upcoming .ics, share progress picture, copy link
+- [ ] Short links (D-115) and accounts / sync (D-116): waiting on decisions

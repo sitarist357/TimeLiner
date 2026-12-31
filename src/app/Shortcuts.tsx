@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { Keyboard } from 'lucide-react';
 import { useApp } from './context';
-import type { ViewId } from '@/domain/filters';
+import { continuityForQuick, optionState, setOption, type Quick, type ViewId } from '@/domain/filters';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
@@ -40,6 +40,12 @@ const PANEL: Item[] = [
   { keys: [['D']], text: 'Mark as done, or not done' },
   { keys: [['Shift', 'D']], text: 'Mark as done and go to the next entry' },
   { keys: [['Esc']], text: 'Close the details' },
+];
+/** Type buttons: the letter includes or un-includes that kind, Shift + letter excludes it. */
+const TYPE_KEYS: Record<string, { q: Quick; label: string }> = { m: { q: 'movies', label: 'Movies' }, v: { q: 'series', label: 'Series (TV)' }, a: { q: 'animated', label: 'Animated' }, b: { q: 'books', label: 'Books' }, g: { q: 'games', label: 'Games' } };
+const TYPES: Item[] = [
+  ...Object.entries(TYPE_KEYS).map(([k, t]) => ({ keys: [[k.toUpperCase()]], text: `${t.label}: show (press again to stop)` })),
+  { keys: [['Shift', 'M'], ['Shift', 'V'], ['Shift', 'A'], ['Shift', 'B'], ['Shift', 'G']], text: 'Hide that type instead (press again to stop)' },
 ];
 /** Number keys 1–9, then 0, pick views in tab order. */
 const viewKey = (i: number) => (i < 9 ? String(i + 1) : i === 9 ? '0' : null);
@@ -79,7 +85,7 @@ function Group({ title, items }: { title: string; items: Item[] }) {
 
 /** Global key handler plus the shortcuts dialog (10% margin on every side of the window). */
 export function Shortcuts({ views, labels, changeView }: { views: ViewId[]; labels: Record<ViewId, string>; changeView: (v: string) => void }) {
-  const { state, update, next, spoilerSafe, setSpoilerSafe } = useApp();
+  const { state, update, next, spoilerSafe, setSpoilerSafe, rows } = useApp();
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -106,6 +112,13 @@ export function Shortcuts({ views, labels, changeView }: { views: ViewId[]; labe
       } else if (k === 'u' || k === 'c') {
         const picker = document.querySelector<HTMLButtonElement>(`button[role="combobox"][aria-label="${k === 'u' ? 'Universe' : 'Continuity'}"]`);
         if (picker && !picker.disabled) { e.preventDefault(); picker.click(); }
+      } else if (TYPE_KEYS[k.toLowerCase()] && (e.shiftKey ? k !== k.toLowerCase() : k === k.toLowerCase())) {
+        e.preventDefault();
+        const q = TYPE_KEYS[k.toLowerCase()]!.q;
+        const want = e.shiftKey ? 'out' : 'in';
+        const quick = setOption(state.quick, q, optionState(state.quick, q) === want ? 'off' : want);
+        const c = continuityForQuick(rows, state.u, state.c, quick);
+        update(c ? { quick, c, unit: null } : { quick });
       } else if (/^[0-9]$/.test(k)) {
         const i = k === '0' ? 9 : Number(k) - 1;
         const v = views[i];
@@ -114,7 +127,7 @@ export function Shortcuts({ views, labels, changeView }: { views: ViewId[]; labe
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [state.unit, next, spoilerSafe, setSpoilerSafe, update, views, changeView]);
+  }, [state.unit, state.quick, state.u, state.c, rows, next, spoilerSafe, setSpoilerSafe, update, views, changeView]);
 
   const viewItems: Item[] = views.flatMap((v, i) => { const key = viewKey(i); return key ? [{ keys: [[key]], text: labels[v] }] : []; });
   return (
@@ -128,6 +141,7 @@ export function Shortcuts({ views, labels, changeView }: { views: ViewId[]; labe
           <Group title="Anywhere" items={GENERAL} />
           <Group title="Details panel" items={PANEL} />
           <Group title="Switch view" items={viewItems} />
+          <Group title="Type buttons" items={TYPES} />
         </div>
       </DialogContent>
     </Dialog>

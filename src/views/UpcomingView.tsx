@@ -6,7 +6,9 @@ import type { Status } from '@/domain/schema';
 import { typeText } from '@/domain/labels';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Archive, CalendarClock } from 'lucide-react';
+import { Archive, CalendarClock, CalendarPlus } from 'lucide-react';
+import { hasExactDay, upcomingIcs } from '@/domain/ics';
+import { Tip } from '@/components/Tip';
 
 /** Announced and in-production entries: separate cards, never on a timeline (they have no settled place until they
  *  are released). Each card says what is known and what is not known yet. */
@@ -15,15 +17,33 @@ export function UpcomingSection({ rows }: { rows: Row[] }) {
   if (!rows.length) return null;
   const onlyUpcoming = included(state.status).length > 0 && included(state.status).every((s) => s === 'upcoming' || s === 'in-production');
   const sorted = sortRows(rows, 'release');
+  const dated = sorted.filter(hasExactDay).length;
+  const downloadIcs = () => {
+    const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    const site = `${location.origin}${location.pathname}`;
+    const blob = new Blob([upcomingIcs(sorted, stamp, site)], { type: 'text/calendar' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'timeliner-upcoming.ics';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
   return (
     <section aria-labelledby="upcoming-heading" className="mt-8 border-t border-border pt-6" data-testid="upcoming-section">
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <h2 id="upcoming-heading" className="font-heading flex items-center gap-2 text-lg font-bold" style={{ color: 'var(--u-primary)' }}>
           <CalendarClock className="size-5" aria-hidden />Upcoming ({rows.length})
         </h2>
-        <Button size="sm" variant="outline" onClick={() => update({ status: onlyUpcoming ? [] : ['upcoming', 'in-production'] as Status[] })}>
-          {onlyUpcoming ? 'Show everything' : 'Show only upcoming'}
-        </Button>
+        <div className="flex flex-wrap gap-2">
+          {dated > 0 && (
+            <Tip content={`Downloads a calendar file with the ${dated} upcoming ${dated === 1 ? 'entry that has' : 'entries that have'} an exact release day. Entries with only a month or year are left out.`}>
+              <Button size="sm" variant="outline" onClick={downloadIcs}><CalendarPlus className="size-4" aria-hidden />Add to calendar ({dated})</Button>
+            </Tip>
+          )}
+          <Button size="sm" variant="outline" onClick={() => update({ status: onlyUpcoming ? [] : ['upcoming', 'in-production'] as Status[] })}>
+            {onlyUpcoming ? 'Show everything' : 'Show only upcoming'}
+          </Button>
+        </div>
         <p className="basis-full text-sm text-muted-foreground">Announced but not released yet, so not placed on the timeline. Each one takes its place once it is out.</p>
       </div>
       <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
@@ -64,6 +84,17 @@ export function UnairedSection({ rows }: { rows: Row[] }) {
   const { update, multiUniverse } = useApp();
   if (!rows.length) return null;
   const sorted = sortRows(rows, 'release');
+  const dated = sorted.filter(hasExactDay).length;
+  const downloadIcs = () => {
+    const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    const site = `${location.origin}${location.pathname}`;
+    const blob = new Blob([upcomingIcs(sorted, stamp, site)], { type: 'text/calendar' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'timeliner-upcoming.ics';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  };
   return (
     <section aria-labelledby="unaired-heading" className="mt-8 border-t border-border pt-6" data-testid="unaired-section">
       <div className="mb-3">

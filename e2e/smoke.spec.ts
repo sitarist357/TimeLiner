@@ -844,3 +844,44 @@ test('actors: pick an actor; their films show box office and records', async ({ 
   await expect(gwtw.getByTestId('box-office')).toContainText(/billion in \d{4} money/);
   await expect(gwtw.getByTestId('record').first()).toBeVisible();
 });
+
+test('presets, saved filters and copy link', async ({ page, isMobile }) => {
+  await page.goto('/?u=marvel&c=mcu&view=release');
+  await page.getByTestId('result-count').waitFor({ state: 'attached' });
+  if (isMobile) await page.getByRole('button', { name: 'Filters' }).click();
+  const scope = isMobile ? page.getByRole('dialog') : page.getByRole('complementary', { name: 'Filters sidebar' });
+  await scope.getByRole('button', { name: 'Live action' }).click();
+  await expect(page).toHaveURL(/quick=(%21|!)animated/);
+  await expect(scope.getByRole('button', { name: 'Live action' })).toHaveAttribute('aria-pressed', 'true');
+  await scope.getByRole('button', { name: 'Save current…' }).click();
+  await scope.getByRole('textbox', { name: 'Name for these filters' }).fill('No cartoons');
+  await scope.getByRole('button', { name: 'Save', exact: true }).click();
+  await expect(scope.getByRole('button', { name: 'No cartoons', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await scope.getByRole('button', { name: 'Live action' }).click();
+  await expect(page).not.toHaveURL(/quick=/);
+  await scope.getByRole('button', { name: 'No cartoons', exact: true }).click();
+  await expect(page).toHaveURL(/quick=(%21|!)animated/);
+});
+
+test('planner, compare orders, mark a section done, notes and more like this', async ({ page }) => {
+  await page.goto('/?u=marvel&c=mcu');
+  await page.getByTestId('result-count').waitFor({ state: 'attached' });
+  await expect(page.getByTestId('planner')).toContainText('left');
+  await page.getByRole('button', { name: 'Compare orders' }).click();
+  const dlg = page.getByRole('dialog', { name: 'Compare watch orders' });
+  await expect(dlg.getByRole('table')).toBeVisible();
+  await dlg.getByRole('button', { name: 'Iron Man', exact: true }).click();
+  const drawer = page.getByRole('dialog');
+  await expect(drawer.getByRole('heading', { name: 'Iron Man', exact: true })).toBeVisible();
+  await drawer.getByRole('radio', { name: '4 stars' }).click();
+  await expect(drawer.getByRole('radio', { name: '4 stars' })).toHaveAttribute('aria-checked', 'true');
+  await drawer.getByRole('textbox', { name: 'My notes' }).fill('Rewatch the cave scene');
+  await expect(drawer.getByRole('heading', { name: 'More like this' })).toBeVisible();
+  await expect(drawer.getByRole('link', { name: /Find where to watch/ })).toHaveAttribute('href', /justwatch\.com\/[a-z]{2}\/search\?q=Iron%20Man/);
+  await page.reload();
+  await expect(page.getByRole('dialog').getByRole('textbox', { name: 'My notes' })).toHaveValue('Rewatch the cave scene');
+  await page.keyboard.press('Escape');
+  const mark = page.getByRole('button', { name: /^Mark all watched \(\d+\) in / }).first();
+  await mark.click();
+  await expect(page.getByRole('button', { name: /^All watched, undo for / }).first()).toBeVisible();
+});

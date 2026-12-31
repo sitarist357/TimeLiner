@@ -10,6 +10,12 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { SlidersHorizontal, Film, Tv, Sparkles, LayoutList, ArrowRight, BookOpen, BookImage, Radio, Theater, Gamepad2 } from 'lucide-react';
 import { formatRelease } from '@/domain/dates';
+import { finishDate, type Remaining } from '@/domain/views';
+import { CopyLink, ShareProgress } from '@/components/ShareProgress';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
+import { Input } from '@/components/ui/input';
+import { Label } from '@/components/ui/label';
+import { useState } from 'react';
 
 const QUICK: { v: Quick; label: string; icon: React.ComponentType<{ className?: string }>; tip: string }[] = [
   { v: 'all', label: 'All', icon: LayoutList, tip: 'Show every type (clears the type buttons)' },
@@ -23,9 +29,10 @@ const QUICK: { v: Quick; label: string; icon: React.ComponentType<{ className?: 
   { v: 'games', label: 'Games', icon: Gamepad2, tip: 'Video games and expansions' },
 ];
 
-export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
+export function Toolbar({ sortOptions, prog, left, next, counts, filterPanel }: {
   sortOptions: { id: SortId; label: string; alt?: string }[];
   prog: { done: number; total: number; pct: number };
+  left: Remaining;
   next: Row | null;
   counts: { shown: number; total: number; released: number };
   filterPanel: React.ReactNode;
@@ -56,7 +63,10 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
             <CardDescription id="progress-label">Done in this view (watched or read)</CardDescription>
             <CardTitle className="text-2xl tabular-nums">{prog.pct}%<span className="text-base font-normal text-muted-foreground"> · {prog.done} / {prog.total}</span></CardTitle>
           </CardHeader>
-          <CardContent><Progress value={prog.pct} aria-labelledby="progress-label" /></CardContent>
+          <CardContent className="space-y-2">
+            <Progress value={prog.pct} aria-labelledby="progress-label" />
+            <div className="flex flex-wrap items-baseline justify-between gap-2"><Planner left={left} /><ShareProgress prog={prog} /></div>
+          </CardContent>
         </Card>
         <Card size="sm" className="sm:col-span-2">
           <CardHeader>
@@ -96,6 +106,7 @@ export function Toolbar({ sortOptions, prog, next, counts, filterPanel }: {
           })}
         </div>}
         <SortSelect sortOptions={sortOptions} />
+        <CopyLink />
         <Sheet>
           <SheetTrigger asChild>
             <Button variant="outline" className="lg:hidden"><SlidersHorizontal aria-hidden className="size-4" /> Filters</Button>
@@ -124,5 +135,37 @@ export function SortSelect({ sortOptions, className = 'w-64' }: { sortOptions: {
         {sortOptions.map((o) => <SelectItem key={o.alt ? `alt:${o.alt}` : o.id} value={o.alt ? `alt:${o.alt}` : o.id}>{o.label}</SelectItem>)}
       </SelectContent>
     </Select>
+  );
+}
+
+const PACE_KEY = 'timeliner.pace.v1';
+const nf = new Intl.NumberFormat('en');
+
+/** What is left among released entries, and when you'd finish at your own pace (entries a week, saved in this browser). */
+function Planner({ left }: { left: Remaining }) {
+  const [pace, setPace] = useState<number>(() => { try { return Number(localStorage.getItem(PACE_KEY)) || 3; } catch { return 3; } });
+  const changePace = (n: number) => { setPace(n); try { localStorage.setItem(PACE_KEY, String(n)); } catch { /* storage unavailable */ } };
+  if (!left.entries) return null;
+  const parts = [
+    `${nf.format(left.entries)} left`,
+    left.timed ? `${nf.format(Math.round(left.minutes / 60))} h${left.timed < left.entries ? ` known for ${nf.format(left.timed)}` : ''}` : '',
+    left.episodes ? `${nf.format(left.episodes)} episodes` : '',
+    left.paged ? `${nf.format(left.pages)} pages${left.paged < left.entries ? ` (${nf.format(left.paged)} books)` : ''}` : '',
+  ].filter(Boolean);
+  const today = new Date().toISOString().slice(0, 10);
+  const end = finishDate(left.entries, pace, today);
+  return (
+    <div className="flex flex-wrap items-baseline gap-x-2 text-xs text-muted-foreground" data-testid="planner">
+      <span>{parts.join(' · ')}</span>
+      <Popover>
+        <PopoverTrigger className="underline underline-offset-2 hover:text-foreground">Plan</PopoverTrigger>
+        <PopoverContent className="w-64 space-y-2 text-sm" align="start">
+          <Label htmlFor="pace" className="font-normal">Entries a week</Label>
+          <Input id="pace" type="number" min={0.25} max={100} step={0.25} value={pace} onChange={(e) => changePace(Math.max(0, Number(e.target.value)))} className="h-8" />
+          <p className="text-muted-foreground">{end ? <>At {nf.format(pace)} a week you would finish the {nf.format(left.entries)} released entries left around <strong className="text-foreground">{formatRelease(end)}</strong>.</> : 'Choose how many entries a week.'}</p>
+          {left.timed < left.entries && <p className="text-xs text-muted-foreground">Running time is only known for some entries, so the plan counts entries, not hours.</p>}
+        </PopoverContent>
+      </Popover>
+    </div>
   );
 }

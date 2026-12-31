@@ -8,6 +8,10 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | ID | Area | Question | Default in use |
 |---|---|---|---|
+| D-114 | app | Where to watch: no free, open per-country streaming data exists (JustWatch and TMDB need keys or forbid client use). | A "Find where to watch" link per screen title that opens a JustWatch search for the title in your country (from the browser language), no data stored. |
+| D-115 | app | Short links: a static site can't create them without an outside link-shortener, which would receive every shared link. | Not added. Links already omit defaults; a "Copy link" button copies the current one. |
+| D-116 | app | Accounts / sign-in to sync progress across devices: needs an outside service (e.g. Supabase or Firebase) holding personal data, with a privacy policy and deletion. | Not added. Progress, notes and saved filters stay in the browser; export/import (now including notes and ratings) moves them between devices. |
+| D-117 | app | Planner: runtime is known for only ~14% of entries (seasons mostly have episode counts). | Shows known hours, episodes and pages left separately, and a finish date from entries per week, never an invented total. |
 
 ## Resolved
 
