@@ -12,6 +12,8 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | D-115 | app | Short links: a static site can't create them without an outside link-shortener, which would receive every shared link. | Not added. Links already omit defaults; a "Copy link" button copies the current one. |
 | D-116 | app | Accounts / sign-in to sync progress across devices: needs an outside service (e.g. Supabase or Firebase) holding personal data, with a privacy policy and deletion. | Not added. Progress, notes and saved filters stay in the browser; export/import (now including notes and ratings) moves them between devices. |
 | D-117 | app | Planner: runtime is known for only ~14% of entries (seasons mostly have episode counts). | Shows known hours, episodes and pages left separately, and a finish date from entries per week, never an invented total. |
+| D-118 | app | Offline: cache every universe up front (tens of MB) or only what you open? | Only what you open (plus the app itself). Pages always try the network first, so a new deploy shows at once. |
+| D-119 | app | "Continue watching": next after the furthest entry you've done, or the first gap? | After the furthest done entry in the universe's default continuity (story order); the first gap only if nothing comes after. |
 
 ## Resolved
 

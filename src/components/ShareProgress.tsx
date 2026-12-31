@@ -3,7 +3,8 @@ import { toast } from 'sonner';
 import { useApp } from '@/app/context';
 import { Button } from '@/components/ui/button';
 import { Tip } from './Tip';
-import { ImageDown, Link2 } from 'lucide-react';
+import { ImageDown, Link2, Printer } from 'lucide-react';
+import { checklistHtml } from '@/domain/checklist';
 
 export interface CardText { heading: string; sub: string; pct: number; line: string; accent: string; site: string }
 
@@ -63,6 +64,25 @@ export function CopyLink() {
   return (
     <Tip content="Copy a link to this view, filters included">
       <Button variant="outline" size="sm" onClick={copy}><Link2 className="size-4" aria-hidden />Copy link</Button>
+    </Tip>
+  );
+}
+
+/** Opens the current order as a two-column checklist in a new tab and starts printing. */
+export function PrintChecklist() {
+  const { ordered, ds, state, watched } = useApp();
+  if (!ordered.length) return null;
+  const print = () => {
+    const u = ds.universes.find((x) => x.id === state.u);
+    const c = ds.continuities.find((x) => x.id === state.c);
+    const html = checklistHtml(ordered, u ? `${u.name}${c ? `: ${c.name}` : ''}` : 'TimeLiner', state.sort === 'release' ? 'Release order' : state.sort === 'alt' ? 'Alternate order' : 'Story order', watched.set);
+    const w = window.open('', '_blank');
+    if (!w) { toast.error('Allow pop-ups for this site to print the checklist.'); return; }
+    w.document.write(html); w.document.close();
+  };
+  return (
+    <Tip content="Print the current list as a checklist (or save it as PDF)">
+      <Button variant="outline" size="sm" onClick={print}><Printer className="size-4" aria-hidden />Print checklist</Button>
     </Tip>
   );
 }

@@ -1,4 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { WatchListBanner } from '@/components/WatchList';
+import { ContinueStrip } from '@/components/ContinueStrip';
 import { Ctx, type AppCtx } from './context';
 import { useUrlState } from '@/state/url';
 import { useWatched } from '@/state/watched';
@@ -136,7 +138,7 @@ export function App() {
   const tagScoped = useMemo(() => applyFilters(scoped, { ...state, tags: [] }, { scopeContinuity: false, scopeUniverse: false, watched: watched.set }), [scoped, state, watched.set]);
   const ordered = useMemo(() => orderedForView(filtered, state, altOrder, watched.set), [filtered, state, altOrder, watched.set]);
   const prog = progress(filtered, watched.set);
-  const left = remaining(filtered, watched.set);
+  const left = remaining(filtered, watched.set, watched.episodes);
   const next = nextUp(ordered, watched.set);
 
   if (error) return <main className="p-8 text-destructive">Failed to load data: {error}</main>;
@@ -189,6 +191,7 @@ export function App() {
           </header>
           <div className="mx-auto max-w-7xl px-4 2xl:max-w-[110rem]">
             {/* The Atlas shows maps, not the title list: no progress cards or filters, the map gets the full width. */}
+            {!atlas && <div className="mt-4"><ContinueStrip /></div>}
             {!atlas && <Toolbar sortOptions={sortOptions} prog={prog} left={left} next={next} counts={{ shown: allFiltered.length, total: scoped.length, released: allFiltered.filter((r) => r.unit.status === 'released').length }} filterPanel={<FilterPanel scoped={scoped} sortOptions={sortOptions} />} />}
             <div className={atlas ? 'grid gap-6 pt-4' : 'grid gap-6 lg:grid-cols-[19rem_1fr]'}>
               <aside className={atlas ? 'hidden' : 'hidden lg:block'} aria-label="Filters sidebar">
@@ -199,6 +202,7 @@ export function App() {
               <main id="main" tabIndex={-1} className="min-w-0 pb-16" aria-busy={false}>
                 <h1 className="sr-only">{VIEW_LABELS[state.view]}{!UNIVERSE_WIDE.includes(state.view) && (continuity || allConts) ? ` — ${continuity?.name ?? 'All continuities'}` : ''}</h1>
                 <UniverseChips />
+                {!atlas && <WatchListBanner />}
                 {!atlas && <ActiveFilters />}
                 <p className="sr-only" aria-live="polite" data-testid="result-count">{allFiltered.length} of {scoped.length} entries</p>
                 {VIEWS.map((v) => (

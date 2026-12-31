@@ -35,6 +35,8 @@ On every view:
 - **Add to calendar**: an .ics file of upcoming releases that have an exact day;
 - **Share progress** as a picture made in your browser, and **Copy link** for the current view;
 - keyboard shortcuts for the type buttons (M, V, A, B, G; Shift to hide).
+- **Continue** strip for your other started universes, **New since your last visit**, per-season **episode** ticking, a shareable **watch list** for watch parties, **Year in review**, a **printable checklist**, and timeline **zoom** (decades, centuries);
+- display settings (high contrast, larger text) and **install as an app**: universes you have opened keep working offline.
 
 Markers are shape-coded, never colour alone:
 

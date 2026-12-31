@@ -485,13 +485,13 @@ export function progress(rows: Row[], watched: Set<string>): { done: number; tot
 /** What is left to watch or read among released entries. Runtime and pages are summed only where the data has them
  *  (D-117): `timed` / `paged` say how many entries that covers, so the UI never presents a partial sum as a total. */
 export interface Remaining { entries: number; minutes: number; timed: number; episodes: number; pages: number; paged: number }
-export function remaining(rows: Row[], watched: Set<string>): Remaining {
+export function remaining(rows: Row[], watched: Set<string>, episodesDone: Record<string, number> = {}): Remaining {
   const out: Remaining = { entries: 0, minutes: 0, timed: 0, episodes: 0, pages: 0, paged: 0 };
   for (const r of rows) {
     if (watched.has(r.key) || r.unit.status !== 'released') continue;
     out.entries++;
     if (r.unit.runtime_min) { out.minutes += r.unit.runtime_min; out.timed++; }
-    if (r.unit.episode_count) out.episodes += r.unit.episode_count;
+    if (r.unit.episode_count) out.episodes += Math.max(0, r.unit.episode_count - (episodesDone[r.key] ?? 0));
     if (r.unit.pages) { out.pages += r.unit.pages; out.paged++; }
   }
   return out;
@@ -581,4 +581,31 @@ export function describeConnection(c: TitleConnection): string {
   const forward: Record<string, string> = { sequel: 'sequel to', continues: 'continues', spinoff: 'spin-off of', crossover: 'crosses over with', cameo: 'cameo from', 'feeds-into': 'follows on from', remake: 'remake of', 'shares-characters': 'shares characters with', adapts: 'adapts', 're-edit-of': 're-edit of', ignores: 'ignores (retcons)', 'reboot-of': 'reboot of', references: 'references' };
   if (c.direction === 'event') return c.kind;
   return (c.direction === 'from-this' ? forward : inverse)[c.kind] ?? c.kind;
+}
+
+/** Released after the previous visit, up to today (exact or partial release dates compare as text: "2026-12" > "2026-11-30"). */
+export function isNewSince(r: Row, previous: string | null, today: string): boolean {
+  const d = r.unit.release.date;
+  return Boolean(previous && d && r.unit.status === 'released' && d > previous && d <= today);
+}
+
+/** Timeline zoom: consecutive sections grouped into buckets of `size` years (10 = decades, 100 = centuries), labelled
+ *  by their first and last section, so it works for any calendar. Sections without a year join the bucket before. */
+export interface ZoomBucket { id: string; label: string; sections: SpineSection[]; count: number; events: number }
+export function zoomSections(sections: SpineSection[], size: number): ZoomBucket[] {
+  const out: ZoomBucket[] = [];
+  let key: number | null = null;
+  for (const s of sections) {
+    const k: number | null = s.startY === null ? key : Math.floor(s.startY / size);
+    const last = out.at(-1);
+    if (last && k === key) last.sections.push(s);
+    else { out.push({ id: `z-${s.id}`, label: '', sections: [s], count: 0, events: 0 }); key = k; }
+  }
+  for (const b of out) {
+    const labels = b.sections.map((s) => s.label).filter(Boolean);
+    b.label = labels.length > 1 ? `${labels[0]} – ${labels.at(-1)}` : labels[0] ?? '';
+    b.count = b.sections.reduce((n, s) => n + s.rows.length, 0);
+    b.events = b.sections.reduce((n, s) => n + (s.events?.length ?? 0), 0);
+  }
+  return out;
 }

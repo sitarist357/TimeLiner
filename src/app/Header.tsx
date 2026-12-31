@@ -15,6 +15,8 @@ import { Search, ListChecks, EyeOff, Eye, Map as MapIcon } from 'lucide-react';
 import { RowMarker } from '@/components/Marker';
 import { Tip } from '@/components/Tip';
 import { ShortcutsButton } from './Shortcuts';
+import { DisplayMenu } from './DisplayMenu';
+import { YearInReview } from '@/components/YearInReview';
 import { FeedbackButton } from '@/components/Feedback';
 import { CommunityButton } from '@/components/Community';
 import { ActorsButton, CreatorPickers, CreatorsButton } from './CreatorPickers';
@@ -51,6 +53,7 @@ export function HeaderBar() {
         <CommunityButton />
         <FeedbackButton />
         <ShortcutsButton />
+        <DisplayMenu />
       </div>
     </div>
   );
@@ -132,6 +135,7 @@ function SearchPalette() {
 function WatchedMenu() {
   const { watched } = useApp();
   const [importOpen, setImportOpen] = useState(false);
+  const [reviewOpen, setReviewOpen] = useState(false);
   const [text, setText] = useState('');
   const download = () => {
     const blob = new Blob([watched.exportJson()], { type: 'application/json' });
@@ -163,10 +167,12 @@ function WatchedMenu() {
           <DropdownMenuSeparator />
           <DropdownMenuItem onSelect={download}>Export JSON…</DropdownMenuItem>
           <DropdownMenuItem onSelect={() => setImportOpen(true)}>Import JSON…</DropdownMenuItem>
+          <DropdownMenuItem onSelect={() => setReviewOpen(true)}>Year in review…</DropdownMenuItem>
           <DropdownMenuSeparator />
           <DropdownMenuItem variant="destructive" onSelect={() => { if (window.confirm('Clear all watched marks in this browser?')) watched.clear(); }}>Clear all</DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
+      <YearInReview open={reviewOpen} onOpenChange={setReviewOpen} />
       <Dialog open={importOpen} onOpenChange={setImportOpen}>
         <DialogContent>
           <DialogHeader>

@@ -18,7 +18,8 @@ import { creditSceneSources, SCENE_KIND_LABEL } from '@/domain/creditScenes';
 import { setUpBy } from '@/domain/storyTimeline';
 import { SpoilerText } from './SpoilerText';
 import { Credits } from './Credits';
-import { MoreLikeThis, MyNote, useSimilar, WhereToWatch } from './Personal';
+import { WatchListButton } from './WatchList';
+import { EpisodeProgress, MoreLikeThis, MyNote, useSimilar, WhereToWatch } from './Personal';
 import { PlatformReleases } from './PlatformReleases';
 import { FilmStats, filmStatSources, formatRuntime } from './FilmStats';
 import { Viewership } from './Viewership';
@@ -217,8 +218,10 @@ export function DetailDrawer() {
                     <SkipForward className="size-4" aria-hidden />{Verb}, go to next
                   </Button>
                 )}
+                <WatchListButton row={row} />
                 <span className="self-center"><WhereToWatch row={row} /></span>
               </div>
+              <div className="pt-2"><EpisodeProgress row={row} /></div>
               </div>
             </SheetHeader>
             {/* Full window: two columns on wide screens (facts left, longer reading right), lines kept readable. */}

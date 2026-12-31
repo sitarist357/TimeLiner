@@ -885,3 +885,46 @@ test('planner, compare orders, mark a section done, notes and more like this', a
   await mark.click();
   await expect(page.getByRole('button', { name: /^All watched, undo for / }).first()).toBeVisible();
 });
+
+test('display settings, timeline zoom, episodes, watch list and year in review', async ({ page, isMobile }) => {
+  await page.goto('/?u=marvel&c=mcu');
+  await page.getByTestId('result-count').waitFor({ state: 'attached' });
+  // display settings persist across a reload
+  await page.getByRole('button', { name: 'Display and app settings' }).click();
+  await page.getByRole('switch', { name: 'High contrast' }).click();
+  await page.getByRole('radio', { name: 'Larger' }).click();
+  await expect(page.locator('html')).toHaveClass(/\bhc\b/);
+  await page.keyboard.press('Escape');
+  await page.reload();
+  await expect(page.locator('html')).toHaveClass(/\bhc\b/);
+  expect(await page.evaluate(() => document.documentElement.style.fontSize)).toBe('125%');
+  // zoom out to decades
+  await page.getByRole('radio', { name: 'Decades' }).click();
+  await expect(page.locator('details summary').first()).toBeVisible();
+  // episodes and watch list from the details panel
+  await page.goto('/?u=marvel&c=mcu&unit=loki-s1');
+  const drawer = page.getByRole('dialog');
+  await drawer.getByRole('button', { name: 'One more episode' }).click();
+  await expect(drawer.getByRole('group', { name: 'Episodes done' })).toContainText('1 of 6');
+  await drawer.getByRole('button', { name: 'Add to watch list' }).click();
+  await expect(drawer.getByRole('button', { name: 'In my watch list' })).toHaveAttribute('aria-pressed', 'true');
+  await page.keyboard.press('Escape');
+  await expect(page.locator('[data-unit="loki-s1"]').first()).toContainText('1 of 6 episodes');
+  await page.getByRole('button', { name: 'My watch list (1)' }).click();
+  await expect(page).toHaveURL(/list=loki-s1/);
+  await expect(page.getByRole('status').filter({ hasText: 'Watch list of 1 entry' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Print checklist' })).toBeVisible();
+  // year in review (nothing done yet)
+  if (!isMobile) {
+    await page.getByRole('button', { name: /Open done-list menu/ }).click();
+    await page.getByRole('menuitem', { name: 'Year in review…' }).click();
+    await expect(page.getByRole('dialog', { name: 'Year in review' })).toContainText('Nothing marked done yet', { timeout: 60_000 });
+  }
+});
+
+test('offline support: manifest and service worker are served', async ({ request }) => {
+  const m = await request.get('manifest.webmanifest');
+  expect(m.ok()).toBe(true);
+  expect((await m.json()).name).toBe('TimeLiner');
+  expect((await request.get('sw.js')).ok()).toBe(true);
+});

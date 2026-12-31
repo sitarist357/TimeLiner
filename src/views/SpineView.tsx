@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { included } from '@/domain/filters';
 import { useApp } from '@/app/context';
-import { altPosition, branchesConnect, branchLanes, eventBranchLabels, eventRevealUnit, spine, withEvents } from '@/domain/views';
+import { altPosition, branchesConnect, branchLanes, eventBranchLabels, eventRevealUnit, spine, withEvents, zoomSections } from '@/domain/views';
 import { BranchMap } from './LaneViews';
 import { ReadingMapCard } from './ReadingMap';
 import { Checkbox } from '@/components/ui/checkbox';
@@ -38,6 +38,7 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
   // Story events sit at their year on the in-universe timeline (never on release or alternate orders).
   const contEvents = cont ? (ds.events ?? []).filter((e) => e.continuities.includes(cont.id)) : [];
   const [showEvents, setShowEvents] = useState(true);
+  const [zoomLevel, setZoomLevel] = useState<1 | 10 | 100>(1);
   const res = cont && state.sort === 'in-universe' && showEvents && contEvents.length ? { ...res0, sections: withEvents(res0.sections, contEvents, cont, included(state.branches)) } : res0;
   const hasChapters = rows.some((r) => r.unit.chapters?.length);
   const calendarless = cont?.calendar.kind === 'ordered-only';
@@ -53,29 +54,9 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
   const connected = branchesConnect(lanes);
   const sectionOf = new Map<string, string>();
   if (calendarless) for (const s of res0.sections) for (const r of s.rows) if (s.label) sectionOf.set(r.key, s.label);
-  if (!rows.length) return <Empty />;
-  return (
-    <div className="space-y-8">
-      {!only && <WatchOrderCard rows={rows} />}
-      {cont && (connected || (calendarless && lanes.length > 0)) && (
-        <div data-testid="timeline-graphic">
-          <BranchMap branches={lanes} calendar={cont.calendar} always={calendarless} tickFor={calendarless ? (r) => sectionOf.get(r.key) : undefined} />
-        </div>
-      )}
-      {cont && hasChapters && <ReadingMapCard rows={rows} cont={cont} />}
-      {cont && state.sort === 'in-universe' && contEvents.length > 0 && (
-        <label className="flex w-fit items-center gap-2 text-sm">
-          <Checkbox checked={showEvents} onCheckedChange={(v) => setShowEvents(v === true)} />
-          Show story events ({contEvents.length}) at their in-universe year
-        </label>
-      )}
-      {calendarless && (
-        <p className="border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
-          {cont!.calendar.kind === 'ordered-only' && cont!.calendar.note ? cont!.calendar.note : `${cont!.name} has no in-universe calendar in the sources, so entries are shown in story order only.`}
-        </p>
-      )}
-      <ol className="relative ml-2 border-l-2 pl-6" style={{ borderColor: 'var(--u-secondary)' }} aria-label={`${cont?.name ?? 'Timeline'}: in-universe order`}>
-        {res.sections.map((s) => (
+  const canZoom = state.sort === 'in-universe' && !calendarless && res.sections.filter((x) => x.startY !== null).length > 8;
+  const zoom = canZoom ? zoomLevel : 1;
+  const renderSection = (s: (typeof res.sections)[number]) => (
           <li key={s.id} className="relative mb-4">
             <span aria-hidden className="absolute -left-[33px] top-1 size-4 rounded-full border-2 bg-background" style={{ borderColor: 'var(--u-secondary)' }} />
             <div className="flex flex-wrap items-baseline gap-x-3">
@@ -92,6 +73,46 @@ export function SpineView({ rows, cont: only }: { rows: Row[]; cont?: Continuity
             <ul className="mt-1 space-y-0.5">
               {s.rows.map((r) => <SpineEntry key={r.key} row={r} position={altPosition(state.sort === 'alt' ? altOrder : undefined, r.key)} optional={optional.has(r.key)} support={res.notInOrder?.has(r.key) ? undefined : support(r.key)} notInOrder={res.notInOrder?.has(r.key) ? (alt?.kind === 'recommended' ? 'release' : 'story') : null} />)}
             </ul>
+          </li>
+  );
+  if (!rows.length) return <Empty />;
+  return (
+    <div className="space-y-8">
+      {!only && <WatchOrderCard rows={rows} />}
+      {cont && (connected || (calendarless && lanes.length > 0)) && (
+        <div data-testid="timeline-graphic">
+          <BranchMap branches={lanes} calendar={cont.calendar} always={calendarless} tickFor={calendarless ? (r) => sectionOf.get(r.key) : undefined} />
+        </div>
+      )}
+      {cont && hasChapters && <ReadingMapCard rows={rows} cont={cont} />}
+      {cont && state.sort === 'in-universe' && contEvents.length > 0 && (
+        <label className="flex w-fit items-center gap-2 text-sm">
+          <Checkbox checked={showEvents} onCheckedChange={(v) => setShowEvents(v === true)} />
+          Show story events ({contEvents.length}) at their in-universe year
+        </label>
+      )}
+      {canZoom && (
+        <div role="radiogroup" aria-label="Timeline zoom" className="flex flex-wrap items-center gap-1 text-sm">
+          <span className="mr-1 text-muted-foreground">Zoom:</span>
+          {([[1, 'Every year'], [10, 'Decades'], [100, 'Centuries']] as const).map(([v, t]) => (
+            <button key={v} type="button" role="radio" aria-checked={zoomLevel === v} onClick={() => setZoomLevel(v)}
+              className={`border px-2 py-0.5 ${zoomLevel === v ? 'border-[var(--u-primary)] bg-accent font-medium' : 'border-border text-muted-foreground hover:text-foreground'}`}>{t}</button>
+          ))}
+        </div>
+      )}
+      {calendarless && (
+        <p className="border border-border bg-muted/40 p-3 text-sm text-muted-foreground">
+          {cont!.calendar.kind === 'ordered-only' && cont!.calendar.note ? cont!.calendar.note : `${cont!.name} has no in-universe calendar in the sources, so entries are shown in story order only.`}
+        </p>
+      )}
+      <ol className="relative ml-2 border-l-2 pl-6" style={{ borderColor: 'var(--u-secondary)' }} aria-label={`${cont?.name ?? 'Timeline'}: in-universe order`}>
+        {zoom === 1 ? res.sections.map(renderSection) : zoomSections(res.sections, zoom).map((b) => (
+          <li key={b.id} className="relative mb-2">
+            <span aria-hidden className="absolute -left-[33px] top-1 size-4 rounded-full border-2 bg-background" style={{ borderColor: 'var(--u-secondary)' }} />
+            <details>
+              <summary className="font-heading cursor-pointer text-lg font-bold" style={{ color: 'var(--u-primary)' }}>{b.label} <span className="text-sm font-normal text-muted-foreground">({[b.count ? `${b.count} ${b.count === 1 ? 'entry' : 'entries'}` : '', b.events ? `${b.events} story ${b.events === 1 ? 'event' : 'events'}` : ''].filter(Boolean).join(', ')})</span></summary>
+              <ol className="mt-2">{b.sections.map(renderSection)}</ol>
+            </details>
           </li>
         ))}
       </ol>

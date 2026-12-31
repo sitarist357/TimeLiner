@@ -55,6 +55,7 @@ export function ActiveFilters() {
   list('status', 'Status');
   list('conf', 'Confidence');
   list('branches', 'Branch', (b) => ds.continuities.flatMap((c) => c.branches).find((x) => x.id === b)?.label ?? b);
+  if (state.list.length) chips.push({ key: 'list', text: `Watch list (${state.list.length})`, clear: { list: [] } });
   if (state.watched !== 'all') chips.push({ key: 'w', text: state.watched === 'watched' ? 'Done only' : 'Not done yet', clear: { watched: 'all' } });
   if (state.iu) chips.push({ key: 'iu', text: `In-universe ${state.iu[0]}–${state.iu[1]}`, clear: { iu: null } });
   if (state.rel) chips.push({ key: 'rel', text: `Released ${state.rel[0]}–${state.rel[1]}`, clear: { rel: null } });

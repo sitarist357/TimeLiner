@@ -30,11 +30,20 @@ export function MyNote({ row }: { row: Row }) {
 
 export const useSimilar = (row: Row) => { const { rows } = useApp(); return useMemo(() => similarTitles(row, rows), [row, rows]); };
 
+/** Spoiler-safe mode: later entries of the same continuity you haven't done are not suggested (their names can spoil). */
+export function spoilerHidden(row: Row, r: Row, done: Set<string>): boolean {
+  return r.continuity.id === row.continuity.id && !done.has(r.key) && r.unit.in_universe.order_index > row.unit.in_universe.order_index;
+}
+
 export function MoreLikeThis({ row, list, go }: { row: Row; list: ReturnType<typeof similarTitles>; go: (key: string) => void }) {
-  const { label, watched } = useApp();
+  const { label, watched, spoilerSafe } = useApp();
+  const shown = spoilerSafe ? list.filter((s) => !spoilerHidden(row, s.row, watched.set)) : list;
+  const hidden = list.length - shown.length;
   return (
+    <>
+    {hidden > 0 && <p className="text-xs text-muted-foreground">{hidden} later {hidden === 1 ? 'entry is' : 'entries are'} hidden by spoiler-safe mode.</p>}
     <ul className="space-y-1.5 text-sm">
-      {list.map(({ row: r, shared }) => {
+      {shown.map(({ row: r, shared }) => {
         const why = [...shared.tags.slice(0, 3).map(label.tag), ...shared.people.slice(0, 3)].join(', ');
         return (
           <li key={r.title.id}>
@@ -46,6 +55,7 @@ export function MoreLikeThis({ row, list, go }: { row: Row; list: ReturnType<typ
         );
       })}
     </ul>
+    </>
   );
 }
 
@@ -60,5 +70,25 @@ export function WhereToWatch({ row }: { row: Row }) {
     <a href={link.href} target="_blank" rel="noreferrer noopener" className="inline-flex items-center gap-1 text-sm underline">
       {link.text}<ExternalLink aria-hidden className="size-3" /><span className="sr-only">(opens {link.via} in a new tab)</span>
     </a>
+  );
+}
+
+/** Partial progress through a season: episodes done, one click each way; the last one marks the season done. */
+export function EpisodeProgress({ row }: { row: Row }) {
+  const { watched } = useApp();
+  const total = row.unit.episode_count ?? 0;
+  if (total < 2 || row.unit.status !== 'released' || watched.set.has(row.key)) return null;
+  const n = watched.episodes[row.key] ?? 0;
+  const setN = (v: number) => {
+    if (v >= total) { watched.setEpisodes(row.key, 0); watched.toggle(row.key, true); return; }
+    watched.setEpisodes(row.key, Math.max(0, v));
+  };
+  return (
+    <div className="flex items-center gap-2 text-sm" role="group" aria-label="Episodes done">
+      <span className="text-muted-foreground">Episodes done</span>
+      <button type="button" onClick={() => setN(n - 1)} disabled={n === 0} aria-label="One episode fewer" className="size-7 border border-border disabled:opacity-40">−</button>
+      <span className="min-w-16 text-center tabular-nums" aria-live="polite">{n} of {total}</span>
+      <button type="button" onClick={() => setN(n + 1)} aria-label="One more episode" className="size-7 border border-border">+</button>
+    </div>
   );
 }

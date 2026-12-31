@@ -145,3 +145,23 @@
     --sidebar-border: oklch(1 0 0 / 10%);
     --sidebar-ring: oklch(0.542 0.034 322.5);
 }
+/* Display setting: high contrast (pure black, white text, solid borders). */
+.dark.hc {
+    --background: #000;
+    --foreground: #fff;
+    --card: #000;
+    --card-foreground: #fff;
+    --popover: #0a0a0a;
+    --popover-foreground: #fff;
+    --muted: #1a1a1a;
+    --muted-foreground: #e5e5e5;
+    --accent: #262626;
+    --accent-foreground: #fff;
+    --border: #a3a3a3;
+    --input: #d4d4d4;
+    --ring: #fff;
+    --sidebar: #000;
+    --sidebar-foreground: #fff;
+    --sidebar-border: #a3a3a3;
+}
+.hc a, .hc button.underline { text-decoration-thickness: 2px; }

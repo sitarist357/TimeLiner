@@ -1,4 +1,6 @@
 import { useApp } from '@/app/context';
+import { isNewSince } from '@/domain/views';
+import { PREVIOUS_VISIT, TODAY } from '@/state/visit';
 import { formatRelease } from '@/domain/dates';
 import { doneVerb, type Row } from '@/domain/model';
 import { Checkbox } from '@/components/ui/checkbox';
@@ -18,6 +20,7 @@ export function UnitItem({ row, meta = 'release', compact = false, part }: { row
   const { update, watched, label, ds, multiUniverse } = useApp();
   const conns = useMemo(() => (compact ? [] : connectionsFor(row.title.id, ds)), [row.title.id, ds, compact]);
   const isWatched = watched.set.has(row.key);
+  const epsDone = watched.episodes[row.key] ?? 0;
   const iu = row.unit.in_universe;
   const metaText = meta === 'none' ? null
     : meta === 'release' ? formatRelease(row.unit.release.date)
@@ -43,6 +46,8 @@ export function UnitItem({ row, meta = 'release', compact = false, part }: { row
       >
         <span className="text-foreground">{row.name}</span>
         {part && <span className="ml-1 text-sm text-muted-foreground">({part})</span>}
+        {!isWatched && epsDone > 0 && row.unit.episode_count && <span className="ml-1 text-xs text-muted-foreground">({epsDone} of {row.unit.episode_count} episodes)</span>}
+        {isNewSince(row, PREVIOUS_VISIT, TODAY) && <span className="ml-1.5 border border-[var(--u-primary)] px-1 align-middle text-[0.7rem]" style={{ color: 'var(--u-primary)' }}>New<span className="sr-only"> since your last visit</span></span>}
         {multiUniverse && (
           <span className="ml-2 inline-flex items-center gap-1 border border-border px-1 align-middle text-[0.7rem] text-muted-foreground" data-universe={row.universe.id}>
             <span aria-hidden className="size-2 ring-1 ring-foreground/60" style={{ background: row.universe.accent.primary }} />

@@ -11,7 +11,9 @@ import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip
 import { SlidersHorizontal, Film, Tv, Sparkles, LayoutList, ArrowRight, BookOpen, BookImage, Radio, Theater, Gamepad2 } from 'lucide-react';
 import { formatRelease } from '@/domain/dates';
 import { finishDate, type Remaining } from '@/domain/views';
-import { CopyLink, ShareProgress } from '@/components/ShareProgress';
+import { CopyLink, PrintChecklist, ShareProgress } from '@/components/ShareProgress';
+import { NewSinceVisit } from '@/components/NewSinceVisit';
+import { WatchListToggle } from '@/components/WatchList';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -107,6 +109,9 @@ export function Toolbar({ sortOptions, prog, left, next, counts, filterPanel }: 
         </div>}
         <SortSelect sortOptions={sortOptions} />
         <CopyLink />
+        <PrintChecklist />
+        <WatchListToggle />
+        <NewSinceVisit />
         <Sheet>
           <SheetTrigger asChild>
             <Button variant="outline" className="lg:hidden"><SlidersHorizontal aria-hidden className="size-4" /> Filters</Button>

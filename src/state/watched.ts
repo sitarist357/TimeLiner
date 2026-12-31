@@ -3,9 +3,18 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 
 export const STORAGE_KEY = 'timeliner.watched.v1';
 export const NOTES_KEY = 'timeliner.notes.v1';
+export const EPISODES_KEY = 'timeliner.episodes.v1';
 /** A personal rating (1–5) and/or note for one entry, kept in this browser and included in export. */
 export interface UnitNote { rating?: number; note?: string }
-export interface WatchedFile { app: 'timeliner'; version: 1; exported_at?: string; watched: Record<string, string>; notes?: Record<string, UnitNote> }
+export interface WatchedFile { app: 'timeliner'; version: 1; exported_at?: string; watched: Record<string, string>; notes?: Record<string, UnitNote>; episodes?: Record<string, number> }
+
+/** Episodes done per season (partial progress): positive whole numbers only. */
+export function parseEpisodes(raw: unknown): Record<string, number> {
+  const out: Record<string, number> = {};
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out;
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) if (/^[a-z0-9-]+$/.test(k) && typeof v === 'number' && v >= 1) out[k] = Math.floor(v);
+  return out;
+}
 
 /** Notes from an export file or storage: unknown keys and empty entries are dropped, ratings clamped to 1–5. */
 export function parseNotes(raw: unknown): Record<string, UnitNote> {
@@ -68,6 +77,14 @@ function migrateNotes(notes: Record<string, UnitNote>, aliases: Record<string, s
   for (const [id, n] of Object.entries(notes)) for (const t of aliases[id] ?? [id]) out[t] ??= n;
   return out;
 }
+function loadEpisodes(): Record<string, number> {
+  try { return parseEpisodes(JSON.parse(localStorage.getItem(EPISODES_KEY) ?? '{}')); } catch { return {}; }
+}
+function migrateEpisodes(eps: Record<string, number>, aliases: Record<string, string[]>): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const [id, n] of Object.entries(eps)) { const t = aliases[id]; if (!t || t.length === 1) out[t?.[0] ?? id] ??= n; } // split seasons lose partial counts
+  return out;
+}
 function loadNotes(): Record<string, UnitNote> {
   try { return parseNotes(JSON.parse(localStorage.getItem(NOTES_KEY) ?? '{}')); } catch { return {}; }
 }
@@ -75,6 +92,13 @@ function loadNotes(): Record<string, UnitNote> {
 export function useWatched(aliases: Record<string, string[]>) {
   const [map, setMap] = useState<Record<string, string>>(() => migrate(load(), aliases));
   const [notes, setNotes] = useState<Record<string, UnitNote>>(() => migrateNotes(loadNotes(), aliases));
+  const [episodes, setEpisodesMap] = useState<Record<string, number>>(() => migrateEpisodes(loadEpisodes(), aliases));
+  useEffect(() => { try { localStorage.setItem(EPISODES_KEY, JSON.stringify(episodes)); } catch { /* storage unavailable */ } }, [episodes]);
+  const setEpisodes = useCallback((id: string, n: number) => setEpisodesMap((all) => {
+    const next = { ...all };
+    if (n >= 1) next[id] = Math.floor(n); else delete next[id];
+    return next;
+  }), []);
   useEffect(() => { save(map); }, [map]);
   useEffect(() => { try { localStorage.setItem(NOTES_KEY, JSON.stringify(notes)); } catch { /* storage unavailable */ } }, [notes]);
   const setNote = useCallback((id: string, patch: UnitNote) => setNotes((all) => {
@@ -87,6 +111,7 @@ export function useWatched(aliases: Record<string, string[]>) {
     const onStorage = (e: StorageEvent) => {
       if (e.key === STORAGE_KEY) setMap(migrate(load(), aliases));
       if (e.key === NOTES_KEY) setNotes(migrateNotes(loadNotes(), aliases));
+      if (e.key === EPISODES_KEY) setEpisodesMap(migrateEpisodes(loadEpisodes(), aliases));
     };
     window.addEventListener('storage', onStorage);
     return () => window.removeEventListener('storage', onStorage);
@@ -103,14 +128,17 @@ export function useWatched(aliases: Record<string, string[]>) {
     for (const id of ids) { if (on) next[id] ??= new Date().toISOString(); else delete next[id]; }
     return next;
   }), []);
-  const exportJson = useCallback(() => JSON.stringify({ app: 'timeliner', version: 1, exported_at: new Date().toISOString(), watched: map, ...(Object.keys(notes).length ? { notes } : {}) } satisfies WatchedFile, null, 2), [map, notes]);
+  const exportJson = useCallback(() => JSON.stringify({ app: 'timeliner', version: 1, exported_at: new Date().toISOString(), watched: map, ...(Object.keys(notes).length ? { notes } : {}), ...(Object.keys(episodes).length ? { episodes } : {}) } satisfies WatchedFile, null, 2), [map, notes, episodes]);
   const importJson = useCallback((text: string, mode: 'merge' | 'replace') => {
     const incoming = migrate(parseImport(text), aliases);
-    const incomingNotes = migrateNotes(parseNotes((JSON.parse(text) as { notes?: unknown }).notes), aliases);
+    const parsed = JSON.parse(text) as { notes?: unknown; episodes?: unknown };
+    const incomingNotes = migrateNotes(parseNotes(parsed.notes), aliases);
+    const incomingEps = migrateEpisodes(parseEpisodes(parsed.episodes), aliases);
+    if (mode === 'replace' || Object.keys(incomingEps).length) setEpisodesMap((m) => (mode === 'replace' ? incomingEps : { ...m, ...incomingEps }));
     setMap((m) => (mode === 'replace' ? incoming : { ...m, ...incoming }));
     if (mode === 'replace' || Object.keys(incomingNotes).length) setNotes((n) => (mode === 'replace' ? incomingNotes : { ...n, ...incomingNotes }));
     return Object.keys(incoming).length;
   }, [aliases]);
   const clear = useCallback(() => setMap({}), []);
-  return { set, map, toggle, setMany, exportJson, importJson, clear, notes, setNote };
+  return { set, map, toggle, setMany, exportJson, importJson, clear, notes, setNote, episodes, setEpisodes };
 }

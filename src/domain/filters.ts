@@ -35,6 +35,7 @@ export interface FilterState {
   chars: string[]; // characters from cast lists (Wikidata character ids); match across titles and universes
   conf: string[];
   branches: string[];
+  list: string[]; // a watch list (unit ids), e.g. from a shared link
   watched: WatchedFilter;
   iu: [number, number] | null; // in-universe year range
   rel: [number, number] | null; // release year range
@@ -53,7 +54,7 @@ export function defaultState(u: string, c: string | null): FilterState {
   return {
     u, c, view: 'spine', sort: 'in-universe', alt: null, quick: [], q: '',
     types: [], tiers: [...DEFAULT_TIERS], platforms: [], studios: [], groupings: [], status: [],
-    tags: [], people: [], xu: [], chars: [], conf: [], branches: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null, full: null, who: null, set: null,
+    tags: [], people: [], xu: [], chars: [], conf: [], branches: [], list: [], watched: 'all', iu: null, rel: null, lanes: false, ess: false, unit: null, full: null, who: null, set: null,
   };
 }
 
@@ -61,7 +62,7 @@ export function defaultState(u: string, c: string | null): FilterState {
 const LIST_KEYS: [keyof FilterState, string][] = [
   ['quick', 'quick'],
   ['types', 'type'], ['tiers', 'tier'], ['platforms', 'pf'], ['studios', 'st'], ['groupings', 'grp'],
-  ['status', 'status'], ['tags', 'tag'], ['people', 'ppl'], ['xu', 'xu'], ['chars', 'chr'], ['conf', 'conf'], ['branches', 'br'],
+  ['status', 'status'], ['tags', 'tag'], ['people', 'ppl'], ['xu', 'xu'], ['chars', 'chr'], ['conf', 'conf'], ['branches', 'br'], ['list', 'list'],
 ];
 
 export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): string {
@@ -212,6 +213,7 @@ export function applyFilters(rows: Row[], s: FilterState, o: FilterOptions): Row
     if (s.chars.length && !matchList(s.chars, r.title.credits.map((c) => c.character_qid))) return false;
     if (!matchList(s.conf, [r.unit.in_universe.confidence])) return false;
     if (!matchList(s.branches, [r.branch.id])) return false;
+    if (s.list.length && !matchList(s.list, [r.key])) return false;
     if (s.iu) {
       const st = r.unit.in_universe.start, en = r.unit.in_universe.end;
       if (!st || !en || en.y < s.iu[0] || st.y > s.iu[1]) return false;
