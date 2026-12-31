@@ -2,7 +2,7 @@
 // Online, requests go straight to the network as if this worker weren't here (routing the app's ~1,300 data files
 // through a worker on every page made some loads fail). The page tells the worker which files it used, and the
 // worker copies them into its cache a few at a time in the background. Offline, everything is served from there.
-const VERSION = 'timeliner-v2';
+const VERSION = 'timeliner-v3';
 const SHELL = ['./', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -37,8 +37,10 @@ self.addEventListener('message', (e) => {
     const cache = await caches.open(VERSION);
     const todo = [];
     for (const u of urls) if (!(await cache.match(u))) todo.push(u);
-    for (let i = 0; i < todo.length; i += 6) {
-      await Promise.all(todo.slice(i, i + 6).map((u) => fetch(u).then((res) => (res.ok ? cache.put(u, res) : null)).catch(() => null)));
+    // Gently: two at a time with a pause, so the page's own loading always comes first.
+    for (let i = 0; i < todo.length; i += 2) {
+      await Promise.all(todo.slice(i, i + 2).map((u) => fetch(u, { priority: 'low' }).then((res) => (res.ok ? cache.put(u, res) : null)).catch(() => null)));
+      await new Promise((r) => setTimeout(r, 250));
     }
   }).catch(() => {});
 });

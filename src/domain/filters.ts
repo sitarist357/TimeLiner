@@ -1,5 +1,6 @@
 // Filter state, URL (de)serialisation and the filter predicate. Pure and unit-tested.
 import { unitGroupValues } from './groupings.ts';
+import { joinCodes, splitCodes, unitCode } from './listCode.ts';
 import type { CanonTier, Status, TitleType } from './schema.ts';
 import type { Row } from './model.ts';
 
@@ -35,7 +36,7 @@ export interface FilterState {
   chars: string[]; // characters from cast lists (Wikidata character ids); match across titles and universes
   conf: string[];
   branches: string[];
-  list: string[]; // a watch list (unit ids), e.g. from a shared link
+  list: string[]; // a watch list as short unit codes (listCode.ts), e.g. from a shared link
   watched: WatchedFilter;
   iu: [number, number] | null; // in-universe year range
   rel: [number, number] | null; // release year range
@@ -62,7 +63,7 @@ export function defaultState(u: string, c: string | null): FilterState {
 const LIST_KEYS: [keyof FilterState, string][] = [
   ['quick', 'quick'],
   ['types', 'type'], ['tiers', 'tier'], ['platforms', 'pf'], ['studios', 'st'], ['groupings', 'grp'],
-  ['status', 'status'], ['tags', 'tag'], ['people', 'ppl'], ['xu', 'xu'], ['chars', 'chr'], ['conf', 'conf'], ['branches', 'br'], ['list', 'list'],
+  ['status', 'status'], ['tags', 'tag'], ['people', 'ppl'], ['xu', 'xu'], ['chars', 'chr'], ['conf', 'conf'], ['branches', 'br'],
 ];
 
 export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): string {
@@ -78,6 +79,7 @@ export function toQuery(s: FilterState, defaults = defaultState(s.u, s.c)): stri
     const d = defaults[k] as string[];
     if (v.join(',') !== d.join(',')) p.set(name, v.length ? v.join(',') : '-');
   }
+  if (s.list.length) p.set('l', joinCodes(s.list));
   if (s.watched !== 'all') p.set('w', s.watched);
   if (s.iu) p.set('iu', s.iu.join('..'));
   if (s.rel) p.set('rel', s.rel.join('..'));
@@ -115,6 +117,10 @@ export function fromQuery(qs: string, fallbackUniverse: string, fallbackContinui
     if (v === null) continue;
     (s as unknown as Record<string, string[]>)[k] = v === '-' || v === '' ? [] : v.split(',').filter(Boolean);
   }
+  // Watch list: short codes in `l`; older links listed unit ids in `list`.
+  const l = p.get('l'), legacy = p.get('list');
+  if (l) s.list = splitCodes(l);
+  else if (legacy && legacy !== '-') s.list = [...new Set(legacy.split(',').filter(Boolean).map(unitCode))];
   // Old links used one quick value, incl. 'all'; keep only known kinds, once each.
   s.quick = [...new Set(s.quick.filter((v) => (QUICK_KINDS as readonly string[]).includes(v.replace(/^!/, ''))))];
   const w = p.get('w');
@@ -213,7 +219,7 @@ export function applyFilters(rows: Row[], s: FilterState, o: FilterOptions): Row
     if (s.chars.length && !matchList(s.chars, r.title.credits.map((c) => c.character_qid))) return false;
     if (!matchList(s.conf, [r.unit.in_universe.confidence])) return false;
     if (!matchList(s.branches, [r.branch.id])) return false;
-    if (s.list.length && !matchList(s.list, [r.key])) return false;
+    if (s.list.length && !s.list.includes(unitCode(r.key))) return false;
     if (s.iu) {
       const st = r.unit.in_universe.start, en = r.unit.in_universe.end;
       if (!st || !en || en.y < s.iu[0] || st.y > s.iu[1]) return false;

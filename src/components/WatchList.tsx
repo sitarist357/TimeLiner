@@ -2,6 +2,7 @@ import { toast } from 'sonner';
 import { useApp } from '@/app/context';
 import { useWatchList } from '@/state/watchList';
 import type { Row } from '@/domain/model';
+import { unitCode } from '@/domain/listCode';
 import { Button } from '@/components/ui/button';
 import { ListPlus, ListChecks, Users } from 'lucide-react';
 
@@ -24,7 +25,7 @@ export function WatchListToggle() {
   const showing = state.list.length > 0;
   return (
     <Button variant={showing ? 'secondary' : 'outline'} size="sm" aria-pressed={showing}
-      onClick={() => update(showing ? { list: [] } : { list: wl.list, view: 'release', sort: 'release', alt: null, unit: null })}>
+      onClick={() => update(showing ? { list: [] } : { list: wl.list.map(unitCode), view: 'release', sort: 'release', alt: null, unit: null })}>
       <ListChecks className="size-4" aria-hidden />{showing ? 'Showing a watch list' : `My watch list (${wl.list.length})`}
     </Button>
   );
@@ -32,10 +33,13 @@ export function WatchListToggle() {
 
 /** Above the results while a watch list is shown: how sharing works, and saving a friend's list as mine. */
 export function WatchListBanner() {
-  const { state, update } = useApp();
+  const { state, update, rows } = useApp();
   const wl = useWatchList();
   if (!state.list.length) return null;
-  const mine = state.list.length === wl.list.length && state.list.every((k) => wl.list.includes(k));
+  const myCodes = new Set(wl.list.map(unitCode));
+  const mine = state.list.length === myCodes.size && state.list.every((c) => myCodes.has(c));
+  // The link holds short codes; turn them back into entries from what is loaded.
+  const keys = () => { const want = new Set(state.list); return [...new Set(rows.filter((r) => want.has(unitCode(r.key))).map((r) => r.key))]; };
   const copy = async () => {
     try { await navigator.clipboard.writeText(location.href); toast.success('Watch-list link copied. Everyone who opens it ticks off their own progress.'); }
     catch { toast.error('Could not copy. Copy the address from the browser bar instead.'); }
@@ -46,7 +50,7 @@ export function WatchListBanner() {
       <span>Watch list of {state.list.length} {state.list.length === 1 ? 'entry' : 'entries'}. Share the link for a watch party: everyone ticks off their own progress.</span>
       <span className="ml-auto flex flex-wrap gap-1">
         <Button size="sm" variant="outline" onClick={copy}>Copy party link</Button>
-        {!mine && <Button size="sm" variant="outline" onClick={() => { wl.replace(state.list); toast.success('Saved as your watch list.'); }}>Save as my list</Button>}
+        {!mine && <Button size="sm" variant="outline" onClick={() => { wl.replace(keys()); toast.success('Saved as your watch list.'); }}>Save as my list</Button>}
         <Button size="sm" variant="ghost" onClick={() => update({ list: [] })}>Close</Button>
       </span>
     </div>

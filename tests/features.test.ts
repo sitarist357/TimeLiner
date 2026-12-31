@@ -1,7 +1,8 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { loadDataset } from '../scripts/verify-data.ts';
 import { buildRows, type Dataset, type Row } from '../src/domain/model.ts';
-import { applyFilters, defaultState } from '../src/domain/filters.ts';
+import { applyFilters, defaultState, fromQuery, toQuery } from '../src/domain/filters.ts';
+import { splitCodes, unitCode } from '../src/domain/listCode.ts';
 import { compareOrders, finishDate, isNewSince, remaining, similarTitles, sortRows, spine, zoomSections } from '../src/domain/views.ts';
 import { yearReviews } from '../src/domain/review.ts';
 import { checklistHtml } from '../src/domain/checklist.ts';
@@ -98,9 +99,24 @@ describe('episodes, watch list, new since last visit', () => {
     expect(parseEpisodes({ a: 3, b: 0, 'Bad!': 2, c: 2.7 })).toEqual({ a: 3, c: 2 });
   });
   it('the list filter shows only listed entries', () => {
-    const list = ['iron-man', 'thor'];
-    const r = applyFilters(rows, { ...defaultState('marvel', 'mcu'), list }, { scopeContinuity: true, scopeUniverse: true });
-    expect(r.map((x) => x.key).sort()).toEqual(list);
+    const ids = ['iron-man', 'thor'];
+    const r = applyFilters(rows, { ...defaultState('marvel', 'mcu'), list: ids.map(unitCode) }, { scopeContinuity: true, scopeUniverse: true });
+    expect(r.map((x) => x.key).sort()).toEqual(ids);
+  });
+  it('watch-list codes: no two units share one, links are short, old links still work', () => {
+    const byCode = new Map<string, string>();
+    for (const r of rows) {
+      const c = unitCode(r.key);
+      expect(c).toMatch(/^[0-9a-z]{6}$/);
+      if (byCode.has(c) && byCode.get(c) !== r.key) throw new Error(`${r.key} and ${byCode.get(c)} share code ${c}`);
+      byCode.set(c, r.key);
+    }
+    const s = { ...defaultState('marvel', 'mcu'), list: ['iron-man', 'thor', 'loki-s1'].map(unitCode) };
+    const qs = toQuery(s);
+    expect(qs).toMatch(/(^|&)l=[0-9a-z]{18}(&|$)/);
+    expect(fromQuery(qs, 'marvel', 'mcu').list).toEqual(s.list);
+    expect(fromQuery('u=marvel&c=mcu&list=iron-man,thor', 'marvel', 'mcu').list).toEqual(['iron-man', 'thor'].map(unitCode));
+    expect(splitCodes('abc12!zzzzzzq')).toEqual(['zzzzzz']); // malformed chunks dropped
   });
   it('new = released after the previous visit, up to today', () => {
     const im = rows.find((r) => r.key === 'iron-man')!; // 2008-05-02

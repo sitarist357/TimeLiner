@@ -36,7 +36,8 @@ On every view:
 - **Share progress** as a picture made in your browser, and **Copy link** for the current view;
 - keyboard shortcuts for the type buttons (M, V, A, B, G; Shift to hide).
 - **Continue** strip for your other started universes, **New since your last visit**, per-season **episode** ticking, a shareable **watch list** for watch parties, **Year in review**, a **printable checklist**, and timeline **zoom** (decades, centuries);
-- display settings (high contrast, larger text) and **install as an app**: universes you have opened keep working offline.
+- display settings (high contrast, larger text) and **install as an app**: universes you have opened keep working offline;
+- **Your data on this device** (footer): what is stored, clear any part of it (asks first), a second copy in IndexedDB that is put back if localStorage is emptied, and a backup file (download / restore, or automatic in Chrome and Edge). Shared watch lists use 6-character codes, so links stay short.
 
 Markers are shape-coded, never colour alone:
 

@@ -238,4 +238,5 @@
 - [x] Include / exclude filters everywhere; multi-select type buttons
 - [x] Presets, saved filter sets, type shortcuts, planner, mark section done, notes & ratings, more like this, where to watch (D-114), compare orders, upcoming .ics, share progress picture, copy link
 - [x] Install/offline, continue strip, watch-party list, year in review, spoiler shield for suggestions, new since last visit, episode ticking, printable checklist, timeline zoom, display settings
-- [ ] Short links (D-115) and accounts / sync (D-116): waiting on decisions
+- [x] Short watch-list links (codes; R-121) and data safety instead of accounts (IndexedDB copy, backup file, footer data dialog; R-122)
+- [ ] More runtimes (R-123): merge the TVmaze / Wikidata runtime work; D-120 open

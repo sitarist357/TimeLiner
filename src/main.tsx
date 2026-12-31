@@ -1,11 +1,10 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './index.css';
-import { App } from './app/App';
 import { applyDisplay, loadDisplay } from './state/display';
 import { listenForInstall } from './state/install';
+import { restoreFromMirror, startMirror } from './state/storage';
 
-applyDisplay(loadDisplay());
 performance.setResourceTimingBufferSize?.(5000); // the offline copy lists every data file loaded (default buffer: 250)
 listenForInstall();
 
@@ -20,10 +19,17 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
       if (!urls.length) return;
       navigator.serviceWorker.ready.then((reg) => { reg.active?.postMessage({ type: 'cache-urls', urls }); urls.forEach((u) => sent.add(u)); });
     };
-    setTimeout(share, 15_000);
+    setTimeout(share, 60_000);
     setInterval(share, 120_000);
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') share(); });
   });
 }
 
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
+// Put back this browser's IndexedDB copy if localStorage was emptied, before any app code reads it (the app
+// module reads the visit date when it loads, so it is imported only after this).
+restoreFromMirror().finally(async () => {
+  applyDisplay(loadDisplay());
+  startMirror();
+  const { App } = await import('./app/App');
+  createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
+});

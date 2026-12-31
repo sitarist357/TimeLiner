@@ -1665,3 +1665,24 @@ These come from the same pipeline: `data/sources/research/events-<universe>.json
 - Batman: Knightfall – Part 2: Knightquest: released 2026-12-15, as scheduled.
 - Harry Potter (HBO) season 1: premiered 2026-12-25 as scheduled; still airing (two of eight episodes out on 2026-12-28), so no end date yet.
 - The weekly drift issue now also lists every entry whose release date has passed while still marked upcoming (verify's status-stale warning), in all universes; before, only Marvel's list pages produced such an item.
+
+## TV runtimes from TVmaze (2026-12-31)
+Source: TVmaze (https://www.tvmaze.com/api, CC BY-SA 4.0). `scripts/fetch/tvmaze-runtimes.ts` caches the fields used (season, number, air date, runtime) in `data/sources/tvmaze/<show>.json`, with the title-to-show mapping in `data/sources/tvmaze/manifest.json` (its own manifest, because the main one records wiki page revisions). Applied by `scripts/migrations/2026-12-31-tv-runtimes.ts`, which only fills empty values and adds the show page to the unit's `source_urls`.
+
+**What the number is.** A season's runtime is the sum of TVmaze's per-episode runtimes. For broadcast and cable shows TVmaze usually gives the length of the time slot, adverts included (Friends season 1: 24 × 30 = 720 minutes, though an episode without adverts is about 22). So many network seasons are longer than the actual viewing time, and are not directly comparable with film runtimes. 1,211 of the filled units are from shows on a TV network, 435 from web or streaming services.
+
+Rules:
+- Mapping is through the title's Wikidata item only: P8600 (TVmaze series ID), else P345 (IMDb ID) through TVmaze's lookup. Never by name. 648 titles by P8600, 4 by IMDb id; 358 not mapped (108 no Wikidata item, 87 no id on Wikidata, 163 IMDb id unknown to TVmaze).
+- All or nothing: every episode of the unit must be listed, aired and have a runtime. Specials are not included.
+- The number of episodes must equal the unit's `episode_count`; an episode range sums exactly those episodes.
+- Guard against a wrong show or different season numbering: the first episode's air date must be within 45 days of the unit's release date (same month ±1 or same year when the date is that coarse).
+- A unit with no `episode_count` also needs TVmaze's last air date to match the unit's end date (or the whole season aired on one day), so a season still running or half listed is not summed.
+- A unit with no season number is matched against the whole show only when it is the title's only unit and the episode count equals.
+- The same episodes claimed by two units fill neither.
+
+Coverage (units with a runtime, before → after): series 2 → 1,136 of 1,707; animated series 2 → 514 of 1,075.
+
+Notable skips: episode count differs (159, mostly seasons split differently from Wikipedia); no mapping (680 units, including most Super Sentai, Kamen Rider and Ultraman, Naruto, Doctor Who's classic serials); season not in TVmaze (93, e.g. Detective Conan and Bleach, numbered differently there); air date differs (49: often an English dub or US airing date here against the original airing on TVmaze, as for Gundam, Pokémon and Yu-Gi-Oh!). These could be filled later with another source.
+
+## Film and special runtimes from Wikidata (2026-12-31)
+`scripts/fetch/film-runtimes.ts` → `data/sources/wikidata/film-runtimes.json` → `scripts/migrations/2026-12-31-film-runtimes.ts`. Released films, animated films, re-edits, specials and one-shots with no runtime, from P2047 (CC0), with the same rules as the 2026-11-27 film stats: a title of one unit, an item no other such title shares, and one unambiguous figure. Cited by the item's revision in `film_stats.runtime_source` where the unit has film stats, else in `source_urls`. 55 filled: films 884 → 916, animated films 347 → 353, specials 84 → 96, one-shots 6 → 11.

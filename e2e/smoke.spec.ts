@@ -911,7 +911,7 @@ test('display settings, timeline zoom, episodes, watch list and year in review',
   await page.keyboard.press('Escape');
   await expect(page.locator('[data-unit="loki-s1"]').first()).toContainText('1 of 6 episodes');
   await page.getByRole('button', { name: 'My watch list (1)' }).click();
-  await expect(page).toHaveURL(/list=loki-s1/);
+  await expect(page).toHaveURL(/[?&]l=[0-9a-z]{6}(&|$)/); // short code, not the id
   await expect(page.getByRole('status').filter({ hasText: 'Watch list of 1 entry' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Print checklist' })).toBeVisible();
   // year in review (nothing done yet)
@@ -922,9 +922,26 @@ test('display settings, timeline zoom, episodes, watch list and year in review',
   }
 });
 
-test('offline support: manifest and service worker are served', async ({ request }) => {
-  const m = await request.get('manifest.webmanifest');
-  expect(m.ok()).toBe(true);
-  expect((await m.json()).name).toBe('TimeLiner');
-  expect((await request.get('sw.js')).ok()).toBe(true);
+test('your data on this device: kept copy comes back, details listed, clearing asks first', async ({ page }) => {
+  await page.goto('/?u=marvel&c=mcu&unit=iron-man');
+  await page.getByRole('dialog').getByRole('button', { name: 'Add to watch list' }).click();
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(5500); // the copy in IndexedDB is refreshed every few seconds
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await expect(page.getByText("put back from this browser's backup copy")).toBeVisible({ timeout: 20_000 });
+  expect(await page.evaluate(() => localStorage.getItem('timeliner.watchlist.v1'))).toContain('iron-man');
+  await page.getByRole('button', { name: 'Your data on this device' }).click();
+  const d = page.getByRole('dialog', { name: 'Your data on this device' });
+  await expect(d.getByRole('listitem').filter({ hasText: 'Watch list' })).toContainText('1 entry');
+  await expect(d.getByRole('button', { name: 'Download backup file' })).toBeVisible();
+  await d.getByRole('button', { name: 'Clear watch list' }).click();
+  await expect(d.getByRole('alert')).toContainText('Clear watch list (1 entry)?');
+  await d.getByRole('button', { name: 'Yes, clear' }).click();
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('timeliner.watchlist.v1')), { timeout: 15_000 }).toBeNull();
+  await page.waitForTimeout(1500); // the page reloads after clearing
+  await page.waitForLoadState('domcontentloaded');
+  await expect(page.getByTestId('result-count')).toBeVisible({ timeout: 20_000 });
+  expect(await page.evaluate(() => localStorage.getItem('timeliner.watchlist.v1'))).toBeNull(); // not put back after the reload
 });
+

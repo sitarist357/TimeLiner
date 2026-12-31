@@ -6,6 +6,8 @@ It is derived from:
   - Wikipedia (https://en.wikipedia.org), CC BY-SA 4.0. Page titles and revision ids
     used are listed in data/sources/manifest.json.
   - Wikidata (https://www.wikidata.org), CC0.
+  - TVmaze (https://www.tvmaze.com), CC BY-SA 4.0: TV episode runtimes, summed per season. Show pages are
+    listed in each unit's source_urls and in data/sources/tvmaze/.
 
 The application code is licensed separately under the MIT License (see /LICENSE).
 TimeLiner is unofficial and is not affiliated with or endorsed by Marvel, Disney,
