@@ -1,0 +1,5581 @@
+{
+  "license": "CC BY-SA 4.0",
+  "source": "https://www.tvmaze.com/api",
+  "titles": {
+    "24/24": {
+      "qid": "Q56194",
+      "show_id": 167,
+      "via": "P8600"
+    },
+    "24/24-legacy": {
+      "qid": "Q22946170",
+      "show_id": 11786,
+      "via": "P8600"
+    },
+    "a-nightmare-on-elm-street/freddys-nightmares": {
+      "qid": "Q2467106",
+      "show_id": 4089,
+      "via": "P8600"
+    },
+    "adventure-time/adventure-time": {
+      "qid": "Q53093",
+      "show_id": 290,
+      "via": "P8600"
+    },
+    "adventure-time/adventure-time-distant-lands": {
+      "qid": "Q85427543",
+      "show_id": 46849,
+      "via": "P8600"
+    },
+    "adventure-time/adventure-time-fionna-and-cake": {
+      "qid": "Q108365889",
+      "show_id": 56904,
+      "via": "P8600"
+    },
+    "akane-banashi/akane-banashi-anime": {
+      "qid": "Q111437353",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "alien-predator/alien-40th-anniversary-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "alien-predator/alien-covenant-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "alien-predator/alien-earth": {
+      "qid": "Q116200246",
+      "show_id": 52336,
+      "via": "P8600"
+    },
+    "alien-predator/alien-isolation-digital-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "alien-predator/alien-prometheus-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "all-of-us-are-dead/aoad-series": {
+      "qid": "Q96414952",
+      "show_id": 47199,
+      "via": "P8600"
+    },
+    "arcane/arcane": {
+      "qid": "Q85518571",
+      "show_id": 55138,
+      "via": "P8600"
+    },
+    "asoiaf/a-knight-of-the-seven-kingdoms": {
+      "qid": "Q120277524",
+      "show_id": 53063,
+      "via": "P8600"
+    },
+    "asoiaf/game-of-thrones": {
+      "qid": "Q23572",
+      "show_id": 82,
+      "via": "P8600"
+    },
+    "asoiaf/house-of-the-dragon": {
+      "qid": "Q72930269",
+      "show_id": 44778,
+      "via": "P8600"
+    },
+    "assassins-creed/ac-lineage": {
+      "qid": "Q1950773",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1587390",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "assassins-creed/ac-netflix": {
+      "qid": "Q137558798",
+      "show_id": 55996,
+      "via": "P8600"
+    },
+    "attack-on-titan/attack-on-titan-anime": {
+      "qid": "Q22126305",
+      "show_id": 919,
+      "via": "P8600"
+    },
+    "attack-on-titan/attack-on-titan-counter-rockets": {
+      "qid": "Q48989907",
+      "show_id": 19225,
+      "via": "P8600"
+    },
+    "attack-on-titan/attack-on-titan-junior-high-anime": {
+      "qid": "Q20856829",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "avatar-tla/atla": {
+      "qid": "Q11572",
+      "show_id": 555,
+      "via": "P8600"
+    },
+    "avatar-tla/atla-netflix": {
+      "qid": "Q109608844",
+      "show_id": 38753,
+      "via": "P8600"
+    },
+    "avatar-tla/korra": {
+      "qid": "Q18790",
+      "show_id": 178,
+      "via": "P8600"
+    },
+    "avatar-tla/seven-havens": {
+      "qid": "Q132592986",
+      "show_id": 83073,
+      "via": "P8600"
+    },
+    "baahubali/baahubali-crown-of-blood": {
+      "qid": "Q126898781",
+      "show_id": 77175,
+      "via": "P8600"
+    },
+    "baahubali/baahubali-the-lost-legends": {
+      "qid": "Q30646967",
+      "show_id": 52579,
+      "via": "P8600"
+    },
+    "back-to-the-future/back-to-the-future-animated-series": {
+      "qid": "Q230520",
+      "show_id": 7896,
+      "via": "P8600"
+    },
+    "bad-boys/la-finest": {
+      "qid": "Q55616350",
+      "show_id": 38565,
+      "via": "P8600"
+    },
+    "battlestar-galactica/bsg-1978": {
+      "qid": "Q2367132",
+      "show_id": 1059,
+      "via": "P8600"
+    },
+    "battlestar-galactica/bsg-2004": {
+      "qid": "Q237072",
+      "show_id": 166,
+      "via": "P8600"
+    },
+    "battlestar-galactica/bsg-blood-and-chrome": {
+      "qid": "Q168656",
+      "show_id": 870,
+      "via": "P8600"
+    },
+    "battlestar-galactica/bsg-miniseries": {
+      "qid": "Q746240",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0314979",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "battlestar-galactica/bsg-the-face-of-the-enemy": {
+      "qid": "Q2891860",
+      "show_id": 26697,
+      "via": "P8600"
+    },
+    "battlestar-galactica/bsg-the-resistance": {
+      "qid": "Q621360",
+      "show_id": 26692,
+      "via": "P8600"
+    },
+    "battlestar-galactica/caprica": {
+      "qid": "Q579554",
+      "show_id": 433,
+      "via": "P8600"
+    },
+    "battlestar-galactica/galactica-1980": {
+      "qid": "Q604202",
+      "show_id": 6032,
+      "via": "P8600"
+    },
+    "ben-10/ben-10-2005": {
+      "qid": "Q207746",
+      "show_id": 951,
+      "via": "P8600"
+    },
+    "ben-10/ben-10-2016": {
+      "qid": "Q27061887",
+      "show_id": 22084,
+      "via": "P8600"
+    },
+    "ben-10/ben-10-alien-force": {
+      "qid": "Q113676",
+      "show_id": 1301,
+      "via": "P8600"
+    },
+    "ben-10/ben-10-omniverse": {
+      "qid": "Q113346",
+      "show_id": 1264,
+      "via": "P8600"
+    },
+    "ben-10/ben-10-ultimate-alien": {
+      "qid": "Q94953",
+      "show_id": 1263,
+      "via": "P8600"
+    },
+    "berserk/berserk-1997-anime": {
+      "qid": "Q18559016",
+      "show_id": 27,
+      "via": "P8600"
+    },
+    "berserk/berserk-2016-anime": {
+      "qid": "Q23419123",
+      "show_id": 15357,
+      "via": "P8600"
+    },
+    "berserk/berserk-golden-age-arc-memorial-edition": {
+      "qid": "Q3604759",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "big-bang-theory/big-bang-theory": {
+      "qid": "Q8539",
+      "show_id": 66,
+      "via": "P8600"
+    },
+    "big-bang-theory/georgie-mandys-first-marriage": {
+      "qid": "Q125755654",
+      "show_id": 76566,
+      "via": "P8600"
+    },
+    "big-bang-theory/young-sheldon": {
+      "qid": "Q30014613",
+      "show_id": 26020,
+      "via": "P8600"
+    },
+    "black-clover/black-clover-anime": {
+      "qid": "Q70331950",
+      "show_id": 31396,
+      "via": "P8600"
+    },
+    "black-mirror/black-mirror": {
+      "qid": "Q558112",
+      "show_id": 305,
+      "via": "P8600"
+    },
+    "blade-runner/blade-runner-2099": {
+      "qid": "Q118215862",
+      "show_id": 60458,
+      "via": "P8600"
+    },
+    "blade-runner/blade-runner-black-lotus": {
+      "qid": "Q104848864",
+      "show_id": 40811,
+      "via": "P8600"
+    },
+    "bleach/bleach-tv": {
+      "qid": "Q5362638",
+      "show_id": 1905,
+      "via": "P8600"
+    },
+    "bleach/bleach-tybw": {
+      "qid": "Q112631839",
+      "show_id": 80375,
+      "via": "P8600"
+    },
+    "blue-lock/blue-lock-anime": {
+      "qid": "Q62414782",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "bourne/the-bourne-identity-1988": {
+      "qid": "Q392783",
+      "show_id": 18557,
+      "via": "P8600"
+    },
+    "bourne/treadstone": {
+      "qid": "Q60741406",
+      "show_id": 35987,
+      "via": "P8600"
+    },
+    "breaking-bad/better-call-saul": {
+      "qid": "Q14925221",
+      "show_id": 618,
+      "via": "P8600"
+    },
+    "breaking-bad/breaking-bad-original-minisodes": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "breaking-bad/breaking-bad-series": {
+      "qid": "Q1079",
+      "show_id": 169,
+      "via": "P8600"
+    },
+    "breaking-bad/slippin-jimmy": {
+      "qid": "Q113953335",
+      "show_id": 54200,
+      "via": "P8600"
+    },
+    "bridgerton/bridgerton-queen-charlotte": {
+      "qid": "Q111360692",
+      "show_id": 60126,
+      "via": "P8600"
+    },
+    "bridgerton/bridgerton-series": {
+      "qid": "Q85748936",
+      "show_id": 42966,
+      "via": "P8600"
+    },
+    "bridgerton/bridgerton-violet-prequel": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "buffyverse/angel-tv-series": {
+      "qid": "Q212156",
+      "show_id": 428,
+      "via": "P8600"
+    },
+    "buffyverse/buffy-the-vampire-slayer": {
+      "qid": "Q183513",
+      "show_id": 427,
+      "via": "P8600"
+    },
+    "carnby-kim/sweet-home-netflix": {
+      "qid": "Q65266317",
+      "show_id": 46570,
+      "via": "P8600"
+    },
+    "cars/cars-on-the-road": {
+      "qid": "Q109975371",
+      "show_id": 52361,
+      "via": "P8600"
+    },
+    "cars/cars-toons": {
+      "qid": "Q665908",
+      "show_id": 38273,
+      "via": "P8600"
+    },
+    "cars/pixar-popcorn-cars": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "castlevania/castlevania-netflix": {
+      "qid": "Q30610085",
+      "show_id": 25242,
+      "via": "P8600"
+    },
+    "castlevania/castlevania-nocturne": {
+      "qid": "Q118641187",
+      "show_id": 62483,
+      "via": "P8600"
+    },
+    "chainsaw-man/chainsaw-man-anime": {
+      "qid": "Q104211858",
+      "show_id": 63451,
+      "via": "P8600"
+    },
+    "chernobyl/chernobyl-miniseries": {
+      "qid": "Q48741246",
+      "show_id": 30770,
+      "via": "P8600"
+    },
+    "chief-of-war/chief-of-war": {
+      "qid": "Q115475569",
+      "show_id": 61439,
+      "via": "P8600"
+    },
+    "childs-play/chucky-tv": {
+      "qid": "Q106824359",
+      "show_id": 45790,
+      "via": "P8600"
+    },
+    "code-geass/code-geass-akito": {
+      "qid": "Q3514707",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "code-geass/code-geass-star-chaser-aspal": {
+      "qid": "Q207981",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "code-geass/code-geass-tv": {
+      "qid": "Q207981",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "cop-universe/indian-police-force": {
+      "qid": "Q111664412",
+      "show_id": 73525,
+      "via": "P8600"
+    },
+    "cowboy-bebop/cowboy-bebop-live-action": {
+      "qid": "Q101252448",
+      "show_id": 39892,
+      "via": "P8600"
+    },
+    "cowboy-bebop/cowboy-bebop-tv": {
+      "qid": "Q101244908",
+      "show_id": 1121,
+      "via": "P8600"
+    },
+    "csi/csi": {
+      "qid": "Q117396",
+      "show_id": 109,
+      "via": "P8600"
+    },
+    "csi/csi-cyber": {
+      "qid": "Q16919551",
+      "show_id": 735,
+      "via": "P8600"
+    },
+    "csi/csi-miami": {
+      "qid": "Q189411",
+      "show_id": 576,
+      "via": "P8600"
+    },
+    "csi/csi-ny": {
+      "qid": "Q192259",
+      "show_id": 749,
+      "via": "P8600"
+    },
+    "csi/csi-vegas": {
+      "qid": "Q106910380",
+      "show_id": 50361,
+      "via": "P8600"
+    },
+    "dark/dark-series": {
+      "qid": "Q28443710",
+      "show_id": 17861,
+      "via": "P8600"
+    },
+    "dc/adventures-of-batman-1968": {
+      "qid": "Q810856",
+      "show_id": 33618,
+      "via": "P345",
+      "imdb": "tt0062544"
+    },
+    "dc/adventures-of-superboy-1966": {
+      "qid": "Q7712659",
+      "show_id": 7072,
+      "via": "P8600"
+    },
+    "dc/adventures-of-superman-tv": {
+      "qid": "Q2359442",
+      "show_id": 1306,
+      "via": "P8600"
+    },
+    "dc/all-new-super-friends-hour": {
+      "qid": "Q4496865",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "dc/aquaman-1968": {
+      "qid": "Q4782692",
+      "show_id": 7078,
+      "via": "P8600"
+    },
+    "dc/aquaman-king-of-atlantis": {
+      "qid": "Q105676187",
+      "show_id": 45844,
+      "via": "P8600"
+    },
+    "dc/arrow": {
+      "qid": "Q552314",
+      "show_id": 4,
+      "via": "P8600"
+    },
+    "dc/bat-fam": {
+      "qid": "Q136649415",
+      "show_id": 68401,
+      "via": "P8600"
+    },
+    "dc/batgirl-year-one-motion-comic": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/batman-1966-tv": {
+      "qid": "Q1247201",
+      "show_id": 975,
+      "via": "P8600"
+    },
+    "dc/batman-adventures-mad-love-motion-comic": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/batman-beyond": {
+      "qid": "Q1339570",
+      "show_id": 504,
+      "via": "P8600"
+    },
+    "dc/batman-black-and-white-motion-comic": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/batman-caped-crusader": {
+      "qid": "Q125988942",
+      "show_id": 55415,
+      "via": "P8600"
+    },
+    "dc/batman-the-animated-series": {
+      "qid": "Q673517",
+      "show_id": 757,
+      "via": "P8600"
+    },
+    "dc/batman-the-brave-and-the-bold": {
+      "qid": "Q371440",
+      "show_id": 900,
+      "via": "P8600"
+    },
+    "dc/batman-unlimited": {
+      "qid": "Q20880557",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "dc/batwheels": {
+      "qid": "Q115474830",
+      "show_id": 51042,
+      "via": "P8600"
+    },
+    "dc/batwoman": {
+      "qid": "Q63607949",
+      "show_id": 37776,
+      "via": "P8600"
+    },
+    "dc/beware-the-batman": {
+      "qid": "Q2900426",
+      "show_id": 3557,
+      "via": "P8600"
+    },
+    "dc/birds-of-prey-2002-tv": {
+      "qid": "Q118689",
+      "show_id": 480,
+      "via": "P8600"
+    },
+    "dc/black-lightning": {
+      "qid": "Q27949231",
+      "show_id": 20683,
+      "via": "P8600"
+    },
+    "dc/blood-rush-web-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/bodies": {
+      "qid": "Q115516990",
+      "show_id": 60737,
+      "via": "P8600"
+    },
+    "dc/challenge-of-the-superfriends": {
+      "qid": "Q2466673",
+      "show_id": 6009,
+      "via": "P8600"
+    },
+    "dc/chronicles-of-cisco": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/constantine-2014": {
+      "qid": "Q16862988",
+      "show_id": 15,
+      "via": "P8600"
+    },
+    "dc/creature-commandos": {
+      "qid": "Q116896366",
+      "show_id": 66738,
+      "via": "P8600"
+    },
+    "dc/dc-nation-shorts": {
+      "qid": "Q5204610",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "dc/dc-shg-super-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/dc-super-hero-girls-2015": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/dc-super-hero-girls-2019": {
+      "qid": "Q48742831",
+      "show_id": 40884,
+      "via": "P8600"
+    },
+    "dc/dead-boy-detectives": {
+      "qid": "Q117210102",
+      "show_id": 57400,
+      "via": "P8600"
+    },
+    "dc/deathstroke-knights-and-dragons": {
+      "qid": "Q85756083",
+      "show_id": 44236,
+      "via": "P8600"
+    },
+    "dc/dmz": {
+      "qid": "Q104842054",
+      "show_id": 44159,
+      "via": "P8600"
+    },
+    "dc/doom-patrol": {
+      "qid": "Q55952118",
+      "show_id": 36745,
+      "via": "P8600"
+    },
+    "dc/freedom-fighters-the-ray": {
+      "qid": "Q40761969",
+      "show_id": 20003,
+      "via": "P8600"
+    },
+    "dc/get-jiro": {
+      "qid": "Q141446652",
+      "show_id": 77795,
+      "via": "P8600"
+    },
+    "dc/gotham": {
+      "qid": "Q15726959",
+      "show_id": 11,
+      "via": "P8600"
+    },
+    "dc/gotham-girls": {
+      "qid": "Q1615413",
+      "show_id": 7349,
+      "via": "P8600"
+    },
+    "dc/gotham-knights-tv": {
+      "qid": "Q111594697",
+      "show_id": 59492,
+      "via": "P8600"
+    },
+    "dc/gotham-tonight": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/green-lantern-the-animated-series": {
+      "qid": "Q986000",
+      "show_id": 3585,
+      "via": "P8600"
+    },
+    "dc/harley-quinn-2019": {
+      "qid": "Q57899682",
+      "show_id": 33452,
+      "via": "P8600"
+    },
+    "dc/human-target-1992-tv": {
+      "qid": "Q5937592",
+      "show_id": 3589,
+      "via": "P8600"
+    },
+    "dc/human-target-2010-tv": {
+      "qid": "Q1511098",
+      "show_id": 163,
+      "via": "P8600"
+    },
+    "dc/izombie": {
+      "qid": "Q16911674",
+      "show_id": 1589,
+      "via": "P8600"
+    },
+    "dc/justice-league-action": {
+      "qid": "Q22674166",
+      "show_id": 12522,
+      "via": "P8600"
+    },
+    "dc/justice-league-animated": {
+      "qid": "Q250036",
+      "show_id": 22040,
+      "via": "P8600"
+    },
+    "dc/justice-league-gods-and-monsters-chronicles": {
+      "qid": "Q20058628",
+      "show_id": 10420,
+      "via": "P8600"
+    },
+    "dc/justice-league-unlimited": {
+      "qid": "Q6669712",
+      "show_id": 505,
+      "via": "P8600"
+    },
+    "dc/kid-super-power-hour-with-shazam": {
+      "qid": "Q7744235",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0210425",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "dc/kite-man-hell-yeah": {
+      "qid": "Q127038615",
+      "show_id": 61066,
+      "via": "P8600"
+    },
+    "dc/krypto-saves-the-day": {
+      "qid": "Q137430421",
+      "show_id": 86765,
+      "via": "P8600"
+    },
+    "dc/krypto-the-superdog": {
+      "qid": "Q1633467",
+      "show_id": 18165,
+      "via": "P8600"
+    },
+    "dc/krypton": {
+      "qid": "Q24297601",
+      "show_id": 3082,
+      "via": "P8600"
+    },
+    "dc/lanterns": {
+      "qid": "Q110556821",
+      "show_id": 44776,
+      "via": "P8600"
+    },
+    "dc/legends-of-tomorrow": {
+      "qid": "Q19863968",
+      "show_id": 1851,
+      "via": "P8600"
+    },
+    "dc/legion-of-super-heroes-2006": {
+      "qid": "Q2567343",
+      "show_id": 3615,
+      "via": "P8600"
+    },
+    "dc/lobo-web-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/lois-and-clark": {
+      "qid": "Q928007",
+      "show_id": 1323,
+      "via": "P8600"
+    },
+    "dc/lucifer": {
+      "qid": "Q19520525",
+      "show_id": 1859,
+      "via": "P8600"
+    },
+    "dc/mad-tv-2010": {
+      "qid": "Q916946",
+      "show_id": 9737,
+      "via": "P8600"
+    },
+    "dc/mister-miracle": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/my-adventures-with-superman": {
+      "qid": "Q119774569",
+      "show_id": 55414,
+      "via": "P8600"
+    },
+    "dc/naomi": {
+      "qid": "Q108444706",
+      "show_id": 52243,
+      "via": "P8600"
+    },
+    "dc/new-adventures-of-batman-1977": {
+      "qid": "Q1304456",
+      "show_id": 19752,
+      "via": "P8600"
+    },
+    "dc/new-adventures-of-superman-1966": {
+      "qid": "Q1304696",
+      "show_id": 7076,
+      "via": "P8600"
+    },
+    "dc/peacemaker-dceu": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/peacemaker-dcu": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/pennyworth": {
+      "qid": "Q57695644",
+      "show_id": 36774,
+      "via": "P8600"
+    },
+    "dc/plastic-man-comedy-adventure-show": {
+      "qid": "Q7757402",
+      "show_id": 47841,
+      "via": "P8600"
+    },
+    "dc/powerless": {
+      "qid": "Q24050200",
+      "show_id": 2793,
+      "via": "P8600"
+    },
+    "dc/preacher": {
+      "qid": "Q19626781",
+      "show_id": 3144,
+      "via": "P8600"
+    },
+    "dc/shazam-1974-tv": {
+      "qid": "Q1030663",
+      "show_id": 14615,
+      "via": "P8600"
+    },
+    "dc/smallville": {
+      "qid": "Q180228",
+      "show_id": 435,
+      "via": "P8600"
+    },
+    "dc/stargirl": {
+      "qid": "Q59809919",
+      "show_id": 37809,
+      "via": "P8600"
+    },
+    "dc/static-shock": {
+      "qid": "Q1470464",
+      "show_id": 5950,
+      "via": "P8600"
+    },
+    "dc/suicide-squad-isekai": {
+      "qid": "Q120253570",
+      "show_id": 73090,
+      "via": "P8600"
+    },
+    "dc/super-friends-1973": {
+      "qid": "Q7642364",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "dc/super-friends-1980": {
+      "qid": "Q16204974",
+      "show_id": 47272,
+      "via": "P8600"
+    },
+    "dc/super-friends-legendary-super-powers-show": {
+      "qid": "Q1834057",
+      "show_id": 12553,
+      "via": "P8600"
+    },
+    "dc/super-powers-team-galactic-guardians": {
+      "qid": "Q2261594",
+      "show_id": 12552,
+      "via": "P8600"
+    },
+    "dc/superboy-1988-tv": {
+      "qid": "Q519682",
+      "show_id": 4464,
+      "via": "P8600"
+    },
+    "dc/supergirl-tv": {
+      "qid": "Q18844732",
+      "show_id": 1850,
+      "via": "P8600"
+    },
+    "dc/superman-1940s-cartoons": {
+      "qid": "Q1975401",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "dc/superman-1988-animated": {
+      "qid": "Q1549361",
+      "show_id": 7073,
+      "via": "P8600"
+    },
+    "dc/superman-and-lois": {
+      "qid": "Q93281114",
+      "show_id": 44751,
+      "via": "P8600"
+    },
+    "dc/superman-red-son-motion-comic": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/superman-the-animated-series": {
+      "qid": "Q1277432",
+      "show_id": 1957,
+      "via": "P8600"
+    },
+    "dc/swamp-thing-1990-tv": {
+      "qid": "Q2024136",
+      "show_id": 15110,
+      "via": "P8600"
+    },
+    "dc/swamp-thing-1991-animated": {
+      "qid": "Q3051963",
+      "show_id": 28715,
+      "via": "P8600"
+    },
+    "dc/swamp-thing-2019": {
+      "qid": "Q59387732",
+      "show_id": 36568,
+      "via": "P8600"
+    },
+    "dc/sweet-tooth": {
+      "qid": "Q104762388",
+      "show_id": 39764,
+      "via": "P8600"
+    },
+    "dc/teen-titans-2003": {
+      "qid": "Q638600",
+      "show_id": 765,
+      "via": "P8600"
+    },
+    "dc/teen-titans-go": {
+      "qid": "Q3809524",
+      "show_id": 706,
+      "via": "P8600"
+    },
+    "dc/the-batman-2004": {
+      "qid": "Q635933",
+      "show_id": 481,
+      "via": "P8600"
+    },
+    "dc/the-flash-1990-tv": {
+      "qid": "Q1031248",
+      "show_id": 528,
+      "via": "P8600"
+    },
+    "dc/the-flash-2014": {
+      "qid": "Q15711398",
+      "show_id": 13,
+      "via": "P8600"
+    },
+    "dc/the-flash-stretched-scenes": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/the-new-batman-adventures": {
+      "qid": "Q2362994",
+      "show_id": 5951,
+      "via": "P8600"
+    },
+    "dc/the-penguin": {
+      "qid": "Q111189743",
+      "show_id": 60920,
+      "via": "P8600"
+    },
+    "dc/the-people-v-gorilla-grodd": {
+      "qid": "Q141398080",
+      "show_id": 86154,
+      "via": "P8600"
+    },
+    "dc/the-sandman": {
+      "qid": "Q92590789",
+      "show_id": 42827,
+      "via": "P8600"
+    },
+    "dc/the-secrets-of-isis": {
+      "qid": "Q7763189",
+      "show_id": 14680,
+      "via": "P8600"
+    },
+    "dc/the-zeta-project": {
+      "qid": "Q2555917",
+      "show_id": 4064,
+      "via": "P8600"
+    },
+    "dc/titans": {
+      "qid": "Q38542856",
+      "show_id": 27557,
+      "via": "P8600"
+    },
+    "dc/vixen": {
+      "qid": "Q20035735",
+      "show_id": 2752,
+      "via": "P8600"
+    },
+    "dc/watchmen-2019": {
+      "qid": "Q56153643",
+      "show_id": 29575,
+      "via": "P8600"
+    },
+    "dc/watchmen-motion-comic": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dc/wildcats-1994": {
+      "qid": "Q3824162",
+      "show_id": 9684,
+      "via": "P8600"
+    },
+    "dc/wonder-woman-tv": {
+      "qid": "Q1247495",
+      "show_id": 1341,
+      "via": "P8600"
+    },
+    "dc/worlds-greatest-super-friends": {
+      "qid": "Q7775883",
+      "show_id": 22104,
+      "via": "P8600"
+    },
+    "dc/y-the-last-man": {
+      "qid": "Q62419394",
+      "show_id": 42668,
+      "via": "P8600"
+    },
+    "dc/young-justice": {
+      "qid": "Q785430",
+      "show_id": 689,
+      "via": "P8600"
+    },
+    "death-note/death-note-2015-drama": {
+      "qid": "Q19961524",
+      "show_id": 4712,
+      "via": "P8600"
+    },
+    "death-note/death-note-anime": {
+      "qid": "Q718624",
+      "show_id": 40,
+      "via": "P8600"
+    },
+    "death-note/death-note-new-generation": {
+      "qid": "Q23013583",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5058340",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "demon-slayer/demon-slayer-tv": {
+      "qid": "Q63350570",
+      "show_id": 41469,
+      "via": "P8600"
+    },
+    "despicable-me/minion-mini-movies": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "despicable-me/saturday-morning-minions": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "detective-conan/detective-conan-anime": {
+      "qid": "Q5363072",
+      "show_id": 5429,
+      "via": "P8600"
+    },
+    "devil-may-cry/devil-may-cry-netflix": {
+      "qid": "Q122898407",
+      "show_id": 71529,
+      "via": "P8600"
+    },
+    "dexter/dexter": {
+      "qid": "Q23577",
+      "show_id": 161,
+      "via": "P8600"
+    },
+    "dexter/dexter-early-cuts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "dexter/dexter-new-blood": {
+      "qid": "Q107132222",
+      "show_id": 58846,
+      "via": "P8600"
+    },
+    "dexter/dexter-original-sin": {
+      "qid": "Q126075054",
+      "show_id": 67316,
+      "via": "P8600"
+    },
+    "dexter/dexter-resurrection": {
+      "qid": "Q127919404",
+      "show_id": 78665,
+      "via": "P8600"
+    },
+    "digimon/digimon-adventure-02": {
+      "qid": "Q715731",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0243694",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "digimon/digimon-adventure-1999": {
+      "qid": "Q689114",
+      "show_id": 1517,
+      "via": "P345",
+      "imdb": "tt0210418"
+    },
+    "digimon/digimon-adventure-2020": {
+      "qid": "Q83133117",
+      "show_id": 46518,
+      "via": "P8600"
+    },
+    "digimon/digimon-beatbreak": {
+      "qid": "Q133443442",
+      "show_id": 86361,
+      "via": "P8600"
+    },
+    "digimon/digimon-data-squad": {
+      "qid": "Q666569",
+      "show_id": 60790,
+      "via": "P8600"
+    },
+    "digimon/digimon-frontier": {
+      "qid": "Q311940",
+      "show_id": 60789,
+      "via": "P8600"
+    },
+    "digimon/digimon-fusion": {
+      "qid": "Q275676",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1783878",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "digimon/digimon-ghost-game": {
+      "qid": "Q107746042",
+      "show_id": 57957,
+      "via": "P8600"
+    },
+    "digimon/digimon-tamers": {
+      "qid": "Q696346",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0295080",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "digimon/digimon-universe-app-monsters": {
+      "qid": "Q24862800",
+      "show_id": 19737,
+      "via": "P8600"
+    },
+    "discworld/soul-music-1997": {
+      "qid": "Q7564267",
+      "show_id": 5051,
+      "via": "P8600"
+    },
+    "discworld/the-watch": {
+      "qid": "Q5240152",
+      "show_id": 39428,
+      "via": "P8600"
+    },
+    "discworld/wyrd-sisters-1997": {
+      "qid": "Q2036203",
+      "show_id": 5069,
+      "via": "P8600"
+    },
+    "doctor-who/class": {
+      "qid": "Q23647041",
+      "show_id": 11374,
+      "via": "P8600"
+    },
+    "doctor-who/doctor-who-1963": {
+      "qid": "Q48140758",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "doctor-who/doctor-who-2005": {
+      "qid": "Q387513",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "doctor-who/dw-dreamland": {
+      "qid": "Q3039282",
+      "show_id": 26765,
+      "via": "P8600"
+    },
+    "doctor-who/dw-pond-life": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/dw-series-6-prequels": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/dw-series-7-mini-episodes": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/dw-series-7-prequels": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/dw-series-9-prequels": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/dw-tardisodes-series-2": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/dw-the-infinite-quest": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "doctor-who/k9-2009": {
+      "qid": "Q558413",
+      "show_id": 8394,
+      "via": "P8600"
+    },
+    "doctor-who/tales-of-the-tardis": {
+      "qid": "Q126724190",
+      "show_id": 72338,
+      "via": "P8600"
+    },
+    "doctor-who/the-sarah-jane-adventures": {
+      "qid": "Q32816",
+      "show_id": 970,
+      "via": "P8600"
+    },
+    "doctor-who/the-war-between-the-land-and-the-sea": {
+      "qid": "Q130292868",
+      "show_id": 78640,
+      "via": "P8600"
+    },
+    "doctor-who/torchwood": {
+      "qid": "Q390120",
+      "show_id": 659,
+      "via": "P8600"
+    },
+    "doraemon/doraemon-anime-1973": {
+      "qid": "Q635024",
+      "show_id": 19268,
+      "via": "P8600"
+    },
+    "doraemon/doraemon-anime-1979": {
+      "qid": "Q664927",
+      "show_id": 59118,
+      "via": "P8600"
+    },
+    "doraemon/doraemon-anime-2005": {
+      "qid": "Q1136431",
+      "show_id": 55578,
+      "via": "P8600"
+    },
+    "dr-baek-universe/the-trauma-code-heroes-on-call": {
+      "qid": "Q124128670",
+      "show_id": 73789,
+      "via": "P8600"
+    },
+    "dr-stone/dr-stone-anime": {
+      "qid": "Q72554104",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "dragon-age/dragon-age-absolution": {
+      "qid": "Q115257888",
+      "show_id": 62484,
+      "via": "P8600"
+    },
+    "dragon-ball/dragon-ball": {
+      "qid": "Q239506",
+      "show_id": 2102,
+      "via": "P8600"
+    },
+    "dragon-ball/dragon-ball-daima": {
+      "qid": "Q123022503",
+      "show_id": 75093,
+      "via": "P8600"
+    },
+    "dragon-ball/dragon-ball-gt": {
+      "qid": "Q735669",
+      "show_id": 2104,
+      "via": "P8600"
+    },
+    "dragon-ball/dragon-ball-super": {
+      "qid": "Q19839121",
+      "show_id": 2368,
+      "via": "P8600"
+    },
+    "dragon-ball/dragon-ball-z": {
+      "qid": "Q477916",
+      "show_id": 2103,
+      "via": "P8600"
+    },
+    "dune/dune-2000-miniseries": {
+      "qid": "Q987305",
+      "show_id": 1101,
+      "via": "P8600"
+    },
+    "dune/dune-children-miniseries": {
+      "qid": "Q1072774",
+      "show_id": 1076,
+      "via": "P8600"
+    },
+    "dune/dune-prophecy": {
+      "qid": "Q64969653",
+      "show_id": 42846,
+      "via": "P8600"
+    },
+    "dungeons-and-dragons/dnd-cartoon-1983-series": {
+      "qid": "Q715777",
+      "show_id": 1129,
+      "via": "P8600"
+    },
+    "dungeons-and-dragons/dnd-honor-among-thieves-tv-spinoff": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "eleceed/eleceed-anime": {
+      "qid": "Q109458954",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "evangelion/eva-tv": {
+      "qid": "Q662",
+      "show_id": 1925,
+      "via": "P8600"
+    },
+    "evil-dead/ash-vs-evil-dead": {
+      "qid": "Q19952911",
+      "show_id": 2427,
+      "via": "P8600"
+    },
+    "fairy-tail/fairy-tail-100-years-quest-anime": {
+      "qid": "Q55919001",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "fairy-tail/fairy-tail-anime": {
+      "qid": "Q16510277",
+      "show_id": 2069,
+      "via": "P8600"
+    },
+    "fallout/fallout-tv": {
+      "qid": "Q113127312",
+      "show_id": 49041,
+      "via": "P8600"
+    },
+    "family-guy/family-guy": {
+      "qid": "Q5930",
+      "show_id": 84,
+      "via": "P8600"
+    },
+    "family-guy/the-cleveland-show": {
+      "qid": "Q34397",
+      "show_id": 774,
+      "via": "P8600"
+    },
+    "fargo/fargo-tv": {
+      "qid": "Q15931555",
+      "show_id": 32,
+      "via": "P8600"
+    },
+    "fast-furious/spy-racers": {
+      "qid": "Q55611494",
+      "show_id": 42592,
+      "via": "P8600"
+    },
+    "fate/carnival-phantasm": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "fate/fate-apocrypha-anime": {
+      "qid": "Q2812231",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "fate/fate-case-files-anime": {
+      "qid": "Q24887029",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "fate/fate-extra-last-encore": {
+      "qid": "Q42317862",
+      "show_id": 33666,
+      "via": "P8600"
+    },
+    "fate/fate-grand-order-babylonia": {
+      "qid": "Q65087627",
+      "show_id": 43297,
+      "via": "P8600"
+    },
+    "fate/fate-prisma-illya-anime": {
+      "qid": "Q182652",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "fate/fate-stay-night-2006": {
+      "qid": "Q857823",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "fate/fate-stay-night-ubw-tv": {
+      "qid": "Q19980978",
+      "show_id": 1946,
+      "via": "P8600"
+    },
+    "fate/fate-strange-fake-anime": {
+      "qid": "Q11200035",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "fate/fate-zero-anime": {
+      "qid": "Q96500220",
+      "show_id": 10370,
+      "via": "P8600"
+    },
+    "fate/todays-menu-for-the-emiya-family": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "final-fantasy/brotherhood-ff-xv": {
+      "qid": "Q23697752",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5595178",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "final-fantasy/ff-legend-of-the-crystals": {
+      "qid": "Q2568665",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0196692",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "firefly/firefly": {
+      "qid": "Q11622",
+      "show_id": 180,
+      "via": "P8600"
+    },
+    "foundation/foundation-tv": {
+      "qid": "Q56281007",
+      "show_id": 35951,
+      "via": "P8600"
+    },
+    "friday-the-13th/crystal-lake": {
+      "qid": "Q135166893",
+      "show_id": 64960,
+      "via": "P8600"
+    },
+    "friends/friends": {
+      "qid": "Q79784",
+      "show_id": 431,
+      "via": "P8600"
+    },
+    "friends/joey": {
+      "qid": "Q319817",
+      "show_id": 660,
+      "via": "P8600"
+    },
+    "frieren/frieren-anime": {
+      "qid": "Q115792176",
+      "show_id": 69956,
+      "via": "P8600"
+    },
+    "fringe/fringe": {
+      "qid": "Q3815",
+      "show_id": 158,
+      "via": "P8600"
+    },
+    "frozen/at-home-with-olaf": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "frozen/olaf-presents": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "fullmetal-alchemist/fma-2003-anime": {
+      "qid": "Q711257",
+      "show_id": 4297,
+      "via": "P8600"
+    },
+    "fullmetal-alchemist/fma-brotherhood": {
+      "qid": "Q437808",
+      "show_id": 2071,
+      "via": "P8600"
+    },
+    "futurama/futurama": {
+      "qid": "Q73622",
+      "show_id": 538,
+      "via": "P8600"
+    },
+    "gamera/gamera-rebirth": {
+      "qid": "Q117310079",
+      "show_id": 70064,
+      "via": "P8600"
+    },
+    "ghost-in-the-shell/gits-2026": {
+      "qid": "Q126095177",
+      "show_id": 90589,
+      "via": "P8600"
+    },
+    "ghost-in-the-shell/gits-arise": {
+      "qid": "Q13511909",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ghost-in-the-shell/gits-sac": {
+      "qid": "Q1776982",
+      "show_id": 1935,
+      "via": "P8600"
+    },
+    "ghost-in-the-shell/gits-sac-2045": {
+      "qid": "Q89383919",
+      "show_id": 39990,
+      "via": "P8600"
+    },
+    "ghostbusters/extreme-ghostbusters": {
+      "qid": "Q471531",
+      "show_id": 8340,
+      "via": "P8600"
+    },
+    "ghostbusters/the-real-ghostbusters": {
+      "qid": "Q733938",
+      "show_id": 4299,
+      "via": "P8600"
+    },
+    "gi-joe/gij-dic-series": {
+      "qid": "Q5512028",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0337762",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "gi-joe/gij-extreme": {
+      "qid": "Q5512057",
+      "show_id": 23661,
+      "via": "P8600"
+    },
+    "gi-joe/gij-renegades": {
+      "qid": "Q2082642",
+      "show_id": 23545,
+      "via": "P8600"
+    },
+    "gi-joe/gij-resolute": {
+      "qid": "Q5512045",
+      "show_id": 54840,
+      "via": "P8600"
+    },
+    "gi-joe/gij-sigma-6": {
+      "qid": "Q5512048",
+      "show_id": 18555,
+      "via": "P8600"
+    },
+    "gi-joe/gij-sunbow-series": {
+      "qid": "Q719146",
+      "show_id": 6880,
+      "via": "P8600"
+    },
+    "godzilla-kong/chibi-godzilla-raids-again": {
+      "qid": "Q117713351",
+      "show_id": 69650,
+      "via": "P8600"
+    },
+    "godzilla-kong/godziban": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "godzilla-kong/godziburst": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "godzilla-kong/godzilla-hanna-barbera": {
+      "qid": "Q2406442",
+      "show_id": 9709,
+      "via": "P8600"
+    },
+    "godzilla-kong/godzilla-island": {
+      "qid": "Q941750",
+      "show_id": 76142,
+      "via": "P8600"
+    },
+    "godzilla-kong/godzilla-singular-point": {
+      "qid": "Q100977481",
+      "show_id": 51029,
+      "via": "P8600"
+    },
+    "godzilla-kong/godzilla-the-series": {
+      "qid": "Q2583799",
+      "show_id": 9708,
+      "via": "P8600"
+    },
+    "godzilla-kong/godzilland": {
+      "qid": "Q65049733",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt10519754",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "godzilla-kong/kong-king-of-the-apes": {
+      "qid": "Q24278800",
+      "show_id": 11918,
+      "via": "P8600"
+    },
+    "godzilla-kong/kong-the-animated-series": {
+      "qid": "Q2345280",
+      "show_id": 69667,
+      "via": "P8600"
+    },
+    "godzilla-kong/monarch-legacy-of-monsters": {
+      "qid": "Q113114887",
+      "show_id": 60090,
+      "via": "P8600"
+    },
+    "godzilla-kong/skull-island-series": {
+      "qid": "Q118641155",
+      "show_id": 53162,
+      "via": "P8600"
+    },
+    "godzilla-kong/the-king-kong-show": {
+      "qid": "Q1628294",
+      "show_id": 21967,
+      "via": "P8600"
+    },
+    "godzilla-kong/zone-fighter": {
+      "qid": "Q943185",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0069625",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "goosebumps/goosebumps-1995-tv": {
+      "qid": "Q32824",
+      "show_id": 9546,
+      "via": "P8600"
+    },
+    "goosebumps/goosebumps-2023-tv": {
+      "qid": "Q115035452",
+      "show_id": 60343,
+      "via": "P8600"
+    },
+    "gravity-falls/gravity-falls": {
+      "qid": "Q550555",
+      "show_id": 396,
+      "via": "P8600"
+    },
+    "greys-anatomy/greys-anatomy": {
+      "qid": "Q438406",
+      "show_id": 67,
+      "via": "P8600"
+    },
+    "greys-anatomy/private-practice": {
+      "qid": "Q283393",
+      "show_id": 770,
+      "via": "P8600"
+    },
+    "greys-anatomy/station-19": {
+      "qid": "Q47497143",
+      "show_id": 34577,
+      "via": "P8600"
+    },
+    "gundam/08th-ms-team": {
+      "qid": "Q2201877",
+      "show_id": 25361,
+      "via": "P8600"
+    },
+    "gundam/build-divers": {
+      "qid": "Q48539751",
+      "show_id": 35249,
+      "via": "P8600"
+    },
+    "gundam/build-divers-rerise": {
+      "qid": "Q66023719",
+      "show_id": 44380,
+      "via": "P8600"
+    },
+    "gundam/build-fighters": {
+      "qid": "Q14092000",
+      "show_id": 5362,
+      "via": "P8600"
+    },
+    "gundam/build-fighters-battlogue": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "gundam/build-fighters-try": {
+      "qid": "Q18059408",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt4061284",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "gundam/build-metaverse": {
+      "qid": "Q122980957",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt31108359",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "gundam/endless-waltz": {
+      "qid": "Q1186878",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0260191",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "gundam/g-gundam": {
+      "qid": "Q716172",
+      "show_id": 5247,
+      "via": "P8600"
+    },
+    "gundam/gquuuuuux": {
+      "qid": "Q131383827",
+      "show_id": 82402,
+      "via": "P8600"
+    },
+    "gundam/gundam-00": {
+      "qid": "Q696062",
+      "show_id": 5366,
+      "via": "P8600"
+    },
+    "gundam/gundam-0080": {
+      "qid": "Q2466311",
+      "show_id": 52775,
+      "via": "P8600"
+    },
+    "gundam/gundam-0083": {
+      "qid": "Q2271087",
+      "show_id": 49164,
+      "via": "P8600"
+    },
+    "gundam/gundam-age": {
+      "qid": "Q2412759",
+      "show_id": 5367,
+      "via": "P8600"
+    },
+    "gundam/gundam-seed": {
+      "qid": "Q696206",
+      "show_id": 5365,
+      "via": "P8600"
+    },
+    "gundam/gundam-seed-destiny": {
+      "qid": "Q286569",
+      "show_id": 5361,
+      "via": "P8600"
+    },
+    "gundam/gundam-the-origin": {
+      "qid": "Q1403072",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "gundam/gundam-thunderbolt": {
+      "qid": "Q11544427",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "gundam/gundam-unicorn": {
+      "qid": "Q2605967",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "gundam/gundam-wing": {
+      "qid": "Q711148",
+      "show_id": 5241,
+      "via": "P8600"
+    },
+    "gundam/gundam-x": {
+      "qid": "Q2014012",
+      "show_id": 5363,
+      "via": "P8600"
+    },
+    "gundam/gundam-zz": {
+      "qid": "Q702643",
+      "show_id": 5245,
+      "via": "P8600"
+    },
+    "gundam/iron-blooded-orphans": {
+      "qid": "Q20668445",
+      "show_id": 5168,
+      "via": "P8600"
+    },
+    "gundam/mobile-suit-gundam": {
+      "qid": "Q1134906",
+      "show_id": 5242,
+      "via": "P8600"
+    },
+    "gundam/ms-igloo": {
+      "qid": "Q2065243",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "gundam/reconguista-in-g": {
+      "qid": "Q15972336",
+      "show_id": 5369,
+      "via": "P8600"
+    },
+    "gundam/requiem-for-vengeance": {
+      "qid": "Q120231924",
+      "show_id": 73195,
+      "via": "P8600"
+    },
+    "gundam/seed-stargazer": {
+      "qid": "Q2543496",
+      "show_id": 91750,
+      "via": "P8600"
+    },
+    "gundam/turn-a-gundam": {
+      "qid": "Q2352026",
+      "show_id": 5364,
+      "via": "P8600"
+    },
+    "gundam/twilight-axis": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "gundam/victory-gundam": {
+      "qid": "Q590129",
+      "show_id": 5246,
+      "via": "P8600"
+    },
+    "gundam/witch-from-mercury": {
+      "qid": "Q109252646",
+      "show_id": 61323,
+      "via": "P8600"
+    },
+    "gundam/zeta-gundam": {
+      "qid": "Q698745",
+      "show_id": 5244,
+      "via": "P8600"
+    },
+    "haikyu/haikyu-anime": {
+      "qid": "Q326642",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "halo/halo-forward-unto-dawn": {
+      "qid": "Q1653800",
+      "show_id": 1017,
+      "via": "P8600"
+    },
+    "halo/halo-landfall": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "halo/halo-nightfall": {
+      "qid": "Q1747150",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "halo/halo-tv": {
+      "qid": "Q55279915",
+      "show_id": 35158,
+      "via": "P8600"
+    },
+    "heroes/heroes": {
+      "qid": "Q83401",
+      "show_id": 134,
+      "via": "P8600"
+    },
+    "heroes/heroes-destiny": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "heroes/heroes-reborn": {
+      "qid": "Q18957824",
+      "show_id": 1415,
+      "via": "P8600"
+    },
+    "his-dark-materials/hdm-bbc-hbo-series": {
+      "qid": "Q56195117",
+      "show_id": 7626,
+      "via": "P8600"
+    },
+    "hotel-transylvania/hotel-transylvania-motel": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "hotel-transylvania/hotel-transylvania-the-series": {
+      "qid": "Q27645647",
+      "show_id": 28426,
+      "via": "P8600"
+    },
+    "house/house-md": {
+      "qid": "Q23558",
+      "show_id": 118,
+      "via": "P8600"
+    },
+    "how-i-met-your-mother/how-i-met-your-father": {
+      "qid": "Q108619693",
+      "show_id": 54887,
+      "via": "P8600"
+    },
+    "how-i-met-your-mother/how-i-met-your-mother": {
+      "qid": "Q147235",
+      "show_id": 171,
+      "via": "P8600"
+    },
+    "how-to-train-your-dragon/dragons-nine-realms": {
+      "qid": "Q110516852",
+      "show_id": 58338,
+      "via": "P8600"
+    },
+    "how-to-train-your-dragon/dragons-rescue-riders": {
+      "qid": "Q67012759",
+      "show_id": 43787,
+      "via": "P8600"
+    },
+    "how-to-train-your-dragon/dragons-tv": {
+      "qid": "Q276990",
+      "show_id": 1266,
+      "via": "P8600"
+    },
+    "hunter-x-hunter/hunter-x-hunter-1999": {
+      "qid": "Q21232458",
+      "show_id": 1537,
+      "via": "P8600"
+    },
+    "hunter-x-hunter/hunter-x-hunter-2011": {
+      "qid": "Q70209136",
+      "show_id": 1536,
+      "via": "P8600"
+    },
+    "hunter-x-hunter/hunter-x-hunter-ova": {
+      "qid": "Q3728734",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ice-age/ice-age-scrat-tales": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "indiana-jones/young-indiana-jones-chronicles": {
+      "qid": "Q685962",
+      "show_id": 1040,
+      "via": "P8600"
+    },
+    "invincible/invincible-tv": {
+      "qid": "Q55614601",
+      "show_id": 37196,
+      "via": "P8600"
+    },
+    "jack-reacher/reacher-neagley": {
+      "qid": "Q132661267",
+      "show_id": 82707,
+      "via": "P8600"
+    },
+    "jack-reacher/reacher-series": {
+      "qid": "Q109901438",
+      "show_id": 43031,
+      "via": "P8600"
+    },
+    "jack-ryan/jack-ryan-tv": {
+      "qid": "Q27062250",
+      "show_id": 5079,
+      "via": "P8600"
+    },
+    "john-wick/the-continental": {
+      "qid": "Q47287975",
+      "show_id": 34364,
+      "via": "P8600"
+    },
+    "jojo/jojo-anime": {
+      "qid": "Q28930028",
+      "show_id": 8287,
+      "via": "P8600"
+    },
+    "jojo/jojo-ova": {
+      "qid": "Q6204056",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0248119",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "jojo/jojo-rohan-drama": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "jojo/jojo-steel-ball-run-anime": {
+      "qid": "Q133859292",
+      "show_id": 90817,
+      "via": "P8600"
+    },
+    "jujutsu-kaisen/jujutsu-kaisen-tv": {
+      "qid": "Q98836216",
+      "show_id": 48450,
+      "via": "P8600"
+    },
+    "jumanji/jumanji-the-animated-series": {
+      "qid": "Q2734251",
+      "show_id": 8367,
+      "via": "P8600"
+    },
+    "jurassic-park/jp-lego-legend-of-isla-nublar-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "jurassic-park/jw-camp-cretaceous": {
+      "qid": "Q96390384",
+      "show_id": 42435,
+      "via": "P8600"
+    },
+    "jurassic-park/jw-chaos-theory": {
+      "qid": "Q125422428",
+      "show_id": 74883,
+      "via": "P8600"
+    },
+    "jurassic-park/jw-employee-orientation-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "kagurabachi/kagurabachi-anime": {
+      "qid": "Q122713274",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "kamen-rider/kamen-rider-1971": {
+      "qid": "Q1982608",
+      "show_id": 10848,
+      "via": "P8600"
+    },
+    "kamen-rider/kamen-rider-555": {
+      "qid": "Q1150933",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0401021",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-agito": {
+      "qid": "Q768981",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0346311",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-amazon": {
+      "qid": "Q1193496",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156212",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-black": {
+      "qid": "Q775743",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156213",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-black-rx": {
+      "qid": "Q1193499",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0151178",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-blade": {
+      "qid": "Q1201321",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1491939",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-build": {
+      "qid": "Q36932214",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt6982472",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-decade": {
+      "qid": "Q645130",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1473235",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-deno": {
+      "qid": "Q1154476",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0997404",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-dragon-knight": {
+      "qid": "Q664260",
+      "show_id": 26711,
+      "via": "P8600"
+    },
+    "kamen-rider/kamen-rider-drive": {
+      "qid": "Q17502389",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt3786488",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-exaid": {
+      "qid": "Q26203725",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5813014",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-fourze": {
+      "qid": "Q1343566",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt2074027",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-gaim": {
+      "qid": "Q14258203",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt3079058",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-gavv": {
+      "qid": "Q129988010",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt32333001",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-geats": {
+      "qid": "Q113187487",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt20758104",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-ghost": {
+      "qid": "Q20687831",
+      "show_id": 85473,
+      "via": "P8600"
+    },
+    "kamen-rider/kamen-rider-gotchard": {
+      "qid": "Q118592563",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt27830205",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-hibiki": {
+      "qid": "Q1192800",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0454653",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-kabuto": {
+      "qid": "Q630860",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0875947",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-kiva": {
+      "qid": "Q1150946",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1526067",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-kuuga": {
+      "qid": "Q1152075",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0188340",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-my-th": {
+      "qid": "Q577752",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "kamen-rider/kamen-rider-ooo": {
+      "qid": "Q135245",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1825371",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-revice": {
+      "qid": "Q107657377",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt14893284",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-ryuki": {
+      "qid": "Q661731",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0419343",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-saber": {
+      "qid": "Q96619762",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt12605548",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-skyrider": {
+      "qid": "Q528175",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156671",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-stronger": {
+      "qid": "Q1204069",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156672",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-super-1": {
+      "qid": "Q1359537",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156673",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-v3": {
+      "qid": "Q1193512",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156675",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-w": {
+      "qid": "Q1193466",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1483620",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-wizard": {
+      "qid": "Q1372163",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt2238472",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-x": {
+      "qid": "Q602452",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0156678",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-zeroone": {
+      "qid": "Q65059468",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt10333650",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-zeztz": {
+      "qid": "Q135420988",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt37532884",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/kamen-rider-zio": {
+      "qid": "Q55594303",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt8716268",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kamen-rider/masked-rider": {
+      "qid": "Q738633",
+      "show_id": 20275,
+      "via": "P8600"
+    },
+    "kang-full-universe/light-shop-disney": {
+      "qid": "Q124616105",
+      "show_id": 74807,
+      "via": "P8600"
+    },
+    "kang-full-universe/moving-disney": {
+      "qid": "Q109317559",
+      "show_id": 64111,
+      "via": "P8600"
+    },
+    "karate-kid/cobra-kai": {
+      "qid": "Q48326845",
+      "show_id": 30960,
+      "via": "P8600"
+    },
+    "kingdom-manga/kingdom-hara-anime": {
+      "qid": "Q25222610",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "kingdom/kingdom": {
+      "qid": "Q30947892",
+      "show_id": 26153,
+      "via": "P8600"
+    },
+    "kingdom/kingdom-ashin-of-the-north": {
+      "qid": "Q30947892",
+      "show_id": 26153,
+      "via": "P8600"
+    },
+    "krrish/j-bole-toh-jadoo": {
+      "qid": "Q55614761",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt21880044",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "kung-fu-panda/kfp-dragon-knight": {
+      "qid": "Q113078367",
+      "show_id": 61092,
+      "via": "P8600"
+    },
+    "kung-fu-panda/kfp-legends-of-awesomeness": {
+      "qid": "Q94428",
+      "show_id": 4039,
+      "via": "P8600"
+    },
+    "kung-fu-panda/kfp-paws-of-destiny": {
+      "qid": "Q53939029",
+      "show_id": 39771,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order": {
+      "qid": "Q321423",
+      "show_id": 562,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-ci": {
+      "qid": "Q1055728",
+      "show_id": 786,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-la": {
+      "qid": "Q624607",
+      "show_id": 867,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-oc": {
+      "qid": "Q96475073",
+      "show_id": 48631,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-svu": {
+      "qid": "Q218567",
+      "show_id": 103,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-tbj": {
+      "qid": "Q1247414",
+      "show_id": 3283,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-toronto-ci": {
+      "qid": "Q123111703",
+      "show_id": 69139,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-true-crime": {
+      "qid": "Q30644089",
+      "show_id": 15291,
+      "via": "P8600"
+    },
+    "law-and-order/law-and-order-uk": {
+      "qid": "Q624604",
+      "show_id": 1262,
+      "via": "P8600"
+    },
+    "law-and-order/paris-enquetes-criminelles": {
+      "qid": "Q1580327",
+      "show_id": 3290,
+      "via": "P8600"
+    },
+    "lego/dreamzzz": {
+      "qid": "Q118906062",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/galidor": {
+      "qid": "Q5518571",
+      "show_id": 19267,
+      "via": "P8600"
+    },
+    "lego/hero-factory": {
+      "qid": "Q16743679",
+      "show_id": 32032,
+      "via": "P8600"
+    },
+    "lego/legends-of-chima": {
+      "qid": "Q4356942",
+      "show_id": 12128,
+      "via": "P8600"
+    },
+    "lego/lego-bionicle-the-journey-to-one": {
+      "qid": "Q6564032",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/lego-city-adventures": {
+      "qid": "Q65121700",
+      "show_id": 42183,
+      "via": "P8600"
+    },
+    "lego/lego-elves-secrets-of-elvendale": {
+      "qid": "Q20647602",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/lego-elves-specials": {
+      "qid": "Q20647602",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/lego-friends-girls-on-a-mission": {
+      "qid": "Q26218295",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/lego-friends-of-heartlake-city": {
+      "qid": "Q26218295",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/lego-friends-power-of-friendship": {
+      "qid": "Q26218295",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/lego-friends-the-next-chapter": {
+      "qid": "Q26218295",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "lego/monkie-kid": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "lego/nexo-knights": {
+      "qid": "Q21866835",
+      "show_id": 10104,
+      "via": "P8600"
+    },
+    "lego/ninjago-dragons-rising": {
+      "qid": "Q118109722",
+      "show_id": 68439,
+      "via": "P8600"
+    },
+    "lego/ninjago-tv": {
+      "qid": "Q851818",
+      "show_id": 18374,
+      "via": "P8600"
+    },
+    "lego/unikitty": {
+      "qid": "Q42529787",
+      "show_id": 32984,
+      "via": "P8600"
+    },
+    "lethal-weapon/lethal-weapon-tv": {
+      "qid": "Q24070370",
+      "show_id": 5495,
+      "via": "P8600"
+    },
+    "like-a-dragon/like-a-dragon-yakuza-tv": {
+      "qid": "Q126362843",
+      "show_id": 77546,
+      "via": "P8600"
+    },
+    "lost/lost": {
+      "qid": "Q23567",
+      "show_id": 123,
+      "via": "P8600"
+    },
+    "lost/lost-missing-pieces": {
+      "qid": "Q2707595",
+      "show_id": 26631,
+      "via": "P8600"
+    },
+    "lupin-iii/lupin-fujiko-mine": {
+      "qid": "Q3820520",
+      "show_id": 18993,
+      "via": "P8600"
+    },
+    "lupin-iii/lupin-part1": {
+      "qid": "Q5389984",
+      "show_id": 11407,
+      "via": "P8600"
+    },
+    "lupin-iii/lupin-part2": {
+      "qid": "Q1158788",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0159192",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "lupin-iii/lupin-part3": {
+      "qid": "Q5390008",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0159176",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "lupin-iii/lupin-part4": {
+      "qid": "Q19979507",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt4129452",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "lupin-iii/lupin-part5": {
+      "qid": "Q50870358",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt7879496",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "lupin-iii/lupin-part6": {
+      "qid": "Q106984390",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt14725340",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "lupin-iii/lupin-zero": {
+      "qid": "Q115534096",
+      "show_id": 65809,
+      "via": "P8600"
+    },
+    "macross/macross-7": {
+      "qid": "Q1883055",
+      "show_id": 9244,
+      "via": "P8600"
+    },
+    "macross/macross-7-encore": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "macross/macross-delta": {
+      "qid": "Q21120333",
+      "show_id": 11082,
+      "via": "P8600"
+    },
+    "macross/macross-dynamite-7": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "macross/macross-flash-back-2012": {
+      "qid": "Q1143838",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0159356",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "macross/macross-frontier": {
+      "qid": "Q512415",
+      "show_id": 9104,
+      "via": "P8600"
+    },
+    "macross/macross-ii-lovers-again": {
+      "qid": "Q2663931",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0113726",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "macross/macross-plus": {
+      "qid": "Q2384898",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0110426",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "macross/macross-zero": {
+      "qid": "Q1647501",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0353685",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "macross/super-dimension-fortress-macross": {
+      "qid": "Q702373",
+      "show_id": 36395,
+      "via": "P8600"
+    },
+    "madagascar/all-hail-king-julien": {
+      "qid": "Q18636697",
+      "show_id": 4036,
+      "via": "P8600"
+    },
+    "madagascar/penguins-tv": {
+      "qid": "Q323335",
+      "show_id": 4037,
+      "via": "P8600"
+    },
+    "marvel/agatha-all-along": {
+      "qid": "Q108837156",
+      "show_id": 58948,
+      "via": "P8600"
+    },
+    "marvel/agent-carter-series": {
+      "qid": "Q16860023",
+      "show_id": 336,
+      "via": "P8600"
+    },
+    "marvel/agents-of-shield": {
+      "qid": "Q537911",
+      "show_id": 31,
+      "via": "P8600"
+    },
+    "marvel/agents-of-shield-slingshot": {
+      "qid": "Q27971960",
+      "show_id": 23460,
+      "via": "P8600"
+    },
+    "marvel/avengers-assemble": {
+      "qid": "Q3896442",
+      "show_id": 2540,
+      "via": "P8600"
+    },
+    "marvel/avengers-black-panthers-quest": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "marvel/blade-the-series": {
+      "qid": "Q583870",
+      "show_id": 455,
+      "via": "P8600"
+    },
+    "marvel/captain-america-1944": {
+      "qid": "Q1421609",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0036697",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "marvel/cloak-and-dagger": {
+      "qid": "Q28736747",
+      "show_id": 15307,
+      "via": "P8600"
+    },
+    "marvel/daredevil": {
+      "qid": "Q16977365",
+      "show_id": 1369,
+      "via": "P8600"
+    },
+    "marvel/daredevil-born-again": {
+      "qid": "Q113244844",
+      "show_id": 63234,
+      "via": "P8600"
+    },
+    "marvel/echo": {
+      "qid": "Q111676994",
+      "show_id": 58950,
+      "via": "P8600"
+    },
+    "marvel/eyes-of-wakanda": {
+      "qid": "Q123953931",
+      "show_id": 73415,
+      "via": "P8600"
+    },
+    "marvel/guardians-of-the-galaxy-animated": {
+      "qid": "Q20649425",
+      "show_id": 2476,
+      "via": "P8600"
+    },
+    "marvel/hawkeye": {
+      "qid": "Q65980843",
+      "show_id": 43102,
+      "via": "P8600"
+    },
+    "marvel/helstrom": {
+      "qid": "Q70209134",
+      "show_id": 42012,
+      "via": "P8600"
+    },
+    "marvel/hit-monkey": {
+      "qid": "Q108640888",
+      "show_id": 40958,
+      "via": "P8600"
+    },
+    "marvel/hulk-and-the-agents-of-smash": {
+      "qid": "Q5935752",
+      "show_id": 3193,
+      "via": "P8600"
+    },
+    "marvel/i-am-groot": {
+      "qid": "Q108170999",
+      "show_id": 52351,
+      "via": "P8600"
+    },
+    "marvel/inhumans": {
+      "qid": "Q23781164",
+      "show_id": 22928,
+      "via": "P8600"
+    },
+    "marvel/iron-fist": {
+      "qid": "Q21148896",
+      "show_id": 2175,
+      "via": "P8600"
+    },
+    "marvel/iron-man-and-his-awesome-friends": {
+      "qid": "Q135218586",
+      "show_id": 80180,
+      "via": "P8600"
+    },
+    "marvel/iron-man-armored-adventures": {
+      "qid": "Q347947",
+      "show_id": 6893,
+      "via": "P8600"
+    },
+    "marvel/ironheart": {
+      "qid": "Q108124282",
+      "show_id": 47859,
+      "via": "P8600"
+    },
+    "marvel/jessica-jones": {
+      "qid": "Q18605540",
+      "show_id": 1370,
+      "via": "P8600"
+    },
+    "marvel/legion": {
+      "qid": "Q24279305",
+      "show_id": 6393,
+      "via": "P8600"
+    },
+    "marvel/loki": {
+      "qid": "Q64349029",
+      "show_id": 41007,
+      "via": "P8600"
+    },
+    "marvel/luke-cage": {
+      "qid": "Q20646602",
+      "show_id": 2174,
+      "via": "P8600"
+    },
+    "marvel/marvel-anime-blade": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "marvel/marvel-anime-iron-man": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "marvel/marvel-anime-wolverine": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "marvel/marvel-anime-x-men": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "marvel/marvel-zombies": {
+      "qid": "Q111382701",
+      "show_id": 58949,
+      "via": "P8600"
+    },
+    "marvel/modok": {
+      "qid": "Q85782784",
+      "show_id": 40957,
+      "via": "P8600"
+    },
+    "marvel/moon-girl-and-devil-dinosaur": {
+      "qid": "Q105562871",
+      "show_id": 53470,
+      "via": "P8600"
+    },
+    "marvel/moon-knight": {
+      "qid": "Q84712802",
+      "show_id": 43518,
+      "via": "P8600"
+    },
+    "marvel/ms-marvel": {
+      "qid": "Q84712813",
+      "show_id": 43519,
+      "via": "P8600"
+    },
+    "marvel/runaways": {
+      "qid": "Q28746336",
+      "show_id": 20172,
+      "via": "P8600"
+    },
+    "marvel/secret-invasion": {
+      "qid": "Q108441863",
+      "show_id": 52352,
+      "via": "P8600"
+    },
+    "marvel/she-hulk-attorney-at-law": {
+      "qid": "Q84712806",
+      "show_id": 43517,
+      "via": "P8600"
+    },
+    "marvel/spider-man-2017-animated": {
+      "qid": "Q28207200",
+      "show_id": 21928,
+      "via": "P8600"
+    },
+    "marvel/spidey-and-his-amazing-friends": {
+      "qid": "Q107015978",
+      "show_id": 43708,
+      "via": "P8600"
+    },
+    "marvel/the-amazing-spider-man-1977": {
+      "qid": "Q1462394",
+      "show_id": 7623,
+      "via": "P8600"
+    },
+    "marvel/the-avengers-earths-mightiest-heroes": {
+      "qid": "Q1211225",
+      "show_id": 671,
+      "via": "P8600"
+    },
+    "marvel/the-daily-bugle-web-series": {
+      "qid": "Q109068722",
+      "show_id": 86539,
+      "via": "P8600"
+    },
+    "marvel/the-defenders": {
+      "qid": "Q22988401",
+      "show_id": 2176,
+      "via": "P8600"
+    },
+    "marvel/the-falcon-and-the-winter-soldier": {
+      "qid": "Q65979734",
+      "show_id": 41749,
+      "via": "P8600"
+    },
+    "marvel/the-gifted": {
+      "qid": "Q29018745",
+      "show_id": 25948,
+      "via": "P8600"
+    },
+    "marvel/the-incredible-hulk-1977": {
+      "qid": "Q670579",
+      "show_id": 2151,
+      "via": "P8600"
+    },
+    "marvel/the-punisher": {
+      "qid": "Q27089570",
+      "show_id": 16544,
+      "via": "P8600"
+    },
+    "marvel/the-super-hero-squad-show": {
+      "qid": "Q1509756",
+      "show_id": 26545,
+      "via": "P8600"
+    },
+    "marvel/ultimate-spider-man": {
+      "qid": "Q401601",
+      "show_id": 3114,
+      "via": "P8600"
+    },
+    "marvel/visionquest": {
+      "qid": "Q126092795",
+      "show_id": 64950,
+      "via": "P8600"
+    },
+    "marvel/wandavision": {
+      "qid": "Q65980217",
+      "show_id": 41748,
+      "via": "P8600"
+    },
+    "marvel/what-if": {
+      "qid": "Q65980671",
+      "show_id": 41750,
+      "via": "P8600"
+    },
+    "marvel/whih-newsfront": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "marvel/wolverine-and-the-x-men": {
+      "qid": "Q1990905",
+      "show_id": 439,
+      "via": "P8600"
+    },
+    "marvel/wonder-man": {
+      "qid": "Q114779504",
+      "show_id": 62569,
+      "via": "P8600"
+    },
+    "marvel/x-men-97": {
+      "qid": "Q109558622",
+      "show_id": 58951,
+      "via": "P8600"
+    },
+    "marvel/x-men-the-animated-series": {
+      "qid": "Q1340065",
+      "show_id": 472,
+      "via": "P8600"
+    },
+    "marvel/your-friendly-neighborhood-spider-man": {
+      "qid": "Q113005299",
+      "show_id": 58952,
+      "via": "P8600"
+    },
+    "marvel/zodiac": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "masters-of-the-universe/motu-2002-series": {
+      "qid": "Q2345633",
+      "show_id": 4231,
+      "via": "P8600"
+    },
+    "masters-of-the-universe/motu-2021-cgi-series": {
+      "qid": "Q108549399",
+      "show_id": 45488,
+      "via": "P8600"
+    },
+    "masters-of-the-universe/motu-he-man-1983": {
+      "qid": "Q696870",
+      "show_id": 4230,
+      "via": "P8600"
+    },
+    "masters-of-the-universe/motu-new-adventures": {
+      "qid": "Q934247",
+      "show_id": 20276,
+      "via": "P8600"
+    },
+    "masters-of-the-universe/motu-revelation": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "masters-of-the-universe/motu-revolution": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "masters-of-the-universe/motu-she-ra-1985": {
+      "qid": "Q126883",
+      "show_id": 9172,
+      "via": "P8600"
+    },
+    "masters-of-the-universe/motu-she-ra-2018": {
+      "qid": "Q48731484",
+      "show_id": 37089,
+      "via": "P8600"
+    },
+    "men-in-black/men-in-black-the-series": {
+      "qid": "Q2557243",
+      "show_id": 9806,
+      "via": "P8600"
+    },
+    "middle-earth/hobitit": {
+      "qid": "Q11863501",
+      "show_id": 62543,
+      "via": "P8600"
+    },
+    "middle-earth/the-rings-of-power": {
+      "qid": "Q59149852",
+      "show_id": 33352,
+      "via": "P8600"
+    },
+    "minecraft/minecraft-animated-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "mission-impossible/mi-1966": {
+      "qid": "Q369111",
+      "show_id": 3620,
+      "via": "P8600"
+    },
+    "mission-impossible/mi-1988": {
+      "qid": "Q715107",
+      "show_id": 3621,
+      "via": "P8600"
+    },
+    "mob-psycho-100/mp100-anime": {
+      "qid": "Q60793264",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "mob-psycho-100/mp100-live-action": {
+      "qid": "Q11344543",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "money-heist/money-heist-berlin": {
+      "qid": "Q109850709",
+      "show_id": 59241,
+      "via": "P8600"
+    },
+    "money-heist/money-heist-korea": {
+      "qid": "Q107565086",
+      "show_id": 59307,
+      "via": "P8600"
+    },
+    "money-heist/money-heist-series": {
+      "qid": "Q29647346",
+      "show_id": 27436,
+      "via": "P8600"
+    },
+    "mortal-kombat/mk-legacy": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "my-hero-academia/mha-anime": {
+      "qid": "Q63686324",
+      "show_id": 13615,
+      "via": "P8600"
+    },
+    "my-hero-academia/mha-vigilantes-anime": {
+      "qid": "Q106091435",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "narcos/narcos": {
+      "qid": "Q20642206",
+      "show_id": 2705,
+      "via": "P8600"
+    },
+    "narcos/narcos-mexico": {
+      "qid": "Q55657276",
+      "show_id": 37787,
+      "via": "P8600"
+    },
+    "narnia/narnia-bbc": {
+      "qid": "Q462013",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "naruto/boruto-tv": {
+      "qid": "Q29513925",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "naruto/naruto-shippuden": {
+      "qid": "Q21882811",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "naruto/naruto-tv": {
+      "qid": "Q459938",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "national-treasure/national-treasure-edge-of-history": {
+      "qid": "Q110938022",
+      "show_id": 47928,
+      "via": "P8600"
+    },
+    "ncis/jag": {
+      "qid": "Q754197",
+      "show_id": 581,
+      "via": "P8600"
+    },
+    "ncis/ncis": {
+      "qid": "Q4525",
+      "show_id": 60,
+      "via": "P8600"
+    },
+    "ncis/ncis-hawaii": {
+      "qid": "Q106623987",
+      "show_id": 53629,
+      "via": "P8600"
+    },
+    "ncis/ncis-los-angeles": {
+      "qid": "Q6084",
+      "show_id": 72,
+      "via": "P8600"
+    },
+    "ncis/ncis-new-orleans": {
+      "qid": "Q16802335",
+      "show_id": 45,
+      "via": "P8600"
+    },
+    "ncis/ncis-new-york": {
+      "qid": "Q139380665",
+      "show_id": 91405,
+      "via": "P8600"
+    },
+    "ncis/ncis-origins": {
+      "qid": "Q125178220",
+      "show_id": 73811,
+      "via": "P8600"
+    },
+    "ncis/ncis-sydney": {
+      "qid": "Q111133839",
+      "show_id": 60547,
+      "via": "P8600"
+    },
+    "ncis/ncis-tony-ziva": {
+      "qid": "Q125899005",
+      "show_id": 76760,
+      "via": "P8600"
+    },
+    "noblesse/noblesse-anime": {
+      "qid": "Q493375",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "noblesse/noblesse-awakening": {
+      "qid": "Q493375",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "one-chicago/chicago-fire": {
+      "qid": "Q1187416",
+      "show_id": 59,
+      "via": "P8600"
+    },
+    "one-chicago/chicago-justice": {
+      "qid": "Q24068396",
+      "show_id": 12327,
+      "via": "P8600"
+    },
+    "one-chicago/chicago-med": {
+      "qid": "Q19848860",
+      "show_id": 2246,
+      "via": "P8600"
+    },
+    "one-chicago/chicago-pd": {
+      "qid": "Q13218686",
+      "show_id": 56,
+      "via": "P8600"
+    },
+    "one-piece/one-piece-anime": {
+      "qid": "Q5269483",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "one-piece/one-piece-netflix": {
+      "qid": "Q109526557",
+      "show_id": 46065,
+      "via": "P8600"
+    },
+    "one-punch-man/opm-anime": {
+      "qid": "Q25036805",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "one-second/one-second-animated-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "outlander/outlander-blood-of-my-blood": {
+      "qid": "Q125305426",
+      "show_id": 63386,
+      "via": "P8600"
+    },
+    "outlander/outlander-tv": {
+      "qid": "Q15072906",
+      "show_id": 43,
+      "via": "P8600"
+    },
+    "overgeared/overgeared-anime": {
+      "qid": "Q140041687",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ozark/ozark": {
+      "qid": "Q25205293",
+      "show_id": 13417,
+      "via": "P8600"
+    },
+    "pacific-rim/pacific-rim-the-black": {
+      "qid": "Q105206200",
+      "show_id": 53174,
+      "via": "P8600"
+    },
+    "paddington/paddington-bbc-1976": {
+      "qid": "Q4752615",
+      "show_id": 8272,
+      "via": "P8600"
+    },
+    "paddington/paddington-cinar-1997": {
+      "qid": "Q2332113",
+      "show_id": 18009,
+      "via": "P8600"
+    },
+    "paddington/paddington-hanna-barbera-1989": {
+      "qid": "Q3012922",
+      "show_id": 45807,
+      "via": "P8600"
+    },
+    "paddington/paddington-nick-2019": {
+      "qid": "Q85806336",
+      "show_id": 40993,
+      "via": "P8600"
+    },
+    "peaky-blinders/peaky-blinders": {
+      "qid": "Q14944179",
+      "show_id": 269,
+      "via": "P8600"
+    },
+    "planet-of-the-apes/before-the-dawn-of-the-apes": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "planet-of-the-apes/planet-of-the-apes-tv": {
+      "qid": "Q1836927",
+      "show_id": 1133,
+      "via": "P8600"
+    },
+    "planet-of-the-apes/return-to-the-planet-of-the-apes": {
+      "qid": "Q2134905",
+      "show_id": 6688,
+      "via": "P8600"
+    },
+    "pluribus/pluribus": {
+      "qid": "Q122155720",
+      "show_id": 86175,
+      "via": "P8600"
+    },
+    "poirot/poirot-itv-series": {
+      "qid": "Q391101",
+      "show_id": 1166,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-advanced": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-bw": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-concierge": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "pokemon/pokemon-dp": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-evolutions": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "pokemon/pokemon-generations": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "pokemon/pokemon-horizons": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-journeys": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-original": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-sm": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "pokemon/pokemon-twilight-wings": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "pokemon/pokemon-xy": {
+      "qid": "Q239937",
+      "show_id": 590,
+      "via": "P8600"
+    },
+    "prison-break/prison-break": {
+      "qid": "Q80044",
+      "show_id": 541,
+      "via": "P8600"
+    },
+    "prison-break/prison-break-proof-of-innocence": {
+      "qid": "Q2527124",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0825355",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ptj-universe/lookism-netflix-anime": {
+      "qid": "Q19161871",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ptj-universe/lookism-tencent-series": {
+      "qid": "Q19161871",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ptj-universe/viral-hit-anime": {
+      "qid": "Q110115552",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ptj-universe/viral-hit-live-action": {
+      "qid": "Q140357905",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "rambo/rambo-force-of-freedom": {
+      "qid": "Q2700068",
+      "show_id": 9809,
+      "via": "P8600"
+    },
+    "re-zero/re-zero-anime": {
+      "qid": "Q65086934",
+      "show_id": 14459,
+      "via": "P8600"
+    },
+    "reborn-rich/reborn-rich-drama": {
+      "qid": "Q110244733",
+      "show_id": 63868,
+      "via": "P8600"
+    },
+    "reborn-rich/reborn-rookie": {
+      "qid": "Q136714294",
+      "show_id": 91502,
+      "via": "P8600"
+    },
+    "resident-evil/resident-evil-infinite-darkness": {
+      "qid": "Q99672716",
+      "show_id": 50743,
+      "via": "P8600"
+    },
+    "resident-evil/resident-evil-netflix-series": {
+      "qid": "Q98769084",
+      "show_id": 46273,
+      "via": "P8600"
+    },
+    "rick-and-morty/rick-and-morty": {
+      "qid": "Q15659308",
+      "show_id": 216,
+      "via": "P8600"
+    },
+    "rick-and-morty/rick-and-morty-the-anime": {
+      "qid": "Q116508000",
+      "show_id": 62220,
+      "via": "P8600"
+    },
+    "rick-and-morty/rick-and-morty-the-anime-short-films": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "rick-and-morty/rm-non-canonical-adventures": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "rick-and-morty/rm-other-online-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "riordan/percy-jackson-and-the-olympians-tv": {
+      "qid": "Q96749211",
+      "show_id": 48108,
+      "via": "P8600"
+    },
+    "robocop/robocop-alpha-commando": {
+      "qid": "Q1619207",
+      "show_id": 9914,
+      "via": "P8600"
+    },
+    "robocop/robocop-animated-1988": {
+      "qid": "Q5548315",
+      "show_id": 9913,
+      "via": "P8600"
+    },
+    "robocop/robocop-live-1994": {
+      "qid": "Q762962",
+      "show_id": 1907,
+      "via": "P8600"
+    },
+    "robocop/robocop-prime-directives": {
+      "qid": "Q3279701",
+      "show_id": 1908,
+      "via": "P8600"
+    },
+    "robotech/robotech-tv-series": {
+      "qid": "Q7353404",
+      "show_id": 6278,
+      "via": "P8600"
+    },
+    "rush-hour/rush-hour-tv": {
+      "qid": "Q18483020",
+      "show_id": 3076,
+      "via": "P8600"
+    },
+    "sailor-moon/sailor-moon-1992": {
+      "qid": "Q704353",
+      "show_id": 5476,
+      "via": "P8600"
+    },
+    "sailor-moon/sailor-moon-crystal": {
+      "qid": "Q16138249",
+      "show_id": 5261,
+      "via": "P8600"
+    },
+    "sailor-moon/sailor-moon-pgsm": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "sakamoto-days/sakamoto-days-tv": {
+      "qid": "Q126127689",
+      "show_id": 77383,
+      "via": "P8600"
+    },
+    "scooby-doo/a-pup-named-scooby-doo": {
+      "qid": "Q279189",
+      "show_id": 4796,
+      "via": "P8600"
+    },
+    "scooby-doo/be-cool-scooby-doo": {
+      "qid": "Q17508236",
+      "show_id": 5682,
+      "via": "P8600"
+    },
+    "scooby-doo/scooby-doo-and-scrappy-doo": {
+      "qid": "Q579082",
+      "show_id": 32036,
+      "via": "P345",
+      "imdb": "tt0083475"
+    },
+    "scooby-doo/scooby-doo-dynomutt-hour": {
+      "qid": "Q2212764",
+      "show_id": 12807,
+      "via": "P345",
+      "imdb": "tt0074053"
+    },
+    "scooby-doo/scooby-doo-mystery-incorporated": {
+      "qid": "Q680462",
+      "show_id": 2711,
+      "via": "P8600"
+    },
+    "scooby-doo/scooby-doo-new-movies": {
+      "qid": "Q1188675",
+      "show_id": 4286,
+      "via": "P8600"
+    },
+    "scooby-doo/scooby-doo-where-are-you": {
+      "qid": "Q936279",
+      "show_id": 3358,
+      "via": "P8600"
+    },
+    "scooby-doo/shaggy-and-scooby-doo-get-a-clue": {
+      "qid": "Q848677",
+      "show_id": 12810,
+      "via": "P8600"
+    },
+    "scooby-doo/the-13-ghosts-of-scooby-doo": {
+      "qid": "Q1076646",
+      "show_id": 7452,
+      "via": "P8600"
+    },
+    "scooby-doo/whats-new-scooby-doo": {
+      "qid": "Q741791",
+      "show_id": 7593,
+      "via": "P8600"
+    },
+    "scream/scream-resurrection": {
+      "qid": "Q18645277",
+      "show_id": 1791,
+      "via": "P8600"
+    },
+    "scream/scream-tv": {
+      "qid": "Q18645277",
+      "show_id": 1791,
+      "via": "P8600"
+    },
+    "seinfeld/seinfeld": {
+      "qid": "Q23733",
+      "show_id": 530,
+      "via": "P8600"
+    },
+    "severance/severance": {
+      "qid": "Q101096725",
+      "show_id": 44933,
+      "via": "P8600"
+    },
+    "shadowhunters/shadowhunters-tv": {
+      "qid": "Q19756164",
+      "show_id": 2158,
+      "via": "P8600"
+    },
+    "sherlock-holmes/elementary": {
+      "qid": "Q247643",
+      "show_id": 133,
+      "via": "P8600"
+    },
+    "sherlock-holmes/sherlock-bbc": {
+      "qid": "Q192837",
+      "show_id": 335,
+      "via": "P8600"
+    },
+    "sherlock-holmes/sherlock-holmes-granada": {
+      "qid": "Q387306",
+      "show_id": 3255,
+      "via": "P8600"
+    },
+    "shrek/dreamworkstv-shrek-puss-web-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "shrek/the-adventures-of-puss-in-boots": {
+      "qid": "Q18786436",
+      "show_id": 4038,
+      "via": "P8600"
+    },
+    "silo/silo-tv-series": {
+      "qid": "Q108456738",
+      "show_id": 38052,
+      "via": "P8600"
+    },
+    "slow-horses/slow-horses": {
+      "qid": "Q104880809",
+      "show_id": 45039,
+      "via": "P8600"
+    },
+    "solo-leveling/solo-leveling-anime": {
+      "qid": "Q124156623",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "sonic/adventures-of-sonic-the-hedgehog": {
+      "qid": "Q1415559",
+      "show_id": 7324,
+      "via": "P8600"
+    },
+    "sonic/knuckles-series": {
+      "qid": "Q118777408",
+      "show_id": 60808,
+      "via": "P8600"
+    },
+    "sonic/sonic-boom-tv": {
+      "qid": "Q15711878",
+      "show_id": 489,
+      "via": "P8600"
+    },
+    "sonic/sonic-prime": {
+      "qid": "Q105221079",
+      "show_id": 53242,
+      "via": "P8600"
+    },
+    "sonic/sonic-satam": {
+      "qid": "Q1164748",
+      "show_id": 19092,
+      "via": "P8600"
+    },
+    "sonic/sonic-underground": {
+      "qid": "Q1535979",
+      "show_id": 18666,
+      "via": "P8600"
+    },
+    "sonic/sonic-x": {
+      "qid": "Q428130",
+      "show_id": 7646,
+      "via": "P8600"
+    },
+    "south-park/south-park": {
+      "qid": "Q16538",
+      "show_id": 112,
+      "via": "P8600"
+    },
+    "space-battleship-yamato/yamato-1974-series": {
+      "qid": "Q4292",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0140644",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "space-battleship-yamato/yamato-2199": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "space-battleship-yamato/yamato-2202": {
+      "qid": "Q24864185",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5592004",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "space-battleship-yamato/yamato-2205": {
+      "qid": "Q107348903",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "space-battleship-yamato/yamato-2520": {
+      "qid": "Q4185522",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0142997",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "space-battleship-yamato/yamato-3199": {
+      "qid": "Q131110955",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "space-battleship-yamato/yamato-ii": {
+      "qid": "Q1093267",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0140645",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "space-battleship-yamato/yamato-iii": {
+      "qid": "Q1093397",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0140646",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "spawn/spawn-hbo-animated-series": {
+      "qid": "Q3106852",
+      "show_id": 1928,
+      "via": "P8600"
+    },
+    "splinter-cell/splinter-cell-deathwatch": {
+      "qid": "Q131303106",
+      "show_id": 49424,
+      "via": "P8600"
+    },
+    "spy-x-family/spy-x-family-anime": {
+      "qid": "Q111281063",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "squid-game/squid-game-series": {
+      "qid": "Q106582931",
+      "show_id": 43687,
+      "via": "P8600"
+    },
+    "star-trek/deep-space-nine": {
+      "qid": "Q108774",
+      "show_id": 493,
+      "via": "P8600"
+    },
+    "star-trek/discovery": {
+      "qid": "Q21296543",
+      "show_id": 7480,
+      "via": "P8600"
+    },
+    "star-trek/enterprise": {
+      "qid": "Q380519",
+      "show_id": 714,
+      "via": "P8600"
+    },
+    "star-trek/lower-decks": {
+      "qid": "Q62573569",
+      "show_id": 39323,
+      "via": "P8600"
+    },
+    "star-trek/picard": {
+      "qid": "Q62573305",
+      "show_id": 42193,
+      "via": "P8600"
+    },
+    "star-trek/prodigy": {
+      "qid": "Q65250765",
+      "show_id": 49333,
+      "via": "P8600"
+    },
+    "star-trek/short-treks": {
+      "qid": "Q56816581",
+      "show_id": 39744,
+      "via": "P8600"
+    },
+    "star-trek/star-trek-scouts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-trek/starfleet-academy": {
+      "qid": "Q117350388",
+      "show_id": 60302,
+      "via": "P8600"
+    },
+    "star-trek/strange-new-worlds": {
+      "qid": "Q94527193",
+      "show_id": 48090,
+      "via": "P8600"
+    },
+    "star-trek/the-animated-series": {
+      "qid": "Q20922",
+      "show_id": 3513,
+      "via": "P8600"
+    },
+    "star-trek/the-next-generation": {
+      "qid": "Q16290",
+      "show_id": 491,
+      "via": "P8600"
+    },
+    "star-trek/the-original-series": {
+      "qid": "Q1077",
+      "show_id": 490,
+      "via": "P8600"
+    },
+    "star-trek/very-short-treks": {
+      "qid": "Q122241007",
+      "show_id": 71090,
+      "via": "P8600"
+    },
+    "star-trek/voyager": {
+      "qid": "Q156329",
+      "show_id": 492,
+      "via": "P8600"
+    },
+    "star-wars/ahsoka": {
+      "qid": "Q104153367",
+      "show_id": 52343,
+      "via": "P8600"
+    },
+    "star-wars/andor": {
+      "qid": "Q60462338",
+      "show_id": 52341,
+      "via": "P8600"
+    },
+    "star-wars/clone-wars-2003": {
+      "qid": "Q616313",
+      "show_id": 1259,
+      "via": "P8600"
+    },
+    "star-wars/forces-of-destiny": {
+      "qid": "Q30140895",
+      "show_id": 29925,
+      "via": "P8600"
+    },
+    "star-wars/lego-all-stars": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/lego-droid-tales": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/lego-rebuild-the-galaxy": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/lego-rebuild-the-galaxy-pieces-of-the-past": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/lego-the-freemaker-adventures": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/lego-the-resistance-rises": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/lego-the-yoda-chronicles": {
+      "qid": "Q1191068",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/maul-shadow-lord": {
+      "qid": "Q134533491",
+      "show_id": 84190,
+      "via": "P8600"
+    },
+    "star-wars/obi-wan-kenobi-series": {
+      "qid": "Q104154217",
+      "show_id": 52260,
+      "via": "P8600"
+    },
+    "star-wars/skeleton-crew": {
+      "qid": "Q113275091",
+      "show_id": 62271,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-blips": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-droid-diaries": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-droids": {
+      "qid": "Q702261",
+      "show_id": 5061,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-ewoks": {
+      "qid": "Q714019",
+      "show_id": 5062,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-fun-with-nubs": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-galactic-pals": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-galaxy-of-adventures": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-galaxy-of-creatures": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-grogu-cutest-in-the-galaxy": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-icons-of-the-force": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-minis": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-rebels": {
+      "qid": "Q28787",
+      "show_id": 117,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-rebels-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-resistance": {
+      "qid": "Q52346040",
+      "show_id": 36483,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-resistance-shorts": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-roll-out": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "star-wars/star-wars-visions-vol-1": {
+      "qid": "Q104161600",
+      "show_id": 52340,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-visions-vol-2": {
+      "qid": "Q104161600",
+      "show_id": 52340,
+      "via": "P8600"
+    },
+    "star-wars/star-wars-visions-vol-3": {
+      "qid": "Q104161600",
+      "show_id": 52340,
+      "via": "P8600"
+    },
+    "star-wars/tales-of-the-empire": {
+      "qid": "Q133810189",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/tales-of-the-jedi": {
+      "qid": "Q133810189",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/tales-of-the-underworld": {
+      "qid": "Q133810189",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "star-wars/the-acolyte": {
+      "qid": "Q104161310",
+      "show_id": 52339,
+      "via": "P8600"
+    },
+    "star-wars/the-bad-batch": {
+      "qid": "Q97365172",
+      "show_id": 49190,
+      "via": "P8600"
+    },
+    "star-wars/the-book-of-boba-fett": {
+      "qid": "Q104396610",
+      "show_id": 52523,
+      "via": "P8600"
+    },
+    "star-wars/the-clone-wars": {
+      "qid": "Q632672",
+      "show_id": 563,
+      "via": "P8600"
+    },
+    "star-wars/the-mandalorian": {
+      "qid": "Q56876444",
+      "show_id": 38963,
+      "via": "P8600"
+    },
+    "star-wars/visions-presents-the-ninth-jedi": {
+      "qid": "Q140530109",
+      "show_id": 84988,
+      "via": "P8600"
+    },
+    "star-wars/young-jedi-adventures": {
+      "qid": "Q116763978",
+      "show_id": 62296,
+      "via": "P8600"
+    },
+    "stargate/stargate-atlantis": {
+      "qid": "Q215287",
+      "show_id": 206,
+      "via": "P8600"
+    },
+    "stargate/stargate-infinity": {
+      "qid": "Q837622",
+      "show_id": 3721,
+      "via": "P8600"
+    },
+    "stargate/stargate-origins": {
+      "qid": "Q39072059",
+      "show_id": 30634,
+      "via": "P8600"
+    },
+    "stargate/stargate-sg1": {
+      "qid": "Q187462",
+      "show_id": 204,
+      "via": "P8600"
+    },
+    "stargate/stargate-universe": {
+      "qid": "Q194213",
+      "show_id": 207,
+      "via": "P8600"
+    },
+    "steins-gate/steins-gate-0-anime": {
+      "qid": "Q48835532",
+      "show_id": 35268,
+      "via": "P8600"
+    },
+    "steins-gate/steins-gate-anime": {
+      "qid": "Q20590069",
+      "show_id": 2051,
+      "via": "P8600"
+    },
+    "stranger-things/other-worlds-a-stranger-things-adventure": {
+      "qid": "Q123728481",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "stranger-things/stranger-things": {
+      "qid": "Q19798734",
+      "show_id": 2993,
+      "via": "P8600"
+    },
+    "stranger-things/stranger-things-tales-from-85": {
+      "qid": "Q134100225",
+      "show_id": 85214,
+      "via": "P8600"
+    },
+    "succession/succession": {
+      "qid": "Q30599007",
+      "show_id": 23470,
+      "via": "P8600"
+    },
+    "suits/pearson": {
+      "qid": "Q55632764",
+      "show_id": 36754,
+      "via": "P8600"
+    },
+    "suits/suits": {
+      "qid": "Q370185",
+      "show_id": 172,
+      "via": "P8600"
+    },
+    "suits/suits-la": {
+      "qid": "Q129401603",
+      "show_id": 74414,
+      "via": "P8600"
+    },
+    "super-mario/super-mario-bros-super-show": {
+      "qid": "Q1535629",
+      "show_id": 4478,
+      "via": "P8600"
+    },
+    "super-sentai/mighty-morphin-alien-rangers": {
+      "qid": "Q2836862",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "super-sentai/mighty-morphin-pr": {
+      "qid": "Q513809",
+      "show_id": 794,
+      "via": "P8600"
+    },
+    "super-sentai/pr-beast-morphers": {
+      "qid": "Q49117245",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt8022978",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-cosmic-fury": {
+      "qid": "Q113653904",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt29474102",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-dino-charge": {
+      "qid": "Q15731300",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt3521854",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-dino-fury": {
+      "qid": "Q94578295",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt12360292",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-dino-thunder": {
+      "qid": "Q2034861",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0373587",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-in-space": {
+      "qid": "Q643994",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0120575",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-jungle-fury": {
+      "qid": "Q2078194",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1121628",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-lightspeed-rescue": {
+      "qid": "Q1253026",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0212686",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-lost-galaxy": {
+      "qid": "Q2097697",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0175059",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-megaforce": {
+      "qid": "Q560416",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt2236126",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-mystic-force": {
+      "qid": "Q844607",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0451469",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-ninja-steel": {
+      "qid": "Q27889400",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5335606",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-ninja-storm": {
+      "qid": "Q924128",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0312189",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-operation-overdrive": {
+      "qid": "Q728783",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0784920",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-rpm": {
+      "qid": "Q2003248",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1304612",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-samurai": {
+      "qid": "Q848992",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1704503",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-spd": {
+      "qid": "Q1987626",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0414762",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-time-force": {
+      "qid": "Q778263",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0256278",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-turbo": {
+      "qid": "Q2014770",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0118436",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-wild-force": {
+      "qid": "Q513384",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0287871",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/pr-zeo": {
+      "qid": "Q1998151",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0115319",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-avataro-sentai-donbrothers": {
+      "qid": "Q110659846",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt15776622",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-bakuage-sentai-boonboomger": {
+      "qid": "Q124608588",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt29054716",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-bakuryu-sentai-abaranger": {
+      "qid": "Q1193356",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0356228",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-battle-fever-j": {
+      "qid": "Q1200891",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0078567",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-chikyu-sentai-fiveman": {
+      "qid": "Q1191227",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0098767",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-chojin-sentai-jetman": {
+      "qid": "Q1156870",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0101063",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-choudenshi-bioman": {
+      "qid": "Q1151438",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0086683",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-choujyu-sentai-liveman": {
+      "qid": "Q930003",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0094434",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-chouriki-sentai-ohranger": {
+      "qid": "Q1190630",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0111919",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-choushinsei-flashman": {
+      "qid": "Q1328971",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0090407",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-dai-sentai-goggle-v": {
+      "qid": "Q1191373",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0083404",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-dengeki-sentai-changeman": {
+      "qid": "Q1191398",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0088504",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-denji-sentai-megaranger": {
+      "qid": "Q586491",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0155658",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-denshi-sentai-denjiman": {
+      "qid": "Q958544",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0080210",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-doubutsu-sentai-zyuohger": {
+      "qid": "Q21715184",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5070040",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-engine-sentai-go-onger": {
+      "qid": "Q375062",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1263228",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-gekisou-sentai-carranger": {
+      "qid": "Q1156853",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0182581",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-gogo-sentai-boukenger": {
+      "qid": "Q1193877",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0796087",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-gosei-sentai-dairanger": {
+      "qid": "Q1190616",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0106015",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-hikari-sentai-maskman": {
+      "qid": "Q1148833",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0092371",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-himitsu-sentai-gorenger": {
+      "qid": "Q1140154",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0072511",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-hyakujuu-sentai-gaoranger": {
+      "qid": "Q679623",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0268084",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-j-a-k-q-dengekitai": {
+      "qid": "Q1149954",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0075518",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-juken-sentai-gekiranger": {
+      "qid": "Q1141930",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1151113",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-kagaku-sentai-dynaman": {
+      "qid": "Q1200102",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0085042",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-kaitou-sentai-lupinranger-vs-keisatsu-sentai-patranger": {
+      "qid": "Q47011432",
+      "show_id": 35382,
+      "via": "P8600"
+    },
+    "super-sentai/ss-kaizoku-sentai-gokaiger": {
+      "qid": "Q1192644",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1806294",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-kikai-sentai-zenkaiger": {
+      "qid": "Q104416096",
+      "show_id": 54025,
+      "via": "P8600"
+    },
+    "super-sentai/ss-kishiryu-sentai-ryusoulger": {
+      "qid": "Q60168401",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt9546826",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-kousoku-sentai-turboranger": {
+      "qid": "Q1198546",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0096629",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-kyoryu-sentai-zyuranger": {
+      "qid": "Q1138953",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0103463",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-kyuukyuu-sentai-gogofive": {
+      "qid": "Q1156849",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0190188",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-maho-sentai-magiranger": {
+      "qid": "Q1203502",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0488859",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-mashin-sentai-kiramager": {
+      "qid": "Q79818233",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt11057478",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-mirai-sentai-timeranger": {
+      "qid": "Q1190971",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0236910",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-ninja-sentai-kakuranger": {
+      "qid": "Q785951",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0108880",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-ninpuu-sentai-hurricaneger": {
+      "qid": "Q591029",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0306298",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-no-1-sentai-gozyuger": {
+      "qid": "Q132349381",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt34382036",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-ohsama-sentai-king-ohger": {
+      "qid": "Q115780120",
+      "show_id": 67496,
+      "via": "P8600"
+    },
+    "super-sentai/ss-ressha-sentai-toqger": {
+      "qid": "Q15548228",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt3215154",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-samurai-sentai-shinkenger": {
+      "qid": "Q1193889",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1353147",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-seijuu-sentai-gingaman": {
+      "qid": "Q1156866",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0182632",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-shuriken-sentai-ninninger": {
+      "qid": "Q18611586",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt4143220",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-taiyo-sentai-sun-vulcan": {
+      "qid": "Q1190975",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0081942",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-tensou-sentai-goseiger": {
+      "qid": "Q1152081",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1572318",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-tokumei-sentai-go-busters": {
+      "qid": "Q865335",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt2188535",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-tokusou-sentai-dekaranger": {
+      "qid": "Q1156862",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0409634",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-uchu-sentai-kyuranger": {
+      "qid": "Q27986339",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt6069250",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "super-sentai/ss-zyuden-sentai-kyoryuger": {
+      "qid": "Q617251",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt2388184",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "supernatural/supernatural": {
+      "qid": "Q130585",
+      "show_id": 19,
+      "via": "P8600"
+    },
+    "supernatural/the-winchesters": {
+      "qid": "Q112075389",
+      "show_id": 56093,
+      "via": "P8600"
+    },
+    "sword-art-online/sword-art-online-alternative-ggo-anime": {
+      "qid": "Q48734645",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "sword-art-online/sword-art-online-anime": {
+      "qid": "Q63348493",
+      "show_id": 2059,
+      "via": "P8600"
+    },
+    "taken/taken-tv": {
+      "qid": "Q24069296",
+      "show_id": 3822,
+      "via": "P8600"
+    },
+    "teenage-mercenary/teenage-mercenary-anime": {
+      "qid": "Q134982735",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "tekken/tekken-bloodline": {
+      "qid": "Q113555647",
+      "show_id": 61153,
+      "via": "P8600"
+    },
+    "terminator/terminator-genisys-youtube-chronicles": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "terminator/terminator-salvation-machinima-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "terminator/terminator-sarah-connor-chronicles": {
+      "qid": "Q94713",
+      "show_id": 478,
+      "via": "P8600"
+    },
+    "terminator/terminator-zero": {
+      "qid": "Q125996495",
+      "show_id": 56448,
+      "via": "P8600"
+    },
+    "the-100/the-100": {
+      "qid": "Q13098946",
+      "show_id": 6,
+      "via": "P8600"
+    },
+    "the-beginning-after-the-end/tbate-anime": {
+      "qid": "Q130471996",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-boys/gen-v": {
+      "qid": "Q112623392",
+      "show_id": 62998,
+      "via": "P8600"
+    },
+    "the-boys/seven-on-7": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-boys/the-boys-presents-diabolical": {
+      "qid": "Q110663442",
+      "show_id": 59336,
+      "via": "P8600"
+    },
+    "the-boys/the-boys-tv": {
+      "qid": "Q48796994",
+      "show_id": 15299,
+      "via": "P8600"
+    },
+    "the-crow/crow-stairway-to-heaven": {
+      "qid": "Q539589",
+      "show_id": 1900,
+      "via": "P8600"
+    },
+    "the-equalizer/the-equalizer-1985": {
+      "qid": "Q1193168",
+      "show_id": 8757,
+      "via": "P8600"
+    },
+    "the-equalizer/the-equalizer-2021": {
+      "qid": "Q96408666",
+      "show_id": 47929,
+      "via": "P8600"
+    },
+    "the-exorcist/exorcist-tv": {
+      "qid": "Q22946172",
+      "show_id": 13701,
+      "via": "P8600"
+    },
+    "the-expanse/expanse-tv": {
+      "qid": "Q18389644",
+      "show_id": 1825,
+      "via": "P8600"
+    },
+    "the-fable/the-fable-anime": {
+      "qid": "Q28684028",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-family-man/farzi": {
+      "qid": "Q18354811",
+      "show_id": 66905,
+      "via": "P8600"
+    },
+    "the-family-man/the-family-man": {
+      "qid": "Q85807149",
+      "show_id": 43728,
+      "via": "P8600"
+    },
+    "the-god-of-high-school/the-god-of-high-school-anime": {
+      "qid": "Q3521063",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-last-kingdom/the-last-kingdom-series": {
+      "qid": "Q18085820",
+      "show_id": 2759,
+      "via": "P8600"
+    },
+    "the-last-of-us/tlou-hbo": {
+      "qid": "Q87131973",
+      "show_id": 46562,
+      "via": "P8600"
+    },
+    "the-office/the-office-uk": {
+      "qid": "Q23829",
+      "show_id": 1292,
+      "via": "P8600"
+    },
+    "the-office/the-office-us": {
+      "qid": "Q23831",
+      "show_id": 526,
+      "via": "P8600"
+    },
+    "the-office/the-office-us-accountants": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-blackmail": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-kevins-loan": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-subtle-sexuality": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-the-3rd-floor": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-the-girl-next-door": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-the-mentor": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-the-outburst": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-office-us-the-podcast": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-office/the-paper": {
+      "qid": "Q125893974",
+      "show_id": 84611,
+      "via": "P8600"
+    },
+    "the-purge/the-purge-tv": {
+      "qid": "Q55263234",
+      "show_id": 28134,
+      "via": "P8600"
+    },
+    "the-simpsons/the-simpsons": {
+      "qid": "Q886",
+      "show_id": 83,
+      "via": "P8600"
+    },
+    "the-simpsons/the-simpsons-tracey-ullman-shorts": {
+      "qid": "Q605111",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt12294152",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "the-sopranos/the-sopranos": {
+      "qid": "Q23628",
+      "show_id": 527,
+      "via": "P8600"
+    },
+    "the-transporter/transporter-the-series": {
+      "qid": "Q445816",
+      "show_id": 248,
+      "via": "P8600"
+    },
+    "the-walking-dead/fear-the-walking-dead": {
+      "qid": "Q18844725",
+      "show_id": 1824,
+      "via": "P8600"
+    },
+    "the-walking-dead/fear-twd-althea-tapes": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-walking-dead/fear-twd-flight-462": {
+      "qid": "Q26964678",
+      "show_id": 14690,
+      "via": "P8600"
+    },
+    "the-walking-dead/fear-twd-passage": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "the-walking-dead/tales-of-the-walking-dead": {
+      "qid": "Q110938096",
+      "show_id": 50287,
+      "via": "P8600"
+    },
+    "the-walking-dead/twd-cold-storage": {
+      "qid": "Q3523259",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-walking-dead/twd-daryl-dixon": {
+      "qid": "Q116148366",
+      "show_id": 64501,
+      "via": "P8600"
+    },
+    "the-walking-dead/twd-dead-city": {
+      "qid": "Q113838713",
+      "show_id": 60879,
+      "via": "P8600"
+    },
+    "the-walking-dead/twd-red-machete": {
+      "qid": "Q48743920",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-walking-dead/twd-the-oath": {
+      "qid": "Q15974523",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-walking-dead/twd-the-ones-who-live": {
+      "qid": "Q116873394",
+      "show_id": 64504,
+      "via": "P8600"
+    },
+    "the-walking-dead/twd-torn-apart": {
+      "qid": "Q135828",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "the-walking-dead/twd-tv-series": {
+      "qid": "Q232737",
+      "show_id": 73,
+      "via": "P8600"
+    },
+    "the-walking-dead/twd-world-beyond": {
+      "qid": "Q77422787",
+      "show_id": 45194,
+      "via": "P8600"
+    },
+    "the-wire/the-wire": {
+      "qid": "Q478360",
+      "show_id": 179,
+      "via": "P8600"
+    },
+    "the-witcher/blood-origin": {
+      "qid": "Q104411188",
+      "show_id": 49382,
+      "via": "P8600"
+    },
+    "the-witcher/the-witcher-netflix": {
+      "qid": "Q47500433",
+      "show_id": 28276,
+      "via": "P8600"
+    },
+    "the-x-files/the-lone-gunmen": {
+      "qid": "Q1218201",
+      "show_id": 1303,
+      "via": "P8600"
+    },
+    "the-x-files/the-x-files": {
+      "qid": "Q2744",
+      "show_id": 430,
+      "via": "P8600"
+    },
+    "thundercats/tc-roar": {
+      "qid": "Q61085565",
+      "show_id": 40150,
+      "via": "P8600"
+    },
+    "thundercats/tc-series-1985": {
+      "qid": "Q699655",
+      "show_id": 4476,
+      "via": "P8600"
+    },
+    "thundercats/tc-series-2011": {
+      "qid": "Q138678",
+      "show_id": 1134,
+      "via": "P8600"
+    },
+    "tmnt/tmnt-1987": {
+      "qid": "Q249056",
+      "show_id": 4159,
+      "via": "P8600"
+    },
+    "tmnt/tmnt-2003": {
+      "qid": "Q158869",
+      "show_id": 736,
+      "via": "P8600"
+    },
+    "tmnt/tmnt-2012": {
+      "qid": "Q501338",
+      "show_id": 668,
+      "via": "P8600"
+    },
+    "tmnt/tmnt-rise": {
+      "qid": "Q28938169",
+      "show_id": 34300,
+      "via": "P8600"
+    },
+    "tmnt/tmnt-tales": {
+      "qid": "Q121287737",
+      "show_id": 70348,
+      "via": "P8600"
+    },
+    "tokyo-ghoul/tokyo-ghoul-anime": {
+      "qid": "Q20630314",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "tokyo-ghoul/tokyo-ghoul-re-anime": {
+      "qid": "Q20630314",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "tomb-raider/tomb-raider-legend-of-lara-croft": {
+      "qid": "Q122898486",
+      "show_id": 53166,
+      "via": "P8600"
+    },
+    "tower-of-god/tower-of-god-anime": {
+      "qid": "Q128258242",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "toy-story/forky-asks-a-question": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "toy-story/pixar-popcorn-toy-story": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "transformers/tf-beast-machines": {
+      "qid": "Q791645",
+      "show_id": 19177,
+      "via": "P8600"
+    },
+    "transformers/tf-beast-wars": {
+      "qid": "Q699596",
+      "show_id": 4228,
+      "via": "P8600"
+    },
+    "transformers/tf-cyberworld": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "transformers/tf-earthspark": {
+      "qid": "Q111945020",
+      "show_id": 63175,
+      "via": "P8600"
+    },
+    "transformers/tf-g1-series": {
+      "qid": "Q602883",
+      "show_id": 4227,
+      "via": "P8600"
+    },
+    "transformers/tf-prime": {
+      "qid": "Q676310",
+      "show_id": 5823,
+      "via": "P8600"
+    },
+    "transformers/tf-prime-wars-web-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "transformers/tf-rid-2015": {
+      "qid": "Q17197284",
+      "show_id": 2271,
+      "via": "P8600"
+    },
+    "tron/tron-uprising": {
+      "qid": "Q657855",
+      "show_id": 1136,
+      "via": "P8600"
+    },
+    "true-detective/true-detective": {
+      "qid": "Q7847400",
+      "show_id": 5,
+      "via": "P8600"
+    },
+    "twin-peaks/twin-peaks-series": {
+      "qid": "Q2085",
+      "show_id": 156,
+      "via": "P8600"
+    },
+    "ultraman/return-of-ultraman": {
+      "qid": "Q592745",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0184152",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultra-q": {
+      "qid": "Q2699578",
+      "show_id": 90883,
+      "via": "P8600"
+    },
+    "ultraman/ultraman-1966": {
+      "qid": "Q1058534",
+      "show_id": 8972,
+      "via": "P8600"
+    },
+    "ultraman/ultraman-80": {
+      "qid": "Q307646",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0184166",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-ace": {
+      "qid": "Q582851",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1144410",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-arc": {
+      "qid": "Q125341971",
+      "show_id": 95667,
+      "via": "P8600"
+    },
+    "ultraman/ultraman-blazar": {
+      "qid": "Q117805295",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt27560594",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-cosmos": {
+      "qid": "Q3269226",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1934108",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-decker": {
+      "qid": "Q111437191",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt18884220",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-dyna": {
+      "qid": "Q3276340",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0184167",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-gaia": {
+      "qid": "Q3275734",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0184168",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-geed": {
+      "qid": "Q29578361",
+      "show_id": 89701,
+      "via": "P8600"
+    },
+    "ultraman/ultraman-ginga": {
+      "qid": "Q10926775",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt2847220",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-ginga-s": {
+      "qid": "Q17213674",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "ultraman/ultraman-leo": {
+      "qid": "Q2704139",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1137351",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-max": {
+      "qid": "Q3046042",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0493197",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-mebius": {
+      "qid": "Q3270546",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1205892",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-neos": {
+      "qid": "Q3471871",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1985904",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-nexus": {
+      "qid": "Q2735562",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0493100",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-omega": {
+      "qid": "Q134097650",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt36636552",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-orb": {
+      "qid": "Q23908745",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt5678870",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-orb-origin-saga": {
+      "qid": "Q28136312",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt6344334",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-rb": {
+      "qid": "Q51980993",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt8333100",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-taiga": {
+      "qid": "Q63203861",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt10249352",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-taro": {
+      "qid": "Q2706450",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1144411",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-teo": {
+      "qid": "Q139249731",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt41846573",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-tiga": {
+      "qid": "Q2531930",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0182647",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-trigger": {
+      "qid": "Q106507688",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt14482616",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-x": {
+      "qid": "Q20010305",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt4651924",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraman-z": {
+      "qid": "Q88638973",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt12038848",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraseven": {
+      "qid": "Q2531879",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0184169",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "ultraman/ultraseven-x": {
+      "qid": "Q3232083",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt1081848",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "vikings/vikings-series": {
+      "qid": "Q2579463",
+      "show_id": 29,
+      "via": "P8600"
+    },
+    "vikings/vikings-valhalla": {
+      "qid": "Q104145677",
+      "show_id": 45121,
+      "via": "P8600"
+    },
+    "vinland-saga/vinland-saga-anime": {
+      "qid": "Q64063188",
+      "show_id": 42155,
+      "via": "P8600"
+    },
+    "voltron/voltron-defender-of-the-universe": {
+      "qid": "Q60768356",
+      "show_id": 18006,
+      "via": "P8600"
+    },
+    "voltron/voltron-force": {
+      "qid": "Q7940813",
+      "show_id": 11958,
+      "via": "P8600"
+    },
+    "voltron/voltron-legendary-defender": {
+      "qid": "Q24034511",
+      "show_id": 15296,
+      "via": "P8600"
+    },
+    "voltron/voltron-the-third-dimension": {
+      "qid": "Q1941416",
+      "show_id": 24889,
+      "via": "P8600"
+    },
+    "warhammer-40k/wh40k-amazon-live-action-series": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "warhammer-40k/wh40k-angels-of-death": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "warhammer-40k/wh40k-animated-series-announced": {
+      "qid": null,
+      "show_id": null,
+      "via": null,
+      "reason": "no Wikidata item"
+    },
+    "warhammer-40k/wh40k-hammer-and-bolter": {
+      "qid": "Q115857704",
+      "show_id": 55640,
+      "via": "P8600"
+    },
+    "weak-hero/weak-hero-series": {
+      "qid": "Q116007300",
+      "show_id": 64033,
+      "via": "P8600"
+    },
+    "westworld/beyond-westworld": {
+      "qid": "Q853301",
+      "show_id": 9702,
+      "via": "P8600"
+    },
+    "westworld/westworld-hbo": {
+      "qid": "Q17572811",
+      "show_id": 1371,
+      "via": "P8600"
+    },
+    "wheel-of-time/the-wheel-of-time-series": {
+      "qid": "Q60746841",
+      "show_id": 35083,
+      "via": "P8600"
+    },
+    "wizarding-world/harry-potter-hbo-series": {
+      "qid": "Q117662601",
+      "show_id": 68803,
+      "via": "P8600"
+    },
+    "yellowstone/lawmen-bass-reeves": {
+      "qid": "Q116373886",
+      "show_id": 66544,
+      "via": "P8600"
+    },
+    "yellowstone/the-madison": {
+      "qid": "Q131461120",
+      "show_id": 73127,
+      "via": "P8600"
+    },
+    "yellowstone/yellowstone-1883": {
+      "qid": "Q110124251",
+      "show_id": 53327,
+      "via": "P8600"
+    },
+    "yellowstone/yellowstone-1923": {
+      "qid": "Q112862420",
+      "show_id": 60550,
+      "via": "P8600"
+    },
+    "yellowstone/yellowstone-1944": {
+      "qid": "Q136297400",
+      "show_id": null,
+      "via": null,
+      "reason": "no TVmaze or IMDb id on Wikidata"
+    },
+    "yellowstone/yellowstone-dutton-ranch": {
+      "qid": "Q136524178",
+      "show_id": 84539,
+      "via": "P8600"
+    },
+    "yellowstone/yellowstone-marshals": {
+      "qid": "Q134416903",
+      "show_id": 84526,
+      "via": "P8600"
+    },
+    "yellowstone/yellowstone-series": {
+      "qid": "Q47452423",
+      "show_id": 27848,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-5ds": {
+      "qid": "Q714031",
+      "show_id": 15172,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-arc-v": {
+      "qid": "Q15633150",
+      "show_id": 5882,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-capsule-monsters": {
+      "qid": "Q3273001",
+      "show_id": 15302,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-duel-monsters": {
+      "qid": "Q1186025",
+      "show_id": 4099,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-go-rush": {
+      "qid": "Q111548990",
+      "show_id": 60863,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-gx": {
+      "qid": "Q527316",
+      "show_id": null,
+      "via": null,
+      "imdb": "tt0493334",
+      "reason": "IMDb id unknown to TVmaze"
+    },
+    "yu-gi-oh/yu-gi-oh-sevens": {
+      "qid": "Q79323117",
+      "show_id": 46517,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-toei-1998": {
+      "qid": "Q14192726",
+      "show_id": 19502,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-vrains": {
+      "qid": "Q28805651",
+      "show_id": 26037,
+      "via": "P8600"
+    },
+    "yu-gi-oh/yu-gi-oh-zexal": {
+      "qid": "Q676287",
+      "show_id": 19500,
+      "via": "P8600"
+    },
+    "zelda/the-legend-of-zelda-animated-series": {
+      "qid": "Q1535629",
+      "show_id": 4478,
+      "via": "P8600"
+    }
+  }
+}

@@ -8,12 +8,7 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | ID | Area | Question | Default in use |
 |---|---|---|---|
-| D-114 | app | Where to watch: no free, open per-country streaming data exists (JustWatch and TMDB need keys or forbid client use). | A "Find where to watch" link per screen title that opens a JustWatch search for the title in your country (from the browser language), no data stored. |
-| D-115 | app | Short links: a static site can't create them without an outside link-shortener, which would receive every shared link. | Not added. Links already omit defaults; a "Copy link" button copies the current one. |
-| D-116 | app | Accounts / sign-in to sync progress across devices: needs an outside service (e.g. Supabase or Firebase) holding personal data, with a privacy policy and deletion. | Not added. Progress, notes and saved filters stay in the browser; export/import (now including notes and ratings) moves them between devices. |
-| D-117 | app | Planner: runtime is known for only ~14% of entries (seasons mostly have episode counts). | Shows known hours, episodes and pages left separately, and a finish date from entries per week, never an invented total. |
-| D-118 | app | Offline: cache every universe up front (tens of MB) or only what you open? | Only what you open (plus the app itself). Pages always try the network first, so a new deploy shows at once. |
-| D-119 | app | "Continue watching": next after the furthest entry you've done, or the first gap? | After the furthest done entry in the universe's default continuity (story order); the first gap only if nothing comes after. |
+| D-120 | data | TV season runtimes now come from TVmaze. For broadcast and cable shows its episode length is the time slot including adverts (Friends: 30 minutes, not about 22), so watch-time totals for those shows run high (about 1,200 of the 1,650 seasons filled). | Kept, and the footer and DATA_NOTES say so. Options: keep, label them in the app as "slot length", or drop network shows' runtimes. |
 
 ## Resolved
 
@@ -138,4 +133,10 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-117 | data | D-111 Who is listed beyond TimeLiner's credits | Major directors (2026-12-15): Academy Award for Best Director nominees and winners, directors of films grossing at least the D-112 bar worldwide, and directors of Indian films grossing ₹100 crore or more (from Wikipedia's highest-grossing lists, because Wikidata has box office for only a few dozen Indian films). Bar revised by R-118. |
 | R-118 | data | D-112 Box-office bar, records, and an Actors view | 2026-12-15: US$50 million worldwide adjusted for inflation for everyone, and ₹50 crore adjusted for Indian films, for directors too. Record breakers qualify whatever they grossed: all-time record holders (worldwide and per Indian industry), the top film of each year, footfall (tickets sold) records and the inflation-adjusted all-time lists. From the oldest films on (1915). A new Actors view uses the same films: the top 10 billed cast of each (see D-113). Films show their box office, the amount in 2025 money and their records in both views. |
 | R-119 | data | D-113 Which cast counts for the Actors view | Both (2026-12-15, "basically entire main cast need to be there"): the first 10 Wikidata cast statements plus everyone linked from the film's Wikipedia infobox "Starring" list. |
+| R-120 | app | Where to watch: a JustWatch search link per screen title (no open per-country data exists) (D-114) | OK |
+| R-121 | app | Short links without an outside shortener (D-115) | Built in: a shared watch list writes each entry as a 6-character code instead of its id (about 4× shorter), decoded in the browser. A true short link for any address would need a server to store it. |
+| R-122 | app | Accounts / sign-in (D-116) | Not needed. Instead data is kept safer on the device: a second copy in IndexedDB put back if localStorage is emptied, the browser asked not to evict it, a full backup file (download / restore) and, in Chrome and Edge, an automatic backup file. Footer "Your data on this device" lists what is stored, with Clear per category and Clear everything, each asking first. Clearing the site's data in the browser still removes everything except a backup file. |
+| R-123 | app | Planner runtimes: only ~14% known (D-117) | Find more from sources: TV season runtimes from TVmaze episode data, more film runtimes from Wikidata (see D-120 on advert-inclusive slot lengths). |
+| R-124 | app | Offline: only what you open (D-118) | OK |
+| R-125 | app | "Continue watching" after the furthest done entry (D-119) | OK |
 
