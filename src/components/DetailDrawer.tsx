@@ -28,6 +28,11 @@ import { tierText, typeText } from '@/domain/labels';
 import { rangeText, withAncestors } from '@/domain/groupings';
 import type { Row } from '@/domain/model';
 
+type AdFree = NonNullable<import('@/domain/schema').Unit['runtime_ad_free']>;
+/** Season watch time without adverts (D-120): a range from the per-episode figure. */
+const adFreeText = (a: AdFree) => (a.low === a.high ? `about ${formatRuntime(a.low)}` : `${formatRuntime(a.low)} to ${formatRuntime(a.high)}`);
+const adFreeEpisode = (a: AdFree) => (a.episode_low === a.episode_high ? `${a.episode_low} min` : `${a.episode_low}–${a.episode_high} min`);
+
 function Field({ k, children }: { k: string; children: React.ReactNode }) {
   return (
     <div className="grid grid-cols-1 gap-0.5 py-1.5 text-sm sm:grid-cols-[9rem_1fr] sm:gap-2">
@@ -158,7 +163,7 @@ export function DetailDrawer() {
   const Verb = verb[0]!.toUpperCase() + verb.slice(1);
   const isPrint = row ? isPrintMedium(row.medium) : false;
   // Numbered source list; facts with their own source (e.g. word counts) cite it Wikipedia-style: [n].
-  const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...(row.unit.segments ?? []).map((x) => x.source_url), ...creditSceneSources(row.unit), ...row.title.source_urls])] : [];
+  const sources = row ? [...new Set([...row.unit.source_urls, ...(row.unit.word_count_source ? [row.unit.word_count_source] : []), ...filmStatSources(row.unit), ...(row.unit.runtime_ad_free ? [row.unit.runtime_ad_free.source_url] : []), ...(row.unit.segments ?? []).map((x) => x.source_url), ...creditSceneSources(row.unit), ...row.title.source_urls])] : [];
   const cite = (url: string | null) => {
     const n = url ? sources.indexOf(url) + 1 : 0;
     if (!row || !n) return null;
@@ -237,7 +242,7 @@ export function DetailDrawer() {
                 </Field>
                 <Field k={releaseWord(row.type)}>{formatRelease(row.unit.release.date)}{row.unit.release.end_date ? ` – ${formatRelease(row.unit.release.end_date)}` : ''} <span className="text-muted-foreground">({row.unit.status})</span>
                   {row.unit.release.note && <p className="text-xs text-muted-foreground">{row.unit.release.note}</p>}</Field>
-                <Field k="Type">{typeText(row.type)}{row.unit.episode_count ? ` · ${row.unit.episode_count} episode${row.unit.episode_count > 1 ? 's' : ''}` : ''}{row.unit.runtime_min ? <> · {formatRuntime(row.unit.runtime_min)}{cite(row.unit.film_stats?.runtime_source ?? null)}</> : ''}{row.unit.pages ? ` · ${row.unit.pages} pages` : ''}{row.unit.word_count ? <> · {row.unit.word_count.toLocaleString('en-US')} words{cite(row.unit.word_count_source)} (about {Math.round(readingMinutes(row.unit.word_count) / 60)} h at 250 words/min)</> : null}</Field>
+                <Field k="Type">{typeText(row.type)}{row.unit.episode_count ? ` · ${row.unit.episode_count} episode${row.unit.episode_count > 1 ? 's' : ''}` : ''}{row.unit.runtime_min ? <> · {formatRuntime(row.unit.runtime_min)}{row.unit.runtime_ad_free ? ' with adverts' : ''}{cite(row.unit.film_stats?.runtime_source ?? null)}</> : ''}{row.unit.runtime_ad_free ? <> · {adFreeText(row.unit.runtime_ad_free)} without adverts ({adFreeEpisode(row.unit.runtime_ad_free)} an episode){cite(row.unit.runtime_ad_free.source_url)}</> : ''}{row.unit.pages ? ` · ${row.unit.pages} pages` : ''}{row.unit.word_count ? <> · {row.unit.word_count.toLocaleString('en-US')} words{cite(row.unit.word_count_source)} (about {Math.round(readingMinutes(row.unit.word_count) / 60)} h at 250 words/min)</> : null}</Field>
                 <FilmStats unit={row.unit} cite={cite} />
                 <Field k={isPrint ? 'First edition' : row.medium === 'stage' ? 'Venue' : row.medium === 'audio' ? 'Broadcaster / platform' : row.medium === 'game' ? 'First released on' : 'Original platform'}>{label.platform(row.platform)}</Field>
                 <Field k={studio?.kind === 'publisher' || studio?.kind === 'imprint' ? 'Publisher' : 'Studio'}>

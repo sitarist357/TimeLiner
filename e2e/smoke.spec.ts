@@ -922,6 +922,13 @@ test('display settings, timeline zoom, episodes, watch list and year in review',
   }
 });
 
+test('TV season: time with and without adverts, the latter cited', async ({ page }) => {
+  await page.goto('/?u=friends&unit=friends-s1');
+  const d = page.getByRole('dialog');
+  await expect(d).toContainText('12 h with adverts', { timeout: 20_000 });
+  await expect(d).toContainText('8 h to 8 h 48 min without adverts (20–22 min an episode)');
+});
+
 test('your data on this device: kept copy comes back, details listed, clearing asks first', async ({ page }) => {
   await page.goto('/?u=marvel&c=mcu&unit=iron-man');
   await page.getByRole('dialog').getByRole('button', { name: 'Add to watch list' }).click();

@@ -8,7 +8,6 @@ Defaults are in use until you answer. Answered items are under Resolved.
 
 | ID | Area | Question | Default in use |
 |---|---|---|---|
-| D-120 | data | TV season runtimes now come from TVmaze. For broadcast and cable shows its episode length is the time slot including adverts (Friends: 30 minutes, not about 22), so watch-time totals for those shows run high (about 1,200 of the 1,650 seasons filled). | Kept, and the footer and DATA_NOTES say so. Options: keep, label them in the app as "slot length", or drop network shows' runtimes. |
 
 ## Resolved
 
@@ -139,4 +138,5 @@ Defaults are in use until you answer. Answered items are under Resolved.
 | R-123 | app | Planner runtimes: only ~14% known (D-117) | Find more from sources: TV season runtimes from TVmaze episode data, more film runtimes from Wikidata (see D-120 on advert-inclusive slot lengths). |
 | R-124 | app | Offline: only what you open (D-118) | OK |
 | R-125 | app | "Continue watching" after the furthest done entry (D-119) | OK |
+| R-126 | data | TVmaze runtimes for broadcast shows include adverts (D-120) | Keep them, and add the time without adverts where a source gives it: Wikipedia's infobox runtime (which excludes adverts) × episodes, as a range marked inferred, for 935 of 1,211 seasons. The detail panel shows both; the planner uses the ad-free figure (middle of the range) where known. |
 
