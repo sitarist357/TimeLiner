@@ -21,6 +21,13 @@ beforeAll(async () => {
 const mcu = () => applyFilters(rows, defaultState('marvel', 'mcu'), { scopeContinuity: true, scopeUniverse: true });
 
 describe('planner', () => {
+  it('uses the running time without adverts where known (middle of the range)', () => {
+    const f1 = rows.find((r) => r.key === 'friends-s1')!;
+    expect(f1.unit.runtime_min).toBe(720); // TVmaze slot length, kept
+    expect(f1.unit.runtime_ad_free).toMatchObject({ low: 480, high: 528 });
+    const left = remaining([f1], new Set());
+    expect(left).toMatchObject({ minutes: 504, timed: 1, adFree: 1 });
+  });
   it('counts only released, not-done entries; sums runtime only where known', () => {
     const rs = mcu();
     const all = remaining(rs, new Set());

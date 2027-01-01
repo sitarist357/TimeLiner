@@ -218,6 +218,19 @@ export const CreditScenes = z.object({
   note: z.string(),
 });
 
+/** TV running time without adverts: a season total as a range, from the source's per-episode figure times the number of
+ *  episodes, so always inferred. Kept next to runtime_min, which for network shows is the time slot (D-120). */
+export const AdFreeRuntime = z.object({
+  low: z.number().positive(),
+  high: z.number().positive(), // equal to low when the source gives one figure
+  episode_low: z.number().positive(),
+  episode_high: z.number().positive(),
+  episodes: z.number().int().positive(),
+  text: z.string(), // the per-episode figure as the source words it
+  source_url: url,
+  confidence: z.literal('inferred'),
+}).refine((r) => r.low <= r.high && r.episode_low <= r.episode_high, 'low above high');
+
 export const Unit = z.object({
   id: slug,
   label: z.string(), // e.g. "Film", "Season 1", "Season 1, ep. 1"
@@ -225,6 +238,7 @@ export const Unit = z.object({
   episode_range: z.object({ from: EpisodeRef, to: EpisodeRef }).nullable().default(null),
   episode_count: z.number().int().nullable().default(null),
   runtime_min: z.number().nullable().default(null),
+  runtime_ad_free: AdFreeRuntime.optional(), // absent = no advert-free figure
   pages: z.number().int().nullable().default(null), // print: first-edition page count
   word_count: z.number().int().nullable().default(null),
   /** Source of word_count, shown as a numbered citation next to it. */

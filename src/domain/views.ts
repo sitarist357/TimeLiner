@@ -29,8 +29,16 @@ export function sortRows(rows: Row[], sort: SortId, opts: { altOrder?: string[];
 /** Reading time at an average adult pace of 250 words per minute. */
 export const readingMinutes = (words: number) => Math.round(words / 250);
 
+/** Watch time without adverts, where a source gives it (D-120): the middle of the stated range. Null when unknown. */
+export const adFreeMinutes = (r: Row): number | null => {
+  const ad = r.unit.runtime_ad_free;
+  return ad ? Math.round((ad.low + ad.high) / 2) : null;
+};
+
 /** Approximate minutes, for "short watches" sorting. Unknown lengths sort last. */
 export function effectiveLength(r: Row): number {
+  const ad = adFreeMinutes(r);
+  if (ad) return ad;
   if (r.unit.runtime_min) return r.unit.runtime_min;
   if (r.unit.episode_count) return r.unit.episode_count * 45;
   if (r.unit.word_count) return readingMinutes(r.unit.word_count);
@@ -484,13 +492,15 @@ export function progress(rows: Row[], watched: Set<string>): { done: number; tot
 }
 /** What is left to watch or read among released entries. Runtime and pages are summed only where the data has them
  *  (D-117): `timed` / `paged` say how many entries that covers, so the UI never presents a partial sum as a total. */
-export interface Remaining { entries: number; minutes: number; timed: number; episodes: number; pages: number; paged: number }
+export interface Remaining { entries: number; minutes: number; timed: number; adFree: number; episodes: number; pages: number; paged: number }
 export function remaining(rows: Row[], watched: Set<string>, episodesDone: Record<string, number> = {}): Remaining {
-  const out: Remaining = { entries: 0, minutes: 0, timed: 0, episodes: 0, pages: 0, paged: 0 };
+  const out: Remaining = { entries: 0, minutes: 0, timed: 0, adFree: 0, episodes: 0, pages: 0, paged: 0 };
   for (const r of rows) {
     if (watched.has(r.key) || r.unit.status !== 'released') continue;
     out.entries++;
-    if (r.unit.runtime_min) { out.minutes += r.unit.runtime_min; out.timed++; }
+    const ad = adFreeMinutes(r); // without adverts where known, else the listed runtime
+    if (ad) { out.minutes += ad; out.timed++; out.adFree++; }
+    else if (r.unit.runtime_min) { out.minutes += r.unit.runtime_min; out.timed++; }
     if (r.unit.episode_count) out.episodes += Math.max(0, r.unit.episode_count - (episodesDone[r.key] ?? 0));
     if (r.unit.pages) { out.pages += r.unit.pages; out.paged++; }
   }

@@ -169,6 +169,7 @@ function Planner({ left }: { left: Remaining }) {
           <Input id="pace" type="number" min={0.25} max={100} step={0.25} value={pace} onChange={(e) => changePace(Math.max(0, Number(e.target.value)))} className="h-8" />
           <p className="text-muted-foreground">{end ? <>At {nf.format(pace)} a week you would finish the {nf.format(left.entries)} released entries left around <strong className="text-foreground">{formatRelease(end)}</strong>.</> : 'Choose how many entries a week.'}</p>
           {left.timed < left.entries && <p className="text-xs text-muted-foreground">Running time is only known for some entries, so the plan counts entries, not hours.</p>}
+          {left.adFree > 0 && <p className="text-xs text-muted-foreground">Hours use the running time without adverts where it is known ({nf.format(left.adFree)} of them, the middle of the stated range).</p>}
         </PopoverContent>
       </Popover>
     </div>

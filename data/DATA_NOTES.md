@@ -1686,3 +1686,26 @@ Notable skips: episode count differs (159, mostly seasons split differently from
 
 ## Film and special runtimes from Wikidata (2026-12-31)
 `scripts/fetch/film-runtimes.ts` → `data/sources/wikidata/film-runtimes.json` → `scripts/migrations/2026-12-31-film-runtimes.ts`. Released films, animated films, re-edits, specials and one-shots with no runtime, from P2047 (CC0), with the same rules as the 2026-11-27 film stats: a title of one unit, an item no other such title shares, and one unambiguous figure. Cited by the item's revision in `film_stats.runtime_source` where the unit has film stats, else in `source_urls`. 55 filled: films 884 → 916, animated films 347 → 353, specials 84 → 96, one-shots 6 → 11.
+
+## Advert-free TV running times (2027-01-01)
+The user chose to keep the TVmaze values (D-120) and asked whether running times without adverts can be fetched. They can for most network seasons. `scripts/fetch/tv-adfree-runtimes.ts` → `data/sources/tv-adfree-runtimes.json` (the infobox field and page revision only) → `scripts/migrations/2027-01-01-tv-adfree-runtimes.ts` sets `runtime_ad_free` on units. `runtime_min` is not changed. No screen shows the new field yet.
+
+**Source.** The `runtime` field of the TV infobox on English Wikipedia (CC BY-SA 4.0). The [template documentation](https://en.wikipedia.org/wiki/Template:Infobox_television) says it "Should not include commercials and should be approximated".
+
+**What the number is.** `episode_low`–`episode_high` is the source's figure for a regular episode (`text` keeps its wording); `low`–`high` is that times the number of episodes TVmaze lists for the unit. The total is ours, not the source's, so it is always `inferred`. A range is never averaged. It is a nominal figure for the series, not a measurement of that season: double-length episodes, pilots and extended cuts are not added. Premium-channel ranges can be wide (The Sopranos 43–75 minutes) and can reach above the TVmaze figure.
+
+Rules:
+- Only seasons whose `runtime_min` is the TVmaze sum of a show on a TV network. Web and streaming shows (435 seasons) are left alone: they have no slot padding problem of the same kind (not checked episode by episode).
+- The article is the title's `external_ids.enwiki`. An article shared by several titles fills none of them.
+- Only {{Infobox television}} and anime "tv series" blocks count. Several blocks must agree.
+- One figure or range for a regular episode. Lines for pilots, specials, finales or extended and DVD cuts are ignored. Figures that differ by season (Spider-Man 21 / 44 minutes, Ninjago 22 / 11) or are worded any other way are skipped, not mapped to seasons.
+- Compared with the median TVmaze length of the season's episodes (the slot): skipped if the figure is not shorter than it (low end at or above it, or a range reaching above it with its midpoint at or above it), because such a figure is no evidence of adverts being left out (Aquaman "30 minutes"), and skipped if it is under half of it (segments or shorts). This also drops some true figures from advert-free broadcasters (BBC "approx. 30 minutes").
+
+Result: 935 of the 1,211 network seasons (220 series). Low end over TVmaze total: median 0.70. Skipped: not shorter than the slot 105; no runtime in a TV infobox 97; varies by season or unreadable wording 46; no single regular figure 12; article shared 10; blocks disagree 5; under half the slot 1.
+
+**Other sources checked (2027-01-01).**
+- TVmaze has no second figure. `network` against `web_channel` only tells which shows are padded.
+- Wikidata duration (P2047, CC0): on 185 of 335 series items with a network season filled (829 of 1,211 seasons), but one unsourced-looking figure per series that is sometimes the slot (Friends: 30). Season items: 2 of 969 have it; episode items: 1,085 of 19,903. Not used.
+- IMDb datasets: per-episode `runtimeMinutes` without a key, but licensed for "personal and non-commercial use" only, not an open licence. Not used.
+- TMDB: needs a key; no caching beyond 6 months, no commercial use without agreement, its logo required. OMDb: needs a key; CC BY-NC 4.0. Not used.
+- Trakt (needs a client id; its terms page refused the fetch) and AniList (its terms, as quoted by a search result, forbid mass collection; anime only): not used, terms not read in full.
